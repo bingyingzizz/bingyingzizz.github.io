@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.tietze-banach">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tietze 延拓定理：C(X, V) \twoheadrightarrow C(K, V) · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X 是正规拓扑空间， K ⊆ X 是紧子集， V 是实 Banach 空间。则限制映射 C(X, V) ↠ C(K, V) 是满的：每个连续映射 K → V 都能延拓到 X 上。 更精确地，可取延拓 G:X→ V 满足 supx∈ X|G(x)|≤supk∈ K|g(k)| ，其中空集上确界约定为零。 · English: Tietze">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.tietze-banach.html">
+<link rel="alternate" type="text/markdown" href="thm.tietze-banach.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.tietze-banach.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.tietze-banach.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.tietze-banach.html">
+<link rel="alternate" hreflang="x-default" href="thm.tietze-banach.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Tietze 延拓定理：C(X, V) \twoheadrightarrow C(K, V) · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X 是正规拓扑空间， K ⊆ X 是紧子集， V 是实 Banach 空间。则限制映射 C(X, V) ↠ C(K, V) 是满的：每个连续映射 K → V 都能延拓到 X 上。 更精确地，可取延拓 G:X→ V 满足 supx∈ X|G(x)|≤supk∈ K|g(k)| ，其中空集上确界约定为零。 · English: Tietze">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.tietze-banach.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1F8A70">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.tietze-banach.html#concept","name":"Tietze 延拓（Banach 值）","alternateName":"Tietze","description":"设 X 是正规拓扑空间， K ⊆ X 是紧子集， V 是实 Banach 空间。则限制映射 C(X, V) ↠ C(K, V) 是满的：每个连续映射 K → V 都能延拓到 X 上。 更精确地，可取延拓 G:X→ V 满足 supx∈ X|G(x)|≤supk∈ K|g(k)| ，其中空集上确界约定为零。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.tietze-banach.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"凝聚态数学, Tietze, Banach 空间, 延拓, 正规空间"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"凝聚态数学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed"},{"@type":"ListItem","position":3,"name":"凝聚态导出函子","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.cohomology.html"},{"@type":"ListItem","position":4,"name":"Tietze 延拓（Banach 值）","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.tietze-banach.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#1F8A70">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed">凝聚态数学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.cohomology.html">凝聚态导出函子</a><span class="sep">›</span><span aria-current="page">Tietze 延拓（Banach 值）</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.tietze-banach.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Tietze 延拓（Banach 值）</h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.tietze-banach">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.tietze-banach.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Tietze 延拓定理：<span class="mx">$C(X, V) \twoheadrightarrow C(K, V)$</span></p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 25</li><li>凝聚态数学</li><li>拓扑学</li><li>凝聚态导出函子</li></ul>
+    <p class="idline"><code>thm.tietze-banach</code> · 凝聚态数学 · Tietze · Banach 空间 · 延拓 · 正规空间</p>
+    <p class="aka"><span class="aka-k">又称</span>Tietze 延拓<span class="aka-s">·</span>Tietze<span class="aka-s">·</span>Banach 值 Tietze<span class="aka-s">·</span>Theorem 8.2.7<span class="aka-s">·</span>蒂策-巴拿赫定理<span class="aka-s">·</span>蒂策</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X$</span> 是<strong><a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规</a></strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$K \subseteq X$</span> 是<strong><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a></strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，<span class="mx">$V$</span> 是<strong>实 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a></strong>。则限制映射</p><div class="mx mx-d">$$C(X,\ V) \twoheadrightarrow C(K,\ V)$$</div><p>是<strong>满</strong>的：每个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$K \to V$</span> 都能延拓到 <span class="mx">$X$</span> 上。 更精确地，可取延拓 <span class="mx">$G:X\to V$</span> 满足 <span class="mx">$\sup_{x\in X}\|G(x)\|\le\sup_{k\in K}\|g(k)\|$</span>，其中<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>上确界约定为零。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>此处<a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规</a>约定含 T1，故紧<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>闭。证明给出直接的单位分解与一致收敛构造；最后径向收缩控制范数。Dugundji 的原定理处理度量定义域与局部凸靶空间，不能直接当作这里一般正规定义域的证明。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a <strong><a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.en.html" title="normal space">normal</a></strong> <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a>, <span class="mx">$K \subseteq X$</span> a <strong><a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">compact</a></strong> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a>, and <span class="mx">$V$</span> a <strong>real <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.en.html" title="Banach Space">Banach space</a></strong>. Then the restriction map</p><div class="mx mx-d">$$C(X,\ V) \twoheadrightarrow C(K,\ V)$$</div><p>is <strong>surjective</strong>: every <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous map</a> <span class="mx">$K \to V$</span> extends to <span class="mx">$X$</span>. More precisely, the extension <span class="mx">$G:X\to V$</span> can be chosen so that <span class="mx">$\sup_{x\in X}\|G(x)\|\le\sup_{k\in K}\|g(k)\|$</span>, with the supremum over the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> taken to be zero.</p><h3>Notes <span class="abs-state">draft</span></h3><p><a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.en.html" title="normal space">Normality</a> here includes the T1 axiom, so <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">compact</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subsets</a> are closed. The proof gives a direct construction using partitions of unity and uniform convergence; the final radial contraction controls the norm. Dugundji&#39;s original theorem concerns metric domains and locally convex target spaces and cannot be used directly as a proof for the general <a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.en.html" title="normal space">normal</a> domains considered here.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.banach-chaus-cech-bound">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.chaus-limits.html">紧 Hausdorff 空间的小极限</a> <span class="plus">+</span> <a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a> <span class="plus">+</span> <a href="def.k-bounded-exact.html">K-有界正合</a> <span class="plus">+</span> <a href="def.cech-complex.html">Čech 复形</a> <span class="plus">+</span> <a href="prop.compact-basic-operations.html">紧性的基本操作</a> <span class="plus">+</span> <a href="prop.compact-hausdorff-normal.html">紧 Hausdorff 空间正规</a> <span class="plus">+</span> <a href="prop.normal-partition-unity.html">正规性与单位分解</a> <span class="arrow">⟹</span> <a href="lem.banach-chaus-cech-bound.html">实 Banach 系数的 Čech 估计</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.banach-chaus-cech-bound.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先在单条纤维上插入基点，再粘合近似原像</div>
+<div data-conclusion="lem.banach-chaus-cech-bound"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$p:S_0\twoheadrightarrow S$</span> 为<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a>之间的连续<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，<span class="mx">$V$</span> 为实 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>。置 <span class="mx">$S_{-1}=S$</span>，<span class="mx">$S_n=S_0^{\times_S(n+1)}$</span>（<span class="mx">$n\ge0$</span>）。在增广 <a class="pn-xlink" data-xlink="def.cech-complex" href="def.cech-complex.html" title="Čech 复形">Čech 复形</a> <span class="mx">$C(S_n,V)$</span> 上取确界范数，微分为交错删项拉回，增广为 <span class="mx">$p^*$</span>。此复形是 <span class="mx">$1$</span>-<a class="pn-xlink" data-xlink="def.k-bounded-exact" href="def.k-bounded-exact.html" title="K-有界正合">有界零调</a>的。具体地，对 <span class="mx">$n\ge0$</span>、<span class="mx">$f\in C(S_n,V)$</span> 和 <span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$g\in C(S_{n-1},V)$</span> 使</p><div class="mx mx-d">$$\|g\|_\infty\le\|f\|_\infty,\qquad \|f-dg\|_\infty\le\|df\|_\infty+\varepsilon.$$</div></div></div>
+  <div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.cech-complex" href="def.cech-complex.html" title="Čech 复形">Čech 复形</a>，<span class="mx">$d^n$</span> 是 <span class="mx">$n+2$</span> 个拉回的交错和，故算子范数至多为 <span class="mx">$n+2$</span>。增广处由 <span class="mx">$p$</span> 满得 <span class="mx">$\|p^*u\|=\|u\|$</span>，这正是 <span class="mx">$-1$</span> 次所需的估计。空空间情形各项都为零。以下设 <span class="mx">$n\ge0$</span>，记共同投影为 <span class="mx">$\pi_m:S_m\to S$</span>，包括 <span class="mx">$\pi_{-1}=1_S$</span>。</p><p><strong>纤维上的估计。</strong> 对 <span class="mx">$x\in S$</span> 选取 <span class="mx">$t\in p^{-1}(x)$</span>。在 <span class="mx">$\pi_{n-1}^{-1}(x)$</span> 上令 <span class="mx">$g_x(y_0,\ldots,y_{n-1})=f(t,y_0,\ldots,y_{n-1})$</span>；当 <span class="mx">$n=0$</span> 时即 <span class="mx">$g_x(x)=f(t)$</span>。在 <span class="mx">$\pi_n^{-1}(x)$</span> 上展开微分，删去首项给出 <span class="mx">$f$</span>，其他各项比 <span class="mx">$dg_x$</span> 中相应项多一个负号，故</p><div class="mx mx-d">$$f(y_0,\ldots,y_n)-(dg_x)(y_0,\ldots,y_n)=(df)(t,y_0,\ldots,y_n).$$</div><p>于是残差的范数至多为 <span class="mx">$\|df\|$</span>，无须预设 <span class="mx">$f$</span> 是闭上链。</p><p><strong>从纤维到<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</strong> 由 <a class="pn-xlink" data-xlink="prop.chaus-limits" href="prop.chaus-limits.html" title="紧 Hausdorff 空间的小极限">紧 Hausdorff 空间的小极限</a>，<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">纤维积</a>是有限乘积中由坐标像相等规定的闭子空间，故仍紧 Hausdorff，由 <a class="pn-xlink" data-xlink="prop.compact-hausdorff-normal" href="prop.compact-hausdorff-normal.html" title="紧 Hausdorff 空间正规">紧 Hausdorff 空间正规</a> 知它正规，由 <a class="pn-xlink" data-xlink="prop.compact-basic-operations" href="prop.compact-basic-operations.html" title="紧性的基本操作">紧性的基本操作</a> 知<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭纤维</a>紧。由 <a class="pn-xlink" data-xlink="thm.tietze-banach" href="thm.tietze-banach.html" title="Tietze 延拓（Banach 值）">Tietze 延拓（Banach 值）</a> 作范数受控延拓 <span class="mx">$G_x$</span>，其范数至多为 <span class="mx">$\|f\|$</span>。令 <span class="mx">$B_x=\{z:\|(f-dG_x)(z)\|\ge\|df\|+\varepsilon\}$</span>。此集闭，由 <a class="pn-xlink" data-xlink="prop.compact-hausdorff-closed-map" href="prop.compact-hausdorff-closed-map.html" title="紧空间到 Hausdorff 空间的闭映射">紧空间到 Hausdorff 空间的闭映射</a>，它在 <span class="mx">$\pi_n$</span> 下的像在 <span class="mx">$S$</span> 中闭，且不含 <span class="mx">$x$</span>。于是 <span class="mx">$U_x=S\setminus\pi_n(B_x)$</span> 给出所需邻域。</p><p><strong>粘合。</strong> 所有如此得到的邻域构成覆盖，取有限子覆盖 <span class="mx">$U_1,\ldots,U_r$</span> 及对应延拓。它局部有限，由 <a class="pn-xlink" data-xlink="prop.normal-partition-unity" href="prop.normal-partition-unity.html" title="正规性与单位分解">正规性与单位分解</a> 在<a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规空间</a> <span class="mx">$S$</span> 上取从属<a class="pn-xlink" data-xlink="def.partition-of-unity" href="def.partition-of-unity.html" title="单位分解">单位分解</a> <span class="mx">$\varphi_i$</span>。置 <span class="mx">$g=\sum_i(\varphi_i\circ\pi_{n-1})G_i$</span>。非负权重之和为一，故 <span class="mx">$\|g\|\le\|f\|$</span>。各面映射保共同投影，所以</p><div class="mx mx-d">$$f-dg=\sum_i(\varphi_i\circ\pi_n)(f-dG_i).$$</div><p>每个非零权重对应的点都在 <span class="mx">$\pi_n^{-1}(U_i)$</span> 中，故右端范数至多为 <span class="mx">$\|df\|+\varepsilon$</span>。按 <a class="pn-xlink" data-xlink="def.k-bounded-exact" href="def.k-bounded-exact.html" title="K-有界正合">K-有界正合</a> 得结论。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.tietze-banach">
+  <div class="edge-line"><span class="edge-head"><a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a>、<a href="thm.geometric-series.html">几何级数</a>、<a href="def.normal-space.html">正规空间</a>、<a href="def.compact.html">紧</a>、<a href="def.banach-space.html">Banach 空间</a>、<a href="def.continuous-map.html">连续映射</a>、<a href="prop.normal-partition-unity.html">正规性与单位分解</a>、<a href="def.dependent-choice.html">依赖选择原理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.tietze-banach.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限单位分解给出近似延拓，级数收敛到精确延拓</div>
+<div data-conclusion="thm.tietze-banach"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<strong><a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规</a></strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$K \subseteq X$</span> 是<strong><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a></strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，<span class="mx">$V$</span> 是<strong>实 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a></strong>。则限制映射</p><div class="mx mx-d">$$C(X,\ V) \twoheadrightarrow C(K,\ V)$$</div><p>是<strong>满</strong>的：每个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$K \to V$</span> 都能延拓到 <span class="mx">$X$</span> 上。 更精确地，可取延拓 <span class="mx">$G:X\to V$</span> 满足 <span class="mx">$\sup_{x\in X}\|G(x)\|\le\sup_{k\in K}\|g(k)\|$</span>，其中<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>上确界约定为零。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$g : K \to V$</span> 连续。<span class="mx">$K = \emptyset$</span> 时取 <span class="mx">$G = 0$</span>，下设 <span class="mx">$K \ne \emptyset$</span>。令 <span class="mx">$\|g\| := \sup_{K}\|g\| = m$</span>（<span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>，上确界有限）。<a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规空间</a>含 <span class="mx">$T_{1}$</span>，因而是 Hausdorff 的（两个点是不交<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>，可被<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>分开），所以由 <a class="pn-xlink" data-xlink="prop.hausdorff-compact-closed" href="prop.hausdorff-compact-closed.html" title="Hausdorff 空间的紧子集闭">Hausdorff 空间的紧子集闭</a>，紧集 <span class="mx">$K$</span> 是闭的。</p><p><strong>近似延拓。</strong> 对任给 <span class="mx">$\varepsilon &gt; 0$</span>，存在连续 <span class="mx">$G : X \to V$</span> 使 <span class="mx">$\|G\| \le m$</span> 且 <span class="mx">$\sup_{K}\|g - G\| \le \varepsilon$</span>。</p><p>由 <span class="mx">$K$</span> 紧，取 <span class="mx">$K$</span> 的有限<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a> <span class="mx">$W_{1}, \ldots, W_{r}$</span> 与点 <span class="mx">$k_{i} \in W_{i}$</span>，使在 <span class="mx">$W_{i}$</span> 上 <span class="mx">$\|g - g(k_{i})\| &lt; \varepsilon$</span>。取 <span class="mx">$X$</span> 的开集 <span class="mx">$O_{i}$</span> 使 <span class="mx">$O_{i} \cap K = W_{i}$</span>，并令 <span class="mx">$O_{0} = X \setminus K$</span>。有限开覆盖 <span class="mx">$\{O_i\}_{0\le i\le r}$</span> 局部有限，由 <a class="pn-xlink" data-xlink="prop.normal-partition-unity" href="prop.normal-partition-unity.html" title="正规性与单位分解">正规性与单位分解</a> 在正规空间上取得从属单位分解 <span class="mx">$\varphi_i$</span>。</p><p>令 <span class="mx">$G = \sum_{i \ge 1} \varphi_{i}\, g(k_{i})$</span>。系数非负且和不超过 <span class="mx">$1$</span>，故 <span class="mx">$\|G\| \le m$</span>。在 <span class="mx">$K$</span> 上 <span class="mx">$\varphi_{0} = 0$</span>，从而 <span class="mx">$g - G = \sum_{i \ge 1}\varphi_{i}\,(g - g(k_{i}))$</span>，每个非零项来自 <span class="mx">$x \in W_{i}$</span> 的指标，故范数不超过 <span class="mx">$\varepsilon$</span>。</p><p><strong>逐次逼近。</strong> 令 <span class="mx">$g_{0} = g$</span>。对 <span class="mx">$g_{k}$</span>（<span class="mx">$\sup_{K}\|g_{k}\| \le 2^{-k} m$</span>）取近似延拓 <span class="mx">$G_{k}$</span>，使 <span class="mx">$\|G_{k}\| \le 2^{-k} m$</span> 且 <span class="mx">$\|g_{k} - G_{k}|_{K}\| \le 2^{-k-1} m$</span>，由 <a class="pn-xlink" data-xlink="def.dependent-choice" href="def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a> 递归选择这些近似延拓，再令 <span class="mx">$g_{k+1} = g_{k} - G_{k}|_{K}$</span>。（<span class="mx">$m = 0$</span> 时无事可证。）级数 <span class="mx">$G = \sum_{k} G_{k}$</span> 的任一有限尾和 <span class="mx">$\sum_{k=N}^L G_k$</span> 的范数处处不超过 <span class="mx">$2^{1-N}m$</span>。由 <span class="mx">$V$</span> 完备，部分和逐点收敛，且此尾界给出一致收敛。给定 <span class="mx">$\varepsilon&gt;0$</span>，取误差小于 <span class="mx">$\varepsilon/3$</span> 的部分和，利用它在给定点附近的振幅小于 <span class="mx">$\varepsilon/3$</span>，再加两端的误差，可知 <span class="mx">$G$</span> 连续；在 <span class="mx">$K$</span> 上 <span class="mx">$g - \sum_{k &lt; N} G_{k} = g_{N} \to 0$</span>，即 <span class="mx">$G|_{K}=g$</span>。若 <span class="mx">$m&gt;0$</span>，再复合连续径向收缩 <span class="mx">$v\mapsto\min(1,m/\|v\|)v$</span>（<span class="mx">$v=0$</span> 时定义为零），在闭球内不动，球外缩至球面，就保留 <span class="mx">$g$</span> 且令延拓范数不超过 <span class="mx">$m$</span>。若 <span class="mx">$m=0$</span> 已取零延拓。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.gap-tietze-banach-banach-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.banach-space.html">Banach 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>向量值延拓定理要求映射的目标是实 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.tietze-normal">
+  <div class="edge-line"><span class="edge-head"><a href="def.normal-space.html">正规空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>前提是 <span class="mx">$X$</span> <strong>正规</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.tietze-compact">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact.html">紧</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$K$</span> 要求<strong><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.tietze-cont">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-map.html">连续映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>说的是<strong><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a></strong>的限制映射。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>B. Le Stum, An introduction to condensed mathematics (2025-03-10), Theorem 8.2.7, p. 150（陈述；此处自证）</li><li>J. Dugundji, An extension of Tietze's theorem, Pacific J. Math. 1 (1951), 353–367, Theorem 4.1, p. 357（度量定义域版本）, https://msp.org/pjm/1951/1-3/pjm-v1-n3-p04-s.pdf#page=6</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">Tietze 延拓在凝聚态数学里怎么用</span><span class="also">也看 <a href="def.normal-space.html">正规空间</a>、<a href="thm.real-banach-chaus-acyclic.html">实 Banach 在紧 Hausdorff 上零调</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">15 个</span></h2><ul class="sibs"><li><a href="def.semi-normed-ab-group.html">半范数阿贝尔群</a><span class="lay">layer 19</span></li><li><a href="def.bounded-seminormed-ab-hom.html">半范数阿贝尔群的有界同态</a><span class="lay">layer 20</span></li><li><a href="def.k-bounded-exact.html">K-有界正合</a><span class="lay">layer 21</span></li><li><a href="def.banach-ab-group.html">Banach 阿贝尔群</a><span class="lay">layer 22</span></li><li><a href="prop.k-bounded-exact-filtered-colimit.html">K-有界正合沿滤过余极限保持</a><span class="lay">layer 22</span></li><li><a href="prop.continuous-functions-normed.html">连续函数空间的范数</a><span class="lay">layer 23</span></li><li><a href="prop.k-bounded-implies-exact.html">相邻两条 K-有界 推出 正合</a><span class="lay">layer 25</span></li><li><a href="cor.k-acyclic-acyclic.html">K-有界零调 推出 零调</a><span class="lay">layer 26</span></li><li><a href="lem.banach-chaus-cech-bound.html">实 Banach 系数的 Čech 估计</a><span class="lay">layer 26</span></li><li><a href="prop.banach-ab-completion.html">半范数阿贝尔群的分离完备化</a><span class="lay">layer 29</span></li><li><a href="lem.k-bounded-completion.html">K-有界正合在完备化下不变</a><span class="lay">layer 30</span></li><li><a href="prop.cond-stone-cech-acyclic-criterion.html">Stone 覆盖的凝聚态零调判据</a><span class="lay">layer 35</span></li><li><a href="prop.banach-stone-acyclic.html">Banach 在 Stone 上零调</a><span class="lay">layer 36</span></li><li><a href="thm.real-banach-chaus-acyclic.html">实 Banach 在紧 Hausdorff 上零调</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.tietze-banach">在星图里打开「Tietze 延拓（Banach 值）」</a>　·　
+      <a href="../browse/cond.cohomology.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.tietze-banach.md">Markdown 原文</a>　·　
+      <a href="thm.tietze-banach.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.tietze-banach</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

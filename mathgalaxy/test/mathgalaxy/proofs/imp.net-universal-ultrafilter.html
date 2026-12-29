@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>尾滤子与补集的二择一判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：网与尾滤子的收敛等价 + 超滤子扩张与互补集判据 ⟹ 万有网与超滤子。超滤子与万有网。 若对 X 的每个子集，网最终落在其中或最终落在其补集中，就称它为万有网。这等于说，尾滤子对每个子集与其补集必含其一。由 prop.ultrafilter-extension 的互补集判据，网是万…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.net-universal-ultrafilter.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.convergence.html#proofs">收敛与紧性</a><span class="sep">›</span><span aria-current="page">imp.net-universal-ultrafilter</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.net-universal-ultrafilter</code></p>
+  <h1>尾滤子与补集的二择一判据</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.net-tail-filter-convergence.html">网与尾滤子的收敛等价</a> <span class="op">+</span> <a href="../nodes/prop.ultrafilter-extension.html">超滤子扩张与互补集判据</a> <span class="op">⟹</span> <a href="../nodes/prop.net-universal-ultrafilter.html">万有网与超滤子</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.net-tail-filter-convergence.html">网与尾滤子的收敛等价</a> <span class="an-en" lang="en">Tail filters of nets and nets induced by filters</span> <code>prop.net-tail-filter-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 为<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$(x_\lambda)_{\lambda\in D}$</span> 是 <span class="mx">$X$</span> 中的<a class="pn-xlink" data-xlink="def.net" href="../nodes/def.net.html" title="网">网</a>。集合族</p><div class="mx mx-d">$$\mathcal F_x=\{A\subseteq X:\exists\lambda_0\in D,\ \forall\lambda\ge\lambda_0,\ x_\lambda\in A\}$$</div><p>是 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">滤子</a>，称为该网的<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">尾滤子</a>。对任意 <span class="mx">$x\in X$</span>，网<a class="pn-xlink" data-xlink="def.topological-convergence" href="../nodes/def.topological-convergence.html" title="极限（滤子/网）">收敛</a>到 <span class="mx">$x$</span> 当且仅当 <span class="mx">$\mathcal F_x\to x$</span>。反过来，每个 <span class="mx">$X$</span> 上的滤子 <span class="mx">$\mathcal F$</span> 都是某个网的尾滤子，因此其所有<a class="pn-xlink" data-xlink="def.topological-convergence" href="../nodes/def.topological-convergence.html" title="极限（滤子/网）">极限</a>均与该网的极限一致。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ultrafilter-extension.html">超滤子扩张与互补集判据</a> <span class="an-en" lang="en">Every filter extends to an ultrafilter</span> <code>prop.ultrafilter-extension</code>
+  <div class="an-stm"><p>每个<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">滤子</a>都包含于某个<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">超滤子</a>。滤子是超滤子当且仅当对每个<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>，它与其补集恰有一个属于该滤子。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.net-universal-ultrafilter.html">万有网与超滤子</a> <span class="an-en" lang="en">Equivalence between universal nets and ultrafilter tail filters</span> <code>prop.net-universal-ultrafilter</code>
+  <div class="an-stm"><div data-conclusion="prop.net-universal-ultrafilter"><div lang="zh-CN"><p>设 <span class="mx">$(x_\lambda)$</span> 为集合 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.net" href="../nodes/def.net.html" title="网">网</a>。若对每个 <span class="mx">$A\subseteq X$</span>，网最终落在 <span class="mx">$A$</span> 中或最终落在 <span class="mx">$X\setminus A$</span> 中，就称它为万有网。该网是万有网当且仅当其<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">尾滤子</a>是<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">超滤子</a>。每个超滤子都是某个万有网的尾滤子。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.net-universal-ultrafilter"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$(x_\lambda)$</span> be a <a class="pn-xlink" data-xlink="def.net" href="../nodes/def.net.en.html" title="Net">net</a> in a set <span class="mx">$X$</span>. If for every <span class="mx">$A\subseteq X$</span> the net eventually lies in <span class="mx">$A$</span> or eventually lies in <span class="mx">$X\setminus A$</span>, it is called a universal net. The net is universal if and only if its <a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.en.html" title="Filter and Ultrafilter">tail filter</a> is an <a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.en.html" title="Filter and Ultrafilter">ultrafilter</a>. Every ultrafilter is the tail filter of some universal net.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>The dichotomy criterion for tail filters and complements</h3><div class="proof" lang="en"><p><strong>Ultrafilters and universal nets.</strong> If for every <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> of <span class="mx">$X$</span> the <a class="pn-xlink" data-xlink="def.net" href="../nodes/def.net.en.html" title="Net">net</a> eventually lies in it or eventually lies in its complement, it is called a universal net. Equivalently, the <a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.en.html" title="Filter and Ultrafilter">tail filter</a> contains either each subset or its complement. By the complement criterion in <a class="pn-xlink" data-xlink="prop.ultrafilter-extension" href="../nodes/prop.ultrafilter-extension.en.html" title="Ultrafilter extension and complement criterion">Ultrafilter extension and complement criterion</a>, the net is universal if and only if its tail filter is an <a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.en.html" title="Filter and Ultrafilter">ultrafilter</a>. Every ultrafilter is also the tail filter of some universal net: by <a class="pn-xlink" data-xlink="prop.net-tail-filter-convergence" href="../nodes/prop.net-tail-filter-convergence.en.html" title="Equivalence of net and tail-filter convergence">Equivalence of net and tail-filter convergence</a>, take the net constructed in that proposition.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">超滤子</a>与万有<a class="pn-xlink" data-xlink="def.net" href="../nodes/def.net.html" title="网">网</a>。</strong> 若对 <span class="mx">$X$</span> 的每个<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>，网最终落在其中或最终落在其补集中，就称它为万有网。这等于说，<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">尾滤子</a>对每个子集与其补集必含其一。由 <a class="pn-xlink" data-xlink="prop.ultrafilter-extension" href="../nodes/prop.ultrafilter-extension.html" title="超滤子扩张与互补集判据">超滤子扩张与互补集判据</a> 的互补集判据，网是万有网当且仅当它的尾滤子是超滤子。每个超滤子也都是某个万有网的尾滤子，由 <a class="pn-xlink" data-xlink="prop.net-tail-filter-convergence" href="../nodes/prop.net-tail-filter-convergence.html" title="网与尾滤子的收敛等价">网与尾滤子的收敛等价</a>，取该命题构造的网即可。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.net-universal-ultrafilter">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.net-universal-ultrafilter.html#e-imp.net-universal-ultrafilter">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.convergence.html#proofs">收敛与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.net-universal-ultrafilter.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

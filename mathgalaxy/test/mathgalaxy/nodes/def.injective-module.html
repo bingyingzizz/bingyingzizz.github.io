@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内射模与延拓性质（Injective Module） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 是含幺环。左 R -模 I 叫内射的（injective），如果对每个单射 A →tail B 与每个 R -线性映射 A → I ，都存在（一般不唯一） R -线性映射 B → I 使下图交换： beginarrayccc A &amp; ⊆ &amp; B [2pt] scriptstyle fdow… · English: Injective Module">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-module.html">
+<link rel="alternate" type="text/markdown" href="def.injective-module.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.injective-module.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.injective-module.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.injective-module.html">
+<link rel="alternate" hreflang="x-default" href="def.injective-module.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="内射模与延拓性质（Injective Module） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 是含幺环。左 R -模 I 叫内射的（injective），如果对每个单射 A →tail B 与每个 R -线性映射 A → I ，都存在（一般不唯一） R -线性映射 B → I 使下图交换： beginarrayccc A &amp; ⊆ &amp; B [2pt] scriptstyle fdow… · English: Injective Module">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-module.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-module.html#concept","name":"内射模","alternateName":"Injective Module","description":"设 R 是含幺环。左 R -模 I 叫内射的（injective），如果对每个单射 A →tail B 与每个 R -线性映射 A → I ，都存在（一般不唯一） R -线性映射 B → I 使下图交换： beginarrayccc A & ⊆ & B [2pt] scriptstyle fdow…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-module.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.injective-module","keywords":"定义, 同调代数, 模, 内射对象, 延拓"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"内射模与可除群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.injective.html"},{"@type":"ListItem","position":4,"name":"内射模","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.injective-module.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.injective.html">内射模与可除群</a><span class="sep">›</span><span aria-current="page">内射模</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.injective-module.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>内射模<span class="en" lang="en">Injective Module</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.injective-module">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.injective-module.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">内射模与延拓性质</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 10</li><li>同调代数</li><li>内射模与可除群</li></ul>
+    <p class="idline"><code>def.injective-module</code> · 定义 · 同调代数 · 模 · 内射对象 · 延拓</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>。左 <span class="mx">$R$</span>-模 <span class="mx">$I$</span> 叫<strong>内射的</strong>（injective），如果对每个单射 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a> <span class="mx">$A \to I$</span>，都存在（一般<strong>不唯一</strong>）<span class="mx">$R$</span>-线性映射 <span class="mx">$B \to I$</span> 使下图交换：</p><div class="mx mx-d">$$\begin{array}{ccc} A &amp; \subseteq &amp; B \\[2pt] {\scriptstyle f}\downarrow &amp; &amp; \downarrow{\scriptstyle \exists\, \widetilde{f}} \\[2pt] I &amp; = &amp; I \end{array}$$</div><p>等价说法（对偶于<a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射对象</a>）：<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态"><span class="mx">$\operatorname{Hom}_{R}(-, I)$</span></a> 把单射送到<strong>满射</strong>，即它正合。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.projective-object.html">投射 / 内射对象</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.injective-divisible.html">内射模可除</a> · <a href="prop.injective-splitting.html">内射的单射可裂</a> · <a href="thm.pid-injective-divisible.html">内射等价于可除</a> · <a href="thm.mod-enough-injectives.html">足够多内射对象</a></section>
+<section class="sec notes"><h2>说明</h2><p>右模的定义相同，也就是<a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.html" title="反环">反环</a>上<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>的内射性。内射性只要求延拓存在，允许多种延拓。<a class="pn-xlink" data-xlink="thm.baer-criterion" href="thm.baer-criterion.html" title="内射的理想判据">内射的理想判据</a> 把左模的检验限制到左理想的含入。<a class="pn-xlink" data-xlink="prop.injective-splitting" href="prop.injective-splitting.html" title="内射的单射可裂">内射的单射可裂</a> 则从另一个方向刻画内射性，要求每个以该模为源的单射有收缩。<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模的具体判据见 <a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="thm.pid-injective-divisible.html" title="内射等价于可除">内射等价于可除</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$R$</span> be a ring with identity. A left <span class="mx">$R$</span>-module <span class="mx">$I$</span> is <strong>injective</strong> if for every injection <span class="mx">$A \rightarrowtail B$</span> and every <span class="mx">$R$</span>-linear map <span class="mx">$A \to I$</span>, there exists (in general <strong>not unique</strong>) an <span class="mx">$R$</span>-linear map <span class="mx">$B \to I$</span> making the diagram commute:</p><div class="mx mx-d">$$\begin{array}{ccc} A &amp; \subseteq &amp; B \\[2pt] {\scriptstyle f}\downarrow &amp; &amp; \downarrow{\scriptstyle \exists\, \widetilde{f}} \\[2pt] I &amp; = &amp; I \end{array}$$</div><p>Equivalent formulation (dual to projective objects): the <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom"><span class="mx">$\operatorname{Hom}_{R}(-, I)$</span></a> sends injections to <strong>surjections</strong>, that is, it is exact.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The definition for right modules is identical: injectivity as a left <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">module</a> over the <a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.en.html" title="Opposite ring">opposite ring</a>. Injectivity requires existence, not uniqueness, of extensions. <a class="pn-xlink" data-xlink="thm.baer-criterion" href="thm.baer-criterion.en.html" title="Baer's Criterion">Baer's Criterion</a> restricts the test for a left module to inclusions of left ideals. <a class="pn-xlink" data-xlink="prop.injective-splitting" href="prop.injective-splitting.en.html" title="Injective Splitting">Injective Splitting</a> gives another characterization, requiring that each monomorphism out of the module admit a retraction. For the criterion for integer modules, see <a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="thm.pid-injective-divisible.en.html" title="Injective iff Divisible">Injective iff Divisible</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.injective-divisible">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.divisible-module.html">可除模</a> <span class="arrow">⟹</span> <a href="prop.injective-divisible.html">内射模可除</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.injective-divisible.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把主理想上的映射延拓到全环，取单位元的像</div>
+<div data-conclusion="prop.injective-divisible"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>，<span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a> <span class="mx">$R$</span>-模。则 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.divisible-module" href="def.divisible-module.html" title="可除模">可除模</a>，即对每个<a class="pn-xlink" data-xlink="def.divisible-module" href="def.divisible-module.html" title="可除模">非零因子</a> <span class="mx">$a\in R$</span> 与每个 <span class="mx">$y\in M$</span>，方程 <span class="mx">$ax=y$</span> 在 <span class="mx">$M$</span> 中有解。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$a$</span> 是<a class="pn-xlink" data-xlink="def.divisible-module" href="def.divisible-module.html" title="可除模">非零因子</a>，<span class="mx">$y\in M$</span>。若 <span class="mx">$ra=r'a$</span>，则 <span class="mx">$(r-r')a=0$</span>，故 <span class="mx">$r=r'$</span>。因此<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a> <span class="mx">$(a)$</span> 中的元素唯一地写成 <span class="mx">$ra$</span>，令 <span class="mx">$h(ra)=ry$</span> 便得到良定义的 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$h:(a)\to M$</span>。</p><p>由<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射性</a>，<span class="mx">$h$</span> 沿含入 <span class="mx">$(a)\hookrightarrow R$</span> 延拓为 <span class="mx">$g:R\to M$</span>。令 <span class="mx">$x=g(1)$</span>，则 <span class="mx">$ax=g(a)=h(a)=y$</span>。所以乘 <span class="mx">$a$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，<span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.divisible-module" href="def.divisible-module.html" title="可除模">可除模</a>。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.divisible-not-injective">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.divisible-module.html">可除模</a> <span class="plus">+</span> <a href="def.field-of-fractions.html">分式域</a> <span class="plus">+</span> <a href="prop.polynomial-ring-domain.html">域上多项式环的整环性质与乘积次数</a> <span class="plus">+</span> <a href="prop.polynomial-over-domain.html">整环上多项式的次数与单位</a> <span class="arrow">⟹</span> <a href="ex.divisible-not-injective.html">可除但不内射的模</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.divisible-not-injective.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在两个生成元上指定不相容的像，再在原点取值</div>
+<div data-conclusion="ex.divisible-not-injective"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$k$</span> 是域，<a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="def.polynomial-ring-over-ring.html" title="交换环上的多项式环"><span class="mx">$R=k[x,y]$</span></a>，<span class="mx">$K$</span> 是 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域">分式域</a>。<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">商模</a> <a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模"><span class="mx">$K/R$</span></a> <a class="pn-xlink" data-xlink="def.divisible-module" href="def.divisible-module.html" title="可除模">可除</a>，却不是<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a> <span class="mx">$R$</span>-模。具体地，在<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$\mathfrak m=(x,y)$</span> 上有唯一的 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$h:\mathfrak m\to K/R$</span> 满足</p><div class="mx mx-d">$$h(x)=0,\qquad h(y)=\frac1x+R,$$</div><p>而 <span class="mx">$h$</span> 不能延拓到 <span class="mx">$R$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.polynomial-ring-domain" href="prop.polynomial-ring-domain.html" title="域上多项式环的整环性质与乘积次数">域上多项式环的整环性质与乘积次数</a>，<span class="mx">$k[y]$</span> 是<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>。再由 <a class="pn-xlink" data-xlink="prop.polynomial-over-domain" href="prop.polynomial-over-domain.html" title="整环上多项式的次数与单位">整环上多项式的次数与单位</a>，<a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="def.polynomial-ring-over-ring.html" title="交换环上的多项式环"><span class="mx">$R=k[y][x]$</span></a> 也是整环，故<a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域">分式域</a> <span class="mx">$K$</span> 存在，<span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.divisible-module" href="def.divisible-module.html" title="可除模">非零因子</a>就是非零元。</p><p><strong><a class="pn-xlink" data-xlink="def.divisible-module" href="def.divisible-module.html" title="可除模">可除性</a>。</strong> 任取 <span class="mx">$u\in K$</span> 与非零的 <span class="mx">$a\in R$</span>。因 <span class="mx">$a(u/a+R)=u+R$</span>，乘 <span class="mx">$a$</span> 在 <a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模"><span class="mx">$K/R$</span></a> 上是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p><p><strong>构造 <span class="mx">$h$</span>。</strong> <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$\mathfrak m$</span> 的元素写成 <span class="mx">$xa+yb$</span>，其中 <span class="mx">$a,b\in R$</span>。若 <span class="mx">$xa+yb=xa'+yb'$</span>，则 <span class="mx">$x(a-a')=y(b'-b)$</span>。令 <span class="mx">$x=0$</span> 可知 <span class="mx">$b'-b$</span> 被 <span class="mx">$x$</span> 整除，因此 <span class="mx">$b/x$</span> 与 <span class="mx">$b'/x$</span> 只差 <span class="mx">$R$</span> 中的元素。于是</p><div class="mx mx-d">$$h(xa+yb)=\frac bx+R$$</div><p>良定义且 <span class="mx">$R$</span>-线性，并有 <span class="mx">$h(x)=0$</span>、<span class="mx">$h(y)=1/x+R$</span>。<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a>由它在生成元 <span class="mx">$x,y$</span> 上的值确定，故 <span class="mx">$h$</span> 唯一。</p><p><strong>不能延拓。</strong> 设 <span class="mx">$g:R\to K/R$</span> 延拓 <span class="mx">$h$</span>，写 <span class="mx">$g(1)=q+R$</span>。由 <span class="mx">$xg(1)=h(x)=0$</span> 得 <span class="mx">$c=xq\in R$</span>。由 <span class="mx">$yg(1)=h(y)$</span> 得 <span class="mx">$yq-1/x\in R$</span>，乘以 <span class="mx">$x$</span> 后有 <span class="mx">$yc-1\in xR$</span>。在原点取值，左边得 <span class="mx">$-1$</span>，而 <span class="mx">$xR$</span> 中的多项式都得零，矛盾。故 <span class="mx">$K/R$</span> 不满足<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射性</a>。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.character-cogenerator">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.qz-divisible-injective.html">有理数模整数群可除且内射</a> <span class="plus">+</span> <a href="prop.zmod-is-ab.html">Z-模就是阿贝尔群</a> <span class="plus">+</span> <a href="prop.projective-coproduct.html">投射对象的余积投射</a> <span class="arrow">⟹</span> <a href="prop.character-cogenerator.html">特征标分离点</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.character-cogenerator.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先在循环子群上取特征标，再延拓</div>
+<div data-conclusion="prop.character-cogenerator"><strong>结论</strong><div lang="zh-CN"><p>取 <a class="pn-xlink" data-xlink="def.character-module" href="def.character-module.html" title="特征模（代数特征对偶）">特征模（代数特征对偶）</a>（下文仍使用原有记号）。记 <a class="pn-xlink" data-xlink="def.rational-mod-integer-group" href="def.rational-mod-integer-group.html" title="有理数模整数群"><span class="mx">$D=\mathbb Q/\mathbb Z$</span></a>，<a class="pn-xlink" data-xlink="def.character-module" href="def.character-module.html" title="特征模（代数特征对偶）"><span class="mx">$A^\vee=\operatorname{Hom}_{\mathbb Z}(A,D)$</span></a>。对任意<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$A$</span> 与 <span class="mx">$0\ne a\in A$</span>，存在 <span class="mx">$\chi\in A^\vee$</span> 使 <span class="mx">$\chi(a)\ne0$</span>。因此 <span class="mx">$A\to A^{\vee\vee}$</span> 与 <span class="mx">$A\to D^{A^\vee}$</span> 两个求值映射均单，且后一个目标<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a>。</p></div></div>
+  <div class="proof"><p>按 <a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">Z-模就是阿贝尔群</a> 把<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>看作<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模。由<a class="pn-xlink" data-xlink="prop.qz-divisible-injective" href="prop.qz-divisible-injective.html" title="有理数模整数群可除且内射">有理数模整数群可除且内射</a>，<span class="mx">$D$</span> 是<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a>整数模。若 <span class="mx">$a$</span> 的阶为 <span class="mx">$m&gt;1$</span>，将 <span class="mx">$a$</span> 送到 <span class="mx">$1/m+\mathbb Z$</span>。若阶无限，则送到 <span class="mx">$1/2+\mathbb Z$</span>。两者都在 <span class="mx">$\langle a\rangle$</span> 上给出非零特征标，沿<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>包含延拓即可。每个 <span class="mx">$a$</span> 的取值函数 <span class="mx">$\chi\mapsto\chi(a)$</span> 对 <span class="mx">$\chi$</span> 可加，故属于二次对偶。非零元素至少有一坐标非零，因此两个求值映射的核都为零。最后，<span class="mx">$D^{A^\vee}$</span> 是一族内射对象的积，由 <a class="pn-xlink" data-xlink="prop.projective-coproduct" href="prop.projective-coproduct.html" title="投射对象的余积投射">投射对象的余积投射</a> 的对偶结论可知它内射。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.injective-splitting">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.split-exact-biproduct.html">分裂引理</a> <span class="arrow">⟹</span> <a href="prop.injective-splitting.html">内射的单射可裂</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.injective-splitting.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">延拓恒等映射，反向沿推出取收缩</div>
+<div data-conclusion="prop.injective-splitting"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模。则下列等价：</p><ol><li value="1"><span class="mx">$I$</span> <strong><a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a></strong>；</li><li value="2">每个单射 <span class="mx">$I \rightarrowtail M$</span> 都<strong>可裂</strong>，即存在收缩 <span class="mx">$r : M \to I$</span>、<span class="mx">$r \circ i = \mathrm{id}_{I}$</span>；</li><li value="3">每个<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a> <span class="mx">$0 \to I \to M \to M_{2} \to 0$</span> 都<strong><a class="pn-xlink" data-xlink="def.split-exact" href="def.split-exact.html" title="分裂短正合列">分裂</a></strong>。</li></ol></div></div>
+  <div class="proof"><p>若 <span class="mx">$I$</span> <a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a>，对给定单射 <span class="mx">$I\hookrightarrow M$</span> 延拓 <span class="mx">$1_I$</span> 即得收缩。反之，设所有以 <span class="mx">$I$</span> 为源的单射都有收缩。给定单射 <span class="mx">$i:A\to B$</span> 和 <span class="mx">$f:A\to I$</span>，构造<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">推出</a></p><div class="mx mx-d">$$P=(I\oplus B)/\{(f(a),-i(a)):a\in A\}.$$</div><p>若 <span class="mx">$(x,0)$</span> 等于某个 <span class="mx">$(f(a),-i(a))$</span>，则 <span class="mx">$i(a)=0$</span>，由单性得 <span class="mx">$a=0$</span>，继而 <span class="mx">$x=0$</span>。所以 <span class="mx">$I\to P$</span> 单，由假设取收缩 <span class="mx">$r:P\to I$</span>。推出关系说明 <span class="mx">$r$</span> 与 <span class="mx">$B\to P$</span> 的复合延拓 <span class="mx">$f$</span>，这就是<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射性</a>。条件 2 与 3 等价，因为任一单射可补成其<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">余核</a>的<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a>，<a class="pn-xlink" data-xlink="prop.split-exact-biproduct" href="prop.split-exact-biproduct.html" title="分裂引理">分裂引理</a> 说明该列<a class="pn-xlink" data-xlink="def.split-exact" href="def.split-exact.html" title="分裂短正合列">分裂</a>等价于单射端有收缩。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射模</a>可以是真<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>，但每次嵌入都使它成为<a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">直和项</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fg-ideal-test-not-injective">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.finitely-generated-ideal.html">有限生成理想</a> <span class="plus">+</span> <a href="def.field.html">域</a> <span class="arrow">⟹</span> <a href="ex.fg-ideal-test-not-injective.html">有限生成理想检验不足以判定内射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.fg-ideal-test-not-injective.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用支集的示性序列生成理想，再逐坐标检验恒等映射</div>
+<div data-conclusion="ex.fg-ideal-test-not-injective"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$k$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<span class="mx">$R=k^{\mathbb N}$</span> 按坐标相加和相乘，<span class="mx">$I$</span> 是只有有限个非零坐标的序列组成的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。</p><ol><li value="1">对 <span class="mx">$R$</span> 的每个<a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想">有限生成理想</a> <span class="mx">$J$</span> 与每个 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a> <span class="mx">$f:J\to I$</span>，存在 <span class="mx">$x\in I$</span> 使 <span class="mx">$f(a)=ax$</span> 对所有 <span class="mx">$a\in J$</span> 成立。</li><li value="2"><span class="mx">$I$</span> 不是<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a> <span class="mx">$R$</span>-模。</li></ol></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想">有限生成理想</a>由一个示性序列生成。</strong> 设 <span class="mx">$J=(a_1,\ldots,a_n)$</span>，<span class="mx">$T$</span> 是各 <span class="mx">$a_i$</span> 的非零坐标位置之并。令 <span class="mx">$e\in R$</span> 在 <span class="mx">$T$</span> 上取一，在其余坐标取零。每个 <span class="mx">$a_i=a_ie$</span>，故 <span class="mx">$J\subseteq(e)$</span>。反过来，对 <span class="mx">$m\in T$</span>，取最小的 <span class="mx">$i$</span> 使 <span class="mx">$a_i(m)\ne0$</span>，令 <span class="mx">$c_i(m)=a_i(m)^{-1}$</span>，其余的 <span class="mx">$c_j(m)$</span> 取零。对 <span class="mx">$m\notin T$</span>，令所有 <span class="mx">$c_j(m)=0$</span>。这样得到序列 <span class="mx">$c_1,\ldots,c_n\in R$</span>，且 <span class="mx">$\sum_i c_ia_i=e$</span>。所以 <a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想"><span class="mx">$J=(e)$</span></a>。零<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>对应 <span class="mx">$T=\emptyset$</span>。</p><p><strong>通过检验。</strong> 设 <span class="mx">$f:J\to I$</span> 是 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a>，取 <span class="mx">$x=f(e)\in I$</span>。对 <span class="mx">$a\in J=(e)$</span> 有 <span class="mx">$a=ae$</span>，故 <span class="mx">$f(a)=f(ae)=a f(e)=ax$</span>。</p><p><strong>不<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a>。</strong> 若 <span class="mx">$I$</span> 内射，恒等映射 <span class="mx">$I\to I$</span> 可延拓为 <span class="mx">$g:R\to I$</span>。令 <span class="mx">$x=g(1)\in I$</span>，则对每个 <span class="mx">$a\in I$</span> 有 <span class="mx">$a=g(a)=ax$</span>。取 <span class="mx">$a$</span> 为只在第 <span class="mx">$m$</span> 个坐标等于一、其余坐标为零的序列，比较第 <span class="mx">$m$</span> 个坐标得 <span class="mx">$x(m)=1$</span>。这对每个 <span class="mx">$m$</span> 都成立，与 <span class="mx">$x$</span> 只有有限个非零坐标矛盾。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.id-vanishing">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.injective-dimension.html">内射维数</a> <span class="plus">+</span> <a href="thm.mod-enough-injectives.html">足够多内射对象</a> <span class="plus">+</span> <a href="thm.ext-balanced.html">扩展群的双边算法</a> <span class="plus">+</span> <a href="thm.ext1-extensions.html">一阶扩展的分类</a> <span class="arrow">⟹</span> <a href="prop.id-vanishing.html">内射维数与消失</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.id-vanishing.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">截取内射消解尾部并分裂一阶扩张</div>
+<div data-conclusion="prop.id-vanishing"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为含幺环，<span class="mx">$M$</span> 为<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>，<span class="mx">$n\ge0$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。任取<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">内射消解</a> <span class="mx">$0\to M\to I^0\to I^1\to\cdots$</span>，令 <span class="mx">$C^0=M$</span>，递归定义 <a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核"><span class="mx">$C^{j+1}=\operatorname{coker}(C^j\hookrightarrow I^j)$</span></a>。正合性给出下一步的单射 <span class="mx">$C^{j+1}\hookrightarrow I^{j+1}$</span>。以下条件等价：</p><ol><li value="1"><a class="pn-xlink" data-xlink="def.injective-dimension" href="def.injective-dimension.html" title="内射维数"><span class="mx">$\operatorname{id}_R M\le n$</span></a>；</li><li value="2">第 <span class="mx">$n$</span> 个余合冲 <span class="mx">$C^n$</span> <a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a>；</li><li value="3">对每个左模 <span class="mx">$N$</span> 与整数 <span class="mx">$k&gt;n$</span>，<a class="pn-xlink" data-xlink="def.ext" href="def.ext.html" title="扩展群 Ext"><span class="mx">$\operatorname{Ext}^k_R(N,M)=0$</span></a>；</li><li value="4">对每个左模 <span class="mx">$N$</span>，<a class="pn-xlink" data-xlink="def.ext" href="def.ext.html" title="扩展群 Ext"><span class="mx">$\operatorname{Ext}^{n+1}_R(N,M)=0$</span></a>。</li></ol></div></div>
+  <div class="proof"><p>有限<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">内射消解</a>经 <a class="pn-xlink" data-xlink="thm.ext-balanced" href="thm.ext-balanced.html" title="扩展群的双边算法">扩展群的双边算法</a> 计算<a class="pn-xlink" data-xlink="def.ext" href="def.ext.html" title="扩展群 Ext">扩展群</a>，在 <span class="mx">$k&gt;n$</span> 时上链项为零，故 (1) 蕴含 (3)；取 <span class="mx">$k=n+1$</span> 即得 (4)。</p><p>由 <a class="pn-xlink" data-xlink="thm.mod-enough-injectives" href="thm.mod-enough-injectives.html" title="足够多内射对象">足够多内射对象</a>，可任取 <span class="mx">$M$</span> 的内射消解。按 <a class="pn-xlink" data-xlink="thm.ext-balanced" href="thm.ext-balanced.html" title="扩展群的双边算法">扩展群的双边算法</a>，从 <span class="mx">$I^n$</span> 开始的尾部是 <span class="mx">$C^n$</span> 的内射消解，原复形第 <span class="mx">$n+1$</span> 次与尾部第一次的三项及相邻微分一致。因此</p><div class="mx mx-d" data-mg-linked-tex="\href{def.ext.html}{\operatorname{Ext}^{n+1}_R(N,M)}\cong\href{def.ext.html}{\operatorname{Ext}^1_R(N,C^n)}." data-mg-part-links="[{&quot;href&quot;:&quot;def.ext.html&quot;,&quot;target&quot;:&quot;def.ext&quot;},{&quot;href&quot;:&quot;def.ext.html&quot;,&quot;target&quot;:&quot;def.ext&quot;}]">$$\operatorname{Ext}^{n+1}_R(N,M)\cong\operatorname{Ext}^1_R(N,C^n).$$</div><p>若 (4) 成立，取 <span class="mx">$N=C^{n+1}$</span>。由 <a class="pn-xlink" data-xlink="thm.ext1-extensions" href="thm.ext1-extensions.html" title="一阶扩展的分类">一阶扩展的分类</a>，对应于 <span class="mx">$0\to C^n\to I^n\to C^{n+1}\to0$</span> 的扩张为零，故分裂。于是 <span class="mx">$C^n$</span> 是<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射模</a> <span class="mx">$I^n$</span> 的<a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">直和项</a>。按 <a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射模</a> 的<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">延拓性质</a>，将映入该直和项的映射先复合含入，在 <span class="mx">$I^n$</span> 中延拓，再复合投影，故 <span class="mx">$C^n$</span> 也内射，得到 (2)。由 (2) 截断原<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">消解</a>于 <span class="mx">$C^n$</span>，即得长度至多 <span class="mx">$n$</span> 的内射消解，回到 (1)。<span class="mx">$n=0$</span> 时尾部即原消解，截断就是 <span class="mx">$M$</span> 自身。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.zorn-baer">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.zorn.html">Zorn 引理</a> <span class="arrow">⟹</span> <a href="thm.baer-criterion.html">内射的理想判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.zorn-baer.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Zorn 引理：Baer 判据的极大延拓</div>
+<div data-conclusion="thm.baer-criterion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模。则 <span class="mx">$I$</span> <strong><a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a></strong>当且仅当：对每个<strong><a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">左理想</a></strong> <span class="mx">$J \subseteq R$</span> 与每个 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a> <span class="mx">$f : J \to I$</span>，都存在 <span class="mx">$x \in I$</span> 使</p><div class="mx mx-d">$$f(a) = a x \qquad (\forall a \in J),$$</div><p>即 <span class="mx">$f$</span> 总能延拓成 <span class="mx">$R \to I$</span>、<span class="mx">$1 \mapsto x$</span>。</p><p>也就是说：检验<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射性</a>时，「<span class="mx">$A \rightarrowtail B$</span>」可以只取「<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>含入 <span class="mx">$J \rightarrowtail R$</span>」。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$I$</span> <a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a>，沿任一<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">左理想</a>含入 <span class="mx">$J\hookrightarrow R$</span> 延拓映射 <span class="mx">$h:J\to I$</span>，得 <span class="mx">$g:R\to I$</span>。令 <span class="mx">$x=g(1)$</span> 即有 <span class="mx">$h(r)=g(r)=rx$</span>。下面证明充分性。</p><p>设 <span class="mx">$R$</span> 是含幺环、<span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模，且满足 <strong>Baer 条件</strong>：对每个左理想 <span class="mx">$J \subseteq R$</span> 与每个 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$h : J \to I$</span>，存在 <span class="mx">$x \in I$</span> 使 <span class="mx">$h(r) = rx$</span> 对一切 <span class="mx">$r \in J$</span> 成立。要证 <span class="mx">$I$</span> 内射。</p><p><strong>第一步：化归。</strong> 按定义，<span class="mx">$I$</span> 内射 <span class="mx">$\iff$</span> 对每个单射 <span class="mx">$A \hookrightarrow B$</span> 与每个 <span class="mx">$R$</span>-线性 <span class="mx">$f : A \to I$</span>，存在 <span class="mx">$R$</span>-线性 <span class="mx">$f_{1} : B \to I$</span> 使 <span class="mx">$f_{1}|_{A} = f$</span>。所以只需对任意包含 <span class="mx">$A \subseteq B$</span> 与任意 <span class="mx">$f : A \to I$</span> 造出到 <span class="mx">$B$</span> 的延拓。</p><p><strong>第二步：Zorn 取极大延拓。</strong> 让 <span class="mx">$C$</span> 遍历 <span class="mx">$B$</span> 中包含 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>，令</p><div class="mx mx-d">$$\mathcal S:=\{\,(C,g): A\subseteq C\subseteq B,\ g\in\operatorname{Hom}_R(C,I),\ g|_A=f\,\},$$</div><p>按 <span class="mx">$(C, g) \le (C', g') \iff C \subseteq C'$</span> 且 <span class="mx">$g'|_{C} = g$</span> 排序。<span class="mx">$\mathcal{S} \ne \emptyset$</span>（含 <span class="mx">$(A, f)$</span>）。空链以该元素为上界。任一非空链 <span class="mx">$\{(C_{\alpha}, g_{\alpha})\}$</span> 有上界：令 <span class="mx">$C^{*} := \bigcup_{\alpha} C_{\alpha}$</span>、<span class="mx">$g^{*}(c) := g_{\alpha}(c)$</span>（<span class="mx">$c \in C_{\alpha}$</span>）。良定义：若 <span class="mx">$c \in C_{\alpha} \cap C_{\beta}$</span>，链中必有 <span class="mx">$C_{\alpha} \subseteq C_{\beta}$</span> 或反之，而两个延拓在<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>上一致。<span class="mx">$g^{*}$</span> 是 <span class="mx">$R$</span>-线性的（运算落在链中某个成员上验证），且 <span class="mx">$g^{*}|_{A} = f$</span>，故 <span class="mx">$(C^{*}, g^{*})$</span> 是上界。由 <strong><a class="pn-xlink" data-xlink="lem.zorn" href="lem.zorn.html" title="Zorn 引理">Zorn 引理</a></strong> 取极大元 <span class="mx">$(A_{0}, f_{0})$</span>。</p><p><strong>第三步：极大元定义在整个 <span class="mx">$B$</span> 上。</strong> 反设 <span class="mx">$A_{0} \ne B$</span>，取 <span class="mx">$b \in B \setminus A_{0}$</span>，令</p><div class="mx mx-d">$$J := \{\, r \in R : rb \in A_{0} \,\}, \qquad h : J \to I,\quad h(r) := f_{0}(rb).$$</div><p><span class="mx">$J$</span> 是左理想：<span class="mx">$0 \in J$</span>；<span class="mx">$r, r' \in J$</span> 时 <span class="mx">$(r - r')b = rb - r'b \in A_{0}$</span>；<span class="mx">$s \in R$</span> 时 <span class="mx">$(sr)b = s(rb) \in A_{0}$</span>。<span class="mx">$h$</span> 良定义（<span class="mx">$rb \in A_{0}$</span>）且 <span class="mx">$R$</span>-线性：<span class="mx">$h(r + r') = h(r) + h(r')$</span>、<span class="mx">$h(sr) = f_{0}(srb) = s f_{0}(rb) = s h(r)$</span>。</p><p><strong>第四步：用 Baer 条件跳一步。</strong> 由假设，存在 <span class="mx">$x \in I$</span> 使 <span class="mx">$h(r) = rx$</span>（<span class="mx">$\forall r \in J$</span>）。令 <span class="mx">$A_{1} := A_{0} + Rb = \{\, a + rb : a \in A_{0},\ r \in R \,\}$</span>（<span class="mx">$B$</span> 的 <span class="mx">$R$</span>-子模），定义</p><div class="mx mx-d">$$f_{1} : A_{1} \to I,\qquad f_{1}(a + rb) := f_{0}(a) + rx.$$</div><p><strong>良定义</strong>：若 <span class="mx">$a + rb = a' + r'b$</span>，则 <span class="mx">$(r - r')b = a' - a \in A_{0}$</span>，故 <span class="mx">$r - r' \in J$</span>，于是</p><div class="mx mx-d">$$rx - r'x = (r - r')x = h(r - r') = f_{0}((r - r')b) = f_{0}(a' - a) = f_{0}(a') - f_{0}(a),$$</div><p>即 <span class="mx">$f_{0}(a) + rx = f_{0}(a') + r'x$</span> ✓。<strong><span class="mx">$R$</span>-线性</strong>：<span class="mx">$f_{1}(s(a + rb)) = f_{0}(sa) + (sr)x = s f_{0}(a) + s(rx) = s f_{1}(a + rb)$</span>，加法同理 ✓。又 <span class="mx">$f_{1}|_{A_{0}} = f_{0}$</span>（取 <span class="mx">$r = 0$</span>），故 <span class="mx">$(A_{1}, f_{1}) \in \mathcal{S}$</span> 严格大于 <span class="mx">$(A_{0}, f_{0})$</span> —— 与极大性矛盾。</p><p>所以 <span class="mx">$A_{0} = B$</span>，<span class="mx">$f_{0}$</span> 就是 <span class="mx">$f$</span> 到 <span class="mx">$B$</span> 的延拓。由于 <span class="mx">$A \hookrightarrow B$</span> 与 <span class="mx">$f$</span> 任意，<span class="mx">$I$</span> 内射 ✓。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">15</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.char-inj">
+  <div class="edge-line"><span class="edge-head"><a href="prop.character-cogenerator.html">特征标分离点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论涉及求值映射的目标是否为内射<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.injdiv-injective">
+  <div class="edge-line"><span class="edge-head"><a href="prop.injective-divisible.html">内射模可除</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设所给的模满足延拓性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.divninj-injective">
+  <div class="edge-line"><span class="edge-head"><a href="ex.divisible-not-injective.html">可除但不内射的模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从理想 <span class="mx">$\mathfrak m$</span> 出发的映射 <span class="mx">$h$</span> 没有到全环的延拓。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.coindadj-injective">
+  <div class="edge-line"><span class="edge-head"><a href="prop.coinduction-adjunction.html">标量限制与余诱导的伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二条结论比较两个环上的内射性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.divisible-quotient-injective-module">
+  <div class="edge-line"><span class="edge-head"><a href="prop.divisible-quotient.html">可除群的商</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模的内射性给出推论。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pidinj-injective">
+  <div class="edge-line"><span class="edge-head"><a href="thm.pid-injective-divisible.html">内射等价于可除</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据的另一侧是模的延拓性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.injsplit-injective">
+  <div class="edge-line"><span class="edge-head"><a href="prop.injective-splitting.html">内射的单射可裂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一个等价条件是左模的内射性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.baer-injective">
+  <div class="edge-line"><span class="edge-head"><a href="thm.baer-criterion.html">内射的理想判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据用左<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>上的映射刻画左模的内射性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.modinj-injective">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mod-enough-injectives.html">足够多内射对象</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个左模嵌入的目标是内射左模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.baernoeth-injective">
+  <div class="edge-line"><span class="edge-head"><a href="cor.baer-noetherian.html">左诺特环上的 Baer 判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据刻画左模的内射性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fgtest-injective">
+  <div class="edge-line"><span class="edge-head"><a href="ex.fg-ideal-test-not-injective.html">有限生成理想检验不足以判定内射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二条说明 <span class="mx">$I$</span> 上的恒等映射没有到 <span class="mx">$R$</span> 的延拓。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q20-injective-module-qz-divisible-injective">
+  <div class="edge-line"><span class="edge-head"><a href="prop.qz-divisible-injective.html">有理数模整数群可除且内射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>断言内射<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q20-injective-module-prufer-realizations-divisible">
+  <div class="edge-line"><span class="edge-head"><a href="prop.prufer-realizations-divisible.html">Prüfer 群的模型与可除性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>断言内射<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh80-idvan-injective">
+  <div class="edge-line"><span class="edge-head"><a href="prop.id-vanishing.html">内射维数与消失</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 n 个余合冲是否内射是有限上界的等价条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.flatdim-injectivedim">
+  <div class="edge-line"><span class="edge-head"><a href="def.injective-dimension.html">内射维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内射<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">消解</a>的每一项都须满足沿单射的延拓性质。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.submodule-injective">
+  <div class="edge-line"><span class="edge-head"><a href="def.submodule.html">子模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内射模用<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>的扩张性质定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.injmodule-projectiveobj">
+  <div class="edge-line"><span class="edge-head"><a href="def.projective-object.html">投射 / 内射对象</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内射对象就是投射对象在 <span class="mx">$\mathcal{C}^{\mathrm{op}}$</span> 里的样子：把提升图的箭头全部反过来，就是延拓图。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.injmod-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-hom.html">模同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定的映射与所求延拓都是<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Cartan–Eilenberg, Homological Algebra, Chapter II, injective modules</li><li>Rotman, An Introduction to Homological Algebra (2nd ed.), injective modules and the lifting property</li><li>C. A. Weibel, An Introduction to Homological Algebra (1994), §2.3, injective lifting property, p. 38（一般阿贝尔范畴）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.divisible-module.html">可除模</a><span class="lay">layer 9</span></li><li><a href="def.divisible-group.html">可除群</a><span class="lay">layer 10</span></li><li><a href="def.coinduced-module.html">余诱导模</a><span class="lay">layer 11</span></li><li><a href="ex.fg-ideal-test-not-injective.html">有限生成理想检验不足以判定内射</a><span class="lay">layer 11</span></li><li><a href="prop.injective-divisible.html">内射模可除</a><span class="lay">layer 11</span></li><li><a href="thm.baer-criterion.html">内射的理想判据</a><span class="lay">layer 11</span></li><li><a href="cor.baer-noetherian.html">左诺特环上的 Baer 判据</a><span class="lay">layer 12</span></li><li><a href="thm.pid-injective-divisible.html">内射等价于可除</a><span class="lay">layer 13</span></li><li><a href="def.rational-mod-integer-group.html">有理数模整数群</a><span class="lay">layer 16</span></li><li><a href="def.character-module.html">特征模（代数特征对偶）</a><span class="lay">layer 17</span></li><li><a href="ex.divisible-not-injective.html">可除但不内射的模</a><span class="lay">layer 17</span></li><li><a href="prop.divisible-quotient.html">可除群的商</a><span class="lay">layer 17</span></li><li><a href="def.prufer-group.html">Prüfer p-群</a><span class="lay">layer 18</span></li><li><a href="prop.qz-divisible-injective.html">有理数模整数群可除且内射</a><span class="lay">layer 18</span></li><li><a href="prop.character-cogenerator.html">特征标分离点</a><span class="lay">layer 19</span></li><li><a href="prop.coinduction-adjunction.html">标量限制与余诱导的伴随</a><span class="lay">layer 19</span></li><li><a href="prop.prufer-decomposition.html">Prüfer 群分解</a><span class="lay">layer 21</span></li><li><a href="prop.injective-splitting.html">内射的单射可裂</a><span class="lay">layer 22</span></li><li><a href="thm.mod-enough-injectives.html">足够多内射对象</a><span class="lay">layer 22</span></li><li><a href="thm.mod-enough-projectives.html">足够多投射对象</a><span class="lay">layer 22</span></li><li><a href="prop.projective-module-summand.html">投射模的直和项判据</a><span class="lay">layer 23</span></li><li><a href="thm.pid-projective-free.html">PID 上投射即自由</a><span class="lay">layer 24</span></li><li><a href="thm.pid-fg-module-equivalences.html">PID 上有限生成模的自由性判据</a><span class="lay">layer 28</span></li><li><a href="prop.prufer-realizations-divisible.html">Prüfer 群的模型与可除性</a><span class="lay">layer 39</span></li><li><a href="ex.divisible-groups.html">可除群的例子</a><span class="lay">layer 40</span></li><li><a href="thm.divisible-group-classification.html">可除群分类</a><span class="lay">layer 40</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.injective-module">在星图里打开「内射模」</a>　·　
+      <a href="../browse/hom.injective.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.injective-module.md">Markdown 原文</a>　·　
+      <a href="def.injective-module.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.injective-module</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

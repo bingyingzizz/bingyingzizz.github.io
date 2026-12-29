@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>缩小右端固定的半开区间 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lebesgue–Stieltjes 测度 + 分布函数与 Borel 测度的对应 + 测度的基本性质 ⟹ 单点质量等于分布函数的跳跃量。(x-1/n,x] 递减到 {x} ，首项测度 F(x)-F(x-1) 有限。由上连续性，单点测度等于 limn(F(x)-F(x-1/n))…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.ls-atom.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.ls-atom</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ls-atom</code></p>
+  <h1>缩小右端固定的半开区间</h1>
+  <p class="pf-rel big"><a href="../nodes/def.lebesgue-stieltjes.html">Lebesgue–Stieltjes 测度</a> <span class="op">+</span> <a href="../nodes/thm.ls-exists.html">分布函数与 Borel 测度的对应</a> <span class="op">+</span> <a href="../nodes/prop.measure-basic.html">测度的基本性质</a> <span class="op">⟹</span> <a href="../nodes/prop.ls-atom.html">单点质量等于分布函数的跳跃量</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lebesgue-stieltjes.html">Lebesgue–Stieltjes 测度</a> <span class="an-en" lang="en">Lebesgue–Stieltjes</span> <code>def.lebesgue-stieltjes</code>
+  <div class="an-stm"><p>由递增<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限">右连续</a>函数 <span class="mx">$F$</span> 按<a class="pn-xlink" data-xlink="thm.ls-exists" href="../nodes/thm.ls-exists.html" title="分布函数与 Borel 测度的对应">测度与分布函数的对应关系</a>得到的 <a class="pn-xlink" data-xlink="def.borel" href="../nodes/def.borel.html" title="Borel σ-代数">Borel</a> <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度">测度</a> <span class="mx">$\mu_F$</span> 称为 <strong><span class="mx">$F$</span> 的 Lebesgue–Stieltjes 测度</strong>。</p><p>特别地，取 <span class="mx">$F(x) = x$</span>，得到的 <span class="mx">$\mu _F$</span> 就是 <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb{R}$</span></a> 上的 <strong>Lebesgue 测度</strong> <span class="mx">$m$</span>：</p><div class="mx mx-d">$$m( (a, b] ) = b - a$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ls-exists.html">分布函数与 Borel 测度的对应</a> <span class="an-en" lang="en">Lebesgue–Stieltjes measures and Borel measures</span> <code>thm.ls-exists</code>
+  <div class="an-stm"><p>每个递增（允许相等）且<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限">右连续</a>的 <span class="mx">$F:\mathbb R\to\mathbb R$</span> 都唯一确定一个<a class="pn-xlink" data-xlink="prop.borel-local-finite" href="../nodes/prop.borel-local-finite.html" title="局部有限与紧集上有限">局部有限</a> <a class="pn-xlink" data-xlink="def.borel" href="../nodes/def.borel.html" title="Borel σ-代数">Borel</a> <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度">测度</a> <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="../nodes/def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度"><span class="mx">$\mu_F$</span></a>，使 <span class="mx">$\mu_F((a,b])=F(b)-F(a)$</span> 对一切 <span class="mx">$a&lt;b$</span> 成立。反之，每个局部有限 Borel 测度都以此方式得到，且确定 <span class="mx">$F$</span> 至多相差一个加法常数。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.measure-basic.html">测度的基本性质</a> <span class="an-en" lang="en">Basic properties of measures</span> <code>prop.measure-basic</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$(X, \mathcal{M}, \mu )$</span></a> 是<a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度">测度空间</a>，以下集合都取自 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数"><span class="mx">$\mathcal{M}$</span></a>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ls-atom.html">单点质量等于分布函数的跳跃量</a> <span class="an-en" lang="en">Point masses equal jumps of the distribution function</span> <code>prop.ls-atom</code>
+  <div class="an-stm"><div data-conclusion="prop.ls-atom"><div lang="zh-CN"><p>对递增<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限">右连续</a>的 <a class="pn-xlink" data-xlink="def.number-function" href="../nodes/def.number-function.html" title="函数"><span class="mx">$F:\mathbb R\to\mathbb R$</span></a>，有 <span class="mx" data-mg-linked-tex="\href{../nodes/def.lebesgue-stieltjes.html}{\mu_F}(\{x\})=F(x)-\href{../nodes/def.function-limit-onesided.html}{F(x^-)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.lebesgue-stieltjes.html&quot;,&quot;target&quot;:&quot;def.lebesgue-stieltjes&quot;},{&quot;href&quot;:&quot;../nodes/def.function-limit-onesided.html&quot;,&quot;target&quot;:&quot;def.function-limit-onesided&quot;}]">$\mu_F(\{x\})=F(x)-F(x^-)$</span>，其中 <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限"><span class="mx">$F(x^-)=\sup_{t&lt;x}F(t)$</span></a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.ls-atom"><strong>Conclusion</strong><div lang="en"><p>For a nondecreasing <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.en.html" title="one-sided limit">right-continuous</a> <a class="pn-xlink" data-xlink="def.number-function" href="../nodes/def.number-function.en.html" title="function"><span class="mx">$F:\mathbb R\to\mathbb R$</span></a>, <span class="mx" data-mg-linked-tex="\href{../nodes/def.lebesgue-stieltjes.en.html}{\mu_F}(\{x\})=F(x)-\href{../nodes/def.function-limit-onesided.en.html}{F(x^-)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.lebesgue-stieltjes.en.html&quot;,&quot;target&quot;:&quot;def.lebesgue-stieltjes&quot;},{&quot;href&quot;:&quot;../nodes/def.function-limit-onesided.en.html&quot;,&quot;target&quot;:&quot;def.function-limit-onesided&quot;}]">$\mu_F(\{x\})=F(x)-F(x^-)$</span>, where <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.en.html" title="one-sided limit"><span class="mx">$F(x^-)=\sup_{t&lt;x}F(t)$</span></a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Shrink half-open intervals with fixed right endpoint</h3><div class="proof" lang="en"><p><a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.en.html" title="interval"><span class="mx">$(x-1/n,x]$</span></a> decreases to <span class="mx">$\{x\}$</span> and the first term&#39;s measure <span class="mx">$F(x)-F(x-1)$</span> is finite. By <a class="pn-xlink" data-xlink="prop.measure-basic" href="../nodes/prop.measure-basic.en.html" title="basic properties of measures">continuity from above</a> the point mass is <span class="mx">$\lim_n(F(x)-F(x-1/n))$</span>. For each <span class="mx">$t&lt;x$</span>, eventually <span class="mx">$t&lt;x-1/n$</span>, so the <a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.en.html" title="least upper bound">supremum</a> of the increasing sequence <span class="mx">$F(x-1/n)$</span> is precisely <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.en.html" title="one-sided limit"><span class="mx">$F(x^-)$</span></a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间"><span class="mx">$(x-1/n,x]$</span></a> 递减到 <span class="mx">$\{x\}$</span>，首项测度 <span class="mx">$F(x)-F(x-1)$</span> 有限。由<a class="pn-xlink" data-xlink="prop.measure-basic" href="../nodes/prop.measure-basic.html" title="测度的基本性质">上连续性</a>，单点测度等于 <span class="mx">$\lim_n(F(x)-F(x-1/n))$</span>。对每个 <span class="mx">$t&lt;x$</span>，最终有 <span class="mx">$t&lt;x-1/n$</span>，故递增列 <span class="mx">$F(x-1/n)$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上确界</a>恰为 <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限"><span class="mx">$F(x^-)$</span></a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ls-atom">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ls-atom.html#e-imp.ls-atom">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ls-atom.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Every harmonic function has a harmonic conjugate near each point, but not necessarily globally　`prop.harmonic-conjugate-local`
+English entry · root `../`
+[in graph](../#n=prop.harmonic-conjugate-local)　·　[Chinese page (authoritative)](./prop.harmonic-conjugate-local.md)
+
+## Statement · **draft**
+Suppose $u$ is harmonic on a plane domain $\Omega$. For every open disk contained in $\Omega$, $u$ has a harmonic conjugate on that disk, but it may not have one on the entire domain.
+
+## Incoming relations and proofs
+
+- [imp.q23-harmonic-conjugate-local](../proofs/imp.q23-harmonic-conjugate-local.en.md) · implication (draft)
+
+- [dep.q22q23-conjugate-local](../proofs/dep.q22q23-conjugate-local.en.md) · definition (draft)
+
+
+Cite: `prop.harmonic-conjugate-local` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

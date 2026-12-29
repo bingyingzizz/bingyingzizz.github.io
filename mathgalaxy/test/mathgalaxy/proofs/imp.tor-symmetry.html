@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交换环与其反环自然相同 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：反环上的挠积换序 + 反环 ⟹ 挠积的对称性。因为 R 交换，恒等映射 R→ R^op 保持乘法。沿此映射把左右模结构互换， mr=rm 。因此 prop.tor-opposite 中换序后的挠积就是 Torn^R(N,M) ，同构的自然性也随之保留。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.tor-symmetry.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.flat.html#proofs">平坦模</a><span class="sep">›</span><span aria-current="page">imp.tor-symmetry</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tor-symmetry</code></p>
+  <h1>交换环与其反环自然相同</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.tor-opposite.html">反环上的挠积换序</a> <span class="op">+</span> <a href="../nodes/def.opposite-ring.html">反环</a> <span class="op">⟹</span> <a href="../nodes/prop.tor-symmetry.html">挠积的对称性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.tor-opposite.html">反环上的挠积换序</a> <span class="an-en" lang="en">Interchanging Tor factors over the opposite ring</span> <code>prop.tor-opposite</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是右 <span class="mx">$R$</span>-模，<span class="mx">$N$</span> 是左 <span class="mx">$R$</span>-模。把 <span class="mx">$N$</span> 看成右 <a class="pn-xlink" data-xlink="def.opposite-ring" href="../nodes/def.opposite-ring.html" title="反环"><span class="mx">$R^{\mathrm{op}}$</span></a>-模，把 <span class="mx">$M$</span> 看成左 <span class="mx">$R^{\mathrm{op}}$</span>-模。对每个 <span class="mx">$n\ge0$</span> 都有<a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$\operatorname{Tor}_n^R(M,N)\cong\operatorname{Tor}_n^{R^{\mathrm{op}}}(N,M).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.opposite-ring.html">反环</a> <span class="an-en" lang="en">Opposite ring</span> <code>def.opposite-ring</code>
+  <div class="an-stm"><p>环 <span class="mx">$R$</span> 的<strong>反环</strong> <span class="mx">$R^{\mathrm{op}}$</span> 与 <span class="mx">$R$</span> 有相同的加法群。把 <span class="mx">$a\in R$</span> 在反环中对应的元素记作 <span class="mx">$a^{\mathrm{op}}$</span>，乘法定义为</p><div class="mx mx-d">$$a^{\mathrm{op}}b^{\mathrm{op}}=(ba)^{\mathrm{op}}.$$</div><p>若 <span class="mx">$R$</span> 有乘法单位元，它在反环中仍是单位元。对域上的<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="../nodes/def.algebra-over-ring.html" title="环上的代数">结合代数</a>，保留原来的标量乘法并将乘积次序反过来，就得到<strong>反代数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.tor-symmetry.html">挠积的对称性</a> <span class="an-en" lang="en">Symmetry of Tor</span> <code>prop.tor-symmetry</code>
+  <div class="an-stm"><div data-conclusion="prop.tor-symmetry"><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a>，<span class="mx">$M,N$</span> 是 <span class="mx">$R$</span>-模。对每个 <span class="mx">$n\ge0$</span> 有<a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$\operatorname{Tor}_n^R(M,N)\cong\operatorname{Tor}_n^R(N,M).$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.tor-symmetry"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$R$</span> be a commutative ring with identity and let <span class="mx">$M,N$</span> be <span class="mx">$R$</span>-modules. For every <span class="mx">$n\ge0$</span> there is a natural isomorphism</p><div class="mx mx-d">$$\operatorname{Tor}_n^R(M,N)\cong\operatorname{Tor}_n^R(N,M).$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>A commutative ring is naturally identical to its opposite ring</h3><div class="proof" lang="en"><p>Since <span class="mx">$R$</span> is commutative, the identity map <a class="pn-xlink" data-xlink="def.opposite-ring" href="../nodes/def.opposite-ring.en.html" title="Opposite ring"><span class="mx">$R\to R^{\mathrm{op}}$</span></a> preserves multiplication. Along it interchange left and right module structures, <span class="mx">$mr=rm$</span>. Thus the Tor with reversed variables in <a class="pn-xlink" data-xlink="prop.tor-opposite" href="../nodes/prop.tor-opposite.en.html" title="Tor over the opposite ring">Tor over the opposite ring</a> is precisely <span class="mx">$\operatorname{Tor}_n^R(N,M)$</span>, retaining naturality of the isomorphism.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>因为 <span class="mx">$R$</span> 交换，恒等映射 <a class="pn-xlink" data-xlink="def.opposite-ring" href="../nodes/def.opposite-ring.html" title="反环"><span class="mx">$R\to R^{\mathrm{op}}$</span></a> 保持乘法。沿此映射把左右模结构互换，<span class="mx">$mr=rm$</span>。因此 <a class="pn-xlink" data-xlink="prop.tor-opposite" href="../nodes/prop.tor-opposite.html" title="反环上的挠积换序">反环上的挠积换序</a> 中换序后的<a class="pn-xlink" data-xlink="def.tor" href="../nodes/def.tor.html" title="挠积">挠积</a>就是 <span class="mx">$\operatorname{Tor}_n^R(N,M)$</span>，同构的自然性也随之保留。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tor-symmetry">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.tor-symmetry.html#e-imp.tor-symmetry">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.flat.html#proofs">平坦模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tor-symmetry.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>插入短区间的端点后逐段控制变差 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：绝对连续函数 + 有界变差函数 ⟹ 绝对连续蕴含有界变差。若 a=b ，区间变差为零。否则取 ε=1 对应的 δ0 ，将 [a,b] 分成 N 个长度小于 δ 的小段。给任意分割补入这些分段端点，由三角不等式，变差和不会减小。每段内细分所得的开区间两两不交，总长度小于 δ ，故增量…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.ac-subset-bv.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">imp.ac-subset-bv</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ac-subset-bv</code></p>
+  <h1>插入短区间的端点后逐段控制变差</h1>
+  <p class="pf-rel big"><a href="../nodes/def.ac-function.html">绝对连续函数</a> <span class="op">+</span> <a href="../nodes/def.bounded-variation.html">有界变差函数</a> <span class="op">⟹</span> <a href="../nodes/lem.ac-subset-bv.html">绝对连续蕴含有界变差</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ac-function.html">绝对连续函数</a> <span class="an-en" lang="en">Absolutely continuous function</span> <code>def.ac-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$a\le b$</span> 为有限<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>。函数 <span class="mx">$F : [a, b] \to \mathbb{C}$</span> 是<strong>绝对连续的</strong>，当且仅当：对每个 <span class="mx">$\varepsilon &gt; 0$</span> 都有 <span class="mx">$\delta &gt; 0$</span>，使得对<strong>任意有限个两两不交的<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a></strong> <span class="mx">$(a_j,b_j)$</span>（<span class="mx">$a\le a_j&lt;b_j\le b$</span>），</p><p><span class="mx">$\sum (b_j - a_j) &lt; \delta \implies \sum |F(b_j) - F(a_j)| &lt; \varepsilon$</span></p><p>在整条实轴上，要求对任意有限个两两不交的有界开区间使用同一个 <span class="mx">$\delta$</span>，不限制各端点所在的位置。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bounded-variation.html">有界变差函数</a> <span class="an-en" lang="en">Bounded variation</span> <code>def.bounded-variation</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathbb{R} \to \mathbb{C}$</span>。定义它的<strong>全变差函数</strong></p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.ac-subset-bv.html">绝对连续蕴含有界变差</a> <span class="an-en" lang="en">Absolutely continuous implies bounded variation</span> <code>lem.ac-subset-bv</code>
+  <div class="an-stm"><div data-conclusion="lem.ac-subset-bv"><div lang="zh-CN"><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.ac-function.html}{AC([a, b])} \subseteq \href{../nodes/def.bounded-variation.html}{BV([a, b])}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.ac-function.html&quot;,&quot;target&quot;:&quot;def.ac-function&quot;},{&quot;href&quot;:&quot;../nodes/def.bounded-variation.html&quot;,&quot;target&quot;:&quot;def.bounded-variation&quot;}]">$$AC([a, b]) \subseteq BV([a, b])$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.ac-subset-bv"><strong>Conclusion</strong><div lang="en"><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.ac-function.en.html}{AC([a, b])} \subseteq \href{../nodes/def.bounded-variation.en.html}{BV([a, b])}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.ac-function.en.html&quot;,&quot;target&quot;:&quot;def.ac-function&quot;},{&quot;href&quot;:&quot;../nodes/def.bounded-variation.en.html&quot;,&quot;target&quot;:&quot;def.bounded-variation&quot;}]">$$AC([a, b]) \subseteq BV([a, b])$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Inserting the endpoints of short intervals and controlling variation piece by piece</h3><div class="proof" lang="en"><p>If <span class="mx">$a=b$</span>, the interval variation is zero. Otherwise take <span class="mx">$\varepsilon=1$</span> and its corresponding <span class="mx">$\delta&gt;0$</span>, and divide <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.en.html" title="interval"><span class="mx">$[a,b]$</span></a> into <span class="mx">$N$</span> subintervals of length less than <span class="mx">$\delta$</span>. Insert these subdivision endpoints into an arbitrary partition. By the triangle inequality the variation sum cannot decrease. Within each subinterval, the refined open intervals are pairwise disjoint and their total length is less than <span class="mx">$\delta$</span>, so the sum of absolute increments is less than <span class="mx">$1$</span>. Hence the initial variation sum is at most <span class="mx">$N$</span>. Taking the <a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.en.html" title="least upper bound">supremum</a> gives the result.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$a=b$</span>，区间变差为零。否则取 <span class="mx">$\varepsilon=1$</span> 对应的 <span class="mx">$\delta&gt;0$</span>，将 <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间"><span class="mx">$[a,b]$</span></a> 分成 <span class="mx">$N$</span> 个长度小于 <span class="mx">$\delta$</span> 的小段。给任意分割补入这些分段端点，由三角不等式，变差和不会减小。每段内细分所得的开区间两两不交，总长度小于 <span class="mx">$\delta$</span>，故增量的模之和小于 <span class="mx">$1$</span>。于是原分割变差和不超过 <span class="mx">$N$</span>，取<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上确界</a>即得。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ac-subset-bv">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.ac-subset-bv.html#e-imp.ac-subset-bv">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ac-subset-bv.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

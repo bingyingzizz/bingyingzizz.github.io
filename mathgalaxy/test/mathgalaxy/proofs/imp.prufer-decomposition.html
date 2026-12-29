@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>按分母的互素素幂因子拆分，并逐项消去 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：算术基本定理 + Bézout 恒等式 + 商群 ⟹ Prüfer 群分解。任取 a/n+mathbb Z ， n1 。令 n=∏i pi^ei 为素因子分解， mi=n/pi^ei 。各 mi 的最大公因数为一，反复使用thm.bezout得到 ∑i bi mi=1 。于是 a/…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.prufer-decomposition.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.injective.html#proofs">内射模与可除群</a><span class="sep">›</span><span aria-current="page">imp.prufer-decomposition</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.prufer-decomposition</code></p>
+  <h1>按分母的互素素幂因子拆分，并逐项消去</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="op">+</span> <a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <span class="op">+</span> <a href="../nodes/def.quotient-group.html">商群</a> <span class="op">⟹</span> <a href="../nodes/prop.prufer-decomposition.html">Prüfer 群分解</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="an-en" lang="en">Fundamental theorem of arithmetic</span> <code>thm.fundamental-arithmetic</code>
+  <div class="an-stm"><p>每个<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n &gt; 1$</span> 都能唯一地写成</p><div class="mx mx-d">$$n = p_{1}^{e_{1}} p_{2}^{e_{2}} \cdots p_{r}^{e_{r}},$$</div><p>其中 <span class="mx">$p_{1} &lt; p_{2} &lt; \cdots &lt; p_{r}$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a>，<span class="mx">$e_{i} \in \mathbb{Z}_{\ge 1}$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <span class="an-en" lang="en">Bézout identity</span> <code>thm.bezout</code>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span> 不全为零，<a class="pn-xlink" data-xlink="def.gcd" href="../nodes/def.gcd.html" title="最大公因数"><span class="mx">$d = \gcd(a, b)$</span></a>。则存在 <span class="mx">$u, v \in \mathbb{Z}$</span> 使</p><div class="mx mx-d">$$u a + v b = d .$$</div><p>更一般地，<span class="mx">$\{\, ua + vb : u, v \in \mathbb{Z} \,\} = d\,\mathbb{Z}$</span>，故 <span class="mx">$d$</span> 是最小的正整系数组合。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quotient-group.html">商群</a> <span class="an-en" lang="en">Quotient group</span> <code>def.quotient-group</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.normal-subgroup" href="../nodes/def.normal-subgroup.html" title="正规子群"><span class="mx">$N \trianglelefteq G$</span></a>。全体<a class="pn-xlink" data-xlink="def.normal-subgroup" href="../nodes/def.normal-subgroup.html" title="正规子群">左陪集</a> <a class="pn-xlink" data-xlink="def.normal-subgroup" href="../nodes/def.normal-subgroup.html" title="正规子群"><span class="mx">$\{\, gN : g \in G \,\}$</span></a> 记作 <span class="mx">$G/N$</span>，在上面定义</p><div class="mx mx-d">$$(g N) \cdot (g' N) := (g g') N.$$</div><p>带此乘法的 <span class="mx">$G/N$</span> 称为<strong>商群</strong>。自然投影记作 <span class="mx">$\pi(g)=gN$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.prufer-decomposition.html">Prüfer 群分解</a> <span class="an-en" lang="en">Decomposition of the rationals modulo the integers into a direct sum of Prüfer groups over the primes</span> <code>prop.prufer-decomposition</code>
+  <div class="an-stm"><div data-conclusion="prop.prufer-decomposition"><div lang="zh-CN"><p>以下采用 <a class="pn-xlink" data-xlink="def.prufer-group" href="../nodes/def.prufer-group.html" title="Prüfer p-群">Prüfer p-群</a> 的记号。各<a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群">子群</a>的含入诱导<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a></p><div class="mx mx-d">$$\bigoplus_{p\text{ prime}}\mathbb Z[1/p]/\mathbb Z \longrightarrow \mathbb Q/\mathbb Z.$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.prufer-decomposition"><strong>Conclusion</strong><div lang="en"><p>Use the notation of <a class="pn-xlink" data-xlink="def.prufer-group" href="../nodes/def.prufer-group.en.html" title="Prüfer p-group">Prüfer p-group</a>. The inclusions of the subgroups induce an <a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.en.html" title="isomorphism">isomorphism</a></p><div class="mx mx-d">$$\bigoplus_{p\text{ prime}}\mathbb Z[1/p]/\mathbb Z \longrightarrow \mathbb Q/\mathbb Z.$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Decompose the denominator into coprime prime-power factors, then cancel termwise</h3><div class="proof" lang="en"><p>Take arbitrary <span class="mx">$a/n+\mathbb Z$</span>, <span class="mx">$n&gt;1$</span>. Let <span class="mx">$n=\prod_i p_i^{e_i}$</span> be the prime factorization and <span class="mx">$m_i=n/p_i^{e_i}$</span>. The greatest common divisor of the <span class="mx">$m_i$</span> is one, so repeated use of <a class="pn-xlink" data-xlink="thm.bezout" href="../nodes/thm.bezout.en.html" title="Bézout identity">Bézout identity</a> gives <span class="mx">$\sum_i b_i m_i=1$</span>. Hence <span class="mx">$a/n=\sum_i ab_i/p_i^{e_i}$</span>, yielding a finite decomposition. A class with denominator one is zero.</p><p>If a finite sum <span class="mx">$\sum_i x_i=0$</span>, with <span class="mx">$x_i\in\mathbb Z[1/p_i]/\mathbb Z$</span> for distinct primes, choose <span class="mx">$e_i$</span> for each term such that <span class="mx">$p_i^{e_i}x_i=0$</span>. Put <span class="mx">$m_i=\prod_{j\ne i}p_j^{e_j}$</span>; multiplying by <span class="mx">$m_i$</span> leaves only <span class="mx">$m_ix_i=0$</span>. Since <span class="mx">$m_i$</span> and <span class="mx">$p_i^{e_i}$</span> are coprime, Bézout&#39;s identity gives <span class="mx">$x_i=0$</span>. Thus the decomposition is unique.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>任取 <span class="mx">$a/n+\mathbb Z$</span>，<span class="mx">$n&gt;1$</span>。令 <span class="mx">$n=\prod_i p_i^{e_i}$</span> 为素因子分解，<span class="mx">$m_i=n/p_i^{e_i}$</span>。各 <span class="mx">$m_i$</span> 的最大公因数为一，反复使用<a class="pn-xlink" data-xlink="thm.bezout" href="../nodes/thm.bezout.html" title="Bézout 恒等式">Bézout 恒等式</a>得到 <span class="mx">$\sum_i b_i m_i=1$</span>。于是 <span class="mx">$a/n=\sum_i ab_i/p_i^{e_i}$</span>，给出有限分解。分母为一的类为零。</p><p>若有限和 <span class="mx">$\sum_i x_i=0$</span>，其中 <span class="mx">$x_i\in\mathbb Z[1/p_i]/\mathbb Z$</span> 且<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a>互异，为每项选 <span class="mx">$e_i$</span> 使 <span class="mx">$p_i^{e_i}x_i=0$</span>。置 <span class="mx">$m_i=\prod_{j\ne i}p_j^{e_j}$</span>，乘 <span class="mx">$m_i$</span> 后只剩 <span class="mx">$m_ix_i=0$</span>。因 <span class="mx">$m_i$</span> 与 <span class="mx">$p_i^{e_i}$</span> 互素，再用 Bézout 恒等式得 <span class="mx">$x_i=0$</span>，故分解唯一。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.prufer-decomposition">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.prufer-decomposition.html#e-imp.prufer-decomposition">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.injective.html#proofs">内射模与可除群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.prufer-decomposition.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

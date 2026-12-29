@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>由恒等映射得可度量化 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：距离空间 ⟹ 可度量化空间。设 (X, d) 是距离空间， Td 是开球之并给出的拓扑。 取 X 上原来的拓扑 Td 与同一个 d ：恒等映射 id : (X, Td) → (X, Td) 是同胚，故 d 与拓扑…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.pcp-metric-metrizable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metrizable.html#proofs">可度量化</a><span class="sep">›</span><span aria-current="page">imp.pcp-metric-metrizable</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.pcp-metric-metrizable</code></p>
+  <h1>由恒等映射得可度量化</h1>
+  <p class="pf-rel big"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/def.metrizable.html">可度量化空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-space.html">距离空间</a> <span class="an-en" lang="en">Metric space</span> <code>def.metric-space</code>
+  <div class="an-stm"><p><strong>距离空间</strong>是一对 <span class="mx">$(X,d)$</span>：<span class="mx">$X$</span> 是集合，<span class="mx">$d : X \times X \to [0, +\infty )$</span> 是 <span class="mx">$X$</span> 上的<strong>距离</strong>，满足</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metrizable.html">可度量化空间</a> <span class="an-en" lang="en">Metrizable Space</span> <code>def.metrizable</code>
+  <div class="an-stm"><div data-conclusion="def.metrizable"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$(X, \mathcal{T})$</span></a> 叫<strong>可度量化的</strong>，如果存在 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">距离</a> <span class="mx">$d$</span>，使 <span class="mx">$d$</span> <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">诱导的拓扑</a>恰是 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$\mathcal{T}$</span></a>：</p><div class="mx mx-d" data-mg-linked-tex="\mathcal{T}_{d} = \mathcal{T},\qquad \mathcal{T}_{d} := \{\, U \subseteq X : \forall x \in U\ \exists r &gt; 0,\ \href{../nodes/def.metric-space.html}{B_{d}(x, r)} \subseteq U \,\}." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.metric-space.html&quot;,&quot;target&quot;:&quot;def.metric-space&quot;}]">$$\mathcal{T}_{d} = \mathcal{T},\qquad \mathcal{T}_{d} := \{\, U \subseteq X : \forall x \in U\ \exists r &gt; 0,\ B_{d}(x, r) \subseteq U \,\}.$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="def.metrizable"><strong>Conclusion</strong><div lang="en"><p>A <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">topological space</a> <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology"><span class="mx">$(X, \mathcal{T})$</span></a> is called <strong>metrizable</strong> if there exists a metric on <span class="mx">$X$</span>, denoted by <span class="mx">$d$</span>, such that the topology induced by <span class="mx">$d$</span> is precisely <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology"><span class="mx">$\mathcal{T}$</span></a>:</p><div class="mx mx-d" data-mg-linked-tex="\mathcal{T}_{d} = \mathcal{T},\qquad \mathcal{T}_{d} := \{\, U \subseteq X : \forall x \in U\ \exists r &gt; 0,\ \href{../nodes/def.metric-space.en.html}{B_{d}(x, r)} \subseteq U \,\}." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.metric-space.en.html&quot;,&quot;target&quot;:&quot;def.metric-space&quot;}]">$$\mathcal{T}_{d} = \mathcal{T},\qquad \mathcal{T}_{d} := \{\, U \subseteq X : \forall x \in U\ \exists r &gt; 0,\ B_{d}(x, r) \subseteq U \,\}.$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Metrizability via the identity map</h3><div class="proof" lang="en"><p>Let <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space"><span class="mx">$(X, d)$</span></a> be a <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space">metric space</a>, and let <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space"><span class="mx">$\mathcal{T}_{d}$</span></a> be the topology given by unions of open balls.</p><p>Take on <span class="mx">$X$</span> the original topology <span class="mx">$\mathcal{T}_{d}$</span> and the same <span class="mx">$d$</span>. The identity map <span class="mx">$\mathrm{id} : (X, \mathcal{T}_{d}) \to (X, \mathcal{T}_{d})$</span> is a homeomorphism, so <span class="mx">$d$</span> is compatible with the topology, and <span class="mx">$X$</span> is metrizable. A metric space carries a specified metric; metrizability requires only that a compatible metric exists. To apply a conclusion of the form &quot;metric <span class="mx">$\implies$</span> a certain property&quot; to a metrizable space, first select a compatible metric, with the desired conclusion depending only on the topology.</p></div><div class="proof" lang="en"><p>The given metric itself witnesses metrizability of the topology it induces.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间"><span class="mx">$(X, d)$</span></a> 是<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">距离空间</a>，<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间"><span class="mx">$\mathcal{T}_{d}$</span></a> 是<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">开球</a>之并给出的拓扑。</p><p>取 <span class="mx">$X$</span> 上原来的拓扑 <span class="mx">$\mathcal{T}_{d}$</span> 与同一个 <span class="mx">$d$</span>：恒等映射 <span class="mx">$\mathrm{id} : (X, \mathcal{T}_{d}) \to (X, \mathcal{T}_{d})$</span> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="../nodes/def.homeomorphism.html" title="同胚">同胚</a>，故 <span class="mx">$d$</span> 与拓扑相容，<span class="mx">$X$</span> 可度量化。 距离空间带有指定的度量；可度量化只要求存在一个<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">相容度量</a>。若要把「度量 <span class="mx">$\implies$</span> 某性质」的结论用于可度量化空间，可先选一个相容度量，且所需结论应只依赖拓扑。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>给定度量诱导的拓扑时，这个度量本身就见证该拓扑可度量化。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pcp-metric-metrizable">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.metrizable.html#e-imp.pcp-metric-metrizable">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metrizable.html#proofs">可度量化 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pcp-metric-metrizable.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

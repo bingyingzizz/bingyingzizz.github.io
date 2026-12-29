@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>测度（measure） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 M 是 X 上的 σ 代数。函数 μ : M → [0, +∞] 是一个测度，当且仅当 (i) μ(∅) = 0 (ii) 可数可加：若 {Ej} 是 M 中两两不交的集合列，则 μ( ⋃j=1^∞ Ej ) = ∑j=1^∞ μ(Ej) (X, M, μ ) 称为测度空间。 · English: measure">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measure.html">
+<link rel="alternate" type="text/markdown" href="def.measure.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.measure.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.measure.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.measure.html">
+<link rel="alternate" hreflang="x-default" href="def.measure.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="测度（measure） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 M 是 X 上的 σ 代数。函数 μ : M → [0, +∞] 是一个测度，当且仅当 (i) μ(∅) = 0 (ii) 可数可加：若 {Ej} 是 M 中两两不交的集合列，则 μ( ⋃j=1^∞ Ej ) = ∑j=1^∞ μ(Ej) (X, M, μ ) 称为测度空间。 · English: measure">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measure.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measure.html#concept","name":"测度","alternateName":"measure","description":"设 M 是 X 上的 σ 代数。函数 μ : M → [0, +∞] 是一个测度，当且仅当 (i) μ(∅) = 0 (ii) 可数可加：若 {Ej} 是 M 中两两不交的集合列，则 μ( ⋃j=1^∞ Ej ) = ∑j=1^∞ μ(Ej) (X, M, μ ) 称为测度空间。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measure.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.measure","keywords":"定义, 测度, 可数可加","abstract":"Let $\\mathcal{M}$ be a $\\sigma$-algebra on $X$. A function $\\mu : \\mathcal{M} \\to [0, +\\infty]$ is a **measure** if and only if\n\n- **(i)** $\\mu(\\emptyset) = 0$\n- **(ii) Countable additivity:** if $\\{E_{j}\\}$ is a sequence of pairwise disjoint sets in $\\mathcal{M}$, then\n\n$$\\mu( \\bigcup_{j=1}^{\\infty} E_j ) = \\sum_{j=1}^{\\infty} \\mu(E_j)$$\n\n$(X, \\mathcal{M}, \\mu )$ is called a **measure space**.\nThe terms in countable additivity are nonnegative, so summation never encounters $\\infty-\\infty$. Allowing positive infinity accommodates Lebesgue measure of the whole real line.\n\nIf some measurable set has finite measure, the first condition follows from countable additivity. Stating it separately excludes the function constantly positive infinity on all measurable sets.\n\nFor common finiteness conditions on measures see `def.measure-space`."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"测度的构造","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measure.html"},{"@type":"ListItem","position":4,"name":"测度","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measure.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measure.html">测度的构造</a><span class="sep">›</span><span aria-current="page">测度</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.measure.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>测度<span class="en" lang="en">measure</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.measure">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.measure.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 20</li><li>实变函数</li><li>数学分析</li><li>测度的构造</li></ul>
+    <p class="idline"><code>def.measure</code> · 定义 · 测度 · 可数可加</p>
+    <p class="aka"><span class="aka-k">又称</span>测度<span class="aka-s">·</span>measure<span class="aka-s">·</span>可数可加<span class="aka-s">·</span>μ(A)<span class="aka-s">·</span>测度 μ<span class="aka-s">·</span>测度空间<span class="aka-s">·</span>measure space</p>
+    <p class="xref"><span class="xref-k">图外条目</span><a href="https://en.wikipedia.org/wiki/Measure_(mathematics)" target="_blank" rel="noopener nofollow">Wikipedia ↗</a></p>
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$\mathcal{M}$</span></a> 是 <span class="mx">$X$</span> 上的 <span class="mx">$\sigma$</span>代数。函数 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> 是一个<strong>测度</strong>，当且仅当</p><ul><li><strong>(i)</strong>　<span class="mx">$\mu(\emptyset) = 0$</span></li><li><strong>(ii) 可数可加</strong>：若 <span class="mx">$\{E_{j}\}$</span> 是 <span class="mx">$\mathcal{M}$</span> 中两两不交的集合列，则</li></ul><div class="mx mx-d">$$\mu( \bigcup_{j=1}^{\infty} E_j ) = \sum_{j=1}^{\infty} \mu(E_j)$$</div><p><span class="mx">$(X, \mathcal{M}, \mu )$</span> 称为<strong>测度空间</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.complete-measure.html">完备测度</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.measure-basic.html">测度的基本性质</a></section>
+<section class="sec notes"><h2>说明</h2><p>可数可加性中的各项非负，求和不会遇到 <span class="mx">$\infty-\infty$</span>。允许取正无穷，才能容纳整条实线的 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>。</p><p>若某个可测集的测度有限，则第一条可由可数可加性推出。单独列出它，排除了在所有可测集上恒取正无穷的函数。</p><p>对测度大小的常用限制见 <a class="pn-xlink" data-xlink="def.measure-space" href="def.measure-space.html" title="测度空间的有限性条件">测度空间的有限性条件</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$\mathcal{M}$</span></a> be a <span class="mx">$\sigma$</span>-algebra on <span class="mx">$X$</span>. A function <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> is a <strong>measure</strong> if and only if</p><ul><li><strong>(i)</strong> <span class="mx">$\mu(\emptyset) = 0$</span></li><li><strong>(ii) Countable additivity:</strong> if <span class="mx">$\{E_{j}\}$</span> is a sequence of pairwise disjoint sets in <span class="mx">$\mathcal{M}$</span>, then</li></ul><div class="mx mx-d">$$\mu( \bigcup_{j=1}^{\infty} E_j ) = \sum_{j=1}^{\infty} \mu(E_j)$$</div><p><span class="mx">$(X, \mathcal{M}, \mu )$</span> is called a <strong>measure space</strong>. The terms in countable additivity are nonnegative, so summation never encounters <span class="mx">$\infty-\infty$</span>. Allowing positive infinity accommodates Lebesgue measure of the whole real line.</p><p>If some measurable set has finite measure, the first condition follows from countable additivity. Stating it separately excludes the function constantly positive infinity on all measurable sets.</p><p>For common finiteness conditions on measures see <a class="pn-xlink" data-xlink="def.measure-space" href="def.measure-space.en.html" title="finiteness conditions on measure spaces">finiteness conditions on measure spaces</a>.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$\mathcal{M}$</span></a> be a <span class="mx">$\sigma$</span>-algebra on <span class="mx">$X$</span>. A function <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> is a <strong>measure</strong> if and only if</p><ul><li><strong>(i)</strong> <span class="mx">$\mu(\emptyset) = 0$</span></li><li><strong>(ii) countable additivity</strong>: if <span class="mx">$\{E_{j}\}$</span> is a sequence of pairwise disjoint sets in <span class="mx">$\mathcal{M}$</span>, then</li></ul><div class="mx mx-d">$$\mu( \bigcup_{j=1}^{\infty} E_j ) = \sum_{j=1}^{\infty} \mu(E_j)$$</div><p><span class="mx">$(X, \mathcal{M}, \mu )$</span> is called a <strong>measure space</strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The terms in countable additivity are nonnegative, so summation never encounters <span class="mx">$\infty-\infty$</span>. Allowing positive infinity accommodates Lebesgue measure of the whole real line.</p><p>If some measurable set has finite measure, the first condition follows from countable additivity. Stating it separately excludes the function that takes the value positive infinity on every measurable set.</p><p>For common finiteness conditions on measures, see <a class="pn-xlink" data-xlink="def.measure-space" href="def.measure-space.en.html" title="finiteness conditions on measure spaces">finiteness conditions on measure spaces</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.semifinite-part">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.semifinite-part.html">半有限部分</a> <span class="plus">+</span> <a href="def.semifinite-measure.html">半有限测度</a> <span class="plus">+</span> <a href="prop.measure-basic.html">测度的基本性质</a> <span class="plus">+</span> <a href="def.bound.html">界与确界</a> <span class="arrow">⟹</span> <a href="prop.semifinite-part.html">半有限部分的基本性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.semifinite-part.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先逼近有限个分块，再让分块数趋于无穷</div>
+<div data-conclusion="prop.semifinite-part"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.semifinite-part" href="def.semifinite-part.html" title="半有限部分"><span class="mx">$\mu_0$</span></a> 为<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a> <span class="mx">$\mu$</span> 的<a class="pn-xlink" data-xlink="def.semifinite-part" href="def.semifinite-part.html" title="半有限部分">半有限部分</a>。则 <span class="mx">$\mu_0$</span> 是同一 <span class="mx">$\sigma$</span>-代数上的<a class="pn-xlink" data-xlink="def.semifinite-measure" href="def.semifinite-measure.html" title="半有限测度">半有限测度</a>，<span class="mx">$\mu_0\le\mu$</span>，且在所有<a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度">有限测度集</a>上与 <span class="mx">$\mu$</span> 一致。<span class="mx">$\mu_0=\mu$</span> 当且仅当 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.semifinite-measure" href="def.semifinite-measure.html" title="半有限测度">半有限</a>。</p></div></div>
+  <div class="proof"><p>由单调性 <span class="mx">$\mu_0(E)\le\mu(E)$</span>。若右端有限，可取 <span class="mx">$F=E$</span>，故等号成立，特别地<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>取零。</p><p>令 <span class="mx">$E=\bigsqcup_{j\ge1}E_j$</span>。对每个有限测度的可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$F\subseteq E$</span></a>，</p><div class="mx mx-d">$$\mu(F)=\sum_j\mu(F\cap E_j)\le\sum_j\mu_0(E_j).$$</div><p>对 <span class="mx">$F$</span> 取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>，得 <span class="mx">$\mu_0(E)\le\sum_j\mu_0(E_j)$</span>。反过来，在前 <span class="mx">$n$</span> 块中任取有限测度的可测子集 <span class="mx">$F_j\subseteq E_j$</span>。其并<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>有限，故 <span class="mx">$\mu_0(E)\ge\sum_{j=1}^n\mu(F_j)$</span>。依次对各项取上确界，再令 <span class="mx">$n\to\infty$</span> 即得反向不等式。因此 <a class="pn-xlink" data-xlink="def.semifinite-part" href="def.semifinite-part.html" title="半有限部分"><span class="mx">$\mu_0$</span></a> 是测度。</p><p>若 <span class="mx">$\mu_0(E)=\infty$</span>，可取 <span class="mx">$F\subseteq E$</span> 使 <span class="mx">$0&lt;\mu(F)&lt;\infty$</span>，此时 <span class="mx">$\mu_0(F)=\mu(F)$</span>，故 <span class="mx">$\mu_0$</span> <a class="pn-xlink" data-xlink="def.semifinite-measure" href="def.semifinite-measure.html" title="半有限测度">半有限</a>。这也给出等号条件的必要性。</p><p>若 <span class="mx">$\mu$</span> 半有限而 <span class="mx">$\mu(E)=\infty$</span>，假设 <span class="mx">$s=\mu_0(E)&lt;\infty$</span>。取可测 <span class="mx">$F_n\subseteq E$</span> 满足 <span class="mx">$\mu(F_n)\le s$</span> 且 <span class="mx">$\mu(F_n)\to s$</span>。每个有限部分并测度有限，仍至多为 <span class="mx">$s$</span>，故由<a class="pn-xlink" data-xlink="prop.measure-basic" href="prop.measure-basic.html" title="测度的基本性质">下连续性</a> <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$F=\bigcup_nF_n$</span></a> 满足 <span class="mx">$\mu(F)=s$</span>。余集 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$E\setminus F$</span></a> 测度无穷，含有正有限测度的可测子集 <span class="mx">$G$</span>。于是 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$F\cup G$</span></a> 的测度有限却大于 <span class="mx">$s$</span>，矛盾。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.measure-props">
+  <div class="edge-line"><span class="edge-head">本页 <span class="arrow">⟹</span> <a href="prop.measure-basic.html">测度的基本性质</a></span><span class="kind">推出</span><a class="edge-perma" href="../proofs/imp.measure-props.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">测度公理 <span class="mx">$\implies$</span> 单调性、可数次可加性、下连续性及首项测度有限时的上连续性</div>
+<div data-conclusion="prop.measure-basic"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X, \mathcal{M}, \mu )$</span></a> 是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度空间</a>，以下集合都取自 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$\mathcal{M}$</span></a>。</p><ul><li><strong>(a) 单调</strong>：<span class="mx">$E \subseteq F \implies \mu(E) \le \mu(F)$</span></li><li><strong>(b) 次可加</strong>：<span class="mx">$\mu( \bigcup_j E_j ) \le \sum_j \mu(E_j)$</span>（不要求不交）</li><li><strong>(c) 下连续</strong>：<span class="mx">$E_1 \subseteq E_2 \subseteq \cdots \implies \mu( \bigcup_j E_j ) = \lim_{j\to\infty} \mu(E_j)$</span></li><li><strong>(d) 上连续</strong>：<span class="mx">$\mu(E_1) &lt; \infty, \quad  E_1 \supseteq E_2 \supseteq \cdots \implies \mu( \bigcap_j E_j ) = \lim_{j\to\infty} \mu(E_j)$</span></li></ul></div></div>
+  <div class="proof"><p>设 <span class="mx">$\mu$</span> 是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p><p><strong>(a) 单调。</strong> 设 <a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$E \subseteq F$</span></a>。则 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$F = E \cup (F \setminus E)$</span></a>，两项不交，故 <span class="mx">$\mu (F) = \mu (E) + \mu (F \setminus E) \ge \mu (E)$</span>（取值非负）。</p><p><strong>(b) 次可加。</strong> 令 <span class="mx">$F_{j} = E_{j} \setminus (E_{1} \cup \cdots \cup E_{j-1})$</span>，则 <span class="mx">$F_{j}$</span> 两两不交、<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$\bigcup F_{j} = \bigcup E_{j}$</span></a> 且 <span class="mx">$F_{j} \subseteq E_{j}$</span>。由<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">可数可加</a>与 (a)，</p><div class="mx mx-d">$$\mu(\bigcup_j E_j) = \mu(\bigcup_j F_j) = \sum_j \mu(F_j) \le \sum_j \mu(E_j)$$</div><p><strong>(c) 下连续。</strong> 设 <span class="mx">$E_{1} \subseteq E_{2} \subseteq \cdots$</span>。</p><p>令 <span class="mx">$A_{1} = E_{1}$</span>，<span class="mx">$A_{j} = E_{j} \setminus E_{j-1}$</span>（<span class="mx">$j \ge 2$</span>），则 <span class="mx">$A_{j}$</span> 两两不交且 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$\bigcup A_{j} = \bigcup E_{j}$</span></a>。</p><p>由可数可加，</p><div class="mx mx-d">$$\mu(\bigcup_j E_j) = \sum_j \mu(A_j) = \lim_{n\to\infty} \sum_{j=1}^{n} \mu(A_j) = \lim_{n\to\infty} \mu(E_n)$$</div><p><strong>(d) 上连续。</strong> 设 <span class="mx">$E_{1} \supseteq E_{2} \supseteq \cdots$</span> 且 <span class="mx">$\mu (E_{1}) &lt; \infty$</span>。</p><p>令 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$F_{j} = E_{1} \setminus E_{j}$</span></a>，则 <span class="mx">$F_{1} \subseteq F_{2} \subseteq \cdots$</span> 且 <span class="mx">$\bigcup F_{j} = E_{1} \setminus \bigcap E_{j}$</span>。</p><p>由 (c) 与 (a)，</p><div class="mx mx-d">$$\mu(E_1) - \mu(\bigcap_j E_j) = \mu(E_1 \setminus \bigcap_j E_j) = \lim_j \mu(F_j) = \lim_j ( \mu(E_1) - \mu(E_j) )$$</div><p>因为 <span class="mx">$\mu (E_{1}) &lt; \infty$</span>，各项均有限，两边同时减去 <span class="mx">$\mu(E_1)$</span> 并变号，得 <span class="mx">$\mu (\bigcap E_{j}) = \lim \mu (E_{j})$</span>。∎</p><p>(d) 里的「<span class="mx">$\mu (E_{1}) &lt; \infty$</span>」正是为了让 <span class="mx">$\mu (E_{1})$</span> 能被减掉。没有它，差可能出现 <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]"><span class="mx">$\infty-\infty$</span></a>，例如在<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>上取计数测度和递减的尾集，每个尾集测度无穷，<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>却为空。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.simple-integral-refinement">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.integral-simple.html">简单函数的积分</a> <span class="arrow">⟹</span> <a href="prop.simple-integral-props.html">简单函数积分的性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.simple-integral-refinement.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">共同细分与非负测度的有限线性组合</div>
+<div data-conclusion="prop.simple-integral-props"><strong>结论</strong><div lang="zh-CN"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。设 <a class="pn-xlink" data-xlink="def.lplus" href="def.lplus.html" title="非负可测函数类"><span class="mx">$\varphi,\psi\in L^+$</span></a> 是非负<a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">简单函数</a>。积分不依赖不交表示的选择，且有以下性质。</p><ul><li><strong>(a)</strong> <span class="mx">$c &gt; 0 \implies \int c\varphi = c\int \varphi$</span></li><li><strong>(b)</strong> <span class="mx">$\int (\varphi + \psi) = \int \varphi + \int \psi$</span></li><li><strong>(c)</strong> <span class="mx">$\varphi \le \psi \implies \int \varphi \le \int \psi$</span></li><li><strong>(d)</strong> <a class="pn-xlink" data-xlink="def.integral-over-set" href="def.integral-over-set.html" title="集合上的积分"><span class="mx">$A \mapsto \int_A \varphi d\mu$</span></a> 是 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$\mathcal{M}$</span></a> 上的<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>。</li></ul></div></div>
+  <div class="proof"><p>每份不交表示先在未覆盖部分补上零系数，再将两份表示的各块两两相交。若表示同一函数，则每个非空交块上的常数相等。由<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a><a class="pn-xlink" data-xlink="def.finitely-additive" href="def.finitely-additive.html" title="有限可加测度">有限可加性</a>，细分不改变积分。每个分块上函数为非负常数，故乘正常数、相加及比较大小都可逐块计算，再求和即得前三条。若 <a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数"><span class="mx">$\varphi=\sum_j a_j\chi_{E_j}$</span></a> 为不交表示，则 <a class="pn-xlink" data-xlink="def.integral-simple" href="def.integral-simple.html" title="简单函数的积分"><span class="mx">$A\mapsto\int_A\varphi=\sum_j a_j\mu(A\cap E_j)$</span></a> 是有限个测度的非负线性组合，因而是测度，其中 <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]"><span class="mx">$0\cdot\infty=0$</span></a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.measure-difference-signed">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.signed-measure.html">符号测度</a> <span class="arrow">⟹</span> <a href="prop.measure-difference-signed.html">正测度之差构造符号测度</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.measure-difference-signed.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对不交并分别求和并控制绝对值</div>
+<div data-conclusion="prop.measure-difference-signed"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$\mu_1,\mu_2$</span></a> 为同一<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测空间</a>上的正<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>，至少一个有限。则 <span class="mx">$\nu(E)=\mu_1(E)-\mu_2(E)$</span> 是<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p></div></div>
+  <div class="proof"><p>不妨设 <a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度"><span class="mx">$\mu_2(X)&lt;\infty$</span></a>，另一情形交换两项后取负。于是差在<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>上为零，且不会取负无穷。对两两不交的 <span class="mx">$E_j$</span>，若 <span class="mx">$\mu_1(\bigcup_j E_j)&lt;\infty$</span>，则各项差的绝对值之和至多为两个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>在<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>上的值之和，故级数<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，逐项相减得到<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">可数可加性</a>。若前者无穷，第一列的部分和趋于正无穷，第二列的部分和趋于有限值，故差的部分和趋于正无穷，仍等于并集上的差。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.l1-dual-semifinite">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.sigma-algebra.html">σ-代数</a> <span class="plus">+</span> <a href="def.semifinite-measure.html">半有限测度</a> <span class="plus">+</span> <a href="def.sigma-finite-measure.html">σ-有限测度</a> <span class="plus">+</span> <a href="prop.duality-isometry.html">对偶等距：范数相等</a> <span class="plus">+</span> <a href="prop.finite-integral-consequences.html">积分有限的后果</a> <span class="plus">+</span> <a href="thm.mct.html">单调收敛定理</a> <span class="plus">+</span> <a href="def.measurable-function.html">可测函数</a> <span class="arrow">⟹</span> <a href="ex.l1-dual-semifinite.html">半有限测度下 L∞ 不一定穷尽 L¹ 的对偶</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.l1-dual-semifinite.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">可数支撑上的求和泛函与单点测试</div>
+<div data-conclusion="ex.l1-dual-semifinite"><strong>结论</strong><div lang="zh-CN"><p>令 <span class="mx">$X=A\sqcup B$</span>，其中 <span class="mx">$A,B$</span> 均不可数。在 <span class="mx">$X$</span> 的可数<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>及其补集构成的 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">σ-代数</a> <span class="mx">$\mathcal M$</span> 上取计数测度的限制 <span class="mx">$\mu$</span>。则 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.semifinite-measure" href="def.semifinite-measure.html" title="半有限测度">半有限</a>但非 <a class="pn-xlink" data-xlink="def.sigma-finite-measure" href="def.sigma-finite-measure.html" title="σ-有限测度">σ-有限</a>；<a class="pn-xlink" data-xlink="def.duality-map" href="def.duality-map.html" title="对偶配对 φ_g">积分配对</a> <span class="mx" data-mg-linked-tex="\href{def.essential-sup.html}{L^\infty(\mu)}\to\href{def.dual-banach.html}{(L^1(\mu))^*}" data-mg-part-links="[{&quot;href&quot;:&quot;def.essential-sup.html&quot;,&quot;target&quot;:&quot;def.essential-sup&quot;},{&quot;href&quot;:&quot;def.dual-banach.html&quot;,&quot;target&quot;:&quot;def.dual-banach&quot;}]">$L^\infty(\mu)\to(L^1(\mu))^*$</span> 是线性等距嵌入，却不是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div></div>
+  <div class="proof"><p>所给集合族是 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">σ-代数</a>：可数并若全是可数集仍可数；若有余可数成员，其并也余可数。计数测度的限制是测度；任何无穷集含单点，故<a class="pn-xlink" data-xlink="def.semifinite-measure" href="def.semifinite-measure.html" title="半有限测度">半有限</a>；但可数个有限集不能覆盖不可数的 <span class="mx">$X$</span>，因此并非 <a class="pn-xlink" data-xlink="def.sigma-finite-measure" href="def.sigma-finite-measure.html" title="σ-有限测度">σ-有限</a>。由 <a class="pn-xlink" data-xlink="prop.duality-isometry" href="prop.duality-isometry.html" title="对偶等距：范数相等">对偶等距：范数相等</a> 已知积分嵌入等距。对 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f\in L^1(\mu)$</span></a>，由 <a class="pn-xlink" data-xlink="prop.finite-integral-consequences" href="prop.finite-integral-consequences.html" title="积分有限的后果">积分有限的后果</a> 应用于 <span class="mx">$|f|$</span>，非零集可数，因为各 <span class="mx">$\{|f|&gt;1/n\}$</span> 有限，且 <span class="mx">$\sum_{x\in X}|f(x)|=\|f\|_1$</span>（枚举非零集，逐项用<a class="pn-xlink" data-xlink="thm.mct" href="thm.mct.html" title="单调收敛定理">单调收敛定理</a>）。因而</p><div class="mx mx-d">$$\Phi(f)=\sum_{x\in A}f(x)$$</div><p>是绝对收敛的和，定义了<a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.html" title="连续对偶空间">连续线性泛函</a>，<span class="mx">$|\Phi(f)|\le\|f\|_1$</span>。若有 <a class="pn-xlink" data-xlink="def.essential-sup" href="def.essential-sup.html" title="本性上确界与 L∞"><span class="mx">$g\in L^\infty(\mu)$</span></a> 使 <span class="mx">$\Phi(f)=\int fg\,d\mu$</span>，对任意 <span class="mx">$x\in X$</span> 取 <span class="mx">$f=\mathbf1_{\{x\}}$</span>，就得到 <span class="mx">$g(x)=1$</span> 当 <span class="mx">$x\in A$</span>，<span class="mx">$g(x)=0$</span> 当 <span class="mx">$x\in B$</span>。因计数测度的唯一<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a>是<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>，此结论不能通过改代表元回避。但 <span class="mx">$g^{-1}(\{1\})=A\notin\mathcal M$</span>，与<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测性</a>矛盾。故嵌入不<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">74</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.measure-complete-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.complete-measure.html">完备测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>完备测度首先是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-semifinite-part">
+  <div class="edge-line"><span class="edge-head"><a href="def.semifinite-part.html">半有限部分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取原<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>在有限测度<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上的值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-ls-exists">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ls-exists.html">分布函数与 Borel 测度的对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在 Borel 族上构造满足区间增量公式的<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.finite-measure-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.finite-measure.html">有限测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件加在测度空间的总<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a> <span class="mx">$\mu(X)$</span> 上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sigma-finite-measure-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.sigma-finite-measure.html">σ-有限测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>覆盖中的每个 <span class="mx">$E_j$</span> 可测，且 <span class="mx">$\mu(E_j)$</span> 有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.semifinite-measure-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.semifinite-measure.html">半有限测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较可测集及其可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>在<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a> <span class="mx">$\mu$</span> 下的值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.semifinite-part-prop-measure">
+  <div class="edge-line"><span class="edge-head"><a href="prop.semifinite-part.html">半有限部分的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论断言集合函数 <span class="mx">$\mu_0$</span> 满足<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>的两条公理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.caratheodory-measure">
+  <div class="edge-line"><span class="edge-head"><a href="thm.caratheodory.html">Carathéodory 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二条结论断言<a class="pn-xlink" data-xlink="def.outer-measure" href="def.outer-measure.html" title="外测度">外测度</a>在 <span class="mx">$\mathcal M$</span> 上的限制是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-local-finite-measure">
+  <div class="edge-line"><span class="edge-head"><a href="prop.borel-local-finite.html">局部有限与紧集上有限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>讨论<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>在各类集合上的取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.measure-space.html">测度空间的有限性条件</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>三种条件都加在一个给定的测度空间上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-completion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.completion.html">测度完备化定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>完备化的构造完全依赖<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>与<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-ls">
+  <div class="edge-line"><span class="edge-head"><a href="def.lebesgue-stieltjes.html">Lebesgue–Stieltjes 测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Lebesgue–Stieltjes 测度是一种 Borel <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-basic-props">
+  <div class="edge-line"><span class="edge-head"><a href="prop.measure-basic.html">测度的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这几条性质都是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>定义（可数可加）的直接推论。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-01">
+  <div class="edge-line"><span class="edge-head"><a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较函数的积分及例外零集时取同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-02">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integrability-criteria.html">正负部与实虚部的可积性判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正、负部和模的有限积分都在同一<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>下比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-03">
+  <div class="edge-line"><span class="edge-head"><a href="prop.simple-integral-props.html">简单函数积分的性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>相对于给定<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>的<a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">简单函数</a>积分诱导可测集上的新测度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-04">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-nonneg.html">非负函数的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所有简单下逼近的积分均相对于给定<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>取上确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-05">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mct.html">单调收敛定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>递增列及其极限的积分相对于同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-06">
+  <div class="edge-line"><span class="edge-head"><a href="thm.termwise-integration.html">逐项积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各项与和的积分使用同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-07">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integral-zero-iff.html">积分为零 ⟺ 几乎处处为零</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>零积分对应相对于给定<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>的<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-08">
+  <div class="edge-line"><span class="edge-head"><a href="cor.mct-ae.html">单调收敛定理（几乎处处版本）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>例外<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a>和积分均相对于同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-09">
+  <div class="edge-line"><span class="edge-head"><a href="lem.fatou.html">Fatou 引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>下极限函数与各项的积分使用同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-10">
+  <div class="edge-line"><span class="edge-head"><a href="cor.fatou.html">Fatou 的推论</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a>及积分使用同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-11">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-integral-consequences.html">积分有限的后果</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分有限控制高水平集合的<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-12">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-complex.html">复函数的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>实、虚部对同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>分别作积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-13">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-over-set.html">集合上的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制函数到指定可测集后仍相对于原<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-14">
+  <div class="edge-line"><span class="edge-head"><a href="def.integrable.html">可积 / L¹</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以模关于该<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>的积分是否有限判定可积性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-15">
+  <div class="edge-line"><span class="edge-head"><a href="prop.L1-vector-space.html">L¹ 是向量空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的元素按该<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>的几乎处处相等取商。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-16">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integral-abs-ineq.html">积分绝对值不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模的积分与积分的模相对于同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-17">
+  <div class="edge-line"><span class="edge-head"><a href="prop.L1-support-sigma-finite.html">L¹ 函数的支撑 σ-有限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个非零集可被该<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>下的有限测度集覆盖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-18">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integrals-equal-iff.html">何时两个函数积分处处相同</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>下比较全部可测集上的积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-19">
+  <div class="edge-line"><span class="edge-head"><a href="thm.dct.html">控制收敛定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>控制函数、逐项积分及例外零集使用同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-20">
+  <div class="edge-line"><span class="edge-head"><a href="thm.termwise-L1.html">L¹ 的逐项积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>绝对积分求和条件与逐项积分相对于同一<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-21">
+  <div class="edge-line"><span class="edge-head"><a href="thm.approximation-L1.html">L¹ 里的逼近</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逼近误差的模关于指定<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-22">
+  <div class="edge-line"><span class="edge-head"><a href="thm.differentiate-under-integral.html">交换极限/导数与积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>截面积分、<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>积分及共同<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a>相对于同一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-23">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-real.html">扩充实值函数的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按给定<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>对正、负部作非负积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-24">
+  <div class="edge-line"><span class="edge-head"><a href="prop.nonnegative-integral-linearity.html">非负积分的可加性与齐次性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两积分与线性组合均相对于给定<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-to-convergence-in-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.convergence-in-measure.html">依测度收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定阈值后，要求误差超过阈值的点集<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>趋于零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-to-almost-uniform">
+  <div class="edge-line"><span class="edge-head"><a href="def.almost-uniform-convergence.html">近一致收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>去掉的可测集<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>可以任意小。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-egorov">
+  <div class="edge-line"><span class="edge-head"><a href="thm.egorov.html">Егоров 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全空间的<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>有限，例外集 <span class="mx">$E$</span> 的测度小于给定的 <span class="mx">$\varepsilon$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-lebesgue-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.lebesgue-decomposition.html">Lebesgue 分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基准 <span class="mx">$\mu$</span> 是正<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-signed-diff-measure">
+  <div class="edge-line"><span class="edge-head"><a href="prop.measure-difference-signed.html">正测度之差构造符号测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两项均为正<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-ac">
+  <div class="edge-line"><span class="edge-head"><a href="def.absolute-continuity.html">绝对连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>绝对连续里被参照的 <span class="mx">$\mu$</span> 是一个真<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-totalvariation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.total-variation-basics.html">全变差的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差">全变差</a>本身是一个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-01">
+  <div class="edge-line"><span class="edge-head"><a href="prop.essential-bound.html">本性上确界本身也是几乎处处上界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述的<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>定义在测度空间上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-02">
+  <div class="edge-line"><span class="edge-head"><a href="thm.minkowski.html">Minkowski 不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述指定同一测度空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-03">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lp-banach.html">L^p 的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述指定任意测度空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-04">
+  <div class="edge-line"><span class="edge-head"><a href="thm.linf-properties.html">L^∞ 的性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>五条性质在指定测度空间成立。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-05">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dense-simple-compact-support.html">有限测度支撑的简单函数稠密</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>稠密性针对任意测度空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-07">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riesz-sigma-finite.html">σ-有限测度空间上的 Lᵖ 对偶表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限定 σ-有限的测度空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-08">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riesz-representation-lp.html">Riesz 表示定理（Lᵖ 空间）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>适用于任意测度空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-09">
+  <div class="edge-line"><span class="edge-head"><a href="def.duality-map.html">对偶配对 φ_g</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>配对积分相对于 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$\mu$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-10">
+  <div class="edge-line"><span class="edge-head"><a href="prop.duality-isometry.html">对偶等距：范数相等</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述在任意测度空间比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-14">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lp-inclusion-finite.html">有限测度下的 Lᵖ 包含关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$\mu(X)$</span></a> 有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-07">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lp-p-triangle.html">小指数 Lᵖ 的 p 次三角不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>任意测度空间上的积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-27">
+  <div class="edge-line"><span class="edge-head"><a href="thm.holder.html">Hölder 不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个可测函数在同一测度空间上积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-32">
+  <div class="edge-line"><span class="edge-head"><a href="prop.bounded-functional-gives-lq.html">积分泛函的有界性判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>测试函数的非零集<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>和积分都相对于 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$\mu$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-ae">
+  <div class="edge-line"><span class="edge-head"><a href="def.ae.html">几乎处处</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mu(E) = 0$</span> 里的 <span class="mx">$\mu$</span> 是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>；a.e. 是测度空间上的说法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.rm-measure">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riesz-markov.html">Riesz–Markov 表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论说「存在一个 Radon <strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong> <span class="mx">$\mu$</span>」，用到测度的定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.radon-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.radon-measure.html">Radon 测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Radon 测度首先是一个 Borel <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>，用到测度定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.density-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.volume-density.html">体积密度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>密度的局部系数相对于坐标中的 Lebesgue <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>积分。换元公式保证结果与坐标选择无关（<a class="pn-xlink" data-xlink="prop.volume-density-well-defined" href="prop.volume-density-well-defined.html" title="密度与定向无关">密度与定向无关</a>）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-finitely-additive">
+  <div class="edge-line"><span class="edge-head"><a href="def.finitely-additive.html">有限可加测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>的<strong>可数</strong>可加降成<strong>有限</strong>可加，就是有限可加测度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-null-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.null-set.html">零集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mu$</span> 零集是「<span class="mx">$\mu(E) = 0$</span> 的可测集」，<span class="mx">$E$</span> 与 <span class="mx">$\mu$</span> 都来自<strong>测度空间</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-integral-simple">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-simple.html">简单函数的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>加权和 <span class="mx">$\sum_j a_j \, \mu(E_j)$</span> 里的 <span class="mx">$\mu$</span> 是<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.convergence-modes.html">五种收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>a.e. 收敛与<a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度收敛</a>里的零集、<span class="mx">$\mu(\{\cdots\}) $</span> 都用<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-cauchy-in-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.cauchy-in-measure.html">依测度 Cauchy</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mu(\{\cdots\})$</span> 是相应可测集的<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-product-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.product-measure.html">乘积测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mu \times \nu$</span> 是由两个<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong> <span class="mx">$\mu$</span>、<span class="mx">$\nu$</span> 造出来的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.signed-measure.html">符号测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>的取值从 <span class="mx">$[0,+\infty]$</span> 放宽到 <span class="mx">$[-\infty,+\infty]$</span>，仍要求<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>取零和可数可加。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-mutually-singular">
+  <div class="edge-line"><span class="edge-head"><a href="def.mutually-singular.html">相互奇异</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mu$</span> 与 <span class="mx">$\nu$</span> 本身是（符号）<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-rn-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.rn-derivative.html">Radon–Nikodym 导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理要求 <span class="mx">$\nu \ll \mu$</span> 且两者都 <span class="mx">$\sigma$</span> 有限——<span class="mx">$\sigma$</span> 有限性是关于<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-complex-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex-measure.html">复测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复测度是照着<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>改写取值的：<span class="mx">$\nu : \mathcal{M} \to \mathbb{C}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-lp-norm">
+  <div class="edge-line"><span class="edge-head"><a href="def.lp-norm.html">L^p 空间与（拟）范数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\|f\|_p$</span> 里的积分是对<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong> <span class="mx">$\mu$</span> 取的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-essential-sup">
+  <div class="edge-line"><span class="edge-head"><a href="def.essential-sup.html">本性上确界与 L∞</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义里出现 <span class="mx">$\mu(\{ |f| &gt; a \}) = 0$</span>，用的是<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-regular">
+  <div class="edge-line"><span class="edge-head"><a href="def.regular-measure.html">正则 Borel 测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则测度首先是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>，正则性是额外要求。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-dep.sigma-algebra-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.sigma-algebra.html">σ-代数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>测度是定义在<strong><span class="mx">$\sigma$</span> 代数</strong> <span class="mx">$\mathcal{M}$</span> 上的函数 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.extreal-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.extended-real.html">扩充实数 [−∞,+∞]</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>测度也取值在 <span class="mx">$[0, +\infty]$</span> 里 —— 「<span class="mx">$\mu$</span> 是<strong>测度</strong>」这句话里的 <span class="mx">$\mu$</span> 是映到扩充实数的。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudi Weikard, Real Analysis, MA 645/646 (2024), §1.1.3, p. 1（正测度）</li><li>Halmos, Measure Theory, §9</li><li>Folland, Real Analysis, §1.3</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">测度和长度有什么区别</span><span class="also">也看 <a href="def.outer-measure.html">外测度</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">30 个</span></h2><ul class="sibs"><li><a href="def.outer-measure.html">外测度</a><span class="lay">layer 20</span></li><li><a href="def.premeasure.html">预测度</a><span class="lay">layer 20</span></li><li><a href="def.caratheodory-measurable.html">μ*-可测集</a><span class="lay">layer 21</span></li><li><a href="def.finite-measure.html">有限测度</a><span class="lay">layer 21</span></li><li><a href="def.finitely-additive.html">有限可加测度</a><span class="lay">layer 21</span></li><li><a href="def.lebesgue-outer-measure.html">Lebesgue 外测度</a><span class="lay">layer 21</span></li><li><a href="def.null-set.html">零集</a><span class="lay">layer 21</span></li><li><a href="def.radon-measure.html">Radon 测度</a><span class="lay">layer 21</span></li><li><a href="def.semifinite-measure.html">半有限测度</a><span class="lay">layer 21</span></li><li><a href="def.semifinite-part.html">半有限部分</a><span class="lay">layer 21</span></li><li><a href="def.sigma-finite-measure.html">σ-有限测度</a><span class="lay">layer 21</span></li><li><a href="prop.measure-basic.html">测度的基本性质</a><span class="lay">layer 21</span></li><li><a href="prop.outer-measure-induced.html">可数覆盖诱导的外测度</a><span class="lay">layer 21</span></li><li><a href="def.ae.html">几乎处处</a><span class="lay">layer 22</span></li><li><a href="def.complete-measure.html">完备测度</a><span class="lay">layer 22</span></li><li><a href="def.measure-space.html">测度空间的有限性条件</a><span class="lay">layer 22</span></li><li><a href="prop.borel-local-finite.html">局部有限与紧集上有限</a><span class="lay">layer 22</span></li><li><a href="prop.semifinite-part.html">半有限部分的基本性质</a><span class="lay">layer 22</span></li><li><a href="def.lebesgue-stieltjes.html">Lebesgue–Stieltjes 测度</a><span class="lay">layer 23</span></li><li><a href="thm.caratheodory.html">Carathéodory 定理</a><span class="lay">layer 23</span></li><li><a href="thm.completion.html">测度完备化定理</a><span class="lay">layer 23</span></li><li><a href="prop.caratheodory-extension.html">Carathéodory 扩张定理</a><span class="lay">layer 24</span></li><li><a href="thm.caratheodory-uniqueness.html">Carathéodory 扩张的唯一性</a><span class="lay">layer 25</span></li><li><a href="prop.measure-finiteness.html">有限、σ-有限与半有限的关系</a><span class="lay">layer 27</span></li><li><a href="prop.ls-premeasure.html">半开区间增量给出的预测度</a><span class="lay">layer 29</span></li><li><a href="thm.ls-exists.html">分布函数与 Borel 测度的对应</a><span class="lay">layer 30</span></li><li><a href="prop.lebesgue-outer-measure.html">Lebesgue 外测度与 Lebesgue 测度</a><span class="lay">layer 31</span></li><li><a href="prop.ls-atom.html">单点质量等于分布函数的跳跃量</a><span class="lay">layer 31</span></li><li><a href="thm.riesz-markov.html">Riesz–Markov 表示</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.measure">在星图里打开「测度」</a>　·　
+      <a href="../browse/analysis.measure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.measure.md">Markdown 原文</a>　·　
+      <a href="def.measure.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.measure</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

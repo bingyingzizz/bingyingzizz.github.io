@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>取稠密集的像 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可分空间 + 连续映射 + 子空间拓扑 ⟹ 可分空间的连续像可分。取至多可数稠密集 D⊆ X 。任一非空相对开集写作 U∩ f(X) ，其中 U 在 Y 中开。于是 f^-1(U) 非空且开，必与 D 相交。因此 f(D) 与该相对开集相交，而 f(D) 仍至多可数。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.separable-image.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.separable-image</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.separable-image</code></p>
+  <h1>取稠密集的像</h1>
+  <p class="pf-rel big"><a href="../nodes/def.separable-space.html">可分空间</a> <span class="op">+</span> <a href="../nodes/def.continuous-map.html">连续映射</a> <span class="op">+</span> <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.separable-image.html">可分空间的连续像可分</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.separable-space.html">可分空间</a> <span class="an-en" lang="en">Separable space</span> <code>def.separable-space</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>（特别地<a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.html" title="赋范空间">赋范空间</a>）<span class="mx">$E$</span> 叫<strong>可分</strong>，若它含一个<a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.html" title="可数与不可数">至多可数</a><a class="pn-xlink" data-xlink="def.dense-subset" href="../nodes/def.dense-subset.html" title="拓扑稠密性">稠密</a><a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.continuous-map.html">连续映射</a> <span class="an-en" lang="en">Continuous map</span> <code>def.continuous-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>。映射 <span class="mx">$f : X \to Y$</span> <strong>连续</strong>，当且仅当<strong>每个开集的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>是开集</strong>：</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><div class="mx mx-d">$$V \in \mathcal{T}_Y \implies f^{-1}(V) \in \mathcal{T}_X$$</div></a></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="an-en" lang="en">Subspace topology</span> <code>def.subspace-topology</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$(X, \mathcal{T})$</span></a> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$Y \subseteq X$</span>。<span class="mx">$Y$</span> 上的<strong>子空间拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, U \cap Y : U \in \mathcal{T} \,\}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.separable-image.html">可分空间的连续像可分</a> <span class="an-en" lang="en">Continuous images of separable spaces are separable</span> <code>prop.separable-image</code>
+  <div class="an-stm"><div data-conclusion="prop.separable-image"><div lang="zh-CN"><p>设 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.separable-space" href="../nodes/def.separable-space.html" title="可分空间">可分</a>，<span class="mx">$f:X\to Y$</span> <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续</a>，则 <span class="mx">$f(X)$</span> 在<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>下可分。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.separable-image"><strong>Conclusion</strong><div lang="en"><p>Suppose <span class="mx">$X$</span> is <a class="pn-xlink" data-xlink="def.separable-space" href="../nodes/def.separable-space.en.html" title="separable space">separable</a> and <span class="mx">$f:X\to Y$</span> is <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous</a>. Then <span class="mx">$f(X)$</span>, with the <a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.en.html" title="subspace topology">subspace topology</a>, is separable.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Taking the image of a dense set</h3><div class="proof" lang="en"><p>Take an <a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.en.html" title="countable">at most countable</a> <a class="pn-xlink" data-xlink="def.dense-subset" href="../nodes/def.dense-subset.en.html" title="dense subset">dense set</a> <span class="mx">$D\subseteq X$</span>. Any nonempty <a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.en.html" title="subspace topology">relatively open set</a> has the form <span class="mx">$U\cap f(X)$</span>, where <span class="mx">$U$</span> is open in <span class="mx">$Y$</span>. Then <span class="mx">$f^{-1}(U)$</span> is nonempty and open and must meet <span class="mx">$D$</span>. Consequently <span class="mx">$f(D)$</span> meets that relatively open set, and <span class="mx">$f(D)$</span> is still at most countable.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取<a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.html" title="可数与不可数">至多可数</a><a class="pn-xlink" data-xlink="def.dense-subset" href="../nodes/def.dense-subset.html" title="拓扑稠密性">稠密集</a> <span class="mx">$D\subseteq X$</span>。任一非空<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">相对开集</a>写作 <span class="mx">$U\cap f(X)$</span>，其中 <span class="mx">$U$</span> 在 <span class="mx">$Y$</span> 中开。于是 <span class="mx">$f^{-1}(U)$</span> 非空且开，必与 <span class="mx">$D$</span> 相交。因此 <span class="mx">$f(D)$</span> 与该相对开集相交，而 <span class="mx">$f(D)$</span> 仍至多可数。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.separable-image">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.separable-image.html#e-imp.separable-image">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.separable-image.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

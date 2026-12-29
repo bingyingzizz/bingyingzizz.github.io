@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>群同态（group homomorphism） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (G, ·) 、 (G', ast) 是群。映射 φ : G → G' 叫群同态，如果 φ(a b) = φ(a) ast φ(b) (a, b ∈ G). 作为映射是单射、满射或双射的群同态，分别称为单同态、满同态或群同构。 · English: group homomorphism">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-hom.html">
+<link rel="alternate" type="text/markdown" href="def.group-hom.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.group-hom.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.group-hom.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.group-hom.html">
+<link rel="alternate" hreflang="x-default" href="def.group-hom.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="群同态（group homomorphism） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (G, ·) 、 (G', ast) 是群。映射 φ : G → G' 叫群同态，如果 φ(a b) = φ(a) ast φ(b) (a, b ∈ G). 作为映射是单射、满射或双射的群同态，分别称为单同态、满同态或群同构。 · English: group homomorphism">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-hom.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-hom.html#concept","name":"群同态","alternateName":"group homomorphism","description":"设 (G, ·) 、 (G', ast) 是群。映射 φ : G → G' 叫群同态，如果 φ(a b) = φ(a) ast φ(b) (a, b ∈ G). 作为映射是单射、满射或双射的群同态，分别称为单同态、满同态或群同构。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-hom.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.group-hom","keywords":"代数, 群, 同态, 核, 像"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"代数结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.structures.html"},{"@type":"ListItem","position":4,"name":"群同态","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-hom.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.structures.html">代数结构</a><span class="sep">›</span><span aria-current="page">群同态</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.group-hom.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>群同态<span class="en" lang="en">group homomorphism</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.group-hom">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.group-hom.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 6</li><li>抽象代数</li><li>代数结构</li></ul>
+    <p class="idline"><code>def.group-hom</code> · 代数 · 群 · 同态 · 核 · 像</p>
+    <p class="aka"><span class="aka-k">又称</span>群同态、核与像<span class="aka-s">·</span>group homomorphism</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$(G, \cdot)$</span>、<span class="mx">$(G', \ast)$</span> 是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>。<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$\varphi : G \to G'$</span></a> 叫<strong>群同态</strong>，如果</p><div class="mx mx-d">$$\varphi(a b) = \varphi(a) \ast \varphi(b) \qquad (a, b \in G).$$</div><p>作为映射是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>、<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>或<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>的群同态，分别称为<strong>单同态</strong>、<strong>满同态</strong>或<strong>群同构</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> · <a href="lem.group-hom-injective.html">群同态的单射判据</a> · <a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a></section>
+<section class="sec notes"><h2>说明</h2><p>同态保<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>和逆元的推导见 <a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.html" title="群同态保单位元、逆元和整数幂">群同态保单位元、逆元和整数幂</a>。同态把<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>中的元素送到单位元，所有取到的值组成它的<a class="pn-xlink" data-xlink="def.group-image" href="def.group-image.html" title="群同态的像">像</a>。核的正规性与像的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>性质见 <a class="pn-xlink" data-xlink="lem.group-hom-kernel-normal" href="lem.group-hom-kernel-normal.html" title="群同态的核是正规子群">群同态的核是正规子群</a>，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>判据见 <a class="pn-xlink" data-xlink="lem.group-hom-injective" href="lem.group-hom-injective.html" title="群同态的单射判据">群同态的单射判据</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$(G, \cdot)$</span> and <span class="mx">$(G', \ast)$</span> be <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">groups</a>. A map <a class="pn-xlink" data-xlink="def.function" href="def.function.en.html" title="mapping"><span class="mx">$\varphi : G \to G'$</span></a> is called a <strong>group homomorphism</strong> if</p><div class="mx mx-d">$$\varphi(a b) = \varphi(a) \ast \varphi(b) \qquad (a, b \in G).$$</div><p>A group homomorphism whose underlying map is <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">injective</a>, <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">surjective</a>, or <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">bijective</a> is called a <strong>monomorphism</strong>, an <strong>epimorphism</strong>, or a <strong>group isomorphism</strong>, respectively.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For the proof that homomorphisms preserve the <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">identity</a> and inverses, see <a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.en.html" title="Laws of group homomorphisms">Laws of group homomorphisms</a>. A homomorphism sends the elements of its <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.en.html" title="Kernel of a group homomorphism">kernel</a> to the identity, and the values it takes form its image. For normality of the kernel and the <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.en.html" title="subgroup">subgroup</a> property of the image, see <a class="pn-xlink" data-xlink="lem.group-hom-kernel-normal" href="lem.group-hom-kernel-normal.en.html" title="The kernel of a group homomorphism is normal">The kernel of a group homomorphism is normal</a>. For the <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">injectivity</a> criterion, see <a class="pn-xlink" data-xlink="lem.group-hom-injective" href="lem.group-hom-injective.en.html" title="Injectivity criterion for group homomorphisms">Injectivity criterion for group homomorphisms</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">14</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.group-hom-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.group-basic.html">群的基本性质</a> <span class="plus">+</span> <a href="def.group-power.html">群的整数幂</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="plus">+</span> <a href="prop.bijection-inverse.html">双射与双侧逆</a> <span class="arrow">⟹</span> <a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.group-hom-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">消去幂等元并对指数归纳</div>
+<div data-conclusion="prop.group-hom-laws"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$f:G\to H$</span> 满足 <a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群"><span class="mx">$f(e_G)=e_H$</span></a>、<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群"><span class="mx">$f(x^{-1})=f(x)^{-1}$</span></a>，且对每个<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$m$</span> 有 <a class="pn-xlink" data-xlink="def.group-power" href="def.group-power.html" title="群的整数幂"><span class="mx">$f(x^m)=f(x)^m$</span></a>。群同态的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">复合</a>仍是群同态。<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>的逆<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>仍是群同构。</p></div></div>
+  <div class="proof"><p>由 <span class="mx">$f(e_G)^2=f(e_G)e_H$</span> 及<a class="pn-xlink" data-xlink="prop.group-basic" href="prop.group-basic.html" title="群的基本性质">消去律</a>得 <span class="mx">$f(e_G)=e_H$</span>。由 <span class="mx">$f(x)f(x^{-1})=f(x^{-1})f(x)=e_H$</span> 及<a class="pn-xlink" data-xlink="prop.group-basic" href="prop.group-basic.html" title="群的基本性质">逆元唯一性</a>得保逆。<a class="pn-xlink" data-xlink="def.group-power" href="def.group-power.html" title="群的整数幂">零次幂</a>的结论已证。若对 <span class="mx">$m\ge0$</span> 成立，则 <span class="mx">$f(x^{m+1})=f(x^m)f(x)=f(x)^{m+1}$</span>。<a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳</a>即得非<a class="pn-xlink" data-xlink="def.group-power" href="def.group-power.html" title="群的整数幂">负整数情形</a>，对 <span class="mx">$x^{-1}$</span> 用此式及保逆便得负整数情形。</p><p>对另一个<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$g:H\to K$</span>，两次使用保乘法条件得到 <span class="mx">$g(f(xy))=g(f(x))g(f(y))$</span>。若 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，其<a class="pn-xlink" data-xlink="prop.bijection-inverse" href="prop.bijection-inverse.html" title="双射与双侧逆">逆映射</a>也是双射。写 <span class="mx">$u=f(x),v=f(y)$</span>，则 <span class="mx">$f^{-1}(uv)=f^{-1}(f(xy))=xy=f^{-1}(u)f^{-1}(v)$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.free-group-universal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.free-word-reduction.html">自由群的约化正规形</a> <span class="plus">+</span> <a href="def.functor.html">函子</a> <span class="plus">+</span> <a href="def.adjoint.html">伴随函子</a> <span class="plus">+</span> <a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="arrow">⟹</span> <a href="def.free-group-universal.html">自由群的泛性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.free-group-universal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐字母求值，再用延拓唯一性验证函子律</div>
+<div data-conclusion="def.free-group-universal"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$S$</span> 是集合，<span class="mx">$\iota_S:S\to U(F(S))$</span> 把生成元送到<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">单字母字</a>，<span class="mx">$U:\mathbf{Grp}\to\mathbf{Set}$</span> 为<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>。对任意<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 和<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> <span class="mx">$f:S\to U(G)$</span>，存在唯一的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$\widetilde f:F(S)\to G$</span> 使 <span class="mx">$U(\widetilde f)\circ\iota_S=f$</span>。</p><p>对集合映射 <span class="mx">$a:S\to T$</span>，令 <span class="mx">$F(a)$</span> 为 <span class="mx">$\iota_T\circ a$</span> 的延拓。这样得到的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$F$</span> 是 <span class="mx">$U$</span> 的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。具体地，限制映射</p><div class="mx mx-d" data-mg-linked-tex="\operatorname{Hom}_{\href{def.category-of-groups.html}{\mathbf{Grp}}}(\href{def.free-group.html}{F(S)},G)\longrightarrow\operatorname{Hom}_{\href{def.category-of-sets.html}{\mathbf{Set}}}(S,\href{def.forgetful-functor.html}{U(G)}),\qquad h\longmapsto U(h)\circ\iota_S" data-mg-part-links="[{&quot;href&quot;:&quot;def.category-of-groups.html&quot;,&quot;target&quot;:&quot;def.category-of-groups&quot;},{&quot;href&quot;:&quot;def.free-group.html&quot;,&quot;target&quot;:&quot;def.free-group&quot;},{&quot;href&quot;:&quot;def.category-of-sets.html&quot;,&quot;target&quot;:&quot;def.category-of-sets&quot;},{&quot;href&quot;:&quot;def.forgetful-functor.html&quot;,&quot;target&quot;:&quot;def.forgetful-functor&quot;}]">$$\operatorname{Hom}_{\mathbf{Grp}}(F(S),G)\longrightarrow\operatorname{Hom}_{\mathbf{Set}}(S,U(G)),\qquad h\longmapsto U(h)\circ\iota_S$$</div><p>是对 <span class="mx">$S$</span> 反变、对 <span class="mx">$G$</span> 协变的自然<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。</p></div></div>
+  <div class="proof"><p><strong>延拓。</strong> 将字 <span class="mx">$w=s_1^{\varepsilon_1}\cdots s_n^{\varepsilon_n}$</span>（<span class="mx">$\varepsilon_i\in\{1,-1\}$</span>）送到有序乘积 <span class="mx">$f(s_1)^{\varepsilon_1}\cdots f(s_n)^{\varepsilon_n}$</span>，空字送到<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>。每次删去相邻互逆字母都不改变乘积。由<a class="pn-xlink" data-xlink="prop.free-word-reduction" href="prop.free-word-reduction.html" title="自由群的约化正规形">约化正规形</a>，先拼接再约化所得字的值等于两个值的乘积，所以这给出一个<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。它在每个单字母<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">生成元</a>上取规定的值。</p><p><strong>唯一性。</strong> 由<a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.html" title="群同态保单位元、逆元和整数幂">群同态保单位元与逆元</a>，任何延拓都必须按上述乘积求值。限制与延拓互逆。</p><p><strong><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>性与<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然性</a>。</strong> <span class="mx">$F(\operatorname{id}_S)$</span> 与<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">恒等同态</a>在生成元上一致。若 <span class="mx">$a:S\to T$</span>、<span class="mx">$b:T\to R$</span>，则 <span class="mx">$F(b\circ a)$</span> 与 <span class="mx">$F(b)\circ F(a)$</span> 都把 <span class="mx">$s$</span> 对应的生成元送到 <span class="mx">$b(a(s))$</span> 对应的生成元。由唯一性得两条<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子公理</a>。</p><p>对 <span class="mx">$h:F(T)\to G$</span> 及 <span class="mx">$k:G\to H$</span>，由 <span class="mx">$F(a)$</span> 的定义，</p><div class="mx mx-d">$$U(k\circ h\circ F(a))\circ\iota_S=U(k)\circ(U(h)\circ\iota_T)\circ a.$$</div><p>这说明限制双射同时与源端预合成和目标端后合成相容。按<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">伴随</a>的定义，<span class="mx">$F\dashv U$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.dedekind-independence">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.linear-independence.html">线性无关</a> <span class="arrow">⟹</span> <a href="lem.dedekind-independence.html">Dedekind 特征标线性无关定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.dedekind-independence.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">平移一个最短关系并消去一项</div>
+<div data-conclusion="lem.dedekind-independence"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 是域。两两不同的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$\chi_1,\ldots,\chi_r:G\to F^\times$</span> 作为 <span class="mx">$G$</span> 上的 <span class="mx">$F$</span> 值函数<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>。</p></div></div>
+  <div class="proof"><p>反设有非平凡关系，选非零系数个数最少的一个，去掉零项后记作 <span class="mx">$\sum_{i=1}^s c_i\chi_i(y)=0$</span>，对每个 <span class="mx">$y\in G$</span> 成立。取<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>知 <span class="mx">$\sum_i c_i=0$</span>，所以 <span class="mx">$s\ge2$</span>。</p><p>因 <span class="mx">$\chi_1\ne\chi_s$</span>，取 <span class="mx">$x$</span> 使 <span class="mx">$\chi_1(x)\ne\chi_s(x)$</span>。把关系中的 <span class="mx">$y$</span> 换成 <span class="mx">$xy$</span>，再减去 <span class="mx">$\chi_s(x)$</span> 倍的原关系。由<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>的乘法性，</p><div class="mx mx-d">$$\sum_{i=1}^{s-1}c_i\bigl(\chi_i(x)-\chi_s(x)\bigr)\chi_i(y)=0.$$</div><p>首项系数非零，末项已经消去。这给出更短的非平凡关系，矛盾。</p></div>
+  <div class="edge-note"><p>结论：两两不同的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$\chi_1,\ldots,\chi_r:G\to F^\times$</span> 若满足 <span class="mx">$\sum_ic_i\chi_i=0$</span>，则所有 <span class="mx">$c_i=0$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.quotient-group-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quotient-group.html">商群</a> <span class="plus">+</span> <a href="def.group-kernel.html">群同态的核</a> <span class="plus">+</span> <a href="def.normal-subgroup.html">正规子群</a> <span class="plus">+</span> <a href="def.group.html">群</a> <span class="plus">+</span> <a href="prop.coset-partition.html">左右陪集的划分与对应</a> <span class="arrow">⟹</span> <a href="prop.quotient-group-construction.html">商群乘法与自然投影</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.quotient-group-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将代表元的改变量共轭回正规子群</div>
+<div data-conclusion="prop.quotient-group-construction"><strong>结论</strong><div lang="zh-CN"><p>若 <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群"><span class="mx">$N\trianglelefteq G$</span></a>，则<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">陪集乘法</a>良定义，使 <span class="mx">$G/N$</span> 成为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>。<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">自然投影</a> <a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群"><span class="mx">$\pi:G\to G/N$</span></a> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">满同态</a>，且 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker\pi=N$</span></a>。这是使自然投影成为<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>的唯一群运算。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.coset-partition" href="prop.coset-partition.html" title="左右陪集的划分与对应">陪集划分的相等判据</a>，同一左<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">陪集</a>的代表元恰相差右乘一个 <span class="mx">$N$</span> 中的元素。对 <span class="mx">$n,m\in N$</span>，有 <span class="mx">$(gn)(hm)=gh(h^{-1}nh)m\in ghN$</span>，故积的陪集不变。<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">结合律</a>由代表元的结合律给出，<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>为 <span class="mx">$N$</span>，<span class="mx">$gN$</span> 的逆为 <span class="mx">$g^{-1}N$</span>。每个陪集都有代表元，且 <span class="mx">$\pi(gh)=\pi(g)\pi(h)$</span>。由 <span class="mx">$gN=N\iff g\in N$</span> 得<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>的断言。反之，若某群运算 <span class="mx">$\star$</span> 使 <span class="mx">$\pi$</span> <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">保乘法</a>，则 <span class="mx">$gN\star hN=\pi(g)\star\pi(h)=\pi(gh)=ghN$</span>。这已确定每一对陪集的积。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.quotient-group-universal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-group-construction.html">商群乘法与自然投影</a> <span class="plus">+</span> <a href="def.group-kernel.html">群同态的核</a> <span class="plus">+</span> <a href="def.quotient-group.html">商群</a> <span class="plus">+</span> <a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="plus">+</span> <a href="def.coequalizer.html">余等化子</a> <span class="plus">+</span> <a href="prop.coset-partition.html">左右陪集的划分与对应</a> <span class="arrow">⟹</span> <a href="prop.quotient-group-universal.html">商群的泛性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.quotient-group-universal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在每个陪集上取共同的像</div>
+<div data-conclusion="prop.quotient-group-universal"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群"><span class="mx">$N\trianglelefteq G$</span></a>，<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群"><span class="mx">$\pi:G\to G/N$</span></a> 为<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">自然投影</a>。<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$f:G\to H$</span> 可写成 <span class="mx">$f=\bar f\circ\pi$</span> 且 <span class="mx">$\bar f:G/N\to H$</span> 为群同态，当且仅当 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$N\subseteq\ker f$</span></a>。此时 <span class="mx">$\bar f$</span> 唯一。等价地，<span class="mx">$\pi$</span> 是<a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp">群范畴</a>中含入 <span class="mx">$N\hookrightarrow G$</span> 和恒取单位元的同态 <span class="mx">$N\to G$</span> 的<a class="pn-xlink" data-xlink="def.coequalizer" href="def.coequalizer.html" title="余等化子">余等化子</a>。</p></div></div>
+  <div class="proof"><p>若分解存在，则 <span class="mx">$n\in N$</span> 时 <span class="mx">$f(n)=\bar f(N)=e_H$</span>，因为<a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.html" title="群同态保单位元、逆元和整数幂">群同态保单位元</a>。反之，由<a class="pn-xlink" data-xlink="prop.coset-partition" href="prop.coset-partition.html" title="左右陪集的划分与对应">陪集相等判据</a>，若 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$N\subseteq\ker f$</span></a>，则 <span class="mx">$f(gn)=f(g)f(n)=f(g)$</span>，故 <span class="mx">$\bar f(gN)=f(g)$</span> 良定义。由 <span class="mx">$\bar f(ghN)=f(g)f(h)$</span> 知它保持乘法，因而是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">同态</a>。<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>的<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a> <span class="mx">$N$</span> 被送到 <span class="mx">$e_H$</span>。此式定义的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>给出所求分解，且因 <span class="mx">$\pi$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>而唯一。含入与恒取单位元的同态都是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。<span class="mx">$\pi$</span> 与二者复合都取值于商群单位元。<span class="mx">$f$</span> 与二者的复合相等恰好说 <span class="mx">$N\subseteq\ker f$</span>，所证的唯一分解正是<a class="pn-xlink" data-xlink="def.coequalizer" href="def.coequalizer.html" title="余等化子">余等化子</a>的泛性质。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.free-product-universal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.free-product.html">群的自由积</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="plus">+</span> <a href="def.group.html">群</a> <span class="plus">+</span> <a href="def.product.html">积 / 余积</a> <span class="plus">+</span> <a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="arrow">⟹</span> <a href="prop.free-product-universal.html">自由积的约化与泛性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.free-product-universal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较两种首步约化，再逐字母延拓同态</div>
+<div data-conclusion="prop.free-product-universal"><strong>结论</strong><div lang="zh-CN"><p>按 <a class="pn-xlink" data-xlink="def.free-product" href="def.free-product.html" title="群的自由积">群的自由积</a> 的规则，每个有限字有唯一的<a class="pn-xlink" data-xlink="def.free-product" href="def.free-product.html" title="群的自由积">约化</a>结果。乘法使 <span class="mx">$A*B$</span> 成为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$i_A,i_B$</span> 都是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">单同态</a>。</p><p>对任意群 <span class="mx">$H$</span> 和<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">同态</a> <span class="mx">$u:A\to H$</span>、<span class="mx">$v:B\to H$</span>，存在唯一同态 <span class="mx">$h:A*B\to H$</span> 满足</p><div class="mx mx-d">$$h\circ i_A=u,\qquad h\circ i_B=v.$$</div><p>因此 <span class="mx">$A*B$</span> 连同 <span class="mx">$i_A,i_B$</span> 是<a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp">群范畴</a>中的<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">余积</a>。</p></div></div>
+  <div class="proof"><p><strong>约化唯一。</strong> <a class="pn-xlink" data-xlink="def.free-product" href="def.free-product.html" title="群的自由积">群的自由积</a> 的每一步都缩短字长，所以必定终止。用 <a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳原理与递推定义</a> 对字长上界归纳。空字无需约化。已知所有更短的字都有唯一约化结果，比较当前字的任意两种首步。</p><p>若两步作用的位置不交，交换先后次序便得到同一个字。若删除<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>与合并相邻字母重叠，由单位元律，两种首步得到相同的字。若两次不同的合并重叠，则涉及同一群内的三个连续字母 <span class="mx">$a,b,c$</span>。两边再合并一次，由结合律 <span class="mx">$(ab)c=a(bc)$</span> 得到同一个字。故两条路径总能到达一个共同的较短字。由归纳假设，两条路径的最终结果都等于这个较短字的约化结果。</p><p><strong>群运算。</strong> 记约化结果为 <span class="mx">$R(w)$</span>。在拼接字中可先约化任意一段，故</p><div class="mx mx-d">$$R(R(xy)z)=R(xyz)=R(xR(yz)).$$</div><p>这给出结合律。空字拼接不改变原字。一个字与其倒序逐字取逆所得的字按任一顺序拼接，都可从中间向外逐对消去，故满足 <a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> 的全部公理。同一因子的两个字母合并正是该因子的乘法，所以 <span class="mx">$i_A,i_B$</span> <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">保乘法</a>，且不同元素有不同的约化字。</p><p><strong>延拓。</strong> 给来自 <span class="mx">$A$</span> 的字母取像 <span class="mx">$u(a)$</span>，给来自 <span class="mx">$B$</span> 的字母取像 <span class="mx">$v(b)$</span>，再按字序在 <span class="mx">$H$</span> 中相乘，空积取单位元。由<a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.html" title="群同态保单位元、逆元和整数幂">群同态保乘法和单位元</a>，两种约化均不改变这个乘积，故拼接后约化对应于在 <span class="mx">$H$</span> 中相乘。这就给出同态 <span class="mx">$h$</span>。每个字都是其字母的积，故所要求的限制唯一确定 <span class="mx">$h$</span>。这正是 <a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">积 / 余积</a> 中<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">余积</a>的泛性质。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.derived-series-functorial">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.derived-series.html">导出列</a> <span class="plus">+</span> <a href="def.commutator-subgroup.html">换位子群</a> <span class="plus">+</span> <a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="plus">+</span> <a href="def.inner-automorphism.html">内自同构</a> <span class="arrow">⟹</span> <a href="prop.derived-series-functorial.html">导出列与群同态</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.derived-series-functorial.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较生成元，再逐项应用换位子群的同态取像公式</div>
+<div data-conclusion="prop.derived-series-functorial"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G,H$</span> 为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$k\ge0$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。</p><ul><li>若 <span class="mx" data-mg-linked-tex="\href{def.subgroup.html}{K\le G}" data-mg-part-links="[{&quot;href&quot;:&quot;def.subgroup.html&quot;,&quot;target&quot;:&quot;def.subgroup&quot;}]">$K\le G$</span>，则 <span class="mx" data-mg-linked-tex="\href{def.derived-series.html}{K^{(k)}}\le \href{def.derived-series.html}{G^{(k)}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;},{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;}]">$K^{(k)}\le G^{(k)}$</span>。</li><li>若 <span class="mx">$f:G\to H$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，记 <span class="mx" data-mg-linked-tex="\href{def.group-image.html}{f(G)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-image.html&quot;,&quot;target&quot;:&quot;def.group-image&quot;}]">$f(G)$</span> 为其<a class="pn-xlink" data-xlink="def.group-image" href="def.group-image.html" title="群同态的像">像群</a>，则</li></ul><div class="mx mx-d" data-mg-linked-tex="f(\href{def.derived-series.html}{G^{(k)}})=\href{def.derived-series.html}{f(G)^{(k)}}\le \href{def.derived-series.html}{H^{(k)}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;},{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;},{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;}]">$$f(G^{(k)})=f(G)^{(k)}\le H^{(k)}.$$</div><p>特别地，<span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>时有 <span class="mx" data-mg-linked-tex="f(\href{def.derived-series.html}{G^{(k)}})=\href{def.derived-series.html}{H^{(k)}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;},{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;}]">$f(G^{(k)})=H^{(k)}$</span>。</p><ul><li>每个 <span class="mx" data-mg-linked-tex="\href{def.derived-series.html}{G^{(k)}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;}]">$G^{(k)}$</span> 在 <span class="mx">$G$</span> 的所有<a class="pn-xlink" data-xlink="def.automorphism-group" href="def.automorphism-group.html" title="自同构群">自同构</a>下不变，因而在 <span class="mx">$G$</span> 中<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规</a>。</li></ul></div></div>
+  <div class="proof"><p>首先对 <span class="mx" data-mg-linked-tex="\href{def.subgroup.html}{K\le G}" data-mg-part-links="[{&quot;href&quot;:&quot;def.subgroup.html&quot;,&quot;target&quot;:&quot;def.subgroup&quot;}]">$K\le G$</span>，任意 <span class="mx">$x,y\in K$</span> 的<a class="pn-xlink" data-xlink="def.commutator-subgroup" href="def.commutator-subgroup.html" title="换位子群">交换子</a>也是 <span class="mx">$G$</span> 中的交换子，故 <span class="mx" data-mg-linked-tex="\href{def.commutator-subgroup.html}{[K,K]}\le\href{def.commutator-subgroup.html}{[G,G]}" data-mg-part-links="[{&quot;href&quot;:&quot;def.commutator-subgroup.html&quot;,&quot;target&quot;:&quot;def.commutator-subgroup&quot;},{&quot;href&quot;:&quot;def.commutator-subgroup.html&quot;,&quot;target&quot;:&quot;def.commutator-subgroup&quot;}]">$[K,K]\le[G,G]$</span>。反复应用此包含关系，对 <span class="mx">$k$</span> <a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳</a>得 <span class="mx" data-mg-linked-tex="\href{def.derived-series.html}{K^{(k)}}\le \href{def.derived-series.html}{G^{(k)}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;},{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;}]">$K^{(k)}\le G^{(k)}$</span>。</p><p>对于<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$f:G\to H$</span>，由 <span class="mx">$f(x^{-1})=f(x)^{-1}$</span> 有</p><div class="mx mx-d" data-mg-linked-tex="f(\href{def.commutator-subgroup.html}{[x,y]})=\href{def.commutator-subgroup.html}{[f(x),f(y)]}." data-mg-part-links="[{&quot;href&quot;:&quot;def.commutator-subgroup.html&quot;,&quot;target&quot;:&quot;def.commutator-subgroup&quot;},{&quot;href&quot;:&quot;def.commutator-subgroup.html&quot;,&quot;target&quot;:&quot;def.commutator-subgroup&quot;}]">$$f([x,y])=[f(x),f(y)].$$</div><p>任意<a class="pn-xlink" data-xlink="def.generated-subgroup" href="def.generated-subgroup.html" title="子集生成的子群">生成子群</a>的元素都是生成元及其逆的有限乘积；同态保持这种乘积与逆，所以将生成子群映成像生成元生成的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。因此对任意 <span class="mx" data-mg-linked-tex="\href{def.subgroup.html}{K\le G}" data-mg-part-links="[{&quot;href&quot;:&quot;def.subgroup.html&quot;,&quot;target&quot;:&quot;def.subgroup&quot;}]">$K\le G$</span>，有</p><div class="mx mx-d" data-mg-linked-tex="f(\href{def.commutator-subgroup.html}{[K,K]})=\href{def.commutator-subgroup.html}{[f(K),f(K)]}." data-mg-part-links="[{&quot;href&quot;:&quot;def.commutator-subgroup.html&quot;,&quot;target&quot;:&quot;def.commutator-subgroup&quot;},{&quot;href&quot;:&quot;def.commutator-subgroup.html&quot;,&quot;target&quot;:&quot;def.commutator-subgroup&quot;}]">$$f([K,K])=[f(K),f(K)].$$</div><p>右端每个生成元都可用 <span class="mx">$K$</span> 中的原像写出，所以这里是等式。对 <span class="mx">$k=0$</span> 等式 <span class="mx">$f(G)=f(G)$</span> 显然；若 <span class="mx" data-mg-linked-tex="f(\href{def.derived-series.html}{G^{(k)}})=\href{def.derived-series.html}{f(G)^{(k)}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;},{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;}]">$f(G^{(k)})=f(G)^{(k)}$</span>，再应用上式即得到 <span class="mx">$k+1$</span> 的等式。由<a class="pn-xlink" data-xlink="def.group-image" href="def.group-image.html" title="群同态的像">像群</a> <span class="mx" data-mg-linked-tex="\href{def.group-image.html}{f(G)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-image.html&quot;,&quot;target&quot;:&quot;def.group-image&quot;}]">$f(G)$</span> 是 <span class="mx">$H$</span> 的子群，第一段进一步给出包含关系；当 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>时 <span class="mx">$f(G)=H$</span>，故等号成立。</p><p>若 <span class="mx">$f$</span> 是 <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.automorphism-group" href="def.automorphism-group.html" title="自同构群">自同构</a>，则 <span class="mx">$f(G)=G$</span>，故 <span class="mx" data-mg-linked-tex="f(\href{def.derived-series.html}{G^{(k)}})=\href{def.derived-series.html}{G^{(k)}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;},{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;}]">$f(G^{(k)})=G^{(k)}$</span>。特别地，所有<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">内共轭自同构</a>都保持 <span class="mx" data-mg-linked-tex="\href{def.derived-series.html}{G^{(k)}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;}]">$G^{(k)}$</span>，这正说明 <span class="mx" data-mg-linked-tex="\href{def.derived-series.html}{G^{(k)}}\href{def.normal-subgroup.html}{\trianglelefteq} G" data-mg-part-links="[{&quot;href&quot;:&quot;def.derived-series.html&quot;,&quot;target&quot;:&quot;def.derived-series&quot;},{&quot;href&quot;:&quot;def.normal-subgroup.html&quot;,&quot;target&quot;:&quot;def.normal-subgroup&quot;}]">$G^{(k)}\trianglelefteq G$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.action-permutations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.group-action.html">群作用</a> <span class="plus">+</span> <a href="def.permutation-group.html">置换群与对称群</a> <span class="plus">+</span> <a href="def.stabilizer.html">稳定子</a> <span class="plus">+</span> <a href="lem.group-hom-injective.html">群同态的单射判据</a> <span class="arrow">⟹</span> <a href="prop.action-permutations.html">群作用与置换表示</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.action-permutations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用逆元构造逆置换，再比较两种核</div>
+<div data-conclusion="prop.action-permutations"><strong>结论</strong><div lang="zh-CN"><p>给定 <span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>等价于给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx" data-mg-linked-tex="\rho:G\to\href{def.permutation-group.html}{\operatorname{Sym}(X)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;}]">$\rho:G\to\operatorname{Sym}(X)$</span>，对应关系是 <span class="mx">$\rho(g)(x)=g\cdot x$</span>。在此对应下，<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用的核</a>就是 <span class="mx" data-mg-linked-tex="\href{def.group-kernel.html}{\ker\rho}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\rho$</span>，故<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用忠实</a>当且仅当 <span class="mx">$\rho$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用公理</a>给出 <span class="mx">$\rho(e)=\operatorname{id}_X$</span> 和 <span class="mx">$\rho(gh)=\rho(g)\circ\rho(h)$</span>。取 <span class="mx">$h=g^{-1}$</span> 并交换两者可知 <span class="mx">$\rho(g^{-1})$</span> 是 <span class="mx">$\rho(g)$</span> 的双侧逆，故每个 <span class="mx">$\rho(g)$</span> 的确是<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>。反过来，给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，令 <span class="mx">$g\cdot x=\rho(g)(x)$</span>。同态保<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>和乘法恰好给出两条作用公理。两次构造逐点互逆。又 <span class="mx">$\rho(g)$</span> 为恒等置换当且仅当 <span class="mx">$g$</span> 固定每一点，即属于所有<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>的交。由<a class="pn-xlink" data-xlink="lem.group-hom-injective" href="lem.group-hom-injective.html" title="群同态的单射判据">群同态的单射判据</a>即得最后的等价关系。</p></div>
+  <div class="edge-note"><p>给定 <span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>等价于给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx" data-mg-linked-tex="\rho:G\to\href{def.permutation-group.html}{\operatorname{Sym}(X)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;}]">$\rho:G\to\operatorname{Sym}(X)$</span>，对应关系是 <span class="mx">$\rho(g)(x)=g\cdot x$</span>。在此对应下，<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用的核</a>就是 <span class="mx" data-mg-linked-tex="\href{def.group-kernel.html}{\ker\rho}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\rho$</span>，故<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用忠实</a>当且仅当 <span class="mx">$\rho$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.group-extension-action">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.group-extension.html">阿贝尔核群扩张</a> <span class="plus">+</span> <a href="def.normal-subgroup.html">正规子群</a> <span class="plus">+</span> <a href="def.inner-automorphism.html">内自同构</a> <span class="plus">+</span> <a href="def.group-action.html">群作用</a> <span class="plus">+</span> <a href="def.abelian-group.html">阿贝尔群</a> <span class="plus">+</span> <a href="def.centralizer.html">中心化子</a> <span class="plus">+</span> <a href="def.central-extension.html">中心扩张</a> <span class="arrow">⟹</span> <a href="prop.group-extension-action.html">阿贝尔核的共轭作用</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.group-extension-action.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">核交换保证共轭作用下降到商群</div>
+<div data-conclusion="prop.group-extension-action"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.group-extension" href="def.group-extension.html" title="阿贝尔核群扩张"><span class="mx">$1\to A\xrightarrow{i}E\xrightarrow{\pi}G\to1$</span></a> 是<a class="pn-xlink" data-xlink="def.group-extension" href="def.group-extension.html" title="阿贝尔核群扩张">阿贝尔核群扩张</a>。定义</p><div class="mx mx-d">$$i(g\cdot a)=\tilde g\,i(a)\,\tilde g^{-1},\qquad \pi(\tilde g)=g.$$</div><p>这与提升 <span class="mx">$\tilde g$</span> 的选择无关，给出 <span class="mx">$G$</span> 在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>。它平凡当且仅当 <span class="mx">$i(A)$</span> 包含于 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心</a>。<a class="pn-xlink" data-xlink="def.group-extension-general" href="def.group-extension-general.html" title="群扩张">扩张等价</a>保留此作用。</p></div></div>
+  <div class="proof"><p>由正合性，<span class="mx" data-mg-linked-tex="i(A)=\href{def.group-kernel.html}{\ker}\pi" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$i(A)=\ker\pi$</span> 正规，因此由任一提升 <span class="mx">$\tilde g$</span> 作<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">共轭</a>给出 <span class="mx">$i(A)$</span> 的自同构。任意另一提升是 <span class="mx">$\tilde g i(a_0)$</span>；因 <span class="mx">$A$</span> 交换，<span class="mx">$i(a_0)$</span> 在 <span class="mx">$i(A)$</span> 上的共轭为恒等，所以两个提升的共轭在<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>上相同。单位元可用 <span class="mx">$E$</span> 的单位元提升；<span class="mx">$gh$</span> 可用 <span class="mx">$\tilde g\tilde h$</span> 提升，共轭的复合等于乘积的共轭。借 <span class="mx">$i$</span> 传回 <span class="mx">$A$</span>，即得由群自同构给出的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>。平凡性等价于所有 <span class="mx">$e\in E$</span> 对核中的所有元素共轭不变，亦即核在<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心</a>。若<a class="pn-xlink" data-xlink="def.group-extension-general" href="def.group-extension-general.html" title="群扩张">扩张等价</a> <span class="mx">$F:E\to E'$</span>，则 <span class="mx">$F$</span> 固定核上的标识且 <span class="mx">$F(\tilde g)$</span> 仍提升 <span class="mx">$g$</span>，所以诱导的作用不变。</p><p>按 <a class="pn-xlink" data-xlink="def.central-extension" href="def.central-extension.html" title="中心扩张">中心扩张</a> 的定义，刚才证明的平凡性条件正等价于这是<a class="pn-xlink" data-xlink="def.central-extension" href="def.central-extension.html" title="中心扩张">中心扩张</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.semidirect-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.semidirect-product.html">半直积</a> <span class="plus">+</span> <a href="def.normal-subgroup.html">正规子群</a> <span class="plus">+</span> <a href="def.group-kernel.html">群同态的核</a> <span class="plus">+</span> <a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a> <span class="plus">+</span> <a href="def.group-extension-general.html">群扩张</a> <span class="arrow">⟹</span> <a href="prop.semidirect-construction.html">半直积的群结构与内分解</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.semidirect-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先合并两个因子，再从唯一分解恢复乘法</div>
+<div data-conclusion="prop.semidirect-construction"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx" data-mg-linked-tex="\varphi:G\to\href{def.automorphism-group.html}{\operatorname{Aut}}(H)" data-mg-part-links="[{&quot;href&quot;:&quot;def.automorphism-group.html&quot;,&quot;target&quot;:&quot;def.automorphism-group&quot;}]">$\varphi:G\to\operatorname{Aut}(H)$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。<a class="pn-xlink" data-xlink="def.semidirect-product" href="def.semidirect-product.html" title="半直积">半直积</a>乘法使 <span class="mx">$H\times G$</span> 成为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，其中 <span class="mx">$H\times\{1\}$</span> 正规，<span class="mx">$\{1\}\times G$</span> 是补<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。反之，若 <span class="mx">$E=NK$</span>、<span class="mx">$N\trianglelefteq E$</span> 且 <span class="mx">$N\cap K=\{1\}$</span>，其中 <span class="mx">$N,K$</span> 是子群，则 <span class="mx">$E$</span> 同构于按<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">共轭作用</a>构成的 <span class="mx" data-mg-linked-tex="N\href{def.semidirect-product.html}{\rtimes} K" data-mg-part-links="[{&quot;href&quot;:&quot;def.semidirect-product.html&quot;,&quot;target&quot;:&quot;def.semidirect-product&quot;}]">$N\rtimes K$</span>。 特别地，<a class="pn-xlink" data-xlink="def.group-extension-general" href="def.group-extension-general.html" title="群扩张">群扩张</a> <a class="pn-xlink" data-xlink="def.group-extension-general" href="def.group-extension-general.html" title="群扩张"><span class="mx">$1\to K\xrightarrow{i}E\xrightarrow{\pi}G\to1$</span></a> 分裂当且仅当它等价于由某个作用构成的半直积扩张 <span class="mx" data-mg-linked-tex="1\to K\to K\href{def.semidirect-product.html}{\rtimes} G\to G\to1" data-mg-part-links="[{&quot;href&quot;:&quot;def.semidirect-product.html&quot;,&quot;target&quot;:&quot;def.semidirect-product&quot;}]">$1\to K\to K\rtimes G\to G\to1$</span>；选定<a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">截面</a> <span class="mx">$s$</span> 时，作用为 <span class="mx">$i(g\cdot k)=s(g)i(k)s(g)^{-1}$</span>。</p></div></div>
+  <div class="proof"><p>简记 <span class="mx">$g\cdot h=\varphi(g)(h)$</span>。三个元素 <span class="mx">$(a,g),(b,k),(c,l)$</span> 按两种括号相乘，第一坐标均为 <span class="mx">$a(g\cdot b)((gk)\cdot c)$</span>，因为作用保持乘法且 <span class="mx">$g\cdot(k\cdot c)=(gk)\cdot c$</span>。第二坐标均为 <span class="mx">$gkl$</span>。单位为 <span class="mx">$(1,1)$</span>，直接代入可见 <span class="mx">$(g^{-1}\cdot a^{-1},g^{-1})$</span> 是 <span class="mx">$(a,g)$</span> 的双侧逆。第二投影是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>为第一因子，且 <span class="mx">$(a,g)=(a,1)(1,g)$</span> 唯一。</p><p>反过来，<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规性</a>保证 <span class="mx">$k\cdot n=knk^{-1}$</span> 将 <span class="mx">$N$</span> 映到自身，逆由 <span class="mx">$k^{-1}$</span> 给出。若 <span class="mx">$nk=n'k'$</span>，则 <span class="mx">$n'^{-1}n=k'k^{-1}\in N\cap K$</span>，故分解唯一。于是 <span class="mx">$(n,k)\mapsto nk$</span> 为双射。由 <span class="mx">$nkn'k'=n(kn'k^{-1})kk'$</span> 它保持<a class="pn-xlink" data-xlink="def.semidirect-product" href="def.semidirect-product.html" title="半直积">半直积</a>乘法。</p><p>对<a class="pn-xlink" data-xlink="def.group-extension-general" href="def.group-extension-general.html" title="群扩张">分裂扩张</a>，<span class="mx">$N=i(K)$</span> 正规，<span class="mx">$L=s(G)$</span> 为补<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>：<span class="mx">$i(K)\cap s(G)=\{1\}$</span>，因为 <span class="mx">$\pi s=\operatorname{id}_G$</span>；每个 <span class="mx">$e$</span> 都有 <span class="mx">$e s(\pi(e))^{-1}\in i(K)$</span>，故 <span class="mx">$E=NL$</span>。上面的内分解给出 <span class="mx" data-mg-linked-tex="K\href{def.semidirect-product.html}{\rtimes} G\cong E" data-mg-part-links="[{&quot;href&quot;:&quot;def.semidirect-product.html&quot;,&quot;target&quot;:&quot;def.semidirect-product&quot;}]">$K\rtimes G\cong E$</span>，映射为 <span class="mx">$(k,g)\mapsto i(k)s(g)$</span>，保持核与商的标识。反之半直积的第二投影有<a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">同态截面</a> <span class="mx">$g\mapsto(1,g)$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.splitting-field-exists.html">分裂域的存在性</a> <span class="plus">+</span> <a href="thm.splitting-field-unique.html">分裂域的唯一性</a> <span class="plus">+</span> <a href="def.galois-group.html">Galois 群</a> <span class="plus">+</span> <a href="def.inner-automorphism.html">内自同构</a> <span class="arrow">⟹</span> <a href="prop.polynomial-galois-group-choice.html">多项式的 Galois 群与分裂域的选择</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.polynomial-galois-group-choice.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由分裂域同构诱导群同构并比较根的编号</div>
+<div data-conclusion="prop.polynomial-galois-group-choice"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$f\in F[x]$</span></a> 非零。它的分裂域存在。若 <span class="mx">$K,K'$</span> 是两个<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，则存在固定 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a> <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$u:K\to K'$</span></a>。每个这样的 <span class="mx">$u$</span> 都给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a></p><div class="mx mx-d" data-mg-linked-tex="\href{def.galois-group.html}{\operatorname{Gal}(K/F)}\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto \href{def.galois-group.html}{u\sigma u^{-1}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;},{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$$\operatorname{Gal}(K/F)\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto u\sigma u^{-1}.$$</div><p>换一个 <span class="mx">$u$</span>，所给群同构至多相差目标群的一个<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">内自同构</a>。给互异根编号后，不同选择所得的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换子群</a>在<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>中共轭。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="thm.splitting-field-exists" href="thm.splitting-field-exists.html" title="分裂域的存在性">分裂域的存在性</a>和<a class="pn-xlink" data-xlink="thm.splitting-field-unique" href="thm.splitting-field-unique.html" title="分裂域的唯一性">分裂域的唯一性</a>，分裂域存在，且恒等映射 <span class="mx">$\mathrm{id}_F$</span> 可延拓为<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a> <span class="mx">$u:K\to K'$</span>。对每个固定 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a> <span class="mx">$\sigma$</span>，复合 <span class="mx">$u\sigma u^{-1}$</span> 也固定 <span class="mx">$F$</span>。因为</p><div class="mx mx-d" data-mg-linked-tex="\href{def.group-hom.html}{u(\sigma\tau)u^{-1}}=(\href{def.galois-group.html}{u\sigma u^{-1}})(u\tau u^{-1})," data-mg-part-links="[{&quot;href&quot;:&quot;def.group-hom.html&quot;,&quot;target&quot;:&quot;def.group-hom&quot;},{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$$u(\sigma\tau)u^{-1}=(u\sigma u^{-1})(u\tau u^{-1}),$$</div><p>这给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。把 <span class="mx">$u$</span> 换成 <span class="mx">$u^{-1}$</span> 得到<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">逆映射</a>。若另取 <span class="mx">$v$</span>，则 <span class="mx">$v u^{-1}$</span> 是 <span class="mx">$K'$</span> 的固定 <span class="mx">$F$</span> 的自同构，由 <span class="mx">$v$</span> 得到的映射就是在原映射后复合由 <span class="mx">$v u^{-1}$</span> 定义的<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">内自同构</a>。</p><p>由于 <span class="mx">$u$</span> 固定多项式的每个系数，它把<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">根集</a><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>到另一根集。设编号的对应为<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a> <span class="mx">$p$</span>，即 <span class="mx">$u(\alpha_i)=\alpha'_{p(i)}$</span>。若 <span class="mx">$\sigma$</span> 对编号的置换为 <span class="mx">$s$</span>，则 <span class="mx">$u\sigma u^{-1}$</span> 把 <span class="mx">$\alpha'_{p(i)}$</span> 送到 <span class="mx">$\alpha'_{p(s(i))}$</span>，所以新置换为 <span class="mx">$psp^{-1}$</span>。<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，故两个置换<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>互相共轭。非零常数的根集为空，两边的置换群均平凡。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.mg4h1-group-hom-injective">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.group-kernel.html">群同态的核</a> <span class="plus">+</span> <a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="arrow">⟹</span> <a href="lem.group-hom-injective.html">群同态的单射判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.mg4h1-group-hom-injective.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把两个像相等化为一个元素落在核中</div>
+<div data-conclusion="lem.group-hom-injective"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\varphi:G\to H$</span> 为<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，则 <span class="mx">$\varphi$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>当且仅当 <span class="mx" data-mg-linked-tex="\href{def.group-kernel.html}{\ker\varphi}=\{e_G\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\varphi=\{e_G\}$</span>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.html" title="群同态保单位元、逆元和整数幂">群同态保单位元与逆元</a>，<span class="mx">$\varphi(e_G)=e_H$</span> 且 <span class="mx">$\varphi(h^{-1})=\varphi(h)^{-1}$</span>。若 <span class="mx">$\varphi$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，则 <span class="mx">$\varphi(g)=e_H=\varphi(e_G)$</span> 蕴含 <span class="mx">$g=e_G$</span>。反之若<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>平凡且 <span class="mx">$\varphi(g)=\varphi(h)$</span>，由<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>的乘法性质得 <span class="mx">$\varphi(h^{-1}g)=\varphi(h)^{-1}\varphi(g)=e_H$</span>，故 <span class="mx">$h^{-1}g=e_G$</span>，从而 <span class="mx">$g=h$</span>。</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$\varphi:G\to H$</span> 为<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，则 <span class="mx">$\varphi$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>当且仅当 <span class="mx" data-mg-linked-tex="\href{def.group-kernel.html}{\ker\varphi}=\{e_G\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\varphi=\{e_G\}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.group-hom-kernel-normal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.group-kernel.html">群同态的核</a> <span class="plus">+</span> <a href="def.group-image.html">群同态的像</a> <span class="plus">+</span> <a href="prop.subgroup-test.html">子群判据</a> <span class="plus">+</span> <a href="def.normal-subgroup.html">正规子群</a> <span class="plus">+</span> <a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="arrow">⟹</span> <a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.group-hom-kernel-normal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">验证子群与共轭封闭</div>
+<div data-conclusion="lem.group-hom-kernel-normal"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\varphi:G\to G'$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。则 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker\varphi$</span></a> 是 <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规子群</a>，<a class="pn-xlink" data-xlink="def.group-image" href="def.group-image.html" title="群同态的像"><span class="mx">$\operatorname{im}\varphi$</span></a> 是 <span class="mx">$G'$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.html" title="群同态保单位元、逆元和整数幂">群同态的运算律</a>，<span class="mx">$\varphi$</span> 保<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>和逆元，且按<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>定义保乘法。</p><p>由单位元的<a class="pn-xlink" data-xlink="def.group-image" href="def.group-image.html" title="群同态的像">像</a>可知，<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a> <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker\varphi$</span></a> 含定义域的单位元，像 <a class="pn-xlink" data-xlink="def.group-image" href="def.group-image.html" title="群同态的像"><span class="mx">$\operatorname{im}\varphi$</span></a> 含陪域的单位元。若 <span class="mx">$x,y\in\ker\varphi$</span>，则 <span class="mx">$\varphi(xy^{-1})=1$</span>。若 <span class="mx">$u=\varphi(x)$</span>、<span class="mx">$v=\varphi(y)$</span> 属于像，则 <span class="mx">$uv^{-1}=\varphi(xy^{-1})\in\operatorname{im}\varphi$</span>。由<a class="pn-xlink" data-xlink="prop.subgroup-test" href="prop.subgroup-test.html" title="子群判据">子群判据</a>，核与像分别是 <span class="mx">$G$</span> 与 <span class="mx">$G'$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p><p>对 <span class="mx">$a\in\ker\varphi$</span> 与 <span class="mx">$g\in G$</span>，有 <span class="mx">$\varphi(g^{-1}ag)=\varphi(g)^{-1}\varphi(a)\varphi(g)=1$</span>。所以对一切 <span class="mx">$g$</span> 有 <span class="mx">$g^{-1}(\ker\varphi)g\subseteq\ker\varphi$</span>。把它用于 <span class="mx">$g^{-1}$</span> 给出反向包含，所以 <span class="mx">$g^{-1}(\ker\varphi)g=\ker\varphi$</span>，核是<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规</a>的。 ∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.upper-triangular-diagonal-quotient">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.matrix-operations.html">矩阵的加法与乘法</a> <span class="plus">+</span> <a href="prop.matrix-invertibility.html">方阵可逆的秩与核判据</a> <span class="plus">+</span> <a href="prop.matrix-inverse-laws.html">逆矩阵的唯一性与乘积求逆</a> <span class="plus">+</span> <a href="def.subgroup.html">子群</a> <span class="plus">+</span> <a href="def.group-kernel.html">群同态的核</a> <span class="plus">+</span> <a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a> <span class="plus">+</span> <a href="thm.first-iso.html">群的第一同构定理</a> <span class="arrow">⟹</span> <a href="ex.upper-triangular-diagonal-quotient.html">上三角群模幺三角群</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.upper-triangular-diagonal-quotient.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对角映射的核与商群</div>
+<div data-conclusion="ex.upper-triangular-diagonal-quotient"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$n\ge1$</span>，<span class="mx">$B_n$</span> 为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>域上<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆</a><a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角</a> <span class="mx">$n\times n$</span> <a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>群，<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群"><span class="mx">$U_n\subseteq B_n$</span></a> 为对角元全为 <span class="mx">$1$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。则 <span class="mx">$U_n$</span> 是 <span class="mx">$B_n$</span> 的<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规子群</a>，且 <span class="mx" data-mg-linked-tex="\href{def.quotient-group.html}{B_n/U_n}\cong(\href{def.ring-unit.html}{\mathbb R^{\times}})^n" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-group.html&quot;,&quot;target&quot;:&quot;def.quotient-group&quot;},{&quot;href&quot;:&quot;def.ring-unit.html&quot;,&quot;target&quot;:&quot;def.ring-unit&quot;}]">$B_n/U_n\cong(\mathbb R^{\times})^n$</span>。右端取逐分量乘法。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.matrix-invertibility" href="prop.matrix-invertibility.html" title="方阵可逆的秩与核判据">方阵可逆判据</a>，<span class="mx">$A$</span> 可逆当且仅当 <span class="mx">$Ax=b$</span> 对每个右端有唯一解。若<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角矩阵</a> <span class="mx">$A$</span> 有对角元为零，取最大的此类下标 <span class="mx">$j$</span>。若 <span class="mx">$Ax=e_j$</span>，由最后一行向上回代，先得 <span class="mx">$x_k=0$</span> 对一切 <span class="mx">$k&gt;j$</span> 成立，再由第 <span class="mx">$j$</span> 行得 <span class="mx">$0=1$</span>，矛盾。若对角元都非零，则回代对每个右端给出唯一解。对右端 <span class="mx">$e_j$</span> 有 <span class="mx">$x_k=0$</span> 对 <span class="mx">$k&gt;j$</span> 成立，而该解正是逆矩阵的第 <span class="mx">$j$</span> 列，故逆矩阵仍为上三角矩阵。</p><p>对两个上三角矩阵，由<a class="pn-xlink" data-xlink="def.matrix-operations" href="def.matrix-operations.html" title="矩阵的加法与乘法">矩阵乘法公式</a>，<span class="mx">$(AB)_{ij}=\sum_k A_{ik}B_{kj}$</span> 中的非零项要求 <span class="mx">$i\le k\le j$</span>。故乘积仍为上三角矩阵，且 <span class="mx">$(AB)_{ii}=A_{ii}B_{ii}$</span>。由 <a class="pn-xlink" data-xlink="prop.matrix-inverse-laws" href="prop.matrix-inverse-laws.html" title="逆矩阵的唯一性与乘积求逆">逆矩阵的唯一性与乘积求逆</a>，<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a>在乘法下构成<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">一般线性群</a> <span class="mx">$\operatorname{GL}_n(\mathbb R)$</span>。其中 <span class="mx">$B_n$</span> 含单位矩阵，又对乘法和取逆封闭，故是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p><p>对角元的乘法公式说明 <span class="mx">$A\mapsto(A_{11},\ldots,A_{nn})$</span> 是到 <span class="mx">$(\mathbb R^\times)^n$</span> 的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。任一元组由相应的对角矩阵给出，故它是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。对角元组是单位元恰好表示所有对角元为一，故<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>恰为 <span class="mx">$U_n$</span>，由<a class="pn-xlink" data-xlink="lem.group-hom-kernel-normal" href="lem.group-hom-kernel-normal.html" title="群同态的核是正规子群">核的正规性</a>知 <span class="mx">$U_n\trianglelefteq B_n$</span>。由<a class="pn-xlink" data-xlink="thm.first-iso" href="thm.first-iso.html" title="群的第一同构定理">群的第一同构定理</a>，<span class="mx">$A U_n\mapsto(A_{11},\ldots,A_{nn})$</span> 给出所述同构。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">73</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.ab-hom-arrows">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>之间仍取<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.grp-hom-arrows">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-groups.html">群范畴 Grp</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群范畴的态射是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.condab-cat-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.condensed-abelian-group-category.html">凝聚态阿贝尔群范畴 CondAb</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个分量都保持群运算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r10-quotient-by-relations-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-by-relations.html">按关系取商的同态分解判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定的映射与<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>上的分解映射都要保持群乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-group-presentation-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-presentation.html">群展示的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所求延拓必须保持群乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-group-hom-laws-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保乘法是输入同态的条件，结论还涉及逆<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>保乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-cyclic-automorphisms-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclic-automorphisms.html">有限循环群的自同构群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>剩余类乘法对应自同构的复合，幂映射参数化给出群同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-inner-automorphism-quotient-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.inner-automorphism-quotient.html">内自同构群与中心商</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>共轭给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，再由中心<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>到<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">内自同构</a>群给出同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-abelianization-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abelianization.html">交换化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在态射上把<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>降为<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>之间的同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-finite-abelian-cyclic-factors-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-abelian-cyclic-factors.html">有限阿贝尔群的循环分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解要求给出保群运算的双射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-ex-upper-triangular-diagonal-quotient-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="ex.upper-triangular-diagonal-quotient.html">上三角群模幺三角群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>到非零<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>组成的直积的同构保持乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-for-dedekind-independence">
+  <div class="edge-line"><span class="edge-head"><a href="lem.dedekind-independence.html">Dedekind 特征标线性无关定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同态保持乘法，故平移自变量会把每个特征标乘以各自的常数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-to-group-kernel">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-kernel.html">群同态的核</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核是给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>在目标群单位元处的纤维。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-to-group-image">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-image.html">群同态的像</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>像由给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>在源群上取得的全部值组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-group-construction-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-group-construction.html">商群乘法与自然投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然投影在乘积上取两个投影值的积，且每个陪集都能取到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-group-universal-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-group-universal.html">商群的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求分解得到的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>为<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fgu-adjoint">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-group-universal.html">自由群的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>延拓要求保持群乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.automorphism-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.automorphism-group.html">自同构群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自同构是同态的特殊情形（双射同态）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.free-product-universal-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.free-product-universal.html">自由积的约化与泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定两个因子到同一群的同态，要求延拓同态在每个因子上取指定的值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.amalgamated-free-product-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.amalgamated-free-product.html">融合自由积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两条同态 <span class="mx">$f,g$</span> 指定了每个 <span class="mx">$c\in C$</span> 在两个因子中要等同的像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.amalgamated-free-product-universal-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.amalgamated-free-product-universal.html">融合自由积的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同态 <span class="mx">$u,v$</span> 满足 <span class="mx">$u\circ f=v\circ g$</span> 才能共同延拓。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond70-def-group-hom-to-def-bounded-seminormed-ab-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.bounded-seminormed-ab-hom.html">半范数阿贝尔群的有界同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有界性是在<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数阿贝尔群</a>同态上附加统一倍数估计。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.k-bounded-exact-uses-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.k-bounded-exact.html">K-有界正合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>微分须是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，才能以核刻画闭元，并用像中的元素逼近给定上链。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-to-banach-ab-completion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.banach-ab-completion.html">半范数阿贝尔群的分离完备化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>典范映射保持加法，其核恰为零半范数<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，像在完备化中稠密。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-group-hom-to-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续同态首先是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-group-hom-to-compact-abelian-character-separation">
+  <div class="edge-line"><span class="edge-head"><a href="lem.compact-abelian-character-separation.html">紧交换群的连续特征标分离点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征标是连续<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.61-group-hom-to-pre-additive-category">
+  <div class="edge-line"><span class="edge-head"><a href="def.pre-additive-category.html">预加法范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定复合箭头的一个变量，所得两个阿贝尔态射群之间的映射是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.normalizer-action-uses-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.normalizer-action.html">正规化子对其子群的共轭作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>共轭给出到<a class="pn-xlink" data-xlink="def.automorphism-group" href="def.automorphism-group.html" title="自同构群">自同构群</a>的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cayley-uses-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cayley.html">Cayley 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>嵌入要求同时保持乘法并且是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.second-group-iso-uses-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="thm.second-group-iso.html">群的第二同构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两边的<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>由<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>联系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.third-group-iso-uses-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="thm.third-group-iso.html">群的第三同构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论中的同构是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.solvable16-group-hom-derived-series-functorial">
+  <div class="edge-line"><span class="edge-head"><a href="prop.derived-series-functorial.html">导出列与群同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二、三部分分别讨论<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>和群的自同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-for-permutation-sign">
+  <div class="edge-line"><span class="edge-head"><a href="prop.permutation-sign.html">置换符号的乘法性与换位奇偶性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>符号保持乘法，因此给出到符号群的同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-for-cyclic-model">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclic-model.html">循环子群与元素的阶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指数映射把<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>加法变成群乘法，故是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.grouphom-groupaction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.action-permutations.html">群作用与置换表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作用对应到<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>的同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.054">
+  <div class="edge-line"><span class="edge-head"><a href="thm.h1-crossed.html">一维上同调与交叉同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">平凡作用</a>时为普通<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.073">
+  <div class="edge-line"><span class="edge-head"><a href="prop.low-degree-exact.html">低次正合列</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">平凡作用</a>时一次<a class="pn-xlink" data-xlink="def.group-cohomology" href="def.group-cohomology.html" title="群上同调">群上同调</a>为普通<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.102">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-extension-general.html">群扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个箭头和分裂<a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">截面</a>必须<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-for-semidirect-construction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.semidirect-construction.html">半直积的群结构与内分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作用同态满足 <span class="mx">$\varphi(gg')=\varphi(g)\varphi(g')$</span>，从而两次扭转与按乘积扭转一致。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.hom-gmodule">
+  <div class="edge-line"><span class="edge-head"><a href="def.g-module.html">群模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作用写成以自同构群为目标的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-to-group-extension">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-extension.html">阿贝尔核群扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>扩张要求 <span class="mx">$i$</span> 单射、<span class="mx">$\pi$</span> 满射，且<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>像条件 <span class="mx" data-mg-linked-tex="\href{def.group-kernel.html}{\ker}\pi=i(A)" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\pi=i(A)$</span> 成立。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-to-semidirect-product">
+  <div class="edge-line"><span class="edge-head"><a href="def.semidirect-product.html">半直积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求 <span class="mx">$\varphi$</span> 将 <span class="mx">$G$</span> 的乘法送到自同构的复合，使扭转与群乘法相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-2-boundary-operator-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.boundary-operator.html">方块链边界算子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>边界对<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>链线性，给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-rework-2">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-singular-complex.html">光滑奇异单形链</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>实值光滑奇异上链是从自由<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>链群到<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>加法群的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-homdiff-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lie-group-hom-differential.html">Lie 群同态的微分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\varphi(xy)=\varphi(x)\varphi(y)$</span>，因而 <span class="mx">$\varphi(e)=e$</span>，微分才把 <span class="mx">$T_eG$</span> 送入 <span class="mx">$T_eH$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-integration-hom">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lie-hom-integration.html">Lie 代数同态的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论给出的 <span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，而不仅是单位元附近的局部映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e40.definition">
+  <div class="edge-line"><span class="edge-head"><a href="prop.induced-homomorphism.html">诱导同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>诱导的 <span class="mx">$f_{*}$</span> 是<strong><a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a></strong>：<span class="mx">$f_{*}([\alpha][\beta]) = f_{*}([\alpha])f_{*}([\beta])$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pi1-basepoint-uses-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pi1-basepoint.html">基点变换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\Pi_\gamma$</span> 是两个基点处<a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.html" title="基本群">基本群</a>之间的群同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fundamental-groupoid-functor-uses-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.fundamental-groupoid-functor.html">基本群胚的函子性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取逆给出<a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.html" title="基本群">基本群</a>到顶点处自同构群的群同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.retract-pi1-injective-uses-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.retract-pi1-injective.html">收缩核的基本群单射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$i_*$</span> 与它的左逆 <span class="mx">$r_*$</span> 都是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.van-kampen-hom">
+  <div class="edge-line"><span class="edge-head"><a href="thm.van-kampen.html">van Kampen 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自由积到整个<a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.html" title="基本群">基本群</a>的满同态以<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>中闭道路给出的关系的<a class="pn-xlink" data-xlink="def.group-normal-closure" href="def.group-normal-closure.html" title="群中子集的正规闭包">正规闭包</a>为核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-singular-cohom-2">
+  <div class="edge-line"><span class="edge-head"><a href="def.singular-cohomology.html">奇异上同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>上链为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>链群到系数群的同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-grouphom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.legendre-multiplicativity.html">Legendre 符号的完全积性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>乘法等式表明符号是到正负一乘法群的同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.klein-bottle-homology-concept-3">
+  <div class="edge-line"><span class="edge-head"><a href="prop.klein-bottle-homology.html">克莱因瓶的整同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一次同调公式是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103r2-group-hom-galois-correspondence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.galois-correspondence.html">Galois 基本定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制到<a class="pn-xlink" data-xlink="def.normal-extension" href="def.normal-extension.html" title="正规扩张">正规中间域</a>给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群满同态</a>，由此识别<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103r2-group-hom-krull-galois-correspondence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.krull-galois-correspondence.html">一般 Galois 扩张的闭子群对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正规情形由<a class="pn-xlink" data-xlink="cor.infinite-galois-restriction" href="cor.infinite-galois-restriction.html" title="限制同态的满性">限制映射</a>诱导<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>与<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">中间域</a><a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构群</a>的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">同构</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103r2-group-hom-krull-neighborhoods">
+  <div class="edge-line"><span class="edge-head"><a href="prop.krull-neighborhoods.html">Krull 拓扑的邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单位元处的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">基本邻域</a>是到有限层<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构群</a>的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">限制同态</a>的<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-group-hom-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="prop.polynomial-galois-group-choice.html">多项式的 Galois 群与分裂域的选择</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a>诱导的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>保持<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>的复合运算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-group-hom-infinite-galois-normal-intermediate">
+  <div class="edge-line"><span class="edge-head"><a href="prop.infinite-galois-normal-intermediate.html">正规中间域与正规子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>同构由<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>的限制诱导。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-group-hom-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="thm.galois-group-inverse-limit.html">Galois 群是有限 Galois 群的逆极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="cor.infinite-galois-restriction" href="cor.infinite-galois-restriction.html" title="限制同态的满性">限制映射</a>保持<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>的复合，得到<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-for-prop-cyclotomic-embedding">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclotomic-embedding.html">添入单位根的 Galois 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个自同构依次作用于<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">本原单位根</a>时，对应的指数相乘。这正是从复合到乘法的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.euler-grouphom">
+  <div class="edge-line"><span class="edge-head"><a href="def.dirichlet-character.html">Dirichlet 特征标</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可逆类上的限制是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，补零后的定义域则是全部<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-grouphom-to-tensor-construction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-representation-construction.html">张量积表示的良定义与函子性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论要求对角作用保持群乘法且取值为线性自同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.grep-groupring">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-representation.html">有限群表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示映射保持群乘法，取值于<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">可逆线性算子</a>群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.monoid-group-completion-group-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.monoid-group-completion.html">幺半群的群化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>唯一性在<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$G(M)\to H$</span> 中判定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.firstiso-hom">
+  <div class="edge-line"><span class="edge-head"><a href="thm.first-iso.html">群的第一同构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理的输入是一个<strong><a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a></strong>（要用到它的核与像）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.addfunctor-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.additive-functor.html">加法函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>加法函子在每对对象的阿贝尔态射群之间诱导群同态，即保持加法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-for-injectivity">
+  <div class="edge-line"><span class="edge-head"><a href="lem.group-hom-injective.html">群同态的单射判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据适用于保持群运算的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-to-finite-abelian-unit-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-abelian-unit-quotient.html">有限阿贝尔群是剩余类环单位群的商</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各坐标上的满同态合成从单位群到给定有限<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的满同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-hom-to-galois-quotient-realization">
+  <div class="edge-line"><span class="edge-head"><a href="prop.galois-quotient-realization.html">有限 Galois 群的商与核的不动域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定映射从 <a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">Galois 群</a>出发，须保持复合运算并且满射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.group-hom-group-hom-kernel-normal">
+  <div class="edge-line"><span class="edge-head"><a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同态保持乘法，因而保持单位元与逆元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.group-hom-subgroup-correspondence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.subgroup-correspondence.html">子群对应定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">满同态</a>把<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>送到其像，逆向则取子群的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.group-hom-infinite-galois-restriction">
+  <div class="edge-line"><span class="edge-head"><a href="cor.infinite-galois-restriction.html">限制同态的满性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制与复合相容，核由限制后成为恒等映射的自同构组成。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g10-def-group-hom-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.function.html">映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群同态首先是从源群到目标群的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-group-hom-bijection">
+  <div class="edge-line"><span class="edge-head"><a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按底层<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>是否为单射、满射或双射，区分单同态、满同态与群同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.grouphom-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同态是两个<strong><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a></strong>之间的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Group Theory, v4.01, Definition 1.20, p. 16</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">2 条</span></h2><ul class="hooks"><li><span class="q">Noether 第一同构定理</span><span class="also">也看 <a href="thm.first-iso.html">群的第一同构定理</a>、<a href="def.quotient-group.html">商群</a></span></li><li><span class="q">核为什么是正规子群</span><span class="also">也看 <a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a>、<a href="def.group-kernel.html">群同态的核</a>、<a href="def.normal-subgroup.html">正规子群</a>、<a href="thm.first-iso.html">群的第一同构定理</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">66 个</span></h2><ul class="sibs"><li><a href="def.binary-operation.html">二元运算</a><span class="lay">layer 4</span></li><li><a href="def.group.html">群</a><span class="lay">layer 5</span></li><li><a href="def.monoid.html">幺半群</a><span class="lay">layer 5</span></li><li><a href="def.abelian-group.html">阿贝尔群</a><span class="lay">layer 6</span></li><li><a href="def.free-group.html">自由群</a><span class="lay">layer 6</span></li><li><a href="def.free-product.html">群的自由积</a><span class="lay">layer 6</span></li><li><a href="def.subgroup.html">子群</a><span class="lay">layer 6</span></li><li><a href="def.dihedral-group.html">二面体群</a><span class="lay">layer 7</span></li><li><a href="def.generated-subgroup.html">子集生成的子群</a><span class="lay">layer 7</span></li><li><a href="def.group-image.html">群同态的像</a><span class="lay">layer 7</span></li><li><a href="def.group-kernel.html">群同态的核</a><span class="lay">layer 7</span></li><li><a href="def.normal-subgroup.html">正规子群</a><span class="lay">layer 7</span></li><li><a href="ex.trivial-group.html">平凡群</a><span class="lay">layer 7</span></li><li><a href="prop.free-word-reduction.html">自由群的约化正规形</a><span class="lay">layer 7</span></li><li><a href="def.automorphism-group.html">自同构群</a><span class="lay">layer 8</span></li><li><a href="def.commutator-subgroup.html">换位子群</a><span class="lay">layer 8</span></li><li><a href="def.group-normal-closure.html">群中子集的正规闭包</a><span class="lay">layer 8</span></li><li><a href="def.inner-automorphism.html">内自同构</a><span class="lay">layer 9</span></li><li><a href="def.subgroup-index.html">子群指数</a><span class="lay">layer 9</span></li><li><a href="def.quotient-group.html">商群</a><span class="lay">layer 15</span></li><li><a href="def.amalgamated-free-product.html">融合自由积</a><span class="lay">layer 16</span></li><li><a href="def.group-power.html">群的整数幂</a><span class="lay">layer 16</span></li><li><a href="def.group-presentation.html">群的生成元与关系展示</a><span class="lay">layer 16</span></li><li><a href="def.nilpotent-group.html">幂零群</a><span class="lay">layer 16</span></li><li><a href="def.abelian-group-rank.html">阿贝尔群的秩</a><span class="lay">layer 17</span></li><li><a href="def.group-order.html">群的阶与元素的阶</a><span class="lay">layer 17</span></li><li><a href="prop.group-basic.html">群的基本性质</a><span class="lay">layer 17</span></li><li><a href="thm.localization-prime-correspondence.html">局部化中的理想与素理想</a><span class="lay">layer 17</span></li><li><a href="def.p-group.html">p-群</a><span class="lay">layer 18</span></li><li><a href="prop.coset-partition.html">左右陪集的划分与对应</a><span class="lay">layer 18</span></li><li><a href="prop.generated-subgroup.html">生成子群的最小性与有限积刻画</a><span class="lay">layer 18</span></li><li><a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a><span class="lay">layer 18</span></li><li><a href="prop.subgroup-test.html">子群判据</a><span class="lay">layer 18</span></li><li><a href="def.free-group-universal.html">自由群的泛性质</a><span class="lay">layer 19</span></li><li><a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a><span class="lay">layer 19</span></li><li><a href="lem.index-two-subgroup-normal.html">指数为二的子群正规</a><span class="lay">layer 19</span></li><li><a href="prop.automorphism-group.html">自同构群的复合与取逆</a><span class="lay">layer 19</span></li><li><a href="prop.free-product-universal.html">自由积的约化与泛性质</a><span class="lay">layer 19</span></li><li><a href="prop.group-normal-closure.html">正规闭包的共轭生成刻画</a><span class="lay">layer 19</span></li><li><a href="prop.quotient-group-construction.html">商群乘法与自然投影</a><span class="lay">layer 19</span></li><li><a href="prop.commutator-quotient-criterion.html">交换商与换位子群</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-group-universal.html">商群的泛性质</a><span class="lay">layer 20</span></li><li><a href="prop.abelianization.html">交换化</a><span class="lay">layer 21</span></li><li><a href="prop.central-series-test.html">上下中心列判据</a><span class="lay">layer 21</span></li><li><a href="prop.cyclic-automorphisms.html">有限循环群的自同构群</a><span class="lay">layer 21</span></li><li><a href="prop.cyclic-by-power-count.html">用幂方程的解数判别循环群</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-by-relations.html">按关系取商的同态分解判据</a><span class="lay">layer 21</span></li><li><a href="thm.first-iso.html">群的第一同构定理</a><span class="lay">layer 21</span></li><li><a href="prop.amalgamated-free-product-universal.html">融合自由积的泛性质</a><span class="lay">layer 22</span></li><li><a href="prop.group-presentation.html">群展示的泛性质</a><span class="lay">layer 22</span></li><li><a href="thm.finite-multiplicative-subgroup-cyclic.html">域的乘法群的有限子群是循环群</a><span class="lay">layer 22</span></li><li><a href="cor.p-group-center.html">非平凡有限 p 群的中心非平凡</a><span class="lay">layer 23</span></li><li><a href="prop.cauchy-group-order.html">Cauchy 素数阶元素定理</a><span class="lay">layer 23</span></li><li><a href="prop.dihedral-normal-form.html">二面体群的正规形</a><span class="lay">layer 23</span></li><li><a href="prop.inner-automorphism-quotient.html">内自同构群与中心商</a><span class="lay">layer 23</span></li><li><a href="prop.maximal-prime.html">极大理想是素理想</a><span class="lay">layer 23</span></li><li><a href="ex.normality-not-transitive.html">正规性不具有传递性</a><span class="lay">layer 24</span></li><li><a href="prop.abelian-rationalization.html">阿贝尔群的有理化</a><span class="lay">layer 24</span></li><li><a href="prop.finite-abelian-cyclic-factors.html">有限阿贝尔群的循环分解</a><span class="lay">layer 24</span></li><li><a href="prop.finite-p-group-nilpotent.html">有限 p 群是幂零群</a><span class="lay">layer 24</span></li><li><a href="prop.p-group-order-test.html">有限 p 群的元素阶判据</a><span class="lay">layer 24</span></li><li><a href="prop.abelian-group-rank-additivity.html">秩的可加性</a><span class="lay">layer 25</span></li><li><a href="prop.abelian-group-rank-sum.html">直和与挠群的秩</a><span class="lay">layer 25</span></li><li><a href="ex.upper-triangular-diagonal-quotient.html">上三角群模幺三角群</a><span class="lay">layer 27</span></li><li><a href="prop.finite-abelian-unit-quotient.html">有限阿贝尔群是剩余类环单位群的商</a><span class="lay">layer 42</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.group-hom">在星图里打开「群同态」</a>　·　
+      <a href="../browse/algebra.structures.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.group-hom.md">Markdown 原文</a>　·　
+      <a href="def.group-hom.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.group-hom</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

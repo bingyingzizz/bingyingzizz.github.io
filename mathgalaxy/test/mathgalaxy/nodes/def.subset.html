@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>子集 / 真子集（subset） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A 、 B 是集合。 A 是 B 的子集（记 A ⊆ B ）： ∀ x ( x ∈ A → x ∈ B ) A 是 B 的真子集（记 A ⊂ B ）： A ⊆ B 且 A ≠ B 。 基本性质见 prop.subset-laws。 · English: subset">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subset.html">
+<link rel="alternate" type="text/markdown" href="def.subset.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.subset.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.subset.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.subset.html">
+<link rel="alternate" hreflang="x-default" href="def.subset.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="子集 / 真子集（subset） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A 、 B 是集合。 A 是 B 的子集（记 A ⊆ B ）： ∀ x ( x ∈ A → x ∈ B ) A 是 B 的真子集（记 A ⊂ B ）： A ⊆ B 且 A ≠ B 。 基本性质见 prop.subset-laws。 · English: subset">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subset.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4F7CF5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subset.html#concept","name":"子集","alternateName":"subset","description":"设 A 、 B 是集合。 A 是 B 的子集（记 A ⊆ B ）： ∀ x ( x ∈ A → x ∈ B ) A 是 B 的真子集（记 A ⊂ B ）： A ⊆ B 且 A ≠ B 。 基本性质见 prop.subset-laws。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subset.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.subset","keywords":"定义, 包含关系","abstract":"Let $A$ and $B$ be sets.\n\n- **$A$ is a subset of $B$** (written $A \\subseteq B$): $\\forall x ( x \\in A \\to x \\in B )$\n- **$A$ is a proper subset of $B$** (written $A \\subset B$): $A \\subseteq B$ and $A \\ne B$.\n\nSee `prop.subset-laws` for the basic properties.\nInclusion is different from membership. For example, the empty set is a subset of itself but is not an element of itself."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"集合论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory"},{"@type":"ListItem","position":3,"name":"集合的构造","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.construct.html"},{"@type":"ListItem","position":4,"name":"子集","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subset.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#4F7CF5">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory">集合论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.construct.html">集合的构造</a><span class="sep">›</span><span aria-current="page">子集</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.subset.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>子集<span class="en" lang="en">subset</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.subset">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.subset.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">子集 / 真子集</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 0</li><li>集合论</li><li>集合的构造</li></ul>
+    <p class="idline"><code>def.subset</code> · 定义 · 包含关系</p>
+    <p class="aka"><span class="aka-k">又称</span>子集<span class="aka-s">·</span>包含<span class="aka-s">·</span>subset<span class="aka-s">·</span>inclusion</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A$</span>、<span class="mx">$B$</span> 是集合。</p><ul><li><strong><span class="mx">$A$</span> 是 <span class="mx">$B$</span> 的子集</strong>（记 <span class="mx">$A \subseteq B$</span>）：<span class="mx">$\forall x ( x \in A \to x \in B )$</span></li><li><strong><span class="mx">$A$</span> 是 <span class="mx">$B$</span> 的真子集</strong>（记 <span class="mx">$A \subset B$</span>）：<span class="mx">$A \subseteq B$</span> 且 <span class="mx">$A \ne B$</span>。</li></ul><p>基本性质见 <a class="pn-xlink" data-xlink="prop.subset-laws" href="prop.subset-laws.html" title="包含关系与两边互包判据">包含关系与两边互包判据</a>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.multiplicative-subset.html">乘性子集</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.subset-laws.html">包含关系与两边互包判据</a></section>
+<section class="sec notes"><h2>说明</h2><p>子集关系与隶属关系不同。例如<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>是自身的子集，却不是自身的元素。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> and <span class="mx">$B$</span> be sets.</p><ul><li><strong><span class="mx">$A$</span> is a subset of <span class="mx">$B$</span></strong> (written <span class="mx">$A \subseteq B$</span>): <span class="mx">$\forall x ( x \in A \to x \in B )$</span></li><li><strong><span class="mx">$A$</span> is a proper subset of <span class="mx">$B$</span></strong> (written <span class="mx">$A \subset B$</span>): <span class="mx">$A \subseteq B$</span> and <span class="mx">$A \ne B$</span>.</li></ul><p>See <a class="pn-xlink" data-xlink="prop.subset-laws" href="prop.subset-laws.en.html" title="Inclusion and mutual inclusion criterion">Inclusion and mutual inclusion criterion</a> for the basic properties. Inclusion is different from membership. For example, the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> is a subset of itself but is not an element of itself.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> and <span class="mx">$B$</span> be sets.</p><ul><li><strong><span class="mx">$A$</span> is a subset of <span class="mx">$B$</span></strong> (denoted <span class="mx">$A \subseteq B$</span>): <span class="mx">$\forall x ( x \in A \to x \in B )$</span>.</li><li><strong><span class="mx">$A$</span> is a proper subset of <span class="mx">$B$</span></strong> (denoted <span class="mx">$A \subset B$</span>): <span class="mx">$A \subseteq B$</span> and <span class="mx">$A \ne B$</span>.</li></ul><p>For basic properties, see <a class="pn-xlink" data-xlink="prop.subset-laws" href="prop.subset-laws.en.html" title="Inclusion and mutual inclusion criterion">Inclusion and mutual inclusion criterion</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The subset relation differs from the membership relation. For example, the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> is a subset of itself but is not an element of itself.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.subset-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="ax.ext.html">外延公理</a> <span class="plus">+</span> <a href="def.empty.html">空集 ∅</a> <span class="arrow">⟹</span> <a href="prop.subset-laws.html">包含关系与两边互包判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.subset-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将包含关系展开为元素归属的蕴含</div>
+<div data-conclusion="prop.subset-laws"><strong>结论</strong><div lang="zh-CN"><p>对任意集合 <span class="mx">$A,B,C$</span>，有 <span class="mx">$A\subseteq A$</span>。若 <a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$A\subseteq B$</span></a> 且 <span class="mx">$B\subseteq C$</span>，则 <span class="mx">$A\subseteq C$</span>。又 <span class="mx">$A=B$</span> 当且仅当 <span class="mx">$A\subseteq B$</span> 且 <span class="mx">$B\subseteq A$</span>。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>包含于每个集合。<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$A\subset B$</span></a> 当且仅当 <span class="mx">$A\subseteq B$</span> 且存在 <span class="mx">$x\in B$</span> 使 <span class="mx">$x\notin A$</span>。</p></div></div>
+  <div class="proof"><p>对任意 <span class="mx">$x$</span>，<span class="mx">$x\in A$</span> 蕴含自身，故 <span class="mx">$A\subseteq A$</span>。若 <span class="mx">$A\subseteq B\subseteq C$</span>，则 <span class="mx">$x\in A$</span> 依次推出 <span class="mx">$x\in B$</span> 和 <span class="mx">$x\in C$</span>。两边互包给出 <span class="mx">$x\in A\iff x\in B$</span>，由<a class="pn-xlink" data-xlink="ax.ext" href="ax.ext.html" title="外延公理">外延公理</a>两集相等，反向由<a class="pn-xlink" data-xlink="def.poset" href="def.poset.html" title="偏序集">自反性</a>即得。</p><p><a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>没有元素，故对任意集合 <span class="mx">$A$</span>，条件 <span class="mx">$x\in\emptyset\to x\in A$</span> 恒真，即 <span class="mx">$\emptyset\subseteq A$</span>。</p><p>设 <span class="mx">$A\subseteq B$</span>。由刚证的判据，<span class="mx">$A\ne B$</span> 等价于 <span class="mx">$B\not\subseteq A$</span>，即存在 <span class="mx">$x\in B$</span> 使 <span class="mx">$x\notin A$</span>。这就是<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">真子集</a>的判据。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.image-preimage-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.preimage.html">像与原像</a> <span class="plus">+</span> <a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="plus">+</span> <a href="ax.ext.html">外延公理</a> <span class="arrow">⟹</span> <a href="prop.image-preimage-laws.html">像与原像的包含判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.image-preimage-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐点检验，再以单点集和陪域检验逆向</div>
+<div data-conclusion="prop.image-preimage-laws"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$f:X\to Y$</span></a>，<span class="mx">$A\subseteq X$</span>，<span class="mx">$B\subseteq Y$</span>。则</p><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><div class="mx mx-d">$$f(A)\subseteq B\iff A\subseteq f^{-1}(B).$$</div></a><p>有 <span class="mx">$A\subseteq f^{-1}(f(A))$</span>，对所有 <span class="mx">$A$</span> 取等当且仅当 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。又有 <span class="mx">$f(f^{-1}(B))=B\cap f(X)$</span>，对所有 <span class="mx">$B$</span> 都等于 <span class="mx">$B$</span> 当且仅当 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div></div>
+  <div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">像与原像</a>，两个包含条件都表示每个 <span class="mx">$x\in A$</span> 满足 <span class="mx">$f(x)\in B$</span>。取 <span class="mx">$B=f(A)$</span> 便得第一个包含式。若 <span class="mx">$x\in f^{-1}(f(A))$</span>，则存在 <span class="mx">$a\in A$</span> 使 <span class="mx">$f(x)=f(a)$</span>。由 <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射 / 满射 / 双射</a> 中的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>条件得 <span class="mx">$x=a\in A$</span>。反过来若对所有 <span class="mx">$A$</span> 取等，则 <span class="mx">$f(x)=f(a)$</span> 蕴含 <span class="mx">$x\in f^{-1}(f(\{a\}))=\{a\}$</span>，故 <span class="mx">$f$</span> 单射。</p><p>点 <span class="mx">$y$</span> 属于 <span class="mx">$f(f^{-1}(B))$</span>，恰好意味着 <span class="mx">$y\in B$</span> 且有 <span class="mx">$x\in X$</span> 使 <span class="mx">$f(x)=y$</span>。这给出<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>公式。<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>时 <span class="mx">$f(X)=Y$</span>，故对所有 <span class="mx">$B$</span> 都得到 <span class="mx">$B$</span>。反过来只需取 <span class="mx">$B=Y$</span> 即得满射性。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.family-intersection">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="ax.sep.html">分离公理模式</a> <span class="plus">+</span> <a href="ax.ext.html">外延公理</a> <span class="plus">+</span> <a href="def.union-inter.html">并集与交集</a> <span class="arrow">⟹</span> <a href="prop.family-intersection.html">非空族的交集存在</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.family-intersection.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在一个成员内分离公共元素</div>
+<div data-conclusion="prop.family-intersection"><strong>结论</strong><div lang="zh-CN"><p>每个非空集合族 <span class="mx">$\mathcal A$</span> 的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a> <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$\bigcap\mathcal A$</span></a> 存在且唯一。它是 <span class="mx">$\mathcal A$</span> 的每个成员的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，并且包含每个具有这一性质的集合。特别地，任意两个集合 <span class="mx">$A,B$</span> 的交 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$A\cap B$</span></a> 存在。</p></div></div>
+  <div class="proof"><p><strong>存在。</strong> 因 <span class="mx">$\mathcal A$</span> 非空，可取 <span class="mx">$A_0\in\mathcal A$</span>。<a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.html" title="分离公理模式">分离公理模式</a>给出集合 <span class="mx">$C=\{x\in A_0:\forall A\in\mathcal A,\ x\in A\}$</span>。属于每个成员的元素已在 <span class="mx">$A_0$</span> 中，故对每个 <span class="mx">$x$</span> 都有</p><div class="mx mx-d">$$x\in C\iff\forall A\in\mathcal A,\ x\in A.$$</div><p>这正是<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>的成员条件。</p><p><strong>唯一。</strong> 满足同一成员条件的两个集合有相同的元素，由<a class="pn-xlink" data-xlink="ax.ext" href="ax.ext.html" title="外延公理">外延公理</a>相等。特别地，所得交集与最初取哪个成员 <span class="mx">$A_0$</span> 无关。</p><p><strong>最大公共<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</strong> 由成员条件，<span class="mx">$C$</span> 是每个 <span class="mx">$A\in\mathcal A$</span> 的子集。若集合 <span class="mx">$D$</span> 也是每个成员的子集，则每个 <span class="mx">$x\in D$</span> 都属于每个成员，所以 <span class="mx">$D\subseteq C$</span>。</p><p>对两个集合 <span class="mx">$A,B$</span>，直接用分离公理模式取 <span class="mx">$\{x\in A:x\in B\}$</span>，它满足 <span class="mx">$A\cap B$</span> 的成员条件。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">56</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.subset-prop-power-set-existence">
+  <div class="edge-line"><span class="edge-head"><a href="prop.power-set-existence.html">幂集的存在与唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$P$</span> 的成员条件是 <span class="mx">$A\subseteq X$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-thm-binunion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.binunion.html">二元并存在</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>二元并的最小性按包含关系来说，它含于每个以 <span class="mx">$a,b$</span> 为<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.power-set-binary-functions-subset">
+  <div class="edge-line"><span class="edge-head"><a href="prop.power-set-binary-functions.html">子集与二值映射的对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\chi_S$</span> 对每个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$S\subseteq X$</span> 定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.prop.subset-laws-subset">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subset-laws.html">包含关系与两边互包判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较包含、真包含和双向包含。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.prop.no-universal-set-subset">
+  <div class="edge-line"><span class="edge-head"><a href="prop.no-universal-set.html">不存在包含一切集合的集合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>反例从给定集合的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>中选取。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subset-to-family-intersection">
+  <div class="edge-line"><span class="edge-head"><a href="prop.family-intersection.html">非空族的交集存在</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>是各成员的公共<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，并且包含每一个公共子集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subset-to-de-morgan-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.de-morgan-sets.html">集合的 De Morgan 律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设各个 <span class="mx">$A_i$</span> 都是全集 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subset-to-set-distributive-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-distributive-laws.html">并与交的分配律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>空指标集的情形要求 <span class="mx">$B$</span> 与各个 <span class="mx">$A_i$</span> 都是全集 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="def.union-inter.html">并集与交集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>空族的交这一约定只针对由全集 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>组成的族。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-diff">
+  <div class="edge-line"><span class="edge-head"><a href="def.diff-complement.html">差集与补集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取相对于全集 <span class="mx">$X$</span> 的补集时，要求 <span class="mx">$A$</span> 是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-to-finite-set-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-set-laws.html">有限集的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 2 条说的是<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">真子集</a>，第 4 条说的是任意子集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-to-dedekind-infinite">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dedekind-infinite.html">无限集的 Dedekind 判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 3 条在 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>中寻找可数集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-to-dedekind-infinite-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.dedekind-infinite-set.html">Dedekind 无限集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>与 <span class="mx">$X$</span> 比较的是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">真子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-to-infinite-countable-subset">
+  <div class="edge-line"><span class="edge-head"><a href="prop.infinite-countable-subset.html">无限集含可数子集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可数集要取为给定无限集的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-powerset">
+  <div class="edge-line"><span class="edge-head"><a href="def.power-set.html">幂集 𝒫(X)</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>幂集的元素就是<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>：<span class="mx">$A \in \mathcal{P}(X) \iff A \subseteq X$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「开集是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>」「<span class="mx">$\mathcal{T}$</span> 作为集合族」都是子集关系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace-topology.html">子空间拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$Y \subseteq X$</span> —— 先有<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，才谈得上它上面的子空间拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-to-ordinal">
+  <div class="edge-line"><span class="edge-head"><a href="def.ordinal.html">序数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一个条件要求 <span class="mx">$\alpha$</span> 的每个元素都是 <span class="mx">$\alpha$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-to-ordinal-elements">
+  <div class="edge-line"><span class="edge-head"><a href="lem.ordinal-elements.html">序数的元素与传递子集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 2 条考察<a class="pn-xlink" data-xlink="def.ordinal" href="def.ordinal.html" title="序数">序数</a>的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>中哪些是传递集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q04-initial-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.initial-segment.html">良序初始段</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>初始段是原集合的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，带原序的限制。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.universe-closure.subset">
+  <div class="edge-line"><span class="edge-head"><a href="prop.universe-closure.html">小集合的封闭性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一条结论断言 <span class="mx">$X$</span> 的每个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>仍属于 <span class="mx">$U$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r10-quotient-by-relations-subset">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-by-relations.html">按关系取商的同态分解判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>关系可取<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>中任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，不要求自身是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r10-subgroup-test-subset">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subgroup-test.html">子群判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>待检验的是原群的任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>必须排除。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r10-group-presentation-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-presentation.html">群的生成元与关系展示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>关系集可取<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">自由群</a>中任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-generated-subgroup-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.generated-subgroup.html">子集生成的子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>生成元组成环境群的任一<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，允许为空。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-group-normal-closure-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-normal-closure.html">群中子集的正规闭包</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指定的生成集合可为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>中任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-subgroup-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.subgroup.html">子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子群的底层集合包含于原群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-for-def-multiplicative-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.multiplicative-subset.html">乘性子集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$S$</span> 的所有元素都来自 <span class="mx">$R$</span>，并允许 <span class="mx">$S=R$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-for-ideal">
+  <div class="edge-line"><span class="edge-head"><a href="def.ideal.html">理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>理想首先是环的一个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，吸收条件在这个子集上检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-subset-quotient-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-vs.html">商空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>是原空间的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，允许等于整个空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-subset-quotient-universal-vs">
+  <div class="edge-line"><span class="edge-head"><a href="thm.quotient-universal-vs.html">商空间的万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被商去的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>只须是核的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，不要求它就是核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-subset-kernel-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.kernel-image-vs.html">线性映射的核</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核是定义域的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，零映射时允许取整个定义域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-subset-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.image-vs.html">线性映射的像</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>像是陪域的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，满射时等于陪域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-for-binomial-coefficient-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.binomial-coefficient-laws.html">二项式系数的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论给出有限集合的指定基数<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的个数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e44.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.simplicial-complex.html">单纯复形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>抽象单纯复形是顶点集的非空有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>构成的族，对取非空子集封闭：<span class="mx">$\sigma \in K$</span>、<span class="mx">$\emptyset\ne\tau \subseteq \sigma$</span> <span class="mx">$\implies$</span> <span class="mx">$\tau \in K$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.112-subset-field-extension">
+  <div class="edge-line"><span class="edge-head"><a href="def.field-extension.html">域扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$F$</span> 是 <span class="mx">$K$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，允许相等。成为子域还要求 <span class="mx">$F$</span> 的运算由 <span class="mx">$K$</span> 的运算限制而来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.sep-subset">
+  <div class="edge-line"><span class="edge-head"><a href="ax.sep.html">分离公理模式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分离公理模式给出的 <span class="mx">$B = \{ x \in A : \varphi (x, p) \}$</span> 恰好是 <span class="mx">$A$</span> 的一个<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>——&quot;只从 <span class="mx">$A$</span> 里挑元素&quot;正是 <a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$\subseteq$</span></a> 的语义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.power-subset">
+  <div class="edge-line"><span class="edge-head"><a href="ax.power.html">幂集公理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>幂集公理的陈述里直接出现了<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>符号：<span class="mx">$x \in \mathcal{P}(A) \iff x \subseteq A$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.finchar-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.finchar.html">有限特征</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「<span class="mx">$X$</span> 的每个<strong>有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>都属于 <span class="mx">$\mathcal{A}$</span>」——有限特征是靠子集概念说出来的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sup-inf-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.sup-inf.html">确界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>确界相对于<a class="pn-xlink" data-xlink="def.poset" href="def.poset.html" title="偏序集">偏序集</a>中的指定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.extremal-element-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.extremal-element.html">极大元、极小元与最大元、最小元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极值元素必须属于指定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-rel">
+  <div class="edge-line"><span class="edge-head"><a href="def.rel.html">关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>关系是 <span class="mx">$A \times B$</span> 的<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>，定义域 <span class="mx">$\operatorname{dom} R$</span> 与值域 <span class="mx">$\operatorname{ran} R$</span> 也都是子集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-chain">
+  <div class="edge-line"><span class="edge-head"><a href="def.chain.html">链</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>链是 <span class="mx">$P$</span> 的<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>，只是额外要求两两可比。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-bound">
+  <div class="edge-line"><span class="edge-head"><a href="def.bound.html">界与确界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>上界与极大元都是相对于 <span class="mx">$S \subseteq P$</span> 说的，条件用 <span class="mx">$\preceq$</span> 写成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-wellorder">
+  <div class="edge-line"><span class="edge-head"><a href="def.wellorder.html">良序集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「<span class="mx">$W$</span> 的每个非空<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>都有最小元」——良序性是靠子集量词说出来的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.vs.html">代数基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>、生成和基都是对<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$S$</span> 定义的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-fundamental-class">
+  <div class="edge-line"><span class="edge-head"><a href="def.fundamental-class.html">基本类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span>：基本类首先是一族<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-set-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.set-ring.html">集合环与集合代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>集合环与集合代数都是 <span class="mx">$\mathcal{P}(X)$</span> 的<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-monotone-class">
+  <div class="edge-line"><span class="edge-head"><a href="def.monotone-class.html">单调类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单调类也是 <span class="mx">$\mathcal{P}(X)$</span> 的<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-sigma-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="def.sigma-algebra.html">σ-代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\sigma$</span>-代数是 <span class="mx">$\mathcal{P}(X)$</span> 的<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>，它的成员是 <span class="mx">$X$</span> 的子集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-outer-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.outer-measure.html">外测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>外测度定义在<strong>全体<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>上：<span class="mx">$\mu^* : \mathcal{P}(X) \to [0, +\infty]$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-section">
+  <div class="edge-line"><span class="edge-head"><a href="def.section.html">截口</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>截口 <span class="mx">$E_x = \{ y : (x, y) \in E \}$</span> 是<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>（<span class="mx">$E \subseteq X \times Y$</span>）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-shrinks-nicely">
+  <div class="edge-line"><span class="edge-head"><a href="def.shrinks-nicely.html">可缩族</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一条是 <span class="mx">$E_r \subseteq B(x, r)$</span>——一个<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>关系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-category">
+  <div class="edge-line"><span class="edge-head"><a href="def.category.html">范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>小范畴中，复合的定义域 <span class="mx">$M \times_{s,t} M = \{ (g,f) \in M \times M : s(g) = t(f) \}$</span> 是 <span class="mx">$M \times M$</span> 的<strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.112-subset-generated-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.generated-field.html">生成的中间域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>生成集 <span class="mx">$S$</span> 可以是 <span class="mx">$E$</span> 的任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，本身无须对域运算封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.112-subset-generated-field-iterated">
+  <div class="edge-line"><span class="edge-head"><a href="prop.generated-field-iterated.html">多个元素生成域的逐步构造</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$S,T$</span> 都是环境域 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，允许为空或相交。</p></div>
+</li></ul></section>
+  
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Math 521 (UW–Madison, Spring 2010), §4.2, p. 8</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">20 个</span></h2><ul class="sibs"><li><a href="def.empty.html">空集 ∅</a><span class="lay">layer 0</span></li><li><a href="def.pair.html">有序对</a><span class="lay">layer 0</span></li><li><a href="def.cartesian-product.html">笛卡尔积</a><span class="lay">layer 1</span></li><li><a href="def.power-set.html">幂集 𝒫(X)</a><span class="lay">layer 1</span></li><li><a href="def.union-inter.html">并集与交集</a><span class="lay">layer 1</span></li><li><a href="prop.ordered-pair-equality.html">有序对相等判据</a><span class="lay">layer 1</span></li><li><a href="prop.subset-laws.html">包含关系与两边互包判据</a><span class="lay">layer 1</span></li><li><a href="def.diff-complement.html">差集与补集</a><span class="lay">layer 2</span></li><li><a href="prop.set-distributive-laws.html">并与交的分配律</a><span class="lay">layer 2</span></li><li><a href="prop.de-morgan-sets.html">集合的 De Morgan 律</a><span class="lay">layer 3</span></li><li><a href="prop.family-intersection.html">非空族的交集存在</a><span class="lay">layer 3</span></li><li><a href="thm.binunion.html">二元并存在</a><span class="lay">layer 3</span></li><li><a href="thm.empty.html">空集存在</a><span class="lay">layer 3</span></li><li><a href="prop.power-set-existence.html">幂集的存在与唯一性</a><span class="lay">layer 4</span></li><li><a href="def.indexed-product.html">指标族的笛卡尔积</a><span class="lay">layer 5</span></li><li><a href="thm.product.html">笛卡尔积存在</a><span class="lay">layer 5</span></li><li><a href="thm.arbitrary-product.html">任意族笛卡尔积存在</a><span class="lay">layer 6</span></li><li><a href="prop.power-set-binary-functions.html">子集与二值映射的对应</a><span class="lay">layer 7</span></li><li><a href="cor.finite-power-set-count.html">有限集的子集个数</a><span class="lay">layer 12</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.subset">在星图里打开「子集」</a>　·　
+      <a href="../browse/set.construct.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.subset.md">Markdown 原文</a>　·　
+      <a href="def.subset.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.subset</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

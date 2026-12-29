@@ -1,0 +1,19 @@
+# 数学星图 · 目录
+
+数据根 = 本目录。下一步：读 `index/<星团id>.md` 拿节点清单。
+星团的名字见 `index/<星系id>.md`（那页还有中心天体与点数）。
+规模：15 星系 / 115 星团 / 3433 节点 / 14232 连线。
+
+## 数理逻辑（logic）
+logic.fol
+
+## 集合论（set-theory）
+set.zfc　set.construct　set.rel　set.cardinal　set.numbers　set.ordinal
+
+## 序理论（order-theory）
+order.structure　order.choice
+
+## 拓扑学（topology）
+topology.general　topology.separation　topology.convergence　topology.metric　topo.chaus　topo.stone　topo.cg　topology.paracompact　topology.metrizable　topology.fg　topology.homology　topology.surfaces
+
+> 续见 `index.2.md`

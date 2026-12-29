@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>环同态的核与像（Kernel and image of a ring homomorphism） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f:R→ S 是环同态，则 ker f 是 R 的双边理想， im f 是含 1S 的子环，即含单位元且对减法和乘法封闭的非空子集。且 f 为单射当且仅当 ker f={0} 。 · English: Kernel and image of a ring homomorphism">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-kernel-image.html">
+<link rel="alternate" type="text/markdown" href="prop.ring-kernel-image.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.ring-kernel-image.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.ring-kernel-image.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.ring-kernel-image.html">
+<link rel="alternate" hreflang="x-default" href="prop.ring-kernel-image.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="环同态的核与像（Kernel and image of a ring homomorphism） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f:R→ S 是环同态，则 ker f 是 R 的双边理想， im f 是含 1S 的子环，即含单位元且对减法和乘法封闭的非空子集。且 f 为单射当且仅当 ker f={0} 。 · English: Kernel and image of a ring homomorphism">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-kernel-image.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-kernel-image.html#concept","name":"环同态的核与像","alternateName":"Kernel and image of a ring homomorphism","description":"设 f:R→ S 是环同态，则 ker f 是 R 的双边理想， im f 是含 1S 的子环，即含单位元且对减法和乘法封闭的非空子集。且 f 为单射当且仅当 ker f={0} 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-kernel-image.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"环、理想与局部化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html"},{"@type":"ListItem","position":4,"name":"环同态的核与像","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-kernel-image.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html">环、理想与局部化</a><span class="sep">›</span><span aria-current="page">环同态的核与像</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.ring-kernel-image.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>环同态的核与像<span class="en" lang="en">Kernel and image of a ring homomorphism</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.ring-kernel-image">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.ring-kernel-image.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 9</li><li>抽象代数</li><li>环、理想与局部化</li></ul>
+    <p class="idline"><code>prop.ring-kernel-image</code> · 命题</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$f:R\to S$</span> 是<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>，则 <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$\ker f$</span></a> 是 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>，<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$\operatorname{im} f$</span></a> 是含 <span class="mx">$1_S$</span> 的子环，即含单位元且对减法和乘法封闭的非空<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。且 <span class="mx">$f$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>当且仅当 <span class="mx">$\ker f=\{0\}$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.ring-hom.html">环同态</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$f:R\to S$</span> be a <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom">ring homomorphism</a>. Then <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom"><span class="mx">$\ker f$</span></a> is a <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">two-sided ideal</a> of <span class="mx">$R$</span>, and <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom"><span class="mx">$\operatorname{im} f$</span></a> is a subring containing <span class="mx">$1_S$</span>, that is, a nonempty <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> containing the identity and closed under subtraction and multiplication. Moreover, <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">injective</a> if and only if <span class="mx">$\ker f=\{0\}$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ring-first-isomorphism">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-ring-universal.html">商环的泛性质</a> <span class="plus">+</span> <a href="def.ring-hom.html">环同态</a> <span class="arrow">⟹</span> <a href="thm.ring-first-isomorphism.html">环的第一同构定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.ring-first-isomorphism.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">验证商上诱导映射</div>
+<div data-conclusion="thm.ring-first-isomorphism"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:R\to S$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">保幺同态</a>，<span class="mx">$1_S\ne0$</span>。则 <a class="pn-xlink" data-xlink="prop.ring-kernel-image" href="prop.ring-kernel-image.html" title="环同态的核与像"><span class="mx">$\ker f$</span></a> 是 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">真双边理想</a>，<a class="pn-xlink" data-xlink="prop.ring-kernel-image" href="prop.ring-kernel-image.html" title="环同态的核与像"><span class="mx">$\operatorname{im}f$</span></a> 是含 <span class="mx">$1_S$</span> 的子环，且有典范<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同构</a></p><div class="mx mx-d" data-mg-linked-tex="\href{def.quotient-ring.html}{R/\ker f}\longrightarrow\href{prop.ring-kernel-image.html}{\operatorname{im}f},\qquad r+\href{prop.ring-kernel-image.html}{\ker f}\longmapsto f(r)." data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-ring.html&quot;,&quot;target&quot;:&quot;def.quotient-ring&quot;},{&quot;href&quot;:&quot;prop.ring-kernel-image.html&quot;,&quot;target&quot;:&quot;prop.ring-kernel-image&quot;},{&quot;href&quot;:&quot;prop.ring-kernel-image.html&quot;,&quot;target&quot;:&quot;prop.ring-kernel-image&quot;}]">$$R/\ker f\longrightarrow\operatorname{im}f,\qquad r+\ker f\longmapsto f(r).$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.ring-kernel-image" href="prop.ring-kernel-image.html" title="环同态的核与像">环同态的核与像</a>，<span class="mx">$I=\ker f$</span> 是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>，像是含 <span class="mx">$1_S$</span> 的子环。因 <span class="mx">$f(1_R)=1_S\ne0$</span>，故 <span class="mx">$I$</span> 为<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">真理想</a>。</p><p>将 <span class="mx">$f$</span> 的陪域限制为像，所得<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">保幺环同态</a>在 <span class="mx">$I$</span> 上为零。由 <a class="pn-xlink" data-xlink="prop.quotient-ring-universal" href="prop.quotient-ring-universal.html" title="商环的泛性质">商环的泛性质</a> 得满<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a> <span class="mx">$R/I\to f(R)$</span>，把 <span class="mx">$r+I$</span> 送到 <span class="mx">$f(r)$</span>。又 <span class="mx">$f(r)=f(s)$</span> 当且仅当 <span class="mx">$r-s\in I$</span>，故此映射为单射，从而是<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同构</a>。</p></div>
+  <div class="edge-note"><p>若 <span class="mx">$f:R\to S$</span> 为含幺环的保幺同态且 <span class="mx">$1_S\ne0$</span>，则 <span class="mx">$\ker f$</span> 是真<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>，<span class="mx">$\operatorname{im}f$</span> 是含 <span class="mx">$1_S$</span> 的子环。典范<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同构</a> <span class="mx" data-mg-linked-tex="\href{def.quotient-ring.html}{R/\ker f}\xrightarrow{\sim}\href{prop.ring-kernel-image.html}{\operatorname{im}f}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-ring.html&quot;,&quot;target&quot;:&quot;def.quotient-ring&quot;},{&quot;href&quot;:&quot;prop.ring-kernel-image.html&quot;,&quot;target&quot;:&quot;prop.ring-kernel-image&quot;}]">$R/\ker f\xrightarrow{\sim}\operatorname{im}f$</span> 由 <span class="mx" data-mg-linked-tex="r+\href{prop.ring-kernel-image.html}{\ker f}\mapsto f(r)" data-mg-part-links="[{&quot;href&quot;:&quot;prop.ring-kernel-image.html&quot;,&quot;target&quot;:&quot;prop.ring-kernel-image&quot;}]">$r+\ker f\mapsto f(r)$</span> 给出。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-dep.ringhom-ideal">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-hom.html">环同态</a>、<a href="def.ideal.html">理想</a>、<a href="def.ring.html">环</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/dep.ringhom-ideal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">检验差与乘积的封闭性</div>
+<div data-conclusion="prop.ring-kernel-image"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:R\to S$</span> 是<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>，则 <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$\ker f$</span></a> 是 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>，<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$\operatorname{im} f$</span></a> 是含 <span class="mx">$1_S$</span> 的子环，即含单位元且对减法和乘法封闭的非空<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。且 <span class="mx">$f$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>当且仅当 <span class="mx">$\ker f=\{0\}$</span>。</p></div></div>
+  <div class="proof"><p>加法性给出 <span class="mx">$f(0)=f(0)+f(0)$</span>，故 <span class="mx">$f(0)=0$</span>，进而 <span class="mx">$f(x-y)=f(x)-f(y)$</span>。核含零且对减法封闭，因而也对取负和加法封闭，因为 <span class="mx">$-x=0-x$</span> 且 <span class="mx">$x+y=x-(-y)$</span>。若 <span class="mx">$x$</span> 在核中，则任意 <span class="mx">$a\in R$</span> 都满足 <span class="mx">$f(ax)=f(a)f(x)=0=f(xa)$</span>，故核为<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>。像含 <span class="mx">$f(1_R)=1_S$</span>，对差和积封闭，因为 <span class="mx">$f(x)f(y)=f(xy)$</span>，故为含幺子环。最后 <span class="mx">$f(x)=f(y)\iff x-y\in\ker f$</span>，从而<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>等价于核为零。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>的核是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>，像是含单位元的子环，核为零恰好等价于<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.bijection-for-prop-ring-kernel-image">
+  <div class="edge-line"><span class="edge-head"><a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核是否为零刻画了原映射是否为单射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-kernel-image-ring-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-hom.html">环同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>的核和像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-kernel-image-ideal">
+  <div class="edge-line"><span class="edge-head"><a href="def.ideal.html">理想</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核满足双边<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>条件。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Mount Royal University, Abstract Algebra I, §5.3, Ring Homomorphisms</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">44 个</span></h2><ul class="sibs"><li><a href="def.field.html">域</a><span class="lay">layer 7</span></li><li><a href="def.ring.html">环</a><span class="lay">layer 7</span></li><li><a href="def.characteristic.html">域的特征</a><span class="lay">layer 8</span></li><li><a href="def.ideal.html">理想</a><span class="lay">layer 8</span></li><li><a href="def.multiplicative-subset.html">乘性子集</a><span class="lay">layer 8</span></li><li><a href="def.opposite-ring.html">反环</a><span class="lay">layer 8</span></li><li><a href="def.ordered-field.html">有序域</a><span class="lay">layer 8</span></li><li><a href="def.ring-center.html">环的中心</a><span class="lay">layer 8</span></li><li><a href="def.ring-hom.html">环同态</a><span class="lay">layer 8</span></li><li><a href="def.division-ring.html">除环</a><span class="lay">layer 9</span></li><li><a href="def.finitely-generated-ideal.html">有限生成理想</a><span class="lay">layer 9</span></li><li><a href="def.ideal-extension-contraction.html">理想的扩张与收缩</a><span class="lay">layer 9</span></li><li><a href="def.ideal-sum-product.html">理想的和与积</a><span class="lay">layer 9</span></li><li><a href="def.local-ring.html">局部环</a><span class="lay">layer 9</span></li><li><a href="def.maximal-ideal.html">极大理想</a><span class="lay">layer 9</span></li><li><a href="def.prime-ideal.html">素理想</a><span class="lay">layer 9</span></li><li><a href="def.principal-ideal.html">主理想</a><span class="lay">layer 9</span></li><li><a href="def.simple-ring.html">单环</a><span class="lay">layer 9</span></li><li><a href="prop.field-domain.html">域是整环</a><span class="lay">layer 9</span></li><li><a href="prop.ring-center-subring.html">环的中心是交换子环</a><span class="lay">layer 9</span></li><li><a href="lem.center-simple-ring-field.html">单环的中心是域</a><span class="lay">layer 10</span></li><li><a href="prop.end-regular-left.html">左正则模的自同态环</a><span class="lay">layer 10</span></li><li><a href="prop.ideal-basic.html">理想的交、和、积</a><span class="lay">layer 10</span></li><li><a href="thm.maximal-ideal-existence.html">极大理想存在定理</a><span class="lay">layer 10</span></li><li><a href="lem.semisimple-ring-finite-left-ideals.html">半单环分解为有限个极小左理想</a><span class="lay">layer 12</span></li><li><a href="thm.matrix-ring-two-sided-ideals.html">矩阵环的双边理想</a><span class="lay">layer 12</span></li><li><a href="def.ring-localization.html">交换环的局部化</a><span class="lay">layer 15</span></li><li><a href="def.field-of-fractions.html">分式域</a><span class="lay">layer 16</span></li><li><a href="def.quotient-ring.html">商环</a><span class="lay">layer 16</span></li><li><a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a><span class="lay">layer 16</span></li><li><a href="prop.ring-unitization.html">非含幺环的单位化</a><span class="lay">layer 16</span></li><li><a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a><span class="lay">layer 17</span></li><li><a href="prop.ring-localization.html">交换环局部化的单对象范畴解释</a><span class="lay">layer 17</span></li><li><a href="lem.field-hom-injective.html">保单位域同态为单射</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-ring-construction.html">商环的运算与自然投影</a><span class="lay">layer 20</span></li><li><a href="prop.prime-subfield.html">域的特征与素域分类</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ideal-correspondence.html">商环的理想对应</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ring-universal.html">商环的泛性质</a><span class="lay">layer 21</span></li><li><a href="prop.frobenius-endomorphism.html">Frobenius 同态</a><span class="lay">layer 22</span></li><li><a href="prop.prime-ideal.html">素理想与极大理想</a><span class="lay">layer 22</span></li><li><a href="prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a><span class="lay">layer 22</span></li><li><a href="prop.two-sided-maximal-simple-quotient.html">双边极大理想与单商环</a><span class="lay">layer 22</span></li><li><a href="thm.ring-first-isomorphism.html">环的第一同构定理</a><span class="lay">layer 22</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.ring-kernel-image">在星图里打开「环同态的核与像」</a>　·　
+      <a href="../browse/algebra.ring-structure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.ring-kernel-image.md">Markdown 原文</a>　·　
+      <a href="prop.ring-kernel-image.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.ring-kernel-image</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

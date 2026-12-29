@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对偶映射 T^{\ast}（dual (transpose) map） · 数学星图 MathGalaxy</title>
+<meta name="description" content="线性映射 T:V→ W 的对偶映射又称转置映射，定义为 T^ast:W^ast→ V^ast, (T^astφ)(v)=φ(Tv). 对偶映射的线性与复合规律见 prop.dual-map-laws。先用 T 将向量送到 W ，再用 W 上的泛函测量它。因此泛函被拉回到 V 。复数域上的代数对偶不涉及共轭，应与内… · English: dual (transpose) map">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.dual-map.html">
+<link rel="alternate" type="text/markdown" href="def.dual-map.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.dual-map.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.dual-map.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.dual-map.html">
+<link rel="alternate" hreflang="x-default" href="def.dual-map.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="对偶映射 T^{\ast}（dual (transpose) map） · 数学星图 MathGalaxy">
+<meta property="og:description" content="线性映射 T:V→ W 的对偶映射又称转置映射，定义为 T^ast:W^ast→ V^ast, (T^astφ)(v)=φ(Tv). 对偶映射的线性与复合规律见 prop.dual-map-laws。先用 T 将向量送到 W ，再用 W 上的泛函测量它。因此泛函被拉回到 V 。复数域上的代数对偶不涉及共轭，应与内… · English: dual (transpose) map">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.dual-map.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.dual-map.html#concept","name":"对偶映射","alternateName":"dual (transpose) map","description":"线性映射 T:V→ W 的对偶映射又称转置映射，定义为 T^ast:W^ast→ V^ast, (T^astφ)(v)=φ(Tv). 对偶映射的线性与复合规律见 prop.dual-map-laws。先用 T 将向量送到 W ，再用 W 上的泛函测量它。因此泛函被拉回到 V 。复数域上的代数对偶不涉及共轭，应与内…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.dual-map.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.dual-map","keywords":"定义, 线性代数, 对偶"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"线性映射与秩","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html"},{"@type":"ListItem","position":4,"name":"对偶映射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.dual-map.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html">线性映射与秩</a><span class="sep">›</span><span aria-current="page">对偶映射</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.dual-map.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>对偶映射<span class="en" lang="en">dual (transpose) map</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.dual-map">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.dual-map.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">对偶映射 <span class="mx">$T^{\ast}$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 11</li><li>抽象代数</li><li>线性映射与秩</li></ul>
+    <p class="idline"><code>def.dual-map</code> · 定义 · 线性代数 · 对偶</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$T:V\to W$</span> 的<strong>对偶映射</strong>又称转置映射，定义为</p><div class="mx mx-d" data-mg-linked-tex="T^{\ast}:\href{def.dual-space.html}{W^{\ast}}\to \href{def.dual-space.html}{V^{\ast}},\qquad (T^{\ast}\varphi)(v)=\varphi(Tv)." data-mg-part-links="[{&quot;href&quot;:&quot;def.dual-space.html&quot;,&quot;target&quot;:&quot;def.dual-space&quot;},{&quot;href&quot;:&quot;def.dual-space.html&quot;,&quot;target&quot;:&quot;def.dual-space&quot;}]">$$T^{\ast}:W^{\ast}\to V^{\ast},\qquad (T^{\ast}\varphi)(v)=\varphi(Tv).$$</div>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a> · <a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a> · <a href="prop.dual-rank.html">对偶映射的像与秩</a></section>
+<section class="sec notes"><h2>说明</h2><p>对偶映射的线性与复合规律见 <a class="pn-xlink" data-xlink="prop.dual-map-laws" href="prop.dual-map-laws.html" title="对偶映射的线性与反变性">对偶映射的线性与反变性</a>。先用 <span class="mx">$T$</span> 将向量送到 <span class="mx">$W$</span>，再用 <span class="mx">$W$</span> 上的<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">泛函</a>测量它。因此泛函被拉回到 <span class="mx">$V$</span>。<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>域上的代数对偶不涉及共轭，应与内积空间中的<a class="pn-xlink" data-xlink="def.operator-adjoint" href="def.operator-adjoint.html" title="伴随算子">伴随算子</a>区分。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>The <strong>dual map</strong> of a <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> <span class="mx">$T:V\to W$</span>, also called its transpose, is defined by</p><div class="mx mx-d" data-mg-linked-tex="T^{\ast}:\href{def.dual-space.en.html}{W^{\ast}}\to \href{def.dual-space.en.html}{V^{\ast}},\qquad (T^{\ast}\varphi)(v)=\varphi(Tv)." data-mg-part-links="[{&quot;href&quot;:&quot;def.dual-space.en.html&quot;,&quot;target&quot;:&quot;def.dual-space&quot;},{&quot;href&quot;:&quot;def.dual-space.en.html&quot;,&quot;target&quot;:&quot;def.dual-space&quot;}]">$$T^{\ast}:W^{\ast}\to V^{\ast},\qquad (T^{\ast}\varphi)(v)=\varphi(Tv).$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>For linearity of the dual map and its behavior under composition, see <a class="pn-xlink" data-xlink="prop.dual-map-laws" href="prop.dual-map-laws.en.html" title="linearity and contravariance of dual maps">linearity and contravariance of dual maps</a>. First use <span class="mx">$T$</span> to send a vector to <span class="mx">$W$</span>, then evaluate a functional on <span class="mx">$W$</span> at the resulting vector. This pulls the functional back to <span class="mx">$V$</span>. Over the <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers">complex numbers</a> the algebraic dual involves no conjugation. It should be distinguished from the <a class="pn-xlink" data-xlink="def.operator-adjoint" href="def.operator-adjoint.en.html" title="adjoint operator">adjoint operator</a> in an inner product space.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.dual-map-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.linear-hom-operations.html">线性映射的运算</a> <span class="arrow">⟹</span> <a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.dual-map-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把泛函依次与给定映射复合</div>
+<div data-conclusion="prop.dual-map-laws"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T:V\to W$</span> 是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。其<a class="pn-xlink" data-xlink="def.dual-map" href="def.dual-map.html" title="对偶映射">对偶映射</a> <span class="mx" data-mg-linked-tex="\href{def.dual-map.html}{T^{\ast}}:\href{def.dual-space.html}{W^{\ast}}\to \href{def.dual-space.html}{V^{\ast}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.dual-map.html&quot;,&quot;target&quot;:&quot;def.dual-map&quot;},{&quot;href&quot;:&quot;def.dual-space.html&quot;,&quot;target&quot;:&quot;def.dual-space&quot;},{&quot;href&quot;:&quot;def.dual-space.html&quot;,&quot;target&quot;:&quot;def.dual-space&quot;}]">$T^{\ast}:W^{\ast}\to V^{\ast}$</span> 也线性。对任意线性映射 <span class="mx">$S:W\to Z$</span>，有 <span class="mx">$(S\circ T)^{\ast}=T^{\ast}\circ S^{\ast}$</span>，且 <span class="mx">$(\operatorname{id}_V)^{\ast}=\operatorname{id}_{V^{\ast}}$</span>。</p></div></div>
+  <div class="proof"><p>按<a class="pn-xlink" data-xlink="def.dual-map" href="def.dual-map.html" title="对偶映射">对偶映射</a>的定义，取对偶就是把<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">泛函</a>与给定映射复合。由 <a class="pn-xlink" data-xlink="prop.linear-hom-operations" href="prop.linear-hom-operations.html" title="线性映射的运算">线性映射的运算</a>，线性泛函与<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的复合仍是线性泛函。对泛函 <span class="mx">$\varphi,\psi$</span> 和标量 <span class="mx">$a,b$</span>，<span class="mx">$(a\varphi+b\psi)\circ T=a(\varphi\circ T)+b(\psi\circ T)$</span>。给定 <span class="mx">$Z$</span> 上的泛函 <span class="mx">$\lambda$</span>，有 <span class="mx">$\lambda\circ(S\circ T)=(\lambda\circ S)\circ T$</span>，所以取对偶后复合次序反转。与恒等映射复合保持泛函本身。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.dual-map" href="def.dual-map.html" title="对偶映射">对偶映射</a>是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，取对偶保持恒等映射并反转复合次序。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.dual-map-for-dual-map-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.dual-map" href="def.dual-map.html" title="对偶映射">对偶映射</a>把一个泛函送到它与原映射的复合，这决定了复合次序。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dual-map-for-dual-map-transpose">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.dual-map" href="def.dual-map.html" title="对偶映射">对偶映射</a>把陪域上的<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">坐标</a>泛函拉回到原空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dual-map-for-dual-rank">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-rank.html">对偶映射的像与秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.dual-map" href="def.dual-map.html" title="对偶映射">对偶映射</a>的像由所有沿原映射拉回的泛函组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dualfunctor-dualmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.dual-functor.html">对偶函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对偶函子在态射上的作用就是取<a class="pn-xlink" data-xlink="def.dual-map" href="def.dual-map.html" title="对偶映射">对偶映射</a></p></div>
+</li></ul>
+<h3 class="kind-h">类比 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-ana.dualmap-conjtranspose">
+  <div class="edge-line"><span class="edge-head"><a href="def.operator-adjoint.html">伴随算子</a></span><span class="kind">类比</span></div>
+  
+  
+  <div class="edge-note"><p>两种构造都反转映射方向。对偶映射以泛函为输入，不需要内积。伴随算子通过内积配对定义，有限维时总存在。在对偶基下前者的矩阵是转置，在复正交归一基下后者的矩阵是共轭转置。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.dualmap-dualspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.dual-space.html">对偶空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对偶映射从原陪域的<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">对偶空间</a>出发，取值于原定义域的对偶空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dualmap-linearmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-map.html">线性映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$T$</span> 通过预复合把每个泛函 <span class="mx">$\varphi$</span> 送到 <span class="mx">$\varphi\circ T$</span>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 3.118</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">34 个</span></h2><ul class="sibs"><li><a href="def.linear-map.html">线性映射</a><span class="lay">layer 9</span></li><li><a href="def.direct-sum.html">直和与补空间</a><span class="lay">layer 10</span></li><li><a href="def.dual-space.html">对偶空间</a><span class="lay">layer 10</span></li><li><a href="def.idempotent.html">幂等</a><span class="lay">layer 10</span></li><li><a href="def.image-vs.html">线性映射的像</a><span class="lay">layer 10</span></li><li><a href="def.kernel-image-vs.html">线性映射的核</a><span class="lay">layer 10</span></li><li><a href="def.linear-isomorphism.html">线性同构</a><span class="lay">layer 10</span></li><li><a href="def.annihilator.html">零化子</a><span class="lay">layer 11</span></li><li><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a><span class="lay">layer 11</span></li><li><a href="prop.linear-hom-operations.html">线性映射的运算</a><span class="lay">layer 11</span></li><li><a href="prop.linear-inverse.html">线性同构的逆</a><span class="lay">layer 11</span></li><li><a href="def.dual-basis.html">对偶基</a><span class="lay">layer 12</span></li><li><a href="def.nullity.html">零化度</a><span class="lay">layer 12</span></li><li><a href="def.rank.html">秩</a><span class="lay">layer 12</span></li><li><a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a><span class="lay">layer 12</span></li><li><a href="def.quotient-vs.html">商空间</a><span class="lay">layer 15</span></li><li><a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a><span class="lay">layer 20</span></li><li><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a><span class="lay">layer 20</span></li><li><a href="prop.dual-basis-expansion.html">对偶基展开与对偶空间的维数</a><span class="lay">layer 21</span></li><li><a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a><span class="lay">layer 21</span></li><li><a href="prop.isomorphism-dimension.html">同构的维数判据</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a><span class="lay">layer 21</span></li><li><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a><span class="lay">layer 22</span></li><li><a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a><span class="lay">layer 22</span></li><li><a href="thm.quotient-universal-vs.html">商空间的万有性质</a><span class="lay">layer 22</span></li><li><a href="prop.quotient-dimension-vs.html">商空间的维数</a><span class="lay">layer 23</span></li><li><a href="thm.first-iso-vs.html">向量空间的第一同构定理</a><span class="lay">layer 23</span></li><li><a href="thm.rank-nullity.html">秩-零化度定理</a><span class="lay">layer 24</span></li><li><a href="cor.linear-full-rank.html">秩与单满射判据</a><span class="lay">layer 25</span></li><li><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a><span class="lay">layer 26</span></li><li><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a><span class="lay">layer 27</span></li><li><a href="prop.dual-rank.html">对偶映射的像与秩</a><span class="lay">layer 28</span></li><li><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.dual-map">在星图里打开「对偶映射」</a>　·　
+      <a href="../browse/algebra.linmap.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.dual-map.md">Markdown 原文</a>　·　
+      <a href="def.dual-map.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.dual-map</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

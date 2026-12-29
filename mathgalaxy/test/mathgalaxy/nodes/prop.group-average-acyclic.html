@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限群阶可逆时不变量函子正合（The invariants functor is exact when the order of a finite group is invertible） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 G 有限， R 是交换含幺环且 |G| 在 R 中可逆。则取不变量是正合函子，对任意 左 R[G] -模 M 和 n0 有 H^n(G,M)=0 。 · English: The invariants functor is exact when the order of a finite group is invertible">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.group-average-acyclic.html">
+<link rel="alternate" type="text/markdown" href="prop.group-average-acyclic.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.group-average-acyclic.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.group-average-acyclic.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.group-average-acyclic.html">
+<link rel="alternate" hreflang="x-default" href="prop.group-average-acyclic.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="有限群阶可逆时不变量函子正合（The invariants functor is exact when the order of a finite group is invertible） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 G 有限， R 是交换含幺环且 |G| 在 R 中可逆。则取不变量是正合函子，对任意 左 R[G] -模 M 和 n0 有 H^n(G,M)=0 。 · English: The invariants functor is exact when the order of a finite group is invertible">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.group-average-acyclic.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.group-average-acyclic.html#concept","name":"平均法消去高次群上同调","alternateName":"The invariants functor is exact when the order of a finite group is invertible","description":"设 G 有限， R 是交换含幺环且 |G| 在 R 中可逆。则取不变量是正合函子，对任意 左 R[G] -模 M 和 n0 有 H^n(G,M)=0 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.group-average-acyclic.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"群上同调, 不变量"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"群上同调","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.group.html"},{"@type":"ListItem","position":4,"name":"平均法消去高次群上同调","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.group-average-acyclic.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.group.html">群上同调</a><span class="sep">›</span><span aria-current="page">平均法消去高次群上同调</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.group-average-acyclic.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>平均法消去高次群上同调<span class="en" lang="en">The invariants functor is exact when the order of a finite group is invertible</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.group-average-acyclic">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.group-average-acyclic.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">有限群阶可逆时不变量函子正合</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 27</li><li>同调代数</li><li>群上同调</li></ul>
+    <p class="idline"><code>prop.group-average-acyclic</code> · 群上同调 · 不变量</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$G$</span> 有限，<span class="mx">$R$</span> 是交换<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>且 <span class="mx">$|G|$</span> 在 <span class="mx">$R$</span> 中可逆。则<a class="pn-xlink" data-xlink="def.invariant-functor" href="def.invariant-functor.html" title="不变量函子">取不变量</a>是<a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">正合函子</a>，对任意 左 <a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环"><span class="mx">$R[G]$</span></a>-模 <span class="mx">$M$</span> 和 <span class="mx">$n&gt;0$</span> 有 <span class="mx" data-mg-linked-tex="\href{def.group-cohomology.html}{H^n(G,M)}=0" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-cohomology.html&quot;,&quot;target&quot;:&quot;def.group-cohomology&quot;}]">$H^n(G,M)=0$</span>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>平均算子的投影、核以及不变量与余不变量的自然同构见 <a class="pn-xlink" data-xlink="prop.group-average-projection" href="prop.group-average-projection.html" title="群平均投影（Reynolds 算子）">群平均投影（Reynolds 算子）</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$G$</span> be finite, and <span class="mx">$R$</span> a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">commutative unital ring</a> such that <span class="mx">$|G|$</span> is invertible in <span class="mx">$R$</span>. Then <a class="pn-xlink" data-xlink="def.invariant-functor" href="def.invariant-functor.en.html" title="Invariants">taking invariants</a> is an <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.en.html" title="exact functor">exact functor</a>, and for any left <a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.en.html" title="Group Ring"><span class="mx">$R[G]$</span></a>-module <span class="mx">$M$</span> and <span class="mx">$n&gt;0$</span> one has <span class="mx" data-mg-linked-tex="\href{def.group-cohomology.en.html}{H^n(G,M)}=0" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-cohomology.en.html&quot;,&quot;target&quot;:&quot;def.group-cohomology&quot;}]">$H^n(G,M)=0$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For the averaging projection, its kernel, and the natural isomorphism between invariants and coinvariants, see <a class="pn-xlink" data-xlink="prop.group-average-projection" href="prop.group-average-projection.en.html" title="Group averaging projection (Reynolds operator)">Group averaging projection (Reynolds operator)</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.group-average-acyclic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.invariants-evaluation.html">不变量函子的表示</a>、<a href="def.group-cohomology.html">群上同调</a>、<a href="prop.group-average-projection.html">群平均投影（Reynolds 算子）</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.group-average-acyclic.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把任意提升平均为不动提升</div>
+<div data-conclusion="prop.group-average-acyclic"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 有限，<span class="mx">$R$</span> 是交换<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>且 <span class="mx">$|G|$</span> 在 <span class="mx">$R$</span> 中可逆。则<a class="pn-xlink" data-xlink="def.invariant-functor" href="def.invariant-functor.html" title="不变量函子">取不变量</a>是<a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">正合函子</a>，对任意 左 <a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环"><span class="mx">$R[G]$</span></a>-模 <span class="mx">$M$</span> 和 <span class="mx">$n&gt;0$</span> 有 <span class="mx" data-mg-linked-tex="\href{def.group-cohomology.html}{H^n(G,M)}=0" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-cohomology.html&quot;,&quot;target&quot;:&quot;def.group-cohomology&quot;}]">$H^n(G,M)=0$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.invariants-evaluation" href="prop.invariants-evaluation.html" title="不变量函子的表示">不变量函子的表示</a>，<a class="pn-xlink" data-xlink="def.invariant-functor" href="def.invariant-functor.html" title="不变量函子">取不变量</a>保持<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核</a>，因为核中的不动元恰是原模中映到零的不动元。给定满射 <span class="mx">$M\to N$</span> 与 <span class="mx" data-mg-linked-tex="y\in \href{def.invariant-functor.html}{N^G}" data-mg-part-links="[{&quot;href&quot;:&quot;def.invariant-functor.html&quot;,&quot;target&quot;:&quot;def.invariant-functor&quot;}]">$y\in N^G$</span>，选原像 <span class="mx">$x$</span>。由 <a class="pn-xlink" data-xlink="prop.group-average-projection" href="prop.group-average-projection.html" title="群平均投影（Reynolds 算子）">群平均投影（Reynolds 算子）</a>，平均 <span class="mx">$|G|^{-1}\sum_{g\in G}gx$</span> 不变，因为左乘置换求和指标，且其像仍是 <span class="mx">$y$</span>。因此取不变量也保持满射。对<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">内射消解</a>取不变量后在正次仍正合，按定义高次<a class="pn-xlink" data-xlink="def.group-cohomology" href="def.group-cohomology.html" title="群上同调">群上同调</a>为零。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.hg81.028">
+  <div class="edge-line"><span class="edge-head"><a href="def.invariant-functor.html">不变量函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.invariant-functor" href="def.invariant-functor.html" title="不变量函子">取不变量</a>是被研究的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.029">
+  <div class="edge-line"><span class="edge-head"><a href="def.exact-functor.html">正合函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限群阶可逆时该<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>正合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.030">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-cohomology.html">群上同调</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论包括所有正次<a class="pn-xlink" data-xlink="def.group-cohomology" href="def.group-cohomology.html" title="群上同调">群上同调</a>消失。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.031">
+  <div class="edge-line"><span class="edge-head"><a href="def.g-module.html">群模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数为左<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">群环模</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.032">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring.html">环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群阶在系数环中可逆。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>C. A. Weibel, An Introduction to Homological Algebra (1994), Proposition 6.1.10, p. 163; Theorem 6.5.8 and Corollary 6.5.9, p. 180（整数群模的消失；一般系数的正合性由此处平均证明）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">31 个</span></h2><ul class="sibs"><li><a href="def.semidirect-product.html">半直积</a><span class="lay">layer 9</span></li><li><a href="def.g-module.html">群模</a><span class="lay">layer 10</span></li><li><a href="def.crossed-homomorphism.html">交叉同态</a><span class="lay">layer 11</span></li><li><a href="def.invariant-functor.html">不变量函子</a><span class="lay">layer 11</span></li><li><a href="def.group-ring.html">群环</a><span class="lay">layer 13</span></li><li><a href="prop.group-ring-action.html">群模与群环模的对应</a><span class="lay">layer 14</span></li><li><a href="prop.group-ring-inversion.html">群环取逆与反环</a><span class="lay">layer 14</span></li><li><a href="def.group-extension-general.html">群扩张</a><span class="lay">layer 16</span></li><li><a href="def.central-extension.html">中心扩张</a><span class="lay">layer 17</span></li><li><a href="def.cocycle-2.html">二维上圈与上边界</a><span class="lay">layer 17</span></li><li><a href="def.coinvariant-functor.html">余不变量</a><span class="lay">layer 17</span></li><li><a href="def.group-extension.html">阿贝尔核群扩张</a><span class="lay">layer 17</span></li><li><a href="def.bar-resolution.html">标准消解</a><span class="lay">layer 18</span></li><li><a href="prop.group-extension-action.html">阿贝尔核的共轭作用</a><span class="lay">layer 18</span></li><li><a href="prop.semidirect-construction.html">半直积的群结构与内分解</a><span class="lay">layer 20</span></li><li><a href="prop.bar-resolution-exact.html">标准消解的正合性</a><span class="lay">layer 22</span></li><li><a href="prop.group-average-projection.html">群平均投影（Reynolds 算子）</a><span class="lay">layer 22</span></li><li><a href="def.group-homology.html">群同调</a><span class="lay">layer 24</span></li><li><a href="prop.coinvariants-tensor.html">余不变量的张量表达</a><span class="lay">layer 24</span></li><li><a href="def.group-cohomology.html">群上同调</a><span class="lay">layer 25</span></li><li><a href="prop.invariants-evaluation.html">不变量函子的表示</a><span class="lay">layer 26</span></li><li><a href="prop.group-cohom-compute.html">用标准消解计算群上同调</a><span class="lay">layer 30</span></li><li><a href="prop.cocycle-2-quotient.html">二次上圈的商与归一化</a><span class="lay">layer 31</span></li><li><a href="thm.group-cohomology-long-exact.html">群上同调长正合列</a><span class="lay">layer 31</span></li><li><a href="thm.h1-crossed.html">一维上同调与交叉同态</a><span class="lay">layer 31</span></li><li><a href="prop.group-homology-bar.html">标准消解计算群同调</a><span class="lay">layer 32</span></li><li><a href="prop.low-degree-exact.html">低次正合列</a><span class="lay">layer 32</span></li><li><a href="thm.h1-semidirect.html">一维上同调与分裂扩张</a><span class="lay">layer 32</span></li><li><a href="thm.h2-group-extensions.html">二维上同调分类群扩张</a><span class="lay">layer 32</span></li><li><a href="prop.h2-trivial-coefficients.html">平凡系数的二次群上同调</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.group-average-acyclic">在星图里打开「平均法消去高次群上同调」</a>　·　
+      <a href="../browse/hom.group.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.group-average-acyclic.md">Markdown 原文</a>　·　
+      <a href="prop.group-average-acyclic.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.group-average-acyclic</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

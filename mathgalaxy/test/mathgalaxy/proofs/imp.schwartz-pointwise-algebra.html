@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schwartz 空间对线性组合与逐点乘积封闭 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：求导法则 + Schwartz 空间 ⟹ Schwartz 空间对线性组合、逐点乘积与共轭封闭。按 def.schwartz-space 记 pn,k(f)=supx |x|^k |f^(n)(x)| 。对实部、虚部分别求导，得 pn,k(af+bg)≤ |a|pn,k(f)+|b…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.schwartz-pointwise-algebra.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.fourier.html#proofs">Fourier 分析</a><span class="sep">›</span><span aria-current="page">imp.schwartz-pointwise-algebra</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.schwartz-pointwise-algebra</code></p>
+  <h1>Schwartz 空间对线性组合与逐点乘积封闭</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.derivative-rules.html">求导法则</a> <span class="op">+</span> <a href="../nodes/def.schwartz-space.html">Schwartz 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.schwartz-pointwise-algebra.html">Schwartz 空间对线性组合、逐点乘积与共轭封闭</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.derivative-rules.html">求导法则</a> <span class="an-en" lang="en">Rules for differentiation</span> <code>thm.derivative-rules</code>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 为非退化实<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a>，<span class="mx">$x_0\in I$</span>，<span class="mx">$f,g:I\to\mathbb R$</span> 在 <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">可导</a>，<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$c \in \mathbb{R}$</span></a>。在区间端点取相应的<a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">单侧导数</a>。则</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.schwartz-space.html">Schwartz 空间</a> <span class="an-en" lang="en">Schwartz space</span> <code>def.schwartz-space</code>
+  <div class="an-stm"><p><strong>Schwartz 空间</strong>是</p><div class="mx mx-d">$$\mathcal S(\mathbb R)=\Bigl\{f\in C^\infty(\mathbb R;\mathbb C)\ :\ \forall n,k\in\mathbb N_0,\ \ \sup_{x\in\mathbb R}|x|^k\,|f^{(n)}(x)|&lt;\infty\Bigr\}.$$</div><p>这里 <span class="mx">$f$</span> 取<strong><a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ">复值</a></strong>，<span class="mx">$f^{(n)}$</span> 是实变量<a class="pn-xlink" data-xlink="def.number-function" href="../nodes/def.number-function.html" title="函数">复值函数</a>的 <span class="mx">$n$</span> <a class="pn-xlink" data-xlink="def.higher-derivative" href="../nodes/def.higher-derivative.html" title="高阶导数与 C^k">阶导数</a>（对实部、虚部分别求导）。记 <span class="mx">$p_{n,k}(f)=\sup_{x\in\mathbb R}|x|^k|f^{(n)}(x)|$</span>，其中第一个指标是求导次数，第二个指标是权重次数。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.schwartz-pointwise-algebra.html">Schwartz 空间对线性组合、逐点乘积与共轭封闭</a> <span class="an-en" lang="en">Schwartz space is closed under linear combinations, pointwise products and complex conjugation</span> <code>prop.schwartz-pointwise-algebra</code>
+  <div class="an-stm"><div data-conclusion="prop.schwartz-pointwise-algebra"><div lang="zh-CN"><p>若 <span class="mx">$f,g\in\mathcal S(\mathbb R)$</span>，<span class="mx">$a,b\in\mathbb C$</span>，则 <span class="mx">$af+bg$</span> 、逐点乘积 <span class="mx">$fg$</span> 与共轭函数 <span class="mx">$\bar f$</span> 都属于 <span class="mx">$\mathcal S(\mathbb R)$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.schwartz-pointwise-algebra"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx" data-mg-linked-tex="f,g\in\href{../nodes/def.schwartz-space.en.html}{\mathcal S(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.schwartz-space.en.html&quot;,&quot;target&quot;:&quot;def.schwartz-space&quot;}]">$f,g\in\mathcal S(\mathbb R)$</span>, <span class="mx">$a,b\in\mathbb C$</span>, then <span class="mx">$af+bg$</span>, the pointwise product <span class="mx">$fg$</span> and the <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.en.html" title="complex numbers">conjugate function</a> <span class="mx">$\bar f$</span> all belong to <span class="mx" data-mg-linked-tex="\href{../nodes/def.schwartz-space.en.html}{\mathcal S(\mathbb R)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.schwartz-space.en.html&quot;,&quot;target&quot;:&quot;def.schwartz-space&quot;}]">$\mathcal S(\mathbb R)$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Schwartz space is closed under linear combinations and pointwise products</h3><div class="proof" lang="en"><p>According to <a class="pn-xlink" data-xlink="def.schwartz-space" href="../nodes/def.schwartz-space.en.html" title="Schwartz space">Schwartz space</a> write <span class="mx">$p_{n,k}(f)=\sup_x |x|^k |f^{(n)}(x)|$</span>. Differentiate real and imaginary parts separately to get <span class="mx">$p_{n,k}(af+bg)\le |a|p_{n,k}(f)+|b|p_{n,k}(g)$</span>.</p><p>Expand the complex product into real and imaginary parts and apply the product rule of <a class="pn-xlink" data-xlink="thm.derivative-rules" href="../nodes/thm.derivative-rules.en.html" title="rules for differentiation">rules for differentiation</a> repeatedly. Put all the weight on the first factor, obtaining</p><div class="mx mx-d" data-mg-linked-tex="p_{n,k}(fg)\le\sum_{j=0}^n\href{../nodes/def.binomial-coefficient.en.html}{\binom nj} p_{j,k}(f)p_{n-j,0}(g)." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.binomial-coefficient.en.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$$p_{n,k}(fg)\le\sum_{j=0}^n\binom nj p_{j,k}(f)p_{n-j,0}(g).$$</div><p>All terms on the right are finite and both operations preserve smoothness, proving the assertion. Differentiation in the real variable commutes with <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.en.html" title="complex numbers">complex conjugation</a>, so <span class="mx">$\bar f$</span> is smooth and <span class="mx">$p_{n,k}(\bar f)=p_{n,k}(f)$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.schwartz-space" href="../nodes/def.schwartz-space.html" title="Schwartz 空间">Schwartz 空间</a> 记 <span class="mx">$p_{n,k}(f)=\sup_x |x|^k |f^{(n)}(x)|$</span>。对实部、虚部分别求导，得 <span class="mx">$p_{n,k}(af+bg)\le |a|p_{n,k}(f)+|b|p_{n,k}(g)$</span>。</p><p>将复乘积按实部和虚部展开，反复使用 <a class="pn-xlink" data-xlink="thm.derivative-rules" href="../nodes/thm.derivative-rules.html" title="求导法则">求导法则</a> 的乘积法则。将权重全部放到第一因子上，得到</p><div class="mx mx-d" data-mg-linked-tex="p_{n,k}(fg)\le\sum_{j=0}^n\href{../nodes/def.binomial-coefficient.html}{\binom nj} p_{j,k}(f)p_{n-j,0}(g)." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$$p_{n,k}(fg)\le\sum_{j=0}^n\binom nj p_{j,k}(f)p_{n-j,0}(g).$$</div><p>右端各项均有限，且这两种运算都保持光滑性，故结论成立。 又实变量求导与复共轭可交换，故 <span class="mx">$\bar f$</span> 光滑且 <span class="mx">$p_{n,k}(\bar f)=p_{n,k}(f)$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.schwartz-pointwise-algebra">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.schwartz-pointwise-algebra.html#e-imp.schwartz-pointwise-algebra">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.fourier.html#proofs">Fourier 分析 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.schwartz-pointwise-algebra.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

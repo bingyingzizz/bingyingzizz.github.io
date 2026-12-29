@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>绝对收敛级数任意重排后和不变（rearrangement of absolutely convergent series） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (an) 为实数列或复数列， ∑ an 绝对收敛， σ : ℤ0 → ℤ0 为任意双射。则 ∑ aσ(n) 也绝对收敛，且 ∑n=1^∞ aσ(n) = ∑n=1^∞ an · English: rearrangement of absolutely convergent series">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.rearrangement.html">
+<link rel="alternate" type="text/markdown" href="thm.rearrangement.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.rearrangement.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.rearrangement.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.rearrangement.html">
+<link rel="alternate" hreflang="x-default" href="thm.rearrangement.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="绝对收敛级数任意重排后和不变（rearrangement of absolutely convergent series） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (an) 为实数列或复数列， ∑ an 绝对收敛， σ : ℤ0 → ℤ0 为任意双射。则 ∑ aσ(n) 也绝对收敛，且 ∑n=1^∞ aσ(n) = ∑n=1^∞ an · English: rearrangement of absolutely convergent series">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.rearrangement.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.rearrangement.html#concept","name":"重排不变性","alternateName":"rearrangement of absolutely convergent series","description":"设 (an) 为实数列或复数列， ∑ an 绝对收敛， σ : ℤ0 → ℤ0 为任意双射。则 ∑ aσ(n) 也绝对收敛，且 ∑n=1^∞ aσ(n) = ∑n=1^∞ an","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.rearrangement.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 级数, 收敛"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"数项级数的敛散性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html"},{"@type":"ListItem","position":4,"name":"重排不变性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.rearrangement.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">重排不变性</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.rearrangement.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>重排不变性<span class="en" lang="en">rearrangement of absolutely convergent series</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.rearrangement">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.rearrangement.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">绝对收敛级数任意重排后和不变</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 31</li><li>数学分析</li><li>数项级数的敛散性</li></ul>
+    <p class="idline"><code>thm.rearrangement</code> · 定理 · 级数 · 收敛</p>
+    <p class="aka"><span class="aka-k">又称</span>重排不变性</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$(a_n)$</span> 为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列或<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>列，<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> <strong><a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a></strong>，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射"><span class="mx">$\sigma : \mathbb{Z}_{&gt;0} \to \mathbb{Z}_{&gt;0}$</span></a> 为任意<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。则 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_{\sigma(n)}$</span></a> 也绝对收敛，且</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_{\sigma(n)} = \sum_{n=1}^{\infty} a_n$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>任意重排最终都包含原级数的任一有限前缀，余下项对<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a>的影响由绝对值级数的尾和控制。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$(a_n)$</span> be a real or complex sequence for which <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><span class="mx">$\sum a_n$</span></a> <strong>converges absolutely</strong>, and let <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective"><span class="mx">$\sigma : \mathbb{Z}_{&gt;0} \to \mathbb{Z}_{&gt;0}$</span></a> be any bijection. Then <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><span class="mx">$\sum a_{\sigma(n)}$</span></a> also converges absolutely and</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_{\sigma(n)} = \sum_{n=1}^{\infty} a_n$$</div><h3>Notes <span class="abs-state">reviewed</span></h3><p>Every rearrangement eventually includes any fixed finite initial segment of the original series. The absolute tail sum bounds the contribution of the remaining terms.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ell2-hilbert">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ell2-space.html">ℓ²(I)</a> <span class="plus">+</span> <a href="def.hilbert-space.html">Hilbert 空间</a> <span class="plus">+</span> <a href="def.orthonormal-set.html">完备标准正交族</a> <span class="plus">+</span> <a href="thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="plus">+</span> <a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="plus">+</span> <a href="thm.monotone-convergence.html">单调有界定理</a> <span class="plus">+</span> <a href="lem.archimedean.html">Archimedes 性质</a> <span class="plus">+</span> <a href="prop.countable-union.html">至多可数集的可数并</a> <span class="plus">+</span> <a href="def.countable-choice.html">可数选择公理</a> <span class="plus">+</span> <a href="prop.inner-induced-metric.html">内积诱导范数与距离</a> <span class="arrow">⟹</span> <a href="prop.ell2-hilbert.html">平方可和族的可数支撑与完备性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">11 前提</span><a class="edge-perma" href="../proofs/imp.ell2-hilbert.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按阈值计数支撑，在有限坐标上取极限</div>
+<div data-conclusion="prop.ell2-hilbert"><strong>结论</strong><div lang="zh-CN"><p>对任意指标集 <span class="mx">$I$</span>，<a class="pn-xlink" data-xlink="def.ell2-space" href="def.ell2-space.html" title="ℓ²(I)"><span class="mx">$\ell^2(I)$</span></a> 的每个元素只有<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>个非零坐标。<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>级数<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，所得空间是 <a class="pn-xlink" data-xlink="def.hilbert-space" href="def.hilbert-space.html" title="Hilbert 空间">Hilbert 空间</a>，坐标单位向量族 <span class="mx">$(e_i)_{i\in I}$</span> 是一组<a class="pn-xlink" data-xlink="def.orthonormal-set" href="def.orthonormal-set.html" title="完备标准正交族">标准正交基</a>。</p></div></div>
+  <div class="proof"><p>若 <a class="pn-xlink" data-xlink="def.ell2-space" href="def.ell2-space.html" title="ℓ²(I)"><span class="mx">$x\in\ell^2(I)$</span></a>，则 <span class="mx">$|x_i|\ge1/n$</span> 的指标数至多为 <span class="mx">$n^2\|x\|_2^2$</span>，否则选取更多个这样的坐标就会违反<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>上界。每个非零坐标的模都至少为某个 <span class="mx">$1/n$</span>，故这些有限集的并就是支撑。由 <a class="pn-xlink" data-xlink="prop.countable-union" href="prop.countable-union.html" title="至多可数集的可数并">至多可数集的可数并</a>，它<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>。由 <span class="mx">$|x_i+y_i|^2\le2(|x_i|^2+|y_i|^2)$</span> 知空间对加法封闭，数乘封闭直接成立。 在两个支撑的并上求和，由 <span class="mx">$2|x_i\overline{y_i}|\le|x_i|^2+|y_i|^2$</span> 知绝对值的部分和单调有界。由<a class="pn-xlink" data-xlink="thm.monotone-convergence" href="thm.monotone-convergence.html" title="单调有界定理">单调收敛定理</a>和<a class="pn-xlink" data-xlink="thm.absolute-implies-convergent" href="thm.absolute-implies-convergent.html" title="绝对收敛 ⟹ 收敛">绝对收敛判据</a>，<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>级数收敛。由<a class="pn-xlink" data-xlink="thm.rearrangement" href="thm.rearrangement.html" title="重排不变性">重排不变性</a>，和与枚举次序无关。在相关支撑的并上使用同一枚举，有限部分和的线性及共轭对称性传到极限。每个有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上的平方和都不超过枚举所得总和，反向不等式由<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">上确界</a>定义得到，所以 <a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积"><span class="mx">$\langle x,x\rangle=\|x\|_2^2$</span></a>，且仅零向量取零。由 <a class="pn-xlink" data-xlink="prop.inner-induced-metric" href="prop.inner-induced-metric.html" title="内积诱导范数与距离">内积诱导范数与距离</a>，这个内积诱导的范数正是上述范数，两点的距离就是差向量的范数。 设 <span class="mx">$(x^{(m)})$</span> 是 <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="def.metric-cauchy-sequence.html" title="度量 Cauchy 列">Cauchy 列</a>。由于 <span class="mx">$|x_i^{(m)}-x_i^{(n)}|\le\|x^{(m)}-x^{(n)}\|_2$</span>，每个坐标收敛到某个 <span class="mx">$x_i$</span>（<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>分实虚部）。给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$N$</span> 使 <span class="mx">$m,n\ge N$</span> 时两向量之差的范数小于 <span class="mx">$\varepsilon/2$</span>。对任意有限 <span class="mx">$J\subset I$</span>，令 <span class="mx">$m\to\infty$</span> 得 <span class="mx">$\sum_{i\in J}|x_i-x_i^{(n)}|^2\le\varepsilon^2/4$</span>。故 <span class="mx">$x-x^{(n)}$</span> 平方可和，<span class="mx">$x$</span> 也平方可和，且 <span class="mx">$\|x-x^{(n)}\|_2\le\varepsilon/2$</span>。 坐标向量显然<a class="pn-xlink" data-xlink="def.orthonormal-family" href="def.orthonormal-family.html" title="标准正交族">标准正交</a>。由上确界定义取有限 <span class="mx">$J$</span> 使 <span class="mx">$\sum_{i\in J}|x_i|^2&gt;\|x\|_2^2-\varepsilon^2$</span>，则删去 <span class="mx">$J$</span> 外坐标的截断与 <span class="mx">$x$</span> 距离小于 <span class="mx">$\varepsilon$</span>，故<a class="pn-xlink" data-xlink="def.dense-subset" href="def.dense-subset.html" title="拓扑稠密性">稠密</a><a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">张成</a>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.rearrangement">
+  <div class="edge-line"><span class="edge-head"><a href="def.series.html">级数收敛</a>、<a href="def.absolute-convergence.html">绝对收敛</a>、<a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a>、<a href="prop.complex-triangle.html">模长的三角不等式</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.rearrangement.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用绝对值级数的尾和控制重排误差</div>
+<div data-conclusion="thm.rearrangement"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$(a_n)$</span> 为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列或<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>列，<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> <strong><a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a></strong>，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射"><span class="mx">$\sigma : \mathbb{Z}_{&gt;0} \to \mathbb{Z}_{&gt;0}$</span></a> 为任意<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。则 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_{\sigma(n)}$</span></a> 也绝对收敛，且</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_{\sigma(n)} = \sum_{n=1}^{\infty} a_n$$</div></div></div>
+  <div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛"><span class="mx">$\sum |a_n|$</span></a> 收敛。由于 <span class="mx">$\sigma$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，重排后的绝对值<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a>不超过原绝对值级数的和。由 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">级数收敛</a> 中<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">非负级数</a>的上确界表示，重排后的级数仍<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>。</p><p>由 <a class="pn-xlink" data-xlink="thm.absolute-implies-convergent" href="thm.absolute-implies-convergent.html" title="绝对收敛 ⟹ 收敛">绝对收敛 ⟹ 收敛</a>，原级数有和 <span class="mx">$S$</span>。给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$M$</span> 使 <span class="mx">$\sum_{n&gt;M}|a_n|&lt;\varepsilon/2$</span>。记 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$S_M=\sum_{n=1}^M a_n$</span></a>，对尾级数用同一条定理得 <span class="mx">$|S-S_M|&lt;\varepsilon/2$</span>。</p><p>令 <span class="mx">$K=\max_{1\le j\le M}\sigma^{-1}(j)$</span>。每当 <span class="mx">$k\ge K$</span>，重排部分和 <span class="mx">$T_k$</span> 恰含一次原级数的每个前 <span class="mx">$M$</span> 项。由 <a class="pn-xlink" data-xlink="prop.complex-triangle" href="prop.complex-triangle.html" title="模长的三角不等式">模长的三角不等式</a>，</p><div class="mx mx-d">$$|T_k-S_M|\le\sum_{\substack{j\le k\\\sigma(j)&gt;M}} |a_{\sigma(j)}|\le\sum_{n&gt;M}|a_n|&lt;\varepsilon/2.$$</div><p>故 <span class="mx">$|T_k-S|&lt;\varepsilon$</span>，即重排后的和为 <span class="mx">$S$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="derived" id="e-imp.rearrangement-2">
+  <div class="edge-line"><span class="edge-head"><a href="def.series.html">级数收敛</a>、<a href="def.absolute-convergence.html">绝对收敛</a>、<a href="thm.comparison-test.html">比较判别法</a>、<a href="thm.series-linearity.html">收敛级数的线性组合</a>、<a href="def.complex.html">复数 ℂ</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推论</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.rearrangement-2.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">分别对实部、虚部作正负部分解</div>
+<div data-conclusion="thm.rearrangement"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$(a_n)$</span> 为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列或<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>列，<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> <strong><a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a></strong>，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射"><span class="mx">$\sigma : \mathbb{Z}_{&gt;0} \to \mathbb{Z}_{&gt;0}$</span></a> 为任意<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。则 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_{\sigma(n)}$</span></a> 也绝对收敛，且</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_{\sigma(n)} = \sum_{n=1}^{\infty} a_n$$</div></div></div>
+  <div class="proof"><p>先设 <span class="mx">$b_n\ge0$</span>。对每个 <span class="mx">$k$</span> 令 <span class="mx">$J=\max_{1\le j\le k}\sigma(j)$</span>，则 <span class="mx">$\sum_{j=1}^k b_{\sigma(j)}\le\sum_{j=1}^J b_j$</span>。由 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">级数收敛</a> 对部分和取上确界，再对逆排列作反向比较，得到 <span class="mx">$\sum b_{\sigma(j)}=\sum b_j$</span>。特别地，取 <span class="mx">$b_j=|a_j|$</span>，据 <a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a> 重排后仍<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>。</p><p>由 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数 ℂ</a>，对 <span class="mx">$u_j=\operatorname{Re}a_j$</span> 或 <span class="mx">$u_j=\operatorname{Im}a_j$</span>，令 <span class="mx">$u_j^\pm=\max\{\pm u_j,0\}$</span>，则 <span class="mx">$0\le u_j^\pm\le |a_j|$</span>。由 <a class="pn-xlink" data-xlink="thm.comparison-test" href="thm.comparison-test.html" title="比较判别法">比较判别法</a>，两个<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">非负级数</a> <a class="pn-xlink" data-xlink="def.series-positive-negative-part" href="def.series-positive-negative-part.html" title="级数的正部与负部"><span class="mx">$\sum u_j^\pm$</span></a> 都收敛，且由上段各自的和在重排下不变。由 <a class="pn-xlink" data-xlink="thm.series-linearity" href="thm.series-linearity.html" title="收敛级数的线性组合">收敛级数的线性组合</a> 将它们相减，得到 <span class="mx">$\sum u_{\sigma(j)}=\sum u_j$</span>。</p><p>于是原部分和与重排部分和的实部趋于同一个数，虚部也如此。由模的公式 <span class="mx">$|x+iy|=\sqrt{x^2+y^2}$</span>，两个<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和数列</a>趋于同一<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>。<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列是虚部恒为零的情形。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.5f3-real-rearrangement">
+  <div class="edge-line"><span class="edge-head"><a href="def.real.html">实数系 ℝ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>项的正负号可以不同，重排时用绝对值控制尚未计入的项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.5f3-complex-rearrangement">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>项的次序改变后，用模估计两个部分和之差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.5f3-bijection-rearrangement">
+  <div class="edge-line"><span class="edge-head"><a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>集上的双射保证每个原下标都恰好出现一次。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.5f3-series-rearrangement">
+  <div class="edge-line"><span class="edge-head"><a href="def.series.html">级数收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>重排后取极限的是按新顺序形成的部分和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.5f3-absolute-convergence-rearrangement">
+  <div class="edge-line"><span class="edge-head"><a href="def.absolute-convergence.html">绝对收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>绝对值级数的尾和控制任意重排中来自原尾部的有限项之和。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudin, Principles of Mathematical Analysis, Ch. 3</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.bernoulli-number.html">伯努利数</a><span class="lay">layer 9</span></li><li><a href="prop.bernoulli-identities.html">Bernoulli 数的生成函数与多项式恒等式</a><span class="lay">layer 15</span></li><li><a href="def.infinite-product.html">无穷乘积的收敛</a><span class="lay">layer 20</span></li><li><a href="def.absolute-convergence.html">绝对收敛</a><span class="lay">layer 22</span></li><li><a href="def.series-positive-negative-part.html">级数的正部与负部</a><span class="lay">layer 22</span></li><li><a href="thm.series-grouping.html">收敛级数的加括号定理</a><span class="lay">layer 22</span></li><li><a href="def.conditional-convergence.html">条件收敛</a><span class="lay">layer 23</span></li><li><a href="def.infinite-product-complex.html">复数无穷乘积的收敛</a><span class="lay">layer 23</span></li><li><a href="thm.product-necessary.html">无穷乘积收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="thm.series-linearity.html">收敛级数的线性组合</a><span class="lay">layer 23</span></li><li><a href="thm.series-term-zero.html">级数收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="prop.root-test-infinitely-often.html">根值判别法的发散准则（无穷多项）</a><span class="lay">layer 24</span></li><li><a href="thm.geometric-series.html">几何级数</a><span class="lay">layer 24</span></li><li><a href="thm.comparison-test.html">比较判别法</a><span class="lay">layer 26</span></li><li><a href="prop.ratio-comparison-test.html">比值比较判别法</a><span class="lay">layer 27</span></li><li><a href="prop.ratio-test-eventual.html">比值判别法（最终控制与上下极限形式）</a><span class="lay">layer 27</span></li><li><a href="thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a><span class="lay">layer 27</span></li><li><a href="thm.cauchy-condensation.html">Cauchy 凝聚判别法</a><span class="lay">layer 27</span></li><li><a href="thm.kummer.html">Kummer 判别法</a><span class="lay">layer 27</span></li><li><a href="thm.root-test.html">根值判别法</a><span class="lay">layer 27</span></li><li><a href="thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a><span class="lay">layer 28</span></li><li><a href="thm.p-series.html">p-级数</a><span class="lay">layer 28</span></li><li><a href="thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.ratio-test.html">比值判别法（d'Alembert）</a><span class="lay">layer 29</span></li><li><a href="thm.riemann-rearrangement.html">Riemann 重排定理</a><span class="lay">layer 29</span></li><li><a href="lem.abel-summation.html">Abel 求和（分部求和）</a><span class="lay">layer 30</span></li><li><a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a><span class="lay">layer 30</span></li><li><a href="lem.abel-inequality.html">Abel 不等式</a><span class="lay">layer 31</span></li><li><a href="thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.integral-test.html">积分判别法</a><span class="lay">layer 31</span></li><li><a href="thm.series-product.html">Cauchy 乘积</a><span class="lay">layer 31</span></li><li><a href="thm.leibniz-alternating-series.html">交错级数的 Leibniz 判别法</a><span class="lay">layer 32</span></li><li><a href="thm.euler-maclaurin.html">欧拉–麦克劳林公式</a><span class="lay">layer 33</span></li><li><a href="prop.log-quadratic-series-criterion.html">对数二次判据</a><span class="lay">layer 35</span></li><li><a href="thm.bertrand-test.html">贝特朗判别法（Bertrand）</a><span class="lay">layer 35</span></li><li><a href="thm.product-log.html">正项无穷乘积的对数判据</a><span class="lay">layer 35</span></li><li><a href="thm.raabe-test.html">拉阿伯判别法（Raabe）</a><span class="lay">layer 35</span></li><li><a href="thm.gauss-test.html">Gauss 判别法</a><span class="lay">layer 36</span></li><li><a href="thm.positive-product.html">非负增量无穷乘积判据</a><span class="lay">layer 36</span></li><li><a href="thm.series-square-and-product-equiconvergence.html">平方项级数与无穷乘积同敛散</a><span class="lay">layer 36</span></li><li><a href="cor.gauss-test-ratio-limit.html">带首项常数的 Gauss 判别法</a><span class="lay">layer 37</span></li><li><a href="thm.infinite-product-absolute-convergence.html">无穷乘积的绝对收敛充分判据</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.rearrangement">在星图里打开「重排不变性」</a>　·　
+      <a href="../browse/analysis.series.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.rearrangement.md">Markdown 原文</a>　·　
+      <a href="thm.rearrangement.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.rearrangement</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

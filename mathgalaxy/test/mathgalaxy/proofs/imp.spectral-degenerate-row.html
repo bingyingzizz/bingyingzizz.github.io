@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>确定稳定项和唯一可能的非零分次片 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：谱序列 + 过滤 ⟹ 单行或单列谱序列的退化。第 s 页的微分次数为 (s,1-s) 。当只剩 p=0 列且 s≥1 时，它改变列号；只剩 q=0 行且 s≥2 时，它改变行号。故进出所剩各项的微分均为零，后续各页也一样。固定总次数 n ，唯一可能非零的分次片为 Gr^aH^n…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.spectral-degenerate-row.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.spectral.html#proofs">过滤与谱序列</a><span class="sep">›</span><span aria-current="page">imp.spectral-degenerate-row</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.spectral-degenerate-row</code></p>
+  <h1>确定稳定项和唯一可能的非零分次片</h1>
+  <p class="pf-rel big"><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">+</span> <a href="../nodes/def.filtration.html">过滤</a> <span class="op">⟹</span> <a href="../nodes/prop.spectral-degenerate-row.html">单行或单列谱序列的退化</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="an-en" lang="en">Spectral sequence</span> <code>def.spectral-sequence</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.abelian-category" href="../nodes/def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>中的<a class="pn-xlink" data-xlink="def.cohomology" href="../nodes/def.cohomology.html" title="同调">上同调</a>型谱序列由下列数据组成：</p><ol><li value="1">各页的双分次对象 <span class="mx">$E_r^{p,q}$</span>（<span class="mx">$p,q\in\mathbb Z$</span>、<span class="mx">$r\ge r_0$</span>）及满足 <span class="mx">$d_r^2=0$</span> 的微分</li></ol><div class="mx mx-d">$$d^{p,q}_{r} : E^{p,q}_{r} \longrightarrow E^{p+r,\, q-r+1}_{r}$$</div><ol><li value="2">逐页指定的<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a> <span class="mx">$E^{p,q}_{r+1}\cong\ker d^{p,q}_r/\operatorname{im}d^{p-r,q+r-1}_r$</span>。</li></ol><p>若每个固定位置的进出微分从某一页起都为零，由指定同构得到稳定值 <span class="mx">$E_\infty^{p,q}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.filtration.html">过滤</a> <span class="an-en" lang="en">Filtration</span> <code>def.filtration</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是<a class="pn-xlink" data-xlink="def.abelian-category" href="../nodes/def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>。<span class="mx">$M \in \mathcal{A}$</span> 上的（<strong>递降</strong>）<strong>过滤</strong>是 <span class="mx">$M$</span> 的<a class="pn-xlink" data-xlink="def.subobject" href="../nodes/def.subobject.html" title="子对象">子对象</a>沿 <a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集"><span class="mx">$(\mathbb{Z}, \ge)$</span></a> 的图：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.spectral-degenerate-row.html">单行或单列谱序列的退化</a> <span class="an-en" lang="en">A degenerate row of a spectral sequence</span> <code>prop.spectral-degenerate-row</code>
+  <div class="an-stm"><div data-conclusion="prop.spectral-degenerate-row"><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.spectral-sequence-convergence" href="../nodes/def.spectral-sequence-convergence.html" title="谱序列的收敛"><span class="mx">$E^{p,q}_{r} \implies H^{p+q}$</span></a> 是<a class="pn-xlink" data-xlink="def.spectral-sequence-convergence" href="../nodes/def.spectral-sequence-convergence.html" title="谱序列的收敛">收敛</a>的<a class="pn-xlink" data-xlink="def.first-quadrant-spectral-sequence" href="../nodes/def.first-quadrant-spectral-sequence.html" title="第一象限谱序列">第一象限上同调谱序列</a>，极限<a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.html" title="过滤">过滤</a>穷尽且分离。若对某个 <span class="mx">$r \ge 1$</span> 有</p><div class="mx mx-d">$$p \ne 0 \implies E^{p,q}_{r} = 0 \qquad (\forall q),$$</div><p>则对一切 <span class="mx">$q$</span>：<span class="mx">$E^{0,q}_{r} \cong H^{q}$</span>。</p><p>对偶地，若某个 <span class="mx">$r \ge 2$</span> 满足 <span class="mx">$q \ne 0 \implies E^{p,q}_{r} = 0$</span>（<span class="mx">$\forall p$</span>），则对一切 <span class="mx">$p$</span>：<span class="mx">$E^{p,0}_{r} \cong H^{p}$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.spectral-degenerate-row"><strong>Conclusion</strong><div lang="en"><p>Let <a class="pn-xlink" data-xlink="def.spectral-sequence-convergence" href="../nodes/def.spectral-sequence-convergence.en.html" title="Convergence of spectral sequences"><span class="mx">$E^{p,q}_{r} \implies H^{p+q}$</span></a> be a convergent first-quadrant cohomological spectral sequence with exhaustive and separated filtration on the abutment. Suppose that for some <span class="mx">$r \ge 1$</span> we have</p><div class="mx mx-d">$$p \ne 0 \implies E^{p,q}_{r} = 0 \qquad (\forall q),$$</div><p>Then for every <span class="mx">$q$</span> we have <span class="mx">$E^{0,q}_{r} \cong H^{q}$</span>.</p><p>Dually, if for some <span class="mx">$r \ge 2$</span> we have <span class="mx">$q \ne 0 \implies E^{p,q}_{r} = 0$</span> (<span class="mx">$\forall p$</span>), then for every <span class="mx">$p$</span> we have <span class="mx">$E^{p,0}_{r} \cong H^{p}$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Identifying the stable terms and the only potentially nonzero graded piece</h3><div class="proof" lang="en"><p>The differential on page <span class="mx">$s$</span> has bidegree <span class="mx">$(s,1-s)$</span>. If only column <span class="mx">$p=0$</span> survives and <span class="mx">$s\ge1$</span>, it changes the column. If only row <span class="mx">$q=0$</span> survives and <span class="mx">$s\ge2$</span>, it changes the row. Thus all incoming and outgoing differentials at surviving terms vanish, and the same holds on subsequent pages. For fixed total degree <span class="mx">$n$</span> the only potentially nonzero graded piece is <span class="mx">$\operatorname{Gr}^aH^n$</span> with <span class="mx">$a=0,n$</span> in the two cases respectively. Vanishing of all other pieces makes the filtration constant separately over <span class="mx">$p\le a$</span> and <span class="mx">$p\ge a+1$</span>. Exhaustiveness gives <span class="mx">$F^aH^n=H^n$</span> and separatedness gives <span class="mx">$F^{a+1}H^n=0$</span>. Thus the stable term is naturally isomorphic to <span class="mx">$H^n$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>第 <span class="mx">$s$</span> 页的<a class="pn-xlink" data-xlink="def.spectral-sequence" href="../nodes/def.spectral-sequence.html" title="谱序列">微分</a>次数为 <span class="mx">$(s,1-s)$</span>。当只剩 <span class="mx">$p=0$</span> 列且 <span class="mx">$s\ge1$</span> 时，它改变列号；只剩 <span class="mx">$q=0$</span> 行且 <span class="mx">$s\ge2$</span> 时，它改变行号。故进出所剩各项的微分均为零，后续各页也一样。固定总次数 <span class="mx">$n$</span>，唯一可能非零的<a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.html" title="过滤">分次片</a>为 <span class="mx">$\operatorname{Gr}^aH^n$</span>，两种情形分别取 <span class="mx">$a=0,n$</span>。其余分次片为零使<a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.html" title="过滤">过滤</a>在 <span class="mx">$p\le a$</span> 和 <span class="mx">$p\ge a+1$</span> 两段分别恒定。穷尽性给出 <span class="mx">$F^aH^n=H^n$</span>，分离性给出 <span class="mx">$F^{a+1}H^n=0$</span>，所以稳定项<a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.html" title="自然变换">自然同构</a>于 <span class="mx">$H^n$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.spectral-degenerate-row">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.spectral-degenerate-row.html#e-imp.spectral-degenerate-row">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.spectral.html#proofs">过滤与谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.spectral-degenerate-row.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

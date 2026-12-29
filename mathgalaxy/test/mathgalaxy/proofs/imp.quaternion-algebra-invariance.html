@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>换基验证关系 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：四元数代数的构造与唯一性 ⟹ 四元数代数的参数变换。在 (a,b)F 中， ci 与 dj 的平方分别为 ac^2 与 bd^2 ，二者反交换，且 1,ci,dj,cdij 是原基逐项乘非零标量所得的基。由四元数代数的构造与唯一性，从 (ac^2,bd^2)F 到 (a,b)F 有…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.quaternion-algebra-invariance.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.algebra-representations.html#proofs">代数表示与结构分解</a><span class="sep">›</span><span aria-current="page">imp.quaternion-algebra-invariance</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.quaternion-algebra-invariance</code></p>
+  <h1>换基验证关系</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.quaternion-model.html">四元数代数的构造与唯一性</a> <span class="op">⟹</span> <a href="../nodes/prop.quaternion-algebra-invariance.html">四元数代数的参数变换</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.quaternion-model.html">四元数代数的构造与唯一性</a> <span class="an-en" lang="en">Construction and uniqueness of quaternion algebras</span> <code>prop.quaternion-model</code>
+  <div class="an-stm"><p>在<a class="pn-xlink" data-xlink="def.characteristic" href="../nodes/def.characteristic.html" title="域的特征">特征</a>不为 <span class="mx">$2$</span> 的域 <span class="mx">$F$</span> 上，给定 <span class="mx">$a,b\in F^\times$</span>，<a class="pn-xlink" data-xlink="def.quaternion-algebra" href="../nodes/def.quaternion-algebra.html" title="广义四元数代数">四元数代数</a> <span class="mx">$(a,b)_F$</span> 存在。两个模型间有唯一将指定生成元 <span class="mx">$i,j$</span> 分别对应的 <span class="mx">$F$</span>-代数同构。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.quaternion-algebra-invariance.html">四元数代数的参数变换</a> <span class="an-en" lang="en">Changing the parameters of a quaternion algebra</span> <code>prop.quaternion-algebra-invariance</code>
+  <div class="an-stm"><div data-conclusion="prop.quaternion-algebra-invariance"><div lang="zh-CN"><p>对 <span class="mx">$a,b,c,d\in F^{\times}$</span>（<a class="pn-xlink" data-xlink="def.characteristic" href="../nodes/def.characteristic.html" title="域的特征">特征</a>不为 <span class="mx">$2$</span>）有 <span class="mx">$F$</span>-代数同构 <span class="mx">$(a,b)_F\cong(ac^2,bd^2)_F$</span> 与 <span class="mx">$(a,b)_F\cong(b,a)_F$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.quaternion-algebra-invariance"><strong>Conclusion</strong><div lang="en"><p>For <span class="mx">$a,b,c,d\in F^{\times}$</span> (characteristic not <span class="mx">$2$</span>) there are <span class="mx">$F$</span>-algebra isomorphisms <span class="mx">$(a,b)_F\cong(ac^2,bd^2)_F$</span> and <span class="mx">$(a,b)_F\cong(b,a)_F$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Verify the relations by a change of basis</h3><div class="proof" lang="en"><p>In <span class="mx">$(a,b)_F$</span>, the elements <span class="mx">$ci$</span> and <span class="mx">$dj$</span> have squares <span class="mx">$ac^2$</span> and <span class="mx">$bd^2$</span>, respectively. They anticommute, and <span class="mx">$1,ci,dj,cdij$</span> form a basis obtained by rescaling each vector of the original basis by a nonzero scalar. By the <a class="pn-xlink" data-xlink="prop.quaternion-model" href="../nodes/prop.quaternion-model.en.html" title="Construction and uniqueness of quaternion algebras">construction and uniqueness of quaternion algebras</a>, there is an isomorphism from <span class="mx">$(ac^2,bd^2)_F$</span> to <span class="mx">$(a,b)_F$</span> sending the two specified generators to <span class="mx">$ci,dj$</span>, respectively. Its inverse gives the first isomorphism. After interchanging the generators, <span class="mx">$j,i$</span> have squares <span class="mx">$b,a$</span>, respectively, and still anticommute. Since <span class="mx">$ji=-ij$</span>, the elements <span class="mx">$1,j,i,ji$</span> also form a basis. The same argument gives the second isomorphism. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>在 <span class="mx">$(a,b)_F$</span> 中，<span class="mx">$ci$</span> 与 <span class="mx">$dj$</span> 的平方分别为 <span class="mx">$ac^2$</span> 与 <span class="mx">$bd^2$</span>，二者反交换，且 <span class="mx">$1,ci,dj,cdij$</span> 是原基逐项乘非零标量所得的基。由<a class="pn-xlink" data-xlink="prop.quaternion-model" href="../nodes/prop.quaternion-model.html" title="四元数代数的构造与唯一性">四元数代数的构造与唯一性</a>，从 <span class="mx">$(ac^2,bd^2)_F$</span> 到 <span class="mx">$(a,b)_F$</span> 有将两个指定生成元分别送到 <span class="mx">$ci,dj$</span> 的同构。取逆便得第一个同构。交换生成元后，<span class="mx">$j,i$</span> 的平方分别为 <span class="mx">$b,a$</span>，仍反交换，且 <span class="mx">$ji=-ij$</span>，故 <span class="mx">$1,j,i,ji$</span> 也是基。同理得第二个同构。 ∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.quaternion-algebra-invariance">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.quaternion-algebra-invariance.html#e-imp.quaternion-algebra-invariance">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.algebra-representations.html#proofs">代数表示与结构分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.quaternion-algebra-invariance.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

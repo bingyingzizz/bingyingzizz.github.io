@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>结构群、配丛与正交约化（Structure groups, associated bundles and orthogonal reductions） · 数学星图 MathGalaxy</title>
+<meta name="description" content="满足上闭链条件的转移函数能粘合出纤维丛。若它们由 G 值粘合数据 gij 经 G 在 F 上的左作用给出，则以左乘代替该作用可粘合出主 G -丛 P ，原丛同构于配丛 P×G F 。反过来，主 G -丛 P 的局部截面给每个配丛 P×G F 配上 G 值粘合数据。 对秩 k 实光滑向量丛，把相互之间仍由正交矩阵换… · English: Structure groups, associated bundles and orthogonal reductions">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.structure-group-associated.html">
+<link rel="alternate" type="text/markdown" href="prop.structure-group-associated.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.structure-group-associated.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.structure-group-associated.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.structure-group-associated.html">
+<link rel="alternate" hreflang="x-default" href="prop.structure-group-associated.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="结构群、配丛与正交约化（Structure groups, associated bundles and orthogonal reductions） · 数学星图 MathGalaxy">
+<meta property="og:description" content="满足上闭链条件的转移函数能粘合出纤维丛。若它们由 G 值粘合数据 gij 经 G 在 F 上的左作用给出，则以左乘代替该作用可粘合出主 G -丛 P ，原丛同构于配丛 P×G F 。反过来，主 G -丛 P 的局部截面给每个配丛 P×G F 配上 G 值粘合数据。 对秩 k 实光滑向量丛，把相互之间仍由正交矩阵换… · English: Structure groups, associated bundles and orthogonal reductions">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.structure-group-associated.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.structure-group-associated.html#concept","name":"由转移函数粘合主丛","alternateName":"Structure groups, associated bundles and orthogonal reductions","description":"满足上闭链条件的转移函数能粘合出纤维丛。若它们由 G 值粘合数据 gij 经 G 在 F 上的左作用给出，则以左乘代替该作用可粘合出主 G -丛 P ，原丛同构于配丛 P×G F 。反过来，主 G -丛 P 的局部截面给每个配丛 P×G F 配上 G 值粘合数据。 对秩 k 实光滑向量丛，把相互之间仍由正交矩阵换…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.structure-group-associated.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"主丛, 结构群"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"丛的示性类","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.characteristic.html"},{"@type":"ListItem","position":4,"name":"由转移函数粘合主丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.structure-group-associated.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.characteristic.html">丛的示性类</a><span class="sep">›</span><span aria-current="page">由转移函数粘合主丛</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.structure-group-associated.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>由转移函数粘合主丛<span class="en" lang="en">Structure groups, associated bundles and orthogonal reductions</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.structure-group-associated">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.structure-group-associated.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">结构群、配丛与正交约化</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 35</li><li>微分几何</li><li>丛的示性类</li></ul>
+    <p class="idline"><code>prop.structure-group-associated</code> · 主丛 · 结构群</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>满足上闭链条件的<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>能粘合出<a class="pn-xlink" data-xlink="def.fiber-bundle" href="def.fiber-bundle.html" title="纤维丛">纤维丛</a>。若它们由 <span class="mx">$G$</span> 值<a class="pn-xlink" data-xlink="def.structure-group" href="def.structure-group.html" title="结构群">粘合数据</a> <span class="mx">$g_{ij}$</span> 经 <span class="mx">$G$</span> 在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>给出，则以左乘代替该作用可粘合出主 <span class="mx">$G$</span>-丛 <span class="mx">$P$</span>，原丛同构于<a class="pn-xlink" data-xlink="def.associated-bundle" href="def.associated-bundle.html" title="配丛">配丛</a> <span class="mx">$P\times_G F$</span>。反过来，主 <span class="mx">$G$</span>-丛 <span class="mx">$P$</span> 的局部截面给每个配丛 <span class="mx">$P\times_G F$</span> 配上 <span class="mx">$G$</span> 值粘合数据。</p><p>对秩 <span class="mx">$k$</span> 实光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>，把相互之间仍由正交矩阵换图的局部标架视为同一个约化，则选定到 <span class="mx">$\mathrm O(k)$</span> 的约化等价于选定<a class="pn-xlink" data-xlink="prop.bundle-metric" href="prop.bundle-metric.html" title="纤维度量的存在性">纤维度量</a>。在<a class="pn-xlink" data-xlink="def.paracompact" href="def.paracompact.html" title="仿紧空间">仿紧</a><a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>上总可做到。</p>
+  </section>
+
+  
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Transition functions satisfying the cocycle condition can be used to glue a fiber bundle. If they arise from <span class="mx">$G$</span>-valued gluing data <span class="mx">$g_{ij}$</span> via the left action of <span class="mx">$G$</span> on <span class="mx">$F$</span>, replacing this action by left multiplication gives a principal <span class="mx">$G$</span>-bundle <span class="mx">$P$</span>, and the original bundle is isomorphic to the associated bundle <span class="mx">$P\times_G F$</span>. Conversely, local sections of a principal <span class="mx">$G$</span>-bundle <span class="mx">$P$</span> supply <span class="mx">$G$</span>-valued gluing data for each associated bundle <span class="mx">$P\times_G F$</span>.</p><p>For a smooth real vector bundle of rank <span class="mx">$k$</span>, identify local frame systems related by orthogonal transition matrices as the same reduction. Choosing a reduction to <span class="mx">$\mathrm O(k)$</span> is equivalent to choosing a fiber metric. On a paracompact smooth manifold this can always be done.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.frame-associated-equivalence">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.frame-bundle.html">帧丛</a> <span class="plus">+</span> <a href="prop.associated-bundle-sections.html">配丛的局部平凡化与截面</a> <span class="plus">+</span> <a href="def.principal-bundle.html">主丛</a> <span class="arrow">⟹</span> <a href="prop.frame-associated-equivalence.html">帧丛与标准表示配丛互逆</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.frame-associated-equivalence.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用帧的求值映射还原原丛</div>
+<div data-conclusion="prop.frame-associated-equivalence"><strong>结论</strong><div lang="zh-CN"><p>固定底流形和 <span class="mx">$G=\mathrm{GL}(k,\mathbb R)$</span>。秩 <span class="mx">$k$</span> 实<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a> <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.frame-bundle" href="def.frame-bundle.html" title="帧丛">帧丛</a>为主 <span class="mx">$G$</span>-丛，维数为 <span class="mx">$\dim M+k^2$</span>。对主 <span class="mx">$G$</span>-丛 <span class="mx">$P$</span> 及标准表示有<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$\mathrm{Fr}(E)\times_G\mathbb R^k\simeq E,\qquad P\simeq\mathrm{Fr}(P\times_G\mathbb R^k).$$</div><p>这里两类丛的映射均取覆盖底空间恒等映射的丛同构。</p></div></div>
+  <div class="proof"><p>把同一点上的<a class="pn-xlink" data-xlink="def.frame-bundle" href="def.frame-bundle.html" title="帧丛">帧</a>看成<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a> <span class="mx">$u,v$</span>，则 <span class="mx">$uA=v$</span> 的唯一解为 <span class="mx">$A=u^{-1}v$</span>，所以每条纤维确实是<a class="pn-xlink" data-xlink="def.torsor" href="def.torsor.html" title="群挠集">右挠集</a>。在<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>坐标中帧是<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a> <span class="mx">$A$</span>，换图为 <span class="mx">$A_i=g_{ij}A_j$</span>，与右乘交换。这正是 <a class="pn-xlink" data-xlink="prop.structure-group-associated" href="prop.structure-group-associated.html" title="由转移函数粘合主丛">由转移函数粘合主丛</a> 中以左乘粘合所得<a class="pn-xlink" data-xlink="def.principal-bundle" href="def.principal-bundle.html" title="主丛">主丛</a>的坐标，故帧坐标给出光滑结构和主丛<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">平凡化</a>，维数由可逆矩阵集为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>得到。第一同构取 <span class="mx">$[u,v]\mapsto u(v)$</span>，因 <span class="mx">$(ug)(g^{-1}v)=u(v)$</span> 而良定义，局部逆为 <span class="mx">$w\mapsto[s_i(b),w_i]$</span>。第二同构取 <span class="mx">$u\mapsto(v\mapsto[u,v])$</span>，在 <span class="mx">$u=s_i(b)g$</span> 的坐标中就是矩阵 <span class="mx">$g$</span>，故为光滑右等变同构。向量丛同构将帧送到复合帧，主丛同构作用于<a class="pn-xlink" data-xlink="def.associated-bundle" href="def.associated-bundle.html" title="配丛">配丛</a>的第一分量，代入两公式即验证自然性。一般线性丛映射可能将帧送到线性相关组。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.bundle-structure-from-trivializations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.vector-bundle.html">向量丛</a> <span class="plus">+</span> <a href="def.transition-function.html">转移函数</a> <span class="arrow">⟹</span> <a href="lem.bundle-structure-from-trivializations.html">由局部纤维坐标构造向量丛</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.bundle-structure-from-trivializations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由相容局部积粘合，再搬回指定纤维</div>
+<div data-conclusion="lem.bundle-structure-from-trivializations"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 是光滑流形，<span class="mx">$\mathbb K=\mathbb R$</span> 或 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a>。对每个 <span class="mx">$p\in M$</span> 给定 <span class="mx">$r$</span> 维 <span class="mx">$\mathbb K$</span> 线性空间 <span class="mx">$F_p$</span>，并给定开覆盖 <span class="mx">$(U_\alpha)$</span>。在 <span class="mx">$p\in U_\alpha$</span> 时给定<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a> <span class="mx">$L_{\alpha,p}:F_p\to\mathbb K^r$</span>，使所有 <span class="mx">$G_{\alpha\beta}(p)=L_{\alpha,p}L_{\beta,p}^{-1}$</span> 都是光滑矩阵值函数。则 <span class="mx">$F=\bigsqcup_{p\in M}F_p$</span> 有唯一的拓扑及光滑结构，使其作为投影到 <span class="mx">$M$</span> 的<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">光滑向量丛</a>，以 <span class="mx">$v\in F_p\mapsto(p,L_{\alpha,p}v)$</span> 为<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>。这里复<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>使用底层实光滑结构。</p></div></div>
+  <div class="proof"><p>由定义，<span class="mx">$G_{\alpha\alpha}=I$</span> 且三重交上 <span class="mx">$G_{\alpha\beta}G_{\beta\gamma}=G_{\alpha\gamma}$</span>，并且换图 <span class="mx">$(p,v)\mapsto(p,G_{\alpha\beta}(p)v)$</span> 光滑，其反向换图由 <span class="mx">$G_{\beta\alpha}$</span> 给出，也是光滑的。由 <a class="pn-xlink" data-xlink="prop.structure-group-associated" href="prop.structure-group-associated.html" title="由转移函数粘合主丛">由转移函数粘合主丛</a> 的粘合构造，将这些局部积粘成光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a> <span class="mx">$Q$</span>。对 <span class="mx">$v\in F_p$</span>，令其对应于 <span class="mx">$(p,L_{\alpha,p}v)$</span> 在 <span class="mx">$Q$</span> 中的等价类；换用另一指标时等价类不变，每个纤维上的坐标为线性同构，故这给出保持底点的双射 <span class="mx">$F\to Q$</span>。将 <span class="mx">$Q$</span> 的拓扑与光滑结构沿双射搬回，所得局部平凡化正是指定的各 <span class="mx">$L_\alpha$</span>。指定的局部平凡化覆盖全空间，拓扑由这些局部积的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>决定，光滑图册也由它们和底流形的图卡决定，所以这两种结构唯一。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.structure-group-associated">
+  <div class="edge-line"><span class="edge-head"><a href="def.structure-group.html">结构群</a>、<a href="def.transition-function.html">转移函数</a>、<a href="def.principal-bundle.html">主丛</a>、<a href="prop.principal-bundle-transitions.html">主丛的转移函数</a>、<a href="prop.associated-bundle-sections.html">配丛的局部平凡化与截面</a>、<a href="prop.second-countable-consequences.html">第二可数空间的可分性与 Lindelöf 性</a>、<a href="prop.bundle-metric.html">纤维度量的存在性</a>、<a href="thm.gram-schmidt.html">Gram–Schmidt 正交化</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.structure-group-associated.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按转移函数粘合局部积并构造配丛</div>
+<div data-conclusion="prop.structure-group-associated"><strong>结论</strong><div lang="zh-CN"><p>满足上闭链条件的<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>能粘合出<a class="pn-xlink" data-xlink="def.fiber-bundle" href="def.fiber-bundle.html" title="纤维丛">纤维丛</a>。若它们由 <span class="mx">$G$</span> 值<a class="pn-xlink" data-xlink="def.structure-group" href="def.structure-group.html" title="结构群">粘合数据</a> <span class="mx">$g_{ij}$</span> 经 <span class="mx">$G$</span> 在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>给出，则以左乘代替该作用可粘合出主 <span class="mx">$G$</span>-丛 <span class="mx">$P$</span>，原丛同构于<a class="pn-xlink" data-xlink="def.associated-bundle" href="def.associated-bundle.html" title="配丛">配丛</a> <span class="mx">$P\times_G F$</span>。反过来，主 <span class="mx">$G$</span>-丛 <span class="mx">$P$</span> 的局部截面给每个配丛 <span class="mx">$P\times_G F$</span> 配上 <span class="mx">$G$</span> 值粘合数据。</p><p>对秩 <span class="mx">$k$</span> 实光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>，把相互之间仍由正交矩阵换图的局部标架视为同一个约化，则选定到 <span class="mx">$\mathrm O(k)$</span> 的约化等价于选定<a class="pn-xlink" data-xlink="prop.bundle-metric" href="prop.bundle-metric.html" title="纤维度量的存在性">纤维度量</a>。在<a class="pn-xlink" data-xlink="def.paracompact" href="def.paracompact.html" title="仿紧空间">仿紧</a><a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>上总可做到。</p></div></div>
+  <div class="proof"><p>将局部积按 <span class="mx">$(b,y)_j\sim(b,g_{ij}(b)y)_i$</span> 取商。单位、逆和复合关系保证每个覆盖点在指定图中恰有一个代表。每片到商的映射开，因为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>在其他片的原像由换图给出，故各片提供局部平凡化。光滑情形由换图赋光滑结构，分离性由底和局部积给出，可数基取自可数子覆盖的积图，这里用到底空间的 <a class="pn-xlink" data-xlink="def.lindelof-space" href="def.lindelof-space.html" title="Lindelöf 空间">Lindelöf 性</a>。</p><p>以 <span class="mx">$G$</span> 左乘自身作相同粘合，右乘与换图交换，给出<a class="pn-xlink" data-xlink="def.principal-bundle" href="def.principal-bundle.html" title="主丛">主丛</a> <span class="mx">$P$</span>。其局部单位截面满足 <span class="mx">$s_j=s_i g_{ij}$</span>，故<a class="pn-xlink" data-xlink="def.associated-bundle" href="def.associated-bundle.html" title="配丛">配丛</a>的坐标按 <span class="mx">$z_i=g_{ij}z_j$</span> 变换，正是原来的作用，逐片恒等映射粘成同构。反过来，由 <a class="pn-xlink" data-xlink="prop.principal-bundle-transitions" href="prop.principal-bundle-transitions.html" title="主丛的转移函数">主丛的转移函数</a>，主丛的等变平凡化给出满足上闭链条件的光滑 <span class="mx">$g_{ij}$</span>，而 <a class="pn-xlink" data-xlink="prop.associated-bundle-sections" href="prop.associated-bundle-sections.html" title="配丛的局部平凡化与截面">配丛的局部平凡化与截面</a> 的<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">局部坐标</a>表明它们经左作用正是配丛的<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>。</p><p>正交换图保持<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">标准内积</a>，故各片内积可粘合。反之对任一<a class="pn-xlink" data-xlink="prop.bundle-metric" href="prop.bundle-metric.html" title="纤维度量的存在性">纤维度量</a>作局部 <a class="pn-xlink" data-xlink="thm.gram-schmidt" href="thm.gram-schmidt.html" title="Gram–Schmidt 正交化">Gram–Schmidt 正交化</a>，除数均为正的光滑函数，所得光滑正交帧之间由正交矩阵联系。这两构造在相容正交图册的意义下互逆。度量存在性由纤维度量命题保证。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.prop-structure-group-associated-associated-bundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.associated-bundle.html">配丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>粘合<a class="pn-xlink" data-xlink="def.principal-bundle" href="def.principal-bundle.html" title="主丛">主丛</a>后，让<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>于典型纤维即可恢复原纤维丛。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.prop-structure-group-associated-transition-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.transition-function.html">转移函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交叠上的<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>满足三重交叠相容条件，因而能粘合各个局部乘积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.prop-structure-group-associated-structure-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.structure-group.html">结构群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>过渡矩阵可选在正交群中，恰好对应选定一套光滑纤维内积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-sga-principal">
+  <div class="edge-line"><span class="edge-head"><a href="def.principal-bundle.html">主丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以左乘粘合各片 <span class="mx">$U_i\times G$</span>，右乘在商上仍有定义，所得对象是<a class="pn-xlink" data-xlink="def.principal-bundle" href="def.principal-bundle.html" title="主丛">主丛</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-sga-vector">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle.html">向量丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正交约化是对秩 <span class="mx">$k$</span> 实光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>的线性局部标架说的。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Karl-Hermann Neeb, Differential Topology of Fiber Bundles, §§2.2–2.3.</li><li>Milnor–Stasheff, Characteristic Classes.</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">17 个</span></h2><ul class="sibs"><li><a href="def.principal-bundle.html">主丛</a><span class="lay">layer 27</span></li><li><a href="def.associated-bundle.html">配丛</a><span class="lay">layer 28</span></li><li><a href="def.frame-bundle.html">帧丛</a><span class="lay">layer 28</span></li><li><a href="prop.principal-bundle-transitions.html">主丛的转移函数</a><span class="lay">layer 28</span></li><li><a href="def.characteristic-class.html">示性类</a><span class="lay">layer 29</span></li><li><a href="prop.associated-bundle-sections.html">配丛的局部平凡化与截面</a><span class="lay">layer 29</span></li><li><a href="def.chern-class.html">陈类</a><span class="lay">layer 30</span></li><li><a href="def.structure-group.html">结构群</a><span class="lay">layer 30</span></li><li><a href="def.vector-bundle-connection.html">向量丛上的联络与曲率</a><span class="lay">layer 31</span></li><li><a href="thm.bundle-classification.html">丛的分类</a><span class="lay">layer 31</span></li><li><a href="thm.splitting-principle.html">分裂原理</a><span class="lay">layer 34</span></li><li><a href="prop.euler-top-chern.html">复定向下的顶陈类</a><span class="lay">layer 35</span></li><li><a href="prop.frame-associated-equivalence.html">帧丛与标准表示配丛互逆</a><span class="lay">layer 36</span></li><li><a href="thm.chern-weil.html">陈–Weil 同态</a><span class="lay">layer 38</span></li><li><a href="thm.chern-curvature-comparison.html">陈类的曲率代表</a><span class="lay">layer 42</span></li><li><a href="prop.chern-class-line-bundle.html">线丛的陈类计算</a><span class="lay">layer 43</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.structure-group-associated">在星图里打开「由转移函数粘合主丛」</a>　·　
+      <a href="../browse/diffgeom.characteristic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.structure-group-associated.md">Markdown 原文</a>　·　
+      <a href="prop.structure-group-associated.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.structure-group-associated</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

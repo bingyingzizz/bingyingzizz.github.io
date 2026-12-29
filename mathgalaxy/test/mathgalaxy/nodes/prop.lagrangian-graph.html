@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lagrange 图判据（Lagrangian graph criterion） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在带典范辛形式（prop.cotangent-symplectic）的余切丛 T^Q 中，光滑一形式 α 的图是 Lagrange 子流形当且仅当 mathrm dα=0 。特别地，每个光滑函数 F:Q→mathbb R 的微分 mathrm dF 的图都是这样的子流形。一般的 Lagrange 子流形在一点附近… · English: Lagrangian graph criterion">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.lagrangian-graph.html">
+<link rel="alternate" type="text/markdown" href="prop.lagrangian-graph.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.lagrangian-graph.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.lagrangian-graph.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.lagrangian-graph.html">
+<link rel="alternate" hreflang="x-default" href="prop.lagrangian-graph.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Lagrange 图判据（Lagrangian graph criterion） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在带典范辛形式（prop.cotangent-symplectic）的余切丛 T^Q 中，光滑一形式 α 的图是 Lagrange 子流形当且仅当 mathrm dα=0 。特别地，每个光滑函数 F:Q→mathbb R 的微分 mathrm dF 的图都是这样的子流形。一般的 Lagrange 子流形在一点附近… · English: Lagrangian graph criterion">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.lagrangian-graph.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.lagrangian-graph.html#concept","name":"Lagrange 图判据","alternateName":"Lagrangian graph criterion","description":"在带典范辛形式（prop.cotangent-symplectic）的余切丛 T^Q 中，光滑一形式 α 的图是 Lagrange 子流形当且仅当 mathrm dα=0 。特别地，每个光滑函数 F:Q→mathbb R 的微分 mathrm dF 的图都是这样的子流形。一般的 Lagrange 子流形在一点附近…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.lagrangian-graph.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"Lagrange 子流形, 余切丛"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"辛流形与 Hamilton 力学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.symplectic.html"},{"@type":"ListItem","position":4,"name":"Lagrange 图判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.lagrangian-graph.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.symplectic.html">辛流形与 Hamilton 力学</a><span class="sep">›</span><span aria-current="page">Lagrange 图判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.lagrangian-graph.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Lagrange 图判据<span class="en" lang="en">Lagrangian graph criterion</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.lagrangian-graph">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.lagrangian-graph.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">余切丛中闭一形式的图</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 41</li><li>微分几何</li><li>辛流形与 Hamilton 力学</li></ul>
+    <p class="idline"><code>prop.lagrangian-graph</code> · Lagrange 子流形 · 余切丛</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>在带典范<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>（<a class="pn-xlink" data-xlink="prop.cotangent-symplectic" href="prop.cotangent-symplectic.html" title="余切丛的典范辛形式">余切丛的典范辛形式</a>）的<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a> <span class="mx">$T^*Q$</span> 中，<a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.html" title="微分形式">光滑一形式</a> <span class="mx">$\alpha$</span> 的图是 <a class="pn-xlink" data-xlink="def.lagrangian-submanifold" href="def.lagrangian-submanifold.html" title="Lagrange 子流形">Lagrange 子流形</a>当且仅当 <a class="pn-xlink" data-xlink="def.closed-form" href="def.closed-form.html" title="闭形式"><span class="mx">$\mathrm d\alpha=0$</span></a>。特别地，每个光滑函数 <span class="mx">$F:Q\to\mathbb R$</span> 的微分 <span class="mx">$\mathrm dF$</span> 的图都是这样的子流形。一般的 Lagrange 子流形在一点附近能写成某个函数微分的图，当且仅当在该点投影到底空间的微分可逆。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a></section>
+<section class="sec notes"><h2>说明</h2><p>正维底空间上的余切纤维也是 <a class="pn-xlink" data-xlink="def.lagrangian-submanifold" href="def.lagrangian-submanifold.html" title="Lagrange 子流形">Lagrange 子流形</a>，但投影为常值。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>In the cotangent bundle <span class="mx">$T^*Q$</span> equipped with its canonical <a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.en.html" title="Symplectic Form">symplectic form</a> (<a class="pn-xlink" data-xlink="prop.cotangent-symplectic" href="prop.cotangent-symplectic.en.html" title="Canonical symplectic form on the cotangent bundle">Canonical symplectic form on the cotangent bundle</a>), the graph of a smooth one-form <span class="mx">$\alpha$</span> is a Lagrangian submanifold if and only if <a class="pn-xlink" data-xlink="def.closed-form" href="def.closed-form.en.html" title="Closed Form"><span class="mx">$\mathrm d\alpha=0$</span></a>. In particular, the graph of the differential <span class="mx">$\mathrm dF$</span> of any smooth function <span class="mx">$F:Q\to\mathbb R$</span> is such a submanifold. A general Lagrangian submanifold can be written near a point as the graph of the differential of some function if and only if the differential of its projection to the base is invertible at that point.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The cotangent fibres over a positive-dimensional base are also Lagrangian submanifolds, but their projections are constant.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.lagrangian-graph">
+  <div class="edge-line"><span class="edge-head"><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a>、<a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a>、<a href="prop.differential-chain-rule.html">切映射的链式法则</a>、<a href="prop.pullback-form-manifold.html">拉回的光滑性与运算律</a>、<a href="prop.exterior-derivative-manifold.html">外微分的良定性与运算律</a>、<a href="thm.inverse-function.html">逆映射定理</a>、<a href="lem.poincare-lemma.html">Poincaré 引理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.lagrangian-graph.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">拉回典范一形式并局部反演投影</div>
+<div data-conclusion="prop.lagrangian-graph"><strong>结论</strong><div lang="zh-CN"><p>在带典范<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>（<a class="pn-xlink" data-xlink="prop.cotangent-symplectic" href="prop.cotangent-symplectic.html" title="余切丛的典范辛形式">余切丛的典范辛形式</a>）的<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a> <span class="mx">$T^*Q$</span> 中，<a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.html" title="微分形式">光滑一形式</a> <span class="mx">$\alpha$</span> 的图是 <a class="pn-xlink" data-xlink="def.lagrangian-submanifold" href="def.lagrangian-submanifold.html" title="Lagrange 子流形">Lagrange 子流形</a>当且仅当 <a class="pn-xlink" data-xlink="def.closed-form" href="def.closed-form.html" title="闭形式"><span class="mx">$\mathrm d\alpha=0$</span></a>。特别地，每个光滑函数 <span class="mx">$F:Q\to\mathbb R$</span> 的微分 <span class="mx">$\mathrm dF$</span> 的图都是这样的子流形。一般的 Lagrange 子流形在一点附近能写成某个函数微分的图，当且仅当在该点投影到底空间的微分可逆。</p></div></div>
+  <div class="proof"><p>记投影为 <span class="mx">$\pi$</span>。由 <a class="pn-xlink" data-xlink="prop.cotangent-symplectic" href="prop.cotangent-symplectic.html" title="余切丛的典范辛形式">余切丛的典范辛形式</a>，标准<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>为<a class="pn-xlink" data-xlink="prop.cotangent-symplectic" href="prop.cotangent-symplectic.html" title="余切丛的典范辛形式">典范一形式</a> <span class="mx">$\lambda$</span> 的负<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">外微分</a>。按 <a class="pn-xlink" data-xlink="def.lagrangian-submanifold" href="def.lagrangian-submanifold.html" title="Lagrange 子流形">Lagrange 子流形</a> 的条件检查截面 <span class="mx">$\alpha:Q\to T^*Q$</span>。由 <span class="mx">$\pi\circ\alpha=\mathrm{id}_Q$</span> 和<a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">链式法则</a>，<span class="mx">$\mathrm d\pi$</span> 给出 <span class="mx">$\alpha$</span> 的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>的左逆，故该切映射处处单射。<span class="mx">$\pi$</span> 在像 <span class="mx">$\alpha(Q)$</span> 上的限制连续，且是 <span class="mx">$\alpha$</span> 的逆，故 <span class="mx">$\alpha$</span> 是到像的<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，这里像取<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。图的维数是总空间的一半，且 <a class="pn-xlink" data-xlink="prop.cotangent-symplectic" href="prop.cotangent-symplectic.html" title="余切丛的典范辛形式"><span class="mx">$\alpha^*\lambda=\alpha$</span></a>。<a class="pn-xlink" data-xlink="prop.pullback-form-manifold" href="prop.pullback-form-manifold.html" title="拉回的光滑性与运算律">拉回与外微分交换</a>，因此图为 <a class="pn-xlink" data-xlink="def.lagrangian-submanifold" href="def.lagrangian-submanifold.html" title="Lagrange 子流形">Lagrange 子流形</a>当且仅当 <a class="pn-xlink" data-xlink="def.closed-form" href="def.closed-form.html" title="闭形式"><span class="mx">$\mathrm d\alpha=0$</span></a>，特别适用于 <span class="mx">$\alpha=\mathrm dF$</span>。对余切纤维，底坐标恒定，故辛形式限制为零，且维数为底空间维数，故也是 Lagrange 子流形。任一图上投影的微分可逆。反过来若这一微分可逆，在<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">局部坐标</a>中用<a class="pn-xlink" data-xlink="thm.inverse-function" href="thm.inverse-function.html" title="逆映射定理">逆映射定理</a>得到一个截面，其一形式由前述判据闭，再缩小到坐标球由 <a class="pn-xlink" data-xlink="lem.poincare-lemma" href="lem.poincare-lemma.html" title="Poincaré 引理">Poincaré 引理</a>即得原函数。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-lagrangian-graph">
+  <div class="edge-line"><span class="edge-head"><a href="def.exterior-derivative-manifold.html">流形上的外微分</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把典范<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>限制到一形式的图上，所得拉回正好是该一形式外微分的负值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cotangent-bundle-lagrangian-submanifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.cotangent-bundle.html">余切丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭一形式的图是<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a>中的截面像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lagrangian-graph-lagrangian-submanifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一形式的图已有环境维数的一半，检验时只须判断<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>在图上是否消失。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lagrangian-graph-closed-form">
+  <div class="edge-line"><span class="edge-head"><a href="def.closed-form.html">闭形式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>图成为 <a class="pn-xlink" data-xlink="def.lagrangian-submanifold" href="def.lagrangian-submanifold.html" title="Lagrange 子流形">Lagrange 子流形</a>，等价于生成图的一形式是闭的。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Ana Cannas da Silva, Lectures on Symplectic Geometry, Proposition 3.4 及紧随其后的闭一形式判据</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">13 个</span></h2><ul class="sibs"><li><a href="def.symplectic-manifold.html">辛流形</a><span class="lay">layer 33</span></li><li><a href="def.hamiltonian-vector-field.html">Hamilton 向量场</a><span class="lay">layer 34</span></li><li><a href="def.lagrange-bracket.html">Lagrange 括号</a><span class="lay">layer 34</span></li><li><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a><span class="lay">layer 34</span></li><li><a href="def.poisson-bracket.html">Poisson 括号</a><span class="lay">layer 35</span></li><li><a href="prop.symplectic-volume.html">辛体积形式</a><span class="lay">layer 35</span></li><li><a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a><span class="lay">layer 40</span></li><li><a href="thm.darboux.html">Darboux 定理</a><span class="lay">layer 43</span></li><li><a href="prop.hamilton-flow.html">Hamilton 方程与 Liouville 定理</a><span class="lay">layer 44</span></li><li><a href="prop.poisson-conservation.html">Poisson 括号与守恒量</a><span class="lay">layer 45</span></li><li><a href="prop.poisson-laws.html">Poisson 括号的运算律</a><span class="lay">layer 45</span></li><li><a href="prop.lagrange-poisson-matrices.html">Lagrange 与 Poisson 括号矩阵</a><span class="lay">layer 46</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.lagrangian-graph">在星图里打开「Lagrange 图判据」</a>　·　
+      <a href="../browse/diffgeom.symplectic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.lagrangian-graph.md">Markdown 原文</a>　·　
+      <a href="prop.lagrangian-graph.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.lagrangian-graph</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>含幺环的作用分解为幺部分与零部分（Unital decomposition of a module action） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 是含幺环， M 是阿贝尔群，带双加性且满足 r(sm)=(rs)m 的作用 R× M→ M （不要求 1m=m ）。令 M1={m∈ M:1m=m}, M0={m∈ M:rm=0 for all r∈ R}. 则 M1,M0 是对作用封闭的子群，加法群（即整数模）有内直和分解 M=M1⊕ M0 ，且 M1… · English: Unital decomposition of a module action">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.module-unital-decomposition.html">
+<link rel="alternate" type="text/markdown" href="lem.module-unital-decomposition.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="lem.module-unital-decomposition.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="lem.module-unital-decomposition.en.html">
+<link rel="alternate" hreflang="zh-CN" href="lem.module-unital-decomposition.html">
+<link rel="alternate" hreflang="x-default" href="lem.module-unital-decomposition.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="含幺环的作用分解为幺部分与零部分（Unital decomposition of a module action） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 是含幺环， M 是阿贝尔群，带双加性且满足 r(sm)=(rs)m 的作用 R× M→ M （不要求 1m=m ）。令 M1={m∈ M:1m=m}, M0={m∈ M:rm=0 for all r∈ R}. 则 M1,M0 是对作用封闭的子群，加法群（即整数模）有内直和分解 M=M1⊕ M0 ，且 M1… · English: Unital decomposition of a module action">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.module-unital-decomposition.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.module-unital-decomposition.html#concept","name":"模的幺部分分解","alternateName":"Unital decomposition of a module action","description":"设 R 是含幺环， M 是阿贝尔群，带双加性且满足 r(sm)=(rs)m 的作用 R× M→ M （不要求 1m=m ）。令 M1={m∈ M:1m=m}, M0={m∈ M:rm=0 for all r∈ R}. 则 M1,M0 是对作用封闭的子群，加法群（即整数模）有内直和分解 M=M1⊕ M0 ，且 M1…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.module-unital-decomposition.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"模论"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"模、子模与商模","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.module-structure.html"},{"@type":"ListItem","position":4,"name":"模的幺部分分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.module-unital-decomposition.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.module-structure.html">模、子模与商模</a><span class="sep">›</span><span aria-current="page">模的幺部分分解</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.module-unital-decomposition.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>模的幺部分分解<span class="en" lang="en">Unital decomposition of a module action</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=lem.module-unital-decomposition">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="lem.module-unital-decomposition.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">含幺环的作用分解为幺部分与零部分</p>
+    <ul class="facts"><li>引理</li><li>依赖深度 layer 20</li><li>抽象代数</li><li>模、子模与商模</li></ul>
+    <p class="idline"><code>lem.module-unital-decomposition</code> · 模论</p>
+    <p class="aka"><span class="aka-k">又称</span>模作用的幺分解</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，带双加性且满足 <span class="mx">$r(sm)=(rs)m$</span> 的作用 <span class="mx">$R\times M\to M$</span>（<strong>不</strong>要求 <span class="mx">$1m=m$</span>）。令</p><div class="mx mx-d">$$M_1=\{m\in M:1m=m\},\qquad M_0=\{m\in M:rm=0\ \text{for all }r\in R\}.$$</div><p>则 <span class="mx">$M_1,M_0$</span> 是对作用封闭的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，加法群（即<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">整数模</a>）有<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a>分解 <span class="mx" data-mg-linked-tex="M=\href{def.module-internal-direct-sum.html}{M_1\oplus M_0}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-internal-direct-sum.html&quot;,&quot;target&quot;:&quot;def.module-internal-direct-sum&quot;}]">$M=M_1\oplus M_0$</span>，且 <span class="mx">$M_1$</span> 是含幺左 <span class="mx">$R$</span>-模。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>「模」的定义通常要求 <span class="mx">$1m=m$</span>；这一条说明去掉它只是多出一个作用为零的直和项。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$R$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">unital ring</a> and <span class="mx">$M$</span> an <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a> equipped with an action <span class="mx">$R\times M\to M$</span> that is biadditive and satisfies <span class="mx">$r(sm)=(rs)m$</span> (<span class="mx">$1m=m$</span> is <strong>not</strong> required). Put</p><div class="mx mx-d">$$M_1=\{m\in M:1m=m\},\qquad M_0=\{m\in M:rm=0\ \text{for all }r\in R\}.$$</div><p>Then <span class="mx">$M_1,M_0$</span> are subgroups closed under the action, the additive group (that is, the <a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.en.html" title="Z-Mod and Ab">module over the integers</a>) has the <a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.en.html" title="Internal direct sum of modules">internal direct sum</a> decomposition <span class="mx" data-mg-linked-tex="M=\href{def.module-internal-direct-sum.en.html}{M_1\oplus M_0}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-internal-direct-sum.en.html&quot;,&quot;target&quot;:&quot;def.module-internal-direct-sum&quot;}]">$M=M_1\oplus M_0$</span>, and <span class="mx">$M_1$</span> is a unital left <span class="mx">$R$</span>-module.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The definition of a module usually requires <span class="mx">$1m=m$</span>; this says that dropping it only adds a direct summand on which the action is zero.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.module-unital-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring.html">环</a>、<a href="def.module.html">模</a>、<a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.module-unital-decomposition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">单位元的作用是幂等投影</div>
+<div data-conclusion="lem.module-unital-decomposition"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，带双加性且满足 <span class="mx">$r(sm)=(rs)m$</span> 的作用 <span class="mx">$R\times M\to M$</span>（<strong>不</strong>要求 <span class="mx">$1m=m$</span>）。令</p><div class="mx mx-d">$$M_1=\{m\in M:1m=m\},\qquad M_0=\{m\in M:rm=0\ \text{for all }r\in R\}.$$</div><p>则 <span class="mx">$M_1,M_0$</span> 是对作用封闭的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，加法群（即<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">整数模</a>）有<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a>分解 <span class="mx" data-mg-linked-tex="M=\href{def.module-internal-direct-sum.html}{M_1\oplus M_0}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-internal-direct-sum.html&quot;,&quot;target&quot;:&quot;def.module-internal-direct-sum&quot;}]">$M=M_1\oplus M_0$</span>，且 <span class="mx">$M_1$</span> 是含幺左 <span class="mx">$R$</span>-模。</p></div></div>
+  <div class="proof"><p><span class="mx">$m\mapsto 1m$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">加法同态</a>，且 <span class="mx">$1(1m)=(1\cdot1)m=1m$</span>。记该同态为 <span class="mx">$P$</span>。由定义 <span class="mx">$M_1$</span> 是 <span class="mx">$P$</span> 的不动点集，即 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker(P-\operatorname{id}_M)$</span></a>。又 <span class="mx">$M_0$</span> 就是加法同态的核 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker P$</span></a>，因为 <span class="mx">$1m=0$</span> 时对每个 <span class="mx">$r$</span> 有 <span class="mx">$rm=r(1m)=0$</span>，反向只需取 <span class="mx">$r=1$</span>。由于 <span class="mx">$M$</span> 交换，<span class="mx">$P-\operatorname{id}_M$</span> 也是加法同态。由<a class="pn-xlink" data-xlink="lem.group-hom-kernel-normal" href="lem.group-hom-kernel-normal.html" title="群同态的核是正规子群">群同态的核是子群</a>可知，<span class="mx">$M_1$</span> 和 <span class="mx">$M_0$</span> 都是 <span class="mx">$M$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。故对任意 <span class="mx">$m$</span>，分解</p><div class="mx mx-d">$$m=1m+(m-1m)$$</div><p>中第一项在 <span class="mx">$M_1$</span>；第二项对任意 <span class="mx">$r$</span> 满足 <span class="mx">$r(m-1m)=rm-(r\cdot1)m=0$</span>，在 <span class="mx">$M_0$</span>。若 <span class="mx">$m\in M_1\cap M_0$</span>，则 <span class="mx">$m=1m=0$</span>。故每个元素的分解唯一，作为加法群（即<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">整数模</a>）有<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a> <span class="mx" data-mg-linked-tex="M=\href{def.module-internal-direct-sum.html}{M_1\oplus M_0}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-internal-direct-sum.html&quot;,&quot;target&quot;:&quot;def.module-internal-direct-sum&quot;}]">$M=M_1\oplus M_0$</span>。</p><p>对 <span class="mx">$m\in M_1$</span> 有 <span class="mx">$1(rm)=(1r)m=rm$</span>，故 <span class="mx">$M_1$</span> 对作用封闭，且 <span class="mx">$1$</span> 在其上作用为恒等；若 <span class="mx">$m\in M_0$</span>，则 <span class="mx">$rm=0$</span>，故 <span class="mx">$M_0$</span> 对作用也封闭。<span class="mx">$\blacksquare$</span></p></div>
+  <div class="edge-note"><p>所证结论：在双加性且满足结合律的作用下，加法群是含幺部分与零作用部分的<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a>。前者为含幺左模，后者非零时不是含幺左模。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.ring-module-unital-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring.html">环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>含幺环的单位元作用两次与作用一次相同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.abelian-group-module-unital-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group.html">阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原来的加法群分解为两个<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的内直和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-module-unital-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.module.html">模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在分量 <span class="mx">$M_1$</span> 上，环的单位元作用为恒等映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r109-internal-direct-sum-unital-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-internal-direct-sum.html">模的内直和</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$M$</span> 看作<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模，<span class="mx">$M_1$</span> 与 <span class="mx">$M_0$</span> 给出它的内直和。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>The Stacks Project, §12.4, Karoubian categories, Lemma 12.4.2（阿贝尔群上幂等自同态的直和分解）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">33 个</span></h2><ul class="sibs"><li><a href="def.module.html">模</a><span class="lay">layer 8</span></li><li><a href="def.free-module.html">自由模</a><span class="lay">layer 9</span></li><li><a href="def.module-hom.html">模同态</a><span class="lay">layer 9</span></li><li><a href="def.submodule.html">子模</a><span class="lay">layer 9</span></li><li><a href="def.module-category.html">模范畴</a><span class="lay">layer 10</span></li><li><a href="def.module-image.html">模同态的像</a><span class="lay">layer 10</span></li><li><a href="def.module-kernel.html">模同态的核</a><span class="lay">layer 10</span></li><li><a href="def.torsion-free-module.html">无挠模</a><span class="lay">layer 10</span></li><li><a href="def.torsion-submodule.html">挠子模</a><span class="lay">layer 10</span></li><li><a href="def.module-constructions.html">模的直积、直和与标量限制</a><span class="lay">layer 11</span></li><li><a href="prop.module-category-center.html">模范畴的中心</a><span class="lay">layer 11</span></li><li><a href="prop.module-kernel-image.html">核与像的子模性质</a><span class="lay">layer 11</span></li><li><a href="def.free-module-standard.html">标准自由模</a><span class="lay">layer 12</span></li><li><a href="prop.endomorphisms-finite-power-matrix.html">有限直和的自同态环是矩阵环</a><span class="lay">layer 12</span></li><li><a href="prop.zmod-is-ab.html">Z-模就是阿贝尔群</a><span class="lay">layer 12</span></li><li><a href="thm.pid-free-submodule.html">主理想整环上自由模的子模自由</a><span class="lay">layer 12</span></li><li><a href="prop.free-module-standard-universal.html">标准自由模的坐标与泛性质</a><span class="lay">layer 13</span></li><li><a href="prop.matrix-division-ring-column-module.html">除环上矩阵环的列模</a><span class="lay">layer 14</span></li><li><a href="def.free-abelian-group.html">自由阿贝尔群</a><span class="lay">layer 16</span></li><li><a href="def.module-localization.html">模的局部化</a><span class="lay">layer 16</span></li><li><a href="def.quotient-module.html">商模</a><span class="lay">layer 16</span></li><li><a href="prop.module-localization-universal.html">模局部化的良定义与泛性质</a><span class="lay">layer 17</span></li><li><a href="thm.first-iso-module.html">模的第一同构定理</a><span class="lay">layer 18</span></li><li><a href="thm.module-localization-exact.html">局部化是正合的</a><span class="lay">layer 19</span></li><li><a href="prop.quotient-module-construction.html">商模的运算与自然投影</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-module-universal.html">商模的泛性质</a><span class="lay">layer 21</span></li><li><a href="prop.module-tensor-universal.html">张量积对双线性映射万有</a><span class="lay">layer 22</span></li><li><a href="prop.torsion-submodule-quotient.html">模去挠子模</a><span class="lay">layer 22</span></li><li><a href="prop.module-localization-tensor.html">模局部化与标量扩张</a><span class="lay">layer 23</span></li><li><a href="cor.pid-fg-torsionfree-free.html">主理想整环上有限生成无挠模自由</a><span class="lay">layer 24</span></li><li><a href="prop.module-zero-is-local.html">零模是局部性质</a><span class="lay">layer 24</span></li><li><a href="prop.module-map-injective-surjective-local.html">单射与满射是局部性质</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=lem.module-unital-decomposition">在星图里打开「模的幺部分分解」</a>　·　
+      <a href="../browse/algebra.module-structure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="lem.module-unital-decomposition.md">Markdown 原文</a>　·　
+      <a href="lem.module-unital-decomposition.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>lem.module-unital-decomposition</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

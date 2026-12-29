@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧源函数空间的一致（伪）度量与完备性（Function Spaces on Compact Hausdorff Spaces Are Metric） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 S 为紧 Hausdorff 空间， X 为度量或伪度量空间。 C(S,X) 的紧开拓扑由一致（伪）距离 d∞(f,g)=sups∈ Sd(f(s),g(s)) 诱导，空定义域时该上确界约定为零。若 X 完备（每个 Cauchy 列至少有一个极限），则该函数空间也完备。 · English: Function Spaces on Compact Hausdorff Spaces Are Metric">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.continuous-map-space-metric.html">
+<link rel="alternate" type="text/markdown" href="prop.continuous-map-space-metric.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.continuous-map-space-metric.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.continuous-map-space-metric.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.continuous-map-space-metric.html">
+<link rel="alternate" hreflang="x-default" href="prop.continuous-map-space-metric.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="紧源函数空间的一致（伪）度量与完备性（Function Spaces on Compact Hausdorff Spaces Are Metric） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 S 为紧 Hausdorff 空间， X 为度量或伪度量空间。 C(S,X) 的紧开拓扑由一致（伪）距离 d∞(f,g)=sups∈ Sd(f(s),g(s)) 诱导，空定义域时该上确界约定为零。若 X 完备（每个 Cauchy 列至少有一个极限），则该函数空间也完备。 · English: Function Spaces on Compact Hausdorff Spaces Are Metric">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.continuous-map-space-metric.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.continuous-map-space-metric.html#concept","name":"紧源函数空间的一致距离","alternateName":"Function Spaces on Compact Hausdorff Spaces Are Metric","description":"设 S 为紧 Hausdorff 空间， X 为度量或伪度量空间。 C(S,X) 的紧开拓扑由一致（伪）距离 d∞(f,g)=sups∈ Sd(f(s),g(s)) 诱导，空定义域时该上确界约定为零。若 X 完备（每个 Cauchy 列至少有一个极限），则该函数空间也完备。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.continuous-map-space-metric.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 紧开拓扑, 函数空间, 度量空间, 完备"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"紧生成空间与弱 Hausdorff","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topo.cg.html"},{"@type":"ListItem","position":4,"name":"紧源函数空间的一致距离","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.continuous-map-space-metric.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topo.cg.html">紧生成空间与弱 Hausdorff</a><span class="sep">›</span><span aria-current="page">紧源函数空间的一致距离</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.continuous-map-space-metric.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>紧源函数空间的一致距离<span class="en" lang="en">Function Spaces on Compact Hausdorff Spaces Are Metric</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.continuous-map-space-metric">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.continuous-map-space-metric.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">紧源函数空间的一致（伪）度量与完备性</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 22</li><li>拓扑学</li><li>紧生成空间与弱 Hausdorff</li></ul>
+    <p class="idline"><code>prop.continuous-map-space-metric</code> · 命题 · 紧开拓扑 · 函数空间 · 度量空间 · 完备</p>
+    <p class="aka"><span class="aka-k">又称</span>Exercise 2.29<span class="aka-s">·</span>函数空间</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$S$</span> 为<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a>，<span class="mx">$X$</span> 为度量或<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">伪度量</a>空间。<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑"><span class="mx">$C(S,X)$</span></a> 的<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开拓扑</a>由一致（伪）距离</p><div class="mx mx-d" data-mg-linked-tex="d_\infty(f,g)=\href{def.bound.html}{\sup}_{s\in S}d(f(s),g(s))" data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.html&quot;,&quot;target&quot;:&quot;def.bound&quot;}]">$$d_\infty(f,g)=\sup_{s\in S}d(f(s),g(s))$$</div><p>诱导，空定义域时该<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>约定为零。若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>（每个 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>至少有一个极限），则该函数空间也完备。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">伪度量</a>允许不同点距离为零，极限可能不唯一。度量情形下非退化性和极限唯一性均保留。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$S$</span> be a <a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.en.html" title="compact Hausdorff">compact Hausdorff space</a>, and let <span class="mx">$X$</span> be a metric or <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">pseudometric</a> space. The compact-open topology of <a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.en.html" title="compact-open topology"><span class="mx">$C(S,X)$</span></a> is induced by the uniform (pseudo)distance</p><div class="mx mx-d" data-mg-linked-tex="d_\infty(f,g)=\href{def.bound.en.html}{\sup}_{s\in S}d(f(s),g(s))" data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.en.html&quot;,&quot;target&quot;:&quot;def.bound&quot;}]">$$d_\infty(f,g)=\sup_{s\in S}d(f(s),g(s))$$</div><p>where the supremum over an empty domain is defined as zero. If <span class="mx">$X$</span> is <a class="pn-xlink" data-xlink="def.complete" href="def.complete.en.html" title="complete">complete</a> (every Cauchy sequence has at least one limit), then the function space is complete as well.</p><h3>Notes <span class="abs-state">draft</span></h3><p>In a <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">pseudometric</a>, distinct points may be at distance zero, and limits need not be unique. In the metric case both nondegeneracy and uniqueness of limits are retained.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.smooth-autonomous-ode">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.banach-fixed-point.html">压缩映射原理</a> <span class="plus">+</span> <a href="thm.neumann-series.html">Neumann 级数</a> <span class="arrow">⟹</span> <a href="thm.smooth-autonomous-ode.html">光滑自治方程的初值问题</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.smooth-autonomous-ode.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用公共压缩常数控制解与初值的各阶导数</div>
+<div data-conclusion="thm.smooth-autonomous-ode"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U\subseteq\mathbb R^n$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，<span class="mx">$F:U\to\mathbb R^n$</span> 光滑。每个 <span class="mx">$a_0\in U$</span> 都有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$V\subseteq U$</span>，并存在 <span class="mx">$\varepsilon&gt;0$</span> 和<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a></p><div class="mx mx-d">$$z:(-\varepsilon,\varepsilon)\times V\to U,\qquad \partial_t z(t,a)=F(z(t,a)),\quad z(0,a)=a.$$</div><p>时间<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>对 <span class="mx">$V$</span> 内的初值通用，光滑性是对时间和初值联合而言。若两条在<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">开区间</a>上定义的解在同一时刻相等，则它们在公共区间上一致。</p></div></div>
+  <div class="proof"><p>零维时取常值解即可。设 <span class="mx">$n&gt;0$</span>。以 <span class="mx">$a_0$</span> 为心，在 <span class="mx">$U$</span> 内取闭球 <span class="mx">$\{x:\|x-a_0\|\le r\}$</span>，其中 <span class="mx">$r&gt;0$</span>，使 <span class="mx">$F,DF$</span> 分别有界于 <span class="mx">$M,L$</span>。对同心半径减半的开球中的初值 <span class="mx">$a$</span>，统一取正数 <span class="mx">$\varepsilon$</span> 满足 <span class="mx">$\varepsilon M&lt;r/2$</span>、<span class="mx">$\varepsilon L&lt;1$</span>。令 <span class="mx">$I=[-\varepsilon,\varepsilon]$</span>。由 <a class="pn-xlink" data-xlink="prop.continuous-map-space-metric" href="prop.continuous-map-space-metric.html" title="紧源函数空间的一致距离">紧源函数空间的一致距离</a>，连续曲线空间 <span class="mx">$C(I,\mathbb R^n)$</span> 在<a class="pn-xlink" data-xlink="prop.continuous-map-space-metric" href="prop.continuous-map-space-metric.html" title="紧源函数空间的一致距离">一致范数</a>下完备；取值于上述闭球的曲线组成非空<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭子集</a>，因而也完备。算子 <span class="mx">$\Phi(a,z)(t)=a+\int_0^t F(z(s))\,ds$</span> 由前一估计映入自身，由后一估计为压缩。由 <a class="pn-xlink" data-xlink="thm.banach-fixed-point" href="thm.banach-fixed-point.html" title="压缩映射原理">压缩映射原理</a>，它有唯一<a class="pn-xlink" data-xlink="thm.banach-fixed-point" href="thm.banach-fixed-point.html" title="压缩映射原理">不动点</a>，对积分方程求导即得所求解，任一解在此期间也不能首次到达球面，因为位移小于半径的一半。任意共同取值都可平移到时刻零再应用上述论证，故相等时刻在公共<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>中构成开<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>，非空时即为整个公共区间。</p><p><strong>初值依赖。</strong> 在曲线空间的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>中，算子光滑，因紧球上的一致 Taylor 估计给出逐点求导再积分的各阶导数。设 <span class="mx">$z_a$</span> 为不动点，则 <span class="mx">$\|z_{a+h}-z_a\|_\infty\le\|h\|/(1-\varepsilon L)$</span>。相减两个不动点方程并作一阶展开，余项为 <span class="mx">$o(\|h\|)$</span>，于是</p><div class="mx mx-d">$$(I-D_z\Phi)(z_{a+h}-z_a)=D_a\Phi\,h+o(\|h\|),$$</div><p>其中各导数均取在 <span class="mx">$(a,z_a)$</span>。因 <span class="mx">$\|D_z\Phi\|\le\varepsilon L&lt;1$</span>，由 <a class="pn-xlink" data-xlink="thm.neumann-series" href="thm.neumann-series.html" title="Neumann 级数">Neumann 级数</a> 可左乘有界逆，得到 <span class="mx">$Dz_a=(I-D_z\Phi)^{-1}D_a\Phi$</span>。为说明取逆光滑，记 <span class="mx">$B(T)=(I-T)^{-1}$</span>。当 <span class="mx">$\|T\|&lt;1$</span> 且 <span class="mx">$H$</span> 足够小时，</p><div class="mx mx-d">$$B(T+H)-B(T)=B(T+H)H B(T).$$</div><p>逆的范数局部有界，故右侧为 <span class="mx">$O(\|H\|)$</span>。再代回一次，得导数 <span class="mx">$DB(T)[H]=B(T)H B(T)$</span>，余项为 <span class="mx">$O(\|H\|^2)$</span>。该式先给出连续可微，再逐阶求导即得光滑。于是 <span class="mx">$a\mapsto z_a$</span> 连续且其导数由光滑运算和 <span class="mx">$z_a$</span> 复合而成，归纳即知它光滑。在一致范数下连续依赖于 <span class="mx">$a$</span> 的曲线，在 <span class="mx">$(t,a)$</span> 上联合连续，这由三角不等式和固定曲线的连续性得到。对所有初值导数也如此。在积分方程中逐次对初值求导，再对时间求导，得到 <span class="mx">$\partial_t D_a^j z=D_a^j(F\circ z)$</span>。由此式对时间求导并归纳，所有混合导数都存在且连续。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.continuous-map-space-metric">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact-open-topology.html">紧开拓扑</a>、<a href="def.metric-space.html">距离空间</a>、<a href="def.complete.html">完备</a>、<a href="prop.compact-basic-operations.html">紧性的基本操作</a>、<a href="ax.choice.html">选择公理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.continuous-map-space-metric.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用有限个紧集控制一致误差</div>
+<div data-conclusion="prop.continuous-map-space-metric"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$S$</span> 为<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a>，<span class="mx">$X$</span> 为度量或<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">伪度量</a>空间。<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑"><span class="mx">$C(S,X)$</span></a> 的<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开拓扑</a>由一致（伪）距离</p><div class="mx mx-d" data-mg-linked-tex="d_\infty(f,g)=\href{def.bound.html}{\sup}_{s\in S}d(f(s),g(s))" data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.html&quot;,&quot;target&quot;:&quot;def.bound&quot;}]">$$d_\infty(f,g)=\sup_{s\in S}d(f(s),g(s))$$</div><p>诱导，空定义域时该<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>约定为零。若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>（每个 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>至少有一个极限），则该函数空间也完备。</p></div></div>
+  <div class="proof"><p>空定义域时函数空间为单点。否则连续实函数 <span class="mx">$d(f(-),g(-))$</span> 在<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧空间</a>上有最大值；对称性和三角不等式逐点成立，目标为<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>时距离零也逐点给出相等。若 <span class="mx">$f(K)\subset V$</span> 是<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开子基</a>本条件，则<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧集</a> <span class="mx">$f(K)$</span> 到非空<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a> <span class="mx">$X\setminus V$</span> 的距离为正（若任一集合为空则没有限制），故该条件容纳一致小球。反之，用有限多个半径 <span class="mx">$\varepsilon/4$</span> 的球覆盖 <span class="mx">$f(S)$</span>，记中心为 <span class="mx">$y_i$</span>。相应闭球的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a> <span class="mx">$K_i$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>且覆盖 <span class="mx">$S$</span>。条件 <span class="mx">$g(K_i)\subset B(y_i,\varepsilon/2)$</span> 定义含 <span class="mx">$f$</span> 的<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开邻域</a>，并保证 <span class="mx">$d_\infty(f,g)\le3\varepsilon/4$</span>。 若目标<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>，一致 Cauchy 列逐点有极限，对每个点选取一个极限得 <span class="mx">$f$</span>（<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">伪度量</a>时用选择公理；度量时极限唯一）。在一致 Cauchy 估计中固定一项、令另一项逐点趋于极限，得一致收敛。借助一项连续函数把误差分成两个一致误差和一个局部振幅，三者各小于 <span class="mx">$\varepsilon/3$</span>，故 <span class="mx">$f$</span> 连续。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.cg28-chaus-to-continuous-map-space-metric">
+  <div class="edge-line"><span class="edge-head"><a href="def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数定义域为紧 Hausdorff 空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-bound-to-continuous-map-space-metric">
+  <div class="edge-line"><span class="edge-head"><a href="def.bound.html">界与确界</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一致距离为逐点距离的上确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.cmetric-metric">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-space.html">距离空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标距离诱导函数的一致距离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.cmetric-complete">
+  <div class="edge-line"><span class="edge-head"><a href="def.complete.html">完备</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>完备性从目标传给函数空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.cmapmetric-compactopen">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact-open-topology.html">紧开拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题算的就是<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开拓扑</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>B. Le Stum, An introduction to condensed mathematics (2025), Exercise 2.29, p. 53 (compact-open and uniform metric; completeness asserted, proved here)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.k-topology.html">k-开、k-闭与 k-拓扑</a><span class="lay">layer 9</span></li><li><a href="def.compact-open-topology.html">紧开拓扑</a><span class="lay">layer 10</span></li><li><a href="def.weak-hausdorff.html">弱 Hausdorff 空间</a><span class="lay">layer 10</span></li><li><a href="prop.compact-open-discrete.html">离散时函数空间是积</a><span class="lay">layer 11</span></li><li><a href="prop.weak-hausdorff-basic.html">弱 Hausdorff 的基本性质</a><span class="lay">layer 11</span></li><li><a href="thm.quotient-product.html">商映射与局部紧空间作积</a><span class="lay">layer 12</span></li><li><a href="def.compactly-generated.html">紧生成空间</a><span class="lay">layer 13</span></li><li><a href="def.cgwh.html">紧生成弱 Hausdorff 空间</a><span class="lay">layer 14</span></li><li><a href="prop.cg-equivalent-conditions.html">紧生成空间的等价刻画</a><span class="lay">layer 14</span></li><li><a href="prop.ktx-colimit.html">kX 是紧空间的余极限</a><span class="lay">layer 14</span></li><li><a href="cor.cg-product.html">紧生成空间与局部紧 Hausdorff 空间的积</a><span class="lay">layer 15</span></li><li><a href="prop.cg-coreflective.html">紧生成空间是余反射子范畴</a><span class="lay">layer 15</span></li><li><a href="prop.k-product.html">k-化与积</a><span class="lay">layer 16</span></li><li><a href="prop.cg-limits-colimits.html">紧生成空间的极限与余极限</a><span class="lay">layer 17</span></li><li><a href="cor.cg-exponential-adjoint.html">紧生成空间的指数伴随</a><span class="lay">layer 18</span></li><li><a href="prop.cg-cartesian-closed.html">紧生成空间是笛卡尔闭的</a><span class="lay">layer 18</span></li><li><a href="ex.cg-examples.html">紧生成空间的例子</a><span class="lay">layer 19</span></li><li><a href="prop.cg-product-quotient.html">紧生成范畴的积保商</a><span class="lay">layer 19</span></li><li><a href="ex.cg-colimits-not-universal.html">紧生成空间中拉回不保商的反例</a><span class="lay">layer 20</span></li><li><a href="prop.weak-hausdorff-k-closed.html">弱 Hausdorff 的对角线与等值集</a><span class="lay">layer 32</span></li><li><a href="prop.cg-function-space.html">函数空间弱 Hausdorff</a><span class="lay">layer 33</span></li><li><a href="prop.cg-kclosed-quotient.html">k-闭等价关系与弱 Hausdorff 商</a><span class="lay">layer 33</span></li><li><a href="prop.cgwh-fiber-product.html">紧块的纤维积还是紧的</a><span class="lay">layer 33</span></li><li><a href="prop.cgwh-closed.html">弱 Hausdorff 紧生成空间的开闭子空间与滤过余极限</a><span class="lay">layer 34</span></li><li><a href="thm.cgwh-reflective.html">弱 Hausdorff 紧生成空间是紧生成空间的反射子范畴</a><span class="lay">layer 34</span></li><li><a href="prop.closed-inclusion-filtered-limit.html">紧块沿闭含入拼出的空间</a><span class="lay">layer 35</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.continuous-map-space-metric">在星图里打开「紧源函数空间的一致距离」</a>　·　
+      <a href="../browse/topo.cg.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.continuous-map-space-metric.md">Markdown 原文</a>　·　
+      <a href="prop.continuous-map-space-metric.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.continuous-map-space-metric</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先以总和控制单项，再在计数测度下插值 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：L^p 与 L^r 的交包含于 L^q + ℓᵖ 空间 + 本性上确界与 L∞ ⟹ ℓ^p 包含于 ℓ^q。对任意 α∈ A 有 |f(α)|^p≤∑β∈ A|f(β)|^p=|f|p^p 。按计数测度的本性上确界（这里就是坐标模的上确界），因此 |f|∞≤|f|p ，已涵盖 q=…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.ell-p-interpolation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.lp.html#proofs">L^p 空间</a><span class="sep">›</span><span aria-current="page">imp.ell-p-interpolation</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ell-p-interpolation</code></p>
+  <h1>先以总和控制单项，再在计数测度下插值</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.lp-inter-lr-in-lq.html">L^p 与 L^r 的交包含于 L^q</a> <span class="op">+</span> <a href="../nodes/def.ell-p-space.html">ℓᵖ 空间</a> <span class="op">+</span> <a href="../nodes/def.essential-sup.html">本性上确界与 L∞</a> <span class="op">⟹</span> <a href="../nodes/prop.ell-p-inclusion.html">ℓ^p 包含于 ℓ^q</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.lp-inter-lr-in-lq.html">L^p 与 L^r 的交包含于 L^q</a> <span class="an-en" lang="en">The intersection of Lp and Lr lies in Lq</span> <code>prop.lp-inter-lr-in-lq</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a> 是测度空间，<span class="mx">$0 &lt; p &lt; q &lt; r \le \infty$</span>。以下各空间均取该测度空间。若 <span class="mx">$f \in L^p \cap L^r$</span>，则 <a class="pn-xlink" data-xlink="def.lp-norm" href="../nodes/def.lp-norm.html" title="L^p 空间与（拟）范数"><span class="mx">$f \in L^q$</span></a>，且</p><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.lp-norm.html}{\|f\|_q} \le \|f\|_p^{\lambda} \, \|f\|_r^{1-\lambda}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.lp-norm.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$$\|f\|_q \le \|f\|_p^{\lambda} \, \|f\|_r^{1-\lambda}$$</div><p>其中 <span class="mx">$\lambda \in (0,1)$</span> 由下式确定：</p><div class="mx mx-d">$$\frac{1}{q} = \frac{\lambda}{p} + \frac{1-\lambda}{r} \qquad \iff \qquad \lambda = \frac{\,q^{-1} - r^{-1}\,}{p^{-1} - r^{-1}}$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ell-p-space.html">ℓᵖ 空间</a> <span class="an-en" lang="en">Summable-family spaces $\ell^p(A)$</span> <code>def.ell-p-space</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是任意指标集，<span class="mx">$0&lt;p&lt;\infty$</span>，坐标取同一标量域 <span class="mx">$\mathbb K=\mathbb R$</span> 或 <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a>。在<a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)">幂集</a> <a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathcal P(A)$</span></a> 上取计数测度，定义 <span class="mx">$\ell^p(A)$</span> 为对应的 <a class="pn-xlink" data-xlink="def.lp-norm" href="../nodes/def.lp-norm.html" title="L^p 空间与（拟）范数"><span class="mx">$L^p$</span></a> 空间，即</p><div class="mx mx-d" data-mg-linked-tex="\ell^p(A)=\{x=(x_a)_{a\in A}\in\mathbb K^A:\sum_{a\in A}|x_a|^p&lt;\infty\},\qquad\href{../nodes/def.lp-norm.html}{\|x\|_p}=\big(\sum_{a\in A}|x_a|^p\big)^{1/p}." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.lp-norm.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$$\ell^p(A)=\{x=(x_a)_{a\in A}\in\mathbb K^A:\sum_{a\in A}|x_a|^p&lt;\infty\},\qquad\|x\|_p=\big(\sum_{a\in A}|x_a|^p\big)^{1/p}.$$</div><p>任意指标集上的非负求和是所有有限<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>上的和的<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上确界</a>，空和取零。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.essential-sup.html">本性上确界与 L∞</a> <span class="an-en" lang="en">Essential supremum</span> <code>def.essential-sup</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a> 是<a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度">测度空间</a>，<span class="mx">$f:X\to\mathbb C$</span> 可测。定义其模的本性上确界为</p><div class="mx mx-d">$$\|f\|_\infty=\inf\{a\ge0:\mu(\{|f|&gt;a\})=0\},\qquad\inf\emptyset=+\infty.$$</div><p>所有模的本性上确界有限的<a class="pn-xlink" data-xlink="def.measurable-function" href="../nodes/def.measurable-function.html" title="可测函数">可测函数</a>按<a class="pn-xlink" data-xlink="def.ae" href="../nodes/def.ae.html" title="几乎处处">几乎处处</a>相等取<a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系">等价类</a>，所得空间记作 <span class="mx">$L^\infty(X,\mathcal M,\mu)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ell-p-inclusion.html">ℓ^p 包含于 ℓ^q</a> <span class="an-en" lang="en">Inclusions between little-lp spaces</span> <code>prop.ell-p-inclusion</code>
+  <div class="an-stm"><div data-conclusion="prop.ell-p-inclusion"><div lang="zh-CN"><p>设 <span class="mx">$0 &lt; p &lt; q \le \infty$</span>，<span class="mx">$A$</span> 是任意指标集，采用 <a class="pn-xlink" data-xlink="def.ell-p-space" href="../nodes/def.ell-p-space.html" title="ℓᵖ 空间">ℓᵖ 空间</a> 的计数测度约定。则</p><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.ell-p-space.html}{\ell^p(A)} \subseteq \ell^q(A), \qquad \|f\|_q \le \|f\|_p" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.ell-p-space.html&quot;,&quot;target&quot;:&quot;def.ell-p-space&quot;}]">$$\ell^p(A) \subseteq \ell^q(A), \qquad \|f\|_q \le \|f\|_p$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.ell-p-inclusion"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$0 &lt; p &lt; q \le \infty$</span>, let <span class="mx">$A$</span> be an arbitrary index set, and use the counting-measure convention of <a class="pn-xlink" data-xlink="def.ell-p-space" href="../nodes/def.ell-p-space.en.html" title="ℓᵖ spaces">ℓᵖ spaces</a>. Then</p><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.ell-p-space.en.html}{\ell^p(A)} \subseteq \ell^q(A), \qquad \|f\|_q \le \|f\|_p" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.ell-p-space.en.html&quot;,&quot;target&quot;:&quot;def.ell-p-space&quot;}]">$$\ell^p(A) \subseteq \ell^q(A), \qquad \|f\|_q \le \|f\|_p$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Bounding each term by the sum and interpolating with counting measure</h3><div class="proof" lang="en"><p>For arbitrary <span class="mx">$\alpha\in A$</span>, <span class="mx">$|f(\alpha)|^p\le\sum_{\beta\in A}|f(\beta)|^p=\|f\|_p^p$</span>. For the essential supremum under counting measure (just the supremum of coordinate moduli), this gives <span class="mx">$\|f\|_\infty\le\|f\|_p$</span>, already covering <span class="mx">$q=\infty$</span>. If <span class="mx">$p&lt;q&lt;\infty$</span>, apply the <a class="pn-xlink" data-xlink="prop.lp-inter-lr-in-lq" href="../nodes/prop.lp-inter-lr-in-lq.en.html" title="the intersection of Lp and Lr lies in Lq">interpolation estimate</a> with <span class="mx">$r=\infty$</span> to obtain <span class="mx">$\|f\|_q\le\|f\|_p^{p/q}\|f\|_\infty^{1-p/q}\le\|f\|_p$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对任意 <span class="mx">$\alpha\in A$</span> 有 <span class="mx">$|f(\alpha)|^p\le\sum_{\beta\in A}|f(\beta)|^p=\|f\|_p^p$</span>。按计数测度的本性上确界（这里就是坐标模的上确界），因此 <span class="mx">$\|f\|_\infty\le\|f\|_p$</span>，已涵盖 <span class="mx">$q=\infty$</span>。若 <span class="mx">$p&lt;q&lt;\infty$</span>，以 <span class="mx">$r=\infty$</span> 用<a class="pn-xlink" data-xlink="prop.lp-inter-lr-in-lq" href="../nodes/prop.lp-inter-lr-in-lq.html" title="L^p 与 L^r 的交包含于 L^q">插值估计</a>，得 <span class="mx">$\|f\|_q\le\|f\|_p^{p/q}\|f\|_\infty^{1-p/q}\le\|f\|_p$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ell-p-interpolation">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ell-p-inclusion.html#e-imp.ell-p-interpolation">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.lp.html#proofs">L^p 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ell-p-interpolation.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

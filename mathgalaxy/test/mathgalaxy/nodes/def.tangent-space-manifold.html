@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>流形上的切空间（Tangent Space） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 p 为 n 维光滑流形 M 上的点。两条满足 γi(0)=p 的光滑曲线在 p 相切，是指存在含 p 的图卡 (U,φ) 使 (φ∘γ1)'(0)=(φ∘γ2)'(0). 曲线的相切等价类称为切向量，全体记作 TpM 。通过坐标速度 [γ]↦(φ∘γ)'(0) 从 mathbb R^n 搬来加法和数乘。对应第… · English: Tangent Space">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.tangent-space-manifold.html">
+<link rel="alternate" type="text/markdown" href="def.tangent-space-manifold.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.tangent-space-manifold.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.tangent-space-manifold.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.tangent-space-manifold.html">
+<link rel="alternate" hreflang="x-default" href="def.tangent-space-manifold.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="流形上的切空间（Tangent Space） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 p 为 n 维光滑流形 M 上的点。两条满足 γi(0)=p 的光滑曲线在 p 相切，是指存在含 p 的图卡 (U,φ) 使 (φ∘γ1)'(0)=(φ∘γ2)'(0). 曲线的相切等价类称为切向量，全体记作 TpM 。通过坐标速度 [γ]↦(φ∘γ)'(0) 从 mathbb R^n 搬来加法和数乘。对应第… · English: Tangent Space">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.tangent-space-manifold.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.tangent-space-manifold.html#concept","name":"切空间","alternateName":"Tangent Space","description":"设 p 为 n 维光滑流形 M 上的点。两条满足 γi(0)=p 的光滑曲线在 p 相切，是指存在含 p 的图卡 (U,φ) 使 (φ∘γ1)'(0)=(φ∘γ2)'(0). 曲线的相切等价类称为切向量，全体记作 TpM 。通过坐标速度 [γ]↦(φ∘γ)'(0) 从 mathbb R^n 搬来加法和数乘。对应第…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.tangent-space-manifold.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.tangent-space-manifold","keywords":"定义, 微分几何, 流形, 切空间, 导子"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"内蕴几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html"},{"@type":"ListItem","position":4,"name":"切空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.tangent-space-manifold.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html">内蕴几何</a><span class="sep">›</span><span aria-current="page">切空间</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.tangent-space-manifold.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>切空间<span class="en" lang="en">Tangent Space</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.tangent-space-manifold">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.tangent-space-manifold.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">流形上的切空间</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 25</li><li>微分几何</li><li>内蕴几何</li></ul>
+    <p class="idline"><code>def.tangent-space-manifold</code> · 定义 · 微分几何 · 流形 · 切空间 · 导子</p>
+    <p class="aka"><span class="aka-k">又称</span>切向量<span class="aka-s">·</span>切向量空间<span class="aka-s">·</span>tangent vector</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$p$</span> 为 <span class="mx">$n$</span> 维<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a> <span class="mx">$M$</span> 上的点。两条满足 <span class="mx">$\gamma_i(0)=p$</span> 的光滑曲线在 <span class="mx">$p$</span> <strong>相切</strong>，是指存在含 <span class="mx">$p$</span> 的<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a> <span class="mx">$(U,\varphi)$</span> 使</p><div class="mx mx-d">$$(\varphi\circ\gamma_1)'(0)=(\varphi\circ\gamma_2)'(0).$$</div><p>曲线的相切<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价类</a>称为<strong>切向量</strong>，全体记作 <span class="mx">$T_pM$</span>。通过坐标速度 <span class="mx">$[\gamma]\mapsto(\varphi\circ\gamma)'(0)$</span> 从 <span class="mx">$\mathbb R^n$</span> 搬来加法和数乘。对应第 <span class="mx">$i$</span> 个标准基向量的曲线类记作 <span class="mx">$\partial_i(p)$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.tangent-space-with-boundary.html">切空间（含边界点）</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a></section>
+<section class="sec notes"><h2>说明</h2><p><strong>为什么不能用差商</strong>：<span class="mx">$\mathbb{R}^{n}$</span> 里切向量是 <span class="mx">$(\gamma(t)-\gamma(0))/t$</span> 的极限，需要减法；流形上没有减法，能用的只有「坐标 + <a class="pn-xlink" data-xlink="thm.chain-rule-multi" href="thm.chain-rule-multi.html" title="多元链式法则">链式法则</a>」，所以定义必须写成「在某张卡里速度相同」这种<strong>变换相容</strong>的样子。</p><p>相切关系的良定义性、坐标基与导子刻画见 <a class="pn-xlink" data-xlink="prop.tangent-space-coordinates" href="prop.tangent-space-coordinates.html" title="切空间的坐标基与导子刻画">切空间的坐标基与导子刻画</a>。切丛的光滑结构见 <a class="pn-xlink" data-xlink="prop.tangent-bundle-smooth" href="prop.tangent-bundle-smooth.html" title="切丛的光滑结构">切丛的光滑结构</a>。</p><p>⚠️ <strong>记号陷阱</strong>：<span class="mx">$\partial_{i}(p)$</span> 是<strong>向量</strong>，<a class="pn-xlink" data-xlink="def.dual-basis" href="def.dual-basis.html" title="对偶基"><span class="mx">$\mathrm{d}x^{i}(p)$</span></a> 是它的对偶<strong>余向量</strong>（<a class="pn-xlink" data-xlink="def.dual-basis" href="def.dual-basis.html" title="对偶基"><span class="mx">$\mathrm{d}x^{i}(\partial_{j}) = \delta^{i}_{\ j}$</span></a>）。</p><p>在曲面上，这两组向量与余向量分别是坐标切基及其<a class="pn-xlink" data-xlink="def.dual-basis" href="def.dual-basis.html" title="对偶基">对偶基</a>；一般坐标基不必正交归一。对欧氏三维空间中的定向正则曲面片，另选适配单位正交标架时，其余标架见 <a class="pn-xlink" data-xlink="lem.adapted-frame" href="lem.adapted-frame.html" title="适配标架的余标架展开">适配标架的余标架展开</a>。</p><p><strong>与曲面切平面一致</strong>：<span class="mx">$S\subseteq\mathbb{R}^{3}$</span> 的 <span class="mx">$T_{p}S$</span>（由 <span class="mx">$r_{u},r_{v}$</span> 张成）与上面的抽象定义给出同一个空间 —— 在卡 <span class="mx">$\varphi=r^{-1}$</span> 中，坐标速度 <span class="mx">$(a,b)$</span> 对应环境速度 <span class="mx">$a r_u+b r_v$</span>。正则性保证这给出到切平面的<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$p$</span> be a point of an <span class="mx">$n$</span>-dimensional <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.en.html" title="Smooth Manifold">smooth manifold</a> <span class="mx">$M$</span>. Two smooth curves satisfying <span class="mx">$\gamma_i(0)=p$</span> are called <strong>tangent</strong> at <span class="mx">$p$</span> if there exists a chart containing <span class="mx">$p$</span>, denoted by <span class="mx">$(U,\varphi)$</span>, such that</p><div class="mx mx-d">$$(\varphi\circ\gamma_1)'(0)=(\varphi\circ\gamma_2)'(0).$$</div><p>An <a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.en.html" title="Equivalence relation">equivalence class</a> of tangent curves is called a <strong>tangent vector</strong>; their collection is denoted by <span class="mx">$T_pM$</span>. Transport addition and scalar multiplication via the coordinate velocity <span class="mx">$[\gamma]\mapsto(\varphi\circ\gamma)'(0)$</span> from <span class="mx">$\mathbb R^n$</span>. The curve class corresponding to the <span class="mx">$i$</span>-th standard basis vector is denoted by <span class="mx">$\partial_i(p)$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p><strong>Why difference quotients cannot be used:</strong> in <span class="mx">$\mathbb{R}^{n}$</span>, a tangent vector is the limit of <span class="mx">$(\gamma(t)-\gamma(0))/t$</span>, requiring subtraction. A manifold has no subtraction operation; one can use only coordinates and the <a class="pn-xlink" data-xlink="thm.chain-rule-multi" href="thm.chain-rule-multi.en.html" title="Chain Rule">chain rule</a>. Thus the definition must say that the velocities agree in some chart, in a manner <strong>compatible with coordinate changes</strong>.</p><p>For well-definedness of the tangency relation, the coordinate basis, and characterization by derivations see <a class="pn-xlink" data-xlink="prop.tangent-space-coordinates" href="prop.tangent-space-coordinates.en.html" title="Coordinate basis and derivation characterization of tangent spaces">Coordinate basis and derivation characterization of tangent spaces</a>. For the smooth structure of the tangent bundle see <a class="pn-xlink" data-xlink="prop.tangent-bundle-smooth" href="prop.tangent-bundle-smooth.en.html" title="smooth structure on the tangent bundle">smooth structure on the tangent bundle</a>.</p><p>⚠️ <strong>Notation warning:</strong> <span class="mx">$\partial_{i}(p)$</span> is a <strong>vector</strong>, whereas <a class="pn-xlink" data-xlink="def.dual-basis" href="def.dual-basis.en.html" title="dual basis"><span class="mx">$\mathrm{d}x^{i}(p)$</span></a> is its dual <strong>covector</strong> (<a class="pn-xlink" data-xlink="def.dual-basis" href="def.dual-basis.en.html" title="dual basis"><span class="mx">$\mathrm{d}x^{i}(\partial_{j}) = \delta^{i}_{\ j}$</span></a>).</p><p>On a surface the two families of vectors and covectors are respectively the coordinate tangent basis and its dual basis; a general coordinate basis need not be orthonormal. For an oriented regular embedded surface patch in three-dimensional Euclidean space, choosing an adapted orthonormal frame instead gives the coframe in <a class="pn-xlink" data-xlink="lem.adapted-frame" href="lem.adapted-frame.en.html" title="Adapted Frame">Adapted Frame</a>.</p><p><strong>Agreement with the surface tangent plane:</strong> for <span class="mx">$S\subseteq\mathbb{R}^{3}$</span>, the tangent space <span class="mx">$T_{p}S$</span> (spanned by <span class="mx">$r_{u},r_{v}$</span>) is the same space as in the abstract definition above. In the chart <span class="mx">$\varphi=r^{-1}$</span>, the coordinate velocity <span class="mx">$(a,b)$</span> corresponds to the ambient velocity <span class="mx">$a r_u+b r_v$</span>. Regularity guarantees that this is a <a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.en.html" title="linear isomorphism">linear isomorphism</a> onto the tangent plane.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.tu-tangent-space">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.chain-rule-multi.html">多元链式法则</a> <span class="plus">+</span> <a href="thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <span class="plus">+</span> <a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a> <span class="plus">+</span> <a href="thm.differentiate-under-integral.html">交换极限/导数与积分</a> <span class="arrow">⟹</span> <a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.tu-tangent-space.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">图卡相容 <span class="mx">$\implies$</span> 切向量与卡无关，并给出坐标基</div>
+<div data-conclusion="prop.tangent-space-coordinates"><strong>结论</strong><div lang="zh-CN"><p>相切关系和<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>的线性结构与图卡无关。任一坐标速度映射都是 <span class="mx">$T_pM\to\mathbb R^n$</span> 的<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，<span class="mx">$\partial_i(p)$</span> 构成一组基。对应 <span class="mx">$[\gamma]\mapsto(f\mapsto(f\circ\gamma)'(0))$</span> 给出 <span class="mx">$T_pM$</span> 到点导子空间的线性同构。点导子是满足 <span class="mx">$D(fg)=f(p)Dg+g(p)Df$</span> 的实线性泛函 <span class="mx">$C^\infty(M)\to\mathbb R$</span>。</p></div></div>
+  <div class="proof"><p><strong>(a) 良定义。</strong> 设 <span class="mx">$\gamma_{1},\gamma_{2}$</span> 在卡 <span class="mx">$(U,\varphi)$</span> 里速度相同。对另一张卡 <span class="mx">$(V,\psi)$</span>，<a class="pn-xlink" data-xlink="thm.chain-rule-multi" href="thm.chain-rule-multi.html" title="多元链式法则">链式法则</a>给出</p><div class="mx mx-d">$$(\psi\circ\gamma_{i})'(0) = \mathrm{d}(\psi\circ\varphi^{-1})_{\varphi(p)}\bigl((\varphi\circ\gamma_{i})'(0)\bigr),$$</div><p>同一个<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>作用在同一个向量上，故两者仍相同。于是「相切」与卡无关，<span class="mx">$T_{p}M$</span> <strong>作为集合</strong>有定义。</p><p>⚠️ 到这里只有<strong>集合</strong>，<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>结构要另外定义：取任一卡 <span class="mx">$(U,\varphi)$</span>，令 <span class="mx">$[\gamma_{1}]+[\gamma_{2}]$</span> 为曲线 <span class="mx">$t\mapsto\varphi^{-1}\bigl(\varphi(p)+t\,(\dot{(\varphi\circ\gamma_{1})}(0)+\dot{(\varphi\circ\gamma_{2})}(0))\bigr)$</span> 的类，<span class="mx">$c\,[\gamma]$</span> 同理；<strong>良定义</strong>由上面同一个论证给（换卡是同一个线性映射作用），公理逐条搬到 <span class="mx">$\mathbb{R}^{n}$</span> 里验。后面所有「<span class="mx">$T_{p}M$</span> 上的线性运算」都从这里来。</p><p><strong>(b) 坐标基。</strong> 令 <span class="mx">$\Theta : T_{p}M\to\mathbb{R}^{n}$</span>，<span class="mx">$[\gamma]\mapsto(\varphi\circ\gamma)'(0)$</span>。按「相切」的定义（在卡里速度相同），<span class="mx">$\Theta$</span> 是单射；它也是满射：对 <span class="mx">$w\in\mathbb{R}^{n}$</span>，<span class="mx">$\gamma_{w}(t):=\varphi^{-1}\bigl(\varphi(p)+t\,w\bigr)$</span>（<span class="mx">$|t|$</span> 足够小时有定义，因 <span class="mx">$\varphi(U)$</span> 开）满足 <span class="mx">$\Theta[\gamma_{w}]=w$</span>。(a) 里的线性运算正是由 <span class="mx">$\Theta$</span> 搬过来的，所以 <span class="mx">$\Theta$</span> 是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，<span class="mx">$\dim T_{p}M=n$</span>，而 <span class="mx">$\partial_{i}(p)=[\gamma_{e_{i}}]=\Theta^{-1}(e_{i})$</span> 构成一组基。</p><p><strong>(c) 曲线类与导子一一对应。</strong></p><p><em>(c1) 曲线类给出导子。</em> 给定 <span class="mx">$v=[\gamma]$</span>，令 <span class="mx">$D_{v}f:=(f\circ\gamma)'(0)$</span>。它与代表元无关：<span class="mx">$(f\circ\gamma)'(0)=\mathrm{d}(f\circ\varphi^{-1})_{\varphi(p)}\bigl((\varphi\circ\gamma)'(0)\bigr)$</span> 只依赖 <span class="mx">$v$</span> 的坐标速度。线性性与 Leibniz 律来自乘积求导：<span class="mx">$((fg)\circ\gamma)'(0)=f(p)\,(g\circ\gamma)'(0)+g(p)\,(f\circ\gamma)'(0)$</span>。</p><p><em>(c2) 鼓包函数。</em> 取 <span class="mx">$r&gt;0$</span> 使 <span class="mx">$\bar B(\varphi(p),2r)\subseteq\varphi(U)$</span>，并取 <span class="mx">$\psi\in C^{\infty}(\mathbb{R}^{n})$</span>（由 <span class="mx">$e^{-1/t}$</span> 构造的标准鼓包），<span class="mx">$\psi\equiv1$</span> 于 <span class="mx">$B(\varphi(p),r)$</span>、<span class="mx">$\operatorname{supp}\psi\subseteq B(\varphi(p),2r)$</span>。令 <span class="mx">$\chi:=\psi\circ\varphi$</span> 于 <span class="mx">$U$</span>，<span class="mx">$\chi:=0$</span> 于 <span class="mx">$M\setminus U$</span>。<span class="mx">$\varphi^{-1}\bigl(\bar B(\varphi(p),2r)\bigr)$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>，而 <span class="mx">$M$</span> 是 Hausdorff 的，故它是<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>，于是 <span class="mx">$\chi\in C^{\infty}(M)$</span>，<span class="mx">$\chi(p)=1$</span>。把 <span class="mx">$r$</span> 取得足够小，可使 <span class="mx">$\chi$</span> 的支集落在 <span class="mx">$p$</span> 的任意给定<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$N$</span> 内。</p><p><em>(c3) 导子是局部的。</em> 设 <span class="mx">$D$</span> 是 <span class="mx">$C^{\infty}(M)$</span> 上在 <span class="mx">$p$</span> 处的导子，<span class="mx">$f$</span> 在 <span class="mx">$p$</span> 的某开邻域 <span class="mx">$N$</span> 上恒为 <span class="mx">$0$</span>。取 (c2) 中支集落在 <span class="mx">$N$</span> 内、<span class="mx">$h(p)=1$</span> 的函数 <span class="mx">$h$</span>，则 <span class="mx">$hf\equiv0$</span>（<span class="mx">$N$</span> 上 <span class="mx">$f=0$</span>，<span class="mx">$N$</span> 外 <span class="mx">$h=0$</span>），故 <span class="mx">$0=D(hf)=D(h)\,f(p)+h(p)\,D(f)=D(f)$</span>。又 <span class="mx">$D(1)=D(1\cdot1)=2D(1)$</span> 给出 <span class="mx">$D(1)=0$</span>，所以 <span class="mx">$D$</span> 在常数上为零。</p><p><em>(c4) 展开。</em> 取 <span class="mx">$r,\chi$</span> 如 (c2)。在凸球 <span class="mx">$B:=B(\varphi(p),2r)$</span> 上</p><div class="mx mx-d">$$f\circ\varphi^{-1}(y)=f(p)+\sum_{i}\bigl(y_{i}-\varphi_{i}(p)\bigr)g_{i}(y),\qquad g_{i}(y)=\int_{0}^{1}\partial_{i}(f\circ\varphi^{-1})\bigl(\varphi(p)+s\,(y-\varphi(p))\bigr)\,\mathrm{d}s,$$</div><p>沿线段用<a class="pn-xlink" data-xlink="thm.ftc-riemann-part2" href="thm.ftc-riemann-part2.html" title="Newton–Leibniz 公式">微积分基本定理</a>即得上式。各阶导数在<a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a><a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>与积分区间的乘积上连续有界，可逐阶在积分号下求导，故 <span class="mx">$g_{i}$</span> 光滑，<span class="mx">$g_{i}(\varphi(p))=\partial_{i}f(p)$</span>。令 <span class="mx">$X^{i}:=\chi\cdot(x^{i}-x^{i}(p))$</span>、<span class="mx">$H_{i}:=\chi\cdot(g_{i}\circ\varphi)$</span>（都在 <span class="mx">$\varphi^{-1}(B)$</span> 外取 <span class="mx">$0$</span>，因支集紧含于该<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，与 (c2) 同理属于 <span class="mx">$C^{\infty}(M)$</span>）。在 <span class="mx">$p$</span> 的开邻域 <span class="mx">$\varphi^{-1}(B(\varphi(p),r))$</span> 上 <span class="mx">$\chi=1$</span>，所以 <span class="mx">$f-f(p)-\sum_{i}X^{i}H_{i}$</span> 在该邻域上为 <span class="mx">$0$</span>。由 (c3)，并用 <span class="mx">$X^{i}(p)=0$</span>、<span class="mx">$H_{i}(p)=\partial_{i}f(p)$</span>，</p><div class="mx mx-d">$$Df=\sum_{i}D(X^{i}H_{i})=\sum_{i}\bigl(D(X^{i})\,H_{i}(p)+X^{i}(p)\,D(H_{i})\bigr)=\sum_{i}D(X^{i})\,\partial_{i}f(p).$$</div><p><em>(c5) 满射与单射。</em> 令 <span class="mx">$w_{i}:=D(X^{i})$</span>，则 <span class="mx">$D_{[\gamma_{w}]}f=\sum_{i}w_{i}\,\partial_{i}f(p)=Df$</span>，所以 <span class="mx">$v\mapsto D_{v}$</span> 是满射。反之，若 <span class="mx">$D_{[\gamma_{1}]}=D_{[\gamma_{2}]}$</span>，作用到 <span class="mx">$X^{i}$</span> 上：对小的 <span class="mx">$t$</span> 有 <span class="mx">$X^{i}\circ\gamma_{k}(t)=\varphi_{i}(\gamma_{k}(t))-\varphi_{i}(p)$</span>（那里 <span class="mx">$\chi=1$</span>），故 <span class="mx">$(\varphi_{i}\circ\gamma_{1})'(0)=(\varphi_{i}\circ\gamma_{2})'(0)$</span>，两条曲线在 <span class="mx">$p$</span> 处相切，<span class="mx">$v\mapsto D_{v}$</span> 单射。</p><p>∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.mf-tangent-bundle-smooth">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.manifold-chart.html">图卡</a> <span class="plus">+</span> <a href="def.tangent-bundle.html">切丛</a> <span class="plus">+</span> <a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="arrow">⟹</span> <a href="prop.tangent-bundle-smooth.html">切丛的光滑结构</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.mf-tangent-bundle-smooth.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用链式法则计算转移映射并构造总空间拓扑</div>
+<div data-conclusion="prop.tangent-bundle-smooth"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 为 <span class="mx">$n$</span> 维光滑流形。<a class="pn-xlink" data-xlink="def.tangent-bundle" href="def.tangent-bundle.html" title="切丛">切丛</a>坐标给出 <span class="mx">$TM$</span> 上的 <span class="mx">$2n$</span> 维光滑流形结构。由基流形坐标 <span class="mx">$\varphi$</span> 换到 <span class="mx">$\psi$</span> 时，切丛的转移映射为</p><div class="mx mx-d">$$(x,\xi) \longmapsto \bigl(\psi\varphi^{-1}(x),\ \mathrm{d}(\psi\varphi^{-1})_{x}(\xi)\bigr),$$</div><p>其中纤维上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>由底流形换卡的 <a class="pn-xlink" data-xlink="def.jacobian" href="def.jacobian.html" title="Jacobi 矩阵">Jacobi 矩阵</a>给出。因此 <span class="mx">$TM$</span> 是秩 <span class="mx">$n$</span> 的<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">光滑实向量丛</a>，投影与零截面都是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p></div></div>
+  <div class="proof"><p><strong>造卡。</strong> 对 <span class="mx">$M$</span> 的图册里每张 <span class="mx">$(U_{\alpha},\varphi_{\alpha})$</span>，令 <span class="mx">$\Phi_{\alpha}(v) := \bigl(\varphi_{\alpha}(\pi(v)), \mathrm{d}(\varphi_{\alpha})_{\pi(v)}(v)\bigr)$</span>。</p><p><span class="mx">$\Phi_{\alpha}$</span> 是双射（纤维上 <span class="mx">$\mathrm{d}(\varphi_{\alpha})_{p} : T_{p}M \to \mathbb{R}^{n}$</span> 是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>），像集是 <span class="mx">$\varphi_{\alpha}(U_{\alpha}) \times \mathbb{R}^{n}$</span>（开）。</p><p><strong>转移映射。</strong> 在 <span class="mx">$\pi^{-1}(U_{\alpha} \cap U_{\beta})$</span> 上，从 <span class="mx">$\Phi_{\alpha}$</span> 换到 <span class="mx">$\Phi_{\beta}$</span>：</p><div class="mx mx-d">$$\Phi_{\beta} \circ \Phi_{\alpha}^{-1}(x,\xi) = \bigl(\psi\varphi^{-1}(x),\ \mathrm{d}(\psi\varphi^{-1})_{x}(\xi)\bigr),$$</div><p>其中 <span class="mx">$\varphi = \varphi_{\alpha}$</span>、<span class="mx">$\psi = \varphi_{\beta}$</span>。</p><p>理由：<span class="mx">$\mathrm{d}(\psi)_{p} = \mathrm{d}(\psi\varphi^{-1})_{\varphi(p)} \circ \mathrm{d}(\varphi)_{p}$</span>（链式法则），而 <span class="mx">$\xi = \mathrm{d}(\varphi)_{p}(v)$</span>，于是 <span class="mx">$\mathrm{d}(\psi)_{p}(v) = \mathrm{d}(\psi\varphi^{-1})_{x}(\xi)$</span>。</p><p><strong>光滑。</strong> 第一分量 <span class="mx">$\psi\varphi^{-1}$</span> 光滑（图册相容）；第二分量是「光滑矩阵值函数 <span class="mx">$\mathrm{d}(\psi\varphi^{-1})$</span> 与 <span class="mx">$\xi$</span> 的乘积」，在 <span class="mx">$(x,\xi)$</span> 上光滑。</p><p>故转移映射 <span class="mx">$C^{\infty}$</span>，且它的逆（交换 <span class="mx">$\alpha,\beta$</span>）也 <span class="mx">$C^{\infty}$</span>。</p><p><strong>总空间拓扑。</strong> 规定 <span class="mx">$W\subseteq TM$</span> 为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，当且仅当对每张卡，<span class="mx">$\Phi_\alpha(W\cap\pi^{-1}(U_\alpha))$</span> 都是开集。双射保持并和交，故这给出拓扑。两卡交域在坐标中为 <span class="mx">$\varphi_\alpha(U_\alpha\cap U_\beta)\times\mathbb R^n$</span>，是开集。转移映射为同胚，每个坐标开集的逆像在其他卡中也开。因此 <span class="mx">$\pi^{-1}(U_\alpha)$</span> 开，<span class="mx">$\Phi_\alpha$</span> 确为同胚。</p><p>投影局部为 <span class="mx">$(x,\xi)\mapsto x$</span>，故光滑且连续。基点不同的两点由基空间中不交<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>的逆像分开。若基点相同，在一张共同的<a class="pn-xlink" data-xlink="def.tangent-bundle" href="def.tangent-bundle.html" title="切丛">切丛</a>卡里取两个不交的 <span class="mx">$\mathbb R^{2n}$</span> 开球，再拉回即可。</p><p>由 <span class="mx">$M$</span> 的可数基，对每个包含于某个图域的基开集选取一个这样的图域，得到可数张覆盖 <span class="mx">$M$</span> 的卡。相应切丛卡的欧氏可数基拉回后取并，给出 <span class="mx">$TM$</span> 的可数基。因此 <span class="mx">$TM$</span> 是 <span class="mx">$2n$</span> 维光滑流形。零截面在坐标中为 <span class="mx">$x\mapsto(x,0)$</span>，也是光滑的。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">13</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.86-geo-init-tangent">
+  <div class="edge-line"><span class="edge-head"><a href="prop.geodesic-existence.html">测地线的局部存在唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>初速度任取给定点的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>中的向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.86-exp-tangent">
+  <div class="edge-line"><span class="edge-head"><a href="def.exponential-map.html">指数映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>初速度属于<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>，法坐标用它的标准正交基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-tangent-space-coordinates">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用代表曲线的坐标速度识别切向量，须核实换卡不改变等价关系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-tangent-riemannian">
+  <div class="edge-line"><span class="edge-head"><a href="def.riemannian-metric.html">Riemann 度量</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>住在 <span class="mx">$T_{p}M$</span> 上，所以必须先有<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>；「光滑变化」是对<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>说的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-tangent-connection">
+  <div class="edge-line"><span class="edge-head"><a href="def.affine-connection.html">仿射联络</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>协变导数作用在向量场上，而向量场逐点取值于 <span class="mx">$TM$</span> —— 联络是在 <span class="mx">$TM$</span> 上做微分的规则。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-tangent-diff">
+  <div class="edge-line"><span class="edge-head"><a href="def.differential-map.html">切映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>切映射的定义域和值域是两点处的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>。它把曲线的相切等价类送到像曲线的相切等价类。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-tangent-tangentbundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.tangent-bundle.html">切丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>切丛是把所有 <span class="mx">$T_{p}M$</span> 按 <span class="mx">$p$</span> 摞起来，纤维就是<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>；「切向量带起点」这件事让 <span class="mx">$TM$</span> 成为流形而不只是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-tangent-vf">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-field.html">向量场</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>向量场在 <span class="mx">$p$</span> 处的取值属于<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a> <span class="mx">$T_{p}M$</span>。它对函数的作用由这个切向量给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tensor-field-tangent-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-field.html">张量场</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>后 <span class="mx">$s$</span> 个变量取自一点处的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>，坐标切向量给出分量展开中的基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-tangent-leftinv">
+  <div class="edge-line"><span class="edge-head"><a href="prop.left-invariant-fields.html">左不变场的求值与括号</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mathfrak{g} := T_{e}G$</span> —— <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>的载体就是单位元处的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>，「<a class="pn-xlink" data-xlink="def.left-invariant-field" href="def.left-invariant-field.html" title="左不变向量场">左不变向量场</a>与它同构」正是命题的第 1 条。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tangent-space-for-differential-chain-rule">
+  <div class="edge-line"><span class="edge-head"><a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>把源点的切向量送到像点的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>，复合时中间的切空间相同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.regular-value-thm-tangent">
+  <div class="edge-line"><span class="edge-head"><a href="thm.regular-value-manifold.html">流形间映射的正则值定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原像在一点处的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>等于映射在该点的微分的核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q24-boundary-tangent-olddef">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tangent-space-boundary-coordinates.html">带边切空间的坐标刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在欧氏<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>图卡处比较旧定义的双侧曲线切向量类。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.tu-manifold-tangent">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-manifold.html">光滑流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>切向量的定义要用图卡；「相切」与卡无关这件事正是转移映射的链式法则。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-partial-tangent">
+  <div class="edge-line"><span class="edge-head"><a href="def.partial-derivative.html">偏导数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>坐标基 <span class="mx">$\partial_{i}(p)$</span> 就是「只让第 <span class="mx">$i$</span> 个坐标动」的方向 —— 在卡里它就是<a class="pn-xlink" data-xlink="def.partial-derivative" href="def.partial-derivative.html" title="偏导数">偏导数</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>L. W. Tu, An Introduction to Manifolds, 2nd ed. (Universitext), §§8.1, 8.6–8.7</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.smooth-manifold.html">光滑流形</a><span class="lay">layer 20</span></li><li><a href="def.affine-connection.html">仿射联络</a><span class="lay">layer 26</span></li><li><a href="def.christoffel-symbol.html">Christoffel 符号</a><span class="lay">layer 27</span></li><li><a href="def.riemannian-metric.html">Riemann 度量</a><span class="lay">layer 28</span></li><li><a href="def.curvature-tensor.html">Riemann 曲率张量</a><span class="lay">layer 29</span></li><li><a href="def.isometry-surface.html">等距</a><span class="lay">layer 29</span></li><li><a href="def.riemannian-manifold.html">黎曼流形</a><span class="lay">layer 29</span></li><li><a href="def.torsion-free-connection.html">无挠联络</a><span class="lay">layer 29</span></li><li><a href="prop.surface-induced-metric.html">浸入曲面的诱导度量</a><span class="lay">layer 29</span></li><li><a href="def.gauss-curvature.html">Gauss 曲率</a><span class="lay">layer 30</span></li><li><a href="def.intrinsic-quantity.html">内蕴量</a><span class="lay">layer 30</span></li><li><a href="def.metric-compatible-connection.html">保度量联络</a><span class="lay">layer 30</span></li><li><a href="def.ricci-curvature.html">Ricci 曲率</a><span class="lay">layer 30</span></li><li><a href="def.sectional-curvature.html">截面曲率</a><span class="lay">layer 30</span></li><li><a href="prop.curvature-tensor-symmetries.html">曲率张量的对称性</a><span class="lay">layer 30</span></li><li><a href="prop.surface-induced-connection.html">曲面的切向投影联络</a><span class="lay">layer 30</span></li><li><a href="def.integral-form.html">形式的积分</a><span class="lay">layer 31</span></li><li><a href="def.levi-civita-connection.html">Levi-Civita 联络</a><span class="lay">layer 31</span></li><li><a href="prop.ricci-surface.html">二维 Ricci 曲率</a><span class="lay">layer 31</span></li><li><a href="prop.sectional-curvature-invariance.html">截面曲率的良定义性与逐点常曲率公式</a><span class="lay">layer 31</span></li><li><a href="thm.bianchi-identity.html">Bianchi 恒等式</a><span class="lay">layer 31</span></li><li><a href="def.geodesic.html">测地线</a><span class="lay">layer 32</span></li><li><a href="prop.levi-civita-connection.html">Levi-Civita 联络存在唯一性</a><span class="lay">layer 32</span></li><li><a href="thm.schur-sectional-curvature.html">Schur 曲率引理</a><span class="lay">layer 32</span></li><li><a href="def.exponential-map.html">指数映射</a><span class="lay">layer 33</span></li><li><a href="def.geodesic-curvature.html">测地曲率</a><span class="lay">layer 33</span></li><li><a href="prop.christoffel-frame.html">标架下的联络系数</a><span class="lay">layer 33</span></li><li><a href="prop.levi-civita-christoffel-formula.html">Levi-Civita 联络的 Christoffel 公式</a><span class="lay">layer 33</span></li><li><a href="ex.polar-christoffel.html">极坐标的 Christoffel 符号</a><span class="lay">layer 34</span></li><li><a href="prop.curvature-split.html">曲率分解</a><span class="lay">layer 34</span></li><li><a href="prop.geodesic-existence.html">测地线的局部存在唯一性</a><span class="lay">layer 34</span></li><li><a href="thm.liouville-formula.html">Liouville 公式</a><span class="lay">layer 34</span></li><li><a href="lem.normal-coord-euclidean.html">法坐标的欧氏性</a><span class="lay">layer 35</span></li><li><a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a><span class="lay">layer 35</span></li><li><a href="ex.sphere-curvature.html">球面的曲率</a><span class="lay">layer 36</span></li><li><a href="lem.gauss-lemma.html">Gauss 引理</a><span class="lay">layer 36</span></li><li><a href="thm.regular-level-set.html">正则水平集定理</a><span class="lay">layer 36</span></li><li><a href="thm.theorema-egregium.html">绝妙定理</a><span class="lay">layer 36</span></li><li><a href="prop.geodesic-circle-length.html">小测地圆周长与曲率</a><span class="lay">layer 37</span></li><li><a href="thm.constant-gauss-curvature.html">常 Gauss 曲率曲面</a><span class="lay">layer 37</span></li><li><a href="thm.stokes.html">Stokes 定理</a><span class="lay">layer 37</span></li><li><a href="thm.gauss-bonnet.html">Gauss–Bonnet 定理</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.tangent-space-manifold">在星图里打开「切空间」</a>　·　
+      <a href="../browse/diffgeom.intrinsic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.tangent-space-manifold.md">Markdown 原文</a>　·　
+      <a href="def.tangent-space-manifold.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.tangent-space-manifold</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

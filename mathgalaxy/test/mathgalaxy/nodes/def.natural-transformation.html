@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自然变换（natural transformation） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 F, G : C → D 是两个函子。从 F 到 G 的自然变换 α : F ⟹ G 是一族态射 αX : F(X) → G(X) (X ∈ C) 使得对每条 f : X → Y ，方块交换： G(f) ∘ αX = αY ∘ F(f) 每个 αX 都是同构时， α 叫自然同构，记 F ≅ G 。 · English: natural transformation">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.natural-transformation.html">
+<link rel="alternate" type="text/markdown" href="def.natural-transformation.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.natural-transformation.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.natural-transformation.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.natural-transformation.html">
+<link rel="alternate" hreflang="x-default" href="def.natural-transformation.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="自然变换（natural transformation） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 F, G : C → D 是两个函子。从 F 到 G 的自然变换 α : F ⟹ G 是一族态射 αX : F(X) → G(X) (X ∈ C) 使得对每条 f : X → Y ，方块交换： G(f) ∘ αX = αY ∘ F(f) 每个 αX 都是同构时， α 叫自然同构，记 F ≅ G 。 · English: natural transformation">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.natural-transformation.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.natural-transformation.html#concept","name":"自然变换","alternateName":"natural transformation","description":"设 F, G : C → D 是两个函子。从 F 到 G 的自然变换 α : F ⟹ G 是一族态射 αX : F(X) → G(X) (X ∈ C) 使得对每条 f : X → Y ，方块交换： G(f) ∘ αX = αY ∘ F(f) 每个 αX 都是同构时， α 叫自然同构，记 F ≅ G 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.natural-transformation.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.natural-transformation","keywords":"范畴论, 自然变换, 自然性","abstract":"Let $F, G : \\mathcal{C} \\to \\mathcal{D}$ be two functors. A **natural transformation** $\\alpha : F \\implies G$ from $F$ to $G$ is a family of morphisms\n\n$$\\alpha_X : F(X) \\to G(X) \\qquad (X \\in \\mathcal{C})$$\n\nsuch that for every $f : X \\to Y$ the square commutes:\n\n$$G(f) \\circ \\alpha_X = \\alpha_Y \\circ F(f)$$\n\nIf each $\\alpha_X$ is an isomorphism, $\\alpha$ is a **natural isomorphism**, denoted $F \\cong G$. For $f:X\\to Y$, the two paths from $F(X)$ to $G(Y)$, following $G(f)$ or $F(f)$ at the appropriate stage, must agree. See `prop.natural-composition` for composition and size, `prop.natural-iso-pointwise` for pointwise invertibility, and `ex.determinant-natural` for the compatibility of ring homomorphisms with determinants."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"函子与自然变换","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.functor.html"},{"@type":"ListItem","position":4,"name":"自然变换","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.natural-transformation.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.functor.html">函子与自然变换</a><span class="sep">›</span><span aria-current="page">自然变换</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.natural-transformation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>自然变换<span class="en" lang="en">natural transformation</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.natural-transformation">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.natural-transformation.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 8</li><li>范畴论</li><li>函子与自然变换</li></ul>
+    <p class="idline"><code>def.natural-transformation</code> · 范畴论 · 自然变换 · 自然性</p>
+    <p class="aka"><span class="aka-k">又称</span>自然变换<span class="aka-s">·</span>natural transformation<span class="aka-s">·</span>自然同构<span class="aka-s">·</span>Nat</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$F, G : \mathcal{C} \to \mathcal{D}$</span> 是两个<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。从 <span class="mx">$F$</span> 到 <span class="mx">$G$</span> 的<strong>自然变换</strong> <span class="mx">$\alpha : F \implies G$</span> 是一族<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">态射</a></p><div class="mx mx-d">$$\alpha_X : F(X) \to G(X) \qquad (X \in \mathcal{C})$$</div><p>使得对每条 <span class="mx">$f : X \to Y$</span>，<a class="pn-xlink" data-xlink="def.path-commutative-diagram" href="def.path-commutative-diagram.html" title="路径交换图">方块交换</a>：</p><div class="mx mx-d">$$G(f) \circ \alpha_X = \alpha_Y \circ F(f)$$</div><p>每个 <span class="mx">$\alpha_X$</span> 都是<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>时，<span class="mx">$\alpha$</span> 叫<strong>自然同构</strong>，记 <span class="mx">$F \cong G$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.natural-composition.html">自然变换的复合与大小</a> · <a href="ex.determinant-natural.html">行列式的自然性</a> · <a href="prop.natural-iso-pointwise.html">自然变换的逐点可逆判据</a> · <a href="prop.nat-iso-invariants.html">自然同构不改变函子的性质</a></section>
+<section class="sec notes"><h2>说明</h2><p>对 <span class="mx">$f:X\to Y$</span>，从 <span class="mx">$F(X)$</span> 到 <span class="mx">$G(Y)$</span> 可以先换<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>再沿 <span class="mx">$G(f)$</span> 走，也可以先沿 <span class="mx">$F(f)$</span> 走再换函子。自然性要求这两条路给出同一条<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">态射</a>。</p><p>逐分量复合及自然变换集的大小见 <a class="pn-xlink" data-xlink="prop.natural-composition" href="prop.natural-composition.html" title="自然变换的复合与大小">自然变换的复合与大小</a>，逐分量可逆的判据见 <a class="pn-xlink" data-xlink="prop.natural-iso-pointwise" href="prop.natural-iso-pointwise.html" title="自然变换的逐点可逆判据">自然变换的逐点可逆判据</a>。<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>为何与<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>相容，见 <a class="pn-xlink" data-xlink="ex.determinant-natural" href="ex.determinant-natural.html" title="行列式的自然性">行列式的自然性</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F, G : \mathcal{C} \to \mathcal{D}$</span> be two functors. A <strong>natural transformation</strong> <span class="mx">$\alpha : F \implies G$</span> from <span class="mx">$F$</span> to <span class="mx">$G$</span> is a family of morphisms</p><div class="mx mx-d">$$\alpha_X : F(X) \to G(X) \qquad (X \in \mathcal{C})$$</div><p>such that for every <span class="mx">$f : X \to Y$</span> the square commutes:</p><div class="mx mx-d">$$G(f) \circ \alpha_X = \alpha_Y \circ F(f)$$</div><p>If each <span class="mx">$\alpha_X$</span> is an isomorphism, <span class="mx">$\alpha$</span> is a <strong>natural isomorphism</strong>, denoted <span class="mx">$F \cong G$</span>. For <span class="mx">$f:X\to Y$</span>, the two paths from <span class="mx">$F(X)$</span> to <span class="mx">$G(Y)$</span>, following <span class="mx">$G(f)$</span> or <span class="mx">$F(f)$</span> at the appropriate stage, must agree. See <a class="pn-xlink" data-xlink="prop.natural-composition" href="prop.natural-composition.en.html" title="Composition and size of natural transformations">Composition and size of natural transformations</a> for composition and size, <a class="pn-xlink" data-xlink="prop.natural-iso-pointwise" href="prop.natural-iso-pointwise.en.html" title="componentwise criterion for natural isomorphisms">componentwise criterion for natural isomorphisms</a> for pointwise invertibility, and <a class="pn-xlink" data-xlink="ex.determinant-natural" href="ex.determinant-natural.en.html" title="Naturality of the determinant">Naturality of the determinant</a> for the compatibility of <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom">ring homomorphisms</a> with <a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.en.html" title="determinant">determinants</a>.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$F, G : \mathcal{C} \to \mathcal{D}$</span> be two functors. A <strong>natural transformation</strong> <span class="mx">$\alpha : F \implies G$</span> from <span class="mx">$F$</span> to <span class="mx">$G$</span> is a family of morphisms</p><div class="mx mx-d">$$\alpha_X : F(X) \to G(X) \qquad (X \in \mathcal{C})$$</div><p>such that for every <span class="mx">$f : X \to Y$</span> the square commutes:</p><div class="mx mx-d">$$G(f) \circ \alpha_X = \alpha_Y \circ F(f)$$</div><p>When every <span class="mx">$\alpha_X$</span> is an isomorphism, <span class="mx">$\alpha$</span> is called a <strong>natural isomorphism</strong>, written <span class="mx">$F \cong G$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For <span class="mx">$f:X\to Y$</span>, one can go from <span class="mx">$F(X)$</span> to <span class="mx">$G(Y)$</span> either by changing functors first and then following <span class="mx">$G(f)$</span>, or by following <span class="mx">$F(f)$</span> first and then changing functors. Naturality requires both paths to give the same morphism.</p><p>See <a class="pn-xlink" data-xlink="prop.natural-composition" href="prop.natural-composition.en.html" title="Composition and size of natural transformations">Composition and size of natural transformations</a> for componentwise composition and the size of the set of natural transformations, <a class="pn-xlink" data-xlink="prop.natural-iso-pointwise" href="prop.natural-iso-pointwise.en.html" title="componentwise criterion for natural isomorphisms">componentwise criterion for natural isomorphisms</a> for the componentwise invertibility criterion, and <a class="pn-xlink" data-xlink="ex.determinant-natural" href="ex.determinant-natural.en.html" title="Naturality of the determinant">Naturality of the determinant</a> for the compatibility of <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom">ring homomorphisms</a> with <a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.en.html" title="determinant">determinants</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">12</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.natural-composition">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.universe.html">Grothendieck 宇宙</a> <span class="plus">+</span> <a href="prop.universe-closure.html">小集合的封闭性</a> <span class="arrow">⟹</span> <a href="prop.natural-composition.html">自然变换的复合与大小</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.natural-composition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">拼接自然性方块，并把分量族编码成函数</div>
+<div data-conclusion="prop.natural-composition"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.functor-category" href="def.functor-category.html" title="函子范畴">函子范畴</a>（见 <a class="pn-xlink" data-xlink="def.functor-category" href="def.functor-category.html" title="函子范畴">函子范畴</a>）的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>逐分量复合，所得仍自然。若 <span class="mx">$\mathcal C$</span> 小而 <span class="mx">$\mathcal D$</span> <a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小</a>，则函子范畴 <span class="mx">$\operatorname{Fun}(\mathcal C,\mathcal D)$</span> 局部小，即每对<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$F,G$</span> 的自然变换全体 <a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换"><span class="mx">$\operatorname{Nat}(F,G)$</span></a> 都是<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">小集合</a>。</p></div></div>
+  <div class="proof"><p>取<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a> <a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换"><span class="mx">$\alpha:F\to G$</span></a>、<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换"><span class="mx">$\beta:G\to H$</span></a>。任意 <span class="mx">$f:X\to Y$</span> 满足</p><div class="mx mx-d">$$H(f)\beta_X\alpha_X=\beta_YG(f)\alpha_X=\beta_Y\alpha_Y F(f),$$</div><p>两步分别用 <span class="mx">$\beta$</span> 和 <span class="mx">$\alpha$</span> 的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然性</a>。这就验证了 <span class="mx">$(\beta\alpha)_X=\beta_X\alpha_X$</span> 的自然性。<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">恒等分量</a>满足 <span class="mx">$F(f)1_{F(X)}=1_{F(Y)}F(f)$</span>。复合的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">结合律</a>与<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">单位律</a>在每个分量上由 <span class="mx">$\mathcal D$</span> 的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>公理给出。</p><p>固定<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">宇宙</a> <span class="mx">$U$</span>。若 <span class="mx">$I=\operatorname{Ob}(\mathcal C)\in U$</span>，且每个 <span class="mx">$A_X=\operatorname{Hom}_{\mathcal D}(F(X),G(X))$</span> 属于 <span class="mx">$U$</span>，则 <span class="mx">$A=\bigcup_{X\in I}A_X$</span> 按宇宙的<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">取并公理</a>也属于 <span class="mx">$U$</span>。每个自然变换由函数 <span class="mx">$I\to A$</span> 唯一确定，只须要求各值属于相应的 <span class="mx">$A_X$</span> 并满足自然性。因此自然变换全体是<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">函数集</a> <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$A^I$</span></a> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，按 <a class="pn-xlink" data-xlink="prop.universe-closure" href="prop.universe-closure.html" title="小集合的封闭性">小集合的封闭性</a> 仍小。还可以把这个子集看成<a class="pn-xlink" data-xlink="def.indexed-product" href="def.indexed-product.html" title="指标族的笛卡尔积">小积</a> <a class="pn-xlink" data-xlink="def.indexed-product" href="def.indexed-product.html" title="指标族的笛卡尔积"><span class="mx">$\prod_{X\in I}A_X$</span></a> 中满足自然性条件的分量族。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.natural-iso-pointwise">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.natural-composition.html">自然变换的复合与大小</a> <span class="plus">+</span> <a href="def.isomorphism.html">同构</a> <span class="arrow">⟹</span> <a href="prop.natural-iso-pointwise.html">自然变换的逐点可逆判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.natural-iso-pointwise.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取各分量的逆，再检验自然性方块</div>
+<div data-conclusion="prop.natural-iso-pointwise"><strong>结论</strong><div lang="zh-CN"><p>在<a class="pn-xlink" data-xlink="def.functor-category" href="def.functor-category.html" title="函子范畴">函子范畴</a> <span class="mx">$\operatorname{Fun}(\mathcal C,\mathcal D)$</span> 中，<span class="mx">$\alpha:F\implies G$</span> <a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">可逆</a>当且仅当每个分量 <span class="mx">$\alpha_X$</span> 都是<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>。此时逆<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>的分量是 <span class="mx">$(\alpha_X)^{-1}$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.natural-composition" href="prop.natural-composition.html" title="自然变换的复合与大小">自然变换的复合与大小</a>，函子范畴中的复合与<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">恒等态射</a>都逐分量计算。所以若 <span class="mx">$\beta$</span> 是 <span class="mx">$\alpha$</span> 的逆，则 <span class="mx">$\beta_X\alpha_X=1_{F(X)}$</span> 且 <span class="mx">$\alpha_X\beta_X=1_{G(X)}$</span>，即每个 <span class="mx">$\alpha_X$</span> 都是<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>，且 <span class="mx">$\beta_X=(\alpha_X)^{-1}$</span>。</p><p>反之，设每个 <span class="mx">$\alpha_X$</span> 都是同构，令 <span class="mx">$\beta_X=(\alpha_X)^{-1}$</span>。对任一 <span class="mx">$u:X\to Y$</span>，在 <span class="mx">$G(u)\alpha_X=\alpha_YF(u)$</span> 两侧左乘 <span class="mx">$\beta_Y$</span>、右乘 <span class="mx">$\beta_X$</span>，得 <span class="mx">$\beta_YG(u)=F(u)\beta_X$</span>。这正是 <span class="mx">$\beta:G\implies F$</span> 的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然性</a>。两个复合按分量均为恒等，故 <span class="mx">$\beta$</span> 是 <span class="mx">$\alpha$</span> 的逆。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.sheaf-descent">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.sheaf.html">层</a> <span class="plus">+</span> <a href="def.pretopology.html">预拓扑</a> <span class="plus">+</span> <a href="def.sieve.html">筛</a> <span class="plus">+</span> <a href="def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="plus">+</span> <a href="def.fibered-product.html">纤维积 / 纤维余积</a> <span class="plus">+</span> <a href="def.equalizer.html">等化子</a> <span class="arrow">⟹</span> <a href="thm.sheaf-descent.html">层的下降条件</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.sheaf-descent.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">生成筛上的相容族就是等化子</div>
+<div data-conclusion="thm.sheaf-descent"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal{C}$</span> 带<a class="pn-xlink" data-xlink="def.pretopology" href="def.pretopology.html" title="预拓扑">预拓扑</a>，并取其生成的 <a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">Grothendieck 拓扑</a>。<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">集合值预层</a> <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">是层</a> <span class="mx">$\iff$</span> 对每个 <span class="mx">$X$</span> 与每个<a class="pn-xlink" data-xlink="def.pretopology" href="def.pretopology.html" title="预拓扑">覆盖族</a> <span class="mx">$(X_{i} \to X)_{i \in I}$</span>，序列</p><div class="mx mx-d" data-mg-linked-tex="F(X) \longrightarrow \href{def.product.html}{\prod_{i \in I}} F(X_{i}) \overset{\alpha}{\underset{\beta}{\rightrightarrows}} \prod_{i, j \in I} F(\href{def.fibered-product.html}{X_{i} \times_{X} X_{j}})" data-mg-part-links="[{&quot;href&quot;:&quot;def.product.html&quot;,&quot;target&quot;:&quot;def.product&quot;},{&quot;href&quot;:&quot;def.fibered-product.html&quot;,&quot;target&quot;:&quot;def.fibered-product&quot;}]">$$F(X) \longrightarrow \prod_{i \in I} F(X_{i}) \overset{\alpha}{\underset{\beta}{\rightrightarrows}} \prod_{i, j \in I} F(X_{i} \times_{X} X_{j})$$</div><p>是<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>图，即 <span class="mx">$F(X) \cong \operatorname{Eq}(\alpha,\beta)$</span>，其中</p><div class="mx mx-d">$$\alpha\bigl((s_{i})_{i}\bigr) = \bigl(s_{i}|_{X_{i} \times_{X} X_{j}}\bigr)_{i,j}, \qquad \beta\bigl((s_{i})_{i}\bigr) = \bigl(s_{j}|_{X_{i} \times_{X} X_{j}}\bigr)_{i,j}$$</div></div></div>
+  <div class="proof"><p><strong>约定。</strong> <a class="pn-xlink" data-xlink="def.pretopology" href="def.pretopology.html" title="预拓扑">预拓扑</a>生成的拓扑：<span class="mx">$X$</span> 上的筛 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">覆盖筛</a>，当且仅当它包含某个覆盖族 <span class="mx">$U=(f_i:X_i\to X)$</span> 生成的筛 <span class="mx">$S_U$</span>。这确是拓扑：恒等是覆盖族；<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>稳定由 <span class="mx">$f^*R\supseteq f^*S_U\supseteq S_{f^*U}$</span> 给出；若筛 <span class="mx">$S$</span> 包含覆盖族 <span class="mx">$(f_i)$</span> 且沿 <span class="mx">$S$</span> 中各箭头拉回 <span class="mx">$R$</span> 都覆盖，则在每个 <span class="mx">$f_i^*R$</span> 中取覆盖族 <span class="mx">$(g_{ij})_j$</span>。复合族 <span class="mx">$(f_i g_{ij})_{i,j}$</span> 覆盖且包含于 <span class="mx">$R$</span>，故传递性成立。「层」指对这个拓扑的层。</p><p><strong>生成筛上的截面。</strong> 对任一覆盖族 <span class="mx">$U$</span>，有自然<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a></p><div class="mx mx-d">$$\operatorname{Hom}(S_U,F)\cong \operatorname{Eq}\!\left( \prod_i F(X_i)\rightrightarrows \prod_{i,j}F(X_i\times_X X_j) \right), \tag{*}$$</div><p>其中 <span class="mx">$\operatorname{Eq}$</span> 是<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>中的<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>。给定 <span class="mx">$\alpha:S_U\to F$</span>，令 <span class="mx">$s_i=\alpha(f_i)$</span>；两个投影满足 <span class="mx">$f_i\operatorname{pr}_1=f_j\operatorname{pr}_2\in S_U$</span>，故 <span class="mx">$\operatorname{pr}_1^*s_i=\operatorname{pr}_2^*s_j$</span>。反过来，给定相容族 <span class="mx">$(s_i)$</span>，对 <span class="mx">$g=f_i h\in S_U(Y)$</span> 令 <span class="mx">$\alpha(g)=h^*s_i$</span>。若还有 <span class="mx">$g=f_j k$</span>，则 <span class="mx">$(h,k):Y\to X_i\times_X X_j$</span>，相容性保证 <span class="mx">$h^*s_i=(h,k)^*\operatorname{pr}_1^*s_i =(h,k)^*\operatorname{pr}_2^*s_j=k^*s_j.$</span> 故定义良好。再预合成任意箭头只会在右侧再作一次限制，因而得到<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。在覆盖箭头上取值恢复原相容族，反过来由自然性恢复每个分解处的原值。</p><p>因此，对生成筛 <span class="mx">$S_U$</span> 的<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">层条件</a>，等价于典范限制映射 <span class="mx">$F(X)\longrightarrow \operatorname{Eq}\!\left( \prod_i F(X_i)\rightrightarrows \prod_{i,j}F(X_i\times_X X_j) \right)$</span> 为双射。</p><p><strong>层 <span class="mx">$\implies$</span> 覆盖族粘合。</strong> <span class="mx">$S_U$</span> 是覆盖筛，由层条件与 <span class="mx">$(*)$</span> 即得。</p><p><strong>覆盖族粘合 <span class="mx">$\implies$</span> 层。</strong> 设 <span class="mx">$R$</span> 覆盖 <span class="mx">$X$</span>，且 <span class="mx">$R\supseteq S_U$</span>。先由覆盖族 <span class="mx">$U$</span> 的层条件，限制映射 <span class="mx">$F(X)\to\operatorname{Hom}(S_U,F)$</span> 是双射。映射 <span class="mx">$F(X)\to\operatorname{Hom}(R,F)$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>：若两个截面在 <span class="mx">$R$</span> 上相同，它们在 <span class="mx">$S_U$</span> 上也相同，故相同。</p><p>再取 <span class="mx">$\alpha\in\operatorname{Hom}(R,F)$</span>。由 <span class="mx">$S_U$</span> 上的粘合性，存在 <span class="mx">$x\in F(X)$</span>，使 <span class="mx">$\alpha$</span> 与 <span class="mx">$x$</span> 在 <span class="mx">$S_U$</span> 上一致。任取 <span class="mx">$g:Y\to X$</span> 属于 <span class="mx">$R$</span>，拉回族 <span class="mx">$g^*U=(p_i:Y\times_X X_i\to Y)$</span> 是覆盖族。因为 <span class="mx">$g p_i$</span> 穿过某个 <span class="mx">$f_i$</span>，故 <span class="mx">$g p_i\in S_U$</span>，从而 <span class="mx">$p_i^*\alpha(g)=\alpha(gp_i)=(gp_i)^*x=p_i^*g^*x.$</span> 对覆盖族 <span class="mx">$g^*U$</span> 使用限制映射的单射性，得 <span class="mx">$\alpha(g)=g^*x$</span>。这对每个 <span class="mx">$g\in R$</span> 都成立，故 <span class="mx">$\alpha$</span> 是 <span class="mx">$x$</span> 在整个 <span class="mx">$R$</span> 上的限制；唯一性已由前述单射性保证。∎</p></div>
+  <div class="edge-note"><p>这条把「层」这个抽象定义落到可以逐项验证的形状：<strong>一串截面、两个限制映射、取<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a></strong>。实际验层时走的都是这一条。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.generating-site-comparison">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.topologically-generating.html">拓扑生成集</a> <span class="plus">+</span> <a href="def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="plus">+</span> <a href="def.sheaf.html">层</a> <span class="plus">+</span> <a href="lem.yoneda.html">米田引理</a> <span class="plus">+</span> <a href="prop.covering-sieves-filter.html">覆盖筛构成滤子</a> <span class="plus">+</span> <a href="def.sieve.html">筛</a> <span class="arrow">⟹</span> <a href="prop.generating-site-comparison.html">拓扑生成满子景的比较引理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.generating-site-comparison.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">拓扑生成满子景的比较引理</div>
+<div data-conclusion="prop.generating-site-comparison"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal T$</span> 为局部<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">小景</a>，<span class="mx">$\mathcal C$</span> 为由小<a class="pn-xlink" data-xlink="def.topologically-generating" href="def.topologically-generating.html" title="拓扑生成集">拓扑生成集</a>张成的<a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.html" title="子范畴">满子范畴</a>。对 <span class="mx">$c\in\mathcal C$</span>，规定<a class="pn-xlink" data-xlink="def.sieve" href="def.sieve.html" title="筛">筛</a> <span class="mx">$S$</span> <a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">覆盖</a> <span class="mx">$c$</span> 当且仅当它在 <span class="mx">$\mathcal T$</span> 中生成的筛 <span class="mx">$S^+$</span> 覆盖 <span class="mx">$c$</span>。这给出 <a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">Grothendieck 拓扑</a>，且限制给出取值于固定宇宙的小集合的<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">层范畴</a>之间的<a class="pn-xlink" data-xlink="def.cat-equivalence" href="def.cat-equivalence.html" title="范畴等价">等价</a></p><div class="mx mx-d">$$\mathbf{Sh}(\mathcal T)\simeq\mathbf{Sh}(\mathcal C).$$</div></div></div>
+  <div class="proof"><p><strong>诱导拓扑。</strong> 若 <span class="mx">$R$</span> 在 <span class="mx">$\mathcal T$</span> 中覆盖 <span class="mx">$c$</span>，则 <span class="mx">$(R|_{\mathcal C})^+$</span> 也覆盖它。事实上沿 <span class="mx">$R$</span> 中任一箭头<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>后，此筛包含从 <span class="mx">$\mathcal C$</span> 的对象出发的全部箭头，由 <a class="pn-xlink" data-xlink="def.topologically-generating" href="def.topologically-generating.html" title="拓扑生成集">拓扑生成集</a>、<a class="pn-xlink" data-xlink="prop.covering-sieves-filter" href="prop.covering-sieves-filter.html" title="覆盖筛构成滤子">覆盖筛构成滤子</a> 和覆盖的传递性即得。满性给出 <span class="mx">$S^+|_{\mathcal C}=S$</span>，故对 <span class="mx">$\mathcal C$</span> 中的 <span class="mx">$v:d\to c$</span> 有 <span class="mx">$v^*S=(v^*S^+)|_{\mathcal C}$</span>，从而覆盖拉回稳定。若 <span class="mx">$S$</span> 覆盖且另一筛 <span class="mx">$D$</span> 沿每个 <span class="mx">$s\in S$</span> 拉回均覆盖，则 <span class="mx">$s^*D^+$</span> 包含 <span class="mx">$(s^*D)^+$</span>，故沿每个 <span class="mx">$sw\in S^+$</span> 拉回 <span class="mx">$D^+$</span> 也覆盖。由传递性 <span class="mx">$D^+$</span> 覆盖。<a class="pn-xlink" data-xlink="def.sieve" href="def.sieve.html" title="筛">最大筛</a>含恒等箭头，至此验证了 <a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">Grothendieck 拓扑</a>。</p><p><strong>限制。</strong> 对 <span class="mx">$\mathcal T$</span> 上的层 <span class="mx">$P$</span>，将 <span class="mx">$S$</span> 上的<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">匹配族</a> <span class="mx">$x_s$</span> 延至 <span class="mx">$S^+$</span>，令 <span class="mx">$x_{sw}=P(w)x_s$</span>。若 <span class="mx">$sw=s'w'$</span>，在其定义域上沿来自 <span class="mx">$\mathcal C$</span> 的覆盖限制，由满性和匹配条件两公式相同，故由<a class="pn-xlink" data-xlink="def.separated-presheaf" href="def.separated-presheaf.html" title="分离预层">分离性</a>相同。延拓与继续限制相容，于是 <span class="mx">$P$</span> 的唯一粘合给出 <span class="mx">$P|_{\mathcal C}$</span> 的唯一粘合。</p><p><strong>延拓。</strong> 对 <span class="mx">$\mathcal C$</span> 上的层 <span class="mx">$H$</span> 令</p><div class="mx mx-d">$$E(H)(X)=\operatorname{Nat}(\operatorname{Hom}_{\mathcal T}(-,X)|_{\mathcal C},H).$$</div><p>这是小集合，且 <span class="mx">$E(H)(c)\simeq H(c)$</span> 由 <a class="pn-xlink" data-xlink="lem.yoneda" href="lem.yoneda.html" title="米田引理">米田引理</a> 给出。对覆盖 <span class="mx">$X$</span> 的筛 <span class="mx">$R$</span> 和其上的匹配族 <span class="mx">$x_a\in E(H)(\operatorname{dom}a)$</span>，逐个考虑 <span class="mx">$b:c\to X$</span>。筛 <span class="mx">$(b^*R)|_{\mathcal C}$</span> 覆盖 <span class="mx">$c$</span>，故其中 <span class="mx">$u:d\to c$</span> 上的 <span class="mx">$x_{bu}\in H(d)$</span> 唯一粘为 <span class="mx">$t_b\in H(c)$</span>。限制后仍粘合相应的匹配族，唯一性给出 <span class="mx">$H(v)t_b=t_{bv}$</span>。这定义了 <span class="mx">$E(H)(X)$</span> 的元素。若 <span class="mx">$a\in R$</span>，对任意 <span class="mx">$w:c\to\operatorname{dom}a$</span> 有 <span class="mx">$t_{aw}=x_{aw}=x_a(w)$</span>，故确实延拓了 <span class="mx">$x_a$</span>。各 <span class="mx">$t_b$</span> 都唯一，遂得 <a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">层</a> 的<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">层条件</a>。</p><p>最后 <span class="mx">$P\to E(P|_{\mathcal C})$</span> 在 <span class="mx">$\mathcal C$</span> 上为<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>，在任意对象上由生成覆盖和分离性为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。沿生成覆盖取局部原像，由刚证的单射性，它们在一切共同限制上相容，故粘为全局原像。两构造给出的同构均自然。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.localization-paths">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.localization.html">范畴的局部化</a> <span class="plus">+</span> <a href="def.universe.html">Grothendieck 宇宙</a> <span class="plus">+</span> <a href="prop.universe-closure.html">小集合的封闭性</a> <span class="arrow">⟹</span> <a href="prop.localization-paths.html">小范畴的局部化存在</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.localization-paths.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用添加形式逆的有限链验证局部化的泛性质</div>
+<div data-conclusion="prop.localization-paths"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U$</span> 是含 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> 的<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">宇宙</a>，<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴"><span class="mx">$\mathcal C$</span></a> 是 <span class="mx">$U$</span>-<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">小范畴</a>，<span class="mx">$W$</span> 是其中任意一组态射。则存在 <span class="mx">$U$</span>-小的局部化 <span class="mx">$\gamma:\mathcal C\to\mathcal C[W^{-1}]$</span>，它保持对象不变。每个态射均可表示为原态射的像与 <a class="pn-xlink" data-xlink="def.localization" href="def.localization.html" title="范畴的局部化"><span class="mx">$\gamma(w)^{-1}$</span></a> 的有限复合。</p><p>对任意目标<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a> <span class="mx">$\mathcal D$</span>，沿 <a class="pn-xlink" data-xlink="def.localization" href="def.localization.html" title="范畴的局部化"><span class="mx">$\gamma$</span></a> 预复合给出函子范畴的同构</p><div class="mx mx-d">$$\operatorname{Fun}(\mathcal C[W^{-1}],\mathcal D)\cong\operatorname{Fun}_W(\mathcal C,\mathcal D),$$</div><p>右边是把 <span class="mx">$W$</span> 送到同构的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>所成的<a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.html" title="子范畴">全子范畴</a>。</p></div></div>
+  <div class="proof"><p><strong>路径与关系。</strong> 保留原对象，每个 <span class="mx">$w:A\to B$</span> 属于 <span class="mx">$W$</span> 时添加反向的形式箭头 <span class="mx">$w^*:B\to A$</span>。态射先取可复合的有限链，空链为恒等。对链施加三类关系：相邻原箭头用其复合代替，原恒等箭头可删，<span class="mx">$w^*w$</span> 与 <span class="mx">$ww^*$</span> 均可删。取包含这些关系、与两侧拼接相容的最小<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>，它可由所有这样的关系取交得到。</p><p>对每个长度 <span class="mx">$n$</span>，链是由对象和箭头组成的有限元组，取值于小集合的<a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积">有限积</a>。由 <a class="pn-xlink" data-xlink="prop.universe-closure" href="prop.universe-closure.html" title="小集合的封闭性">小集合的封闭性</a>，这样的有限积及其<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>仍小。因为 <span class="mx">$\mathbb N\in U$</span>，按 <span class="mx">$n\in\mathbb N$</span> 取并仍为小集合。<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">商集</a>是链集的<a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.html" title="幂集 𝒫(X)">幂集</a>的子集，故仍为 <span class="mx">$U$</span>-小集合。</p><p><strong><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的分解。</strong> 拼接在等价类上良定义，结合律与单位律由有限链继承。原箭头送到单项链给出函子 <a class="pn-xlink" data-xlink="def.localization" href="def.localization.html" title="范畴的局部化"><span class="mx">$\gamma$</span></a>，每个 <a class="pn-xlink" data-xlink="def.localization" href="def.localization.html" title="范畴的局部化"><span class="mx">$\gamma(w)$</span></a> 都有逆 <span class="mx">$[w^*]$</span>。给定反转 <span class="mx">$W$</span> 的函子 <span class="mx">$F$</span>，把原箭头送到其像，把 <span class="mx">$w^*$</span> 送到 <span class="mx">$F(w)^{-1}$</span>，再按链的顺序复合。三类关系在目标中都成立，故所得映射下降为函子。任何延拓都必须在原箭头和形式逆上如此取值，因而唯一。</p><p><strong><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>的延拓。</strong> 设 <span class="mx">$F,G$</span> 都反转 <span class="mx">$W$</span>，<span class="mx">$\alpha:F\to G$</span> 是自然变换。延拓后的分量只能取原来的 <span class="mx">$\alpha_X$</span>。对 <span class="mx">$w:X\to Y$</span>，由 <span class="mx">$G(w)\alpha_X=\alpha_YF(w)$</span> 得</p><div class="mx mx-d">$$G(w)^{-1}\alpha_Y=\alpha_X F(w)^{-1}.$$</div><p>因此自然性也对形式逆成立，逐段复合即对所有链成立。预复合在对象上双射，在每个<a class="pn-xlink" data-xlink="def.hom-functor" href="def.hom-functor.html" title="Hom 函子">态射集</a>上也双射，故给出所述同构。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp-link.kanex-adjdiag">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.adjunction-naturality.html">伴随双射的自然性</a> <span class="arrow">⟹</span> <a href="prop.adjunction-extends-to-diagrams.html">伴随延拓到图范畴</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp-link.kanex-adjdiag.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐对象转置保留自然性方块</div>
+<div data-conclusion="prop.adjunction-extends-to-diagrams"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 与 <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 满足 <span class="mx">$F\dashv G$</span>，则对任意小指标<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a> <span class="mx">$I$</span>，<strong>逐点作用</strong>给出<a class="pn-xlink" data-xlink="def.functor-category" href="def.functor-category.html" title="函子范畴">图范畴</a>之间的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">伴随</a></p><div class="mx mx-d">$$F_{I} \dashv G_{I}, \qquad F_{I}(D) = F \circ D,\quad G_{I}(E) = G \circ E,$$</div><p>即 <span class="mx">$\operatorname{Hom}_{\mathcal{D}^{I}}\bigl(F \circ D,\ E\bigr) \cong \operatorname{Hom}_{\mathcal{C}^{I}}\bigl(D,\ G \circ E\bigr)$</span>。</p></div></div>
+  <div class="proof"><p>逐对象把 <span class="mx">$a_i:FD_i\to E_i$</span> 沿<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">伴随双射</a>转置为 <span class="mx">$b_i:D_i\to GE_i$</span>。对 <span class="mx">$u:i\to j$</span>，<a class="pn-xlink" data-xlink="prop.adjunction-naturality" href="prop.adjunction-naturality.html" title="伴随双射的自然性">伴随双射的自然性</a> 的转置公式把 <span class="mx">$E(u)a_i=a_jF(D(u))$</span> 恰好变为 <span class="mx">$G(E(u))b_i=b_jD(u)$</span>。故逐对象<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>限制为<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>集之间的双射。它对两图的态射也逐对象自然，所以 <span class="mx">$F_I\dashv G_I$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.sheafification-slice-colimit">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.associated-sheaf.html">关联层</a> <span class="plus">+</span> <a href="thm.sheafification.html">层化</a> <span class="plus">+</span> <a href="def.limit.html">极限/余极限</a> <span class="plus">+</span> <a href="prop.associated-sheaf-sections.html">关联层表示截面</a> <span class="arrow">⟹</span> <a href="prop.sheafification-slice-colimit.html">层化是切片上的余极限</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.sheafification-slice-colimit.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按元素描述到任意层的余锥</div>
+<div data-conclusion="prop.sheafification-slice-colimit"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T$</span> 是<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">小景</a> <span class="mx">$\mathcal{C}$</span> 上的<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>。则它的<a class="pn-xlink" data-xlink="thm.sheafification" href="thm.sheafification.html" title="层化">层化</a>是<a class="pn-xlink" data-xlink="def.slice-category" href="def.slice-category.html" title="切片范畴">切片范畴</a>上的<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">余极限</a></p><div class="mx mx-d">$$T^{\#} \;\cong\; \varinjlim_{X \in \mathcal{C}/T}\ X^{\sharp},$$</div><p>这里每个 <span class="mx">$X$</span> 都看成它的<a class="pn-xlink" data-xlink="def.associated-sheaf" href="def.associated-sheaf.html" title="关联层">关联层</a> <span class="mx">$X^{\sharp} = h_{X}^{\#}$</span>。</p></div></div>
+  <div class="proof"><p>给定层 <span class="mx">$F$</span>，由 <a class="pn-xlink" data-xlink="prop.associated-sheaf-sections" href="prop.associated-sheaf-sections.html" title="关联层表示截面">关联层表示截面</a> 的自然<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，余锥的每条腿 <span class="mx">$X^\sharp\to F$</span> 对应一个 <span class="mx">$a_{X,t}\in F(X)$</span>。各腿相容正是 <span class="mx">$F(u)a_{Y,s}=a_{X,T(u)s}$</span>。因此给出余锥等价于给出<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a> <span class="mx">$T\to F$</span>，即 <span class="mx">$t\mapsto a_{X,t}$</span>。由<a class="pn-xlink" data-xlink="thm.sheafification" href="thm.sheafification.html" title="层化">层化</a>伴随，这又等价于给出层态射 <span class="mx">$T^\#\to F$</span>。对应关于 <span class="mx">$F$</span> 自然，故 <span class="mx">$T^\#$</span> 表示这些余锥。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.point-stalk-adjunction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.lex-continuous-topos-morphism.html">保有限极限的连续函子与景态射</a> <span class="plus">+</span> <a href="def.stalk.html">茎与芽</a> <span class="plus">+</span> <a href="prop.left-adjoint-unique.html">左伴随唯一</a> <span class="plus">+</span> <a href="def.sheaf.html">层</a> <span class="plus">+</span> <a href="def.filtered-category.html">滤过范畴</a> <span class="plus">+</span> <a href="prop.filtered-exact.html">滤过余极限正合</a> <span class="plus">+</span> <a href="thm.right-adjoint-preserves-limits.html">伴随保极限与余极限</a> <span class="arrow">⟹</span> <a href="prop.topos-morphism-point.html">点给出的拓扑斯态射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.point-stalk-adjunction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">计算点的推前与茎的伴随，并检验左伴随反例</div>
+<div data-conclusion="prop.topos-morphism-point"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>、<span class="mx">$x : \mathbf{1} \to X$</span> 是一个点。则它给出的<a class="pn-xlink" data-xlink="def.topos-morphism" href="def.topos-morphism.html" title="拓扑斯的态射">拓扑斯态射</a>满足</p><div class="mx mx-d" data-mg-linked-tex="(\href{def.skyscraper-sheaf-set.html}{x_*E})(U)=\begin{cases}E&amp;x\in U,\\\{*\}&amp;x\notin U,\end{cases}\qquad x^{-1}\mathcal F\cong\href{def.stalk.html}{\mathcal F_x}." data-mg-part-links="[{&quot;href&quot;:&quot;def.skyscraper-sheaf-set.html&quot;,&quot;target&quot;:&quot;def.skyscraper-sheaf-set&quot;},{&quot;href&quot;:&quot;def.stalk.html&quot;,&quot;target&quot;:&quot;def.stalk&quot;}]">$$(x_*E)(U)=\begin{cases}E&amp;x\in U,\\\{*\}&amp;x\notin U,\end{cases}\qquad x^{-1}\mathcal F\cong\mathcal F_x.$$</div><p>这里 <span class="mx">$E$</span> 是集合，<span class="mx">$\mathcal F$</span> 是 <span class="mx">$X$</span> 上的集合层。一般地，取<a class="pn-xlink" data-xlink="def.stalk" href="def.stalk.html" title="茎与芽">茎</a>的逆像<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>不一定有左伴随。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.lex-continuous-topos-morphism" href="prop.lex-continuous-topos-morphism.html" title="保有限极限的连续函子与景态射">保有限极限的连续函子与景态射</a>，点 <span class="mx">$x$</span> 给出<a class="pn-xlink" data-xlink="def.topos-morphism" href="def.topos-morphism.html" title="拓扑斯的态射">拓扑斯态射</a>，其直像满足 <span class="mx">$(x_*E)(U)=E(x^{-1}(U))$</span>，其中 <span class="mx">$E$</span> 看作单点空间上<a class="pn-xlink" data-xlink="def.section-functor" href="def.section-functor.html" title="截面函子">整体截面</a>为 <span class="mx">$E$</span> 的层。若 <span class="mx">$x\in U$</span>，则 <span class="mx">$x^{-1}(U)$</span> 是全空间，截面为 <span class="mx">$E$</span>。若 <span class="mx">$x\notin U$</span>，则 <span class="mx">$x^{-1}(U)$</span> 是空<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，由空覆盖的<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">层条件</a>，截面为单点集。</p><p><strong>伴随。</strong> 由 <a class="pn-xlink" data-xlink="def.stalk" href="def.stalk.html" title="茎与芽">茎与芽</a> <a class="pn-xlink" data-xlink="def.stalk" href="def.stalk.html" title="茎与芽">取茎</a>的余极限定义。态射 <span class="mx">$T \to x_{*}E$</span> 是与限制相容的一族<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>分量：<span class="mx">$x \notin U$</span> 处分量唯一，<span class="mx">$x \in U$</span> 处是与限制相容的 <span class="mx">$T(U) \to E$</span>，即图 <span class="mx">$\bigl(T(U)\bigr)_{U \ni x}$</span> 的余锥。故</p><div class="mx mx-d">$$\operatorname{Hom}(T, x_{*}E) \cong \operatorname{Hom}(T_{x}, E),$$</div><p>对 <span class="mx">$T, E$</span> 自然。<span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>按反包含构成<a class="pn-xlink" data-xlink="def.filtered-category" href="def.filtered-category.html" title="滤过范畴">滤过范畴</a>（<span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>；<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">两个邻域</a>的交是公共上界；平行态射自动相等）。由 <a class="pn-xlink" data-xlink="prop.filtered-exact" href="prop.filtered-exact.html" title="滤过余极限正合">滤过余极限正合</a> 与层的有限极限逐点计算，<span class="mx">$T \mapsto T_{x}$</span> 保有限极限。由上述伴随与<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>的唯一性，<span class="mx">$x^{-1}T\cong T_x$</span>。</p><p><strong>一般没有左伴随。</strong> 取 <span class="mx">$X = \mathbb{R}$</span>、<span class="mx">$x = 0$</span>，<span class="mx">$T_{n}$</span> 是开区间 <span class="mx">$(-1/n, 1/n)$</span> 表示的层：<span class="mx">$U$</span> 含于该区间时 <span class="mx">$T_{n}(U)$</span> 是单点，否则为空。每个茎 <span class="mx">$(T_{n})_{0}$</span> 是单点。但 <span class="mx">$\prod_{n} T_{n}(U)$</span> 非空要求 <span class="mx">$U \subseteq \bigcap_{n} (-1/n, 1/n) = \{0\}$</span>，即 <span class="mx">$U = \emptyset$</span>，故 <span class="mx">$\bigl(\prod_{n} T_{n}\bigr)_{0} = \emptyset$</span>。<a class="pn-xlink" data-xlink="def.stalk" href="def.stalk.html" title="茎与芽">茎函子</a>不保可数积；由 <a class="pn-xlink" data-xlink="thm.right-adjoint-preserves-limits" href="thm.right-adjoint-preserves-limits.html" title="伴随保极限与余极限">伴随保极限与余极限</a>，它没有左伴随。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.nat-iso-invariants">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="plus">+</span> <a href="def.essentially-surjective.html">本质满</a> <span class="plus">+</span> <a href="def.cat-equivalence.html">范畴等价</a> <span class="arrow">⟹</span> <a href="prop.nat-iso-invariants.html">自然同构不改变函子的性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.nat-iso-invariants.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用自然同构共轭态射映射</div>
+<div data-conclusion="prop.nat-iso-invariants"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F,F':\mathcal C\to\mathcal D$</span> <a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a>。则它们同时<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">忠实</a>、同时满、同时<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">全忠实</a>、同时<a class="pn-xlink" data-xlink="def.essentially-surjective" href="def.essentially-surjective.html" title="本质满">本质满</a>，并且一个是<a class="pn-xlink" data-xlink="def.cat-equivalence" href="def.cat-equivalence.html" title="范畴等价">范畴等价</a>当且仅当另一个也是。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$\eta:F\to F'$</span> 为<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a>。对 <span class="mx">$f:X\to Y$</span>，<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然性</a>给出 <span class="mx">$F'(f)=\eta_YF(f)\eta_X^{-1}$</span>。映射 <span class="mx">$h\mapsto\eta_Yh\eta_X^{-1}$</span> 是 <span class="mx">$\operatorname{Hom}(F(X),F(Y))$</span> 到 <span class="mx">$\operatorname{Hom}(F'(X),F'(Y))$</span> 的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，所以两个<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>在态射集上诱导的映射同时单、同时满、同时双。</p><p>由 <span class="mx">$\eta_X:F(X)\cong F'(X)$</span>，一个对象同构于某个 <span class="mx">$F(X)$</span> 当且仅当它同构于某个 <span class="mx">$F'(X)$</span>。两者的<a class="pn-xlink" data-xlink="def.essentially-surjective" href="def.essentially-surjective.html" title="本质满">本质像</a>相同，故同时<a class="pn-xlink" data-xlink="def.essentially-surjective" href="def.essentially-surjective.html" title="本质满">本质满</a>。</p><p>若 <span class="mx">$G$</span> 为 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.cat-equivalence" href="def.cat-equivalence.html" title="范畴等价">拟逆</a>，则分量 <span class="mx">$G(\eta_X^{-1})$</span> 与 <span class="mx">$\eta_{G(Y)}^{-1}$</span> 分别给出自然同构 <span class="mx">$GF'\cong GF$</span> 和 <span class="mx">$F'G\cong FG$</span>。再与 <span class="mx">$GF$</span>、<span class="mx">$FG$</span> 到恒等函子的自然同构复合，便知 <span class="mx">$G$</span> 也是 <span class="mx">$F'$</span> 的拟逆。交换两函子即得反向结论。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.derived-multilinear-tensor-dual">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.tensor-universal-property.html">张量积的万有性质</a> <span class="plus">+</span> <a href="def.tensor-product-vs.html">张量积（向量空间）</a> <span class="plus">+</span> <a href="prop.tensor-vs-basis.html">纯张量映射的双线性与张量积维数</a> <span class="plus">+</span> <a href="def.multilinear-form.html">多重线性型</a> <span class="plus">+</span> <a href="def.dual-space.html">对偶空间</a> <span class="arrow">⟹</span> <a href="prop.multilinear-tensor-dual.html">多重线性型与张量幂的对偶</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.derived-multilinear-tensor-dual.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">固定最后一个变元，逐次应用张量积的万有性质</div>
+<div data-conclusion="prop.multilinear-tensor-dual"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$n\ge1$</span>。沿<a class="pn-xlink" data-xlink="def.tensor-product-vs" href="def.tensor-product-vs.html" title="张量积（向量空间）">纯张量</a>映射复合给出<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然线性同构</a> <span class="mx" data-mg-linked-tex="\href{def.dual-space.html}{(V^{\otimes n})^*}\cong\href{def.multilinear-form.html}{\operatorname{Mult}_n}(V;K)" data-mg-part-links="[{&quot;href&quot;:&quot;def.dual-space.html&quot;,&quot;target&quot;:&quot;def.dual-space&quot;},{&quot;href&quot;:&quot;def.multilinear-form.html&quot;,&quot;target&quot;:&quot;def.multilinear-form&quot;}]">$(V^{\otimes n})^*\cong\operatorname{Mult}_n(V;K)$</span>。</p></div></div>
+  <div class="proof"><p>把<a class="pn-xlink" data-xlink="def.tensor-product-vs" href="def.tensor-product-vs.html" title="张量积（向量空间）">张量幂</a>上的<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">线性泛函</a>限制到<a class="pn-xlink" data-xlink="def.tensor-product-vs" href="def.tensor-product-vs.html" title="张量积（向量空间）">纯张量</a>上。由<a class="pn-xlink" data-xlink="prop.tensor-vs-basis" href="prop.tensor-vs-basis.html" title="纯张量映射的双线性与张量积维数">纯张量映射的双线性</a>，逐次复合得到的函数对每个变元都线性。限制与加法、数乘相容。下面证明每个<a class="pn-xlink" data-xlink="def.multilinear-form" href="def.multilinear-form.html" title="多重线性型">多重线性型</a>都恰有一个这样的延拓。</p><p><strong>归纳构造。</strong> <span class="mx">$n=1$</span> 时，这正是<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">对偶空间</a>的定义。设 <span class="mx">$n\ge2$</span>，记 <a class="pn-xlink" data-xlink="def.tensor-product-vs" href="def.tensor-product-vs.html" title="张量积（向量空间）"><span class="mx">$W=V^{\otimes(n-1)}$</span></a>，于是 <span class="mx" data-mg-linked-tex="\href{def.tensor-product-vs.html}{V^{\otimes n}}=\href{def.tensor-product-vs.html}{W\otimes_K V}" data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;},{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;}]">$V^{\otimes n}=W\otimes_K V$</span>。给定 <span class="mx">$n$</span> 重线性型 <span class="mx">$f$</span>，固定最后一个变元 <span class="mx">$v$</span>，令</p><div class="mx mx-d">$$f_v(v_1,\ldots,v_{n-1})=f(v_1,\ldots,v_{n-1},v).$$</div><p>由归纳假设，<span class="mx">$f_v$</span> 唯一延拓为 <span class="mx">$W$</span> 上的线性泛函 <span class="mx">$\lambda_v$</span>。因为 <span class="mx">$f_{av+bv'}=af_v+bf_{v'}$</span>，由唯一性可知 <span class="mx">$\lambda_{av+bv'}=a\lambda_v+b\lambda_{v'}$</span>。因此</p><div class="mx mx-d">$$B:W\times V\longrightarrow K,\qquad B(w,v)=\lambda_v(w)$$</div><p>是<a class="pn-xlink" data-xlink="def.bilinear-map" href="def.bilinear-map.html" title="双线性映射">双线性映射</a>。由<a class="pn-xlink" data-xlink="thm.tensor-universal-property" href="thm.tensor-universal-property.html" title="张量积的万有性质">张量积的万有性质</a>，它唯一确定 <span class="mx" data-mg-linked-tex="\href{def.tensor-product-vs.html}{W\otimes_K V}" data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;}]">$W\otimes_K V$</span> 上的线性泛函，且该泛函在纯张量上恰取 <span class="mx">$f$</span> 的值。反过来，任何延拓在固定 <span class="mx">$v$</span> 后都必须把 <span class="mx" data-mg-linked-tex="w\href{def.tensor-product-vs.html}{\otimes} v" data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;}]">$w\otimes v$</span> 送到 <span class="mx">$\lambda_v(w)$</span>，故延拓唯一。</p><p><strong><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然性</a>。</strong> 给定<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射"><span class="mx">$T:U\to V$</span></a>，从 <span class="mx">$T$</span> 开始递归地把 <span class="mx">$(w,u)$</span> 送到 <span class="mx" data-mg-linked-tex="T^{\href{def.tensor-product-vs.html}{\otimes}(n-1)}(w)\href{def.tensor-product-vs.html}{\otimes} T(u)" data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;},{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;}]">$T^{\otimes(n-1)}(w)\otimes T(u)$</span>。这是双线性映射，故诱导线性映射 <span class="mx" data-mg-linked-tex="T^{\href{def.tensor-product-vs.html}{\otimes} n}" data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;}]">$T^{\otimes n}$</span>。它将每个纯张量的各个因子分别送入 <span class="mx">$T$</span>。纯张量张成张量幂（逐次展开为基张量的线性组合即可），故这一构造保持恒等与复合。对任一线性泛函 <span class="mx">$\lambda$</span>，</p><div class="mx mx-d" data-mg-linked-tex="(\lambda\circ T^{\href{def.tensor-product-vs.html}{\otimes} n})(u_1\href{def.tensor-product-vs.html}{\otimes}\cdots\href{def.tensor-product-vs.html}{\otimes} u_n)=\lambda(Tu_1\href{def.tensor-product-vs.html}{\otimes}\cdots\href{def.tensor-product-vs.html}{\otimes} Tu_n)." data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;},{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;},{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;},{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;},{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;}]">$$(\lambda\circ T^{\otimes n})(u_1\otimes\cdots\otimes u_n)=\lambda(Tu_1\otimes\cdots\otimes Tu_n).$$</div><p>因此先拉回再限制与先限制再逐个变元拉回相同，这就证明了自然性。</p></div>
+  <div class="edge-note"><p>固定最后一个变元后，先把其余变元上的<a class="pn-xlink" data-xlink="def.multilinear-form" href="def.multilinear-form.html" title="多重线性型">多重线性型</a>延拓到前一阶<a class="pn-xlink" data-xlink="def.tensor-product-vs" href="def.tensor-product-vs.html" title="张量积（向量空间）">张量幂</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.yoneda">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.functor.html">函子</a> <span class="plus">+</span> <a href="def.hom-functor.html">Hom 函子</a> <span class="arrow">⟹</span> <a href="lem.yoneda.html">米田引理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.yoneda.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由恒等态射的像构造互逆映射</div>
+<div data-conclusion="lem.yoneda"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal C$</span> <a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小</a>，<span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 是<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>，<span class="mx">$X \in \mathcal{C}$</span>，并记</p><div class="mx mx-d">$$h^{X} = \operatorname{Hom}_{\mathcal{C}}(X, -) : \mathcal{C} \to \mathbf{Set}$$</div><p>则存在自然<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a></p><div class="mx mx-d">$$\operatorname{Nat}(h^{X}, F) \;\cong\; F(X), \qquad \alpha \mapsto \alpha_{X}(1_{X})$$</div><p>左边是从 <span class="mx">$h^X$</span> 到 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>全体。两边对 <span class="mx">$X$</span> 与 <span class="mx">$F$</span> 都<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">协变</a>，双射对两个变量都自然。对偶地，<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a> <span class="mx">$T$</span> 满足 <a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换"><span class="mx">$\operatorname{Nat}(h_X,T)\cong T(X)$</span></a>，其中 <a class="pn-xlink" data-xlink="def.hom-functor" href="def.hom-functor.html" title="Hom 函子"><span class="mx">$h_X=\operatorname{Hom}(-,X)$</span></a>，此式对 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">反变</a>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.hom-functor" href="def.hom-functor.html" title="Hom 函子">Hom 函子</a> 取 <span class="mx">$h^X(Y)=\operatorname{Hom}(X,Y)$</span>，在态射上作用为后复合。令 <span class="mx">$\Phi_{X,F}(\alpha)=\alpha_X(1_X)$</span>。给定 <span class="mx">$s\in F(X)$</span>，令 <span class="mx">$\Psi_{X,F}(s)_Y(f)=F(f)(s)$</span>，其中 <span class="mx">$f:X\to Y$</span>。对 <span class="mx">$g:Y\to Z$</span>，有</p><div class="mx mx-d">$$F(g)\Psi_{X,F}(s)_Y(f)=F(gf)(s)=\Psi_{X,F}(s)_Z(gf),$$</div><p>由 <a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> 的复合律得到的这个等式正是 <a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a> 的交换条件，所以 <span class="mx">$\Psi_{X,F}(s)$</span> 是<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。由 <span class="mx">$F(1_X)=1_{F(X)}$</span> 得 <span class="mx">$\Phi\Psi(s)=s$</span>。反之，将 <span class="mx">$\alpha:h^X\implies F$</span> 关于 <span class="mx">$f:X\to Y$</span> 的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然性</a>作用于 <span class="mx">$1_X$</span>，得到</p><div class="mx mx-d">$$\alpha_Y(f)=F(f)(\alpha_X(1_X))=\Psi\Phi(\alpha)_Y(f).$$</div><p>这证明两映射互逆。</p><p>对 <span class="mx">$\beta:F\implies G$</span>，有 <span class="mx">$\Phi_{X,G}(\beta\alpha)=\beta_X(\Phi_{X,F}(\alpha))$</span>。对 <span class="mx">$k:X'\to X$</span>，预复合给出 <span class="mx">$h^k:h^X\implies h^{X'}$</span>。取 <span class="mx">$\gamma:h^{X'}\implies F$</span>，则</p><div class="mx mx-d">$$\Phi_{X,F}(\gamma h^k)=\gamma_X(k)=F(k)(\gamma_{X'}(1_{X'}))=F(k)\Phi_{X',F}(\gamma).$$</div><p>这就验证了对两个变量的自然性。在<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">反范畴</a>应用上述论证，得到<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>版本 <span class="mx">$\operatorname{Nat}(h_X,T)\cong T(X)$</span>，其中对象变量反变。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.lim-functor">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.limit.html">极限/余极限</a> <span class="arrow">⟹</span> <a href="thm.lim-functor.html">极限的函子性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.lim-functor.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由自然性构造唯一的锥映射</div>
+<div data-conclusion="thm.lim-functor"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal{C}$</span> 具有所有以 <span class="mx">$I$</span> 为索引的极限，并为每个<a class="pn-xlink" data-xlink="def.commutative-diagram" href="def.commutative-diagram.html" title="图（指标函子）">图</a> <span class="mx">$F:I\to\mathcal C$</span> 选定一个<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">极限锥</a> <span class="mx">$(\varprojlim F,\pi^F_i)$</span>。给定图 <span class="mx">$F, G : I \to \mathcal{C}$</span> 与<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a> <span class="mx">$\alpha : F \implies G$</span>，族</p><div class="mx mx-d">$$\{\, \alpha_i \circ \pi^{F}_{i} : \varprojlim F \to G(i) \,\}_{i \in I}$$</div><p>是 <span class="mx">$\varprojlim F$</span> 到 <span class="mx">$G$</span> 的一个<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">锥</a>，于是泛性给出<strong>唯一</strong>的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">态射</a></p><div class="mx mx-d">$$\varprojlim \alpha : \varprojlim F \longrightarrow \varprojlim G, \qquad \pi^{G}_{i} \circ \varprojlim \alpha = \alpha_i \circ \pi^{F}_{i}$$</div><p>这样得到的 <span class="mx">$\varprojlim : \mathcal{C}^{I} \to \mathcal{C}$</span> 是一个<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。对偶地，若 <span class="mx">$\mathcal C$</span> 具有所有以 <span class="mx">$I$</span> 为索引的<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">余极限</a>，选定余极限余锥后，<span class="mx">$\varinjlim:\mathcal C^I\to\mathcal C$</span> 也是函子。</p></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">锥</a>。</strong> 选定的投影 <span class="mx">$\pi^{F}_{i} : \varprojlim F \to F(i)$</span> 组成 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">泛锥</a>。对 <span class="mx">$I$</span> 中的 <span class="mx">$u:i\to j$</span>，由 <a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a> 的自然性等式与锥条件，</p><div class="mx mx-d">$$G(u)\circ\alpha_{i}\circ\pi^{F}_{i} = \alpha_{j}\circ F(u)\circ\pi^{F}_{i} = \alpha_{j}\circ\pi^{F}_{j}.$$</div><p>所以各 <span class="mx">$\alpha_{i}\circ\pi^{F}_{i}$</span> 组成以 <span class="mx">$\varprojlim F$</span> 为顶点的 <span class="mx">$G$</span> 上的锥。</p><p><strong>唯一<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">态射</a>。</strong> 由 <a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">极限/余极限</a> 中 <span class="mx">$\varprojlim G$</span> 的泛性质，存在唯一的 <span class="mx">$\varprojlim\alpha$</span> 满足 <span class="mx">$\pi^{G}_{i}\circ\varprojlim\alpha = \alpha_{i}\circ\pi^{F}_{i}$</span>（对一切 <span class="mx">$i$</span>）。</p><p><strong><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>性。</strong> <span class="mx">$\varprojlim(1_{F})$</span> 与 <span class="mx">$1_{\varprojlim F}$</span> 都满足 <span class="mx">$\pi^{F}_{i}\circ(-) = \pi^{F}_{i}$</span>，由唯一性二者相等。再设 <span class="mx">$\beta:G\implies H$</span>，则</p><div class="mx mx-d">$$\pi^{H}_{i}\circ\varprojlim\beta\circ\varprojlim\alpha=\beta_i\circ\pi^{G}_{i}\circ\varprojlim\alpha=\beta_i\circ\alpha_i\circ\pi^{F}_{i}.$$</div><p>这也是刻画 <span class="mx">$\varprojlim(\beta\alpha)$</span> 的等式，由唯一性 <span class="mx">$\varprojlim(\beta\alpha)=\varprojlim\beta\circ\varprojlim\alpha$</span>。所以 <span class="mx">$\varprojlim : \mathcal{C}^{I}\to\mathcal{C}$</span> 是函子。</p><p>在反范畴中应用同一论证，即得余极限的结论。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">53</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.natural-composition.natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.natural-composition.html">自然变换的复合与大小</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一个分量族须满足每条箭头的自然性方块。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.determinant-natural.natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="ex.determinant-natural.html">行列式的自然性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以环为指标，逐个检验自然性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-natural-iso-pointwise">
+  <div class="edge-line"><span class="edge-head"><a href="prop.natural-iso-pointwise.html">自然变换的逐点可逆判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐分量取逆后要再次核实自然性方块交换，才能得到<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>间的逆变换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q10-functor-category-natural">
+  <div class="edge-line"><span class="edge-head"><a href="def.functor-category.html">函子范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>态射自然，复合和恒等均逐分量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.simplicial-set-natural">
+  <div class="edge-line"><span class="edge-head"><a href="def.simplicial-set.html">单纯集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单纯集之间的态射是<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>，与每个保序映射诱导的映射交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-represented-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.represented-criterion.html">表示的两个定义等价</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>代表元诱导的逐对象双射还要与每条箭头相容，才给出自然同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adjunction-universal-arrows-natural">
+  <div class="edge-line"><span class="edge-head"><a href="prop.adjunction-universal-arrows.html">泛箭头与伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求各 <span class="mx">$\eta_X$</span> 对 <span class="mx">$X$</span> 自然，这唯一决定了 <span class="mx">$F$</span> 在态射上的作用。对偶情形中 <span class="mx">$\varepsilon$</span> 的自然性唯一决定 <span class="mx">$G$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.left-adjoint-unique.natural">
+  <div class="edge-line"><span class="edge-head"><a href="prop.left-adjoint-unique.html">左伴随唯一</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$F_1\cong F_2$</span> 指两个<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>之间有自然同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-adjunction-triangles">
+  <div class="edge-line"><span class="edge-head"><a href="prop.adjunction-triangles.html">单位、余单位与三角等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两族分量必须满足自然性，才能用三角等式构造自然的双向对应。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-adjoint">
+  <div class="edge-line"><span class="edge-head"><a href="def.adjoint.html">伴随函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随要求两个态射集<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>之间的双射对两个变量都自然。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond-cat-natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="def.condensed-set-category.html">凝聚态集范畴 Cond</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>相容条件要求限制与各分量组成的方块交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.condab-cat-natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="def.condensed-abelian-group-category.html">凝聚态阿贝尔群范畴 CondAb</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>相容条件要求限制与各分量组成的方块交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sheaf66-abp-natural">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-presheaf.html">阿贝尔群预层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>态射是保群运算的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-abelian-rationalization-natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abelian-rationalization.html">阿贝尔群的有理化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构与<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>同态诱导的两侧映射相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-free-group-universal-natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-group-universal.html">自由群的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制双射与生成集端和目标群端的映射都相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-localization-paths">
+  <div class="edge-line"><span class="edge-head"><a href="prop.localization-paths.html">小范畴的局部化存在</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对形式逆验证自然性后，逐段复合即得到整条链的自然性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.72-natural-transformation-to-condensed-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.condensed-module.html">凝聚态环上的模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模态射是与测试空间限制相容的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bd71-scalar-naturality">
+  <div class="edge-line"><span class="edge-head"><a href="lem.breen-deligne-scalar-homotopy.html">消解上两种数乘的链同伦</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个<a class="pn-xlink" data-xlink="def.homotopy" href="def.homotopy.html" title="同伦">同伦</a>分量随群对象的态射自然。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-natural-transformation-to-continuous-hom-condensed">
+  <div class="edge-line"><span class="edge-head"><a href="prop.continuous-hom-condensed.html">连续同态与内部 Hom</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个凝聚态群的同构对参数自然。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-natural-transformation-to-pontryagin-van-kampen">
+  <div class="edge-line"><span class="edge-head"><a href="thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>双对偶求值为自然同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adjoint-additive-natural">
+  <div class="edge-line"><span class="edge-head"><a href="prop.adjoint-additive.html">伴随函子都加法</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随双射须同时与两个变量诱导的映射交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r0-natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.left-exact-iff-R0.html">左正合性与 R⁰</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较态射必须与每个原态射诱导的映射相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-adjunction-extends-to-diagrams">
+  <div class="edge-line"><span class="edge-head"><a href="prop.adjunction-extends-to-diagrams.html">伴随延拓到图范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐点伴随双射须把满足自然性方块的分量族送到同样满足自然性的分量族。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-reflection-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.reflection-criterion.html">反射的判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>反射候选映射 <span class="mx">$\eta_X$</span> 必须对每条 <span class="mx">$f:X\to Y$</span> 满足 <span class="mx">$iF(f)\eta_X=\eta_Y f$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.nat-iso-invariants-natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.nat-iso-invariants.html">自然同构不改变函子的性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然同构把两个<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的态射映射联系起来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-for-finite-dual-equivalence">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-dual-equivalence.html">有限维向量空间的对偶等价</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个空间上的求值映射要与任意<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>诱导的双对偶映射交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.multilinear-tensor-dual-natural">
+  <div class="edge-line"><span class="edge-head"><a href="prop.multilinear-tensor-dual.html">多重线性型与张量幂的对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>沿各个变元拉回<a class="pn-xlink" data-xlink="def.multilinear-form" href="def.multilinear-form.html" title="多重线性型">多重线性型</a>，与沿张量幂映射拉回线性泛函相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-tensor-universal-property">
+  <div class="edge-line"><span class="edge-head"><a href="thm.tensor-universal-property.html">张量积的万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构与取值空间上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-tensor-hom-adjunction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构对第一个张量因子反变，对目标空间协变。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.criterion-natural">
+  <div class="edge-line"><span class="edge-head"><a href="lem.solid-completion-criterion.html">完备化判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较映射随紧投射生成元自然。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.analytic74-natural-transformation-to-pre-analytic-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.pre-analytic-ring.html">预解析环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自由模的生成元映射由测试空间代表对象自然给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-completion-complex-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="lem.completion-complex-criterion.html">从复形比较推出核的比较</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>导出 Hom 的比较由预合成 <span class="mx">$\eta_X$</span> 给出，自然性使各分量能与消解的微分交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.coindadj-natural">
+  <div class="edge-line"><span class="edge-head"><a href="prop.coinduction-adjunction.html">标量限制与余诱导的伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构与 <span class="mx">$N$</span> 上的预合成及 <span class="mx">$M$</span> 上的后合成交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-hom-tensor-adjunction-mod">
+  <div class="edge-line"><span class="edge-head"><a href="thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构与两个源模上的预合成和目标模上的后合成交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-module-tensor-universal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.module-tensor-universal.html">张量积对双线性映射万有</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构与取值模上的后合成交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.natural-watts">
+  <div class="edge-line"><span class="edge-head"><a href="thm.watts.html">张量函子的刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构要与每个模同态相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.013">
+  <div class="edge-line"><span class="edge-head"><a href="prop.invariants-evaluation.html">不变量函子的表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>求值同构与系数同态相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-commutative-diagram-natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="def.commutative-diagram.html">图（指标函子）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定图形状后，图之间的态射是<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-presheaf-natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="def.presheaf.html">预层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>预层的态射是相应反变函子之间的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.monoid-group-completion-natural">
+  <div class="edge-line"><span class="edge-head"><a href="prop.monoid-group-completion.html">幺半群的群化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\eta$</span> 是从恒等<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>到 <span class="mx">$U\circ G$</span> 的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nat-limfunctor">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lim-functor.html">极限的函子性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>输入是一个<strong><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a></strong> <span class="mx">$\alpha : F \implies G$</span>，输出是极限之间的唯一态射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nat-yoneda">
+  <div class="edge-line"><span class="edge-head"><a href="lem.yoneda.html">米田引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>引理数的是 <span class="mx">$h^{X}$</span> 到 <span class="mx">$F$</span> 的<strong><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a></strong>全体。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nat-yoneda-embedding">
+  <div class="edge-line"><span class="edge-head"><a href="prop.yoneda-embedding.html">米田嵌入</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全忠实说的是<strong><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>集</strong> <span class="mx">$\operatorname{Hom}_{\widehat{\mathcal{C}}}(h_{X}, h_{Y})$</span> 与 <span class="mx">$\operatorname{Hom}_{\mathcal{C}}(X, Y)$</span> 的双射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nat-equivalence">
+  <div class="edge-line"><span class="edge-head"><a href="def.cat-equivalence.html">范畴等价</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等价要求两个复合<strong>自然同构</strong>于恒等<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>，这个「<span class="mx">$\cong$</span>」只有靠<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>才说得出来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nat-cone">
+  <div class="edge-line"><span class="edge-head"><a href="def.cone.html">锥</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>锥就是常图到 <span class="mx">$D$</span> 的<strong><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a></strong> <span class="mx">$\Delta X \implies D$</span>，相容性条件正是自然性方块。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nat-presheafcat">
+  <div class="edge-line"><span class="edge-head"><a href="def.presheaf-cat.html">预层范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\widehat{\mathcal{C}}$</span> 的态射就是<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>之间的<strong><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nat-representable">
+  <div class="edge-line"><span class="edge-head"><a href="def.representable.html">表示函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二种定义写的是 <span class="mx">$F \cong \operatorname{Hom}_{\mathcal{C}}(X, -)$</span>，这个 <span class="mx">$\cong$</span> 是<strong>自然同构</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nat-unit">
+  <div class="edge-line"><span class="edge-head"><a href="def.adjunction-unit.html">单位与余单位</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单位与余单位都是<strong><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a></strong>，三角等式反映伴随双射的两个方向互逆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nat-kan">
+  <div class="edge-line"><span class="edge-head"><a href="def.kan-extension.html">Kan 延拓</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左延拓中的 <span class="mx">$\eta:F\to p^*p_!F$</span> 和右延拓中的 <span class="mx">$\varepsilon:p^*p_*F\to F$</span> 都是<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.valued-presh-nattrans">
+  <div class="edge-line"><span class="edge-head"><a href="def.presheaf-valued.html">取值一般的预层与层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取值在一般靶<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的对象由反变函子定义，这些<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的态射就是<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-module-category-center">
+  <div class="edge-line"><span class="edge-head"><a href="prop.module-category-center.html">模范畴的中心</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各模上的自同态须与所有<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.natural-transformation-for-module-loc-tensor">
+  <div class="edge-line"><span class="edge-head"><a href="prop.module-localization-tensor.html">模局部化与标量扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较同构与模同态诱导映射的两种复合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.naturality-for-abelian-rank-sum">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abelian-group-rank-sum.html">直和与挠群的秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有理化与直和之间的坐标同构须与每一族分量同态相容。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.iso-to-natural-transformation">
+  <div class="edge-line"><span class="edge-head"><a href="def.isomorphism.html">同构</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然变换的所有分量都是<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>时，称它为自然同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.functor-nat">
+  <div class="edge-line"><span class="edge-head"><a href="def.functor.html">函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然变换是<strong>两个<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>之间</strong>的东西，先得有两个函子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.category-nat">
+  <div class="edge-line"><span class="edge-head"><a href="def.category.html">范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然变换的每个分量 <span class="mx">$\alpha_X : F(X) \to G(X)$</span> 是<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>里的<strong>态射</strong>，自然性的方块也是在范畴里交换的。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Bernard Le Stum, An introduction to condensed mathematics (2025), Definition 1.2.2, p. 16</li><li>Tom Leinster, Basic Category Theory (Cambridge University Press, 2014), Definition 1.3.1, p. 28</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">2 条</span></h2><ul class="hooks"><li><span class="q">函子是什么</span><span class="also">也看 <a href="def.functor.html">函子</a>、<a href="def.category.html">范畴</a></span></li><li><span class="q">自然变换是什么</span><span class="also">也看 <a href="def.functor.html">函子</a>、<a href="lem.yoneda.html">米田引理</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.functor.html">函子</a><span class="lay">layer 7</span></li><li><a href="def.essentially-surjective.html">本质满</a><span class="lay">layer 8</span></li><li><a href="def.ff-faithful.html">忠实 / 满 / 全忠实</a><span class="lay">layer 8</span></li><li><a href="def.hom-functor.html">Hom 函子</a><span class="lay">layer 8</span></li><li><a href="prop.functor-preserves-iso.html">函子保同构</a><span class="lay">layer 8</span></li><li><a href="def.cat-equivalence.html">范畴等价</a><span class="lay">layer 9</span></li><li><a href="def.concrete-category.html">具体范畴</a><span class="lay">layer 9</span></li><li><a href="def.forgetful-functor.html">遗忘函子</a><span class="lay">layer 9</span></li><li><a href="def.functor-category.html">函子范畴</a><span class="lay">layer 9</span></li><li><a href="prop.fully-faithful-injective.html">全忠实函子本质单射</a><span class="lay">layer 9</span></li><li><a href="prop.fully-faithful-reflects-iso.html">全忠实函子反映同构</a><span class="lay">layer 9</span></li><li><a href="prop.forgetful-faithful-not-full.html">遗忘函子忠实但不满</a><span class="lay">layer 10</span></li><li><a href="prop.nat-iso-invariants.html">自然同构不改变函子的性质</a><span class="lay">layer 10</span></li><li><a href="prop.natural-composition.html">自然变换的复合与大小</a><span class="lay">layer 10</span></li><li><a href="thm.equivalence-criterion.html">等价函子的判据</a><span class="lay">layer 10</span></li><li><a href="prop.natural-iso-pointwise.html">自然变换的逐点可逆判据</a><span class="lay">layer 11</span></li><li><a href="def.preserves-limit.html">保极限的函子</a><span class="lay">layer 13</span></li><li><a href="def.exact-functor.html">正合函子</a><span class="lay">layer 14</span></li><li><a href="prop.preserves-fibered-products-mono.html">保纤维积 ⟹ 保单态射</a><span class="lay">layer 15</span></li><li><a href="prop.preserves-products-kernels.html">保有限积与等化子推出左正合</a><span class="lay">layer 15</span></li><li><a href="def.dual-functor.html">对偶函子</a><span class="lay">layer 17</span></li><li><a href="def.linear-hom-functor.html">向量空间的 Hom 函子</a><span class="lay">layer 17</span></li><li><a href="prop.exact-functor-short-exact.html">正合函子的短正合列判据</a><span class="lay">layer 19</span></li><li><a href="ex.determinant-natural.html">行列式的自然性</a><span class="lay">layer 26</span></li><li><a href="prop.finite-dual-equivalence.html">有限维向量空间的对偶等价</a><span class="lay">layer 27</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.natural-transformation">在星图里打开「自然变换」</a>　·　
+      <a href="../browse/cat.functor.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.natural-transformation.md">Markdown 原文</a>　·　
+      <a href="def.natural-transformation.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.natural-transformation</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

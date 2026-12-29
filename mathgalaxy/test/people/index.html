@@ -5,42 +5,68 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0e14">
 <title>数学人物 · MathGalaxy</title>
+<style>html{background:#0b0e14}</style>
 <link rel="icon" href="../favicon.png">
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="./base/site.css">
+<link rel="stylesheet" href="./art.css">
 <link rel="stylesheet" href="./people.css">
-<script src="../assets/lang.js"></script>
+<script src="./base/lang.js"></script>
 <script>document.documentElement.dataset.lang = MGLang.detect()</script>
-<script defer src="../assets/starlight.js"></script>
+<script src="./art.js"></script>
+<script defer src="./base/starlight.js"></script>
 <script type="module" src="./people.js"></script>
 </head>
 <body class="bi">
-<header class="wrap">
-  <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
-  <a id="map" href="../mathgalaxy/"><span class="zh">打开星图</span><span class="en">Open map</span> ↗</a>
-  <nav class="lang-switch" aria-label="语言 / Language">
-    <button class="ls-item" data-lang-set="zh" aria-pressed="true" lang="zh-CN">中文</button>
-    <button class="ls-item" data-lang-set="en" aria-pressed="false" lang="en">EN</button>
-  </nav>
-</header>
-<main class="wrap">
-  <div class="heading">
-    <div class="r3-heading"><h1><span class="zh">数学人物</span><span class="en">Mathematicians</span></h1><small><span class="zh">预览 · 静态检查通过，点击验收进行中</span><span class="en">Preview · Static checks passed. Click testing in progress.</span></small></div>
-    <div class="glass filters" role="search">
+<script>
+/* 从星图飞来：第一帧就把画摆在正中，与离开时的最后一帧重合。直接打开网址、刷新、过期都不走这里 */
+(function(){var A=window.MGArt,f=A&&A.store.get(A.KEY);if(!f)return;A.store.drop(A.KEY);
+if(Date.now()-f.t>15000||new URLSearchParams(location.search).get('person')!==f.id||A.still())return;
+var s=f.src?A.seat(f.w,f.h,innerWidth,innerHeight):null;document.documentElement.classList.add('arriving');
+window.MGArrive={id:f.id,from:f.from,seat:s,fly:s?A.flyer(document,'./'+f.src).place(s,true):null,halo:s?A.halo(document,s):null}})()
+</script>
+<div id="wall" aria-hidden="true"><canvas id="stars"></canvas></div>
+<div id="room">
+  <header>
+    <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+    <div class="filters" role="search">
       <label class="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
-        <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="搜索姓名" aria-label="搜索姓名" data-ph-zh="搜索原名、中文名或译名" data-ph-en="Search names or spellings" data-label-zh="搜索姓名" data-label-en="Search names">
+        <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="搜索姓名" aria-label="搜索姓名" data-ph-zh="搜索姓名" data-ph-en="Search names" data-label-zh="搜索姓名" data-label-en="Search names">
       </label>
       <select id="era" aria-label="出生年代" data-label-zh="出生年代" data-label-en="Century of birth"></select>
       <select id="field" aria-label="研究领域" data-label-zh="研究领域" data-label-en="Field"></select>
     </div>
-  </div>
-  <div class="stage">
-    <section id="directory">
-      <div class="status"><span id="count" aria-live="polite"></span><button id="reset" hidden><span class="zh">清除筛选</span><span class="en">Clear filters</span></button></div>
+    <a id="map" href="../mathgalaxy/"></a>
+    <nav class="lang-switch" aria-label="语言 / Language">
+      <button class="ls-item" data-lang-set="zh" aria-pressed="true" lang="zh-CN">中文</button>
+      <button class="ls-item" data-lang-set="en" aria-pressed="false" lang="en">EN</button>
+    </nav>
+  </header>
+  <main id="rail">
+    <div id="track">
+      <div id="intro">
+        <h1><span class="zh">数学家的画廊</span><span class="en">A gallery of mathematicians</span></h1>
+        <p id="count" aria-live="polite"></p>
+        <p class="how"><span class="zh">按出生年代陈列。拖动画廊或下方的时间轴，点开一幅画读生平。</span><span class="en">Hung by year of birth. Drag the wall or the timeline below, and open a picture to read a life.</span></p>
+        <button id="reset" hidden><span class="zh">清除筛选</span><span class="en">Clear filters</span></button>
+        <p id="meta"></p>
+      </div>
       <nav id="names" aria-label="人物" data-label-zh="人物" data-label-en="People"></nav>
-    </section>
-    <article id="detail" aria-live="polite" aria-atomic="true"><noscript>请启用 JavaScript。Enable JavaScript to view the index.</noscript></article>
+    </div>
+    <noscript>请启用 JavaScript。Enable JavaScript to view the gallery.</noscript>
+  </main>
+  <div id="axis" role="slider" tabindex="0" aria-label="年代时间轴" data-label-zh="年代时间轴" data-label-en="Timeline">
+    <div id="scale"></div><i id="life"></i><i id="lens"></i><i id="needle"></i><output id="now"></output>
   </div>
-  <footer id="meta"></footer>
-</main>
+</div>
+<div id="shade" hidden></div>
+<article id="detail" role="dialog" aria-modal="true" tabindex="-1" hidden>
+  <div id="sheet"><div id="card"></div></div>
+  <div class="tools">
+    <a id="tomap" href="../mathgalaxy/" hidden><span class="zh">回到星图</span><span class="en">Back to the map</span></a>
+    <button id="prev" type="button" aria-label="上一位" data-label-zh="上一位" data-label-en="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+    <button id="next" type="button" aria-label="下一位" data-label-zh="下一位" data-label-en="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+    <button id="close" type="button" aria-label="回到画廊" data-label-zh="回到画廊" data-label-en="Back to the gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button>
+  </div>
+</article>
 </body>
 </html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分支覆盖（紧连通 Riemann 面之间）（branched cover of Riemann surfaces） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X,Y 为紧连通 Riemann 面， p:Y→ X 为非常数全纯映射，即在局部坐标下为 def.holomorphic。称 p 不局部双全纯的点为分歧点，记其集合为 D⊆ Y ，其像 B=p(D)⊆ X 称为分支值集。 本节称这样的映射为分支覆盖。限制 p:Y∖ p^-1(B)→ X∖ B 所得的 def.… · English: branched cover of Riemann surfaces">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.branched-cover.html">
+<link rel="alternate" type="text/markdown" href="def.branched-cover.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.branched-cover.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.branched-cover.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.branched-cover.html">
+<link rel="alternate" hreflang="x-default" href="def.branched-cover.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="分支覆盖（紧连通 Riemann 面之间）（branched cover of Riemann surfaces） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X,Y 为紧连通 Riemann 面， p:Y→ X 为非常数全纯映射，即在局部坐标下为 def.holomorphic。称 p 不局部双全纯的点为分歧点，记其集合为 D⊆ Y ，其像 B=p(D)⊆ X 称为分支值集。 本节称这样的映射为分支覆盖。限制 p:Y∖ p^-1(B)→ X∖ B 所得的 def.… · English: branched cover of Riemann surfaces">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.branched-cover.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.branched-cover.html#concept","name":"分支覆盖","alternateName":"branched cover of Riemann surfaces","description":"设 X,Y 为紧连通 Riemann 面， p:Y→ X 为非常数全纯映射，即在局部坐标下为 def.holomorphic。称 p 不局部双全纯的点为分歧点，记其集合为 D⊆ Y ，其像 B=p(D)⊆ X 称为分支值集。 本节称这样的映射为分支覆盖。限制 p:Y∖ p^-1(B)→ X∖ B 所得的 def.…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.branched-cover.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.branched-cover","keywords":"定义, Riemann 面, 覆叠, 曲面"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"曲面的地形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html"},{"@type":"ListItem","position":4,"name":"分支覆盖","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.branched-cover.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html">曲面的地形</a><span class="sep">›</span><span aria-current="page">分支覆盖</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.branched-cover.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>分支覆盖<span class="en" lang="en">branched cover of Riemann surfaces</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.branched-cover">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.branched-cover.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">分支覆盖（紧连通 Riemann 面之间）</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 27</li><li>拓扑学</li><li>复变函数</li><li>曲面的地形</li></ul>
+    <p class="idline"><code>def.branched-cover</code> · 定义 · Riemann 面 · 覆叠 · 曲面</p>
+    <p class="aka"><span class="aka-k">又称</span>分支覆盖<span class="aka-s">·</span>分支覆叠<span class="aka-s">·</span>branched cover<span class="aka-s">·</span>ramified covering</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X,Y$</span> 为紧连通 <a class="pn-xlink" data-xlink="def.riemann-surface" href="def.riemann-surface.html" title="Riemann 曲面">Riemann 面</a>，<span class="mx">$p:Y\to X$</span> 为非常数<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯映射</a>，即在局部坐标下为 <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>。称 <span class="mx">$p$</span> 不<a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.html" title="双全纯映射">局部双全纯</a>的点为<strong>分歧点</strong>，记其集合为 <span class="mx">$D\subseteq Y$</span>，其像 <span class="mx">$B=p(D)\subseteq X$</span> 称为<strong>分支值集</strong>。</p><p>本节称这样的映射为<strong>分支覆盖</strong>。限制 <span class="mx">$p:Y\setminus p^{-1}(B)\to X\setminus B$</span> 所得的 <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.html" title="覆叠空间">覆叠空间</a>的层数称为<strong>次数</strong>，记作 <span class="mx">$d$</span>。其存在性见 <a class="pn-xlink" data-xlink="prop.branched-cover-degree" href="prop.branched-cover-degree.html" title="分支覆盖的次数与纤维重数">分支覆盖的次数与纤维重数</a>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.branched-cover-triangulation.html">分支覆盖下的适配剖分</a> · <a href="prop.branched-cover-degree.html">分支覆盖的次数与纤维重数</a></section>
+<section class="sec notes"><h2>说明</h2><p>一个分支值的原像可以同时包含分歧点和普通点。例如球面多项式映射 <span class="mx">$p(z)=z^3+z^2$</span> 在 <span class="mx">$0$</span> 处分歧，在 <span class="mx">$-1$</span> 处导数为 <span class="mx">$1$</span>，两点都映到 <span class="mx">$0$</span>。</p><p><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧性</a>足以保证这里的有限性，但在更一般的分支覆盖定义中并非必要。下面的非紧例子只说明这一点，不属于本节紧曲面的约定。例如 <span class="mx">$z\mapsto z^2$</span> 在复平面上是二次分支覆盖，唯一分支值为 <span class="mx">$0$</span>。延拓到球面后，分支值为 <span class="mx">$0$</span> 与 <span class="mx">$\infty$</span>，各自只有一个原像，重数为 <span class="mx">$2$</span>。若 <span class="mx">$D$</span> 为空，原映射本身就是<a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.html" title="覆叠空间">覆叠映射</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X,Y$</span> be compact connected Riemann surfaces and let <span class="mx">$p:Y\to X$</span> be a nonconstant holomorphic map, meaning in local coordinates a map as in <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.en.html" title="Holomorphic Function">Holomorphic Function</a>. A point at which <span class="mx">$p$</span> is not locally biholomorphic is called a <strong>ramification point</strong>, and their set is denoted by <span class="mx">$D\subseteq Y$</span>. Its image <span class="mx">$B=p(D)\subseteq X$</span> is called the <strong>branch value set</strong>.</p><p>In this section such a map is called a <strong>branched covering</strong>. The number of sheets of the covering space obtained by restriction <span class="mx">$p:Y\setminus p^{-1}(B)\to X\setminus B$</span>, as in <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">covering space</a>, is called the <strong>degree</strong>, denoted by <span class="mx">$d$</span>. For its existence, see <a class="pn-xlink" data-xlink="prop.branched-cover-degree" href="prop.branched-cover-degree.en.html" title="Degree and fiber multiplicities of branched coverings">Degree and fiber multiplicities of branched coverings</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The preimage of a branch value may contain both ramification points and ordinary points. For example, the polynomial map on the sphere <span class="mx">$p(z)=z^3+z^2$</span> ramifies at <span class="mx">$0$</span>, and its derivative at <span class="mx">$-1$</span> is <span class="mx">$1$</span>; both points map to <span class="mx">$0$</span>.</p><p>Compactness is sufficient for the finiteness here but is not necessary in more general definitions of branched coverings. The following noncompact example illustrates only this point and is outside this section&#39;s compact-surface convention. For instance, <span class="mx">$z\mapsto z^2$</span> is a degree-two branched covering of the complex plane, whose only branch value is <span class="mx">$0$</span>. After extension to the sphere, the branch values are <span class="mx">$0$</span> and <span class="mx">$\infty$</span>, each with one preimage of multiplicity <span class="mx">$2$</span>. If <span class="mx">$D$</span> is empty, the original map itself is a covering map.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ramification-local-form">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ramification-index.html">分歧指数</a> <span class="plus">+</span> <a href="prop.zero-isolated.html">零点的孤立性与阶</a> <span class="plus">+</span> <a href="thm.inverse-function.html">逆映射定理</a> <span class="arrow">⟹</span> <a href="prop.ramification-local-form.html">分歧指数的局部标准形</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.ramification-local-form.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">开根吸收非零全纯因子</div>
+<div data-conclusion="prop.ramification-local-form"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$p:Y\to X$</span> 是紧连通 Riemann 面之间的<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">分支覆盖</a>，<span class="mx">$q\in Y$</span>。</p><ol><li value="1"><a class="pn-xlink" data-xlink="def.ramification-index" href="def.ramification-index.html" title="分歧指数">分歧指数</a> <span class="mx">$e_q$</span> 有定义，且与局部坐标的选择无关。</li><li value="2">任取 <span class="mx">$X$</span> 上以 <span class="mx">$p(q)$</span> 为原点的局部坐标 <span class="mx">$w$</span>，都存在 <span class="mx">$Y$</span> 上以 <span class="mx">$q$</span> 为原点的局部坐标 <span class="mx">$z$</span>，使 <span class="mx">$p$</span> 在 <span class="mx">$q$</span> 附近写成 <span class="mx">$w=z^{e_q}$</span>。</li><li value="3"><span class="mx">$q$</span> 是分歧点，当且仅当 <span class="mx">$e_q&gt;1$</span>。此外 <span class="mx">$q$</span> 有一个邻域，其中除 <span class="mx">$q$</span> 外没有分歧点。</li></ol></div></div>
+  <div class="proof"><p><strong>阶有限。</strong> 记 <span class="mx">$r=p(q)$</span>。设 <span class="mx">$W$</span> 是 <span class="mx">$Y$</span> 中具有如下性质的点的集合：<span class="mx">$p$</span> 在该点的某个邻域内恒为 <span class="mx">$r$</span>。<span class="mx">$W$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。若 <span class="mx">$y$</span> 在 <span class="mx">$W$</span> 的闭包中，则由连续性 <span class="mx">$p(y)=r$</span>。在 <span class="mx">$y$</span> 处取坐标，<span class="mx">$p$</span> 的坐标表达式减去 <span class="mx">$r$</span> 的坐标后，在趋于 <span class="mx">$y$</span> 的一列异于 <span class="mx">$y$</span> 的点上为零，或者 <span class="mx">$y$</span> 本身在 <span class="mx">$W$</span> 中。由 <a class="pn-xlink" data-xlink="prop.zero-isolated" href="prop.zero-isolated.html" title="零点的孤立性与阶">零点的孤立性与阶</a>，两种情形下它都在 <span class="mx">$y$</span> 附近恒为零，故 <span class="mx">$y\in W$</span>。于是 <span class="mx">$W$</span> 既开又闭。<span class="mx">$Y$</span> 连通而 <span class="mx">$p$</span> 不恒定，所以 <span class="mx">$W$</span> 为空。因此在 <span class="mx">$q$</span> 处取坐标 <span class="mx">$t$</span>，在 <span class="mx">$r$</span> 处取坐标 <span class="mx">$w$</span>，两者都以该点为原点，就有</p><div class="mx mx-d">$$w\circ p=t^e u(t),\qquad e\ge1,\quad u(0)\ne0.$$</div><p>其中 <span class="mx">$u$</span> 全纯。</p><p><strong>与坐标无关。</strong> 换 <span class="mx">$q$</span> 处的坐标，是把 <span class="mx">$t$</span> 换成在原点有一阶零点的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>。换 <span class="mx">$r$</span> 处的坐标，是把 <span class="mx">$w$</span> 换成 <span class="mx">$w\,h(w)$</span>，其中 <span class="mx">$h$</span> 全纯且 <span class="mx">$h(0)\ne0$</span>。两者都不改变零点的阶 <span class="mx">$e$</span>，故 <span class="mx">$e_q=e$</span> 有定义。</p><p><strong>幂映射。</strong> 固定 <span class="mx">$w$</span>，取 <span class="mx">$u(0)$</span> 的一个 <span class="mx">$e$</span> 次根 <span class="mx">$a$</span>，则 <span class="mx">$a\ne0$</span>。映射 <span class="mx">$s\mapsto s^e$</span> 在 <span class="mx">$a$</span> 处的导数 <span class="mx">$ea^{e-1}$</span> 非零，由 <a class="pn-xlink" data-xlink="thm.inverse-function" href="thm.inverse-function.html" title="逆映射定理">逆映射定理</a> 它在 <span class="mx">$a$</span> 附近有光滑逆。逆映射的微分是复线性同构的逆，仍复线性，故逆映射全纯。把它与 <span class="mx">$u$</span> 复合，得原点附近的全纯函数 <span class="mx">$v$</span>，满足 <span class="mx">$v(0)=a$</span> 和 <span class="mx">$v^e=u$</span>。令 <span class="mx">$z=t\,v(t)$</span>，它在原点的导数为 <span class="mx">$a\ne0$</span>，同理有全纯的局部逆，所以是以 <span class="mx">$q$</span> 为原点的坐标，并且 <span class="mx">$w\circ p=z^e$</span>。</p><p><strong>分歧点。</strong> 若 <span class="mx">$e=1$</span>，则 <span class="mx">$p$</span> 在这组坐标中为恒等，在 <span class="mx">$q$</span> 处局部双全纯。若 <span class="mx">$e&gt;1$</span>，则 <span class="mx">$z$</span> 与 <span class="mx">$e^{2\pi i/e}z$</span> 的像相同，<span class="mx">$p$</span> 在 <span class="mx">$q$</span> 的任何邻域内都不是单射，故 <span class="mx">$q$</span> 是分歧点。在标准形的<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">坐标邻域</a>内，<span class="mx">$z\ne0$</span> 处的导数 <span class="mx">$ez^{e-1}$</span> 非零，再由 <a class="pn-xlink" data-xlink="thm.inverse-function" href="thm.inverse-function.html" title="逆映射定理">逆映射定理</a>，<span class="mx">$p$</span> 在那里局部双全纯。所以该邻域内除 <span class="mx">$q$</span> 外没有分歧点。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.branched-hyperelliptic">
+  <div class="edge-line"><span class="edge-head"><a href="ex.hyperelliptic-genus.html">超椭圆曲线的亏格</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>横坐标投影是二次<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">分支覆盖</a>，无穷远的两点均不分歧。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.branch-triangulation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.branched-cover-triangulation.html">分支覆盖下的适配剖分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先把底面上的所有分支值选作顶点，再提升各个单形。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bcd-branch">
+  <div class="edge-line"><span class="edge-head"><a href="prop.branched-cover-degree.html">分支覆盖的次数与纤维重数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>去掉全部分支值及其原像后，所得普通覆叠的层数就是要证明存在的次数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.branchedcover-ramification">
+  <div class="edge-line"><span class="edge-head"><a href="def.ramification-index.html">分歧指数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分歧指数定义在<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">分支覆盖</a>的源面各点上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.branchedcover-riemannhurwitz">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riemann-hurwitz.html">Riemann–Hurwitz 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公式的假设就是「<span class="mx">$d$</span> 次<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">分支覆盖</a>」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.rlf-branch">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ramification-local-form.html">分歧指数的局部标准形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题讨论<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">分支覆盖</a>在一点附近的形状，并判别该点是否为分歧点。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.biholomorphic-for-branched-cover">
+  <div class="edge-line"><span class="edge-head"><a href="def.biholomorphic.html">双全纯映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在源、目标的局部坐标中检查映射是否有全纯局部逆，由此判定分歧点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cover-branchedcover">
+  <div class="edge-line"><span class="edge-head"><a href="def.covering-space.html">覆叠空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从底面删去分支值，并从源面删去这些值的全部原像，限制映射才是通常的覆叠映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemannsurface-branchedcover">
+  <div class="edge-line"><span class="edge-head"><a href="def.riemann-surface.html">Riemann 曲面</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两边都是<strong><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a></strong> Riemann 面；紧性保证层数与分歧点数有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-branchedcover">
+  <div class="edge-line"><span class="edge-head"><a href="def.holomorphic.html">全纯函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在源、目标的复坐标中要求映射全纯。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>C. Teleman, Riemann Surfaces (Lent Term 2003), Theorem 5.1, Theorem/Definition 5.3 and Proposition 5.5, pp. 16–17.</li><li>C. Teleman, Riemann Surfaces (Lent Term 2003), Theorem 3.10, p. 12（局部模型）.</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">52 个</span></h2><ul class="sibs"><li><a href="def.mobius-band.html">莫比乌斯带</a><span class="lay">layer 6</span></li><li><a href="def.closed-surface.html">闭曲面</a><span class="lay">layer 20</span></li><li><a href="def.crosscap.html">交叉帽</a><span class="lay">layer 21</span></li><li><a href="def.polygon-representation.html">多边形表示</a><span class="lay">layer 21</span></li><li><a href="def.triangulation.html">三角剖分</a><span class="lay">layer 22</span></li><li><a href="ex.klein-bottle.html">克莱因瓶</a><span class="lay">layer 22</span></li><li><a href="def.real-projective-space.html">n 维实射影空间</a><span class="lay">layer 24</span></li><li><a href="def.topological-orientability.html">拓扑可定向性</a><span class="lay">layer 24</span></li><li><a href="ex.sphere.html">球面 S²</a><span class="lay">layer 24</span></li><li><a href="def.genus.html">亏格</a><span class="lay">layer 25</span></li><li><a href="def.ramification-index.html">分歧指数</a><span class="lay">layer 28</span></li><li><a href="def.connected-sum.html">连通和</a><span class="lay">layer 30</span></li><li><a href="def.handle.html">环柄</a><span class="lay">layer 30</span></li><li><a href="def.nonorientable-genus.html">不可定向亏格</a><span class="lay">layer 31</span></li><li><a href="lem.biholomorphic-orientation.html">双全纯换图保持局部定向</a><span class="lay">layer 31</span></li><li><a href="prop.connected-sum-seam.html">连通和的接缝邻域</a><span class="lay">layer 31</span></li><li><a href="ex.projective-plane.html">射影平面 RP²</a><span class="lay">layer 32</span></li><li><a href="prop.orientation-double-cover.html">定向双覆盖</a><span class="lay">layer 32</span></li><li><a href="prop.sphere2-euler.html">二维球面的 Euler 示性数</a><span class="lay">layer 32</span></li><li><a href="lem.triangulated-surface-local.html">剖分曲面的局部结构</a><span class="lay">layer 33</span></li><li><a href="prop.mobius-band-manifold-boundary.html">莫比乌斯带的流形结构与边界</a><span class="lay">layer 33</span></li><li><a href="prop.rp2-disk-model.html">实射影平面的圆盘模型</a><span class="lay">layer 33</span></li><li><a href="prop.sphere2-disk-complement.html">球面挖盘后是闭圆盘</a><span class="lay">layer 33</span></li><li><a href="thm.rado.html">Radó 定理</a><span class="lay">layer 33</span></li><li><a href="prop.eulerchar-connected-sum.html">连通和的 Euler 示性数</a><span class="lay">layer 34</span></li><li><a href="prop.eulerchar-genus.html">Euler 示性数与亏格</a><span class="lay">layer 34</span></li><li><a href="prop.mobius-band-nonorientable.html">莫比乌斯带的不可定向性</a><span class="lay">layer 34</span></li><li><a href="prop.polygon-surface-orientation.html">配边商的局部模型与定向判据</a><span class="lay">layer 34</span></li><li><a href="prop.rp2-mobius-complement.html">实射影平面去盘的莫比乌斯带模型</a><span class="lay">layer 34</span></li><li><a href="lem.combinatorial-classification-surfaces.html">曲面的组合分类引理</a><span class="lay">layer 35</span></li><li><a href="prop.eulerchar-nonorientable.html">Euler 示性数与不可定向亏格</a><span class="lay">layer 35</span></li><li><a href="prop.klein-bottle-orientation.html">克莱因瓶的闭性与定向性</a><span class="lay">layer 35</span></li><li><a href="prop.rp2-orientation.html">实射影平面的闭性与定向性</a><span class="lay">layer 35</span></li><li><a href="prop.standard-polygon-homology.html">标准配边多边形的同调</a><span class="lay">layer 35</span></li><li><a href="prop.surface-connected-sum-homology.html">连通和的定向性与一阶同调秩</a><span class="lay">layer 35</span></li><li><a href="ex.torus.html">环面 T²</a><span class="lay">layer 36</span></li><li><a href="prop.surface-surgery-sum.html">加柄与加交叉帽的连通和模型</a><span class="lay">layer 37</span></li><li><a href="prop.sphere2-closed.html">二维球面是闭曲面</a><span class="lay">layer 38</span></li><li><a href="prop.sphere2-orientable.html">二维球面可定向</a><span class="lay">layer 38</span></li><li><a href="prop.sphere2-genus.html">二维球面的亏格</a><span class="lay">layer 39</span></li><li><a href="prop.sphere2-sum-unit.html">球面是曲面连通和的单位元</a><span class="lay">layer 39</span></li><li><a href="thm.classification-surfaces.html">闭曲面分类定理</a><span class="lay">layer 40</span></li><li><a href="prop.klein-bottle-decomposition.html">克莱因瓶的连通和分解</a><span class="lay">layer 41</span></li><li><a href="prop.nonorientable-closed-surface-no-embedding-r3.html">闭不可定向曲面不能嵌入三维空间</a><span class="lay">layer 41</span></li><li><a href="prop.klein-bottle-euler-genus.html">克莱因瓶的 Euler 示性数与亏格</a><span class="lay">layer 42</span></li><li><a href="prop.klein-bottle-homology.html">克莱因瓶的整同调</a><span class="lay">layer 42</span></li><li><a href="prop.ramification-local-form.html">分歧指数的局部标准形</a><span class="lay">layer 44</span></li><li><a href="prop.branched-cover-degree.html">分支覆盖的次数与纤维重数</a><span class="lay">layer 45</span></li><li><a href="prop.branched-cover-triangulation.html">分支覆盖下的适配剖分</a><span class="lay">layer 46</span></li><li><a href="thm.riemann-hurwitz.html">Riemann–Hurwitz 公式</a><span class="lay">layer 47</span></li><li><a href="ex.hyperelliptic-genus.html">超椭圆曲线的亏格</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.branched-cover">在星图里打开「分支覆盖」</a>　·　
+      <a href="../browse/topology.surfaces.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.branched-cover.md">Markdown 原文</a>　·　
+      <a href="def.branched-cover.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.branched-cover</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

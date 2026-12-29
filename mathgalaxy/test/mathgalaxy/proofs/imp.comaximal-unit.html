@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>检查理想和是否含单位 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：互素理想 + 理想的和与积 ⟹ 互素理想的单位分解。若 I+J=A ，则 1∈ I+J ，由理想和的定义得到分解。反之，对每个 x∈ A ，有 x=xu+xv ，其中 xu∈ I, xv∈ J ，故 A⊆ I+J 。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.comaximal-unit.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.comaximal-unit</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.comaximal-unit</code></p>
+  <h1>检查理想和是否含单位</h1>
+  <p class="pf-rel big"><a href="../nodes/def.comaximal.html">互素理想</a> <span class="op">+</span> <a href="../nodes/def.ideal-sum-product.html">理想的和与积</a> <span class="op">⟹</span> <a href="../nodes/prop.comaximal-unit.html">互素理想的单位分解</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.comaximal.html">互素理想</a> <span class="an-en" lang="en">Comaximal ideals</span> <code>def.comaximal</code>
+  <div class="an-stm"><p>交换<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a> <span class="mx">$A$</span> 的两个<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">理想</a> <span class="mx">$I, J$</span> 叫<strong>互素</strong>，若</p><div class="mx mx-d">$$I + J = A .$$</div><p>一族理想 <span class="mx">$\{I_{1}, \cdots, I_{k}\}$</span> 叫<strong>两两互素</strong>，若 <span class="mx">$i \ne j$</span> 时 <span class="mx">$I_{i} + I_{j} = A$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ideal-sum-product.html">理想的和与积</a> <span class="an-en" lang="en">Sum and product of ideals</span> <code>def.ideal-sum-product</code>
+  <div class="an-stm"><p>对环 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">双边理想</a> <span class="mx">$I,J$</span>，<strong>和</strong> <span class="mx">$I+J$</span> 由全部 <span class="mx">$a+b$</span> 组成，<strong>积</strong> <span class="mx">$IJ$</span> 由全部有限和 <span class="mx">$\sum a_kb_k$</span> 组成（<span class="mx">$a,a_k\in I$</span>，<span class="mx">$b,b_k\in J$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.comaximal-unit.html">互素理想的单位分解</a> <span class="an-en" lang="en">Decomposition of unity for comaximal ideals</span> <code>prop.comaximal-unit</code>
+  <div class="an-stm"><div data-conclusion="prop.comaximal-unit"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a> <span class="mx">$A$</span> 中，理想 <span class="mx">$I,J$</span> <a class="pn-xlink" data-xlink="def.comaximal" href="../nodes/def.comaximal.html" title="互素理想">互素</a>当且仅当存在 <span class="mx">$u\in I,\ v\in J$</span> 使 <span class="mx">$u+v=1$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.comaximal-unit"><strong>Conclusion</strong><div lang="en"><p>In a <a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.en.html" title="ring">commutative unital ring</a> <span class="mx">$A$</span>, ideals <span class="mx">$I,J$</span> are <a class="pn-xlink" data-xlink="def.comaximal" href="../nodes/def.comaximal.en.html" title="comaximal ideals">comaximal</a> if and only if there exist <span class="mx">$u\in I,\ v\in J$</span> such that <span class="mx">$u+v=1$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Checking whether the sum of ideals contains the identity</h3><div class="proof" lang="en"><p>If <span class="mx">$I+J=A$</span>, then <span class="mx">$1\in I+J$</span>, and the definition of the sum of ideals gives the decomposition. Conversely, for every <span class="mx">$x\in A$</span>, we have <span class="mx">$x=xu+xv$</span>, where <span class="mx">$xu\in I,\ xv\in J$</span>, so <span class="mx">$A\subseteq I+J$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$I+J=A$</span>，则 <span class="mx">$1\in I+J$</span>，由<a class="pn-xlink" data-xlink="def.ideal-sum-product" href="../nodes/def.ideal-sum-product.html" title="理想的和与积">理想和</a>的定义得到分解。反之，对每个 <span class="mx">$x\in A$</span>，有 <span class="mx">$x=xu+xv$</span>，其中 <span class="mx">$xu\in I,\ xv\in J$</span>，故 <span class="mx">$A\subseteq I+J$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.comaximal-unit">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.comaximal-unit.html#e-imp.comaximal-unit">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.comaximal-unit.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

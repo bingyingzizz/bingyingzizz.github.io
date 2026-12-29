@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>依次取出单位元、逆元和乘积 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：子群 + 群的基本性质 ⟹ 子群判据。子群含单位元，对取逆和乘法封闭，故满足条件。反之取 h∈ H ，得 e=hh^-1∈ H 。于是对 b∈ H 有 b^-1=eb^-1∈ H ，再对 a,b^-1∈ H 使用条件，由逆元的逆等于原元素得 ab=a(b^-1)^-1∈ H 。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.subgroup-test.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.structures.html#proofs">代数结构</a><span class="sep">›</span><span aria-current="page">imp.subgroup-test</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.subgroup-test</code></p>
+  <h1>依次取出单位元、逆元和乘积</h1>
+  <p class="pf-rel big"><a href="../nodes/def.subgroup.html">子群</a> <span class="op">+</span> <a href="../nodes/prop.group-basic.html">群的基本性质</a> <span class="op">⟹</span> <a href="../nodes/prop.subgroup-test.html">子群判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subgroup.html">子群</a> <span class="an-en" lang="en">Subgroup</span> <code>def.subgroup</code>
+  <div class="an-stm"><p>设 <span class="mx">$(G, \cdot)$</span> 是<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a>，<span class="mx">$H \subseteq G$</span>。称 <span class="mx">$H$</span> 是 <span class="mx">$G$</span> 的<strong>子群</strong>（记 <span class="mx">$H \le G$</span>），如果 <span class="mx">$H$</span> 在<strong>限制过来的运算</strong>下自己构成一个群 —— 也就是：</p><ul><li><span class="mx">$e \in H$</span>；</li><li><span class="mx">$a, b \in H \implies ab \in H$</span>（对运算封闭）；</li><li><span class="mx">$a \in H \implies a^{-1} \in H$</span>（对逆封闭）。</li></ul><p>（<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">结合律</a>是从 <span class="mx">$G$</span> 里继承的，不必重查。）</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.group-basic.html">群的基本性质</a> <span class="an-en" lang="en">Basic Properties of Groups</span> <code>prop.group-basic</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a>，<span class="mx">$a, b, c \in G$</span>。则单位元唯一，每个元素的<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">逆元</a>也唯一，并有以下运算律。</p><p><strong>(i) 消去律</strong>：<span class="mx">$ab = ac \implies b = c$</span>，<span class="mx">$ba = ca \implies b = c$</span>；</p><p><strong>(ii) 逆的公式</strong>：<span class="mx">$(ab)^{-1} = b^{-1}a^{-1}$</span>，<span class="mx">$(a^{-1})^{-1} = a$</span>，<span class="mx">$e^{-1} = e$</span>；</p><p><strong>(iii)</strong> 对 <span class="mx">$m, n \in \mathbb{Z}$</span>：<span class="mx">$a^{m}a^{n} = a^{m+n}$</span>，<span class="mx">$(a^{m})^{n} = a^{mn}$</span>，<a class="pn-xlink" data-xlink="def.group-power" href="../nodes/def.group-power.html" title="群的整数幂"><span class="mx">$a^{0} = e$</span></a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.subgroup-test.html">子群判据</a> <span class="an-en" lang="en">Subgroup criterion</span> <code>prop.subgroup-test</code>
+  <div class="an-stm"><div data-conclusion="prop.subgroup-test"><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a>，<span class="mx">$H\subseteq G$</span>。则 <a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群"><span class="mx">$H\le G$</span></a> 当且仅当 <span class="mx">$H\ne\emptyset$</span> 且对所有 <span class="mx">$a,b\in H$</span> 有 <span class="mx">$ab^{-1}\in H$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.subgroup-test"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$G$</span> be a group and <span class="mx">$H\subseteq G$</span>. Then <a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.en.html" title="subgroup"><span class="mx">$H\le G$</span></a> if and only if <span class="mx">$H\ne\emptyset$</span> and for all <span class="mx">$a,b\in H$</span> we have <span class="mx">$ab^{-1}\in H$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Obtaining the identity, inverses, and products in turn</h3><div class="proof" lang="en"><p>A <a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.en.html" title="subgroup">subgroup</a> contains the identity and is closed under inversion and multiplication, so it meets the conditions. Conversely, take <span class="mx">$h\in H$</span> to obtain <span class="mx">$e=hh^{-1}\in H$</span>. Then for <span class="mx">$b\in H$</span> we have <span class="mx">$b^{-1}=eb^{-1}\in H$</span>. Applying the condition to <span class="mx">$a,b^{-1}\in H$</span> and using the fact that the inverse of the inverse is the original element gives <span class="mx">$ab=a(b^{-1})^{-1}\in H$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群">子群</a>含<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">单位元</a>，对取逆和乘法封闭，故满足条件。反之取 <span class="mx">$h\in H$</span>，得 <span class="mx">$e=hh^{-1}\in H$</span>。于是对 <span class="mx">$b\in H$</span> 有 <span class="mx">$b^{-1}=eb^{-1}\in H$</span>，再对 <span class="mx">$a,b^{-1}\in H$</span> 使用条件，由<a class="pn-xlink" data-xlink="prop.group-basic" href="../nodes/prop.group-basic.html" title="群的基本性质">逆元的逆等于原元素</a>得 <span class="mx">$ab=a(b^{-1})^{-1}\in H$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.subgroup-test">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.subgroup-test.html#e-imp.subgroup-test">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.structures.html#proofs">代数结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.subgroup-test.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

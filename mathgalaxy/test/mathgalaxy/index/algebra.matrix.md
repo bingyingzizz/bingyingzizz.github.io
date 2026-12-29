@@ -1,0 +1,19 @@
+# 矩阵与行列式 / Matrices and Determinants（algebra.matrix）· 节点清单（第 1/4 页）
+
+造出「把线性映射写成数字阵列」的整套工具：矩阵 → 选定基后的线性映射 ⟷ 矩阵 → 基变换与相似 → 初等变换与秩 → 线性方程组的解结构 → **行列式**（交错多重线性的唯一刻画）→ 乘性 → Laplace 展开与 Cramer 法则。
+中心天体 def.determinant　·　42 个节点　·　根 `../`　·　续页 `index/algebra.matrix.2.md`
+
+- def.matrix　矩阵　layer 8
+- def.triangular-matrix　三角矩阵　layer 9
+- def.matrix-operations　矩阵的加法与乘法　layer 9
+- def.elementary-matrix　初等变换与初等矩阵　layer 9
+- def.row-echelon-form　行阶梯形　layer 9
+- def.multilinear-form　多重线性型　layer 9
+- def.determinant　行列式　layer 9
+- def.matrix-minor　矩阵的子矩阵与子式　layer 10
+- def.reduced-row-echelon-form　行简化阶梯形　layer 10
+- def.invertible-matrix　可逆矩阵　layer 10
+- def.alternating-form　交错型　layer 10
+- def.matrix-cofactor　余子式与代数余子式　layer 11
+
+> 续见 `index/algebra.matrix.2.md`

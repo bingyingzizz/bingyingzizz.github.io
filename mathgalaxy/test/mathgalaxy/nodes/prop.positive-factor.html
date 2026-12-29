@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正定矩阵的分解与内积刻画（Characterizing positive definite matrices by factorization and inner products） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 H 为实对称或复 Hermite 矩阵。以下条件等价： H 正定， H=B^†B 对某个可逆方阵 B 成立， ⟨ x,y⟩H=y^†Hx 给出内积， x↦sqrtx^†Hx 给出范数。 若只要求半正定，等价的分解允许 B 不可逆，此时所得函数为半范数。 · English: Characterizing positive definite matrices by factorization and inner products">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-factor.html">
+<link rel="alternate" type="text/markdown" href="prop.positive-factor.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.positive-factor.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.positive-factor.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.positive-factor.html">
+<link rel="alternate" hreflang="x-default" href="prop.positive-factor.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="正定矩阵的分解与内积刻画（Characterizing positive definite matrices by factorization and inner products） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 H 为实对称或复 Hermite 矩阵。以下条件等价： H 正定， H=B^†B 对某个可逆方阵 B 成立， ⟨ x,y⟩H=y^†Hx 给出内积， x↦sqrtx^†Hx 给出范数。 若只要求半正定，等价的分解允许 B 不可逆，此时所得函数为半范数。 · English: Characterizing positive definite matrices by factorization and inner products">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-factor.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-factor.html#concept","name":"正定矩阵的分解与内积刻画","alternateName":"Characterizing positive definite matrices by factorization and inner products","description":"设 H 为实对称或复 Hermite 矩阵。以下条件等价： H 正定， H=B^†B 对某个可逆方阵 B 成立， ⟨ x,y⟩H=y^†Hx 给出内积， x↦sqrtx^†Hx 给出范数。 若只要求半正定，等价的分解允许 B 不可逆，此时所得函数为半范数。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-factor.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"正定矩阵的分解与内积刻画, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"内积空间与正交性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.inner.html"},{"@type":"ListItem","position":4,"name":"正定矩阵的分解与内积刻画","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-factor.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.inner.html">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">正定矩阵的分解与内积刻画</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.positive-factor.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>正定矩阵的分解与内积刻画<span class="en" lang="en">Characterizing positive definite matrices by factorization and inner products</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.positive-factor">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.positive-factor.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 44</li><li>抽象代数</li><li>内积空间与正交性</li></ul>
+    <p class="idline"><code>prop.positive-factor</code> · 正定矩阵的分解与内积刻画 · 线性代数</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$H$</span> 为<a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">实对称</a>或复 <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">Hermite 矩阵</a>。以下条件等价：<span class="mx">$H$</span> <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">正定</a>，<span class="mx" data-mg-linked-tex="H=\href{def.conjugate-transpose.html}{B^{\dagger}}B" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$H=B^{\dagger}B$</span> 对某个<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆方阵</a> <span class="mx">$B$</span> 成立，<span class="mx">$\langle x,y\rangle_H=y^{\dagger}Hx$</span> 给出<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>，<span class="mx">$x\mapsto\sqrt{x^{\dagger}Hx}$</span> 给出<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>。</p><p>若只要求<a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">半正定</a>，等价的分解允许 <span class="mx">$B$</span> 不可逆，此时所得函数为<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">半范数</a>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.positive-definite-matrix.html">正定矩阵</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$H$</span> be a real symmetric or complex <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.en.html" title="Hermitian / Symmetric Matrix">Hermitian matrix</a>. The following are equivalent: <span class="mx">$H$</span> is positive definite; <span class="mx" data-mg-linked-tex="H=\href{def.conjugate-transpose.en.html}{B^{\dagger}}B" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.en.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$H=B^{\dagger}B$</span> holds for some <a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.en.html" title="invertible matrix">invertible square matrix</a> <span class="mx">$B$</span>; <span class="mx">$\langle x,y\rangle_H=y^{\dagger}Hx$</span> defines an <a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.en.html" title="inner product">inner product</a>; <span class="mx">$x\mapsto\sqrt{x^{\dagger}Hx}$</span> defines a <a class="pn-xlink" data-xlink="def.norm" href="def.norm.en.html" title="norm and normed space">norm</a>.</p><p>If only <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.en.html" title="Positive Definite Matrix">positive semidefiniteness</a> is required, the equivalent factorization permits <span class="mx">$B$</span> to be noninvertible, and the resulting function is a seminorm.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.cholesky-positive">
+  <div class="edge-line"><span class="edge-head">本页 <span class="arrow">⟹</span> <a href="prop.cholesky-positive.html">Cholesky 分解</a></span><span class="kind">推出</span><a class="edge-perma" href="../proofs/imp.cholesky-positive.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">首列由正平方根确定，余块递归分解</div>
+<div data-conclusion="prop.cholesky-positive"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">实对称</a>或复 <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">Hermite 矩阵</a> <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">正定</a>当且仅当存在对角元为正<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>的<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">下三角矩阵</a> <span class="mx">$L$</span> 使 <span class="mx" data-mg-linked-tex="A=L\href{def.conjugate-transpose.html}{L^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A=LL^{\dagger}$</span>。这样的 <span class="mx">$L$</span> 唯一。</p></div></div>
+  <div class="proof"><p>若存在这样的 <span class="mx">$L$</span>，则 <span class="mx">$L^{\dagger}$</span> 是对角元非零的<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角矩阵</a>，对任意右端项都能从末行起逐行回代得到唯一解，故可逆，由<a class="pn-xlink" data-xlink="prop.positive-factor" href="prop.positive-factor.html" title="正定矩阵的分解与内积刻画">正定矩阵的分解刻画</a>得正定。反之，一阶时取正平方根。对高阶矩阵写</p><div class="mx mx-d">$$A=\begin{pmatrix}a&amp;b^{\dagger}\\ b&amp;C\end{pmatrix}.$$</div><p>代入第一坐标向量知 <span class="mx">$a&gt;0$</span>。对非零 <span class="mx">$y$</span>，把 <span class="mx">$(-b^{\dagger}y/a,y)$</span> 代入 <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵"><span class="mx">$x^{\dagger}Ax$</span></a>，得 <span class="mx">$y^{\dagger}(C-bb^{\dagger}/a)y&gt;0$</span>。由归纳假设写 <span class="mx">$C-bb^{\dagger}/a=MM^{\dagger}$</span>。于是</p><div class="mx mx-d">$$L=\begin{pmatrix}\sqrt a&amp;0\\b/\sqrt a&amp;M\end{pmatrix}$$</div><p>满足要求。反过来，比较 <span class="mx">$LL^{\dagger}$</span> 的第一列，正对角条件强制 <span class="mx">$L$</span> 的第一列如上，剩余块由归纳唯一。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.positive-factor">
+  <div class="edge-line"><span class="edge-head"><a href="prop.positive-square-root.html">半正定平方根的存在与唯一性</a>、<a href="prop.inner-induced-metric.html">内积诱导范数与距离</a>、<a href="prop.matrix-invertibility.html">方阵可逆的秩与核判据</a>、<a href="def.seminorm.html">半范数</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.positive-factor.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把坐标变换后的标准内积拉回</div>
+<div data-conclusion="prop.positive-factor"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$H$</span> 为<a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">实对称</a>或复 <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">Hermite 矩阵</a>。以下条件等价：<span class="mx">$H$</span> <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">正定</a>，<span class="mx" data-mg-linked-tex="H=\href{def.conjugate-transpose.html}{B^{\dagger}}B" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$H=B^{\dagger}B$</span> 对某个<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆方阵</a> <span class="mx">$B$</span> 成立，<span class="mx">$\langle x,y\rangle_H=y^{\dagger}Hx$</span> 给出<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>，<span class="mx">$x\mapsto\sqrt{x^{\dagger}Hx}$</span> 给出<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>。</p><p>若只要求<a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">半正定</a>，等价的分解允许 <span class="mx">$B$</span> 不可逆，此时所得函数为<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">半范数</a>。</p></div></div>
+  <div class="proof"><p>取<a class="pn-xlink" data-xlink="prop.positive-square-root" href="prop.positive-square-root.html" title="半正定平方根的存在与唯一性">半正定平方根</a> <span class="mx">$B=\sqrt H$</span>，则 <span class="mx">$B^{\dagger}B=B^2=H$</span>。正定时 <span class="mx">$Bx=0$</span> 会给出 <span class="mx">$x^{\dagger}Hx=0$</span>，故<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核为零</a>，由<a class="pn-xlink" data-xlink="prop.matrix-invertibility" href="prop.matrix-invertibility.html" title="方阵可逆的秩与核判据">方阵可逆的核判据</a>知 <span class="mx">$B$</span> 可逆。反之有分解时，<span class="mx">$y^{\dagger}Hx=(By)^{\dagger}Bx$</span> 满足第一变元线性与共轭对称性。若 <span class="mx">$B$</span> 可逆，<span class="mx">$x\ne0$</span> 时 <span class="mx">$\|Bx\|^2&gt;0$</span>，故得到<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>。<a class="pn-xlink" data-xlink="prop.inner-induced-metric" href="prop.inner-induced-metric.html" title="内积诱导范数与距离">内积诱导范数</a>，而该<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>在非零向量上为正，平方后得到正定性。</p><p>不要求可逆时，<span class="mx">$x^{\dagger}Hx=\|Bx\|^2\ge0$</span>，且 <span class="mx">$\|Bx\|$</span> 的绝对齐次性与三角不等式由线性和标准范数直接得到，因此它是<a class="pn-xlink" data-xlink="def.seminorm" href="def.seminorm.html" title="半范数">半范数</a>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.positive-definite-matrix-for-positive-factor">
+  <div class="edge-line"><span class="edge-head"><a href="def.positive-definite-matrix.html">正定矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>待刻画的正定性要求每个非零向量的二次型值为正。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.inner-product-for-positive-factor">
+  <div class="edge-line"><span class="edge-head"><a href="def.inner-product.html">内积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>矩阵给出的配对须满足共轭对称、线性与正定性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.positive-factor-seminorm">
+  <div class="edge-line"><span class="edge-head"><a href="def.seminorm.html">半范数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>半正定时得到的长度可以在非零向量上消失，仍满足<a class="pn-xlink" data-xlink="def.seminorm" href="def.seminorm.html" title="半范数">半范数</a>的绝对齐次性和三角不等式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.norm-for-positive-factor">
+  <div class="edge-line"><span class="edge-head"><a href="def.norm.html">范数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取二次型的平方根后，正定性保证只有零向量长度为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.conjugate-transpose-for-positive-factor">
+  <div class="edge-line"><span class="edge-head"><a href="def.conjugate-transpose.html">共轭转置</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解式中可逆矩阵左侧的因子是它的<a class="pn-xlink" data-xlink="def.conjugate-transpose" href="def.conjugate-transpose.html" title="共轭转置">共轭转置</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., §7C, Positive Operators</li><li>Horn–Johnson, Matrix Analysis, 2nd ed., Theorem 7.2.7, p. 440（分解）, Problem 7.2.P32(b), p. 446（内积刻画）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">63 个</span></h2><ul class="sibs"><li><a href="def.cross-product.html">叉积</a><span class="lay">layer 9</span></li><li><a href="def.transpose.html">转置</a><span class="lay">layer 9</span></li><li><a href="def.quadratic-form.html">二次型</a><span class="lay">layer 11</span></li><li><a href="prop.transpose-laws.html">转置的运算律</a><span class="lay">layer 11</span></li><li><a href="def.conjugate-transpose.html">共轭转置</a><span class="lay">layer 20</span></li><li><a href="def.inner-product.html">内积</a><span class="lay">layer 20</span></li><li><a href="def.spectral-radius.html">谱半径</a><span class="lay">layer 20</span></li><li><a href="def.hermitian-matrix.html">Hermite 矩阵与对称矩阵</a><span class="lay">layer 21</span></li><li><a href="def.normal-matrix.html">正规矩阵</a><span class="lay">layer 21</span></li><li><a href="def.operator-adjoint.html">伴随算子</a><span class="lay">layer 21</span></li><li><a href="def.orthogonality.html">正交</a><span class="lay">layer 21</span></li><li><a href="def.unitary-matrix.html">酉矩阵</a><span class="lay">layer 21</span></li><li><a href="def.induced-norm.html">诱导范数与距离</a><span class="lay">layer 22</span></li><li><a href="def.normal-operator.html">正规算子</a><span class="lay">layer 22</span></li><li><a href="def.orthogonal-complement.html">正交补</a><span class="lay">layer 22</span></li><li><a href="def.orthogonal-matrix.html">正交矩阵</a><span class="lay">layer 22</span></li><li><a href="def.positive-definite-matrix.html">正定矩阵</a><span class="lay">layer 22</span></li><li><a href="def.rayleigh-quotient.html">Rayleigh 商</a><span class="lay">layer 22</span></li><li><a href="def.isometry.html">线性等距映射</a><span class="lay">layer 23</span></li><li><a href="def.orthogonal-projection.html">正交投影</a><span class="lay">layer 23</span></li><li><a href="def.orthogonally-similar.html">正交相似</a><span class="lay">layer 23</span></li><li><a href="def.orthonormal-family.html">标准正交族</a><span class="lay">layer 23</span></li><li><a href="def.self-adjoint-operator.html">自伴算子</a><span class="lay">layer 23</span></li><li><a href="def.singular-value.html">奇异值</a><span class="lay">layer 23</span></li><li><a href="prop.inner-pythagoras.html">内积空间的勾股定理</a><span class="lay">layer 23</span></li><li><a href="thm.cauchy-schwarz.html">Cauchy–Schwarz 不等式</a><span class="lay">layer 23</span></li><li><a href="def.orthonormal-basis-algebraic.html">代数标准正交基</a><span class="lay">layer 24</span></li><li><a href="ex.plane-projection.html">到坐标平面的投影</a><span class="lay">layer 24</span></li><li><a href="prop.inner-induced-metric.html">内积诱导范数与距离</a><span class="lay">layer 24</span></li><li><a href="prop.linear-isometry-inner-product.html">内积空间线性等距的判据</a><span class="lay">layer 24</span></li><li><a href="prop.orthogonal-projection-criterion.html">正交投影的幂等与自伴判据</a><span class="lay">layer 24</span></li><li><a href="prop.orthonormal-coordinates.html">标准正交组的坐标与范数</a><span class="lay">layer 24</span></li><li><a href="prop.conjugate-transpose-laws.html">共轭转置的运算律</a><span class="lay">layer 25</span></li><li><a href="thm.gram-schmidt.html">Gram–Schmidt 正交化</a><span class="lay">layer 25</span></li><li><a href="prop.finite-adjoint.html">有限维伴随的存在唯一性</a><span class="lay">layer 26</span></li><li><a href="prop.orthogonal-splitting.html">有限维子空间的正交分解</a><span class="lay">layer 26</span></li><li><a href="prop.adjoint-laws.html">伴随算子的运算律</a><span class="lay">layer 27</span></li><li><a href="prop.finite-isometry.html">有限维线性等距的判据</a><span class="lay">layer 27</span></li><li><a href="thm.projection-formula.html">最佳逼近与投影公式</a><span class="lay">layer 27</span></li><li><a href="prop.unitary-matrix-criteria.html">酉矩阵与正交矩阵的判据</a><span class="lay">layer 28</span></li><li><a href="prop.cross-product-laws.html">叉积的运算律</a><span class="lay">layer 29</span></li><li><a href="thm.schur-triangularization.html">Schur 三角化</a><span class="lay">layer 38</span></li><li><a href="thm.matrix-spectral-radius.html">谱半径公式</a><span class="lay">layer 39</span></li><li><a href="thm.spectral-matrix-real.html">实对称矩阵谱定理</a><span class="lay">layer 39</span></li><li><a href="thm.spectral-theorem.html">谱定理（实对称）</a><span class="lay">layer 39</span></li><li><a href="cor.spectral-normal.html">谱定理（复正规）</a><span class="lay">layer 40</span></li><li><a href="thm.spectral-matrix.html">复正规矩阵谱定理</a><span class="lay">layer 40</span></li><li><a href="cor.hermitian-spectral.html">Hermite 矩阵谱定理</a><span class="lay">layer 41</span></li><li><a href="prop.hermitian-power-iteration.html">Hermite 矩阵的幂迭代</a><span class="lay">layer 42</span></li><li><a href="prop.positive-spectrum.html">正定与半正定的谱判据</a><span class="lay">layer 42</span></li><li><a href="prop.rayleigh-extrema.html">Rayleigh 商的取值与驻点</a><span class="lay">layer 42</span></li><li><a href="thm.courant-fischer.html">Courant–Fischer 极小极大原理</a><span class="lay">layer 42</span></li><li><a href="thm.svd.html">奇异值分解</a><span class="lay">layer 42</span></li><li><a href="cor.singular-minmax.html">奇异值的变分刻画</a><span class="lay">layer 43</span></li><li><a href="cor.weyl-monotonicity.html">Weyl 单调性</a><span class="lay">layer 43</span></li><li><a href="prop.positive-square-root.html">半正定平方根的存在与唯一性</a><span class="lay">layer 43</span></li><li><a href="prop.svd-classification.html">奇异值与左右酉变换分类</a><span class="lay">layer 43</span></li><li><a href="thm.sylvester-criterion.html">Sylvester 判据</a><span class="lay">layer 43</span></li><li><a href="prop.semidefinite-minors.html">半正定的主子式判据</a><span class="lay">layer 44</span></li><li><a href="thm.polar-decomposition.html">极分解</a><span class="lay">layer 44</span></li><li><a href="prop.cholesky-positive.html">Cholesky 分解</a><span class="lay">layer 45</span></li><li><a href="prop.matrix-spectrum-comparison.html">矩阵谱的特化</a><span class="lay">layer 45</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.positive-factor">在星图里打开「正定矩阵的分解与内积刻画」</a>　·　
+      <a href="../browse/algebra.inner.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.positive-factor.md">Markdown 原文</a>　·　
+      <a href="prop.positive-factor.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.positive-factor</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

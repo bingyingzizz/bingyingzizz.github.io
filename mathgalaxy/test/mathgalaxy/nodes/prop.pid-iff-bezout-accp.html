@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PID 的 Bézout 与主理想升链刻画（PIDs as Bezout domains with ACCP） · 数学星图 MathGalaxy</title>
+<meta name="description" content="整环 R 是主理想整环，当且仅当它是 Bézout 整环且主理想的每个升链最终稳定。主理想整环还满足一切理想的升链条件。 · English: PIDs as Bezout domains with ACCP">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pid-iff-bezout-accp.html">
+<link rel="alternate" type="text/markdown" href="prop.pid-iff-bezout-accp.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.pid-iff-bezout-accp.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.pid-iff-bezout-accp.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.pid-iff-bezout-accp.html">
+<link rel="alternate" hreflang="x-default" href="prop.pid-iff-bezout-accp.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="PID 的 Bézout 与主理想升链刻画（PIDs as Bezout domains with ACCP） · 数学星图 MathGalaxy">
+<meta property="og:description" content="整环 R 是主理想整环，当且仅当它是 Bézout 整环且主理想的每个升链最终稳定。主理想整环还满足一切理想的升链条件。 · English: PIDs as Bezout domains with ACCP">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pid-iff-bezout-accp.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pid-iff-bezout-accp.html#concept","name":"PID 的 Bézout 与主理想升链刻画","alternateName":"PIDs as Bezout domains with ACCP","description":"整环 R 是主理想整环，当且仅当它是 Bézout 整环且主理想的每个升链最终稳定。主理想整环还满足一切理想的升链条件。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pid-iff-bezout-accp.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"整环与分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.rings.html"},{"@type":"ListItem","position":4,"name":"PID 的 Bézout 与主理想升链刻画","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pid-iff-bezout-accp.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.rings.html">整环与分解</a><span class="sep">›</span><span aria-current="page">PID 的 Bézout 与主理想升链刻画</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.pid-iff-bezout-accp.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>PID 的 Bézout 与主理想升链刻画<span class="en" lang="en">PIDs as Bezout domains with ACCP</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.pid-iff-bezout-accp">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.pid-iff-bezout-accp.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 11</li><li>抽象代数</li><li>整环与分解</li></ul>
+    <p class="idline"><code>prop.pid-iff-bezout-accp</code> · 命题</p>
+    <p class="aka"><span class="aka-k">又称</span>PIDs as Bezout domains with ACCP</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>整环 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.pid" href="def.pid.html" title="主理想整环">主理想整环</a>，当且仅当它是 <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.html" title="Bézout 整环">Bézout 整环</a>且<a class="pn-xlink" data-xlink="def.accp-domain" href="def.accp-domain.html" title="主理想升链条件（ACCP）">主理想的每个升链</a>最终稳定。主理想整环还满足<a class="pn-xlink" data-xlink="prop.noetherian-acc" href="prop.noetherian-acc.html" title="Noether 环的升链判据">一切理想的升链条件</a>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.pid.html">主理想整环</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>An integral domain <span class="mx">$R$</span> is a principal ideal domain if and only if it is a Bézout domain in which every ascending chain of principal ideals stabilizes. A principal ideal domain also satisfies the ascending chain condition on all ideals.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.pid-is-ufd">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.accp-factorization.html">主理想升链条件保证不可约分解</a> <span class="plus">+</span> <a href="prop.bezout-irreducible-prime.html">Bézout 整环中的不可约元是素元</a> <span class="plus">+</span> <a href="prop.ufd-prime-criterion.html">唯一分解的素元判据</a> <span class="arrow">⟹</span> <a href="thm.pid-is-ufd.html">主理想整环是唯一分解整环</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.pid-is-ufd.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">升链条件给出存在性，Bézout 性质给出素性</div>
+<div data-conclusion="thm.pid-is-ufd"><strong>结论</strong><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.pid" href="def.pid.html" title="主理想整环">主理想整环</a>都是<a class="pn-xlink" data-xlink="def.ufd" href="def.ufd.html" title="唯一分解整环">唯一分解整环</a>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.pid-iff-bezout-accp" href="prop.pid-iff-bezout-accp.html" title="PID 的 Bézout 与主理想升链刻画">PID 的 Bézout 与主理想升链刻画</a>，<a class="pn-xlink" data-xlink="def.pid" href="def.pid.html" title="主理想整环">主理想整环</a>同时满足两项条件。</p><p>一方面，<a class="pn-xlink" data-xlink="prop.accp-factorization" href="prop.accp-factorization.html" title="主理想升链条件保证不可约分解">主理想升链条件保证不可约分解</a>，解决存在性。另一方面，<a class="pn-xlink" data-xlink="prop.bezout-irreducible-prime" href="prop.bezout-irreducible-prime.html" title="Bézout 整环中的不可约元是素元">Bézout 整环中的不可约元是素元</a>。此时<a class="pn-xlink" data-xlink="prop.ufd-prime-criterion" href="prop.ufd-prime-criterion.html" title="唯一分解的素元判据">唯一分解的素元判据</a>的存在性假设已经满足，故分解在次序和<a class="pn-xlink" data-xlink="def.associate-elements" href="def.associate-elements.html" title="相伴元">相伴</a>意义下唯一。</p></div>
+  
+</li>
+<li class="edge" data-kind="derived" id="e-imp.pid-submodule-adapted-basis-2">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.pid.html">主理想整环</a> <span class="arrow">⟹</span> <a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a></span><span class="kind">推论</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.pid-submodule-adapted-basis-2.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取极大的像理想，逐步分裂秩一因子</div>
+<div data-conclusion="thm.pid-submodule-adapted-basis"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为 <a class="pn-xlink" data-xlink="def.pid" href="def.pid.html" title="主理想整环">PID</a>，<span class="mx">$N$</span> 为秩 <span class="mx">$n\ge0$</span> 的<a class="pn-xlink" data-xlink="def.free-module-standard" href="def.free-module-standard.html" title="标准自由模">有限自由</a> <span class="mx">$R$</span>-模（即有一组 <span class="mx">$n$</span> 元基，约定 <span class="mx">$R^0=0$</span> 以<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>为基），<span class="mx">$L\subseteq N$</span> 为<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。存在 <span class="mx">$N$</span> 的基 <span class="mx">$y_1,\ldots,y_n$</span>、<span class="mx">$0\le\ell\le n$</span> 和非零元 <span class="mx">$a_1\mid\cdots\mid a_\ell$</span>，使 <span class="mx">$a_1y_1,\ldots,a_\ell y_\ell$</span> 是 <span class="mx">$L$</span> 的基。</p></div></div>
+  <div class="proof"><p>对 <span class="mx">$n$</span> 归纳。若 <span class="mx">$L=0$</span>，取任意基和空整除链，这也处理了 <span class="mx">$n=0$</span>。否则至少一个坐标投影在 <span class="mx">$L$</span> 上非零。由 PID 的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>升链条件，在所有<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$f:R^n\to R$</span> 的<a class="pn-xlink" data-xlink="def.module-image" href="def.module-image.html" title="模同态的像">像理想</a> <a class="pn-xlink" data-xlink="def.module-image" href="def.module-image.html" title="模同态的像"><span class="mx">$f(L)$</span></a> 中可取极大者 <span class="mx">$(c)$</span>，其中 <span class="mx">$c\ne0$</span>。取 <span class="mx">$y\in L$</span> 满足 <span class="mx">$f(y)=c$</span>。</p><p>对任意线性映射 <span class="mx">$g:R^n\to R$</span>，令 <span class="mx">$(d)=(c,g(y))$</span>，写 <span class="mx">$d=uc+vg(y)$</span>。则 <span class="mx">$(uf+vg)(L)$</span> 含有 <span class="mx">$d$</span>，因而也含 <span class="mx">$(c)$</span>。由极大性知 <span class="mx">$(d)=(c)$</span>，即 <span class="mx">$c\mid g(y)$</span>。对所有坐标投影使用此结论，得 <span class="mx">$y=cz$</span>，消去非零元 <span class="mx">$c$</span> 得 <span class="mx">$f(z)=1$</span>。令 <a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核"><span class="mx">$H=\ker f$</span></a>，则</p><div class="mx mx-d">$$R^n=Rz\oplus H,\qquad L=Rcz\oplus(L\cap H).$$</div><p>第二式中，对 <span class="mx">$x\in L$</span> 写 <span class="mx">$f(x)=rc$</span>，则 <span class="mx">$x-ry\in L\cap H$</span>，而直性由 <span class="mx">$f(y)=c\ne0$</span> 保证。</p><p>为给 <span class="mx">$H$</span> 取基，将 <span class="mx">$f$</span> 的系数行依次作可逆列变换。对不全为零的两个系数 <span class="mx">$a,b$</span>，令 <span class="mx">$(a,b)=(d)$</span>，写 <span class="mx">$a=da_0,b=db_0$</span> 且 <span class="mx">$ua_0+vb_0=1$</span>。行向量 <span class="mx">$(a,b)$</span> 右乘</p><div class="mx mx-d">$$\begin{pmatrix}u&amp;-b_0\\v&amp;a_0\end{pmatrix}$$</div><p>得 <span class="mx">$(d,0)$</span>，矩阵行列式为 <span class="mx">$1$</span>。跳过全零对，反复化简。因 <span class="mx">$f(z)=1$</span>，最后的非零系数为单位，可归一为 <span class="mx">$1$</span>。故 <span class="mx">$H$</span> 自由且秩为 <span class="mx">$n-1$</span>。</p><p>在 <span class="mx">$H$</span> 中对 <span class="mx">$L\cap H$</span> 用归纳假设。对所得基的每个坐标泛函 <span class="mx">$g$</span>，令 <span class="mx">$g(z)=0$</span> 将它延拓到 <span class="mx">$R^n$</span>。此时 <span class="mx">$(f+g)(y)=c$</span>，故极大性给出 <span class="mx">$(f+g)(L)=(c)$</span>。于是 <span class="mx">$L\cap H$</span> 中每个元素的每个坐标都是 <span class="mx">$c$</span> 的倍数，特别是各适配系数都被 <span class="mx">$c$</span> 整除。把 <span class="mx">$z$</span> 与系数 <span class="mx">$c$</span> 添在首位，即得所需基及整除链。∎</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.pid-iff-bezout-accp">
+  <div class="edge-line"><span class="edge-head"><a href="def.pid.html">主理想整环</a>、<a href="def.bezout-domain.html">Bézout 整环</a>、<a href="def.principal-ideal.html">主理想</a>、<a href="def.accp-domain.html">主理想升链条件（ACCP）</a>、<a href="def.dependent-choice.html">依赖选择原理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.pid-iff-bezout-accp.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">主理想升链与有限生成理想</div>
+<div data-conclusion="prop.pid-iff-bezout-accp"><strong>结论</strong><div lang="zh-CN"><p>整环 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.pid" href="def.pid.html" title="主理想整环">主理想整环</a>，当且仅当它是 <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.html" title="Bézout 整环">Bézout 整环</a>且<a class="pn-xlink" data-xlink="def.accp-domain" href="def.accp-domain.html" title="主理想升链条件（ACCP）">主理想的每个升链</a>最终稳定。主理想整环还满足<a class="pn-xlink" data-xlink="prop.noetherian-acc" href="prop.noetherian-acc.html" title="Noether 环的升链判据">一切理想的升链条件</a>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$R$</span> 是 PID。每个<a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想">有限生成理想</a>是<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a>。对<a class="pn-xlink" data-xlink="def.accp-domain" href="def.accp-domain.html" title="主理想升链条件（ACCP）">主理想升链</a>取<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>，它是理想，故等于某个 <span class="mx">$(c)$</span>；<span class="mx">$c$</span> 落在链的某一项中，链从该项起稳定。</p><p>反之设两条件成立，<span class="mx">$I$</span> 是理想。若 <span class="mx">$I$</span> 不是主理想，则对任意 <span class="mx">$(a)\subseteq I$</span> 可取 <span class="mx">$b\in I\setminus(a)$</span>。由 Bézout 性质 <span class="mx">$(a,b)=(c)$</span>，于是 <span class="mx">$(a)\subset(c)\subseteq I$</span>。从 <span class="mx">$(0)$</span> 开始，在这些主理想上用依赖选择原理反复进行，得到主理想的严格无限升链，矛盾。</p><p>对任意理想升链，并集论证同样适用：并集是主理想，其生成元落在某一项中。 ∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.r104-accp-domain-for-pid-iff-bezout-accp">
+  <div class="edge-line"><span class="edge-head"><a href="def.accp-domain.html">主理想升链条件（ACCP）</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逆向条件包含<a class="pn-xlink" data-xlink="def.accp-domain" href="def.accp-domain.html" title="主理想升链条件（ACCP）">主理想升链</a>稳定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.pid-pid-iff-bezout-accp">
+  <div class="edge-line"><span class="edge-head"><a href="def.pid.html">主理想整环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要判断的是整环中每个理想是否都可由一个元素生成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.bezout-domain-pid-iff-bezout-accp">
+  <div class="edge-line"><span class="edge-head"><a href="def.bezout-domain.html">Bézout 整环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Bézout 条件先保证有限生成理想是<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a>，任意理想还需借助升链条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.principal-ideal-pid-iff-bezout-accp">
+  <div class="edge-line"><span class="edge-head"><a href="def.principal-ideal.html">主理想</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只检查由单个元素生成的理想所组成的升链是否稳定。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>D. Rogalski, Math 200 Lecture Notes (2021-03-03), Lemma 9.9（PID 满足理想升链条件）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">55 个</span></h2><ul class="sibs"><li><a href="def.int-domain.html">整环</a><span class="lay">layer 8</span></li><li><a href="def.polynomial-ring-over-ring.html">交换环上的多项式环</a><span class="lay">layer 8</span></li><li><a href="def.ring-unit.html">环的可逆元</a><span class="lay">layer 8</span></li><li><a href="def.associate-elements.html">相伴元</a><span class="lay">layer 9</span></li><li><a href="def.domain-divisibility.html">整环中的整除</a><span class="lay">layer 9</span></li><li><a href="def.euclidean-domain.html">Euclid 整环</a><span class="lay">layer 9</span></li><li><a href="def.irreducible-element.html">不可约元</a><span class="lay">layer 9</span></li><li><a href="lem.finite-domain-field.html">有限整环是域</a><span class="lay">layer 9</span></li><li><a href="prop.domain-cancellation.html">整环的消去律</a><span class="lay">layer 9</span></li><li><a href="prop.polynomial-over-domain.html">整环上多项式的次数与单位</a><span class="lay">layer 9</span></li><li><a href="def.accp-domain.html">主理想升链条件（ACCP）</a><span class="lay">layer 10</span></li><li><a href="def.bezout-domain.html">Bézout 整环</a><span class="lay">layer 10</span></li><li><a href="def.comaximal.html">互素理想</a><span class="lay">layer 10</span></li><li><a href="def.domain-gcd.html">整环的最大公因子</a><span class="lay">layer 10</span></li><li><a href="def.noetherian-module.html">Noether 模</a><span class="lay">layer 10</span></li><li><a href="def.noetherian-ring.html">Noether 环</a><span class="lay">layer 10</span></li><li><a href="def.pid.html">主理想整环</a><span class="lay">layer 10</span></li><li><a href="def.prime-element.html">素元</a><span class="lay">layer 10</span></li><li><a href="def.ufd.html">唯一分解整环</a><span class="lay">layer 10</span></li><li><a href="prop.associates-principal-ideals.html">相伴元的主理想判据</a><span class="lay">layer 10</span></li><li><a href="prop.field-iff-trivial-ideals.html">域的理想判据</a><span class="lay">layer 10</span></li><li><a href="prop.prime-preimage.html">素理想的逆像</a><span class="lay">layer 10</span></li><li><a href="def.gcd-domain.html">gcd 整环</a><span class="lay">layer 11</span></li><li><a href="def.polynomial-content.html">多项式的容度与本原多项式</a><span class="lay">layer 11</span></li><li><a href="prop.accp-factorization.html">主理想升链条件保证不可约分解</a><span class="lay">layer 11</span></li><li><a href="prop.comaximal-unit.html">互素理想的单位分解</a><span class="lay">layer 11</span></li><li><a href="prop.noetherian-module-equivalences.html">Noether 模的等价刻画</a><span class="lay">layer 11</span></li><li><a href="prop.pid-prime-maximal.html">PID 的非零素理想是极大理想</a><span class="lay">layer 11</span></li><li><a href="prop.prime-irreducible-domain.html">整环中的素元不可约</a><span class="lay">layer 11</span></li><li><a href="prop.ufd-prime-criterion.html">唯一分解的素元判据</a><span class="lay">layer 11</span></li><li><a href="ex.irreducible-not-prime.html">不可约元未必是素元</a><span class="lay">layer 12</span></li><li><a href="prop.bezout-gcd.html">Bézout 整环的二元判据</a><span class="lay">layer 12</span></li><li><a href="prop.euclidean-pid.html">Euclid 整环是主理想整环</a><span class="lay">layer 12</span></li><li><a href="prop.noetherian-acc.html">Noether 环的升链判据</a><span class="lay">layer 12</span></li><li><a href="prop.ufd-gcd.html">唯一分解整环是最大公因子整环</a><span class="lay">layer 12</span></li><li><a href="ex.gcd-without-bezout.html">有最大公因子却没有 Bézout 表示</a><span class="lay">layer 13</span></li><li><a href="prop.bezout-irreducible-prime.html">Bézout 整环中的不可约元是素元</a><span class="lay">layer 13</span></li><li><a href="thm.pid-is-ufd.html">主理想整环是唯一分解整环</a><span class="lay">layer 14</span></li><li><a href="prop.primitive-normalization.html">多项式的本原化与数乘唯一性</a><span class="lay">layer 17</span></li><li><a href="lem.gauss-content.html">Gauss 容度引理</a><span class="lay">layer 18</span></li><li><a href="prop.ideal-isomorphism-scalar.html">非零理想的同构判据</a><span class="lay">layer 19</span></li><li><a href="prop.noetherian-module-short-exact.html">Noether 性与短正合列</a><span class="lay">layer 19</span></li><li><a href="prop.primitive-poly-fraction-field.html">本原多项式在分式域上的不可约性</a><span class="lay">layer 19</span></li><li><a href="cor.noetherian-finite-sum.html">Noether 模的有限直和</a><span class="lay">layer 20</span></li><li><a href="def.gaussian-integer-norm.html">Gauss 整数及其范数</a><span class="lay">layer 20</span></li><li><a href="lem.domain-vector-dependence.html">整环上的向量线性相关</a><span class="lay">layer 20</span></li><li><a href="thm.ufd-polynomial-ring.html">UFD 上的多项式环仍是 UFD</a><span class="lay">layer 20</span></li><li><a href="cor.noetherian-finitely-generated-module.html">Noether 环上的有限生成模</a><span class="lay">layer 21</span></li><li><a href="cor.noetherian-quotient-ring.html">Noether 环的商环</a><span class="lay">layer 21</span></li><li><a href="cor.ufd-polynomial-several-variables.html">多元多项式环的唯一分解性</a><span class="lay">layer 21</span></li><li><a href="thm.crt-rings.html">中国剩余定理（环论形式）</a><span class="lay">layer 21</span></li><li><a href="prop.comaximal-product-equals-intersection.html">两两互素理想的积等于交</a><span class="lay">layer 22</span></li><li><a href="prop.eisenstein-integers-euclidean.html">Eisenstein 整数环是 Euclid 整环</a><span class="lay">layer 25</span></li><li><a href="prop.gaussian-integers-euclidean.html">Gauss 整数环是 Euclid 整环</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.pid-iff-bezout-accp">在星图里打开「PID 的 Bézout 与主理想升链刻画」</a>　·　
+      <a href="../browse/algebra.rings.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.pid-iff-bezout-accp.md">Markdown 原文</a>　·　
+      <a href="prop.pid-iff-bezout-accp.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.pid-iff-bezout-accp</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>补上闭集的补集，或沿连续映射拉回覆盖 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧 + 连续映射 ⟹ 紧性的基本操作。闭子空间。 设 F 在紧空间 X 中闭。将 F 的任一开覆盖写成 F∩ Ui ，其中 Ui 在 X 中开。给这些 Ui 添上 X∖ F 就覆盖了 X 。由紧性选出有限子覆盖，去掉可能选中的 X∖ F ，再与 F 取交，便得到原覆盖的有限子覆盖。…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.compact-basic-operations.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.convergence.html#proofs">收敛与紧性</a><span class="sep">›</span><span aria-current="page">imp.compact-basic-operations</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.compact-basic-operations</code></p>
+  <h1>补上闭集的补集，或沿连续映射拉回覆盖</h1>
+  <p class="pf-rel big"><a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/def.continuous-map.html">连续映射</a> <span class="op">⟹</span> <a href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact.html">紧</a> <span class="an-en" lang="en">Compact</span> <code>def.compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a></strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong><a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">开覆盖</a></strong>都有<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p><a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>后是紧空间。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.continuous-map.html">连续映射</a> <span class="an-en" lang="en">Continuous map</span> <code>def.continuous-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>。映射 <span class="mx">$f : X \to Y$</span> <strong>连续</strong>，当且仅当<strong>每个开集的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>是开集</strong>：</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><div class="mx mx-d">$$V \in \mathcal{T}_Y \implies f^{-1}(V) \in \mathcal{T}_X$$</div></a></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a> <span class="an-en" lang="en">Basic operations on compact spaces</span> <code>prop.compact-basic-operations</code>
+  <div class="an-stm"><div data-conclusion="prop.compact-basic-operations"><div lang="zh-CN"><ol><li value="1"><a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧空间</a>的<strong><a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">闭子空间</a></strong>紧；</li><li value="2">紧空间的<strong><a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续像</a></strong>紧。</li></ol></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.compact-basic-operations"><strong>Conclusion</strong><div lang="en"><ol><li value="1">A <strong><a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.en.html" title="subspace topology">closed subspace</a></strong> of a <a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.en.html" title="compact">compact space</a> is compact;</li><li value="2">the <strong><a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous image</a></strong> of a compact space is compact.</li></ol></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Add the complement of the closed set, or pull back the cover along the continuous map</h3><div class="proof" lang="en"><p><strong>Closed subspaces.</strong> Let <span class="mx">$F$</span> be closed in the <a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.en.html" title="compact">compact space</a> <span class="mx">$X$</span>. Write an arbitrary open cover of <span class="mx">$F$</span> as <span class="mx">$F\cap U_i$</span>, where <span class="mx">$U_i$</span> are open in <span class="mx">$X$</span>. Adding <span class="mx">$X\setminus F$</span> to these <span class="mx">$U_i$</span> covers <span class="mx">$X$</span>. Choose a finite subcover by compactness, remove <span class="mx">$X\setminus F$</span> if selected, and intersect with <span class="mx">$F$</span> to obtain a finite subcover of the original cover.</p><p><strong>Continuous images.</strong> Let <span class="mx">$f:X\to Y$</span> be continuous. Write an open cover of <span class="mx">$f(X)$</span> as <span class="mx">$f(X)\cap V_i$</span>, where <span class="mx">$V_i$</span> are open in <span class="mx">$Y$</span>. The preimages <span class="mx">$f^{-1}(V_i)$</span> are open and cover <span class="mx">$X$</span>. Choose a finite subcover. Each <span class="mx">$f(x)$</span> lies in a corresponding <span class="mx">$V_i$</span>, so the corresponding finitely many relatively open sets cover <span class="mx">$f(X)$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">闭子空间</a>。</strong> 设 <span class="mx">$F$</span> 在紧空间 <span class="mx">$X$</span> 中闭。将 <span class="mx">$F$</span> 的任一<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>写成 <span class="mx">$F\cap U_i$</span>，其中 <span class="mx">$U_i$</span> 在 <span class="mx">$X$</span> 中开。给这些 <span class="mx">$U_i$</span> 添上 <span class="mx">$X\setminus F$</span> 就覆盖了 <span class="mx">$X$</span>。由<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧性</a>选出<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>，去掉可能选中的 <span class="mx">$X\setminus F$</span>，再与 <span class="mx">$F$</span> 取交，便得到原覆盖的有限子覆盖。</p><p><strong>连续像。</strong> 设 <span class="mx">$f:X\to Y$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续映射</a>。把 <span class="mx">$f(X)$</span> 的开覆盖写成 <span class="mx">$f(X)\cap V_i$</span>，其中 <span class="mx">$V_i$</span> 在 <span class="mx">$Y$</span> 中开。<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a> <span class="mx">$f^{-1}(V_i)$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>并覆盖 <span class="mx">$X$</span>。取有限子覆盖，则每个 <span class="mx">$f(x)$</span> 都落在对应的某个 <span class="mx">$V_i$</span> 中，故对应的有限多个相对开集覆盖 <span class="mx">$f(X)$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.compact-basic-operations">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.compact-basic-operations.html#e-imp.compact-basic-operations">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.convergence.html#proofs">收敛与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.compact-basic-operations.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

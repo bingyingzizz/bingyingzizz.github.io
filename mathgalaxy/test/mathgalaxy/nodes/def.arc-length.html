@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>弧长与弧长参数化（Arc Length） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 γ:[a,b]→ℝ^3 是 C^1 参数曲线， a&lt;b 。它的弧长是 L(γ) := ∫a^blVertγ'(t)rVert dt , lVertγ'(t)rVert = sqrtx'(t)^2+y'(t)^2+z'(t)^2 . 对 a≤α≤β≤ b ， γ 在子区间 [α,β] 上的弧长是原速度的模的积分… · English: Arc Length">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.arc-length.html">
+<link rel="alternate" type="text/markdown" href="def.arc-length.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.arc-length.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.arc-length.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.arc-length.html">
+<link rel="alternate" hreflang="x-default" href="def.arc-length.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="弧长与弧长参数化（Arc Length） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 γ:[a,b]→ℝ^3 是 C^1 参数曲线， a&lt;b 。它的弧长是 L(γ) := ∫a^blVertγ'(t)rVert dt , lVertγ'(t)rVert = sqrtx'(t)^2+y'(t)^2+z'(t)^2 . 对 a≤α≤β≤ b ， γ 在子区间 [α,β] 上的弧长是原速度的模的积分… · English: Arc Length">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.arc-length.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.arc-length.html#concept","name":"弧长","alternateName":"Arc Length","description":"设 γ:[a,b]→ℝ^3 是 C^1 参数曲线， a<b 。它的弧长是 L(γ) := ∫a^blVertγ'(t)rVert dt , lVertγ'(t)rVert = sqrtx'(t)^2+y'(t)^2+z'(t)^2 . 对 a≤α≤β≤ b ， γ 在子区间 [α,β] 上的弧长是原速度的模的积分…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.arc-length.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.arc-length","keywords":"定义, 微分几何, 曲线, 弧长, 重参数化"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"活动标架与结构方程","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.frame.html"},{"@type":"ListItem","position":4,"name":"弧长","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.arc-length.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.frame.html">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">弧长</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.arc-length.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>弧长<span class="en" lang="en">Arc Length</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.arc-length">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.arc-length.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">弧长与弧长参数化</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 25</li><li>微分几何</li><li>活动标架与结构方程</li></ul>
+    <p class="idline"><code>def.arc-length</code> · 定义 · 微分几何 · 曲线 · 弧长 · 重参数化</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\gamma:[a,b]\to\mathbb{R}^{3}$</span> 是 <span class="mx">$C^{1}$</span> <a class="pn-xlink" data-xlink="def.regular-curve" href="def.regular-curve.html" title="正则曲线">参数曲线</a>，<span class="mx">$a&lt;b$</span>。它的<strong>弧长</strong>是</p><div class="mx mx-d" data-mg-linked-tex="L(\gamma) := \href{def.riemann-integrable.html}{\int_{a}^{b}\lVert\gamma'(t)\rVert\,\mathrm{d}t} ,\qquad \href{def.inner-product.html}{\lVert\gamma'(t)\rVert} = \sqrt{x'(t)^{2}+y'(t)^{2}+z'(t)^{2}} ." data-mg-part-links="[{&quot;href&quot;:&quot;def.riemann-integrable.html&quot;,&quot;target&quot;:&quot;def.riemann-integrable&quot;},{&quot;href&quot;:&quot;def.inner-product.html&quot;,&quot;target&quot;:&quot;def.inner-product&quot;}]">$$L(\gamma) := \int_{a}^{b}\lVert\gamma'(t)\rVert\,\mathrm{d}t ,\qquad \lVert\gamma'(t)\rVert = \sqrt{x'(t)^{2}+y'(t)^{2}+z'(t)^{2}} .$$</div><p>对 <span class="mx">$a\le\alpha\le\beta\le b$</span>，<span class="mx">$\gamma$</span> 在子<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a> <span class="mx">$[\alpha,\beta]$</span> 上的弧长是原速度的模的积分 <span class="mx">$\int_\alpha^\beta\lVert\gamma'(t)\rVert\,\mathrm dt$</span>。当 <span class="mx">$\alpha=\beta$</span> 时约定积分为零，故单点子区间上的长度为零。这只是对积分的约定，单点上不另定义参数曲线或导数。</p><p>对一般区间 <span class="mx">$I$</span> 上的 <span class="mx">$C^1$</span> 参数曲线，从 <span class="mx">$t_{0}\in I$</span> 量起的<strong>弧长函数</strong>是</p><div class="mx mx-d" data-mg-linked-tex="s(t) := \href{def.riemann-integrable.html}{\int_{t_{0}}^{t}\lVert\gamma'(u)\rVert\,\mathrm{d}u} ,\qquad t\in I." data-mg-part-links="[{&quot;href&quot;:&quot;def.riemann-integrable.html&quot;,&quot;target&quot;:&quot;def.riemann-integrable&quot;}]">$$s(t) := \int_{t_{0}}^{t}\lVert\gamma'(u)\rVert\,\mathrm{d}u ,\qquad t\in I.$$</div><p>若 <span class="mx">$\lVert\gamma'(t)\rVert\equiv 1$</span>，称 <span class="mx">$\gamma$</span> 是<strong>弧长参数化</strong>（单位速参数化）。此时 <span class="mx">$s(t)=t-t_0$</span>，弧长就是参数之差。常用 <span class="mx">$s$</span> 记这样的参数、<span class="mx">$T := \gamma'(s)$</span> 记单位切向量。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>换参对长度的影响见 <a class="pn-xlink" data-xlink="prop.arc-length-reparametrization" href="prop.arc-length-reparametrization.html" title="弧长的换参不变性">弧长的换参不变性</a>，单位速参数的存在与唯一性见 <a class="pn-xlink" data-xlink="prop.unit-speed-parametrization" href="prop.unit-speed-parametrization.html" title="单位速参数的存在与唯一性">单位速参数的存在与唯一性</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\gamma:[a,b]\to\mathbb{R}^{3}$</span> be a <span class="mx">$C^{1}$</span> parametrized curve, with <span class="mx">$a&lt;b$</span>. Its <strong>arc length</strong> is</p><div class="mx mx-d" data-mg-linked-tex="L(\gamma) := \href{def.riemann-integrable.en.html}{\int_{a}^{b}\lVert\gamma'(t)\rVert\,\mathrm{d}t} ,\qquad \href{def.inner-product.en.html}{\lVert\gamma'(t)\rVert} = \sqrt{x'(t)^{2}+y'(t)^{2}+z'(t)^{2}} ." data-mg-part-links="[{&quot;href&quot;:&quot;def.riemann-integrable.en.html&quot;,&quot;target&quot;:&quot;def.riemann-integrable&quot;},{&quot;href&quot;:&quot;def.inner-product.en.html&quot;,&quot;target&quot;:&quot;def.inner-product&quot;}]">$$L(\gamma) := \int_{a}^{b}\lVert\gamma'(t)\rVert\,\mathrm{d}t ,\qquad \lVert\gamma'(t)\rVert = \sqrt{x'(t)^{2}+y'(t)^{2}+z'(t)^{2}} .$$</div><p>For <span class="mx">$a\le\alpha\le\beta\le b$</span>, the arc length of <span class="mx">$\gamma$</span> on the <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">subinterval</a> <span class="mx">$[\alpha,\beta]$</span> is the integral of the norm of the original velocity, <span class="mx">$\int_\alpha^\beta\lVert\gamma'(t)\rVert\,\mathrm dt$</span>. When <span class="mx">$\alpha=\beta$</span>, the integral is defined to be zero, so the length on a singleton subinterval is zero. This is only a convention about integrals; no separate parametrized curve or derivative is defined on a singleton.</p><p>On a general <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">interval</a> <span class="mx">$I$</span>, for a <span class="mx">$C^1$</span> parametrized curve, the <strong>arc-length function</strong> measured from <span class="mx">$t_{0}\in I$</span> is</p><div class="mx mx-d" data-mg-linked-tex="s(t) := \href{def.riemann-integrable.en.html}{\int_{t_{0}}^{t}\lVert\gamma'(u)\rVert\,\mathrm{d}u} ,\qquad t\in I." data-mg-part-links="[{&quot;href&quot;:&quot;def.riemann-integrable.en.html&quot;,&quot;target&quot;:&quot;def.riemann-integrable&quot;}]">$$s(t) := \int_{t_{0}}^{t}\lVert\gamma'(u)\rVert\,\mathrm{d}u ,\qquad t\in I.$$</div><p>If <span class="mx">$\lVert\gamma'(t)\rVert\equiv 1$</span>, then <span class="mx">$\gamma$</span> is called an <strong>arc-length parametrization</strong> (unit-speed parametrization). In this case <span class="mx">$s(t)=t-t_0$</span>, and the arc length is the difference of parameter values. Such a parameter is often denoted <span class="mx">$s$</span>, and the unit tangent vector by <span class="mx">$T := \gamma'(s)$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>See <a class="pn-xlink" data-xlink="prop.arc-length-reparametrization" href="prop.arc-length-reparametrization.en.html" title="Reparametrization invariance of arc length">Reparametrization invariance of arc length</a> for the effect of reparametrization on length, and <a class="pn-xlink" data-xlink="prop.unit-speed-parametrization" href="prop.unit-speed-parametrization.en.html" title="Existence and uniqueness of unit-speed parametrizations">Existence and uniqueness of unit-speed parametrizations</a> for the existence and uniqueness of a unit-speed parameter.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.dg-I">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.first-fundamental-form.html">第一基本形式</a> <span class="plus">+</span> <a href="def.moving-frame.html">活动标架</a> <span class="plus">+</span> <a href="lem.adapted-frame.html">适配标架的余标架展开</a> <span class="plus">+</span> <a href="thm.chain-rule-multi.html">多元链式法则</a> <span class="arrow">⟹</span> <a href="prop.first-form-coordinates.html">第一基本形式的坐标表示</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.dg-I.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在适配标架中展开内积并取行列式</div>
+<div data-conclusion="prop.first-form-coordinates"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">正则参数曲面片</a>的<a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.html" title="第一基本形式">第一基本形式</a> <span class="mx">$I$</span> <a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">正定</a>。 相对参数 <span class="mx">$(u,v)$</span> 它写成 <span class="mx">$I = E\,\mathrm{d}u^{2}+2F\,\mathrm{d}u\,\mathrm{d}v+G\,\mathrm{d}v^{2}$</span>，其中 <span class="mx">$E = \langle r_{u}, r_{u}\rangle$</span>、<span class="mx">$F = \langle r_{u}, r_{v}\rangle$</span>、<span class="mx">$G = \langle r_{v}, r_{v}\rangle$</span>；</p><p>相对<a class="pn-xlink" data-xlink="def.adapted-frame" href="def.adapted-frame.html" title="适配标架">适配标架</a>的<a class="pn-xlink" data-xlink="lem.adapted-frame" href="lem.adapted-frame.html" title="适配标架的余标架展开">单位正交余标架</a>它写成</p><div class="mx mx-d" data-mg-linked-tex="\href{def.first-fundamental-form.html}{I} = (\href{lem.adapted-frame.html}{\omega^{1}})^{2}+(\href{lem.adapted-frame.html}{\omega^{2}})^{2}." data-mg-part-links="[{&quot;href&quot;:&quot;def.first-fundamental-form.html&quot;,&quot;target&quot;:&quot;def.first-fundamental-form&quot;},{&quot;href&quot;:&quot;lem.adapted-frame.html&quot;,&quot;target&quot;:&quot;lem.adapted-frame&quot;},{&quot;href&quot;:&quot;lem.adapted-frame.html&quot;,&quot;target&quot;:&quot;lem.adapted-frame&quot;}]">$$I = (\omega^{1})^{2}+(\omega^{2})^{2}.$$</div><p>它给出<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切向量</a>的长度与夹角、曲线的<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>，以及<a class="pn-xlink" data-xlink="def.area-element" href="def.area-element.html" title="面积元">面积元</a>：对与<a class="pn-xlink" data-xlink="def.orientable-surface" href="def.orientable-surface.html" title="R³ 中的可定向曲面">参数定向</a><strong>相容</strong>的<a class="pn-xlink" data-xlink="lem.adapted-frame" href="lem.adapted-frame.html" title="适配标架的余标架展开">正交单位余标架</a> <span class="mx">$(\omega^{1},\omega^{2})$</span> 有 <span class="mx">$\omega^{1}\wedge\omega^{2} = \sqrt{EG-F^{2}}\,\mathrm{d}u\wedge\mathrm{d}v$</span>；标架与参数定向<strong>不相容</strong>时差一个符号，此时<a class="pn-xlink" data-xlink="def.area-element" href="def.area-element.html" title="面积元">面积密度</a>要用 <span class="mx">$\lvert\omega^{1}\wedge\omega^{2}\rvert$</span>。</p></div></div>
+  <div class="proof"><p>直接把 <span class="mx">$\mathrm{d}r = \sum_{i}\omega^{i}e_{i}$</span> 代进定义，用 <span class="mx">$\langle e_{i}, e_{j}\rangle = \delta_{ij}$</span>：</p><div class="mx mx-d">$$I(v,w) = \Bigl\langle \sum_{i}\omega^{i}(v)e_{i},\ \sum_{j}\omega^{j}(w)e_{j}\Bigr\rangle = \sum_{i,j}\omega^{i}(v)\omega^{j}(w)\delta_{ij} = \sum_{i}\omega^{i}(v)\omega^{i}(w),$$</div><p>即 <span class="mx">$I = \sum_{i}(\omega^{i})^{2}$</span>；沿曲面 <span class="mx">$\omega^{3} = 0$</span>，只剩两项。</p><p>另一方面，把 <span class="mx">$\mathrm dr=r_u\,\mathrm du+r_v\,\mathrm dv$</span> 代入并按<a class="pn-xlink" data-xlink="def.bilinear-form" href="def.bilinear-form.html" title="双线性型">双线性</a>展开，交叉项的两个系数都为 <span class="mx">$F$</span>，故 <span class="mx">$I = E\,\mathrm{d}u^{2}+2F\,\mathrm{d}u\,\mathrm{d}v+G\,\mathrm{d}v^{2}$</span> —— 两组分量是同一个张量在不同基下的矩阵。</p><p><a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">正则参数化</a>的微分单射，故 <span class="mx">$I$</span> <a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">正定</a>，长度为 <span class="mx">$\sqrt{I(v,v)}$</span>，两非零切向量的夹角余弦为<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>除以两长度之积。由<a class="pn-xlink" data-xlink="thm.chain-rule-multi" href="thm.chain-rule-multi.html" title="多元链式法则">链式法则</a>，参数曲线的<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>为速度在此度量下的长度的积分。设 <span class="mx">$C$</span> 为<a class="pn-xlink" data-xlink="lem.adapted-frame" href="lem.adapted-frame.html" title="适配标架的余标架展开">正交单位余标架</a>相对于参数余标架的系数矩阵，则度量矩阵为 <span class="mx">$C^{\mathsf T}C$</span>，故 <span class="mx">$EG-F^2=(\det C)^2$</span>。由<a class="pn-xlink" data-xlink="prop.exterior-graded-product" href="prop.exterior-graded-product.html" title="外积的良定义与分次交换律">外积</a>的交错性，<span class="mx">$\omega^1\wedge\omega^2=(\det C)\,\mathrm du\wedge\mathrm dv$</span>。取与参数相容的定向时<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>为正，反向时为负，取绝对值给出与定向无关的<a class="pn-xlink" data-xlink="def.area-element" href="def.area-element.html" title="面积元">面积密度</a>。</p><p>∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.tu-length-change">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.derivative-rules.html">求导法则</a> <span class="plus">+</span> <a href="prop.integration-substitution.html">换元积分</a> <span class="arrow">⟹</span> <a href="prop.arc-length-reparametrization.html">弧长的换参不变性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.tu-length-change.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐分量用链式法则后作单调换元</div>
+<div data-conclusion="prop.arc-length-reparametrization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$a&lt;b$</span>、<span class="mx">$c&lt;d$</span>，<span class="mx">$\gamma:[a,b]\to\mathbb R^3$</span> 为 <span class="mx">$C^1$</span> 曲线。若 <span class="mx">$h:[c,d]\to[a,b]$</span> 是单调的 <span class="mx">$C^1$</span> 满射，则 <span class="mx">$L(\gamma\circ h)=L(\gamma)$</span>。若 <span class="mx">$h$</span> 仅单调而不满，则 <span class="mx">$L(\gamma\circ h)$</span> 等于 <span class="mx">$\gamma$</span> 在子区间 <span class="mx">$h([c,d])$</span> 上的<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>。特别地，<span class="mx">$h$</span> 为常值时两者都为零。</p></div></div>
+  <div class="proof"><p>逐分量用<a class="pn-xlink" data-xlink="thm.derivative-rules" href="thm.derivative-rules.html" title="求导法则">链式法则</a>，新速度的模为 <span class="mx">$\|\gamma'(h(t))\|\,|h'(t)|$</span>。若 <span class="mx">$h$</span> 不减则 <span class="mx">$|h'|=h'$</span>，<a class="pn-xlink" data-xlink="prop.integration-substitution" href="prop.integration-substitution.html" title="换元积分">换元</a>后得到从 <span class="mx">$h(c)$</span> 到 <span class="mx">$h(d)$</span> 的速度模积分。若 <span class="mx">$h$</span> 不增则 <span class="mx">$|h'|=-h'$</span>，换元后得到从 <span class="mx">$h(d)$</span> 到 <span class="mx">$h(c)$</span> 的积分。因此恰得 <span class="mx">$\gamma$</span> 在子区间 <span class="mx">$h([c,d])$</span> 上的<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>，满射时即为全长。若 <span class="mx">$h$</span> 为常值，则 <span class="mx">$h'=0$</span>，左端为零，右端是单点子区间上的弧长，按约定也为零。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.frenet-rigid-motion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.frenet-frame.html">曲率与挠率</a> <span class="plus">+</span> <a href="prop.unitary-matrix-criteria.html">酉矩阵与正交矩阵的判据</a> <span class="plus">+</span> <a href="prop.cross-product-laws.html">叉积的运算律</a> <span class="plus">+</span> <a href="thm.derivative-rules.html">求导法则</a> <span class="plus">+</span> <a href="prop.unit-speed-parametrization.html">单位速参数的存在与唯一性</a> <span class="arrow">⟹</span> <a href="prop.frenet-rigid-motion.html">曲率与挠率的刚体运动不变性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.frenet-rigid-motion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对变换后的曲线求导，用叉积在正交矩阵下的公式算副法向</div>
+<div data-conclusion="prop.frenet-rigid-motion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F(x)=Rx+b$</span>，其中 <span class="mx">$R$</span> 是三阶<a class="pn-xlink" data-xlink="def.orthogonal-matrix" href="def.orthogonal-matrix.html" title="正交矩阵">正交矩阵</a>，<span class="mx">$b\in\mathbb R^3$</span>。设 <span class="mx">$\gamma:I\to\mathbb R^3$</span> 是<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">单位速</a> <span class="mx">$C^2$</span> 曲线。</p><ol><li value="1"><span class="mx">$F\circ\gamma$</span> 也是单位速 <span class="mx">$C^2$</span> 曲线，曲率与 <span class="mx">$\gamma$</span> 相同。</li><li value="2">若 <span class="mx">$\gamma$</span> 的曲率处处为正，<a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.html" title="曲率与挠率">Frenet 标架</a>为 <span class="mx">$(T,N,B)$</span>，则 <span class="mx">$F\circ\gamma$</span> 的 Frenet 标架为 <span class="mx">$(RT,RN,(\det R)RB)$</span>。</li><li value="3">若还有 <span class="mx">$N\in C^1$</span>，<span class="mx">$\gamma$</span> 的挠率为 <span class="mx">$\tau$</span>，则 <span class="mx">$F\circ\gamma$</span> 的挠率为 <span class="mx" data-mg-linked-tex="(\href{def.determinant.html}{\det R})\tau" data-mg-part-links="[{&quot;href&quot;:&quot;def.determinant.html&quot;,&quot;target&quot;:&quot;def.determinant&quot;}]">$(\det R)\tau$</span>。</li></ol><p>因此在挠率有定义时，保向刚体运动（<span class="mx">$\det R=1$</span>）保持曲率和挠率，反向等距（<span class="mx">$\det R=-1$</span>）保持曲率而使挠率变号。</p><p>现设 <span class="mx">$\gamma$</span> 是一般的 <span class="mx">$C^2$</span> <a class="pn-xlink" data-xlink="def.regular-curve" href="def.regular-curve.html" title="正则曲线">正则曲线</a>，不要求单位速。则 <span class="mx">$F\circ\gamma$</span> 也是 <span class="mx">$C^2$</span> 正则曲线，在每个参数值处速度的模与 <span class="mx">$\gamma$</span> 相同，曲率也相同。在曲率为正的参数值处，Frenet 标架按第 2 条变换。若在含某参数值的一个非退化子区间上曲率为正，且主法向作为弧长的函数属于 <span class="mx">$C^1$</span>，则该处的挠率乘以 <span class="mx">$\det R$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.derivative-rules" href="thm.derivative-rules.html" title="求导法则">求导法则</a> 逐分量求导，<span class="mx">$(F\circ\gamma)'=RT$</span>，<span class="mx">$(F\circ\gamma)''=RT'$</span>。由 <a class="pn-xlink" data-xlink="prop.unitary-matrix-criteria" href="prop.unitary-matrix-criteria.html" title="酉矩阵与正交矩阵的判据">酉矩阵与正交矩阵的判据</a>，<span class="mx">$R$</span> 保持<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>和模长，故 <span class="mx">$\|RT\|=1$</span>，且 <span class="mx">$F\circ\gamma$</span> 的曲率为 <span class="mx">$\|RT'\|=\|T'\|=\kappa$</span>。</p><p>若 <span class="mx">$\kappa&gt;0$</span>，新曲线的主法向为 <span class="mx">$RT'/\kappa=RN$</span>。由 <a class="pn-xlink" data-xlink="prop.cross-product-laws" href="prop.cross-product-laws.html" title="叉积的运算律">叉积的运算律</a>，副法向为</p><div class="mx mx-d">$$(RT)\times(RN)=(\det R)R(T\times N)=(\det R)RB.$$</div><p>若 <span class="mx">$N\in C^1$</span>，则 <span class="mx">$RN\in C^1$</span>。因 <span class="mx">$\det R$</span> 是常数，按 <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.html" title="曲率与挠率">曲率与挠率</a> 的符号，新曲线的挠率为</p><div class="mx mx-d">$$-\langle(\det R)RB',RN\rangle=-(\det R)\langle B',N\rangle=(\det R)\tau.$$</div><p><strong>一般<a class="pn-xlink" data-xlink="def.regular-curve" href="def.regular-curve.html" title="正则曲线">正则曲线</a>。</strong> 由 <span class="mx">$(F\circ\gamma)'=R\gamma'$</span> 得 <span class="mx">$\|(F\circ\gamma)'\|=\|\gamma'\|&gt;0$</span>，所以 <span class="mx">$F\circ\gamma$</span> 正则，且两曲线从同一点量起的<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长函数</a> <span class="mx">$s$</span> 相同。由 <a class="pn-xlink" data-xlink="prop.unit-speed-parametrization" href="prop.unit-speed-parametrization.html" title="单位速参数的存在与唯一性">单位速参数的存在与唯一性</a>，<span class="mx">$\alpha=\gamma\circ s^{-1}$</span> 是单位速 <span class="mx">$C^2$</span> 曲线。又 <span class="mx">$F\circ\gamma\circ s^{-1}=F\circ\alpha$</span>，两条曲线的曲率、标架和挠率按 <a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.html" title="曲率与挠率">曲率与挠率</a> 分别取自单位速曲线 <span class="mx">$F\circ\alpha$</span> 与 <span class="mx">$\alpha$</span> 在 <span class="mx">$s(t)$</span> 处的值。</p><p>曲率的等式对所有参数值成立。若 <span class="mx">$\alpha$</span> 在 <span class="mx">$s(t)$</span> 处曲率为正，由曲率连续，它在附近也为正，把上面的标架计算用于这一小段。挠率的计算则用于题设的子区间。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.tu-arclength">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.regular-curve.html">正则曲线</a> <span class="plus">+</span> <a href="prop.integrable-examples.html">哪些函数可积</a> <span class="plus">+</span> <a href="thm.ftc-riemann-part1.html">变上限积分的导数</a> <span class="plus">+</span> <a href="prop.derivative-monotone.html">导数符号 ⟹ 单调性</a> <span class="plus">+</span> <a href="thm.monotone-inverse.html">反函数连续</a> <span class="plus">+</span> <a href="thm.derivative-rules.html">求导法则</a> <span class="plus">+</span> <a href="thm.ivt.html">介值定理</a> <span class="plus">+</span> <a href="cor.constant-iff-zero-derivative.html">导数为零 ⟺ 常函数</a> <span class="arrow">⟹</span> <a href="prop.unit-speed-parametrization.html">单位速参数的存在与唯一性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.tu-arclength.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对弧长函数求逆并比较单位速度</div>
+<div data-conclusion="prop.unit-speed-parametrization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$I\subseteq\mathbb R$</span> 为有非空内部的<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>，<span class="mx">$\gamma:I\to\mathbb R^3$</span> 为 <span class="mx">$C^1$</span> <a class="pn-xlink" data-xlink="def.regular-curve" href="def.regular-curve.html" title="正则曲线">正则曲线</a>，<span class="mx">$t_0\in I$</span>。从 <span class="mx">$t_0$</span> 量起的<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长函数</a> <span class="mx">$s$</span> 是 <span class="mx">$I$</span> 到区间 <span class="mx">$s(I)$</span> 的严格递增的 <span class="mx">$C^1$</span> 双射，反函数 <span class="mx">$h$</span> 也为 <span class="mx">$C^1$</span>，且 <span class="mx">$\gamma\circ h$</span> 为单位速曲线。若 <span class="mx">$\gamma\in C^k$</span>（<span class="mx">$1\le k\le\infty$</span>），则 <span class="mx">$s$</span>、<span class="mx">$h$</span> 和 <span class="mx">$\gamma\circ h$</span> 都属于 <span class="mx">$C^k$</span>。当 <span class="mx">$I=[a,b]$</span> 且 <span class="mx">$t_0=a$</span> 时，<span class="mx">$s(I)=[0,L(\gamma)]$</span>。</p><p>若 <span class="mx">$\gamma$</span> 的两个单位速参数 <span class="mx">$s_1,s_2$</span> 都由 <span class="mx">$I$</span> 上的 <span class="mx">$C^1$</span> 微分同胚换参得到，则存在 <span class="mx">$\varepsilon\in\{1,-1\}$</span> 和常数 <span class="mx">$C$</span>，使 <span class="mx">$s_2=\varepsilon s_1+C$</span> 在 <span class="mx">$I$</span> 上成立。两个参数都随 <span class="mx">$t$</span> 递增时 <span class="mx">$\varepsilon=1$</span>。</p></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长函数</a>及其逆。</strong> 速度的模连续，由 <a class="pn-xlink" data-xlink="prop.integrable-examples" href="prop.integrable-examples.html" title="哪些函数可积">哪些函数可积</a> 在紧子区间上可积。由 <a class="pn-xlink" data-xlink="thm.ftc-riemann-part1" href="thm.ftc-riemann-part1.html" title="变上限积分的导数">变上限积分的导数</a>，<span class="mx">$s$</span> 为 <span class="mx">$C^1$</span> 且</p><div class="mx mx-d">$$s'(t) = \lVert\gamma'(t)\rVert &gt; 0 .$$</div><p>在属于 <span class="mx">$I$</span> 的端点处，单侧差商是连续函数在缩小区间上的平均值，也趋于端点值。由 <a class="pn-xlink" data-xlink="prop.derivative-monotone" href="prop.derivative-monotone.html" title="导数符号 ⟹ 单调性">导数符号 ⟹ 单调性</a>，<span class="mx">$s$</span> 严格递增。由 <a class="pn-xlink" data-xlink="thm.monotone-inverse" href="thm.monotone-inverse.html" title="反函数连续">反函数连续</a>，<span class="mx">$s(I)$</span> 是区间，反函数 <span class="mx">$h$</span> 连续。</p><p>设 <span class="mx">$\sigma\to\sigma_0$</span>，<span class="mx">$\sigma\ne\sigma_0$</span>，则 <span class="mx">$h(\sigma)\to h(\sigma_0)$</span>，且 <span class="mx">$h$</span> 的差商是 <span class="mx">$s$</span> 在 <span class="mx">$h(\sigma),h(\sigma_0)$</span> 之间的差商的倒数。取极限得</p><div class="mx mx-d">$$h'(\sigma)=\frac1{\lVert\gamma'(h(\sigma))\rVert},$$</div><p>右端连续，故 <span class="mx">$h\in C^1$</span>。令 <span class="mx">$\tilde\gamma=\gamma\circ h$</span>，由<a class="pn-xlink" data-xlink="thm.derivative-rules" href="thm.derivative-rules.html" title="求导法则">链式法则</a></p><div class="mx mx-d">$$\tilde\gamma'(\sigma) = \gamma'(h(\sigma))\,h'(\sigma),\qquad \lVert\tilde\gamma'(\sigma)\rVert = 1 .$$</div><p>当 <span class="mx">$I=[a,b]$</span>、<span class="mx">$t_0=a$</span> 时，<span class="mx">$s(a)=0$</span>，<span class="mx">$s(b)=L(\gamma)$</span>。</p><p><strong>高阶可微性。</strong> 设 <span class="mx">$\gamma\in C^k$</span>。平方根在正数上光滑，故 <span class="mx">$\lVert\gamma'\rVert=\sqrt{\langle\gamma',\gamma'\rangle}$</span> 为 <span class="mx">$C^{k-1}$</span>，<span class="mx">$s$</span> 为 <span class="mx">$C^k$</span>。若已知 <span class="mx">$h\in C^j$</span>，<span class="mx">$1\le j&lt;k$</span>，则上式右端为 <span class="mx">$C^j$</span>，故 <span class="mx">$h\in C^{j+1}$</span>。逐阶得 <span class="mx">$h\in C^k$</span>，从而 <span class="mx">$\gamma\circ h\in C^k$</span>。</p><p><strong>唯一性。</strong> 把两条单位速曲线记为 <span class="mx">$\gamma_i=\gamma\circ s_i^{-1}$</span>，令 <span class="mx">$\varphi=s_2\circ s_1^{-1}$</span>。它是区间之间的 <span class="mx">$C^1$</span> 映射，且 <span class="mx">$\gamma_1=\gamma_2\circ\varphi$</span>。由链式法则并取模得 <span class="mx">$|\varphi'|=1$</span>。<span class="mx">$\varphi'$</span> 连续，若它同时取到 <span class="mx">$1$</span> 和 <span class="mx">$-1$</span>，由 <a class="pn-xlink" data-xlink="thm.ivt" href="thm.ivt.html" title="介值定理">介值定理</a> 就有零点，矛盾。故 <span class="mx">$\varphi'$</span> 恒等于某个 <span class="mx">$\varepsilon\in\{1,-1\}$</span>。由 <a class="pn-xlink" data-xlink="cor.constant-iff-zero-derivative" href="cor.constant-iff-zero-derivative.html" title="导数为零 ⟺ 常函数">导数为零 ⟺ 常函数</a>，<span class="mx">$\varphi(\sigma)-\varepsilon\sigma$</span> 为常数 <span class="mx">$C$</span>。代入 <span class="mx">$\sigma=s_1(t)$</span> 即得 <span class="mx">$s_2=\varepsilon s_1+C$</span>。两个参数都递增时 <span class="mx">$\varphi$</span> 递增，故 <span class="mx">$\varepsilon=1$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">10</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.dg-I-arc">
+  <div class="edge-line"><span class="edge-head"><a href="prop.first-form-coordinates.html">第一基本形式的坐标表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>沿曲线把速度的<a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.html" title="第一基本形式">第一基本形式</a>值开方再积分，即得曲线长度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.arc-length-geodesic-circle">
+  <div class="edge-line"><span class="edge-head"><a href="prop.geodesic-circle-length.html">小测地圆周长与曲率</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>沿角参数积分速度，得到曲面上这条闭曲线的长度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-length-change">
+  <div class="edge-line"><span class="edge-head"><a href="prop.arc-length-reparametrization.html">弧长的换参不变性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>重参数化后速度模多出参数导数的绝对值，换元后长度积分不变。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-unit-arc">
+  <div class="edge-line"><span class="edge-head"><a href="prop.unit-speed-parametrization.html">单位速参数的存在与唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以从起点累积的<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>作新参数，使新曲线的速度模为一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.curve-fundamental-arclength">
+  <div class="edge-line"><span class="edge-head"><a href="thm.curve-fundamental-theorem.html">曲线基本定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>存在与唯一性都针对以<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>为参数的曲线。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.arclength-geodesic-curvature">
+  <div class="edge-line"><span class="edge-head"><a href="def.geodesic-curvature.html">测地曲率</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>曲线按<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>参数化时，协变加速度正交于速度，因而有符号测地曲率可刻画<a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.html" title="测地线">测地线</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-arclength-frenet">
+  <div class="edge-line"><span class="edge-head"><a href="thm.frenet-serret.html">Frenet–Serret 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Frenet–Serret 公式按<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>求导。改用任意正则参数求导时，系数矩阵整体乘以速度的模 <span class="mx">$\lVert\gamma'\rVert$</span>，仍然反对称。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-arclength-frame">
+  <div class="edge-line"><span class="edge-head"><a href="def.frenet-frame.html">曲率与挠率</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>为参数时，速度就是单位切向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.arc-length-contour-length-estimate">
+  <div class="edge-line"><span class="edge-head"><a href="prop.contour-length-estimate.html">围道积分长度估计</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个光滑段的<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>；分段路径取各段之和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.arc-length-to-isoperimetric-fourier">
+  <div class="edge-line"><span class="edge-head"><a href="thm.isoperimetric-fourier.html">等周不等式的 Fourier 形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>将平面曲线的第三坐标取为零，速度模的积分即周长，单位速时参数增量就是<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.arclength-integral">
+  <div class="edge-line"><span class="edge-head"><a href="def.riemann-integrable.html">Riemann 可积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>速度的模连续，弧长与弧长函数是它在有界闭区间上的积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-inner-arclength">
+  <div class="edge-line"><span class="edge-head"><a href="def.inner-product.html">内积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>弧长的被积函数 <span class="mx">$\lVert\gamma'\rVert = \sqrt{\langle\gamma',\gamma'\rangle}$</span> 就是 <span class="mx">$\mathbb{R}^{3}$</span> 的<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>给出的范数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-curve-arclength">
+  <div class="edge-line"><span class="edge-head"><a href="def.regular-curve.html">正则曲线</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>弧长对 <span class="mx">$C^1$</span> 参数曲线定义，被积函数是速度的模。这里只用参数曲线及其速度，不要求速度非零。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>do Carmo, Differential Geometry of Curves and Surfaces, §1-3, p. 6, and §1-5, Remark 2, pp. 21–22</li><li>L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §2.2</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">21 个</span></h2><ul class="sibs"><li><a href="def.differential-form.html">微分形式（欧氏开集）</a><span class="lay">layer 18</span></li><li><a href="def.regular-curve.html">正则曲线</a><span class="lay">layer 24</span></li><li><a href="def.exterior-derivative.html">外微分（欧氏开集）</a><span class="lay">layer 25</span></li><li><a href="def.frenet-frame.html">曲率与挠率</a><span class="lay">layer 26</span></li><li><a href="def.moving-frame.html">活动标架</a><span class="lay">layer 28</span></li><li><a href="def.adapted-frame.html">适配标架</a><span class="lay">layer 29</span></li><li><a href="def.connection-form.html">联络形式</a><span class="lay">layer 29</span></li><li><a href="lem.adapted-frame.html">适配标架的余标架展开</a><span class="lay">layer 30</span></li><li><a href="prop.adapted-frame-exists.html">曲面片上适配标架的存在性</a><span class="lay">layer 30</span></li><li><a href="prop.connection-antisymmetric.html">联络形式反对称</a><span class="lay">layer 30</span></li><li><a href="thm.frenet-serret.html">Frenet–Serret 公式</a><span class="lay">layer 30</span></li><li><a href="prop.exterior-derivative-laws.html">欧氏开集上的外微分运算律</a><span class="lay">layer 32</span></li><li><a href="prop.unit-speed-parametrization.html">单位速参数的存在与唯一性</a><span class="lay">layer 32</span></li><li><a href="prop.arc-length-reparametrization.html">弧长的换参不变性</a><span class="lay">layer 33</span></li><li><a href="prop.frenet-parameter-formulas.html">任意参数下的曲率与挠率</a><span class="lay">layer 33</span></li><li><a href="prop.frenet-rigid-motion.html">曲率与挠率的刚体运动不变性</a><span class="lay">layer 33</span></li><li><a href="prop.pullback-forms.html">拉回（开集间）</a><span class="lay">layer 33</span></li><li><a href="thm.structure-equations.html">结构方程</a><span class="lay">layer 33</span></li><li><a href="lem.second-form-symmetric.html">第二基本形式对称</a><span class="lay">layer 34</span></li><li><a href="thm.curve-fundamental-theorem.html">曲线基本定理</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.arc-length">在星图里打开「弧长」</a>　·　
+      <a href="../browse/diffgeom.frame.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.arc-length.md">Markdown 原文</a>　·　
+      <a href="def.arc-length.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.arc-length</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

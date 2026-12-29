@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>换基点的同构 \implies 单连通与基点选取无关 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：基点变换 ⟹ 单连通与基点无关。设 X 非空且道路连通。(ii) ⟹ (i)：取任一点即可。 (i) ⟹ (ii)：给定 x0 与任意 x ，道路连通给出从 x0 到 x 的道路 λ 。由 prop.pi1-basepoint， [α] ↦ [λ ast α ast λ] 给出同构…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.simply-connected-basepoint.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">imp.simply-connected-basepoint</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.simply-connected-basepoint</code></p>
+  <h1>换基点的同构 <span class="mx">$\implies$</span> 单连通与基点选取无关</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.pi1-basepoint.html">基点变换</a> <span class="op">⟹</span> <a href="../nodes/prop.simply-connected-basepoint.html">单连通与基点无关</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pi1-basepoint.html">基点变换</a> <span class="an-en" lang="en">Change of basepoint</span> <code>prop.pi1-basepoint</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.path-homotopy" href="../nodes/def.path-homotopy.html" title="道路同伦"><span class="mx">$\gamma : [0, 1] \to X$</span></a> 是从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x_{1}$</span> 的<a class="pn-xlink" data-xlink="def.path-homotopy" href="../nodes/def.path-homotopy.html" title="道路同伦">道路</a>，<a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接"><span class="mx">$\bar{\gamma}$</span></a> 是它的<a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接">反向道路</a>。定义</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.simply-connected-basepoint.html">单连通与基点无关</a> <span class="an-en" lang="en">Simple connectivity is basepoint-independent</span> <code>prop.simply-connected-basepoint</code>
+  <div class="an-stm"><div data-conclusion="prop.simply-connected-basepoint"><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 非空且<a class="pn-xlink" data-xlink="def.path-connected" href="../nodes/def.path-connected.html" title="道路连通">道路连通</a>。则以下两条等价：</p><p>(i) 存在 <span class="mx">$x_{0} \in X$</span> 使 <a class="pn-xlink" data-xlink="def.fundamental-group" href="../nodes/def.fundamental-group.html" title="基本群"><span class="mx">$\pi_{1}(X, x_{0}) = 1$</span></a>； (ii) 对每个 <span class="mx">$x \in X$</span> 都有 <a class="pn-xlink" data-xlink="def.fundamental-group" href="../nodes/def.fundamental-group.html" title="基本群"><span class="mx">$\pi_{1}(X, x) = 1$</span></a>。</p><p>这说明在非空道路连通空间中，<a class="pn-xlink" data-xlink="def.fundamental-group" href="../nodes/def.fundamental-group.html" title="基本群">基本群</a>是否平凡与基点的选取无关。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.simply-connected-basepoint"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$X$</span> be nonempty and path connected. The following are equivalent.</p><p>(i) There exists <span class="mx">$x_{0} \in X$</span> such that <a class="pn-xlink" data-xlink="def.fundamental-group" href="../nodes/def.fundamental-group.en.html" title="fundamental group"><span class="mx">$\pi_{1}(X, x_{0}) = 1$</span></a>. (ii) For every <span class="mx">$x \in X$</span> we have <a class="pn-xlink" data-xlink="def.fundamental-group" href="../nodes/def.fundamental-group.en.html" title="fundamental group"><span class="mx">$\pi_{1}(X, x) = 1$</span></a>.</p><p>Thus for a nonempty path-connected space, triviality of the fundamental group is independent of the basepoint.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Change-of-basepoint isomorphisms <span class="mx">$\implies$</span> simple connectivity is independent of the basepoint</h3><div class="proof" lang="en"><p>Suppose <span class="mx">$X$</span> is nonempty and path connected. For (ii) <span class="mx">$\implies$</span> (i), choose any point.</p><p>For (i) <span class="mx">$\implies$</span> (ii), given <span class="mx">$x_{0}$</span> and any <span class="mx">$x$</span>, path connectedness gives a path from <span class="mx">$x_{0}$</span> to <span class="mx">$x$</span>, say <span class="mx">$\lambda$</span>. By <a class="pn-xlink" data-xlink="prop.pi1-basepoint" href="../nodes/prop.pi1-basepoint.en.html" title="change of basepoint">change of basepoint</a> the assignment <span class="mx">$[\alpha] \mapsto [\overline{\lambda} \ast \alpha \ast \lambda]$</span> gives an isomorphism <a class="pn-xlink" data-xlink="prop.pi1-basepoint" href="../nodes/prop.pi1-basepoint.en.html" title="change of basepoint"><span class="mx">$\pi_{1}(X, x_{0}) \to \pi_{1}(X, x)$</span></a>. It is bijective and preserves the identity, sending <span class="mx">$1$</span> to <span class="mx">$1$</span>. Thus <a class="pn-xlink" data-xlink="def.fundamental-group" href="../nodes/def.fundamental-group.en.html" title="fundamental group"><span class="mx">$\pi_{1}(X, x) = 1$</span></a>. ∎</p></div><div class="proof" lang="en"><p>Nonemptiness allows a base point to be chosen, and path connectedness gives a path between any two points.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$X$</span> 非空且<a class="pn-xlink" data-xlink="def.path-connected" href="../nodes/def.path-connected.html" title="道路连通">道路连通</a>。(ii) <span class="mx">$\implies$</span> (i)：取任一点即可。</p><p>(i) <span class="mx">$\implies$</span> (ii)：给定 <span class="mx">$x_{0}$</span> 与任意 <span class="mx">$x$</span>，道路连通给出从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.path-homotopy" href="../nodes/def.path-homotopy.html" title="道路同伦">道路</a> <span class="mx">$\lambda$</span>。由 <a class="pn-xlink" data-xlink="prop.pi1-basepoint" href="../nodes/prop.pi1-basepoint.html" title="基点变换">基点变换</a>，<span class="mx">$[\alpha] \mapsto [\overline{\lambda} \ast \alpha \ast \lambda]$</span> 给出<a class="pn-xlink" data-xlink="def.group-hom" href="../nodes/def.group-hom.html" title="群同态">同构</a> <a class="pn-xlink" data-xlink="prop.pi1-basepoint" href="../nodes/prop.pi1-basepoint.html" title="基点变换"><span class="mx">$\pi_{1}(X, x_{0}) \to \pi_{1}(X, x)$</span></a>。同构是<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a>且保<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">单位元</a>，把 <span class="mx">$1$</span> 送到 <span class="mx">$1$</span>，故 <a class="pn-xlink" data-xlink="def.fundamental-group" href="../nodes/def.fundamental-group.html" title="基本群"><span class="mx">$\pi_{1}(X, x) = 1$</span></a>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>非空性保证可以选取基点，<a class="pn-xlink" data-xlink="def.path-connected" href="../nodes/def.path-connected.html" title="道路连通">道路连通</a>性保证存在连接任意两点的<a class="pn-xlink" data-xlink="def.path-homotopy" href="../nodes/def.path-homotopy.html" title="道路同伦">道路</a>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.simply-connected-basepoint">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.simply-connected-basepoint.html#e-imp.simply-connected-basepoint">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.simply-connected-basepoint.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

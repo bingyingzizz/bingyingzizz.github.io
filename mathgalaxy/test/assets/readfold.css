@@ -1,0 +1,21 @@
+/* 小三角折叠手柄 */
+.fd-t{appearance:none;display:inline-flex;align-items:baseline;gap:inherit;position:relative;min-width:0;margin:0;padding:0;border:0;background:none;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;text-align:left;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.fd-t::after{content:'';position:absolute;inset:-12px -10px}
+.fd-i{flex:none;align-self:center;width:0;height:0;border:solid transparent;border-width:.29em 0 .29em .44em;border-left-color:currentColor;opacity:.5;rotate:90deg;transition:rotate .24s cubic-bezier(.3,.7,.2,1),opacity .2s}
+.fd-shut>*>.fd-t>.fd-i{rotate:0deg}
+.fd-t:hover>.fd-i{opacity:1}
+.fd-t:focus-visible{outline:2px solid var(--accent,#3a5bd7);outline-offset:5px;border-radius:4px}
+.fd-b::before,.fd-b::after{content:'';display:table}
+.fd-b>:last-child,.fd-b>:is(.pn-body,.body,.pn-note)>:last-child{margin-bottom:0}
+.fd-b[hidden=until-found]{display:block!important}
+.fd-shut>:is(h2,h4,.pn-step-title,.proof-label){margin-bottom:0}
+.fd-note>.fd-b>.pn-note{margin-top:0}
+.sec.fd-shut{margin-bottom:26px}
+/* 原有的「陈述」「证法」「证明」折叠条用同一个三角 */
+details:is(.pn-goal,.pn-step)>summary{list-style:none;display:flex;align-items:center;gap:9px;padding:6px 0;cursor:pointer}
+details:is(.pn-goal,.pn-step)>summary::-webkit-details-marker{display:none}
+details:is(.pn-goal,.pn-step,.pf)>summary::before{content:'';flex:none;width:0;height:0;border:solid transparent;border-width:.29em 0 .29em .44em;border-left-color:currentColor;opacity:.55;transform:none;rotate:0deg;transition:rotate .24s cubic-bezier(.3,.7,.2,1)}
+details:is(.pn-goal,.pn-step,.pf)[open]>summary::before{transform:none;rotate:90deg}
+@media (pointer:coarse){details:is(.pn-goal,.pn-step,.pf)>summary{min-height:44px;padding-block:0}}
+@media (prefers-reduced-motion:reduce){.fd-i,details>summary::before{transition:none!important}}
+@media print{.fd-b[hidden]{display:block!important;content-visibility:visible!important}.fd-i{display:none}}

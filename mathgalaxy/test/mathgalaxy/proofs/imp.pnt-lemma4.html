@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在 \sqrt x 处切开，分别估计两个余项积分 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：θ 与 π 的 Abel 变换 ⟹ θ~x 与 π~x/log x 等价。设 θ(x)∼ x 。由 lem.abel-theta-pi 第二式， π(x)=(x(1+o(1)))/(log x)+∫2^xfract(1+o(1))tlog^2t dt=(x)/(log x)(1+o…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.pnt-lemma4.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.pnt-lemma4</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pnt-lemma4</code></p>
+  <h1>在 <span class="mx">$\sqrt x$</span> 处切开，分别估计两个余项积分</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a> <span class="op">⟹</span> <a href="../nodes/lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a> <span class="an-en" lang="en">Abel transform for theta and pi</span> <code>lem.abel-theta-pi</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\theta(x)=\pi(x)\log x-\int_{2}^{x}\frac{\pi(t)}{t}\,\mathrm{d}t$</span></a>，<span class="mx">$\pi(x)=\frac{\theta(x)}{\log x}+\int_{2}^{x}\frac{\theta(t)}{t\log^{2}t}\,\mathrm{d}t$</span>（<span class="mx">$x\ge2$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a> <span class="an-en" lang="en">Equivalence of theta and pi asymptotics</span> <code>lem.theta-pi-equivalence</code>
+  <div class="an-stm"><div data-conclusion="lem.theta-pi-equivalence"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\theta(x)\sim x$</span></a> 当且仅当 <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\pi(x)\sim x/\log x$</span></a>（<span class="mx">$x\to\infty$</span>）。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.theta-pi-equivalence"><strong>Conclusion</strong><div lang="en"><p><a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\theta(x)\sim x$</span></a> if and only if <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\pi(x)\sim x/\log x$</span></a> (<span class="mx">$x\to\infty$</span>).</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Split at <span class="mx">$\sqrt x$</span> and estimate the two remainder integrals separately</h3><div class="proof" lang="en"><p>Suppose <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\theta(x)\sim x$</span></a>. The second identity in <a class="pn-xlink" data-xlink="lem.abel-theta-pi" href="../nodes/lem.abel-theta-pi.en.html" title="Abel transform">Abel transform</a> gives</p><div class="mx mx-d">$$\pi(x)=\frac{x(1+o(1))}{\log x}+\int_{2}^{x}\frac{t(1+o(1))}{t\log^{2}t}\,\mathrm{d}t=\frac{x}{\log x}(1+o(1)),$$</div><p>where the integral is <span class="mx">$o(x/\log x)$</span>. Indeed <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\theta(t)\sim t$</span></a> makes <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\theta(t)/t$</span></a> bounded on <span class="mx">$[2,\infty)$</span>, so the integrand is <span class="mx">$O(1/\log^{2}t)$</span>. Splitting at <span class="mx">$\sqrt{x}$</span> gives <span class="mx">$\int_{2}^{\sqrt{x}}\mathrm{d}t/\log^{2}t\le\sqrt{x}/\log^{2}2$</span> and <span class="mx">$\int_{\sqrt{x}}^{x}\mathrm{d}t/\log^{2}t\le x/\log^{2}\sqrt{x}=4x/\log^{2}x$</span>. Thus the whole integral is <span class="mx">$O(x/\log^{2}x)=o(x/\log x)$</span>.</p><p>Conversely suppose <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\pi(x)\sim x/\log x$</span></a>. By the first identity,</p><div class="mx mx-d">$$\theta(x)=\pi(x)\log x-\int_{2}^{x}\frac{t(1+o(1))/\log t}{t}\,\mathrm{d}t=x(1+o(1))-\int_{2}^{x}\frac{1+o(1)}{\log t}\,\mathrm{d}t=x(1+o(1)),$$</div><p>since <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\pi(t)\sim t/\log t$</span></a> implies <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\pi(t)=O(t/\log t)$</span></a>. The integrand is <span class="mx">$O(1/\log t)$</span> and <span class="mx">$\int_{2}^{x}\mathrm{d}t/\log t\le\sqrt{x}/\log2+x/\log\sqrt{x}=\sqrt{x}/\log2+2x/\log x=o(x)$</span> by again splitting at <span class="mx">$\sqrt{x}$</span>. This proves both directions. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\theta(x)\sim x$</span></a>。由 <a class="pn-xlink" data-xlink="lem.abel-theta-pi" href="../nodes/lem.abel-theta-pi.html" title="θ 与 π 的 Abel 变换">θ 与 π 的 Abel 变换</a> 第二式，</p><div class="mx mx-d">$$\pi(x)=\frac{x(1+o(1))}{\log x}+\int_{2}^{x}\frac{t(1+o(1))}{t\log^{2}t}\,\mathrm{d}t=\frac{x}{\log x}(1+o(1)),$$</div><p>其中积分项是 <span class="mx">$o(x/\log x)$</span>：<a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\theta(t)\sim t$</span></a> 使 <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\theta(t)/t$</span></a> 在 <span class="mx">$[2,\infty)$</span> 上有界，被积函数是 <span class="mx">$O(1/\log^{2}t)$</span>；在 <span class="mx">$\sqrt{x}$</span> 处切开，<span class="mx">$\int_{2}^{\sqrt{x}}\mathrm{d}t/\log^{2}t\le\sqrt{x}/\log^{2}2$</span>，<span class="mx">$\int_{\sqrt{x}}^{x}\mathrm{d}t/\log^{2}t\le x/\log^{2}\sqrt{x}=4x/\log^{2}x$</span>，所以整个积分是 <span class="mx">$O(x/\log^{2}x)=o(x/\log x)$</span>。</p><p>反向设 <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\pi(x)\sim x/\log x$</span></a>。由第一式，</p><div class="mx mx-d">$$\theta(x)=\pi(x)\log x-\int_{2}^{x}\frac{t(1+o(1))/\log t}{t}\,\mathrm{d}t=x(1+o(1))-\int_{2}^{x}\frac{1+o(1)}{\log t}\,\mathrm{d}t=x(1+o(1)),$$</div><p>因为 <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\pi(t)\sim t/\log t$</span></a> 使 <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\pi(t)=O(t/\log t)$</span></a>，被积函数是 <span class="mx">$O(1/\log t)$</span>，而 <span class="mx">$\int_{2}^{x}\mathrm{d}t/\log t\le\sqrt{x}/\log2+x/\log\sqrt{x}=\sqrt{x}/\log2+2x/\log x=o(x)$</span>（同样在 <span class="mx">$\sqrt{x}$</span> 处切开）。两个方向合起来即得等价。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pnt-lemma4">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.theta-pi-equivalence.html#e-imp.pnt-lemma4">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pnt-lemma4.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

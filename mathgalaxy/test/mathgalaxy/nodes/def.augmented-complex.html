@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>链复形与上链复形的增广（Augmented chain and cochain complexes） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在加法范畴中，设 Cbullet 是集中在非负次数的链复形。给定对象 M 和态射 ε:C0→ M ，若 ε∘ d1=0 ，就称 ε 为一个增广。将 M 放在 -1 次，以 ε 为零次微分，得到增广链复形 ⋯→ C2→ C1→ C0→M→ 0. 对偶地，对集中在非负次数的上链复形 C^bullet ，态射 η:M→… · English: Augmented chain and cochain complexes">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.augmented-complex.html">
+<link rel="alternate" type="text/markdown" href="def.augmented-complex.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.augmented-complex.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.augmented-complex.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.augmented-complex.html">
+<link rel="alternate" hreflang="x-default" href="def.augmented-complex.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="链复形与上链复形的增广（Augmented chain and cochain complexes） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在加法范畴中，设 Cbullet 是集中在非负次数的链复形。给定对象 M 和态射 ε:C0→ M ，若 ε∘ d1=0 ，就称 ε 为一个增广。将 M 放在 -1 次，以 ε 为零次微分，得到增广链复形 ⋯→ C2→ C1→ C0→M→ 0. 对偶地，对集中在非负次数的上链复形 C^bullet ，态射 η:M→… · English: Augmented chain and cochain complexes">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.augmented-complex.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.augmented-complex.html#concept","name":"增广复形","alternateName":"Augmented chain and cochain complexes","description":"在加法范畴中，设 Cbullet 是集中在非负次数的链复形。给定对象 M 和态射 ε:C0→ M ，若 ε∘ d1=0 ，就称 ε 为一个增广。将 M 放在 -1 次，以 ε 为零次微分，得到增广链复形 ⋯→ C2→ C1→ C0→M→ 0. 对偶地，对集中在非负次数的上链复形 C^bullet ，态射 η:M→…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.augmented-complex.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.augmented-complex","keywords":"定义, 同调代数, 增广, 链复形, 上链复形"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"复形与导出三角","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.complex.html"},{"@type":"ListItem","position":4,"name":"增广复形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.augmented-complex.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.complex.html">复形与导出三角</a><span class="sep">›</span><span aria-current="page">增广复形</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.augmented-complex.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>增广复形<span class="en" lang="en">Augmented chain and cochain complexes</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.augmented-complex">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.augmented-complex.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">链复形与上链复形的增广</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 17</li><li>同调代数</li><li>复形与导出三角</li></ul>
+    <p class="idline"><code>def.augmented-complex</code> · 定义 · 同调代数 · 增广 · 链复形 · 上链复形</p>
+    <p class="aka"><span class="aka-k">又称</span>增广链复形<span class="aka-s">·</span>增广上链复形<span class="aka-s">·</span>增广复形<span class="aka-s">·</span>augmented chain complex<span class="aka-s">·</span>augmented cochain complex</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>在<a class="pn-xlink" data-xlink="def.additive-category" href="def.additive-category.html" title="加法范畴">加法范畴</a>中，设 <span class="mx">$C_\bullet$</span> 是集中在非负次数的<a class="pn-xlink" data-xlink="def.cochain-complex" href="def.cochain-complex.html" title="上链复形">链复形</a>。给定对象 <span class="mx">$M$</span> 和态射 <span class="mx">$\varepsilon:C_0\to M$</span>，若 <span class="mx">$\varepsilon\circ d_1=0$</span>，就称 <span class="mx">$\varepsilon$</span> 为一个<strong>增广</strong>。将 <span class="mx">$M$</span> 放在 <span class="mx">$-1$</span> 次，以 <span class="mx">$\varepsilon$</span> 为零次微分，得到<strong>增广链复形</strong></p><div class="mx mx-d">$$\cdots\to C_2\xrightarrow{d_2} C_1\xrightarrow{d_1} C_0\xrightarrow{\varepsilon}M\to 0.$$</div><p>对偶地，对集中在非负次数的<a class="pn-xlink" data-xlink="def.cochain-complex" href="def.cochain-complex.html" title="上链复形">上链复形</a> <span class="mx">$C^\bullet$</span>，态射 <span class="mx">$\eta:M\to C^0$</span> 若满足 <span class="mx">$d^0\circ\eta=0$</span>，则给出<strong>增广上链复形</strong></p><div class="mx mx-d">$$0\to M\xrightarrow{\eta} C^0\xrightarrow{d^0} C^1\xrightarrow{d^1} C^2\to\cdots,$$</div><p>其中 <span class="mx">$M$</span> 仍在 <span class="mx">$-1$</span> 次。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.cochain-complex.html">上链复形</a></section>
+<section class="sec notes"><h2>说明</h2><p>增广只要求新添的相邻两箭头的复合为零。对象的左、右消解还要求相应的增广复形正合，见 <a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">消解</a>。去掉增广项和增广箭头的例子见 <a class="pn-xlink" data-xlink="def.deleted-resolution" href="def.deleted-resolution.html" title="删除消解">删除消解</a>。将每个奇异零单形送到 <span class="mx">$1$</span> 的增广用于定义<a class="pn-xlink" data-xlink="def.reduced-homology" href="def.reduced-homology.html" title="约化同调">约化同调</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>In an <a class="pn-xlink" data-xlink="def.additive-category" href="def.additive-category.en.html" title="additive category">additive category</a>, let <span class="mx">$C_\bullet$</span> be a <a class="pn-xlink" data-xlink="def.cochain-complex" href="def.cochain-complex.en.html" title="cochain complex">chain complex</a> concentrated in nonnegative degrees. Given an object <span class="mx">$M$</span> and a morphism <span class="mx">$\varepsilon:C_0\to M$</span>, if <span class="mx">$\varepsilon\circ d_1=0$</span>, then <span class="mx">$\varepsilon$</span> is called an <strong>augmentation</strong>. Placing <span class="mx">$M$</span> in degree <span class="mx">$-1$</span> and taking <span class="mx">$\varepsilon$</span> as the degree-zero differential gives an <strong>augmented chain complex</strong></p><div class="mx mx-d">$$\cdots\to C_2\xrightarrow{d_2} C_1\xrightarrow{d_1} C_0\xrightarrow{\varepsilon}M\to 0.$$</div><p>Dually, for a <a class="pn-xlink" data-xlink="def.cochain-complex" href="def.cochain-complex.en.html" title="cochain complex">cochain complex</a> <span class="mx">$C^\bullet$</span> concentrated in nonnegative degrees, a morphism <span class="mx">$\eta:M\to C^0$</span> satisfying <span class="mx">$d^0\circ\eta=0$</span> gives an <strong>augmented cochain complex</strong></p><div class="mx mx-d">$$0\to M\xrightarrow{\eta} C^0\xrightarrow{d^0} C^1\xrightarrow{d^1} C^2\to\cdots,$$</div><p>where <span class="mx">$M$</span> is again in degree <span class="mx">$-1$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>An augmentation requires only that the composite of the newly adjoining adjacent pair of arrows be zero. A left or right resolution of an object additionally requires the corresponding augmented complex to be exact; see <a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.en.html" title="resolution">resolution</a>. See <a class="pn-xlink" data-xlink="def.deleted-resolution" href="def.deleted-resolution.en.html" title="Deleted Resolution">Deleted Resolution</a> for examples where the augmentation term and arrow are removed. The augmentation sending each singular zero-simplex to <span class="mx">$1$</span> is used to define <a class="pn-xlink" data-xlink="def.reduced-homology" href="def.reduced-homology.en.html" title="reduced homology">reduced homology</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.augmented-for-reduced-homology">
+  <div class="edge-line"><span class="edge-head"><a href="def.reduced-homology.html">约化同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把奇异零链的系数相加，得到负一次项为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>群的复形。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.augmented-for-simplex-chain-contraction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.simplex-chain-contraction.html">单形的增广链复形可缩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>锥收缩还须在负一次项上满足同伦等式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.augmented-for-deleted-resolution">
+  <div class="edge-line"><span class="edge-head"><a href="def.deleted-resolution.html">删除消解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>删除的是负一次项和与它相连的增广箭头。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.augmented-for-resolution">
+  <div class="edge-line"><span class="edge-head"><a href="def.resolution.html">消解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象的右消解把被消解对象置于零次项之前，左消解对偶。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.augmented-for-bar-resolution">
+  <div class="edge-line"><span class="edge-head"><a href="def.bar-resolution.html">标准消解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标准消解以平凡模为增广项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.augmented-for-godement-resolution">
+  <div class="edge-line"><span class="edge-head"><a href="def.godement-resolution.html">Godement 消解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把原层接在零次项之前，增广与零次微分的复合为零。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.augmentation-complex">
+  <div class="edge-line"><span class="edge-head"><a href="def.cochain-complex.html">上链复形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>增广箭头与相邻微分的复合也须为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.augmentation-additive">
+  <div class="edge-line"><span class="edge-head"><a href="def.additive-category.html">加法范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在<a class="pn-xlink" data-xlink="def.additive-category" href="def.additive-category.html" title="加法范畴">加法范畴</a>中使用零对象与零态射。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>C. A. Weibel, An Introduction to Homological Algebra, §1.1（复形约定），Definition 2.2.4, p. 34 与 Definition 2.3.5, p. 40（对象的左、右消解）</li><li>A. Hatcher, Algebraic Topology, §2.1, p. 110（奇异链的增广及约化同调）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">77 个</span></h2><ul class="sibs"><li><a href="def.sequence-of-morphisms.html">态射序列</a><span class="lay">layer 12</span></li><li><a href="def.cochain-complex.html">上链复形</a><span class="lay">layer 16</span></li><li><a href="def.triangle-in-shift-category.html">带平移范畴中的三角</a><span class="lay">layer 16</span></li><li><a href="def.category-of-complexes.html">复形范畴</a><span class="lay">layer 17</span></li><li><a href="def.hom-complex.html">普通 Hom 复形</a><span class="lay">layer 17</span></li><li><a href="def.internal-hom-complex.html">内部 Hom 复形</a><span class="lay">layer 17</span></li><li><a href="def.triangulated-category.html">三角范畴</a><span class="lay">layer 17</span></li><li><a href="prop.simplicial-to-chain.html">单纯对象给出链复形</a><span class="lay">layer 17</span></li><li><a href="def.boundary.html">边缘</a><span class="lay">layer 18</span></li><li><a href="def.cycle.html">闭链</a><span class="lay">layer 18</span></li><li><a href="def.homotopy.html">同伦</a><span class="lay">layer 18</span></li><li><a href="def.triangulated-compact-object.html">三角范畴的紧对象</a><span class="lay">layer 18</span></li><li><a href="prop.additive-complex-construction.html">加法函子逐项作用于复形</a><span class="lay">layer 18</span></li><li><a href="prop.category-into-complexes.html">范畴嵌入复形</a><span class="lay">layer 18</span></li><li><a href="prop.complex-additive.html">复形范畴是加法范畴</a><span class="lay">layer 18</span></li><li><a href="prop.complex-limits.html">复形的逐项极限与余极限</a><span class="lay">layer 18</span></li><li><a href="def.contractible-complex.html">可缩复形</a><span class="lay">layer 19</span></li><li><a href="def.homotopy-category.html">同伦范畴</a><span class="lay">layer 19</span></li><li><a href="def.tensor-complex.html">复形的张量积</a><span class="lay">layer 19</span></li><li><a href="def.bounded-complex.html">有界复形</a><span class="lay">layer 20</span></li><li><a href="def.complex-shift.html">复形的平移</a><span class="lay">layer 20</span></li><li><a href="prop.complex-tensor-hom-adjunction.html">复形张量与 Hom 的伴随</a><span class="lay">layer 20</span></li><li><a href="prop.homotopy-ideal.html">零伦态射理想</a><span class="lay">layer 20</span></li><li><a href="def.mapping-cone.html">映射锥</a><span class="lay">layer 21</span></li><li><a href="prop.complexes-abelian.html">复形范畴是阿贝尔范畴</a><span class="lay">layer 21</span></li><li><a href="prop.homotopy-equivalence-criterion.html">同伦等价的判据</a><span class="lay">layer 21</span></li><li><a href="def.acyclic-complex.html">零调复形</a><span class="lay">layer 22</span></li><li><a href="def.distinguished-triangle.html">导出三角</a><span class="lay">layer 22</span></li><li><a href="lem.injective-horseshoe.html">内射马蹄引理</a><span class="lay">layer 22</span></li><li><a href="def.derived-category.html">导出范畴</a><span class="lay">layer 23</span></li><li><a href="def.k-flat-complex.html">K-平坦复形</a><span class="lay">layer 23</span></li><li><a href="def.k-injective-complex.html">K-内射复形</a><span class="lay">layer 23</span></li><li><a href="def.k-projective-complex.html">K-投射复形</a><span class="lay">layer 23</span></li><li><a href="ex.unbounded-injective-acyclic.html">无界内射反例</a><span class="lay">layer 23</span></li><li><a href="lem.acyclic-to-injective-null.html">零调源的零伦引理</a><span class="lay">layer 23</span></li><li><a href="prop.additive-functor-preserves-triangles.html">加法函子保导出三角</a><span class="lay">layer 23</span></li><li><a href="prop.contractible-complex-acyclic.html">可缩蕴含零调</a><span class="lay">layer 23</span></li><li><a href="prop.cycle-boundary-sequences.html">闭链与边缘的短正合列</a><span class="lay">layer 23</span></li><li><a href="prop.triangle-rotation.html">三角的旋转与延拓</a><span class="lay">layer 23</span></li><li><a href="def.ext.html">扩展群 Ext</a><span class="lay">layer 24</span></li><li><a href="def.ordinary-derived-hom.html">普通导出 Hom</a><span class="lay">layer 24</span></li><li><a href="def.right-derived-functor.html">左/右导出函子</a><span class="lay">layer 24</span></li><li><a href="prop.k-projective-hom-test.html">K-投射的 Hom 检验</a><span class="lay">layer 24</span></li><li><a href="def.f-acyclic.html">F-零调对象</a><span class="lay">layer 25</span></li><li><a href="lem.triangle-morphism.html">三角态射的性质</a><span class="lay">layer 25</span></li><li><a href="prop.homotopy-category-triangulated.html">同伦范畴的三角结构</a><span class="lay">layer 26</span></li><li><a href="prop.homotopy-equivalence-cone.html">同伦等价的锥判据</a><span class="lay">layer 26</span></li><li><a href="prop.injective-iff-acyclic.html">内射与零调的等价</a><span class="lay">layer 26</span></li><li><a href="prop.quasi-iso-cone-acyclic.html">拟同构的锥判据</a><span class="lay">layer 26</span></li><li><a href="prop.exact-to-triangle.html">正合列给出导出三角</a><span class="lay">layer 27</span></li><li><a href="prop.k-calculus-fractions.html">K(A) 允许分式演算</a><span class="lay">layer 27</span></li><li><a href="prop.quasi-iso-precompose-injective.html">内射目标的预合成双射</a><span class="lay">layer 27</span></li><li><a href="prop.derived-roof.html">导出范畴的屋顶表示</a><span class="lay">layer 28</span></li><li><a href="prop.hom-k-eq-hom-d.html">以有界一侧的逐项内射或投射复形计算导出范畴的 Hom</a><span class="lay">layer 28</span></li><li><a href="prop.injective-complex-homotopy.html">内射复形：零调、拟同构与同伦</a><span class="lay">layer 28</span></li><li><a href="prop.injective-resolution-lift.html">内射消解之间的提升</a><span class="lay">layer 28</span></li><li><a href="prop.derived-category-additive.html">导出范畴的加法结构</a><span class="lay">layer 29</span></li><li><a href="prop.ext-injective-vanishes.html">内射目标的 Ext</a><span class="lay">layer 29</span></li><li><a href="prop.ext-projective-vanishes.html">投射对象没有高次 Ext</a><span class="lay">layer 29</span></li><li><a href="thm.k-plus-injectives.html">下有界内射复形与导出范畴</a><span class="lay">layer 29</span></li><li><a href="prop.derived-category-triangulated.html">导出范畴的三角结构</a><span class="lay">layer 30</span></li><li><a href="prop.derived-functor-kan-extension.html">导出函子就是 Kan 延拓</a><span class="lay">layer 30</span></li><li><a href="prop.ext-abelian-groups.html">阿贝尔群的 Ext</a><span class="lay">layer 30</span></li><li><a href="prop.ext-is-rhom.html">Ext 就是导出 Hom</a><span class="lay">layer 30</span></li><li><a href="prop.ext-zmod-four.html">模四剩余类环上各次 Ext 均可非零</a><span class="lay">layer 30</span></li><li><a href="prop.left-derived-construction.html">左导出函子的良定义性</a><span class="lay">layer 30</span></li><li><a href="prop.right-derived-construction.html">右导出函子的良定义性</a><span class="lay">layer 30</span></li><li><a href="prop.total-complex-injective-resolution.html">全复形还是内射消解</a><span class="lay">layer 30</span></li><li><a href="thm.universal-coefficients-cohomology.html">上同调万有系数定理</a><span class="lay">layer 30</span></li><li><a href="prop.ext-one-extensions.html">一次 Ext 分类扩张</a><span class="lay">layer 31</span></li><li><a href="prop.right-derived-zero-left-exact.html">零次右导出的左正合性</a><span class="lay">layer 31</span></li><li><a href="thm.derived-long-exact.html">导出函子的长正合列</a><span class="lay">layer 31</span></li><li><a href="thm.universal-coefficients.html">万有系数定理</a><span class="lay">layer 31</span></li><li><a href="prop.left-exact-iff-R0.html">左正合性与 R⁰</a><span class="lay">layer 32</span></li><li><a href="prop.acyclic-resolution-computation.html">零调消解计算导出函子</a><span class="lay">layer 33</span></li><li><a href="prop.leray-acyclicity.html">Leray 零调性</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.augmented-complex">在星图里打开「增广复形」</a>　·　
+      <a href="../browse/hom.complex.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.augmented-complex.md">Markdown 原文</a>　·　
+      <a href="def.augmented-complex.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.augmented-complex</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

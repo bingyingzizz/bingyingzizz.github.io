@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>度量完备化的存在性与唯一性（Existence and uniqueness of metric completions） · 数学星图 MathGalaxy</title>
+<meta name="description" content="每个度量空间 (X,d) 都有度量完备化。可取 X 中 Cauchy 列的等价类为点，两列等价当且仅当对应项之间的距离趋于零。距离和嵌入分别为 widehat d([xn],[yn])=limn→∞d(xn,yn), i(x)=[x,x,…]. 若度量空间 (Y,ρ) 连同 j:X→ Y 是另一个度量完备化，则存… · English: Existence and uniqueness of metric completions">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.metric-completion.html">
+<link rel="alternate" type="text/markdown" href="thm.metric-completion.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.metric-completion.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.metric-completion.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.metric-completion.html">
+<link rel="alternate" hreflang="x-default" href="thm.metric-completion.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="度量完备化的存在性与唯一性（Existence and uniqueness of metric completions） · 数学星图 MathGalaxy">
+<meta property="og:description" content="每个度量空间 (X,d) 都有度量完备化。可取 X 中 Cauchy 列的等价类为点，两列等价当且仅当对应项之间的距离趋于零。距离和嵌入分别为 widehat d([xn],[yn])=limn→∞d(xn,yn), i(x)=[x,x,…]. 若度量空间 (Y,ρ) 连同 j:X→ Y 是另一个度量完备化，则存… · English: Existence and uniqueness of metric completions">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.metric-completion.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.metric-completion.html#concept","name":"度量完备化定理","alternateName":"Existence and uniqueness of metric completions","description":"每个度量空间 (X,d) 都有度量完备化。可取 X 中 Cauchy 列的等价类为点，两列等价当且仅当对应项之间的距离趋于零。距离和嵌入分别为 widehat d([xn],[yn])=limn→∞d(xn,yn), i(x)=[x,x,…]. 若度量空间 (Y,ρ) 连同 j:X→ Y 是另一个度量完备化，则存…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.metric-completion.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"完备化, 等距嵌入, Cauchy 列"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"度量空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.metric.html"},{"@type":"ListItem","position":4,"name":"度量完备化定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.metric-completion.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.metric.html">度量空间</a><span class="sep">›</span><span aria-current="page">度量完备化定理</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.metric-completion.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>度量完备化定理<span class="en" lang="en">Existence and uniqueness of metric completions</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.metric-completion">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.metric-completion.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">度量完备化的存在性与唯一性</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 30</li><li>拓扑学</li><li>度量空间</li></ul>
+    <p class="idline"><code>thm.metric-completion</code> · 完备化 · 等距嵌入 · Cauchy 列</p>
+    <p class="aka"><span class="aka-k">又称</span>度量完备化的存在性与唯一性<span class="aka-s">·</span>度量空间完备化定理<span class="aka-s">·</span>metric completion theorem</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>每个<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a> <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间"><span class="mx">$(X,d)$</span></a> 都有<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">度量完备化</a>。可取 <span class="mx">$X$</span> 中 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>的<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>为点，两列等价当且仅当对应项之间的距离<a class="pn-xlink" data-xlink="def.sequence-limit" href="def.sequence-limit.html" title="数列极限">趋于零</a>。距离和嵌入分别为</p><div class="mx mx-d">$$\widehat d([x_n],[y_n])=\lim_{n\to\infty}d(x_n,y_n),\qquad i(x)=[x,x,\ldots].$$</div><p>若度量空间 <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化"><span class="mx">$(Y,\rho)$</span></a> 连同 <span class="mx">$j:X\to Y$</span> 是另一个度量完备化，则存在唯一的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>等距映射 <span class="mx">$T:\widehat X\to Y$</span> 满足 <span class="mx">$T\circ i=j$</span>，其中 <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化"><span class="mx">$\widehat X$</span></a> 表示上述等价类组成的空间。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.metric-completion.html">度量完备化</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Every <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">metric space</a> <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space"><span class="mx">$(X,d)$</span></a> has a <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.en.html" title="Metric completion">metric completion</a>. Its points can be taken as <a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.en.html" title="Quotient sets and equivalence classes">equivalence classes</a> of <a class="pn-xlink" data-xlink="def.complete" href="def.complete.en.html" title="complete">Cauchy sequences</a> in <span class="mx">$X$</span>, with two sequences equivalent if and only if the distances of corresponding terms <a class="pn-xlink" data-xlink="def.sequence-limit" href="def.sequence-limit.en.html" title="limit of a sequence">tend to zero</a>. The metric and embedding are respectively</p><div class="mx mx-d">$$\widehat d([x_n],[y_n])=\lim_{n\to\infty}d(x_n,y_n),\qquad i(x)=[x,x,\ldots].$$</div><p>If a metric space <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.en.html" title="Metric completion"><span class="mx">$(Y,\rho)$</span></a> together with <span class="mx">$j:X\to Y$</span> is another <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.en.html" title="Metric completion">completion</a>, there is a unique <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">surjective</a> <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.en.html" title="Metric completion">isometry</a> <span class="mx">$T:\widehat X\to Y$</span> satisfying <span class="mx">$T\circ i=j$</span>, where <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.en.html" title="Metric completion"><span class="mx">$\widehat X$</span></a> is the space of equivalence classes constructed above.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.valued-field-completion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.absolute-value.html">域上的绝对值</a> <span class="plus">+</span> <a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="plus">+</span> <a href="def.field.html">域</a> <span class="plus">+</span> <a href="def.nonarch-absolute-value.html">非 Archimedes 绝对值</a> <span class="arrow">⟹</span> <a href="thm.valued-field-completion.html">绝对值域的完备化</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.valued-field-completion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在 Cauchy 等价类上逐项延拓域运算</div>
+<div data-conclusion="thm.valued-field-completion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F$</span> 是带<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">实值绝对值</a> <a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值"><span class="mx">$|\cdot|$</span></a> 的域，给它赋予<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离</a> <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间"><span class="mx">$d(x,y)=|x-y|$</span></a>。对任一<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">度量完备化</a> <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化"><span class="mx">$(\widehat F,\widehat d,i)$</span></a>，存在唯一使 <span class="mx">$i$</span> 成为<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域嵌入</a>、且加法、乘法和非零元的取逆连续的域结构。延拓的<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">绝对值</a>由</p><div class="mx mx-d" data-mg-linked-tex="\href{def.absolute-value.html}{|x|_{\widehat F}}=\href{def.metric-completion.html}{\widehat d(x,0)},\qquad \href{def.metric-completion.html}{\widehat d(x,y)}=\href{def.absolute-value.html}{|x-y|_{\widehat F}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.absolute-value.html&quot;,&quot;target&quot;:&quot;def.absolute-value&quot;},{&quot;href&quot;:&quot;def.metric-completion.html&quot;,&quot;target&quot;:&quot;def.metric-completion&quot;},{&quot;href&quot;:&quot;def.metric-completion.html&quot;,&quot;target&quot;:&quot;def.metric-completion&quot;},{&quot;href&quot;:&quot;def.absolute-value.html&quot;,&quot;target&quot;:&quot;def.absolute-value&quot;}]">$$|x|_{\widehat F}=\widehat d(x,0),\qquad \widehat d(x,y)=|x-y|_{\widehat F}$$</div><p>唯一给出。若原绝对值为<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">非 Archimedes 绝对值</a>，延拓也具有此性质。在相容于原嵌入的等距域同构意义下，所得完备绝对值域唯一。</p></div></div>
+  <div class="proof"><p><strong>度量模型。</strong> 由<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">绝对值</a>的正定性、<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">乘法性</a>和<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">三角不等式</a>，有 <span class="mx">$|1|=|-1|=1$</span>，故 <span class="mx">$d(x,y)=|x-y|$</span> 是<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离</a>。根据<a class="pn-xlink" data-xlink="thm.metric-completion" href="thm.metric-completion.html" title="度量完备化定理">度量完备化定理</a>，可先将 <span class="mx">$\widehat F$</span> 取为 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>的<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>，嵌入 <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化"><span class="mx">$i:F\to\widehat F$</span></a> 取常值列的类。令零元为 <span class="mx">$i(0)$</span>，并定义</p><div class="mx mx-d">$$|[a_n]|_{\widehat F}=\widehat d([a_n],0)=\lim_{n\to\infty}|a_n|.$$</div><p>此值由距离给出，故良定义，并且仅在等价类为零时为零。常值列的绝对值不变。</p><p><strong><a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域运算</a>。</strong> 加法、取负逐项定义，保持 Cauchy 性及等价关系。相乘也逐项定义：Cauchy 列有界，因为尾部在某个单位球中，余下仅有限项；由三角不等式，</p><div class="mx mx-d">$$|a_nb_n-a_mb_m|\le |a_n|\,|b_n-b_m|+|b_m|\,|a_n-a_m|.$$</div><p>故逐项乘积是 Cauchy 列。同理若 <span class="mx">$(a'_n),(b'_n)$</span> 分别与原列等价，</p><div class="mx mx-d">$$|a_nb_n-a'_nb'_n|\le |a_n|\,|b_n-b'_n|+|b'_n|\,|a_n-a'_n|\longrightarrow0,$$</div><p>所以乘法良定义。各环公理逐项继承自 <span class="mx">$F$</span>。</p><p>由距离定义和<a class="pn-xlink" data-xlink="prop.limit-arithmetic" href="prop.limit-arithmetic.html" title="极限的四则运算与保序性">实数极限四则运算</a>，<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值"><span class="mx">$|xy|_{\widehat F}=|x|_{\widehat F}|y|_{\widehat F}$</span></a>，且 <span class="mx">$\widehat d(x,y)=|x-y|_{\widehat F}$</span>。从原三角不等式取极限得延拓后的三角不等式；若原来满足<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">强三角不等式</a>，对 <span class="mx">$\max(|a_n|,|b_n|)$</span> 取极限（<span class="mx">$\max$</span> 为连续函数）也得延拓后的强三角不等式。</p><p>若 <span class="mx">$x=[a_n]\ne0$</span>，则充分大时 <span class="mx">$|a_n|\ge|x|_{\widehat F}/2&gt;0$</span>。由</p><div class="mx mx-d">$$|a_n^{-1}-a_m^{-1}|=\frac{|a_n-a_m|}{|a_n|\,|a_m|}$$</div><p>知最终逐项取逆仍为 Cauchy 列（前面有限项任选非零值），与原列的乘积最终等于 <span class="mx">$1$</span>，故其等价类是 <span class="mx">$x$</span> 的逆元。于是完备化具有<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域结构</a>。</p><p><strong>连续与唯一。</strong> 上述加法、乘法估计在延拓后仍成立：在任意点附近绝对值有界，所以二元运算连续；非零点附近绝对值另有正下界，逆元估计给出取逆连续性。由于 <span class="mx">$F$</span> 在完备化中<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>，任意 <span class="mx">$x,y$</span> 都可由 <span class="mx">$F$</span> 中的序列逼近，连续延拓的和与积只能是这些序列对应和与积的极限，故域结构唯一。与距离相容的绝对值只能是到零的距离。</p><p>对于任一其他给定的<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">度量完备化</a>，度量完备化定理给出唯一与嵌入相容的<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">满射等距映射</a>。沿其传递上述域运算及绝对值，可得同样的性质；稠密性与连续性保证该映射为<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a>，且唯一。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.metric-completion">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-completion.html">度量完备化</a>、<a href="def.complete.html">完备</a>、<a href="def.quotient-set.html">商集与等价类</a>、<a href="prop.metric-convergence-equiv.html">度量收敛与拓扑收敛</a>、<a href="thm.real-complete-metric.html">ℝ 是完备度量空间</a>、<a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a>、<a href="def.countable-choice.html">可数选择公理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.metric-completion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对 Cauchy 列取商，再用稠密性确定等距映射</div>
+<div data-conclusion="thm.metric-completion"><strong>结论</strong><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a> <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间"><span class="mx">$(X,d)$</span></a> 都有<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">度量完备化</a>。可取 <span class="mx">$X$</span> 中 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>的<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>为点，两列等价当且仅当对应项之间的距离<a class="pn-xlink" data-xlink="def.sequence-limit" href="def.sequence-limit.html" title="数列极限">趋于零</a>。距离和嵌入分别为</p><div class="mx mx-d">$$\widehat d([x_n],[y_n])=\lim_{n\to\infty}d(x_n,y_n),\qquad i(x)=[x,x,\ldots].$$</div><p>若度量空间 <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化"><span class="mx">$(Y,\rho)$</span></a> 连同 <span class="mx">$j:X\to Y$</span> 是另一个度量完备化，则存在唯一的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>等距映射 <span class="mx">$T:\widehat X\to Y$</span> 满足 <span class="mx">$T\circ i=j$</span>，其中 <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化"><span class="mx">$\widehat X$</span></a> 表示上述等价类组成的空间。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$X=\emptyset$</span>，则没有取值于 <span class="mx">$X$</span> 的序列，因而<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">商集</a>也是<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>。空空间<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>，且由<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密性</a>，任何另一<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">完备化</a>都只能是空空间。此时唯一的空映射满足要求。以下设 <span class="mx">$X$</span> 非空。</p><p><strong>构造距离。</strong> 对 <span class="mx">$X$</span> 中任意两个 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a> <span class="mx">$(x_n),(y_n)$</span>，由<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">三角不等式</a>，</p><div class="mx mx-d">$$|d(x_n,y_n)-d(x_m,y_m)|\le d(x_n,x_m)+d(y_n,y_m).$$</div><p>因此 <span class="mx">$(d(x_n,y_n))$</span> 是<a class="pn-xlink" data-xlink="def.cauchy-sequence" href="def.cauchy-sequence.html" title="Cauchy 列">实数 Cauchy 列</a>，由<a class="pn-xlink" data-xlink="thm.real-complete-metric" href="thm.real-complete-metric.html" title="ℝ 是完备度量空间">实数的完备性</a>知其极限存在。记此极限为 <span class="mx">$D(x,y)$</span>，这里 <span class="mx">$x,y$</span> 表示两列。由<a class="pn-xlink" data-xlink="prop.limit-arithmetic" href="prop.limit-arithmetic.html" title="极限的四则运算与保序性">极限的保序性</a>，<span class="mx">$D$</span> 非负且满足三角不等式，另有 <span class="mx">$D(x,x)=0$</span> 和 <span class="mx">$D(x,y)=D(y,x)$</span>。</p><p>令 <span class="mx">$x\sim y$</span> 表示 <span class="mx">$D(x,y)=0$</span>。以上性质说明这是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>，且</p><div class="mx mx-d">$$|D(x,y)-D(x',y')|\le D(x,x')+D(y,y').$$</div><p>故 <span class="mx">$D$</span> 在商集 <span class="mx">$\widehat X$</span> 上给出与代表无关的距离 <span class="mx">$\widehat d$</span>。距离为零恰好表示两列属于同一类。常值列给出的映射 <span class="mx">$i$</span> 保持距离，故为单射。</p><p><strong>稠密性与完备性。</strong> 给定 <span class="mx">$\xi=[x_n]$</span> 和 <span class="mx">$\varepsilon&gt;0$</span>，当 <span class="mx">$m,n$</span> 充分大时 <span class="mx">$d(x_m,x_n)&lt;\varepsilon/2$</span>。固定这样的 <span class="mx">$m$</span>，令 <span class="mx">$n\to\infty$</span> 得 <span class="mx">$\widehat d(i(x_m),\xi)\le\varepsilon/2$</span>，故 <span class="mx">$i(x_m)\to\xi$</span>。</p><p>若 <span class="mx">$(\xi_n)_{n\ge1}$</span> 是 <span class="mx">$\widehat X$</span> 中的 Cauchy 列，则由稠密性，每个集合 <span class="mx">$A_n=\{x\in X:\widehat d(i(x),\xi_n)&lt;1/n\}$</span> 都非空。由<a class="pn-xlink" data-xlink="def.countable-choice" href="def.countable-choice.html" title="可数选择公理">可数选择</a>，同时取 <span class="mx">$x_n\in A_n$</span>。由</p><div class="mx mx-d">$$d(x_m,x_n)\le 1/m+\widehat d(\xi_m,\xi_n)+1/n$$</div><p>可知 <span class="mx">$(x_n)$</span> 是 Cauchy 列。于是 <span class="mx">$i(x_n)\to[x_n]$</span>，再用三角不等式即得 <span class="mx">$\xi_n\to[x_n]$</span>。</p><p><strong>相容的等距映射。</strong> 在另一个完备化 <span class="mx">$(Y,\rho)$</span> 中，<span class="mx">$(j(x_n))$</span> 是 Cauchy 列。由 <span class="mx">$Y$</span> 的完备性，它有极限，再由 <a class="pn-xlink" data-xlink="prop.metric-convergence-equiv" href="prop.metric-convergence-equiv.html" title="度量收敛与拓扑收敛">度量收敛与拓扑收敛</a>，极限唯一，故可令 <span class="mx">$T([x_n])=\lim_n j(x_n)$</span>。由三角不等式，两个收敛列之间的距离趋于其极限之间的距离，故</p><div class="mx mx-d">$$\rho\bigl(\lim_n j(x_n),\lim_n j(y_n)\bigr)=\lim_n d(x_n,y_n).$$</div><p>于是 <span class="mx">$T$</span> 良定义且保持距离。取常值列得 <span class="mx">$T\circ i=j$</span>。任给 <span class="mx">$y\in Y$</span>，再由稠密性和可数选择取 <span class="mx">$x_n\in X$</span> 使 <span class="mx">$\rho(j(x_n),y)&lt;1/n$</span>，则 <span class="mx">$(x_n)$</span> 是 Cauchy 列且 <span class="mx">$T([x_n])=y$</span>。最后，任何相容的等距映射都必须把 <span class="mx">$i(x_n)$</span> 的极限送到 <span class="mx">$j(x_n)$</span> 的极限，故只能是 <span class="mx">$T$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.metric-completion-thm">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-completion.html">度量完备化</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较两个完备化时，等距映射必须与原空间的两次嵌入相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-completion-cauchy">
+  <div class="edge-line"><span class="edge-head"><a href="def.complete.html">完备</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作为新空间中点的代表，原空间的 Cauchy 列自身未必有极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-completion-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-set.html">商集与等价类</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把对应项间距离趋于零的各列归入同一个等价类。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-completion-real-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.sequence-limit.html">数列极限</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个等价类之间的距离，是代表列对应项的距离所成<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列的极限。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. K. Hunter and B. Nachtergaele, Applied Analysis (2000), Theorem 1.52, pp. 19–21</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">23 个</span></h2><ul class="sibs"><li><a href="def.relatively-compact.html">相对紧</a><span class="lay">layer 9</span></li><li><a href="def.metric-space.html">距离空间</a><span class="lay">layer 19</span></li><li><a href="def.lebesgue-number.html">Lebesgue 数</a><span class="lay">layer 20</span></li><li><a href="def.lipschitz.html">Lipschitz 映射</a><span class="lay">layer 20</span></li><li><a href="def.metric-cauchy-sequence.html">度量 Cauchy 列</a><span class="lay">layer 20</span></li><li><a href="def.metric-continuity.html">度量空间的连续</a><span class="lay">layer 20</span></li><li><a href="def.metric-convergence.html">度量收敛</a><span class="lay">layer 20</span></li><li><a href="def.totally-bounded.html">全有界</a><span class="lay">layer 20</span></li><li><a href="prop.metric-ball-basis.html">度量开球基与分离性</a><span class="lay">layer 20</span></li><li><a href="def.complete.html">完备</a><span class="lay">layer 21</span></li><li><a href="lem.lebesgue-number.html">Lebesgue 数引理</a><span class="lay">layer 21</span></li><li><a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a><span class="lay">layer 21</span></li><li><a href="prop.metric-convergence-equiv.html">度量收敛与拓扑收敛</a><span class="lay">layer 21</span></li><li><a href="prop.metric-subspace-topology.html">限制度量与子空间拓扑</a><span class="lay">layer 21</span></li><li><a href="def.metric-completion.html">度量完备化</a><span class="lay">layer 22</span></li><li><a href="prop.cauchy-subsequence-limit.html">Cauchy 列的子列极限</a><span class="lay">layer 22</span></li><li><a href="prop.compact-subset-closed.html">紧子集是闭的</a><span class="lay">layer 22</span></li><li><a href="prop.totally-bounded-subsequence.html">全有界的 Cauchy 子列判据</a><span class="lay">layer 22</span></li><li><a href="prop.complete-subspace.html">度量子空间的完备性与闭性</a><span class="lay">layer 23</span></li><li><a href="thm.metric-compact-equiv.html">紧的三个等价刻画</a><span class="lay">layer 23</span></li><li><a href="prop.relative-compactness-metric.html">相对紧的序列判据</a><span class="lay">layer 24</span></li><li><a href="prop.subset-compact-equiv.html">子集的紧性刻画</a><span class="lay">layer 24</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.metric-completion">在星图里打开「度量完备化定理」</a>　·　
+      <a href="../browse/topology.metric.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.metric-completion.md">Markdown 原文</a>　·　
+      <a href="thm.metric-completion.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.metric-completion</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

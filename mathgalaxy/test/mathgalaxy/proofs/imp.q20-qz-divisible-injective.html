@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>由有理数群可除及主理想整环判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有理数模整数群 + 可除群的商 + 内射等价于可除 ⟹ 有理数模整数群可除且内射。给定有理数 a 与非零整数 n ， n(a/n)=a ，故有理数加法群可除。由 prop.divisible-quotient，其商 mathbb Q/mathbb Z 可除；整数环是主理想整环，由…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.q20-qz-divisible-injective.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.injective.html#proofs">内射模与可除群</a><span class="sep">›</span><span aria-current="page">imp.q20-qz-divisible-injective</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.q20-qz-divisible-injective</code></p>
+  <h1>由有理数群可除及主理想整环判据</h1>
+  <p class="pf-rel big"><a href="../nodes/def.rational-mod-integer-group.html">有理数模整数群</a> <span class="op">+</span> <a href="../nodes/prop.divisible-quotient.html">可除群的商</a> <span class="op">+</span> <a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a> <span class="op">⟹</span> <a href="../nodes/prop.qz-divisible-injective.html">有理数模整数群可除且内射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.rational-mod-integer-group.html">有理数模整数群</a> <span class="an-en" lang="en">Group of rational numbers modulo the integers</span> <code>def.rational-mod-integer-group</code>
+  <div class="an-stm"><p>将<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>加法群 <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a> 作为<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a>加法群 <a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 的<a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群">子群</a>，定义商<a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$D=\mathbb Q/\mathbb Z$</span>。元素是陪集 <span class="mx">$a+\mathbb Z$</span>，其中 <span class="mx">$a\in\mathbb Q$</span>；加法由 <span class="mx">$(a+\mathbb Z)+(b+\mathbb Z)=(a+b)+\mathbb Z$</span> 给出。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.divisible-quotient.html">可除群的商</a> <span class="an-en" lang="en">Quotients of Divisible Groups</span> <code>prop.divisible-quotient</code>
+  <div class="an-stm"><p>若 <span class="mx">$D$</span> 是<a class="pn-xlink" data-xlink="def.divisible-group" href="../nodes/def.divisible-group.html" title="可除群">可除群</a>、<span class="mx">$H \subseteq D$</span> 是<a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群">子群</a>，则 <span class="mx">$D/H$</span> 可除。</p><p>更一般地，<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a>上<a class="pn-xlink" data-xlink="def.divisible-module" href="../nodes/def.divisible-module.html" title="可除模">可除模</a>的<a class="pn-xlink" data-xlink="def.quotient-module" href="../nodes/def.quotient-module.html" title="商模">商模</a>仍可除。在 <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ"><span class="mx">$\mathbb{Z}$</span></a> 上可除与<a class="pn-xlink" data-xlink="def.injective-module" href="../nodes/def.injective-module.html" title="内射模">内射</a>等价，所以 <span class="mx">$\mathbb{Z}$</span>-模中<a class="pn-xlink" data-xlink="def.projective-object" href="../nodes/def.projective-object.html" title="投射 / 内射对象">内射对象</a>的商仍内射。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a> <span class="an-en" lang="en">Injective and Divisible Modules over a PID</span> <code>thm.pid-injective-divisible</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong><a class="pn-xlink" data-xlink="def.pid" href="../nodes/def.pid.html" title="主理想整环">主理想整环</a></strong>（例如 <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ"><span class="mx">$\mathbb{Z}$</span></a> 或 <span class="mx">$k[x]$</span>），<span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模。则 <span class="mx">$M$</span> <a class="pn-xlink" data-xlink="def.injective-module" href="../nodes/def.injective-module.html" title="内射模">内射</a>，当且仅当 <span class="mx">$M$</span> 是<strong><a class="pn-xlink" data-xlink="def.divisible-module" href="../nodes/def.divisible-module.html" title="可除模">可除模</a></strong>，即</p><div class="mx mx-d">$$\forall a \ne 0,\ \forall y \in M,\ \exists x \in M, \qquad a x = y .$$</div><p>特别地：<span class="mx">$\mathbb{Z}$</span>-模内射当且仅当它是<a class="pn-xlink" data-xlink="def.divisible-group" href="../nodes/def.divisible-group.html" title="可除群">可除群</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.qz-divisible-injective.html">有理数模整数群可除且内射</a> <span class="an-en" lang="en">The group of rationals modulo the integers is divisible and injective</span> <code>prop.qz-divisible-injective</code>
+  <div class="an-stm"><div data-conclusion="prop.qz-divisible-injective"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.rational-mod-integer-group" href="../nodes/def.rational-mod-integer-group.html" title="有理数模整数群">有理数模整数群</a> 即加法群 <span class="mx">$\mathbb Q/\mathbb Z$</span> 可除，并作为<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>环上的模内射。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.qz-divisible-injective"><strong>Conclusion</strong><div lang="en"><p><a class="pn-xlink" data-xlink="def.rational-mod-integer-group" href="../nodes/def.rational-mod-integer-group.en.html" title="Group of rational numbers modulo the integers">Group of rational numbers modulo the integers</a>, namely the additive group <span class="mx">$\mathbb Q/\mathbb Z$</span>, is divisible and injective as a module over the <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integers</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Divisibility of the rationals and the principal ideal domain criterion</h3><div class="proof" lang="en"><p>Given a <a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.en.html" title="rationals">rational number</a> <span class="mx">$a$</span> and a nonzero <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integer</a> <span class="mx">$n$</span>, <span class="mx">$n(a/n)=a$</span>, so the additive group of rationals is divisible. By <a class="pn-xlink" data-xlink="prop.divisible-quotient" href="../nodes/prop.divisible-quotient.en.html" title="Divisible Quotients">Divisible Quotients</a>, its quotient <span class="mx">$\mathbb Q/\mathbb Z$</span> is divisible; the <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integers</a> form a principal ideal domain, so by <a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="../nodes/thm.pid-injective-divisible.en.html" title="Injective iff Divisible">Injective iff Divisible</a> it is an injective module over the integers.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>给定<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a> <span class="mx">$a$</span> 与非零<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，<span class="mx">$n(a/n)=a$</span>，故有理数加法群可除。由 <a class="pn-xlink" data-xlink="prop.divisible-quotient" href="../nodes/prop.divisible-quotient.html" title="可除群的商">可除群的商</a>，其商 <span class="mx">$\mathbb Q/\mathbb Z$</span> 可除；整数环是主理想整环，由 <a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="../nodes/thm.pid-injective-divisible.html" title="内射等价于可除">内射等价于可除</a>，它是内射整数模。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.q20-qz-divisible-injective">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.qz-divisible-injective.html#e-imp.q20-qz-divisible-injective">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.injective.html#proofs">内射模与可除群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.q20-qz-divisible-injective.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

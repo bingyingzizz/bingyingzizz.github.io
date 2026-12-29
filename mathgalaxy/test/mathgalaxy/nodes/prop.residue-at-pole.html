@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>极点处的留数公式（Residue Formula at a Pole） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 a 是 f 的 m 阶极点。写成 f(z)=ψ(z)/(z-a)^m ，其中 ψ 在 a 的邻域全纯且 ψ(a)≠0 。则 Res(f,a)=fracψ^(m-1)(a)(m-1)!. 一阶极点时 Res(f,a)=limz→ a(z-a)f(z)=ψ(a) ，二阶极点时 Res(f,a)=ψ'(a) 。 若… · English: Residue Formula at a Pole">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.residue-at-pole.html">
+<link rel="alternate" type="text/markdown" href="prop.residue-at-pole.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.residue-at-pole.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.residue-at-pole.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.residue-at-pole.html">
+<link rel="alternate" hreflang="x-default" href="prop.residue-at-pole.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="极点处的留数公式（Residue Formula at a Pole） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 a 是 f 的 m 阶极点。写成 f(z)=ψ(z)/(z-a)^m ，其中 ψ 在 a 的邻域全纯且 ψ(a)≠0 。则 Res(f,a)=fracψ^(m-1)(a)(m-1)!. 一阶极点时 Res(f,a)=limz→ a(z-a)f(z)=ψ(a) ，二阶极点时 Res(f,a)=ψ'(a) 。 若… · English: Residue Formula at a Pole">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.residue-at-pole.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3E7FB8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.residue-at-pole.html#concept","name":"极点处的留数公式","alternateName":"Residue Formula at a Pole","description":"设 a 是 f 的 m 阶极点。写成 f(z)=ψ(z)/(z-a)^m ，其中 ψ 在 a 的邻域全纯且 ψ(a)≠0 。则 Res(f,a)=fracψ^(m-1)(a)(m-1)!. 一阶极点时 Res(f,a)=limz→ a(z-a)f(z)=ψ(a) ，二阶极点时 Res(f,a)=ψ'(a) 。 若…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.residue-at-pole.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 留数, 极点"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"留数与辐角原理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.residue.html"},{"@type":"ListItem","position":4,"name":"极点处的留数公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.residue-at-pole.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3E7FB8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.residue.html">留数与辐角原理</a><span class="sep">›</span><span aria-current="page">极点处的留数公式</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.residue-at-pole.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>极点处的留数公式<span class="en" lang="en">Residue Formula at a Pole</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.residue-at-pole">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.residue-at-pole.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 45</li><li>复变函数</li><li>留数与辐角原理</li></ul>
+    <p class="idline"><code>prop.residue-at-pole</code> · 命题 · 留数 · 极点</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的 <span class="mx">$m$</span> 阶<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>。写成 <span class="mx">$f(z)=\psi(z)/(z-a)^m$</span>，其中 <span class="mx">$\psi$</span> 在 <span class="mx">$a$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a><a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>且 <span class="mx">$\psi(a)\ne0$</span>。则</p><a class="pn-xlink" data-xlink="def.residue" href="def.residue.html" title="留数"><div class="mx mx-d">$$\operatorname{Res}(f,a)=\frac{\psi^{(m-1)}(a)}{(m-1)!}.$$</div></a><p>一阶极点时 <span class="mx">$\operatorname{Res}(f,a)=\lim_{z\to a}(z-a)f(z)=\psi(a)$</span>，二阶极点时 <span class="mx">$\operatorname{Res}(f,a)=\psi'(a)$</span>。</p><p>若 <span class="mx">$p,q$</span> 在 <span class="mx">$a$</span> 附近全纯，<span class="mx">$p(a)\ne0$</span> 且 <span class="mx">$q$</span> 在 <span class="mx">$a$</span> 有<a class="pn-xlink" data-xlink="prop.zero-isolated" href="prop.zero-isolated.html" title="零点的孤立性与阶">一阶零点</a>，则 <span class="mx">$\operatorname{Res}(p/q,a)=p(a)/q'(a)$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.residue.html">留数</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>阶数至少为二时不能只取极限。例如 <span class="mx">$f(z)=1/z^2$</span> 的<a class="pn-xlink" data-xlink="def.residue" href="def.residue.html" title="留数">留数</a>为零，而 <span class="mx">$zf(z)$</span> 在原点趋于无穷远点。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Suppose <span class="mx">$a$</span> is a <a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.en.html" title="Isolated Singularity">pole</a> of <span class="mx">$f$</span> of order <span class="mx">$m$</span>. Write <span class="mx">$f(z)=\psi(z)/(z-a)^m$</span>, where <span class="mx">$\psi$</span> is <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.en.html" title="Holomorphic Function">holomorphic</a> in a <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">neighborhood</a> of <span class="mx">$a$</span> and <span class="mx">$\psi(a)\ne0$</span>. Then</p><a class="pn-xlink" data-xlink="def.residue" href="def.residue.en.html" title="Residue"><div class="mx mx-d">$$\operatorname{Res}(f,a)=\frac{\psi^{(m-1)}(a)}{(m-1)!}.$$</div></a><p>For a simple pole, <span class="mx">$\operatorname{Res}(f,a)=\lim_{z\to a}(z-a)f(z)=\psi(a)$</span>; for a double pole, <span class="mx">$\operatorname{Res}(f,a)=\psi'(a)$</span>.</p><p>If <span class="mx">$p,q$</span> are both holomorphic near <span class="mx">$a$</span>, <span class="mx">$p(a)\ne0$</span>, and <span class="mx">$q$</span> has a <a class="pn-xlink" data-xlink="prop.zero-isolated" href="prop.zero-isolated.en.html" title="isolated zeros and their order">simple zero</a> at <span class="mx">$a$</span>, then <span class="mx">$\operatorname{Res}(p/q,a)=p(a)/q'(a)$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>At a <a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.en.html" title="Isolated Singularity">pole</a> of order at least two, the simple-pole limit formula does not apply. For instance, the <a class="pn-xlink" data-xlink="def.residue" href="def.residue.en.html" title="Residue">residue</a> of <span class="mx">$f(z)=1/z^2$</span> is zero, while <span class="mx">$zf(z)$</span> tends to the point at infinity as the variable tends to zero.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.integral-trig">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.residue.html">留数定理</a> <span class="plus">+</span> <a href="prop.complex-exp-polar.html">复指数的极坐标表示与周期</a> <span class="plus">+</span> <a href="def.contour-integral.html">复围道积分</a> <span class="plus">+</span> <a href="prop.trig-derivatives.html">正弦与余弦的复导数</a> <span class="arrow">⟹</span> <a href="thm.integral-trig.html">三角有理函数的积分</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.integral-trig.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">留数定理 <span class="mx">$\implies$</span> 三角有理函数的积分</div>
+<div data-conclusion="thm.integral-trig"><strong>结论</strong><div lang="zh-CN"><p>将 <span class="mx">$\cos\theta$</span>、<span class="mx">$\sin\theta$</span> 的有理式在整圈上的积分用 <a class="pn-xlink" data-xlink="prop.complex-exp-polar" href="prop.complex-exp-polar.html" title="复指数的极坐标表示与周期"><span class="mx">$z = e^{i\theta}$</span></a> 换成单位圆上的<a class="pn-xlink" data-xlink="def.contour-integral" href="def.contour-integral.html" title="复围道积分">围道积分</a>，就化成了<a class="pn-xlink" data-xlink="def.residue" href="def.residue.html" title="留数">留数</a>计算。</p><p>设 <span class="mx">$R(u, v)$</span> 是 <span class="mx">$u, v$</span> 的有理函数，且存在一种分式表示使分母在整个实单位圆上非零。则</p><div class="mx mx-d">$$\int_0^{2\pi} R(\cos\theta, \sin\theta)\,\mathrm{d}\theta = \oint_{|z| = 1} R\left( \frac{z + z^{-1}}{2},\ \frac{z - z^{-1}}{2 i} \right) \frac{\mathrm{d}z}{i z}.$$</div></div></div>
+  <div class="proof"><p><strong>第一步：代换。</strong> 令 <a class="pn-xlink" data-xlink="prop.complex-exp-polar" href="prop.complex-exp-polar.html" title="复指数的极坐标表示与周期"><span class="mx">$z = e^{i\theta}$</span></a>，<span class="mx">$\theta$</span> 从 <span class="mx">$0$</span> 走到 <span class="mx">$2\pi$</span> 时 <span class="mx">$z$</span> 逆时针走完单位圆一圈。此时</p><div class="mx mx-d">$$\cos\theta = \frac{z + z^{-1}}{2}, \qquad \sin\theta = \frac{z - z^{-1}}{2 i}, \qquad \mathrm{d}\theta = \frac{\mathrm{d}z}{i z}.$$</div><p><strong>第二步：化成有理函数的<a class="pn-xlink" data-xlink="def.contour-integral" href="def.contour-integral.html" title="复围道积分">围道积分</a>。</strong> 代入得</p><div class="mx mx-d">$$\int_0^{2\pi} R(\cos\theta, \sin\theta)\,\mathrm{d}\theta = \oint_{|z| = 1} R\left( \frac{z + z^{-1}}{2}, \frac{z - z^{-1}}{2i} \right)\frac{\mathrm{d}z}{i z},$$</div><p>被积函数是 <span class="mx">$z$</span> 的有理函数（<span class="mx">$z^{\pm 1}$</span> 经有限次加、减、乘、除得到）。取题设中分母在实单位圆上非零的表示。当 <span class="mx">$|z|=1$</span> 时，代入的两个变量正是 <span class="mx">$\cos\theta,\sin\theta$</span>，而 <span class="mx">$iz\ne0$</span>，所以新分母也不为零。</p><p><strong>第三步：用<a class="pn-xlink" data-xlink="thm.residue" href="thm.residue.html" title="留数定理">留数定理</a>。</strong> 把代换后的被积函数记作 <span class="mx">$g(z)$</span>。由上一步，<span class="mx">$g$</span> 在单位圆上无<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>，故积分 <span class="mx">$= 2\pi i \sum_{|a_k| &lt; 1} \operatorname{Res}(g, a_k)$</span>，只对<strong>圆内</strong>的极点求和。</p><p><strong>第四步：检验一个算例。</strong> 对 <span class="mx">$a &gt; 1$</span>，代换后</p><div class="mx mx-d">$$\int_0^{2\pi}\frac{\mathrm{d}\theta}{a + \cos\theta} = \frac{2}{i}\oint_{|z|=1}\frac{\mathrm{d}z}{z^2 + 2az + 1}.$$</div><p>分母的两个实根中，较小者小于负一，而两根之积为 <span class="mx">$1$</span>，故恰有一根 <span class="mx">$z_{+} = -a + \sqrt{a^2 - 1}$</span> 在圆内。由<a class="pn-xlink" data-xlink="prop.residue-at-pole" href="prop.residue-at-pole.html" title="极点处的留数公式">极点留数公式</a>，圆内单极点处的<a class="pn-xlink" data-xlink="def.residue" href="def.residue.html" title="留数">留数</a>等于分母导数在该点取值的倒数，即 <span class="mx">$\dfrac{1}{2\sqrt{a^2 - 1}}$</span>。</p><p>于是积分 <span class="mx">$= \dfrac{2}{i}\cdot\dfrac{2\pi i}{2\sqrt{a^2 - 1}} = \dfrac{2\pi}{\sqrt{a^2 - 1}}$</span>。</p><p>∎</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.residue-pole">
+  <div class="edge-line"><span class="edge-head"><a href="prop.laurent-singularity.html">Laurent 主部判别孤立奇点</a>、<a href="prop.residue-laurent-coefficient.html">留数与 Laurent 展开的负一次项</a>、<a href="def.laurent-series.html">Laurent 级数</a>、<a href="thm.taylor-complex.html">全纯函数的 Taylor 展开</a>、<a href="thm.laurent.html">Laurent 展开定理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.residue-pole.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">留数等于 Laurent 系数 <span class="mx">$c_{-1}$</span> + <span class="mx">$\psi$</span> 的 Taylor 展开 <span class="mx">$\implies$</span> 极点留数公式</div>
+<div data-conclusion="prop.residue-at-pole"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的 <span class="mx">$m$</span> 阶<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>。写成 <span class="mx">$f(z)=\psi(z)/(z-a)^m$</span>，其中 <span class="mx">$\psi$</span> 在 <span class="mx">$a$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a><a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>且 <span class="mx">$\psi(a)\ne0$</span>。则</p><a class="pn-xlink" data-xlink="def.residue" href="def.residue.html" title="留数"><div class="mx mx-d">$$\operatorname{Res}(f,a)=\frac{\psi^{(m-1)}(a)}{(m-1)!}.$$</div></a><p>一阶极点时 <span class="mx">$\operatorname{Res}(f,a)=\lim_{z\to a}(z-a)f(z)=\psi(a)$</span>，二阶极点时 <span class="mx">$\operatorname{Res}(f,a)=\psi'(a)$</span>。</p><p>若 <span class="mx">$p,q$</span> 在 <span class="mx">$a$</span> 附近全纯，<span class="mx">$p(a)\ne0$</span> 且 <span class="mx">$q$</span> 在 <span class="mx">$a$</span> 有<a class="pn-xlink" data-xlink="prop.zero-isolated" href="prop.zero-isolated.html" title="零点的孤立性与阶">一阶零点</a>，则 <span class="mx">$\operatorname{Res}(p/q,a)=p(a)/q'(a)$</span>。</p></div></div>
+  <div class="proof"><p><strong>把 <span class="mx">$\psi$</span> 展开。</strong> <span class="mx">$\psi$</span> 在 <span class="mx">$a$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a><a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>，由 <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.html" title="全纯函数的 Taylor 展开">Taylor 展开定理</a>，</p><div class="mx mx-d" data-mg-linked-tex="\psi(z) = \sum_{k=0}^{\infty}\frac{\psi^{(k)}(a)}{\href{def.factorial.html}{k!}}(z - a)^k." data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$\psi(z) = \sum_{k=0}^{\infty}\frac{\psi^{(k)}(a)}{k!}(z - a)^k.$$</div><p><strong>除以 <span class="mx">$(z - a)^m$</span>。</strong></p><div class="mx mx-d" data-mg-linked-tex="f(z) = \frac{\psi(z)}{(z - a)^m} = \sum_{k=0}^{\infty}\frac{\psi^{(k)}(a)}{\href{def.factorial.html}{k!}}(z - a)^{k - m}." data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$f(z) = \frac{\psi(z)}{(z - a)^m} = \sum_{k=0}^{\infty}\frac{\psi^{(k)}(a)}{k!}(z - a)^{k - m}.$$</div><p>这是一个以 <span class="mx">$a$</span> 为中心的 <a class="pn-xlink" data-xlink="def.laurent-series" href="def.laurent-series.html" title="Laurent 级数">Laurent 级数</a>（在 <span class="mx">$0 &lt; |z - a| &lt; \varepsilon$</span> 内成立），而且它就是 <span class="mx">$f$</span> 的 Laurent 级数 —— 因为 <a class="pn-xlink" data-xlink="thm.laurent" href="thm.laurent.html" title="Laurent 展开定理">Laurent 系数</a>由积分公式唯一确定。</p><p><strong>读 <span class="mx">$c_{-1}$</span>。</strong> 幂次 <span class="mx">$k - m = -1$</span> 当且仅当 <span class="mx">$k = m - 1$</span>，对应的系数是</p><div class="mx mx-d" data-mg-linked-tex="c_{-1} = \frac{\psi^{(m-1)}(a)}{\href{def.factorial.html}{(m-1)!}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$c_{-1} = \frac{\psi^{(m-1)}(a)}{(m-1)!}.$$</div><p>由 <a class="pn-xlink" data-xlink="prop.residue-laurent-coefficient" href="prop.residue-laurent-coefficient.html" title="留数与 Laurent 展开的负一次项">留数与 Laurent 展开的负一次项</a>，<a class="pn-xlink" data-xlink="def.residue" href="def.residue.html" title="留数"><span class="mx">$\operatorname{Res}(f, a) = c_{-1}$</span></a>，即得所求。</p><p><strong><span class="mx">$m = 1$</span> 的化简。</strong> <span class="mx">$\operatorname{Res}(f, a) = \psi(a) = \lim_{z \to a}(z - a)f(z)$</span>（<span class="mx">$\psi$</span> 连续）。</p><p>若写成 <span class="mx">$f = p/q$</span>、<span class="mx">$p(a) \ne 0$</span>、<span class="mx">$q$</span> 在 <span class="mx">$a$</span> 有<a class="pn-xlink" data-xlink="prop.zero-isolated" href="prop.zero-isolated.html" title="零点的孤立性与阶">一阶零点</a>，则 <span class="mx">$\psi = p/(q/(z - a)) \to p(a)/q'(a)$</span>。</p><p>∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.rework30-factorial-residue-at-pole">
+  <div class="edge-line"><span class="edge-head"><a href="def.factorial.html">阶乘</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>高阶极点<a class="pn-xlink" data-xlink="def.residue" href="def.residue.html" title="留数">留数</a>公式的分母是<a class="pn-xlink" data-xlink="def.factorial" href="def.factorial.html" title="阶乘">阶乘</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.residue-to-residue-at-pole">
+  <div class="edge-line"><span class="edge-head"><a href="def.residue.html">留数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从极点处分出的全纯因子中提取对应负一次幂的系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.residue-pole-isolated">
+  <div class="edge-line"><span class="edge-head"><a href="def.isolated-singularity.html">孤立奇点及其分类</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公式的前提是「<span class="mx">$a$</span> 是 <span class="mx">$m$</span> 阶极点」，而「<span class="mx">$m$</span> 阶极点」是按孤立奇点的分类定义的。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>王晓光《复变函数》，高等教育出版社，2025，§23.1</li><li>Ahlfors, Complex Analysis, 3rd ed., Ch. 4, §5.1, pp. 150–151（极点处的留数与展开系数，导数公式由 Taylor 展开推出）</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">留数是怎么算出来的</span><span class="also">也看 <a href="def.residue.html">留数</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">15 个</span></h2><ul class="sibs"><li><a href="def.residue.html">留数</a><span class="lay">layer 25</span></li><li><a href="lem.jordan.html">Jordan 引理</a><span class="lay">layer 37</span></li><li><a href="prop.residue-radius-independent.html">留数与积分圆周的半径无关</a><span class="lay">layer 40</span></li><li><a href="thm.residue.html">留数定理</a><span class="lay">layer 41</span></li><li><a href="prop.residue-laurent-coefficient.html">留数与 Laurent 展开的负一次项</a><span class="lay">layer 42</span></li><li><a href="prop.residue-sum-sphere.html">有限点与无穷远点的留数和</a><span class="lay">layer 42</span></li><li><a href="thm.integral-rational.html">实轴上有理函数的积分</a><span class="lay">layer 42</span></li><li><a href="prop.residue-primitive.html">去心圆盘上的原函数判据</a><span class="lay">layer 43</span></li><li><a href="thm.argument-principle.html">辐角原理</a><span class="lay">layer 45</span></li><li><a href="thm.integral-trig.html">三角有理函数的积分</a><span class="lay">layer 46</span></li><li><a href="thm.mittag-leffler.html">Mittag-Leffler 定理</a><span class="lay">layer 46</span></li><li><a href="thm.rouche.html">Rouché 定理</a><span class="lay">layer 46</span></li><li><a href="prop.mittag-leffler-solution-space.html">Mittag-Leffler 解的差</a><span class="lay">layer 47</span></li><li><a href="thm.hurwitz.html">Hurwitz 定理</a><span class="lay">layer 47</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.residue-at-pole">在星图里打开「极点处的留数公式」</a>　·　
+      <a href="../browse/analysis.residue.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.residue-at-pole.md">Markdown 原文</a>　·　
+      <a href="prop.residue-at-pole.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.residue-at-pole</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

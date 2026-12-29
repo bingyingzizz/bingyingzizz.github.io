@@ -1,0 +1,15 @@
+# finitely additive　`def.finitely-additive`
+English entry · root `../`
+[in graph](../#n=def.finitely-additive)　·　[Chinese page (authoritative)](./def.finitely-additive.md)
+
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
+
+layer 21 · definition · cluster Constructing Measures (`analysis.measure`) · Functions of a Real Variable / Mathematical Analysis
+
+## Statement · **draft**
+Let $\mathcal M$ be a nonempty ring or algebra of sets on $X$, $\mu:\mathcal M\to[0,+\infty]$. If $\mu(\emptyset)=0$ and for arbitrary disjoint $A,B\in\mathcal M$,
+
+$$\mu(A\cup B)=\mu(A)+\mu(B),$$
+
+> continued in nodes/def.finitely-additive.en.2.md

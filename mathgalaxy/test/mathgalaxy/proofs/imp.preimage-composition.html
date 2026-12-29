@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分别展开像与原像的定义 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：映射 + 像与原像 + 外延公理 ⟹ 复合映射的像与原像。对 z∈ Z ，存在 x∈ A 使 z=g(f(x)) 当且仅当存在 y∈ f(A) 使 z=g(y) 。正向取 y=f(x) ，反向用 y∈ f(A) 的见证 x 。对 x∈ X ，有 g(f(x))∈ C 当且仅当 f(…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.preimage-composition.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.rel.html#proofs">关系与函数</a><span class="sep">›</span><span aria-current="page">imp.preimage-composition</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.preimage-composition</code></p>
+  <h1>分别展开像与原像的定义</h1>
+  <p class="pf-rel big"><a href="../nodes/def.function.html">映射</a> <span class="op">+</span> <a href="../nodes/def.preimage.html">像与原像</a> <span class="op">+</span> <a href="../nodes/ax.ext.html">外延公理</a> <span class="op">⟹</span> <a href="../nodes/prop.preimage-composition.html">复合映射的像与原像</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.function.html">映射</a> <span class="an-en" lang="en">Mapping</span> <code>def.function</code>
+  <div class="an-stm"><p>设 <span class="mx">$A,B$</span> 是集合。<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">关系</a> <span class="mx">$f\subseteq A\times B$</span> 称为从 <span class="mx">$A$</span> 到 <span class="mx">$B$</span> 的<strong>映射</strong>，记作 <span class="mx">$f:A\to B$</span>，若每个 <span class="mx">$a\in A$</span> 恰对应一个 <span class="mx">$b\in B$</span>，即</p><div class="mx mx-d">$$(\forall a\in A)(\exists! b\in B)\ (a,b)\in f.$$</div><p>记这个 <span class="mx">$b$</span> 为 <span class="mx">$f(a)$</span>。称 <span class="mx">$A$</span> 为定义域，<span class="mx">$B$</span> 为陪域。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.preimage.html">像与原像</a> <span class="an-en" lang="en">Image and preimage</span> <code>def.preimage</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$f:X\to Y$</span></a> 为<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a>。对 <span class="mx">$A\subseteq X$</span> 和 <span class="mx">$B\subseteq Y$</span>，分别定义<strong>像</strong>与<strong>原像</strong></p><div class="mx mx-d">$$f(A)=\{f(x):x\in A\},\qquad f^{-1}(B)=\{x\in X:f(x)\in B\}.$$</div><p>其中 <span class="mx">$f(A)\subseteq Y$</span>，<span class="mx">$f^{-1}(B)\subseteq X$</span>。单点集的原像 <span class="mx">$f^{-1}(\{y\})$</span> 称为 <span class="mx">$f$</span> 在 <span class="mx">$y$</span> 上的<strong>纤维</strong>。</p></div></li><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.ext.html">外延公理</a> <span class="an-en" lang="en">Extensionality</span> <code>ax.ext</code>
+  <div class="an-stm"><p>集合由它的元素唯一决定：</p><div class="mx mx-d">$$\forall A \forall B [ \forall x ( x \in A \leftrightarrow  x \in B ) \to A = B ]$$</div><p>反方向（<span class="mx">$A = B \to$</span> 元素完全相同）由等词逻辑自动成立，所以常写成 <span class="mx">$\leftrightarrow$</span>。 这条公理保证了「用条件刻画集合」时结果是唯一的，因此 <span class="mx">$\{ x \in A : \varphi (x) \}$</span> 这种写法不会产生歧义。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.preimage-composition.html">复合映射的像与原像</a> <span class="an-en" lang="en">Images and preimages of composite maps</span> <code>prop.preimage-composition</code>
+  <div class="an-stm"><div data-conclusion="prop.preimage-composition"><div lang="zh-CN"><p>设 <span class="mx">$f:X\to Y$</span>，<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$g:Y\to Z$</span></a>。对 <span class="mx">$A\subseteq X$</span>、<span class="mx">$C\subseteq Z$</span>，有</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><div class="mx mx-d">$$(g\circ f)(A)=g(f(A)),\qquad (g\circ f)^{-1}(C)=f^{-1}(g^{-1}(C)).$$</div></a></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.preimage-composition"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$f:X\to Y$</span> and <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.en.html" title="mapping"><span class="mx">$g:Y\to Z$</span></a>. For <span class="mx">$A\subseteq X$</span> and <span class="mx">$C\subseteq Z$</span>, we have</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage"><div class="mx mx-d">$$(g\circ f)(A)=g(f(A)),\qquad (g\circ f)^{-1}(C)=f^{-1}(g^{-1}(C)).$$</div></a></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Expand the definitions of image and preimage separately</h3><div class="proof" lang="en"><p>For <span class="mx">$z\in Z$</span>, there exists <span class="mx">$x\in A$</span> such that <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.en.html" title="mapping"><span class="mx">$z=g(f(x))$</span></a> if and only if there exists <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage"><span class="mx">$y\in f(A)$</span></a> such that <span class="mx">$z=g(y)$</span>. In the forward direction take <span class="mx">$y=f(x)$</span>. In the reverse direction, since <span class="mx">$y\in f(A)$</span>, take a witness <span class="mx">$x$</span> for this membership. For <span class="mx">$x\in X$</span>, <span class="mx">$g(f(x))\in C$</span> holds if and only if <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage"><span class="mx">$f(x)\in g^{-1}(C)$</span></a>, that is, <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage"><span class="mx">$x\in f^{-1}(g^{-1}(C))$</span></a>. The <a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.en.html" title="extensionality">axiom of extensionality</a> gives both identities.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对 <span class="mx">$z\in Z$</span>，存在 <span class="mx">$x\in A$</span> 使 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$z=g(f(x))$</span></a> 当且仅当存在 <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><span class="mx">$y\in f(A)$</span></a> 使 <span class="mx">$z=g(y)$</span>。正向取 <span class="mx">$y=f(x)$</span>，反向用 <span class="mx">$y\in f(A)$</span> 的见证 <span class="mx">$x$</span>。对 <span class="mx">$x\in X$</span>，有 <span class="mx">$g(f(x))\in C$</span> 当且仅当 <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><span class="mx">$f(x)\in g^{-1}(C)$</span></a>，即 <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><span class="mx">$x\in f^{-1}(g^{-1}(C))$</span></a>。据<a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.html" title="外延公理">外延公理</a>得两式。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.preimage-composition">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.preimage-composition.html#e-imp.preimage-composition">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.rel.html#proofs">关系与函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.preimage-composition.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

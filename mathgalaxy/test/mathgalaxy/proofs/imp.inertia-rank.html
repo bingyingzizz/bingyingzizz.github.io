@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在标准形上数非零方向 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：惯性定理 + 双线性型的坐标与合同换基 ⟹ 惯性指数与秩、定性。由 Sylvester 惯性定理，合同换基后的矩阵有 p+q 个非零对角元，其余列为零。合同保持秩，得到秩公式。新坐标中的二次型是前 p 个平方之和减去接下来 q 个平方之和。每个负号都给出一个负值方向，每个零坐标方向…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.inertia-rank.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.multilinear.html#proofs">多重线性与张量</a><span class="sep">›</span><span aria-current="page">imp.inertia-rank</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.inertia-rank</code></p>
+  <h1>在标准形上数非零方向</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.sylvester-law-inertia.html">惯性定理</a> <span class="op">+</span> <a href="../nodes/prop.form-coordinates.html">双线性型的坐标与合同换基</a> <span class="op">⟹</span> <a href="../nodes/cor.inertia-rank.html">惯性指数与秩、定性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.sylvester-law-inertia.html">惯性定理</a> <span class="an-en" lang="en">Sylvester’s law of inertia</span> <code>thm.sylvester-law-inertia</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 为 <span class="mx">$n$</span> 阶实对称矩阵，<span class="mx" data-mg-linked-tex="Q(x)=\href{../nodes/def.transpose.html}{x^{\mathsf T}}Ax" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.transpose.html&quot;,&quot;target&quot;:&quot;def.transpose&quot;}]">$Q(x)=x^{\mathsf T}Ax$</span> 的正、<a class="pn-xlink" data-xlink="def.inertia-index" href="../nodes/def.inertia-index.html" title="惯性指数">负惯性指数</a>分别为 <span class="mx">$p,q$</span>。则 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.congruent-matrices" href="../nodes/def.congruent-matrices.html" title="合同矩阵">合同</a>于</p><div class="mx mx-d">$$\operatorname{diag}(I_p,-I_q,0_{n-p-q}).$$</div><p>同阶实对称矩阵合同当且仅当正、负惯性指数分别相等。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.form-coordinates.html">双线性型的坐标与合同换基</a> <span class="an-en" lang="en">Coordinates of bilinear forms and congruent change of basis</span> <code>prop.form-coordinates</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 为域 <span class="mx">$K$</span> 上的有限维<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a>。设<a class="pn-xlink" data-xlink="def.bilinear-form" href="../nodes/def.bilinear-form.html" title="双线性型">双线性型</a> <span class="mx">$\beta$</span> 在基 <span class="mx">$E$</span> 下的矩阵为 <span class="mx">$A$</span>。若 <span class="mx">$x,y$</span> 的坐标列为 <span class="mx">$X,Y$</span>，则 <span class="mx" data-mg-linked-tex="\beta(x,y)=\href{../nodes/def.transpose.html}{X^{\mathsf T}}AY" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.transpose.html&quot;,&quot;target&quot;:&quot;def.transpose&quot;}]">$\beta(x,y)=X^{\mathsf T}AY$</span>。以 <a class="pn-xlink" data-xlink="def.transpose" href="../nodes/def.transpose.html" title="转置"><span class="mx">$P^{\mathsf T}$</span></a> 表示<a class="pn-xlink" data-xlink="thm.change-of-basis" href="../nodes/thm.change-of-basis.html" title="基变换与相似">换基矩阵</a> <span class="mx">$P$</span> 的<a class="pn-xlink" data-xlink="def.transpose" href="../nodes/def.transpose.html" title="转置">转置</a>。换到基 <span class="mx">$EP$</span> 后矩阵为 <span class="mx" data-mg-linked-tex="\href{../nodes/def.transpose.html}{P^{\mathsf T}}AP" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.transpose.html&quot;,&quot;target&quot;:&quot;def.transpose&quot;}]">$P^{\mathsf T}AP$</span>。<a class="pn-xlink" data-xlink="def.congruent-matrices" href="../nodes/def.congruent-matrices.html" title="合同矩阵">合同</a>保持<a class="pn-xlink" data-xlink="def.rank" href="../nodes/def.rank.html" title="秩">秩</a>、对称性和交错性。同样记 <span class="mx">$A$</span> 的转置为 <a class="pn-xlink" data-xlink="def.transpose" href="../nodes/def.transpose.html" title="转置"><span class="mx">$A^{\mathsf T}$</span></a>。<a class="pn-xlink" data-xlink="def.alternating-form" href="../nodes/def.alternating-form.html" title="交错型">交错型</a>恰对应对角元为零且 <span class="mx" data-mg-linked-tex="\href{../nodes/def.transpose.html}{A^{\mathsf T}}=-A" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.transpose.html&quot;,&quot;target&quot;:&quot;def.transpose&quot;}]">$A^{\mathsf T}=-A$</span> 的矩阵。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.inertia-rank.html">惯性指数与秩、定性</a> <span class="an-en" lang="en">Inertia indices, rank and definiteness</span> <code>cor.inertia-rank</code>
+  <div class="an-stm"><div data-conclusion="cor.inertia-rank"><div lang="zh-CN"><p>设 <span class="mx">$n$</span> 阶实对称矩阵 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.inertia-index" href="../nodes/def.inertia-index.html" title="惯性指数">惯性指数</a>为 <span class="mx">$(p,q)$</span>。则 <span class="mx" data-mg-linked-tex="\href{../nodes/def.rank.html}{\operatorname{rank}A}=p+q" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;}]">$\operatorname{rank}A=p+q$</span>。它<a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="../nodes/def.positive-definite-matrix.html" title="正定矩阵">正定</a>当且仅当 <span class="mx">$p=n$</span>，<a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="../nodes/def.positive-definite-matrix.html" title="正定矩阵">半正定</a>当且仅当 <span class="mx">$q=0$</span>，不定当且仅当 <span class="mx">$p,q$</span> 都非零。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="cor.inertia-rank"><strong>Conclusion</strong><div lang="en"><p>Let a real symmetric matrix of order <span class="mx">$n$</span>, denoted <span class="mx">$A$</span>, have inertia indices <span class="mx">$(p,q)$</span>. Then <span class="mx" data-mg-linked-tex="\href{../nodes/def.rank.en.html}{\operatorname{rank}A}=p+q" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.rank.en.html&quot;,&quot;target&quot;:&quot;def.rank&quot;}]">$\operatorname{rank}A=p+q$</span>. It is <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="../nodes/def.positive-definite-matrix.en.html" title="Positive Definite Matrix">positive definite</a> if and only if <span class="mx">$p=n$</span>, <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="../nodes/def.positive-definite-matrix.en.html" title="Positive Definite Matrix">positive semidefinite</a> if and only if <span class="mx">$q=0$</span>, and indefinite if and only if <span class="mx">$p,q$</span> are both nonzero.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Counting nonzero diagonal entries in the normal form</h3><div class="proof" lang="en"><p>By Sylvester&#39;s law of inertia, the matrix after a congruence change of basis has <span class="mx">$p+q$</span> nonzero diagonal entries, and all remaining columns vanish. Congruence preserves rank, proving the rank formula. In the new coordinates the quadratic form is the sum of the first <span class="mx">$p$</span> squares minus the sum of the next <span class="mx">$q$</span> squares. Each minus sign gives a direction of negative value, and each coordinate direction in the zero block gives a nonzero vector with value zero. Hence nonnegativity everywhere requires exactly the absence of minus signs, while strict positivity for nonzero vectors also requires the absence of a zero block. Both positive and negative values occur exactly when both signs occur.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.sylvester-law-inertia" href="../nodes/thm.sylvester-law-inertia.html" title="惯性定理">Sylvester 惯性定理</a>，<a class="pn-xlink" data-xlink="prop.form-coordinates" href="../nodes/prop.form-coordinates.html" title="双线性型的坐标与合同换基">合同换基</a>后的矩阵有 <span class="mx">$p+q$</span> 个非零对角元，其余列为零。<a class="pn-xlink" data-xlink="prop.form-coordinates" href="../nodes/prop.form-coordinates.html" title="双线性型的坐标与合同换基">合同保持秩</a>，得到秩公式。新坐标中的<a class="pn-xlink" data-xlink="def.quadratic-form" href="../nodes/def.quadratic-form.html" title="二次型">二次型</a>是前 <span class="mx">$p$</span> 个平方之和减去接下来 <span class="mx">$q$</span> 个平方之和。每个负号都给出一个负值方向，每个零坐标方向都给出非零零值向量。故处处非负恰要求没有负号，非零向量上严格为正还须没有零块。正负两种值都取到恰要求两种符号都出现。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.inertia-rank">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.inertia-rank.html#e-imp.inertia-rank">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.multilinear.html#proofs">多重线性与张量 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.inertia-rank.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

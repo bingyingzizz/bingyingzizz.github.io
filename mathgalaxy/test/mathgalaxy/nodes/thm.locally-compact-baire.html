@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>局部紧 Hausdorff 空间是 Baire 空间（locally compact Hausdorff spaces are Baire） · 数学星图 MathGalaxy</title>
+<meta name="description" content="局部紧 Hausdorff 空间是 Baire 空间。 由 Baire 空间的等价刻画，局部紧 Hausdorff 空间的每个非空开集都在全空间中为第二纲。这样的空间有紧邻域基，可用紧邻域套代替闭球套。例如紧 Hausdorff 群满足这一条件。 C([0,1]) 配一致范数时是无穷维 Banach 空间，它的… · English: locally compact Hausdorff spaces are Baire">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.locally-compact-baire.html">
+<link rel="alternate" type="text/markdown" href="thm.locally-compact-baire.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.locally-compact-baire.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.locally-compact-baire.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.locally-compact-baire.html">
+<link rel="alternate" hreflang="x-default" href="thm.locally-compact-baire.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="局部紧 Hausdorff 空间是 Baire 空间（locally compact Hausdorff spaces are Baire） · 数学星图 MathGalaxy">
+<meta property="og:description" content="局部紧 Hausdorff 空间是 Baire 空间。 由 Baire 空间的等价刻画，局部紧 Hausdorff 空间的每个非空开集都在全空间中为第二纲。这样的空间有紧邻域基，可用紧邻域套代替闭球套。例如紧 Hausdorff 群满足这一条件。 C([0,1]) 配一致范数时是无穷维 Banach 空间，它的… · English: locally compact Hausdorff spaces are Baire">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.locally-compact-baire.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.locally-compact-baire.html#concept","name":"局部紧 Hausdorff 是 Baire","alternateName":"locally compact Hausdorff spaces are Baire","description":"局部紧 Hausdorff 空间是 Baire 空间。 由 Baire 空间的等价刻画，局部紧 Hausdorff 空间的每个非空开集都在全空间中为第二纲。这样的空间有紧邻域基，可用紧邻域套代替闭球套。例如紧 Hausdorff 群满足这一条件。 C([0,1]) 配一致范数时是无穷维 Banach 空间，它的…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.locally-compact-baire.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"Baire 纲, 拓扑学"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"Baire 纲与三大定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.baire.html"},{"@type":"ListItem","position":4,"name":"局部紧 Hausdorff 是 Baire","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.locally-compact-baire.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.baire.html">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">局部紧 Hausdorff 是 Baire</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.locally-compact-baire.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>局部紧 Hausdorff 是 Baire<span class="en" lang="en">locally compact Hausdorff spaces are Baire</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.locally-compact-baire">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.locally-compact-baire.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">局部紧 Hausdorff 空间是 Baire 空间</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 12</li><li>泛函分析</li><li>Baire 纲与三大定理</li></ul>
+    <p class="idline"><code>thm.locally-compact-baire</code> · Baire 纲 · 拓扑学</p>
+    <p class="aka"><span class="aka-k">又称</span>局部紧 Baire<span class="aka-s">·</span>紧空间 Baire</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>是 <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.html" title="Baire 空间">Baire 空间</a>。</p>
+  </section>
+
+  <section class="sec"><h2>一般结论</h2><a href="thm.baire.html">Baire 纲定理</a></section>
+<section class="sec notes"><h2>说明</h2><p>由 <a class="pn-xlink" data-xlink="prop.baire-characterizations" href="prop.baire-characterizations.html" title="Baire 空间的等价刻画">Baire 空间的等价刻画</a>，<a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>的每个非空<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>都在全空间中为第二纲。这样的空间有<a class="pn-xlink" data-xlink="prop.lch-compact-neighborhood-base" href="prop.lch-compact-neighborhood-base.html" title="局部紧 Hausdorff 空间的紧邻域基">紧邻域基</a>，可用<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">紧邻域</a>套代替闭球套。例如紧 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a> <a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>满足这一条件。<a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$C([0,1])$</span></a> 配<a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)">一致范数</a>时是无穷维 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，它的 <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.html" title="Baire 空间">Baire 性</a>来自<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备性</a>，并不来自局部紧性。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Every <a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.en.html" title="locally compact space">locally compact</a> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.en.html" title="Hausdorff">Hausdorff</a> space is a Baire space.</p><h3>Notes <span class="abs-state">draft</span></h3><p>By the <a class="pn-xlink" data-xlink="prop.baire-characterizations" href="prop.baire-characterizations.en.html" title="equivalent characterisations of Baire spaces">equivalent characterizations of a Baire space</a>, every nonempty <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open subset</a> of a <a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.en.html" title="locally compact space">locally compact</a> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.en.html" title="Hausdorff">Hausdorff</a> space is of second category in the ambient space. Such spaces have a <a class="pn-xlink" data-xlink="prop.lch-compact-neighborhood-base" href="prop.lch-compact-neighborhood-base.en.html" title="compact neighborhood bases in locally compact Hausdorff spaces">neighborhood basis of compact sets</a>, so nested <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">compact neighborhoods</a> can take the place of nested closed balls. Compact Hausdorff <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">groups</a> are examples. With the <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.en.html" title="the space of continuous functions with the uniform metric">uniform norm</a>, <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.en.html" title="the space of continuous functions with the uniform metric"><span class="mx">$C([0,1])$</span></a> is an infinite-dimensional <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.en.html" title="Banach Space">Banach space</a>. Its <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.en.html" title="Baire space">Baire property</a> follows from <a class="pn-xlink" data-xlink="def.complete" href="def.complete.en.html" title="complete">completeness</a>. It is not locally compact.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fa-baire-complete">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.complete.html">完备</a> <span class="plus">+</span> <a href="def.metric-space.html">距离空间</a> <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="def.dependent-choice.html">依赖选择原理</a> <span class="plus">+</span> <a href="cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a> <span class="plus">+</span> <a href="prop.baire-characterizations.html">Baire 空间的等价刻画</a> <span class="arrow">⟹</span> <a href="thm.baire.html">Baire 纲定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.fa-baire-complete.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">完备空间中的开球及其闭包与局部紧情形</div>
+<div data-conclusion="thm.baire"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是完备度量空间（或<a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>）。则可数个<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>之交仍<strong>稠密</strong>。等价地：</p><ol><li value="1">可数个<a class="pn-xlink" data-xlink="def.nowhere-dense" href="def.nowhere-dense.html" title="无处稠密">无处稠密</a><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>之并的<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部">内部</a>为空；</li><li value="2">每个非空开集都是<strong><a class="pn-xlink" data-xlink="def.meager-set" href="def.meager-set.html" title="第一纲 / 第二纲">第二纲</a></strong>的。</li></ol></div></div>
+  <div class="proof"><p>先设 <span class="mx">$X$</span> 为完备度量空间，<span class="mx">$O_n$</span> 为<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，任取非空开集 <span class="mx">$U_0$</span>。若 <span class="mx">$U_{n-1}$</span> 是非空开集，则 <span class="mx">$U_{n-1}\cap O_n$</span> 非空且开，可在其中取<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a> <span class="mx">$B(x_n,s_n)$</span>。令 <span class="mx">$r_n=\min\{s_n/2,1/(2n)\}$</span>，<span class="mx">$U_n=B(x_n,r_n)$</span>。由三角不等式，<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包"><span class="mx">$\overline{U_n}$</span></a> 包含于以 <span class="mx">$x_n$</span> 为中心、半径 <span class="mx">$r_n$</span> 的闭球，因而仍在该<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>中。对这样的有限初段应用<a class="pn-xlink" data-xlink="def.dependent-choice" href="def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a>，得到整列这样的球。 对 <span class="mx">$m,k\ge n$</span>，<span class="mx">$x_m,x_k$</span> 均在 <span class="mx">$U_n$</span> 内，故相距小于 <span class="mx">$2/n$</span>。由<a class="pn-xlink" data-xlink="cor.archimedean-epsilon" href="cor.archimedean-epsilon.html" title="Archimedes 的 ε 形式与取整">阿基米德性质</a>，中心列为 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>，由<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备性</a>收敛到某点 <span class="mx">$x$</span>。每个<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a> <span class="mx">$\overline{U_n}$</span> 都包含中心列的一条尾列，故 <span class="mx" data-mg-linked-tex="x\in\href{def.closed-set.html}{\overline{U_n}}\subseteq U_0\cap O_n" data-mg-part-links="[{&quot;href&quot;:&quot;def.closed-set.html&quot;,&quot;target&quot;:&quot;def.closed-set&quot;}]">$x\in\overline{U_n}\subseteq U_0\cap O_n$</span>，从而交集稠密。 <a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> Hausdorff 情形由<a class="pn-xlink" data-xlink="thm.locally-compact-baire" href="thm.locally-compact-baire.html" title="局部紧 Hausdorff 是 Baire">局部紧空间的 Baire 定理</a>得到。两种情形下，另外两条表述均由 <a class="pn-xlink" data-xlink="prop.baire-characterizations" href="prop.baire-characterizations.html" title="Baire 空间的等价刻画">Baire 性的等价刻画</a>推出。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fa-locallycompact-baire">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lch-compact-neighborhood-base.html">局部紧 Hausdorff 空间的紧邻域基</a>、<a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a>、<a href="prop.compact-fip.html">紧性的有限交判据</a>、<a href="def.dependent-choice.html">依赖选择原理</a>、<a href="def.interior.html">内部</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.fa-locallycompact-baire.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">球套法换成紧邻域链</div>
+<div data-conclusion="thm.locally-compact-baire"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>是 <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.html" title="Baire 空间">Baire 空间</a>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$O_n$</span> 是<a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a> <span class="mx">$X$</span> 中的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，任取非空开集 <span class="mx">$U$</span>。令 <span class="mx">$U_0=U$</span>。若 <span class="mx">$U_{n-1}$</span> 已经选定且非空开，则可在 <span class="mx">$U_{n-1}\cap O_n$</span> 中取一点 <span class="mx">$x_n$</span>。由<a class="pn-xlink" data-xlink="prop.lch-compact-neighborhood-base" href="prop.lch-compact-neighborhood-base.html" title="局部紧 Hausdorff 空间的紧邻域基">紧邻域基</a>的存在性，在这个<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>中有 <span class="mx">$x_n$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">紧邻域</a> <span class="mx">$K_n$</span>。令 <a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部"><span class="mx">$U_n=\operatorname{int}K_n$</span></a>，则</p><div class="mx mx-d">$$x_n\in U_n\subseteq K_n\subseteq U_{n-1}\cap O_n.$$</div><p>将<a class="pn-xlink" data-xlink="def.dependent-choice" href="def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a>用于这样的有限初段，就得到一列非空且递减的紧邻域。由 <a class="pn-xlink" data-xlink="prop.hausdorff-compact-closed" href="prop.hausdorff-compact-closed.html" title="Hausdorff 空间的紧子集闭">Hausdorff 空间中的紧集必闭</a>，它们在 <span class="mx">$X$</span> 中闭，因而在紧空间 <span class="mx">$K_1$</span> 中也闭。任意有限个的交包含下标最大的那个集合。由<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧集</a>的<a class="pn-xlink" data-xlink="prop.compact-fip" href="prop.compact-fip.html" title="紧性的有限交判据">有限交性质</a>，存在 <span class="mx">$x\in\bigcap_{n\ge1}K_n$</span>。于是 <span class="mx">$x\in U\cap\bigcap_{n\ge1}O_n$</span>，这就证明了稠密性。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> Hausdorff 情形用嵌套的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">紧邻域</a>代替完备度量情形中半径趋于零的嵌套闭球，利用<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧集</a>的<a class="pn-xlink" data-xlink="prop.compact-fip" href="prop.compact-fip.html" title="紧性的有限交判据">有限交性质</a>得到公共点。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep-link.meager-lcb">
+  <div class="edge-line"><span class="edge-head"><a href="def.meager-set.html">第一纲 / 第二纲</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「局部紧 Hausdorff 是 Baire 空间」按 <a class="pn-xlink" data-xlink="prop.baire-characterizations" href="prop.baire-characterizations.html" title="Baire 空间的等价刻画">Baire 空间的等价刻画</a> 即它上面每个非空<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>都是第二纲。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-baire-space-thm.locally-compact-baire">
+  <div class="edge-line"><span class="edge-head"><a href="def.baire-space.html">Baire 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>使用可数个稠密<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>之交稠密这一性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-locally-compact-space-thm.locally-compact-baire">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-compact-space.html">局部紧空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设空间<a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-hausdorff-baire">
+  <div class="edge-line"><span class="edge-head"><a href="def.hausdorff.html">Hausdorff 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> + Hausdorff 才有<a class="pn-xlink" data-xlink="prop.lch-compact-neighborhood-base" href="prop.lch-compact-neighborhood-base.html" title="局部紧 Hausdorff 空间的紧邻域基">紧邻域基</a>，球套法才能换成<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">紧邻域</a>链。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>W. Rudin, Functional Analysis, 2nd ed., Theorem 2.2(b), p. 43</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.baire-space.html">Baire 空间</a><span class="lay">layer 4</span></li><li><a href="def.g-delta.html">Gδ 集与 Fσ 集</a><span class="lay">layer 4</span></li><li><a href="def.nowhere-dense.html">无处稠密</a><span class="lay">layer 5</span></li><li><a href="thm.baire-open-subset.html">Baire 的开子集是 Baire</a><span class="lay">layer 5</span></li><li><a href="def.meager-set.html">第一纲 / 第二纲</a><span class="lay">layer 6</span></li><li><a href="def.residual-set.html">剩余集</a><span class="lay">layer 7</span></li><li><a href="prop.baire-characterizations.html">Baire 空间的等价刻画</a><span class="lay">layer 8</span></li><li><a href="def.topological-vector-space.html">拓扑向量空间</a><span class="lay">layer 9</span></li><li><a href="lem.countable-closed-cover.html">闭覆盖的内点</a><span class="lay">layer 9</span></li><li><a href="def.locally-convex-space.html">局部凸空间</a><span class="lay">layer 10</span></li><li><a href="prop.tvs-linear-subspace.html">拓扑向量空间的线性子空间</a><span class="lay">layer 20</span></li><li><a href="prop.metric-gdelta.html">度量空间中闭集是 Gδ 集，开集是 Fσ 集</a><span class="lay">layer 21</span></li><li><a href="def.f-space.html">F 空间与 Fréchet 空间</a><span class="lay">layer 22</span></li><li><a href="thm.baire.html">Baire 纲定理</a><span class="lay">layer 22</span></li><li><a href="thm.pointwise-limit-continuity.html">连续点集是稠密 Gδ 集</a><span class="lay">layer 23</span></li><li><a href="cor.ubp-resonance.html">共振集是稠密 Gδ 集</a><span class="lay">layer 25</span></li><li><a href="thm.open-mapping-banach.html">开映射定理（Banach 版）</a><span class="lay">layer 25</span></li><li><a href="thm.open-mapping-f-space.html">F 空间开映射定理</a><span class="lay">layer 25</span></li><li><a href="thm.ubp.html">共鸣定理</a><span class="lay">layer 25</span></li><li><a href="thm.ubp-baire-tvs.html">Baire 拓扑向量空间的一致有界</a><span class="lay">layer 25</span></li><li><a href="cor.ubp-pointwise-limit.html">逐点极限的范数界</a><span class="lay">layer 26</span></li><li><a href="thm.bilinear-jointly-continuous.html">分别连续双线性映射联合连续</a><span class="lay">layer 26</span></li><li><a href="thm.bounded-inverse.html">逆算子定理</a><span class="lay">layer 26</span></li><li><a href="thm.closed-graph-f-space.html">F 空间闭图像定理</a><span class="lay">layer 26</span></li><li><a href="thm.closed-graph.html">闭图像定理</a><span class="lay">layer 27</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.locally-compact-baire">在星图里打开「局部紧 Hausdorff 是 Baire」</a>　·　
+      <a href="../browse/fa.baire.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.locally-compact-baire.md">Markdown 原文</a>　·　
+      <a href="thm.locally-compact-baire.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.locally-compact-baire</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

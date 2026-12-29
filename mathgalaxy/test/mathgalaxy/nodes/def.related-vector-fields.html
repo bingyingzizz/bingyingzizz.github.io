@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沿光滑映射相关的向量场与推前（Vector fields related by a smooth map and pushforward） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 F:N→ M 是光滑映射， X∈mathfrak X(N) ， Y∈mathfrak X(M) 。若对每个 p∈ N 都有 mathrm dFp(Xp)=YF(p), 就称 X 与 Y 是 F 相关的。 若 F 是微分同胚， X 沿 F 的推前 FX 是 M 上由 (FX)F(p):=mathrm dFp(X… · English: Vector fields related by a smooth map and pushforward">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.related-vector-fields.html">
+<link rel="alternate" type="text/markdown" href="def.related-vector-fields.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.related-vector-fields.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.related-vector-fields.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.related-vector-fields.html">
+<link rel="alternate" hreflang="x-default" href="def.related-vector-fields.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="沿光滑映射相关的向量场与推前（Vector fields related by a smooth map and pushforward） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 F:N→ M 是光滑映射， X∈mathfrak X(N) ， Y∈mathfrak X(M) 。若对每个 p∈ N 都有 mathrm dFp(Xp)=YF(p), 就称 X 与 Y 是 F 相关的。 若 F 是微分同胚， X 沿 F 的推前 FX 是 M 上由 (FX)F(p):=mathrm dFp(X… · English: Vector fields related by a smooth map and pushforward">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.related-vector-fields.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.related-vector-fields.html#concept","name":"相关向量场","alternateName":"Vector fields related by a smooth map and pushforward","description":"设 F:N→ M 是光滑映射， X∈mathfrak X(N) ， Y∈mathfrak X(M) 。若对每个 p∈ N 都有 mathrm dFp(Xp)=YF(p), 就称 X 与 Y 是 F 相关的。 若 F 是微分同胚， X 沿 F 的推前 FX 是 M 上由 (FX)F(p):=mathrm dFp(X…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.related-vector-fields.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.related-vector-fields","keywords":"向量场, 切映射, 推前"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"向量场与 Lie 结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html"},{"@type":"ListItem","position":4,"name":"相关向量场","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.related-vector-fields.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">相关向量场</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.related-vector-fields.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>相关向量场<span class="en" lang="en">Vector fields related by a smooth map and pushforward</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.related-vector-fields">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.related-vector-fields.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">沿光滑映射相关的向量场与推前</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 28</li><li>微分几何</li><li>向量场与 Lie 结构</li></ul>
+    <p class="idline"><code>def.related-vector-fields</code> · 向量场 · 切映射 · 推前</p>
+    <p class="aka"><span class="aka-k">又称</span>F 相关向量场<span class="aka-s">·</span>向量场的推前</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$F:N\to M$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>，<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场"><span class="mx">$X\in\mathfrak X(N)$</span></a>，<span class="mx">$Y\in\mathfrak X(M)$</span>。若对每个 <span class="mx">$p\in N$</span> 都有</p><a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射"><div class="mx mx-d">$$\mathrm dF_p(X_p)=Y_{F(p)},$$</div></a><p>就称 <span class="mx">$X$</span> 与 <span class="mx">$Y$</span> 是 <strong><span class="mx">$F$</span> 相关</strong>的。</p><p>若 <span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">微分同胚</a>，<span class="mx">$X$</span> 沿 <span class="mx">$F$</span> 的<strong>推前</strong> <span class="mx">$F_*X$</span> 是 <span class="mx">$M$</span> 上由 <span class="mx">$(F_*X)_{F(p)}:=\mathrm dF_p(X_p)$</span> 给出的<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>。</p><p>函数判据、与 <a class="pn-xlink" data-xlink="def.lie-bracket" href="def.lie-bracket.html" title="Lie 括号">Lie 括号</a>的相容性及推前的光滑性与唯一性见 <a class="pn-xlink" data-xlink="prop.related-vector-fields" href="prop.related-vector-fields.html" title="相关向量场的括号">相关向量场的括号</a>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.related-vector-fields.html">相关向量场的括号</a></section>
+<section class="sec notes"><h2>说明</h2><p>对一般的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>，给定 <span class="mx">$X$</span> 未必存在与它相关的 <span class="mx">$Y$</span>。例如取 <span class="mx">$F:\mathbb R\to\mathbb R$</span>，<span class="mx">$F(x)=x^2$</span>，<span class="mx">$X=\partial_x$</span>。在 <span class="mx">$1$</span> 和 <span class="mx">$-1$</span> 处，<span class="mx">$X$</span> 被<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>送到 <span class="mx">$T_1\mathbb R$</span> 中的 <span class="mx">$2\partial_y$</span> 与 <span class="mx">$-2\partial_y$</span>，两者不同，所以没有合适的 <span class="mx">$Y$</span>。</p><p>相关条件直接规定的只是 <span class="mx">$Y$</span> 在像 <span class="mx">$F(N)$</span> 上的取值。<span class="mx">$Y$</span> 连续，所以它在 <span class="mx">$F(N)$</span> 的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>上也随之确定。特别地，若 <span class="mx">$F(N)$</span> 在 <span class="mx">$M$</span> 中<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>，则与 <span class="mx">$X$</span> 相关的 <span class="mx">$Y$</span> 至多一个，此时 <span class="mx">$F$</span> 不必是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，例如含入 <span class="mx">$\mathbb R\setminus\{0\}\to\mathbb R$</span>。</p><p>像不稠密时，相关的 <span class="mx">$Y$</span> 可以不唯一。取常值映射 <span class="mx">$F:\mathbb R\to\mathbb R$</span>，<span class="mx">$F(x)=0$</span>，以及 <span class="mx">$X=0$</span>。此时 <span class="mx">$Y$</span> 与 <span class="mx">$X$</span> 相关当且仅当 <span class="mx">$Y_0=0$</span>，所以零<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>与 <span class="mx">$y\,\partial_y$</span> 都与 <span class="mx">$X$</span> 相关。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F:N\to M$</span> be smooth, with <a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.en.html" title="Vector Field"><span class="mx">$X\in\mathfrak X(N)$</span></a> and <span class="mx">$Y\in\mathfrak X(M)$</span>. If for every <span class="mx">$p\in N$</span>,</p><a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.en.html" title="Differential"><div class="mx mx-d">$$\mathrm dF_p(X_p)=Y_{F(p)},$$</div></a><p>then <span class="mx">$X$</span> and <span class="mx">$Y$</span> are called <strong><span class="mx">$F$</span>-related</strong>.</p><p>If <span class="mx">$F$</span> is a diffeomorphism, the <strong>pushforward</strong> of <span class="mx">$X$</span> along <span class="mx">$F$</span>, denoted <span class="mx">$F_*X$</span>, is the <a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.en.html" title="Vector Field">vector field</a> on <span class="mx">$M$</span> given by <span class="mx">$(F_*X)_{F(p)}:=\mathrm dF_p(X_p)$</span>.</p><p>See <a class="pn-xlink" data-xlink="prop.related-vector-fields" href="prop.related-vector-fields.en.html" title="Brackets of related vector fields">Brackets of related vector fields</a> for the function criterion, compatibility with <a class="pn-xlink" data-xlink="def.lie-bracket" href="def.lie-bracket.en.html" title="Lie Bracket">Lie brackets</a>, and smoothness and uniqueness of the pushforward.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For a general <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.en.html" title="Smooth Map">smooth map</a>, a given <span class="mx">$X$</span> need not have a related <span class="mx">$Y$</span>. For example, take <span class="mx">$F:\mathbb R\to\mathbb R$</span>, <span class="mx">$F(x)=x^2$</span>, and <span class="mx">$X=\partial_x$</span>. At <span class="mx">$1$</span> and <span class="mx">$-1$</span>, the <a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.en.html" title="Differential">tangent map</a> sends <span class="mx">$X$</span> to two vectors in <span class="mx" data-mg-linked-tex="\href{def.tangent-space-manifold.en.html}{T_1\mathbb R}" data-mg-part-links="[{&quot;href&quot;:&quot;def.tangent-space-manifold.en.html&quot;,&quot;target&quot;:&quot;def.tangent-space-manifold&quot;}]">$T_1\mathbb R$</span>, namely <span class="mx">$2\partial_y$</span> and <span class="mx">$-2\partial_y$</span>. These differ, so there is no suitable <span class="mx">$Y$</span>.</p><p>The relatedness condition directly specifies the values of <span class="mx">$Y$</span> only on the <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.en.html" title="image and preimage">image</a> <span class="mx">$F(N)$</span>. Since <span class="mx">$Y$</span> is continuous, it is also determined on the <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closure</a> of <span class="mx">$F(N)$</span>. In particular, if <span class="mx">$F(N)$</span> is <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">dense</a> in <span class="mx">$M$</span>, there is at most one field related to <span class="mx">$X$</span>, namely <span class="mx">$Y$</span> if it exists. In this case <span class="mx">$F$</span> need not be <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">surjective</a>; for example, consider the inclusion <span class="mx">$\mathbb R\setminus\{0\}\to\mathbb R$</span>.</p><p>If the image is not dense, a related <span class="mx">$Y$</span> need not be unique. Take the constant map <span class="mx">$F:\mathbb R\to\mathbb R$</span>, <span class="mx">$F(x)=0$</span>, and <span class="mx">$X=0$</span>. Then <span class="mx">$Y$</span> is related to <span class="mx">$X$</span> if and only if <span class="mx">$Y_0=0$</span>, so both the zero <a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.en.html" title="Vector Field">vector field</a> and <span class="mx">$y\,\partial_y$</span> are related to <span class="mx">$X$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.related-vector-fields">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="plus">+</span> <a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a> <span class="plus">+</span> <a href="prop.vector-field-derivation.html">光滑向量场与导子</a> <span class="plus">+</span> <a href="prop.lie-bracket-coordinate.html">Lie 括号的坐标公式</a> <span class="arrow">⟹</span> <a href="prop.related-vector-fields.html">相关向量场的括号</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.related-vector-fields.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把相关条件改写为对函数的作用，再复合两次</div>
+<div data-conclusion="prop.related-vector-fields"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F:N\to M$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p><ol><li value="1"><strong>函数判据。</strong> <a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场"><span class="mx">$X\in\mathfrak X(N)$</span></a> 与 <span class="mx">$Y\in\mathfrak X(M)$</span> 是 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.related-vector-fields" href="def.related-vector-fields.html" title="相关向量场">相关</a>的，当且仅当对每个 <span class="mx">$f\in C^\infty(M)$</span> 有 <span class="mx">$X(f\circ F)=(Yf)\circ F$</span>。</li><li value="2"><strong>括号。</strong> 若 <span class="mx">$X_1,X_2\in\mathfrak X(N)$</span> 分别与 <span class="mx">$Y_1,Y_2\in\mathfrak X(M)$</span> 为 <span class="mx">$F$</span> 相关，则 <a class="pn-xlink" data-xlink="def.lie-bracket" href="def.lie-bracket.html" title="Lie 括号"><span class="mx">$[X_1,X_2]$</span></a> 与 <span class="mx">$[Y_1,Y_2]$</span> 也是 <span class="mx">$F$</span> 相关的。</li><li value="3"><strong><a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.html" title="积分曲线">积分曲线</a>。</strong> 若 <span class="mx">$X$</span> 与 <span class="mx">$Y$</span> 是 <span class="mx">$F$</span> 相关的，而 <span class="mx">$\gamma$</span> 是 <span class="mx">$X$</span> 的积分曲线，则 <span class="mx">$F\circ\gamma$</span> 是 <span class="mx">$Y$</span> 的积分曲线。</li><li value="4"><strong><a class="pn-xlink" data-xlink="def.related-vector-fields" href="def.related-vector-fields.html" title="相关向量场">推前</a>。</strong> 若 <span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">微分同胚</a>，则对 <span class="mx">$X\in\mathfrak X(N)$</span>，推前 <span class="mx">$F_*X$</span> 光滑，且是唯一与 <span class="mx">$X$</span> 为 <span class="mx">$F$</span> 相关的向量场，并且 <span class="mx">$F_*[X_1,X_2]=[F_*X_1,F_*X_2]$</span>。</li></ol></div></div>
+  <div class="proof"><p><strong>(1)</strong> 对 <span class="mx">$f\in C^\infty(M)$</span> 和 <span class="mx">$p\in N$</span>，由 <a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">切映射的链式法则</a>，</p><div class="mx mx-d">$$X(f\circ F)(p)=\mathrm d(f\circ F)_p(X_p)=\mathrm df_{F(p)}\bigl(\mathrm dF_p(X_p)\bigr),\qquad (Yf)(F(p))=\mathrm df_{F(p)}\bigl(Y_{F(p)}\bigr).$$</div><p>所以函数判据成立，当且仅当切向量 <span class="mx">$\mathrm dF_p(X_p)$</span> 与 <span class="mx">$Y_{F(p)}$</span> 对每个 <span class="mx">$f$</span> 的作用相同。由 <a class="pn-xlink" data-xlink="prop.tangent-space-coordinates" href="prop.tangent-space-coordinates.html" title="切空间的坐标基与导子刻画">切空间的坐标基与导子刻画</a>，切向量由它给出的<a class="pn-xlink" data-xlink="prop.tangent-space-coordinates" href="prop.tangent-space-coordinates.html" title="切空间的坐标基与导子刻画">点导子</a>唯一确定，这又等价于两个切向量相等。</p><p><strong>(2)</strong> 对 <span class="mx">$f\in C^\infty(M)$</span> 两次使用 (1)，</p><div class="mx mx-d">$$X_1\bigl(X_2(f\circ F)\bigr)=X_1\bigl((Y_2f)\circ F\bigr)=\bigl(Y_1(Y_2f)\bigr)\circ F.$$</div><p>交换下标后相减，得 <span class="mx">$[X_1,X_2](f\circ F)=\bigl([Y_1,Y_2]f\bigr)\circ F$</span>。由 <a class="pn-xlink" data-xlink="prop.lie-bracket-coordinate" href="prop.lie-bracket-coordinate.html" title="Lie 括号的坐标公式">Lie 括号的坐标公式</a>，两个括号都是<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">光滑向量场</a>，再用 (1) 即得结论。</p><p><strong>(3)</strong> 由<a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">链式法则</a>，<span class="mx">$(F\circ\gamma)'(t)=\mathrm dF_{\gamma(t)}(\dot\gamma(t))=\mathrm dF_{\gamma(t)}(X_{\gamma(t)})=Y_{F(\gamma(t))}$</span>。</p><p><strong>(4)</strong> 记 <span class="mx">$Z=F_*X$</span>。与 (1) 相同的逐点计算给出 <span class="mx">$(Zf)\circ F=X(f\circ F)$</span>，即 <span class="mx">$Zf=\bigl(X(f\circ F)\bigr)\circ F^{-1}$</span>，它对每个光滑的 <span class="mx">$f$</span> 都光滑。由 <a class="pn-xlink" data-xlink="prop.vector-field-derivation" href="prop.vector-field-derivation.html" title="光滑向量场与导子">光滑向量场与导子</a>，<span class="mx">$Z$</span> 光滑。按定义 <span class="mx">$X_i$</span> 与 <span class="mx">$F_*X_i$</span> 是 <span class="mx">$F$</span> 相关的，由 (2)，<span class="mx">$[X_1,X_2]$</span> 与 <span class="mx">$[F_*X_1,F_*X_2]$</span> 也是 <span class="mx">$F$</span> 相关的。<span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，所以与给定向量场相关的向量场只有一个，等式成立。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.related-law-definition">
+  <div class="edge-line"><span class="edge-head"><a href="prop.related-vector-fields.html">相关向量场的括号</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各条结论都以两个向量场沿映射相关为假设或结论。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.related-fields-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-field.html">向量场</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较的是源流形与目标流形上的两个光滑<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.related-fields-differential">
+  <div class="edge-line"><span class="edge-head"><a href="def.differential-map.html">切映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>把源流形上的取值送到像点的切空间，再与目标<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>的取值比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.related-fields-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-map.html">光滑映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>沿一个<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>比较，推前要求该映射是微分同胚。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. M. Lee, Introduction to Smooth Manifolds, 2nd ed., Propositions 8.16 and 8.19, Corollary 8.21, pp. 181–184（相关向量场与推前）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">42 个</span></h2><ul class="sibs"><li><a href="def.lie-algebra.html">Lie 代数</a><span class="lay">layer 10</span></li><li><a href="prop.commutator-lie-algebra.html">交换子 Lie 代数</a><span class="lay">layer 11</span></li><li><a href="ex-sl2-commutator.html">sl₂ 的交换子</a><span class="lay">layer 12</span></li><li><a href="def.differential-map.html">切映射</a><span class="lay">layer 27</span></li><li><a href="def.vector-field.html">向量场</a><span class="lay">layer 27</span></li><li><a href="def.integral-curve.html">积分曲线</a><span class="lay">layer 28</span></li><li><a href="def.lie-bracket.html">Lie 括号</a><span class="lay">layer 28</span></li><li><a href="def.tangent-distribution.html">切分布</a><span class="lay">layer 28</span></li><li><a href="def.flow.html">流</a><span class="lay">layer 29</span></li><li><a href="def.involutive-distribution.html">对合分布</a><span class="lay">layer 29</span></li><li><a href="def.tensor-field.html">张量场</a><span class="lay">layer 29</span></li><li><a href="def.integral-manifold.html">积分流形</a><span class="lay">layer 30</span></li><li><a href="def.interior-product.html">内乘</a><span class="lay">layer 30</span></li><li><a href="def.maximal-flow.html">极大流</a><span class="lay">layer 30</span></li><li><a href="def.tensor-contraction.html">缩并</a><span class="lay">layer 30</span></li><li><a href="def.tensor-pullback.html">张量场的拉回</a><span class="lay">layer 30</span></li><li><a href="thm.flow-local.html">局部流</a><span class="lay">layer 30</span></li><li><a href="def.lie-derivative.html">Lie 导数</a><span class="lay">layer 31</span></li><li><a href="prop.interior-product-laws.html">内乘的反导子律与坐标公式</a><span class="lay">layer 31</span></li><li><a href="thm.maximal-flow.html">极大流定理</a><span class="lay">layer 31</span></li><li><a href="thm.flow-complete.html">流完备性</a><span class="lay">layer 32</span></li><li><a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a><span class="lay">layer 33</span></li><li><a href="prop.differential-chain-rule.html">切映射的链式法则</a><span class="lay">layer 36</span></li><li><a href="prop.distribution-local-frame.html">切分布的局部标架判据</a><span class="lay">layer 38</span></li><li><a href="prop.tensor-bundle-smooth.html">张量丛的换卡公式</a><span class="lay">layer 38</span></li><li><a href="prop.vector-field-derivation.html">光滑向量场与导子</a><span class="lay">layer 38</span></li><li><a href="prop.distribution-one-form-kernel.html">余维一分布与一形式的核</a><span class="lay">layer 39</span></li><li><a href="prop.lie-bracket-coordinate.html">Lie 括号的坐标公式</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-contraction-laws.html">缩并的良定义性与运算律</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-pullback-laws.html">张量拉回的运算律</a><span class="lay">layer 39</span></li><li><a href="prop.exterior-derivative-one-form.html">一形式外微分的括号公式</a><span class="lay">layer 40</span></li><li><a href="prop.flow-lie-derivative.html">沿流拉回的时间导数</a><span class="lay">layer 40</span></li><li><a href="prop.involutive-frame.html">对合性的局部标架判据</a><span class="lay">layer 40</span></li><li><a href="prop.related-vector-fields.html">相关向量场的括号</a><span class="lay">layer 40</span></li><li><a href="prop.vector-fields-lie-algebra.html">光滑向量场的 Lie 代数</a><span class="lay">layer 40</span></li><li><a href="lem.integral-manifold-involutive.html">积分流形上的括号</a><span class="lay">layer 41</span></li><li><a href="prop.codimension-one-involutive.html">余维一分布的对合判据</a><span class="lay">layer 41</span></li><li><a href="prop.lie-derivative-laws.html">Lie 导数的张量运算律与交换子公式</a><span class="lay">layer 41</span></li><li><a href="prop.commuting-flows.html">交换向量场与流</a><span class="lay">layer 42</span></li><li><a href="thm.cartan-formula.html">Cartan 公式</a><span class="lay">layer 42</span></li><li><a href="thm.frobenius.html">Frobenius 定理</a><span class="lay">layer 42</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.related-vector-fields">在星图里打开「相关向量场」</a>　·　
+      <a href="../browse/diffgeom.vector.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.related-vector-fields.md">Markdown 原文</a>　·　
+      <a href="def.related-vector-fields.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.related-vector-fields</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

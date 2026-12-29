@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>向量空间的维数与有限维（Dimension and finite-dimensional vector spaces） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 V 是域 K 上的向量空间。取 V 的一组基 mathcal B ，它的基数称为 V 的维数，记作 dimK V=|mathcal B|. 域明确时简记为 dim V 。在选择公理下，每个向量空间有基，且任意两组基等势，所以维数只由 V 决定，与所取的基无关。 若 V 有一组有限基，就称 V 是有限维的，记作… · English: Dimension and finite-dimensional vector spaces">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space-dimension.html">
+<link rel="alternate" type="text/markdown" href="def.vector-space-dimension.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.vector-space-dimension.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.vector-space-dimension.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.vector-space-dimension.html">
+<link rel="alternate" hreflang="x-default" href="def.vector-space-dimension.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="向量空间的维数与有限维（Dimension and finite-dimensional vector spaces） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 V 是域 K 上的向量空间。取 V 的一组基 mathcal B ，它的基数称为 V 的维数，记作 dimK V=|mathcal B|. 域明确时简记为 dim V 。在选择公理下，每个向量空间有基，且任意两组基等势，所以维数只由 V 决定，与所取的基无关。 若 V 有一组有限基，就称 V 是有限维的，记作… · English: Dimension and finite-dimensional vector spaces">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space-dimension.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space-dimension.html#concept","name":"向量空间的维数","alternateName":"Dimension and finite-dimensional vector spaces","description":"设 V 是域 K 上的向量空间。取 V 的一组基 mathcal B ，它的基数称为 V 的维数，记作 dimK V=|mathcal B|. 域明确时简记为 dim V 。在选择公理下，每个向量空间有基，且任意两组基等势，所以维数只由 V 决定，与所取的基无关。 若 V 有一组有限基，就称 V 是有限维的，记作…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space-dimension.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.vector-space-dimension","keywords":"定义, 线性代数, 维数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"向量空间与基","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html"},{"@type":"ListItem","position":4,"name":"向量空间的维数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space-dimension.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html">向量空间与基</a><span class="sep">›</span><span aria-current="page">向量空间的维数</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.vector-space-dimension.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>向量空间的维数<span class="en" lang="en">Dimension and finite-dimensional vector spaces</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.vector-space-dimension">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.vector-space-dimension.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">向量空间的维数与有限维</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 11</li><li>抽象代数</li><li>向量空间与基</li></ul>
+    <p class="idline"><code>def.vector-space-dimension</code> · 定义 · 线性代数 · 维数</p>
+    <p class="aka"><span class="aka-k">又称</span>线性空间的维数</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。取 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">一组基</a> <span class="mx">$\mathcal B$</span>，它的<a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a>称为 <span class="mx">$V$</span> 的<strong>维数</strong>，记作</p><div class="mx mx-d" data-mg-linked-tex="\dim_K V=\href{def.cardinal.html}{|\mathcal B|}." data-mg-part-links="[{&quot;href&quot;:&quot;def.cardinal.html&quot;,&quot;target&quot;:&quot;def.cardinal&quot;}]">$$\dim_K V=|\mathcal B|.$$</div><p>域明确时简记为 <span class="mx">$\dim V$</span>。在<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>下，<a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">每个向量空间有基</a>，且<a class="pn-xlink" data-xlink="thm.dimension" href="thm.dimension.html" title="维数良定义">任意两组基等势</a>，所以维数只由 <span class="mx">$V$</span> 决定，与所取的基无关。</p><ul><li>若 <span class="mx">$V$</span> 有一组<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">有限基</a>，就称 <span class="mx">$V$</span> 是<strong>有限维</strong>的，记作 <span class="mx">$\dim V&lt;\infty$</span>。此时维数是基中向量的个数。</li><li>若 <span class="mx">$V$</span> 没有有限基，就称 <span class="mx">$V$</span> 是<strong>无限维</strong>的，此时维数是无限基数。</li></ul><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">零空间</a> <span class="mx">$\{0\}$</span> 的基是<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>，故它的维数为 <span class="mx">$0$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a> · <a href="thm.dimension.html">维数良定义</a></section>
+<section class="sec notes"><h2>说明</h2><p>维数依赖标量<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>。<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a> 作为复<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>是一维的，作为实向量空间以 <span class="mx">$1,\mathrm i$</span> 为基，是二维的。</p><p>比较向量个数与维数来判定基，见 <a class="pn-xlink" data-xlink="prop.finite-dimensional-basis-count" href="prop.finite-dimensional-basis-count.html" title="有限维空间中按个数判定基">有限维空间中按个数判定基</a>。同构的向量空间维数相同，见 <a class="pn-xlink" data-xlink="prop.isomorphism-dimension" href="prop.isomorphism-dimension.html" title="同构的维数判据">同构的维数判据</a>。子空间与商空间的维数关系见 <a class="pn-xlink" data-xlink="prop.quotient-dimension-vs" href="prop.quotient-dimension-vs.html" title="商空间的维数">商空间的维数</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$V$</span> be a <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> over a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a> <span class="mx">$K$</span>. Choose a basis of <span class="mx">$V$</span>, denoted by <span class="mx">$\mathcal B$</span>. Its cardinality is called the <strong>dimension</strong> of <span class="mx">$V$</span>, written</p><div class="mx mx-d" data-mg-linked-tex="\dim_K V=\href{def.cardinal.en.html}{|\mathcal B|}." data-mg-part-links="[{&quot;href&quot;:&quot;def.cardinal.en.html&quot;,&quot;target&quot;:&quot;def.cardinal&quot;}]">$$\dim_K V=|\mathcal B|.$$</div><p>When the field is clear, we write <span class="mx">$\dim V$</span>. Under the <a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.en.html" title="axiom of choice">axiom of choice</a> <a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.en.html" title="every vector space has a basis">every vector space has a basis</a> and any two bases have the same cardinality, so the dimension depends only on <span class="mx">$V$</span> and is independent of the choice of basis.</p><ul><li>If <span class="mx">$V$</span> has a <a class="pn-xlink" data-xlink="def.vs" href="def.vs.en.html" title="basis">finite basis</a>, then <span class="mx">$V$</span> is <strong>finite-dimensional</strong>, written <span class="mx">$\dim V&lt;\infty$</span>. In this case the dimension is the number of vectors in a basis.</li><li>If <span class="mx">$V$</span> has no finite basis, then <span class="mx">$V$</span> is <strong>infinite-dimensional</strong> and its dimension is an infinite cardinal.</li></ul><p>The zero space <span class="mx">$\{0\}$</span> has the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> as its basis, so its dimension is <span class="mx">$0$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Dimension depends on the <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">scalar field</a>. The space <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers"><span class="mx">$\mathbb C$</span></a> has dimension one over the complex numbers. Over the real numbers it has basis <span class="mx">$1,\mathrm i$</span> and dimension two.</p><p>For a basis test comparing the number of vectors with the dimension, see <a class="pn-xlink" data-xlink="prop.finite-dimensional-basis-count" href="prop.finite-dimensional-basis-count.en.html" title="Basis criteria by the number of vectors in finite dimensions">Basis criteria by the number of vectors in finite dimensions</a>. Isomorphic <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector spaces</a> have the same dimension, as shown in <a class="pn-xlink" data-xlink="prop.isomorphism-dimension" href="prop.isomorphism-dimension.en.html" title="Dimension criterion for linear isomorphism">Dimension criterion for linear isomorphism</a>. For the relation between the dimensions of a subspace and a quotient space, see <a class="pn-xlink" data-xlink="prop.quotient-dimension-vs" href="prop.quotient-dimension-vs.en.html" title="Dimension of a quotient vector space">Dimension of a quotient vector space</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.finite-dimensional-basis-count">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.steinitz.html">Steinitz 交换引理</a> <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="arrow">⟹</span> <a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.finite-dimensional-basis-count.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">与一组基作 Steinitz 交换</div>
+<div data-conclusion="prop.finite-dimensional-basis-count"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">有限维向量空间</a>，记 <span class="mx" data-mg-linked-tex="n=\href{def.vector-space-dimension.html}{\dim} V" data-mg-part-links="[{&quot;href&quot;:&quot;def.vector-space-dimension.html&quot;,&quot;target&quot;:&quot;def.vector-space-dimension&quot;}]">$n=\dim V$</span>。</p><ul><li><span class="mx">$V$</span> 中<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>的向量表至多有 <span class="mx">$n$</span> 个向量。恰有 <span class="mx">$n$</span> 个向量时，它是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">有序基</a>。</li><li><a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">生成</a> <span class="mx">$V$</span> 的有限向量表至少有 <span class="mx">$n$</span> 个向量。恰有 <span class="mx">$n$</span> 个向量时，它是 <span class="mx">$V$</span> 的有序基。</li></ul></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数的定义</a>，取 <span class="mx">$V$</span> 的一组有 <span class="mx">$n$</span> 个向量的基，任意排成表 <span class="mx">$E$</span>。它既<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>又<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">生成</a> <span class="mx">$V$</span>。</p><p><strong>线性无关的表。</strong> 设 <span class="mx">$S$</span> 是有 <span class="mx">$k$</span> 个向量的线性无关表。对 <span class="mx">$S$</span> 与生成表 <span class="mx">$E$</span> 用 <a class="pn-xlink" data-xlink="thm.steinitz" href="thm.steinitz.html" title="Steinitz 交换引理">Steinitz 交换引理</a>，得 <span class="mx">$k\le n$</span>。若 <span class="mx">$k=n$</span>，交换时删去 <span class="mx">$E$</span> 的全部向量而换入 <span class="mx">$S$</span>，所得的表就是 <span class="mx">$S$</span>，它仍生成 <span class="mx">$V$</span>。故 <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">有序基</a>。</p><p><strong>生成表。</strong> 设 <span class="mx">$T$</span> 是有 <span class="mx">$m$</span> 个向量的生成表。对线性无关表 <span class="mx">$E$</span> 与 <span class="mx">$T$</span> 用 Steinitz 交换引理，得 <span class="mx">$n\le m$</span>。设 <span class="mx">$m=n$</span>。若 <span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性相关</a>，取一个非平凡关系和其中一个非零系数，由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a> 乘以它的逆，就把这个位置上的向量写成其余位置上向量的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性组合</a>。删去这个位置后，剩下的 <span class="mx">$n-1$</span> 个向量仍生成 <span class="mx">$V$</span>，与生成表至少有 <span class="mx">$n$</span> 个向量矛盾。故 <span class="mx">$T$</span> 线性无关，是有序基。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">有限维向量空间</a>，记 <span class="mx" data-mg-linked-tex="n=\href{def.vector-space-dimension.html}{\dim} V" data-mg-part-links="[{&quot;href&quot;:&quot;def.vector-space-dimension.html&quot;,&quot;target&quot;:&quot;def.vector-space-dimension&quot;}]">$n=\dim V$</span>。</p><ul><li><span class="mx">$V$</span> 中<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>的向量表至多有 <span class="mx">$n$</span> 个向量。恰有 <span class="mx">$n$</span> 个向量时，它是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">有序基</a>。</li><li><a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">生成</a> <span class="mx">$V$</span> 的有限向量表至少有 <span class="mx">$n$</span> 个向量。恰有 <span class="mx">$n$</span> 个向量时，它是 <span class="mx">$V$</span> 的有序基。</li></ul></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">32</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="thm.dimension.html">维数良定义</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>维数用一组基的基数定义，任意两组基<a class="pn-xlink" data-xlink="def.equinumerous" href="def.equinumerous.html" title="等势">等势</a>才说明这个值与基的选取无关。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-basis-count">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把表中向量的个数与有限的维数 <span class="mx">$n$</span> 比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-rank">
+  <div class="edge-line"><span class="edge-head"><a href="def.rank.html">秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>秩取<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">线性映射的像</a>空间的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-nullity">
+  <div class="edge-line"><span class="edge-head"><a href="def.nullity.html">零化度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>零化度取<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">线性映射的核</a>的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-row-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.row-space.html">行空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>行秩取行空间的维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-column-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.column-space.html">列空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>列秩取列空间的维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-rank-row-col">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rank-row-col.html">行秩 = 列秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较各行与各列分别张成的子空间的维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-linear-system-solutions">
+  <div class="edge-line"><span class="edge-head"><a href="thm.linear-system-solutions.html">线性方程组的解结构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>解集的仿射维数取系数矩阵的核的维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-matrix-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各空间都有有限的有序基，才能写出有限阶<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-quotient-dimension-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-dimension-vs.html">商空间的维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等式比较全空间、<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>与<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>三者的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-isomorphism-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.isomorphism-dimension.html">同构的维数判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>相等刻画两个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>何时同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-rank-nullity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rank-nullity.html">秩-零化度定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公式左端是定义域的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>，右端是像与核的维数之和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-linear-full-rank">
+  <div class="edge-line"><span class="edge-head"><a href="cor.linear-full-rank.html">秩与单满射判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把秩与定义域、陪域的有限<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-dual-basis-expansion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-basis-expansion.html">对偶基展开与对偶空间的维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较有限维空间与它的<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">对偶空间</a>的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-annihilator-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.annihilator" href="def.annihilator.html" title="零化子">零化子</a>的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>等于全空间与<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的维数之差，这里要求全空间有限维。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-evaluation-bidual">
+  <div class="edge-line"><span class="edge-head"><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>求值映射是否满射，取决于空间是否<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">有限维</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-dual-rank">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-rank.html">对偶映射的像与秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个空间都要求<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">有限维</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-eigenspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.eigenspace.html">特征子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>几何重数取特征子空间的维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-field-extension">
+  <div class="edge-line"><span class="edge-head"><a href="def.field-extension.html">域扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>扩张次数是 <span class="mx">$K$</span> 作为 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">向量空间的维数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-abelian-rank">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group-rank.html">阿贝尔群的秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>阿贝尔群的秩取局部化所得有理<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">向量空间的维数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-divisible-group-classification">
+  <div class="edge-line"><span class="edge-head"><a href="thm.divisible-group-classification.html">可除群分类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各类直和项的重数由有理<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>与 <span class="mx">$\mathbb F_p$</span>-<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">向量空间的维数</a>给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-dimension-dual-map-transpose">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个空间均须<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">有限维</a>且非零，才能使用正数行列的<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-dimension-idempotent-diagonal">
+  <div class="edge-line"><span class="edge-head"><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>像的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>给出恒等块的大小。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.drbetti-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="thm.compact-de-rham-betti.html">紧光滑流形的 Betti 数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在每一次数上比较实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的基元数与整同调秩。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.betti-vsdim">
+  <div class="edge-line"><span class="edge-head"><a href="def.betti-number.html">Betti 数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有理化后的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>按一组基的基数计维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-finite-dimensional-subspace-closed-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-dimensional-subspace-closed.html">有限维子空间的闭性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限维保证只需同时控制有限个坐标。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-weak-star-metrizable-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.weak-star-metrizable.html">全对偶空间的弱星可度量性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限维情形只需取有限个基向量测试。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-weak-first-countable-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.weak-first-countable.html">弱拓扑第一可数当且仅当空间有限维</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限维是三条等价条件之一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-finite-dimensional-heine-borel-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-dimensional-heine-borel.html">有限维赋范空间的紧集判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在有限维条件下比较紧性与闭有界性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-riesz-ball-compact-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riesz-ball-compact.html">单位球紧 ⟺ 有限维</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以维数是否有限刻画闭单位球的紧性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-banach-hamel-uncountable-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.banach-hamel-uncountable.html">无限维 Banach 空间的代数基不可数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>无限维排除有限基，结论进一步排除可数基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-compact-normeq">
+  <div class="edge-line"><span class="edge-head"><a href="thm.norm-equiv-finite-dim.html">有限维范数等价</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限维条件保证可以用有限个基坐标的最大模作比较<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.cardinal-for-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="def.cardinal.html">基数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>维数取一组基的<a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a>，这也涵盖无限基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="def.vs.html">代数基</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>维数数的是一组基中的向量，有限维指有一组有限基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>维数是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的不变量，与所取的标量域有关。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 2.34–2.35, p. 44（有限维实、复向量空间）</li><li>K. Conrad, The Dimension of a Vector Space, Corollary 2.5 and Definition 2.6, p. 5（任意域的有限维情形；非零限制见推论，零空间按本处空基处理）, https://kconrad.math.uconn.edu/blurbs/linmultialg/dimension.pdf</li><li>University of Waterloo, MATH 146, Chapter 6, Theorem 6.46 and Definition 6.47, p. 10（无限基的基数及维数）, https://www.math.uwaterloo.ca/~snew/MATH146/chap6.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">22 个</span></h2><ul class="sibs"><li><a href="def.vector-space.html">向量空间</a><span class="lay">layer 8</span></li><li><a href="def.linear-independence.html">线性无关</a><span class="lay">layer 9</span></li><li><a href="def.linear-span.html">线性张成</a><span class="lay">layer 9</span></li><li><a href="def.subspace.html">子空间</a><span class="lay">layer 9</span></li><li><a href="def.vs.html">代数基</a><span class="lay">layer 10</span></li><li><a href="prop.independence-finite-character.html">线性无关集族具有有限特征</a><span class="lay">layer 10</span></li><li><a href="def.coordinate.html">坐标</a><span class="lay">layer 11</span></li><li><a href="def.vector-space-orientation.html">向量空间的定向</a><span class="lay">layer 11</span></li><li><a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a><span class="lay">layer 18</span></li><li><a href="prop.basis-unique-expansion.html">基的唯一表示判据</a><span class="lay">layer 19</span></li><li><a href="prop.subspace-criterion.html">子空间判据</a><span class="lay">layer 19</span></li><li><a href="thm.steinitz.html">Steinitz 交换引理</a><span class="lay">layer 19</span></li><li><a href="thm.vsbasis.html">基扩充定理</a><span class="lay">layer 19</span></li><li><a href="cor.subspace-chain-union.html">子空间链的并</a><span class="lay">layer 20</span></li><li><a href="def.conjugate-vector-space.html">共轭向量空间</a><span class="lay">layer 20</span></li><li><a href="lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a><span class="lay">layer 20</span></li><li><a href="prop.coordinate-isomorphism.html">坐标同构</a><span class="lay">layer 20</span></li><li><a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a><span class="lay">layer 20</span></li><li><a href="prop.subspace-intersection-span.html">子空间的交与张成</a><span class="lay">layer 20</span></li><li><a href="thm.dimension.html">维数良定义</a><span class="lay">layer 20</span></li><li><a href="prop.vector-space-orientation-top-form.html">顶次余向量与定向</a><span class="lay">layer 28</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.vector-space-dimension">在星图里打开「向量空间的维数」</a>　·　
+      <a href="../browse/algebra.vectorspace.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.vector-space-dimension.md">Markdown 原文</a>　·　
+      <a href="def.vector-space-dimension.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.vector-space-dimension</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

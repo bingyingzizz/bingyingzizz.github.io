@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一阶语言 \mathcal{L}（first-order logic） · 数学星图 MathGalaxy</title>
+<meta name="description" content="带等号的一阶语言 mathcal L 指定常元、函数符号和关系符号，并给每个函数符号和关系符号指定有限元数，元数可以是 0 。变元 v0,v1,… 、等号、逻辑连接词、量词、括号和逗号是逻辑符号。以上各符号两两不同，每个符号作为一个整体，不再按书写它的字符拆分。符号串的长度是其中符号的个数。 项是由以下规则经有限… · English: first-order logic">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.first-order-language.html">
+<link rel="alternate" type="text/markdown" href="def.first-order-language.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.first-order-language.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.first-order-language.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.first-order-language.html">
+<link rel="alternate" hreflang="x-default" href="def.first-order-language.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="一阶语言 \mathcal{L}（first-order logic） · 数学星图 MathGalaxy">
+<meta property="og:description" content="带等号的一阶语言 mathcal L 指定常元、函数符号和关系符号，并给每个函数符号和关系符号指定有限元数，元数可以是 0 。变元 v0,v1,… 、等号、逻辑连接词、量词、括号和逗号是逻辑符号。以上各符号两两不同，每个符号作为一个整体，不再按书写它的字符拆分。符号串的长度是其中符号的个数。 项是由以下规则经有限… · English: first-order logic">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.first-order-language.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#8A63E8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.first-order-language.html#concept","name":"一阶语言","alternateName":"first-order logic","description":"带等号的一阶语言 mathcal L 指定常元、函数符号和关系符号，并给每个函数符号和关系符号指定有限元数，元数可以是 0 。变元 v0,v1,… 、等号、逻辑连接词、量词、括号和逗号是逻辑符号。以上各符号两两不同，每个符号作为一个整体，不再按书写它的字符拆分。符号串的长度是其中符号的个数。 项是由以下规则经有限…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.first-order-language.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.first-order-language","keywords":"定义, 逻辑, 一阶语言, 语法","abstract":"A **first-order language** $\\mathcal L$ with equality specifies constants, function symbols and relation symbols, each function or relation symbol having finite arity, possibly $0$. Variables $v_0,v_1,\\ldots$, equality, connectives, quantifiers, parentheses and commas are logical symbols. All the symbols listed above are pairwise distinct. The length of a string is the number of symbols in it, each counted as a single unit. **Terms** are finitely generated symbol strings: variables and constants are terms; if $f$ is an $n$-ary function symbol and $t_1,\\ldots,t_n$ are terms, then $f(t_1,\\ldots,t_n)$ is a term; for $n=0$ write $f()$ with no subterms. Nullary function symbols and constant symbols are distinct symbols specifying domain elements. The set-theoretic language has only the binary relation symbol $\\in$ as nonlogical symbol, so only variables are terms. See `def.formula` for formulas. Structures interpret nonlogical symbols; axioms select required sentences. The empty set's existence is expressible as $\\exists x\\,\\forall y\\,\\neg(y\\in x)$ without a constant. Reasoning about finite syntactic objects is distinct from reasoning within the language."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数理逻辑","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#logic"},{"@type":"ListItem","position":3,"name":"一阶语言与公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/logic.fol.html"},{"@type":"ListItem","position":4,"name":"一阶语言","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.first-order-language.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#8A63E8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#logic">数理逻辑</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/logic.fol.html">一阶语言与公式</a><span class="sep">›</span><span aria-current="page">一阶语言</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.first-order-language.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>一阶语言<span class="en" lang="en">first-order logic</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.first-order-language">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.first-order-language.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">一阶语言 <span class="mx">$\mathcal{L}$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 0</li><li>数理逻辑</li><li>一阶语言与公式</li></ul>
+    <p class="idline"><code>def.first-order-language</code> · 定义 · 逻辑 · 一阶语言 · 语法</p>
+    <p class="aka"><span class="aka-k">又称</span>一阶逻辑<span class="aka-s">·</span>first-order logic<span class="aka-s">·</span>FOL<span class="aka-s">·</span>形式语言</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>带等号的<strong>一阶语言</strong> <span class="mx">$\mathcal L$</span> 指定常元、函数符号和关系符号，并给每个函数符号和关系符号指定有限元数，元数可以是 <span class="mx">$0$</span>。变元 <span class="mx">$v_0,v_1,\ldots$</span>、等号、逻辑连接词、量词、括号和逗号是逻辑符号。以上各符号两两不同，每个符号作为一个整体，不再按书写它的字符拆分。符号串的长度是其中符号的个数。</p><p><strong>项</strong>是由以下规则经有限步得到的符号串。变元和常元是项。若 <span class="mx">$f$</span> 为 <span class="mx">$n$</span> 元函数符号，<span class="mx">$t_1,\ldots,t_n$</span> 是项，则 <span class="mx">$f(t_1,\ldots,t_n)$</span> 也是项。当 <span class="mx">$n=0$</span> 时，这一项写作 <span class="mx">$f()$</span>，它不需要先给出子项。零元函数符号与常元是不同的符号，但两者都用来指定论域中的一个元素。</p><p>例如，集合论语言的非逻辑符号只有一个二元关系符号 <span class="mx">$\in$</span>，所以其中的项只有变元。原子公式及其组合规则见 <a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>语言指定可以书写哪些表达式。结构再给非逻辑符号以解释，公理则从语句中选出要求成立的那些。</p><p>例如在集合论语言中，空集存在可写成 <span class="mx">$\exists x\,\forall y\,\neg(y\in x)$</span>，无需预先加入代表<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>的常元。</p><p>研究项、公式和推导时，把它们当作有限的符号对象，用通常的数学论证讨论。这与在该语言内部写出公理和证明属于不同层次。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>A <strong>first-order language</strong> <span class="mx">$\mathcal L$</span> with equality specifies constants, function symbols and relation symbols, each function or relation symbol having finite arity, possibly <span class="mx">$0$</span>. Variables <span class="mx">$v_0,v_1,\ldots$</span>, equality, connectives, quantifiers, parentheses and commas are logical symbols. All the symbols listed above are pairwise distinct. The length of a string is the number of symbols in it, each counted as a single unit. <strong>Terms</strong> are finitely generated symbol strings: variables and constants are terms; if <span class="mx">$f$</span> is an <span class="mx">$n$</span>-ary function symbol and <span class="mx">$t_1,\ldots,t_n$</span> are terms, then <span class="mx">$f(t_1,\ldots,t_n)$</span> is a term; for <span class="mx">$n=0$</span> write <span class="mx">$f()$</span> with no subterms. Nullary function symbols and constant symbols are distinct symbols specifying domain elements. The set-theoretic language has only the binary relation symbol <span class="mx">$\in$</span> as nonlogical symbol, so only variables are terms. See <a class="pn-xlink" data-xlink="def.formula" href="def.formula.en.html" title="well-formed formula">well-formed formula</a> for formulas. Structures interpret nonlogical symbols; axioms select required sentences. The <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a>&#39;s existence is expressible as <span class="mx">$\exists x\,\forall y\,\neg(y\in x)$</span> without a constant. Reasoning about finite syntactic objects is distinct from reasoning within the language.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <strong>first-order language</strong> <span class="mx">$\mathcal L$</span> with equality specifies constants, function symbols and relation symbols, assigning each function and relation symbol a finite arity, possibly <span class="mx">$0$</span>. Variables <span class="mx">$v_0,v_1,\ldots$</span>, equality, logical connectives, quantifiers, parentheses and commas are logical symbols. All these symbols are distinct and each is treated as one unit, not split into the characters used to write it. The length of a symbol string is its number of symbols.</p><p>A <strong>term</strong> is a symbol string generated by the following rules in finitely many steps. Variables and constants are terms. If <span class="mx">$f$</span> is an <span class="mx">$n$</span>-ary function symbol and <span class="mx">$t_1,\ldots,t_n$</span> are terms, then <span class="mx">$f(t_1,\ldots,t_n)$</span> is a term. When <span class="mx">$n=0$</span> the term is written <span class="mx">$f()$</span> without any subterms. A nullary function symbol is distinct from a constant symbol, but both specify an element of the domain.</p><p>For example, the only nonlogical symbol of the language of set theory is a binary relation symbol <span class="mx">$\in$</span>, so its terms are just variables. See <a class="pn-xlink" data-xlink="def.formula" href="def.formula.en.html" title="well-formed formula">well-formed formula</a> for atomic formulas and their combination rules.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The language specifies permitted expressions. A structure then interprets nonlogical symbols, and axioms select the sentences required to hold.</p><p>For instance the existence of the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> in the language of set theory is expressible as <span class="mx">$\exists x\,\forall y\,\neg(y\in x)$</span> without introducing a constant for the empty set first.</p><p>When studying terms, formulas and derivations, treat them as finite syntactic objects and reason about them using ordinary mathematics. This is a different level from writing axioms and proofs within the language.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.unique-readability">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="plus">+</span> <a href="def.formula.html">公式</a> <span class="arrow">⟹</span> <a href="lem.unique-readability.html">唯一可读性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.unique-readability.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较同一起点的两个表达式，再按长度递归</div>
+<div data-conclusion="lem.unique-readability"><strong>结论</strong><div lang="zh-CN"><p><strong><a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">项</a>。</strong> 每个项恰属于<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">变元</a>、<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">常元</a>和 <span class="mx">$f(t_1,\ldots,t_n)$</span> 三种情形之一。在最后一种情形中，<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">函数符号</a> <span class="mx">$f$</span> 和各项 <span class="mx">$t_i$</span> 由该项唯一确定。</p><p><strong><a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>。</strong> 每个公式恰属于 <span class="mx">$s=t$</span>、<span class="mx">$R(t_1,\ldots,t_n)$</span>、<span class="mx">$\neg\varphi$</span>、<span class="mx">$(\varphi\wedge\psi)$</span> 和 <span class="mx">$\forall x\,\varphi$</span> 五种情形之一，各组成部分由该公式唯一确定。</p><p>这里的相等都指<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">符号串</a>相同，不把<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">约束变元</a><a class="pn-xlink" data-xlink="def.substitution" href="def.substitution.html" title="代入">改名</a>后的公式视为同一公式。<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">元数</a> <span class="mx">$n$</span> 可以是 <span class="mx">$0$</span>，相应的项和<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">原子公式</a>为 <span class="mx">$f()$</span> 和 <span class="mx">$R()$</span>。</p><p><strong>递归定义。</strong> 设 <span class="mx">$X$</span> 是集合。任意指定每个原子公式在 <span class="mx">$X$</span> 中的值，并给定<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> <span class="mx">$N:X\to X$</span>、<a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积"><span class="mx">$C:X\times X\to X$</span></a>，以及对每个变元 <span class="mx">$x$</span> 的映射 <span class="mx">$Q_x:X\to X$</span>。则存在唯一映射 <span class="mx">$F$</span>，它把每个公式送到 <span class="mx">$X$</span> 的元素，在原子公式上取指定的值，且</p><div class="mx mx-d">$$\begin{aligned}
+F(\neg\varphi)&amp;=N(F(\varphi)),\\
+F((\varphi\wedge\psi))&amp;=C(F(\varphi),F(\psi)),\\
+F(\forall x\,\varphi)&amp;=Q_x(F(\varphi)).
+\end{aligned}$$</div><p>对项也有相应结论。任意指定变元和常元的值，并对每个 <span class="mx">$n$</span> 元函数符号 <span class="mx">$f$</span> 给定映射 <span class="mx">$G_f:X^n\to X$</span>，则存在唯一映射 <span class="mx">$F$</span>，它把每个项送到 <span class="mx">$X$</span> 的元素，取这些指定的值，且 <span class="mx">$F(f(t_1,\ldots,t_n))=G_f(F(t_1),\ldots,F(t_n))$</span>。当 <span class="mx">$n=0$</span> 时，<span class="mx">$G_f$</span> 就是为 <span class="mx">$f()$</span> 指定的一个值。</p></div></div>
+  <div class="proof"><p>以下的长度和位置都按符号计，每个<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">变元</a>、<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">常元</a>、<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">函数符号</a>和<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">关系符号</a>各算一个符号，<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">缩写</a>已经还原。</p><p><strong><a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">项</a>的前段。</strong> 先证若项 <span class="mx">$t$</span> 是项 <span class="mx">$t'$</span> 的前段，允许两者相等，则 <span class="mx">$t=t'$</span>。对 <span class="mx">$t'$</span> 的<a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">长度归纳</a>。两者的首符号相同。首符号若为变元或常元，两者都只有这一个符号，故相等。首符号若为<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">零元函数符号</a> <span class="mx">$f$</span>，两者都是 <span class="mx">$f()$</span>，故相等。首符号若为 <span class="mx">$n\ge1$</span> 元函数符号 <span class="mx">$f$</span>，则按任意选定的生成方式写成</p><div class="mx mx-d">$$t=f(t_1,\ldots,t_n),\qquad t'=f(t'_1,\ldots,t'_n).$$</div><p><span class="mx">$t_1$</span> 和 <span class="mx">$t'_1$</span> 从同一位置开始，所以其中一个是另一个的前段。两者都比 <span class="mx">$t'$</span> 短，由归纳假设 <span class="mx">$t_1=t'_1$</span>。后面的逗号因而处于同一位置，<span class="mx">$t_2$</span> 和 <span class="mx">$t'_2$</span> 又从同一位置开始。依次得到每个 <span class="mx">$t_i=t'_i$</span>，故 <span class="mx">$t=t'$</span>。</p><p>项的情形由首符号决定。对 <span class="mx">$t=t'$</span> 使用上述比较，可知各个 <span class="mx">$t_i$</span> 唯一。</p><p><strong><a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>的前段。</strong> 同样证明，若公式 <span class="mx">$\chi$</span> 是公式 <span class="mx">$\chi'$</span> 的前段，允许两者相等，则 <span class="mx">$\chi=\chi'$</span>。对 <span class="mx">$\chi'$</span> 的长度归纳。首符号为变元、常元或函数符号时，公式是等式。首符号为关系符号、<span class="mx">$\neg$</span>、左括号或 <span class="mx">$\forall$</span> 时，公式分别是关系<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">原子公式</a>、否定、<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">合取</a>或<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">全称公式</a>。故两者属于同一情形。</p><p>对两个等式 <span class="mx">$s=t$</span> 和 <span class="mx">$s'=t'$</span>，<span class="mx">$s,s'$</span> 从同一位置开始，由项的结论相等。等号之后的 <span class="mx">$t,t'$</span> 也从同一位置开始，因而相等。对关系原子公式，若关系符号为零元，两者都是 <span class="mx">$R()$</span>。否则各项同样逐个比较。对否定，去掉首符号后使用归纳假设。对全称公式，首符号后的变元相同，再对其后的公式使用归纳假设。对合取 <span class="mx">$(\varphi\wedge\psi)$</span> 和 <span class="mx">$(\varphi'\wedge\psi')$</span>，<span class="mx">$\varphi,\varphi'$</span> 从同一位置开始，由归纳假设相等，其后的 <span class="mx">$\wedge$</span> 处于同一位置。于是 <span class="mx">$\psi,\psi'$</span> 也从同一位置开始，其中一个是另一个的前段，两者都比 <span class="mx">$\chi'$</span> 短，再由归纳假设得 <span class="mx">$\psi=\psi'$</span>。所以 <span class="mx">$\chi=\chi'$</span>。对两个相同的公式使用这一比较，便知各组成部分唯一。</p><p><strong>递归定义。</strong> 对 <span class="mx">$n$</span> <a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳证明</a>，在长度不超过 <span class="mx">$n$</span> 的公式上，恰有一个<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> <span class="mx">$F_n$</span> 满足指定的值和递归等式。<span class="mx">$n=0$</span> 时没有公式。设 <span class="mx">$F_n$</span> 已唯一确定。长度为 <span class="mx">$n+1$</span> 的公式若是原子公式，其值已指定。否则它恰属于一种情形，组成它的公式唯一且长度不超过 <span class="mx">$n$</span>，对应的等式便由 <span class="mx">$F_n$</span> 给出唯一的值。这样得到唯一的 <span class="mx">$F_{n+1}$</span>，它在长度不超过 <span class="mx">$n$</span> 的公式上等于 <span class="mx">$F_n$</span>。</p><p>取全部 <span class="mx">$F_n$</span> 的并，得到所需映射 <span class="mx">$F$</span>。任何满足要求的映射限制到长度不超过 <span class="mx">$n$</span> 的公式上都等于 <span class="mx">$F_n$</span>，所以 <span class="mx">$F$</span> 唯一。对项的论证相同，只是每一步由各子项的值和 <span class="mx">$G_f$</span> 确定新值，<span class="mx">$f()$</span> 直接取 <span class="mx">$G_f$</span> 指定的值。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.derived-formula-induction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="plus">+</span> <a href="def.formula.html">公式</a> <span class="arrow">⟹</span> <a href="prop.formula-induction.html">公式的结构归纳</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.derived-formula-induction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对构造序列的长度归纳</div>
+<div data-conclusion="prop.formula-induction"><strong>结论</strong><div lang="zh-CN"><p><strong><a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">项</a>的归纳。</strong> 若性质 <span class="mx">$P$</span> 对每个<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">变元</a>和<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">常元</a>成立，且对每个 <span class="mx">$n$</span> 元<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">函数符号</a> <span class="mx">$f$</span>，由 <span class="mx">$t_1,\ldots,t_n$</span> 都有 <span class="mx">$P$</span> 能推出 <span class="mx">$f(t_1,\ldots,t_n)$</span> 有 <span class="mx">$P$</span>，则每个项都有 <span class="mx">$P$</span>。当 <span class="mx">$n=0$</span> 时，这一条件就是 <span class="mx">$f()$</span> 有 <span class="mx">$P$</span>。</p><p><strong><a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>的归纳。</strong> 若性质 <span class="mx">$P$</span> 对每个<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">原子公式</a>成立，且由 <span class="mx">$\varphi$</span> 和 <span class="mx">$\psi$</span> 都有 <span class="mx">$P$</span> 能推出 <span class="mx">$\neg\varphi$</span>、<span class="mx">$(\varphi\wedge\psi)$</span> 以及每个 <span class="mx">$\forall x\,\varphi$</span> 都有 <span class="mx">$P$</span>，则每个<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">一阶公式</a>都有 <span class="mx">$P$</span>。</p></div></div>
+  <div class="proof"><p>两种情形用同一论证。项的起始对象是<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">变元</a>和常元，生成规则是用<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">函数符号</a>复合。<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>的起始对象是<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">原子公式</a>，生成规则是否定、<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">合取</a>和<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">全称量化</a>，析取、蕴含和存在量词等<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">缩写</a>先行展开。</p><p>称有限序列 <span class="mx">$e_1,\ldots,e_k$</span> 为<strong>构造序列</strong>，若每个 <span class="mx">$e_i$</span> 或是起始对象，或由排在它前面的对象经一条生成规则得到。项与公式都由有限步生成，故每个项或公式都是某个相应构造序列的末项。</p><p>设 <span class="mx">$P$</span> 对起始对象成立，并在各生成规则下保持。令 <span class="mx">$S\subseteq\mathbb N$</span> 由满足以下条件的 <span class="mx">$n$</span> 组成，即长度不超过 <span class="mx">$n$</span> 的构造序列中，每一项都有 <span class="mx">$P$</span>。长度为零的序列没有项，故 <span class="mx">$0\in S$</span>。</p><p>设 <span class="mx">$n\in S$</span>，取长度为 <span class="mx">$n+1$</span> 的构造序列。它的前 <span class="mx">$n$</span> 项仍组成构造序列，因而都有 <span class="mx">$P$</span>。末项若是起始对象，按假设有 <span class="mx">$P$</span>。若末项是 <span class="mx">$f()$</span>，按命题中 <span class="mx">$n=0$</span> 时的假设，它有 <span class="mx">$P$</span>。这里的零指函数符号的元数，与构造序列的长度无关。这一步不需要前面的对象。其余情形中，它由前面的一个或多个对象经生成规则得到，这些对象都有 <span class="mx">$P$</span>，故末项也有 <span class="mx">$P$</span>。于是 <span class="mx">$n+1\in S$</span>。</p><p>由<a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">自然数归纳原理</a>，<span class="mx">$S=\mathbb N$</span>，所以每个项或公式都有 <span class="mx">$P$</span>。∎</p></div>
+  <div class="edge-note"><p>构造序列的前段仍是构造序列，所以<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">合取</a>的两个子<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>以及复合项的各个子项可同时使用归纳假设。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">12</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.language-replacement-forms">
+  <div class="edge-line"><span class="edge-head"><a href="prop.replacement-forms.html">替换公理模式的几种形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各公理模式中的<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>和所考虑的结构都属于集合论语言。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-satisfaction-well-defined">
+  <div class="edge-line"><span class="edge-head"><a href="prop.satisfaction-well-defined.html">满足关系的存在唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结构解释给定语言的符号，要唯一确定的值先对该语言的每个项规定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-unique-readability">
+  <div class="edge-line"><span class="edge-head"><a href="lem.unique-readability.html">唯一可读性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按变元、常元和函数符号三种生成方式，确定一个项的子项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-formula-induction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.formula-induction.html">公式的结构归纳</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>项的归纳从变元和常元出发，对每个函数符号验证一步。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-substitution">
+  <div class="edge-line"><span class="edge-head"><a href="def.substitution.html">代入</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用来替换变元的对象是项，代入也可作用在项上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lang-formula">
+  <div class="edge-line"><span class="edge-head"><a href="def.formula.html">公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原子公式由语言中的项和相应元数的关系符号构成，也可以是两个项的等式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lang-satisfaction">
+  <div class="edge-line"><span class="edge-head"><a href="def.satisfaction.html">满足关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结构逐个解释该语言的常元、函数符号和关系符号。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-completeness">
+  <div class="edge-line"><span class="edge-head"><a href="thm.completeness-first-order.html">完备性定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论对任意一门带等号的<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a>成立，其符号集可以不可数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-soundness">
+  <div class="edge-line"><span class="edge-head"><a href="thm.soundness-first-order.html">可靠性定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>推导、结构与赋值都相对于同一门任意的<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-constants-to-variables">
+  <div class="edge-line"><span class="edge-head"><a href="lem.constants-to-variables.html">新常元换为变元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在一门语言中加入不属于它的常元，得到扩大后的语言。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-compactness">
+  <div class="edge-line"><span class="edge-head"><a href="thm.compactness.html">紧致性定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>取自同一门任意的<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a>，其符号集可以不可数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-finiteness-not-first-order">
+  <div class="edge-line"><span class="edge-head"><a href="cor.finiteness-not-first-order.html">有限性不能由一阶语句刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论对任意<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a>成立，只含等号的语言是其中一例。</p></div>
+</li></ul></section>
+  
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Herbert B. Enderton, A Mathematical Introduction to Logic, 2nd ed. (Academic Press, 2001), §2.1, pp.69–75（本图使用带括号的项记法）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">16 个</span></h2><ul class="sibs"><li><a href="def.formula.html">公式</a><span class="lay">layer 1</span></li><li><a href="def.substitution.html">代入</a><span class="lay">layer 2</span></li><li><a href="def.provability.html">可证明性</a><span class="lay">layer 3</span></li><li><a href="def.satisfaction.html">满足关系</a><span class="lay">layer 4</span></li><li><a href="thm.deduction-theorem.html">演绎定理</a><span class="lay">layer 4</span></li><li><a href="lem.constants-to-variables.html">新常元换为变元</a><span class="lay">layer 5</span></li><li><a href="lem.unique-readability.html">唯一可读性</a><span class="lay">layer 7</span></li><li><a href="prop.formula-induction.html">公式的结构归纳</a><span class="lay">layer 7</span></li><li><a href="lem.assignment-coincidence.html">赋值在自由变元上一致</a><span class="lay">layer 8</span></li><li><a href="prop.satisfaction-well-defined.html">满足关系的存在唯一性</a><span class="lay">layer 8</span></li><li><a href="lem.semantic-substitution.html">代入引理</a><span class="lay">layer 9</span></li><li><a href="thm.soundness-first-order.html">可靠性定理</a><span class="lay">layer 10</span></li><li><a href="thm.completeness-first-order.html">完备性定理</a><span class="lay">layer 16</span></li><li><a href="thm.compactness.html">紧致性定理</a><span class="lay">layer 17</span></li><li><a href="cor.finiteness-not-first-order.html">有限性不能由一阶语句刻画</a><span class="lay">layer 18</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.first-order-language">在星图里打开「一阶语言」</a>　·　
+      <a href="../browse/logic.fol.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.first-order-language.md">Markdown 原文</a>　·　
+      <a href="def.first-order-language.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.first-order-language</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+# 有理局部化遗忘函子的全忠实性　`prop.adic-rational-forgetful`　·　续页（第 7 页）
+[在星图里打开](../#n=prop.adic-rational-forgetful)　·　第 1 页 [nodes/prop.adic-rational-forgetful.md](./prop.adic-rational-forgetful.md)　·　上一页 [nodes/prop.adic-rational-forgetful.6.md](./prop.adic-rational-forgetful.6.md)
+
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.adjoint`](../nodes/def.adjoint.md) 伴随函子：用到了定义 伴随函子　[proofs/dep.adic75-adjoint-to-adic-rational-forgetful.md](../proofs/dep.adic75-adjoint-to-adic-rational-forgetful.md)
+- [`def.analytic-ring`](../nodes/def.analytic-ring.md) 解析环：用到了定义 解析环　[proofs/dep.adic75-analytic-ring-to-adic-rational-forgetful.md](../proofs/dep.adic75-analytic-ring-to-adic-rational-forgetful.md)

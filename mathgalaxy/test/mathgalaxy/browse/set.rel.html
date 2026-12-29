@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>关系与函数（Relations and Mappings）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="关系与函数 / Relations and Mappings：14 个概念。造出函数：关系加上单值性。顺带造出等价关系与商集 —— 后面 ℤ / ℚ / ℝ 全靠这一招粘出来。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.rel.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#set-theory">集合论</a><span class="sep">›</span><span aria-current="page">关系与函数</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#4F7CF5">
+  <p class="eyebrow">集合论 · Set Theory · 星团 cluster</p>
+  <h1>关系与函数 <span lang="en">Relations and Mappings</span></h1>
+  <p class="lede">造出函数：关系加上单值性。顺带造出等价关系与商集 —— 后面 ℤ / ℚ / ℝ 全靠这一招粘出来。</p>
+  <p class="at-meta"><code>set.rel</code> · 14 个概念 concepts · 7 个证明页 proof pages ·
+    <a href="../#c=set.rel">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.rel">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.rel.html">关系</a><span class="an-en" lang="en">Binary relation</span><code>def.rel</code><span class="lay" title="依赖深度 dependency depth">L2</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span>、<span class="mx">$B$</span> 是集合。</p><p><strong>关系</strong> <span class="mx">$R$</span> 由<a class="pn-xlink" data-xlink="def.pair" href="../nodes/def.pair.html" title="有序对">有序对</a>组成；<a class="pn-xlink" data-xlink="def.cartesian-product" href="../nodes/def.cartesian-product.html" title="笛卡尔积"><span class="mx">$R \subseteq A \times B$</span></a> 表示 <span class="mx">$R$</span> 是 <span class="mx">$A$</span> 到 <span class="mx">$B$</span> 的关系。</p><ul><li><strong>定义域</strong> <span class="mx">$\operatorname{dom} R = \{ a : \exists b (a, b) \in R \}$</span>；</li><li><strong>值域</strong> <span class="mx">$\operatorname{ran} R = \{ b : \exists a (a, b) \in R \}$</span>；</li><li><strong>逆</strong> <span class="mx">$R^{-1} = \{ (b, a) : (a, b) \in R \}$</span>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cartesian-product.html">笛卡尔积</a> · <a href="../nodes/def.pair.html">有序对</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.equivalence-relation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.equivalence-relation.html">等价关系</a><span class="an-en" lang="en">Equivalence relations</span><code>def.equivalence-relation</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>集合 <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">二元关系</a> <span class="mx">$\sim$</span> 是<strong>等价关系</strong>，若对一切 <span class="mx">$a,b,c\in A$</span> 满足自反性 <span class="mx">$a\sim a$</span>、对称性 <span class="mx">$a\sim b\implies b\sim a$</span> 和传递性 <span class="mx">$a\sim b,\ b\sim c\implies a\sim c$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rel.html">关系</a></p>
+</li>
+<li class="an" id="def.function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.function.html">映射</a><span class="an-en" lang="en">Mapping</span><code>def.function</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A,B$</span> 是集合。<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">关系</a> <span class="mx">$f\subseteq A\times B$</span> 称为从 <span class="mx">$A$</span> 到 <span class="mx">$B$</span> 的<strong>映射</strong>，记作 <span class="mx">$f:A\to B$</span>，若每个 <span class="mx">$a\in A$</span> 恰对应一个 <span class="mx">$b\in B$</span>，即</p><div class="mx mx-d">$$(\forall a\in A)(\exists! b\in B)\ (a,b)\in f.$$</div><p>记这个 <span class="mx">$b$</span> 为 <span class="mx">$f(a)$</span>。称 <span class="mx">$A$</span> 为定义域，<span class="mx">$B$</span> 为陪域。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rel.html">关系</a></p>
+</li>
+<li class="an" id="def.bijection">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bijection.html">单射 / 满射 / 双射</a><span class="an-en" lang="en">Injective, surjective, bijective</span><code>def.bijection</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$f:A\to B$</span></a>。若 <span class="mx">$f(a)=f(a')$</span> 总能推出 <span class="mx">$a=a'$</span>，称 <span class="mx">$f$</span> 是<strong>单射</strong>。若对每个 <span class="mx">$b\in B$</span> 都存在 <span class="mx">$a\in A$</span> 使 <span class="mx">$f(a)=b$</span>，称它是<strong>满射</strong>。同时满足两条称为<strong>双射</strong>。</p><p>若 <span class="mx">$g:B\to A$</span> 满足 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$g\circ f=\operatorname{id}_A$</span></a> 和 <span class="mx">$f\circ g=\operatorname{id}_B$</span>，称 <span class="mx">$g$</span> 是 <span class="mx">$f$</span> 的<strong>双侧逆</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.preimage">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.preimage.html">像与原像</a><span class="an-en" lang="en">Image and preimage</span><code>def.preimage</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$f:X\to Y$</span></a> 为<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a>。对 <span class="mx">$A\subseteq X$</span> 和 <span class="mx">$B\subseteq Y$</span>，分别定义<strong>像</strong>与<strong>原像</strong></p><div class="mx mx-d">$$f(A)=\{f(x):x\in A\},\qquad f^{-1}(B)=\{x\in X:f(x)\in B\}.$$</div><p>其中 <span class="mx">$f(A)\subseteq Y$</span>，<span class="mx">$f^{-1}(B)\subseteq X$</span>。单点集的原像 <span class="mx">$f^{-1}(\{y\})$</span> 称为 <span class="mx">$f$</span> 在 <span class="mx">$y$</span> 上的<strong>纤维</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="prop.bijection-inverse">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.bijection-inverse.html">双射与双侧逆</a><span class="an-en" lang="en">Bijections and two-sided inverses</span><code>prop.bijection-inverse</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a> <span class="mx">$f:A\to B$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a>当且仅当它有<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双侧逆</a>。这时逆映射唯一，等于<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">逆关系</a> <span class="mx">$f^{-1}$</span>，并且也是双射。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> + <a href="../nodes/def.rel.html">关系</a> <a class="pf" href="../proofs/imp.bijection-inverse.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> · <a href="../nodes/def.rel.html">关系</a></p>
+</li>
+<li class="an" id="prop.image-operations">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.image-operations.html">像保持并与单射判据</a><span class="an-en" lang="en">Images preserve unions; intersection equality characterizes injectivity</span><code>prop.image-operations</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$f:X\to Y$</span></a>。对 <span class="mx">$X$</span> 的任意<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>族 <span class="mx">$(A_i)_{i\in I}$</span>，有 <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><span class="mx">$f(\bigcup_i A_i)=\bigcup_i f(A_i)$</span></a>。对 <span class="mx">$A,D\subseteq X$</span>，总有 <a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集"><span class="mx">$f(A\cap D)\subseteq f(A)\cap f(D)$</span></a>。对所有 <span class="mx">$A,D$</span> 都取等当且仅当 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.preimage.html">像与原像</a> + <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> + <a href="../nodes/def.union-inter.html">并集与交集</a> + <a href="../nodes/ax.ext.html">外延公理</a> <a class="pf" href="../proofs/imp.image-operations.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.preimage.html">像与原像</a> · <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> · <a href="../nodes/def.union-inter.html">并集与交集</a></p>
+</li>
+<li class="an" id="prop.image-preimage-laws">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.image-preimage-laws.html">像与原像的包含判据</a><span class="an-en" lang="en">Inclusion criteria for images and preimages</span><code>prop.image-preimage-laws</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$f:X\to Y$</span></a>，<span class="mx">$A\subseteq X$</span>，<span class="mx">$B\subseteq Y$</span>。则</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><div class="mx mx-d">$$f(A)\subseteq B\iff A\subseteq f^{-1}(B).$$</div></a><p>有 <span class="mx">$A\subseteq f^{-1}(f(A))$</span>，对所有 <span class="mx">$A$</span> 取等当且仅当 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>。又有 <span class="mx">$f(f^{-1}(B))=B\cap f(X)$</span>，对所有 <span class="mx">$B$</span> 都等于 <span class="mx">$B$</span> 当且仅当 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.preimage.html">像与原像</a> + <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> + <a href="../nodes/def.subset.html">子集</a> + <a href="../nodes/ax.ext.html">外延公理</a> <a class="pf" href="../proofs/imp.image-preimage-laws.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> · <a href="../nodes/def.preimage.html">像与原像</a></p>
+</li>
+<li class="an" id="prop.preimage-composition">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.preimage-composition.html">复合映射的像与原像</a><span class="an-en" lang="en">Images and preimages of composite maps</span><code>prop.preimage-composition</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f:X\to Y$</span>，<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$g:Y\to Z$</span></a>。对 <span class="mx">$A\subseteq X$</span>、<span class="mx">$C\subseteq Z$</span>，有</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><div class="mx mx-d">$$(g\circ f)(A)=g(f(A)),\qquad (g\circ f)^{-1}(C)=f^{-1}(g^{-1}(C)).$$</div></a></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.function.html">映射</a> + <a href="../nodes/def.preimage.html">像与原像</a> + <a href="../nodes/ax.ext.html">外延公理</a> <a class="pf" href="../proofs/imp.preimage-composition.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.preimage.html">像与原像</a></p>
+</li>
+<li class="an" id="prop.preimage-operations">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.preimage-operations.html">原像保持并、交与补</a><span class="an-en" lang="en">Preimages preserve unions, intersections and complements</span><code>prop.preimage-operations</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$f:X\to Y$</span></a>，<span class="mx">$(B_i)_{i\in I}$</span> 为 <span class="mx">$Y$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>族，<span class="mx">$B,D\subseteq Y$</span>。则</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><div class="mx mx-d">$$f^{-1}\Big(\bigcup_i B_i\Big)=\bigcup_i f^{-1}(B_i),\qquad f^{-1}\Big(\bigcap_i B_i\Big)=\bigcap_i f^{-1}(B_i),$$</div></a><a class="pn-xlink" data-xlink="def.diff-complement" href="../nodes/def.diff-complement.html" title="差集与补集"><div class="mx mx-d">$$f^{-1}(B\setminus D)=f^{-1}(B)\setminus f^{-1}(D),\qquad f^{-1}(Y\setminus B)=X\setminus f^{-1}(B).$$</div></a><p>指标集可以为空，<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">空交</a>分别在 <span class="mx">$Y$</span> 与 <span class="mx">$X$</span> 中取。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.preimage.html">像与原像</a> + <a href="../nodes/def.union-inter.html">并集与交集</a> + <a href="../nodes/def.diff-complement.html">差集与补集</a> + <a href="../nodes/ax.ext.html">外延公理</a> <a class="pf" href="../proofs/imp.preimage-operations.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.preimage.html">像与原像</a> · <a href="../nodes/def.union-inter.html">并集与交集</a> · <a href="../nodes/def.diff-complement.html">差集与补集</a></p>
+</li>
+<li class="an" id="def.quotient-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quotient-set.html">商集与等价类</a><span class="an-en" lang="en">Quotient set and equivalence class</span><code>def.quotient-set</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>给定集合 <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系">等价关系</a> <span class="mx">$\sim$</span>。元素 <span class="mx">$a$</span> 的<strong>等价类</strong>是 <span class="mx">$[a]=\{b\in A:b\sim a\}$</span>，类中的任一元素都称为这一类的<strong>代表元</strong>。全体等价类组成<strong>商集</strong> <span class="mx">$A/{\sim}=\{[a]:a\in A\}$</span>。称 <span class="mx">$q:A\to A/{\sim}$</span>，<span class="mx">$a\mapsto[a]$</span> 为自然投影。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.coequalizer.html">余等化子</a> · <a href="../nodes/def.equivalence-relation.html">等价关系</a></p>
+</li>
+<li class="an" id="prop.quotient-partition">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.quotient-partition.html">等价类与划分</a><span class="an-en" lang="en">Equivalence classes and partitions</span><code>prop.quotient-partition</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\sim$</span> 是 <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系">等价关系</a>。<a class="pn-xlink" data-xlink="def.quotient-set" href="../nodes/def.quotient-set.html" title="商集与等价类">自然投影</a> <span class="mx">$q$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">满射</a>，且 <span class="mx">$q(a)=q(b)$</span> 当且仅当 <span class="mx">$a\sim b$</span>。全体<a class="pn-xlink" data-xlink="def.quotient-set" href="../nodes/def.quotient-set.html" title="商集与等价类">等价类</a>构成 <span class="mx">$A$</span> 的划分，即每块非空、不同块互不相交且并为 <span class="mx">$A$</span>。反之，每个划分恰好由一个等价关系得到。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.quotient-set.html">商集与等价类</a> + <a href="../nodes/def.equivalence-relation.html">等价关系</a> + <a href="../nodes/ax.ext.html">外延公理</a> <a class="pf" href="../proofs/imp.quotient-partition.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.equivalence-relation.html">等价关系</a> · <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a></p>
+</li>
+<li class="an" id="prop.quotient-factorization">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.quotient-factorization.html">商集的泛性质</a><span class="an-en" lang="en">Universal property of quotient sets</span><code>prop.quotient-factorization</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\sim$</span> 是 <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系">等价关系</a>，<a class="pn-xlink" data-xlink="def.quotient-set" href="../nodes/def.quotient-set.html" title="商集与等价类"><span class="mx">$q:A\to A/{\sim}$</span></a> 是<a class="pn-xlink" data-xlink="def.quotient-set" href="../nodes/def.quotient-set.html" title="商集与等价类">自然投影</a>。<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a> <span class="mx">$f:A\to B$</span> 能写成 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$f=\bar f\circ q$</span></a> 当且仅当 <a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系"><span class="mx">$a\sim b$</span></a> 蕴含 <span class="mx">$f(a)=f(b)$</span>。这时 <span class="mx">$\bar f:A/{\sim}\to B$</span> 唯一。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.quotient-partition.html">等价类与划分</a> + <a href="../nodes/def.quotient-set.html">商集与等价类</a> <a class="pf" href="../proofs/imp.quotient-factorization.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.equivalence-relation.html">等价关系</a></p>
+</li>
+<li class="an" id="def.number-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.number-function.html">函数</a><span class="an-en" lang="en">Function</span><code>def.number-function</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 是<strong><a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a></strong>。若它的取值落在<strong>数集</strong>里 —— 即 <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$Y \subseteq \mathbb{R}$</span></a> 或 <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ"><span class="mx">$Y \subseteq \mathbb{C}$</span></a> —— 就称 <span class="mx">$f$</span> 为<strong>数值函数</strong>。</p><p><strong>定义域</strong> <span class="mx">$X$</span> 可以是任意集合，例如<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>的底集或一个函数空间。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">7</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.image-preimage-laws.html">imp.image-preimage-laws</a> <span class="pf-rel"><a href="../nodes/def.preimage.html">像与原像</a> <span class="op">+</span> <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> <span class="op">+</span> <a href="../nodes/def.subset.html">子集</a> <span class="op">+</span> <a href="../nodes/ax.ext.html">外延公理</a> <span class="op">⟹</span> <a href="../nodes/prop.image-preimage-laws.html">像与原像的包含判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.preimage-composition.html">imp.preimage-composition</a> <span class="pf-rel"><a href="../nodes/def.function.html">映射</a> <span class="op">+</span> <a href="../nodes/def.preimage.html">像与原像</a> <span class="op">+</span> <a href="../nodes/ax.ext.html">外延公理</a> <span class="op">⟹</span> <a href="../nodes/prop.preimage-composition.html">复合映射的像与原像</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.quotient-partition.html">imp.quotient-partition</a> <span class="pf-rel"><a href="../nodes/def.quotient-set.html">商集与等价类</a> <span class="op">+</span> <a href="../nodes/def.equivalence-relation.html">等价关系</a> <span class="op">+</span> <a href="../nodes/ax.ext.html">外延公理</a> <span class="op">⟹</span> <a href="../nodes/prop.quotient-partition.html">等价类与划分</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.quotient-factorization.html">imp.quotient-factorization</a> <span class="pf-rel"><a href="../nodes/prop.quotient-partition.html">等价类与划分</a> <span class="op">+</span> <a href="../nodes/def.quotient-set.html">商集与等价类</a> <span class="op">⟹</span> <a href="../nodes/prop.quotient-factorization.html">商集的泛性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bijection-inverse.html">imp.bijection-inverse</a> <span class="pf-rel"><a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> <span class="op">+</span> <a href="../nodes/def.rel.html">关系</a> <span class="op">⟹</span> <a href="../nodes/prop.bijection-inverse.html">双射与双侧逆</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.image-operations.html">imp.image-operations</a> <span class="pf-rel"><a href="../nodes/def.preimage.html">像与原像</a> <span class="op">+</span> <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> <span class="op">+</span> <a href="../nodes/def.union-inter.html">并集与交集</a> <span class="op">+</span> <a href="../nodes/ax.ext.html">外延公理</a> <span class="op">⟹</span> <a href="../nodes/prop.image-operations.html">像保持并与单射判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.preimage-operations.html">imp.preimage-operations</a> <span class="pf-rel"><a href="../nodes/def.preimage.html">像与原像</a> <span class="op">+</span> <a href="../nodes/def.union-inter.html">并集与交集</a> <span class="op">+</span> <a href="../nodes/def.diff-complement.html">差集与补集</a> <span class="op">+</span> <a href="../nodes/ax.ext.html">外延公理</a> <span class="op">⟹</span> <a href="../nodes/prop.preimage-operations.html">原像保持并、交与补</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="set.construct.html">← 集合的构造</a><a href="./">目录 Atlas</a><a href="set.cardinal.html">基数与等势 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

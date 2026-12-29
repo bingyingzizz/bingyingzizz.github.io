@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>向量空间 / 线性空间（K 上的）（vector space） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K 是域。 K 上的向量空间（也叫线性空间）是一个集合 V ，配两种运算 +: V× V⟶ V, ·: K× V⟶ V, 使得 (V, +) 是阿贝尔群，并且对一切 a, b ∈ K 、 u, v ∈ V ： a(u + v) = au + av （标量对向量和的分配律）； (a + b)v = av + b… · English: vector space">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space.html">
+<link rel="alternate" type="text/markdown" href="def.vector-space.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.vector-space.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.vector-space.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.vector-space.html">
+<link rel="alternate" hreflang="x-default" href="def.vector-space.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="向量空间 / 线性空间（K 上的）（vector space） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K 是域。 K 上的向量空间（也叫线性空间）是一个集合 V ，配两种运算 +: V× V⟶ V, ·: K× V⟶ V, 使得 (V, +) 是阿贝尔群，并且对一切 a, b ∈ K 、 u, v ∈ V ： a(u + v) = au + av （标量对向量和的分配律）； (a + b)v = av + b… · English: vector space">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space.html#concept","name":"向量空间","alternateName":"vector space","description":"设 K 是域。 K 上的向量空间（也叫线性空间）是一个集合 V ，配两种运算 +: V× V⟶ V, ·: K× V⟶ V, 使得 (V, +) 是阿贝尔群，并且对一切 a, b ∈ K 、 u, v ∈ V ： a(u + v) = au + av （标量对向量和的分配律）； (a + b)v = av + b…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.vector-space","keywords":"定义, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"向量空间与基","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html"},{"@type":"ListItem","position":4,"name":"向量空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vector-space.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html">向量空间与基</a><span class="sep">›</span><span aria-current="page">向量空间</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.vector-space.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>向量空间<span class="en" lang="en">vector space</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.vector-space">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.vector-space.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">向量空间 / 线性空间（<span class="mx">$K$</span> 上的）</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 8</li><li>抽象代数</li><li>向量空间与基</li></ul>
+    <p class="idline"><code>def.vector-space</code> · 定义 · 线性代数</p>
+    <p class="aka"><span class="aka-k">又称</span>向量空间<span class="aka-s">·</span>线性空间<span class="aka-s">·</span>vector space<span class="aka-s">·</span>K-向量空间</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$K$</span> 是<strong><a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a></strong>。<span class="mx">$K$</span> 上的<strong>向量空间</strong>（也叫<strong>线性空间</strong>）是一个集合 <span class="mx">$V$</span>，配两种运算</p><div class="mx mx-d">$$+: V\times V\longrightarrow V,\qquad \cdot: K\times V\longrightarrow V,$$</div><p>使得 <span class="mx">$(V, +)$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>，并且对一切 <span class="mx">$a, b \in K$</span>、<span class="mx">$u, v \in V$</span>：</p><ul><li><span class="mx">$a(u + v) = au + av$</span>（标量对向量和的分配律）；</li><li><span class="mx">$(a + b)v = av + bv$</span>（向量对标量和的分配律）；</li><li><span class="mx">$(ab)v = a(bv)$</span>（标量乘法的结合）；</li><li><span class="mx">$1 \cdot v = v$</span>（单位律）。</li></ul><p><span class="mx">$V$</span> 的零元记 <span class="mx">$0$</span>，<span class="mx">$v$</span> 的加法逆元记 <span class="mx">$-v$</span>；<span class="mx">$V$</span> 的元素叫<strong>向量</strong>，<span class="mx">$K$</span> 的元素叫<strong>标量</strong>。只含零向量的向量空间 <span class="mx">$\{0\}$</span> 称为<strong>零空间</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.module.html">模</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a></section>
+<section class="sec notes"><h2>说明</h2><p>当标量环是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>时，<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">模</a>的公理正是这里的向量空间公理。零标量、负号和消去律见 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a>。线性无关、线性张成与基分别见 <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>、<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性张成</a>、<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">代数基</a>，基的存在见 <a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a>，维数见 <a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">向量空间的维数</a>。</p><p>有的教材把<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">线性映射的核</a>也叫作零空间，阅读时应按上下文区分。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$K$</span> be a <strong>field</strong>. A <strong>vector space</strong> (also called a <strong>linear space</strong>) over <span class="mx">$K$</span> is a set <span class="mx">$V$</span> equipped with two operations</p><div class="mx mx-d">$$+: V\times V\longrightarrow V,\qquad \cdot: K\times V\longrightarrow V,$$</div><p>such that <span class="mx">$(V, +)$</span> is an <strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a></strong> and for all <span class="mx">$a, b \in K$</span> and <span class="mx">$u, v \in V$</span> the following hold.</p><ul><li><span class="mx">$a(u + v) = au + av$</span> (distributivity over vector addition).</li><li><span class="mx">$(a + b)v = av + bv$</span> (distributivity over scalar addition).</li><li><span class="mx">$(ab)v = a(bv)$</span> (associativity of scalar multiplication).</li><li><span class="mx">$1 \cdot v = v$</span> (identity law).</li></ul><p>The zero element of <span class="mx">$V$</span> is written <span class="mx">$0$</span> and the additive inverse of <span class="mx">$v$</span> is <span class="mx">$-v$</span>. Elements of <span class="mx">$V$</span> are <strong>vectors</strong>, and elements of <span class="mx">$K$</span> are <strong>scalars</strong>. The vector space <span class="mx">$\{0\}$</span> consisting only of the zero vector is called the <strong>zero space</strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>When the scalar ring is a field, the <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">module</a> axioms are precisely these vector space axioms. See <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.en.html" title="Scalar multiplication laws">Scalar multiplication laws</a> for the zero scalar, negatives and cancellation, <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.en.html" title="Linear independence">Linear independence</a>, <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.en.html" title="linear span">linear span</a> and <a class="pn-xlink" data-xlink="def.vs" href="def.vs.en.html" title="basis">basis</a> for linear independence, span and bases respectively, <a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.en.html" title="every vector space has a basis">every vector space has a basis</a> for existence of bases and <a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.en.html" title="Dimension of a vector space">Dimension of a vector space</a> for dimension.</p><p>Some textbooks also call the kernel of a <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> a null space; distinguish the usages from context.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.basis-unique-expansion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.vs.html">代数基</a> <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="arrow">⟹</span> <a href="prop.basis-unique-expansion.html">基的唯一表示判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.basis-unique-expansion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较两组系数之差</div>
+<div data-conclusion="prop.basis-unique-expansion"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>，当且仅当每个 <span class="mx">$v\in V$</span> 恰有一族标量 <span class="mx">$(a_s)_{s\in S}$</span> 满足 <span class="mx">$v=\sum_{s\in S}a_s\,s$</span> 且支撑 <span class="mx">$\{s\in S:a_s\ne 0\}$</span> 有限。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>，<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">生成性</a>保证表示存在：合并重复向量的系数，并让未出现的向量取系数零。设</p><div class="mx mx-d">$$\sum_{s\in S}a_s\,s=\sum_{s\in S}b_s\,s,$$</div><p>两族系数的支撑都有限。在两个支撑的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a> <span class="mx">$F$</span> 上，补入的零系数项由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a> 都是零向量。再由同一命题的负号公式与<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">分配律</a>，两式相减得 <span class="mx">$\sum_{s\in F}(a_s-b_s)s=0$</span>。<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关性</a>迫使对应系数相等。</p><p>反之，表示存在说明 <span class="mx">$S$</span> 生成 <span class="mx">$V$</span>。若 <span class="mx">$S$</span> 中有限多个两两不同的向量满足一个<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性关系</a>，把其余系数取为零，就得到零向量的一个表示。全零系数族也表示零向量，由唯一性，该关系的系数全为零。故 <span class="mx">$S$</span> 线性无关，从而是基。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>，当且仅当每个 <span class="mx">$v\in V$</span> 恰有一族标量 <span class="mx">$(a_s)_{s\in S}$</span> 满足 <span class="mx">$v=\sum_{s\in S}a_s\,s$</span> 且支撑 <span class="mx">$\{s\in S:a_s\ne 0\}$</span> 有限。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.subspace-criterion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.subspace.html">子空间</a> <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="arrow">⟹</span> <a href="prop.subspace-criterion.html">子空间判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.subspace-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从非空性取出零向量，再还原运算</div>
+<div data-conclusion="prop.subspace-criterion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的非空<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。以下条件等价。</p><ul><li><span class="mx">$U$</span> 是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">线性子空间</a>。</li><li>对所有 <span class="mx">$u,v\in U$</span> 和标量 <span class="mx">$c$</span>，都有 <span class="mx">$cu+v\in U$</span>。</li><li><span class="mx">$U$</span> 对减法和数乘封闭。</li><li>限制 <span class="mx">$V$</span> 的加法与数乘后，<span class="mx">$U$</span> 本身是向量空间。</li></ul></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a>，<span class="mx">$(-1)u=-u$</span> 且 <span class="mx">$0_Ku=0_V$</span>。<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>对数乘和加法封闭，因而包含 <span class="mx">$cu+v$</span>。反过来，先取 <span class="mx">$u\in U$</span>，令 <span class="mx">$c=-1,v=u$</span>，得到 <span class="mx">$0\in U$</span>。再分别取 <span class="mx">$c=1$</span> 与 <span class="mx">$v=0$</span>，得到加法与数乘封闭。</p><p>子空间取 <span class="mx">$c=-1$</span> 可作减法。若已知减法与数乘封闭，就可作 <span class="mx">$v-(-1)u$</span>，也可取 <span class="mx">$u-u=0$</span>，故得到子空间。</p><p>子空间含零向量，且其中 <span class="mx">$(-1)u$</span> 是 <span class="mx">$u$</span> 的加法逆元，<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>公理中的恒等式都从 <span class="mx">$V$</span> 继承，故子空间本身是向量空间。反之，限制运算若使 <span class="mx">$U$</span> 成为向量空间，运算就封闭，且对任意 <span class="mx">$u\in U$</span> 都有 <span class="mx">$0u=0_V\in U$</span>。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p>设 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的非空<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。以下条件等价。</p><ul><li><span class="mx">$U$</span> 是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">线性子空间</a>。</li><li>对所有 <span class="mx">$u,v\in U$</span> 和标量 <span class="mx">$c$</span>，都有 <span class="mx">$cu+v\in U$</span>。</li><li><span class="mx">$U$</span> 对减法和数乘封闭。</li><li>限制 <span class="mx">$V$</span> 的加法与数乘后，<span class="mx">$U$</span> 本身是向量空间。</li></ul><p>非空性不可省略。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>也真空地满足对 <span class="mx">$cu+v$</span> 封闭，却不含零向量。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.linear-hom-operations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.linear-map.html">线性映射</a> <span class="arrow">⟹</span> <a href="prop.linear-hom-operations.html">线性映射的运算</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.linear-hom-operations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐点验证线性，再分别固定复合的两个因子</div>
+<div data-conclusion="prop.linear-hom-operations"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U,V,W$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">标量域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。在<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的集合 <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射"><span class="mx">$\operatorname{Hom}_K(V,W)$</span></a> 上逐点定义加法和数乘</p><div class="mx mx-d">$$(S+T)(v)=S(v)+T(v),\qquad (aT)(v)=aT(v).$$</div><p>这些运算使它成为 <span class="mx">$K$</span>-向量空间。复合</p><div class="mx mx-d" data-mg-linked-tex="\href{def.linear-map.html}{\operatorname{Hom}_K(V,W)}\href{def.cartesian-product.html}{\times}\href{def.linear-map.html}{\operatorname{Hom}_K(U,V)}\longrightarrow\href{def.linear-map.html}{\operatorname{Hom}_K(U,W)},\qquad (T,F)\longmapsto T\circ F" data-mg-part-links="[{&quot;href&quot;:&quot;def.linear-map.html&quot;,&quot;target&quot;:&quot;def.linear-map&quot;},{&quot;href&quot;:&quot;def.cartesian-product.html&quot;,&quot;target&quot;:&quot;def.cartesian-product&quot;},{&quot;href&quot;:&quot;def.linear-map.html&quot;,&quot;target&quot;:&quot;def.linear-map&quot;},{&quot;href&quot;:&quot;def.linear-map.html&quot;,&quot;target&quot;:&quot;def.linear-map&quot;}]">$$\operatorname{Hom}_K(V,W)\times\operatorname{Hom}_K(U,V)\longrightarrow\operatorname{Hom}_K(U,W),\qquad (T,F)\longmapsto T\circ F$$</div><p>是<a class="pn-xlink" data-xlink="def.bilinear-map" href="def.bilinear-map.html" title="双线性映射">双线性</a>的，即固定任一映射后，复合对另一映射是线性的。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$a,b,c\in K$</span> 和<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$S,T:V\to W$</span>，令 <span class="mx">$L=aS+bT$</span>。对 <span class="mx">$x,y\in V$</span>，</p><div class="mx mx-d">$$L(cx+y)=a(cS(x)+S(y))+b(cT(x)+T(y))=cL(x)+L(y).$$</div><p>这里用到<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">标量乘法</a>交换，故 <span class="mx">$L$</span> 仍线性。零映射是加法单位元，<span class="mx">$-T$</span> 是 <span class="mx">$T$</span> 的加法逆元。所有<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间公理</a>逐点化为 <span class="mx">$W$</span> 中的相应恒等式。</p><p>若 <span class="mx">$F:U\to V$</span> 线性，则 <span class="mx">$T(F(cu+v))=T(cF(u)+F(v))=cT(F(u))+T(F(v))$</span>，故复合仍线性。固定 <span class="mx">$F$</span> 时，按逐点运算有</p><div class="mx mx-d">$$(aS+bT)\circ F=a(S\circ F)+b(T\circ F).$$</div><p>固定 <span class="mx">$T$</span> 时，对线性映射 <span class="mx">$F,G:U\to V$</span>，线性性给出</p><div class="mx mx-d">$$T((aF+bG)(u))=aT(F(u))+bT(G(u)).$$</div><p>这就是两个变量各自的线性。</p></div>
+  <div class="edge-note"><p>同一域上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>按逐点运算组成<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，复合对两个变量分别线性。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.quotient-vs-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-module-construction.html">商模的运算与自然投影</a> <span class="plus">+</span> <a href="def.quotient-vs.html">商空间</a> <span class="plus">+</span> <a href="def.subspace.html">子空间</a> <span class="plus">+</span> <a href="def.linear-map.html">线性映射</a> <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="arrow">⟹</span> <a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.quotient-vs-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将商模构造应用于域上的模</div>
+<div data-conclusion="prop.quotient-vs-construction"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$U$</span> 是 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，则 <span class="mx">$v\sim w\iff v-w\in U$</span> 是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>，<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>恰为陪集。<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a> <span class="mx">$V/U$</span> 上的加法和数乘良定义，使其成为 <span class="mx">$K$</span>-向量空间。自然投影 <span class="mx" data-mg-linked-tex="\pi:V\to \href{def.quotient-vs.html}{V/U}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-vs.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$\pi:V\to V/U$</span> 是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，也是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，且 <span class="mx" data-mg-linked-tex="\href{def.kernel-image-vs.html}{\ker\pi}=U" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$\ker\pi=U$</span>。</p></div></div>
+  <div class="proof"><p>由于 <span class="mx">$0\in U$</span>，且 <span class="mx">$U$</span> 对取负和加法封闭，按差属于 <span class="mx">$U$</span> 定义的关系具有自反性、对称性与传递性。<span class="mx">$w-v\in U$</span> 当且仅当 <span class="mx">$w=v+u$</span> 对某个 <span class="mx">$u\in U$</span> 成立，故<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>正是<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>。</p><p>域 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>正是左 <span class="mx">$K$</span>-模，<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a> <span class="mx">$U$</span> 对加法及标量乘法封闭，由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a>，乘以 <span class="mx">$-1$</span> 就是取负，故 <span class="mx">$U$</span> 也对取负封闭，是<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。由 <a class="pn-xlink" data-xlink="prop.quotient-module-construction" href="prop.quotient-module-construction.html" title="商模的运算与自然投影">商模的运算与自然投影</a>，陪集上的两种运算良定义，所得模即<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a> <span class="mx">$V/U$</span>。<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">商模</a>投影保持加法和数乘，即为<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，且它<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>、<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>为 <span class="mx">$U$</span>。</p></div>
+  <div class="edge-note"><p>按差属于<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>定义的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>以<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>为<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>。<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>运算良定义，自然投影是满<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>恰为被商去的子空间。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.vector-scalar-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.group-basic.html">群的基本性质</a> <span class="arrow">⟹</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.vector-scalar-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由分配律与加法消去计算</div>
+<div data-conclusion="prop.vector-scalar-laws"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。对 <span class="mx">$a\in K$</span> 和 <span class="mx">$v\in V$</span>，</p><div class="mx mx-d">$$0_Kv=0_V,\qquad a0_V=0_V,\qquad (-a)v=-(av)=a(-v).$$</div><p>当 <span class="mx">$a\ne0$</span> 时，数乘 <span class="mx">$v\mapsto av$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，其逆为 <span class="mx">$w\mapsto a^{-1}w$</span>。特别地，<span class="mx">$av=0_V$</span> 当且仅当 <span class="mx">$a=0_K$</span> 或 <span class="mx">$v=0_V$</span>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">分配律</a> <span class="mx">$0_Kv=(0_K+0_K)v=0_Kv+0_Kv$</span>，在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">加法群</a>中<a class="pn-xlink" data-xlink="prop.group-basic" href="prop.group-basic.html" title="群的基本性质">消去</a> <span class="mx">$0_Kv$</span> 得 <span class="mx">$0_Kv=0_V$</span>。对 <span class="mx">$a(0_V+0_V)$</span> 同理。于是</p><div class="mx mx-d">$$av+(-a)v=(a-a)v=0_V,\qquad av+a(-v)=a(v-v)=0_V.$$</div><p><a class="pn-xlink" data-xlink="prop.group-basic" href="prop.group-basic.html" title="群的基本性质">逆元唯一</a>给出负号公式。若 <span class="mx">$a\ne0$</span>，由<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">结合律</a>与<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">单位律</a>，<span class="mx">$a^{-1}(av)=v$</span> 且 <span class="mx">$a(a^{-1}w)=w$</span>。故 <span class="mx">$av=0_V$</span> 时必有 <span class="mx">$v=a^{-1}0_V=0_V$</span>，反向已由前两式证明。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。对 <span class="mx">$a\in K$</span> 和 <span class="mx">$v\in V$</span>，</p><div class="mx mx-d">$$0_Kv=0_V,\qquad a0_V=0_V,\qquad (-a)v=-(av)=a(-v).$$</div><p>当 <span class="mx">$a\ne0$</span> 时，数乘 <span class="mx">$v\mapsto av$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，其逆为 <span class="mx">$w\mapsto a^{-1}w$</span>。特别地，<span class="mx">$av=0_V$</span> 当且仅当 <span class="mx">$a=0_K$</span> 或 <span class="mx">$v=0_V$</span>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">71</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.basis-unique-expansion-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="prop.basis-unique-expansion.html">基的唯一表示判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在同一<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>内进行有限线性组合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q05-span-vector">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-span.html">线性张成</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性组合使用<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的加法和数乘。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q05-independence-vector">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-independence.html">线性无关</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性无关检查有限线性关系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-36">
+  <div class="edge-line"><span class="edge-head"><a href="prop.L1-vector-space.html">L¹ 是向量空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在几乎处处相等类上构造<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh45-03">
+  <div class="edge-line"><span class="edge-head"><a href="prop.bv-examples.html">有界变差函数的例子与基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复标量的逐点线性组合仍在 BV 中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-01">
+  <div class="edge-line"><span class="edge-head"><a href="def.quasi-norm.html">拟范数与 p-Banach 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拟范数作用于实或复<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cvect-vectorspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-vector-spaces.html">向量空间范畴 Vect</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象类正是域 K 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a></p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-abelian-rationalization-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abelian-rationalization.html">阿贝尔群的有理化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模分式对<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>的数乘给出<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-vector-space-to-lc-structure">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lc-structure.html">局部紧阿贝尔群结构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>向量因子为有限维实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space-dimension.html">向量空间的维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>维数是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的不变量，与所取的标量域有关。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-basis-count">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所有向量都取自同一个 <span class="mx">$n$</span> 维<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-independence-finite-character">
+  <div class="edge-line"><span class="edge-head"><a href="prop.independence-finite-character.html">线性无关集族具有有限特征</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>候选<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>都取自同一个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-subspace-chain-union">
+  <div class="edge-line"><span class="edge-head"><a href="cor.subspace-chain-union.html">子空间链的并</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>链中成员都是同一个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-subspace-intersection-span">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-intersection-span.html">子空间的交与张成</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>空族的交约定为整个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，它也是包含给定集合的一个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-coordinate-isomorphism">
+  <div class="edge-line"><span class="edge-head"><a href="prop.coordinate-isomorphism.html">坐标同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">坐标</a>映射以给定的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>为定义域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-coordinate">
+  <div class="edge-line"><span class="edge-head"><a href="def.coordinate.html">坐标</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有序基取自<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，坐标分量取自它的标量域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-steinitz">
+  <div class="edge-line"><span class="edge-head"><a href="thm.steinitz.html">Steinitz 交换引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两张向量表取自同一个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-subspace-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-criterion.html">子空间判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>最后一个条件要求<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>在限制运算下本身是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-isomorphism-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.isomorphism-dimension.html">同构的维数判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>要在同一标量域上比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-linear-extension-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指定的值属于与定义域同一标量域上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所选两个分量必须生成整个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-dual-map-transpose">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两端是同一标量域上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-evaluation-bidual">
+  <div class="edge-line"><span class="edge-head"><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>求值映射以原<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>为定义域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-quotient-vs-construction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陪集上的运算应使<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>成为同一域上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-dual-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.dual-space.html">对偶空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的标量域作为线性泛函的陪域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.direct-sum.html">直和与补空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内部直和在同一<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>内取两个分量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-idempotent-splitting">
+  <div class="edge-line"><span class="edge-head"><a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>互补的投影作用在同一个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-idempotent-diagonal">
+  <div class="edge-line"><span class="edge-head"><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.idempotent" href="def.idempotent.html" title="幂等">幂等</a>算子在同一有限维<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>内作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-idempotent">
+  <div class="edge-line"><span class="edge-head"><a href="def.idempotent.html">幂等</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>算子在同一个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>中作用两次，才能把它的平方与自身比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-annihilator-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.annihilator" href="def.annihilator.html" title="零化子">零化子</a>在原<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的对偶中构造。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-linear-inverse">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-inverse.html">线性同构的逆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性逆映射把两个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的角色互换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-linear-hom-operations">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-hom-operations.html">线性映射的运算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要验证逐点加法和数乘满足<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>公理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-multilinearform">
+  <div class="edge-line"><span class="edge-head"><a href="def.multilinear-form.html">多重线性型</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>多重线性型是定义在 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 上的映射 <span class="mx">$V^{n} \to K$</span>，所以要先用向量空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cyclic-vectorspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.cyclic-subspace.html">循环子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子空间与张成都在 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>里。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-innerproduct">
+  <div class="edge-line"><span class="edge-head"><a href="def.inner-product.html">内积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内积是加在<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上的<strong>额外结构</strong>：三条公理里的第一条就是「对第一变元线性」，它用的就是 <span class="mx">$V$</span> 的运算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-to-tensor-product-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-product-vs.html">张量积（向量空间）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个因子及形式有限线性组合空间都是同一域上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-to-tensor-vs-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-vs-basis.html">纯张量映射的双线性与张量积维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">向量空间的维数</a>决定张量积的维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-to-tensor-universal-property">
+  <div class="edge-line"><span class="edge-head"><a href="thm.tensor-universal-property.html">张量积的万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>源空间与取值空间均在同一域上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-to-tensor-hom-adjunction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随的两端都取同一域上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-normed-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.normed-space.html">赋范空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>定义在 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上 —— 要先有线性结构，才谈得上「齐次性」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cross-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.cross-product.html">叉积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>叉积把三维实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>中的两个向量送到同一空间的一个向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-space-liealgebra">
+  <div class="edge-line"><span class="edge-head"><a href="def.lie-algebra.html">Lie 代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Lie 代数以实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>为载体。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topological-vector-bundle-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-vector-bundle.html">拓扑向量丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每根纤维有指定有限维<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-seminorm-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.seminorm.html">半范数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>绝对齐次性用到标量乘法，次可加性用到向量加法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-norm-induces-metric-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="prop.norm-induces-metric.html">范数诱导的距离</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>反向的平移与数乘条件使用原有的线性运算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-hahn-banach-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="thm.hahn-banach.html">Hahn–Banach 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>次线性控制部分只在实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>中延拓，不预设<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e163.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.convex-set.html">凸集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>凸集是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>；凸性只用仿射结构，不用范数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ssap-vectorspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.star-shaped-at-point.html">关于一点的星形集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「关于一点的星形」只用<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>里的线段，不用范数或内积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e171.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.convex-combination.html">凸组合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>凸组合在实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>中用向量加法和数乘定义，系数非负且和为一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-vector-complemented">
+  <div class="edge-line"><span class="edge-head"><a href="def.complemented-subspace.html">可补子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>代数互补只用<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的加法与<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>结构，不需要范数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-topological-vector-space-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-vector-space.html">拓扑向量空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底层<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>在实或复标量域上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-vs-norm2">
+  <div class="edge-line"><span class="edge-head"><a href="def.norm.html">范数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>范数的齐次性与三角不等式分别使用<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的数乘与加法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.conjugate-vector-space-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.conjugate-vector-space.html">共轭向量空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>改变原复<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的数乘，不改变加法群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-to-vector-scalar-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分别对标量加法和向量加法应用分配律，再用加法消去律处理零元和相反元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vectorspace-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.vs.html">代数基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基、<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>和张成均以<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>及其线性组合为基础。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vectorspace-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace.html">子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性子空间继承<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的加法和域 <span class="mx">$K$</span> 上的数乘。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vectorspace-linearmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-map.html">线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性映射是「保持两种运算的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>」，两端都是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vectorspace-lineariso">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-isomorphism.html">线性同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性同构 = 双射的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>；两端的结构就是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.c04-orient-vector">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space-orientation.html">向量空间的定向</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>方向选在有限维实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vectorspace-fieldext">
+  <div class="edge-line"><span class="edge-head"><a href="def.field-extension.html">域扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>次数 <span class="mx">$[K:F]$</span> 的定义就是「把 <span class="mx">$K$</span> 看成 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">向量空间的维数</a>」—— 借的是线性代数的机器。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-quotient-vs-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-vs.html">商空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商空间 <span class="mx">$V/U$</span> 由陪集上的加法与数乘成为 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-matrix-category-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="prop.matrix-category.html">矩阵范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>当 <span class="mx">$k$</span> 是域时，矩阵范畴与有限维 <span class="mx">$k$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a><a class="pn-xlink" data-xlink="def.cat-equivalence" href="def.cat-equivalence.html" title="范畴等价">范畴等价</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-vector-space-def-group-character">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-character.html">群特征标</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>迹只对有限维<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上的作用算子取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.arep-vectorspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebra-representation.html">代数的线性表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示空间是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a></p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.grep-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-representation.html">有限群表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示空间是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a></p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.div-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.division-algebra.html">除法代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底层是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a></p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q31-hermitian-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-function-hermitian-inner-product.html">群函数的 Hermite 内积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复值函数按逐点加法与数乘组成<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vectorspace-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="thm.dimension.html">维数良定义</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所比较的两组基都取自同一个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vectorspace-vsbasis">
+  <div class="edge-line"><span class="edge-head"><a href="thm.vsbasis.html">基扩充定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a> 将线性无关集 <span class="mx">$S$</span> 扩充为一组基，这组基可取在包含该无关集的指定生成集 <span class="mx">$G$</span> 中。取 <span class="mx">$S=\emptyset$</span>、<span class="mx">$G=V$</span> 即得每个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>都有基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.vector-space-infinite-field-finite-subspace-union">
+  <div class="edge-line"><span class="edge-head"><a href="lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被覆盖的是整个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，各个真<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>都取自其中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-abelian-rank">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group-rank.html">阿贝尔群的秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>作用在局部化后的群上。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.field-vectorspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.field.html">域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>向量空间的标量来自域 <span class="mx">$K$</span>。非零数乘的逆见 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-vectorspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group.html">阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>向量加法满足<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>公理，包括交换律（<span class="mx">$u + v = v + u$</span>）。</p></div>
+</li></ul>
+<h3 class="kind-h">类比 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-e183.analogy">
+  <div class="edge-line"><span class="edge-head"><a href="def.galois-group.html">Galois 群</a></span><span class="kind">类比</span></div>
+  <div class="edge-title">「固定基域的自同构」与「保持结构的映射」是同一个套路</div>
+  
+  <div class="edge-note"><p>域扩张 <span class="mx">$K/F$</span> 的 <span class="mx">$F$</span>-自同构与<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的线性自同构都保持给定结构，在复合下各自成群。</p><p>向量空间的全体线性自映射还可相加，组成自同态环 <span class="mx">$\operatorname{End}$</span>。域自同构通常不能相加。有限 Galois 对应借助群在扩域上的作用，从<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>取不动域；单凭抽象群不能恢复扩域。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Lang, Algebra</li><li>Hoffman–Kunze, Ch. 2</li><li>V. Astier, Ring Theory, MATH 40630, Definition 2.1 and remark, p. 17（域上的模）, https://maths.ucd.ie/~astier/math40630/notes.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">22 个</span></h2><ul class="sibs"><li><a href="def.linear-independence.html">线性无关</a><span class="lay">layer 9</span></li><li><a href="def.linear-span.html">线性张成</a><span class="lay">layer 9</span></li><li><a href="def.subspace.html">子空间</a><span class="lay">layer 9</span></li><li><a href="def.vs.html">代数基</a><span class="lay">layer 10</span></li><li><a href="prop.independence-finite-character.html">线性无关集族具有有限特征</a><span class="lay">layer 10</span></li><li><a href="def.coordinate.html">坐标</a><span class="lay">layer 11</span></li><li><a href="def.vector-space-dimension.html">向量空间的维数</a><span class="lay">layer 11</span></li><li><a href="def.vector-space-orientation.html">向量空间的定向</a><span class="lay">layer 11</span></li><li><a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a><span class="lay">layer 18</span></li><li><a href="prop.basis-unique-expansion.html">基的唯一表示判据</a><span class="lay">layer 19</span></li><li><a href="prop.subspace-criterion.html">子空间判据</a><span class="lay">layer 19</span></li><li><a href="thm.steinitz.html">Steinitz 交换引理</a><span class="lay">layer 19</span></li><li><a href="thm.vsbasis.html">基扩充定理</a><span class="lay">layer 19</span></li><li><a href="cor.subspace-chain-union.html">子空间链的并</a><span class="lay">layer 20</span></li><li><a href="def.conjugate-vector-space.html">共轭向量空间</a><span class="lay">layer 20</span></li><li><a href="lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a><span class="lay">layer 20</span></li><li><a href="prop.coordinate-isomorphism.html">坐标同构</a><span class="lay">layer 20</span></li><li><a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a><span class="lay">layer 20</span></li><li><a href="prop.subspace-intersection-span.html">子空间的交与张成</a><span class="lay">layer 20</span></li><li><a href="thm.dimension.html">维数良定义</a><span class="lay">layer 20</span></li><li><a href="prop.vector-space-orientation-top-form.html">顶次余向量与定向</a><span class="lay">layer 28</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.vector-space">在星图里打开「向量空间」</a>　·　
+      <a href="../browse/algebra.vectorspace.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.vector-space.md">Markdown 原文</a>　·　
+      <a href="def.vector-space.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.vector-space</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

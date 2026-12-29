@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对有限锥通分并逐条细化 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：分式演算下的局部化 + 极限/余极限 ⟹ 右分式局部化保有限极限。设有限图的极限为 (L,pi) ，并给定局部化中从 X 出发的锥。先把有限条锥腿写成右分式。由 Ore 条件，两条指向 X 的分母有复合后仍在 W 中的公共细化，归纳得到同一分母 s:Y→ X 及分子 ai:Y→ D…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.localization-functor-exact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.basic.html#proofs">范畴与图</a><span class="sep">›</span><span aria-current="page">imp.localization-functor-exact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.localization-functor-exact</code></p>
+  <h1>对有限锥通分并逐条细化</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.calculus-of-fractions.html">分式演算下的局部化</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限/余极限</a> <span class="op">⟹</span> <a href="../nodes/prop.localization-functor-exact.html">右分式局部化保有限极限</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.calculus-of-fractions.html">分式演算下的局部化</a> <span class="an-en" lang="en">Calculus of fractions</span> <code>prop.calculus-of-fractions</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal C$</span> 是<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">小范畴</a>，态射族 <span class="mx">$W$</span> 容许<a class="pn-xlink" data-xlink="def.right-calculus-of-fractions" href="../nodes/def.right-calculus-of-fractions.html" title="右分式演算">右分式演算</a>（见 <a class="pn-xlink" data-xlink="def.right-calculus-of-fractions" href="../nodes/def.right-calculus-of-fractions.html" title="右分式演算">右分式演算</a>）。则<a class="pn-xlink" data-xlink="def.localization" href="../nodes/def.localization.html" title="范畴的局部化">局部化</a> <span class="mx">$\mathrm{ho}(\mathcal{C})=\mathcal{C}[W^{-1}]$</span> 可以这样具体算出来：对象不变，<span class="mx">$\operatorname{Hom}_{\mathrm{ho}}(X, Y)$</span> 是形如 <span class="mx">$X \xleftarrow{\;s\;} X' \xrightarrow{\;f\;} Y$</span>（<span class="mx">$s \in W$</span>）的<strong>分式</strong> <span class="mx">$f s^{-1}$</span> 的等价类；<span class="mx">$(s,f)\sim(t,g)$</span> 指存在 <span class="mx">$a : C\to X'$</span>、<span class="mx">$b:C\to X''$</span>（<span class="mx">$X''$</span> 是第二个分式的顶点）使 <span class="mx">$s a = t b\in W$</span> 且 <span class="mx">$f a = g b$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.limit.html">极限/余极限</a> <span class="an-en" lang="en">Limit and colimit</span> <code>def.limit</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.commutative-diagram" href="../nodes/def.commutative-diagram.html" title="图（指标函子）">图</a> <span class="mx">$D : I \to \mathcal{C}$</span> 的<strong>极限</strong>是 <span class="mx">$D$</span> 上的一个<a class="pn-xlink" data-xlink="def.cone" href="../nodes/def.cone.html" title="锥">锥</a> <span class="mx">$(\varprojlim D,\ p_i)$</span>，它满足如下泛性质：对任意锥 <span class="mx">$(Y,\ g_i)$</span>，存在<strong>唯一</strong>的<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">态射</a> <span class="mx">$g : Y \to \varprojlim D$</span> 使</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.localization-functor-exact.html">右分式局部化保有限极限</a> <span class="an-en" lang="en">The localisation functor is exact for right fractions</span> <code>prop.localization-functor-exact</code>
+  <div class="an-stm"><div data-conclusion="prop.localization-functor-exact"><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">小范畴</a> <span class="mx">$\mathcal C$</span> 中的态射类 <span class="mx">$W$</span> 容许<a class="pn-xlink" data-xlink="def.right-calculus-of-fractions" href="../nodes/def.right-calculus-of-fractions.html" title="右分式演算">右分式演算</a>。则<a class="pn-xlink" data-xlink="def.localization" href="../nodes/def.localization.html" title="范畴的局部化">局部化函子</a> <span class="mx">$Q:\mathcal C\to\mathcal C[W^{-1}]$</span> 保所有已存在的<a class="pn-xlink" data-xlink="def.limit" href="../nodes/def.limit.html" title="极限/余极限">有限极限</a>。若反范畴中也有相应的右分式演算，则它还保所有已存在的<a class="pn-xlink" data-xlink="def.limit" href="../nodes/def.limit.html" title="极限/余极限">有限余极限</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.localization-functor-exact"><strong>Conclusion</strong><div lang="en"><p>Suppose a class of morphisms <span class="mx">$W$</span> in a small category <span class="mx">$\mathcal C$</span> admits a right calculus of fractions. Then the localization <a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.en.html" title="functor">functor</a> <span class="mx">$Q:\mathcal C\to\mathcal C[W^{-1}]$</span> preserves all existing finite limits. If the corresponding right calculus of fractions also exists in the opposite category, it preserves all existing finite colimits as well.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Clearing denominators in a finite cone and refining one arrow at a time</h3><div class="proof" lang="en"><p>Let <span class="mx">$(L,p_i)$</span> be the limit of a finite diagram and consider a cone in the localization with vertex <span class="mx">$X$</span>. Write the finitely many legs as right fractions. By the Ore condition any two denominators into <span class="mx">$X$</span> admit a common refinement with composite still in <span class="mx">$W$</span>. Induction gives one denominator <span class="mx">$s:Y\to X$</span> and numerators <span class="mx">$a_i:Y\to D(i)$</span>. For an empty diagram take the identity denominator.</p><p>If <span class="mx">$Q(b)=Q(c)$</span> then the fractions with identity denominators are equivalent, so some <span class="mx">$t\in W$</span> satisfies <span class="mx">$bt=ct$</span>. Hence for each arrow <span class="mx">$\alpha:i\to j$</span> compatibility allows a further refinement of the denominator making <span class="mx">$D(\alpha)a_i=a_j$</span> hold in the original category. After finitely many refinements all equations hold simultaneously, so the original limit gives a unique <span class="mx">$a:Y\to L$</span>. Taking <span class="mx">$Q(a)Q(s)^{-1}$</span> gives the required factorization.</p><p>If two factorizations have equal projections, first put them over a common denominator and then refine successively to make each pair of projected numerators equal. Uniqueness for the limit makes the refined numerators equal, so the fractions coincide. Applying this argument in the opposite category gives the colimit assertion. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设有限图的极限为 <span class="mx">$(L,p_i)$</span>，并给定<a class="pn-xlink" data-xlink="def.localization" href="../nodes/def.localization.html" title="范畴的局部化">局部化</a>中从 <span class="mx">$X$</span> 出发的锥。先把有限条锥腿写成<a class="pn-xlink" data-xlink="prop.calculus-of-fractions" href="../nodes/prop.calculus-of-fractions.html" title="分式演算下的局部化">右分式</a>。由 <a class="pn-xlink" data-xlink="def.right-calculus-of-fractions" href="../nodes/def.right-calculus-of-fractions.html" title="右分式演算">Ore 条件</a>，两条指向 <span class="mx">$X$</span> 的分母有复合后仍在 <span class="mx">$W$</span> 中的公共细化，归纳得到同一分母 <span class="mx">$s:Y\to X$</span> 及分子 <span class="mx">$a_i:Y\to D(i)$</span>。若图为空，取恒等分母。</p><p>若 <span class="mx">$Q(b)=Q(c)$</span>，则同分母为恒等的两个分式等价，故存在 <span class="mx">$t\in W$</span> 使 <span class="mx">$bt=ct$</span>。因此，对每条箭头 <span class="mx">$\alpha:i\to j$</span>，相容性允许进一步细化分母使 <span class="mx">$D(\alpha)a_i=a_j$</span> 在原<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">范畴</a>中成立。有限次细化后全部等式同时成立，原来的极限给出唯一的 <span class="mx">$a:Y\to L$</span>。取 <span class="mx">$Q(a)Q(s)^{-1}$</span> 即得所求分解。</p><p>若两个分解有相同投影，先同样通分，再逐个细化使分子的各投影相等。由极限的唯一性，细化后的两个分子相等，所以分式相同。在反范畴应用已证结论得到余极限部分。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.localization-functor-exact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.localization-functor-exact.html#e-imp.localization-functor-exact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.basic.html#proofs">范畴与图 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.localization-functor-exact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

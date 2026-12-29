@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>强形变收缩：形变中始终逐点固定子空间（Strong deformation retraction） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A 是拓扑空间 X 的子空间， i:A↪ X 是包含映射， H:X×[0,1]→ X 是从 idX 到 i∘ r 的形变收缩，其中 r:X→ A 是收缩映射。若这段同伦还相对于 A ，即 H(a,t)=a (a∈ A, 0≤ t≤ 1), 则称 H 为强形变收缩， A 为 X 的强形变收缩核。 · English: Strong deformation retraction">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.strong-deformation-retraction.html">
+<link rel="alternate" type="text/markdown" href="def.strong-deformation-retraction.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.strong-deformation-retraction.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.strong-deformation-retraction.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.strong-deformation-retraction.html">
+<link rel="alternate" hreflang="x-default" href="def.strong-deformation-retraction.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="强形变收缩：形变中始终逐点固定子空间（Strong deformation retraction） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A 是拓扑空间 X 的子空间， i:A↪ X 是包含映射， H:X×[0,1]→ X 是从 idX 到 i∘ r 的形变收缩，其中 r:X→ A 是收缩映射。若这段同伦还相对于 A ，即 H(a,t)=a (a∈ A, 0≤ t≤ 1), 则称 H 为强形变收缩， A 为 X 的强形变收缩核。 · English: Strong deformation retraction">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.strong-deformation-retraction.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.strong-deformation-retraction.html#concept","name":"强形变收缩","alternateName":"Strong deformation retraction","description":"设 A 是拓扑空间 X 的子空间， i:A↪ X 是包含映射， H:X×[0,1]→ X 是从 idX 到 i∘ r 的形变收缩，其中 r:X→ A 是收缩映射。若这段同伦还相对于 A ，即 H(a,t)=a (a∈ A, 0≤ t≤ 1), 则称 H 为强形变收缩， A 为 X 的强形变收缩核。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.strong-deformation-retraction.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.strong-deformation-retraction","keywords":"拓扑学, 强形变收缩, 强形变收缩核, strong deformation retract, strong deformation retraction"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"基本群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html"},{"@type":"ListItem","position":4,"name":"强形变收缩","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.strong-deformation-retraction.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html">基本群</a><span class="sep">›</span><span aria-current="page">强形变收缩</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.strong-deformation-retraction.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>强形变收缩<span class="en" lang="en">Strong deformation retraction</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.strong-deformation-retraction">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.strong-deformation-retraction.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">强形变收缩：形变中始终逐点固定子空间</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 9</li><li>拓扑学</li><li>基本群</li></ul>
+    <p class="idline"><code>def.strong-deformation-retraction</code> · 拓扑学 · 强形变收缩 · 强形变收缩核 · strong deformation retract · strong deformation retraction</p>
+    <p class="aka"><span class="aka-k">又称</span>强形变收缩<span class="aka-s">·</span>强形变收缩核<span class="aka-s">·</span>强变形收缩</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间</a>，<span class="mx">$i:A\hookrightarrow X$</span> 是包含映射，<span class="mx">$H:X\times[0,1]\to X$</span> 是从 <span class="mx">$\mathrm{id}_X$</span> 到 <span class="mx">$i\circ r$</span> 的<a class="pn-xlink" data-xlink="def.deformation-retraction" href="def.deformation-retraction.html" title="形变收缩">形变收缩</a>，其中 <span class="mx">$r:X\to A$</span> 是<a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.html" title="收缩核">收缩映射</a>。若这段<a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.html" title="映射同伦">同伦</a>还相对于 <span class="mx">$A$</span>，即</p><div class="mx mx-d">$$H(a,t)=a\qquad(a\in A,\ 0\le t\le 1),$$</div><p>则称 <span class="mx">$H$</span> 为<strong>强形变收缩</strong>，<span class="mx">$A$</span> 为 <span class="mx">$X$</span> 的<strong>强形变收缩核</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.deformation-retraction.html">形变收缩</a></section>
+<section class="sec notes"><h2>说明</h2><p>例如令 <span class="mx">$X=\mathbb R^2\setminus\{0\}$</span>，<span class="mx">$A=S^1$</span>。沿射线把半径从 <span class="mx">$\lVert x\rVert$</span> 变到 <span class="mx">$1$</span>，给出强形变收缩</p><div class="mx mx-d">$$H(x,t)=\left(1-t+\frac{t}{\lVert x\rVert}\right)x.$$</div><p>系数始终为正，所以 <span class="mx">$H$</span> 不经过原点。当 <span class="mx">$\lVert x\rVert=1$</span> 时系数恒为一，所以圆周上的点始终不动。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> be a <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace</a> of the <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> <span class="mx">$X$</span>, <span class="mx">$i:A\hookrightarrow X$</span> the inclusion, and <span class="mx">$H:X\times[0,1]\to X$</span> a <a class="pn-xlink" data-xlink="def.deformation-retraction" href="def.deformation-retraction.en.html" title="Deformation retraction">deformation retraction</a> from <span class="mx">$\mathrm{id}_X$</span> to <span class="mx">$i\circ r$</span>, with <span class="mx">$r:X\to A$</span> the <a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.en.html" title="Retract">retraction</a>. If this <a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.en.html" title="homotopy of maps">homotopy</a> is also relative to <span class="mx">$A$</span>, that is,</p><div class="mx mx-d">$$H(a,t)=a\qquad(a\in A,\ 0\le t\le 1),$$</div><p>then <span class="mx">$H$</span> is a <strong>strong deformation retraction</strong>, and <span class="mx">$A$</span> is a <strong>strong deformation retract</strong> of <span class="mx">$X$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For example, let <span class="mx">$X=\mathbb R^2\setminus\{0\}$</span>, <span class="mx">$A=S^1$</span>. Change the radius along each ray from <span class="mx">$\lVert x\rVert$</span> to <span class="mx">$1$</span> to obtain the strong <a class="pn-xlink" data-xlink="def.deformation-retraction" href="def.deformation-retraction.en.html" title="Deformation retraction">deformation retraction</a></p><div class="mx mx-d">$$H(x,t)=\left(1-t+\frac{t}{\lVert x\rVert}\right)x.$$</div><p>The coefficient is always positive, so <span class="mx">$H$</span> never passes through the origin. When <span class="mx">$\lVert x\rVert=1$</span> the coefficient is constantly one, so points on the circle remain fixed throughout.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.strong-deformation-retraction-uses-deformation-retraction">
+  <div class="edge-line"><span class="edge-head"><a href="def.deformation-retraction.html">形变收缩</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>强形变收缩是额外要求中途逐点固定 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.deformation-retraction" href="def.deformation-retraction.html" title="形变收缩">形变收缩</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.strong-deformation-retraction-uses-homotopy-maps">
+  <div class="edge-line"><span class="edge-head"><a href="def.homotopy-maps.html">映射同伦</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>额外的条件是这段同伦相对于子空间 <span class="mx">$A$</span>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>O. Ya. Viro and D. B. Fuchs, §2.6.A, Deformation Retractions, p. 12（区分两种条件）</li><li>R. Sharifi, Point-Set Topology, Definition 5.4.11, p. 81（采用逐点固定约定）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">37 个</span></h2><ul class="sibs"><li><a href="def.covering-space.html">覆叠空间</a><span class="lay">layer 7</span></li><li><a href="def.homotopy-maps.html">映射同伦</a><span class="lay">layer 7</span></li><li><a href="def.retraction.html">收缩核</a><span class="lay">layer 7</span></li><li><a href="def.deformation-retraction.html">形变收缩</a><span class="lay">layer 8</span></li><li><a href="prop.covering-sheets.html">覆叠层数的良定义</a><span class="lay">layer 8</span></li><li><a href="prop.relative-homotopy-equivalence.html">相对同伦是等价关系</a><span class="lay">layer 8</span></li><li><a href="def.path-homotopy.html">道路同伦</a><span class="lay">layer 15</span></li><li><a href="def.path-concatenation.html">道路拼接</a><span class="lay">layer 16</span></li><li><a href="def.path-connected.html">道路连通</a><span class="lay">layer 16</span></li><li><a href="prop.free-path-homotopy.html">允许端点移动时的道路同伦判据</a><span class="lay">layer 16</span></li><li><a href="def.fundamental-group.html">基本群</a><span class="lay">layer 17</span></li><li><a href="def.fundamental-groupoid.html">基本群胚</a><span class="lay">layer 17</span></li><li><a href="def.path-component.html">道路连通分支</a><span class="lay">layer 17</span></li><li><a href="lem.path-product.html">道路拼接的算律</a><span class="lay">layer 17</span></li><li><a href="def.lens-space.html">透镜空间</a><span class="lay">layer 18</span></li><li><a href="def.simply-connected.html">单连通</a><span class="lay">layer 18</span></li><li><a href="prop.path-components.html">道路可达关系与分支的极大性</a><span class="lay">layer 18</span></li><li><a href="prop.pi1-group.html">π₁ 是群</a><span class="lay">layer 18</span></li><li><a href="def.universal-cover.html">万有覆叠</a><span class="lay">layer 19</span></li><li><a href="prop.fundamental-groupoid-functor.html">基本群胚的函子性</a><span class="lay">layer 19</span></li><li><a href="prop.induced-homomorphism.html">诱导同态</a><span class="lay">layer 19</span></li><li><a href="prop.pi1-basepoint.html">基点变换</a><span class="lay">layer 19</span></li><li><a href="prop.pi1-free-homotopy.html">基本群的同伦不变性</a><span class="lay">layer 20</span></li><li><a href="prop.retract-pi1-injective.html">收缩核的基本群单射</a><span class="lay">layer 20</span></li><li><a href="prop.simply-connected-basepoint.html">单连通与基点无关</a><span class="lay">layer 20</span></li><li><a href="prop.simply-connected-paths.html">单连通的道路同伦判据</a><span class="lay">layer 21</span></li><li><a href="lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a><span class="lay">layer 26</span></li><li><a href="thm.lifting.html">提升定理</a><span class="lay">layer 29</span></li><li><a href="thm.van-kampen.html">van Kampen 定理</a><span class="lay">layer 29</span></li><li><a href="thm.van-kampen-groupoid.html">群胚版 van Kampen 定理</a><span class="lay">layer 29</span></li><li><a href="prop.covering-index.html">覆叠的指数</a><span class="lay">layer 30</span></li><li><a href="thm.pi1-circle.html">圆周的基本群</a><span class="lay">layer 31</span></li><li><a href="cor.pi1-sphere.html">n 维球面的基本群</a><span class="lay">layer 32</span></li><li><a href="thm.no-retraction-disk.html">圆周不是闭圆盘的收缩子空间</a><span class="lay">layer 32</span></li><li><a href="prop.lens-space-pi1.html">透镜空间的基本群</a><span class="lay">layer 33</span></li><li><a href="prop.lens-space-smooth-manifold.html">透镜空间的光滑结构</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.strong-deformation-retraction">在星图里打开「强形变收缩」</a>　·　
+      <a href="../browse/topology.fg.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.strong-deformation-retraction.md">Markdown 原文</a>　·　
+      <a href="def.strong-deformation-retraction.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.strong-deformation-retraction</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用中值定理比较对数的相邻割线斜率 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有理指数与实数指数幂 + Lagrange 中值定理 + 初等函数的导数 ⟹ Young 不等式。若任一底数为零，则左边为零，而右边为零当且仅当两底数都为零。正底数相等时显然取等。其余情形交换两项及其权重后可设 0&lt;a&lt;b ，令 c=λ a+(1-λ)b 。由中值定理和 1/x 严…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.young-log.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.lp.html#proofs">L^p 空间</a><span class="sep">›</span><span aria-current="page">imp.young-log</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.young-log</code></p>
+  <h1>用中值定理比较对数的相邻割线斜率</h1>
+  <p class="pf-rel big"><a href="../nodes/def.real-power.html">有理指数与实数指数幂</a> <span class="op">+</span> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">+</span> <a href="../nodes/thm.elementary-derivatives.html">初等函数的导数</a> <span class="op">⟹</span> <a href="../nodes/lem.young-inequality.html">Young 不等式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.real-power.html">有理指数与实数指数幂</a> <span class="an-en" lang="en">Rational and real powers</span> <code>def.real-power</code>
+  <div class="an-stm"><p>设 <span class="mx" data-mg-linked-tex="a\in\href{../nodes/def.real.html}{\mathbb R}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.real.html&quot;,&quot;target&quot;:&quot;def.real&quot;}]">$a\in\mathbb R$</span> 且 <span class="mx">$a&gt;0$</span>。先对<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a> <span class="mx">$r=m/n$</span>，其中 <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ"><span class="mx">$m\in\mathbb Z$</span></a> 且 <span class="mx">$n$</span> 为正<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>，定义</p><div class="mx mx-d" data-mg-linked-tex="a^r=\href{../nodes/def.nonnegative-nth-root.html}{\sqrt[n]{a^m}}." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.nonnegative-nth-root.html&quot;,&quot;target&quot;:&quot;def.nonnegative-nth-root&quot;}]">$$a^r=\sqrt[n]{a^m}.$$</div><p>对于<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$x$</span>，当 <span class="mx">$a&gt;1$</span> 时令</p><a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界"><div class="mx mx-d">$$a^x=\sup\{a^q:q\in\mathbb Q,\ q&lt;x\}.$$</div></a><p>当 <span class="mx">$0&lt;a&lt;1$</span> 时令 <span class="mx">$a^x=1/(1/a)^x$</span>，当 <span class="mx">$a=1$</span> 时令 <span class="mx">$a^x=1$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="an-en" lang="en">Mean value theorem</span> <code>thm.mvt</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<a class="pn-xlink" data-xlink="def.number-function" href="../nodes/def.number-function.html" title="函数">实值函数</a> <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上<a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续</a>、在 <span class="mx">$(a, b)$</span> 内<a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">可导</a>。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d" data-mg-linked-tex="f(b) - f(a) = \href{../nodes/def.derivative.html}{f'(\xi)}\,(b - a)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.derivative.html&quot;,&quot;target&quot;:&quot;def.derivative&quot;}]">$$f(b) - f(a) = f'(\xi)\,(b - a)$$</div><p>等价地 <a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数"><span class="mx">$f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$</span></a>：<strong>平均变化率必在某点被瞬时变化率取到</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.elementary-derivatives.html">初等函数的导数</a> <span class="an-en" lang="en">Derivatives of elementary functions</span> <code>thm.elementary-derivatives</code>
+  <div class="an-stm"><p>在各自的定义域内有下列公式。幂函数中零次幂取常数一，其<a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">导数</a>处处为零，不在原点代入含负指数的形式。</p><div class="mx mx-d" data-mg-linked-tex="(\href{../nodes/def.power.html}{x^{n}})' = n x^{n-1} \quad (n \in \mathbb{Z}), \qquad (\href{../nodes/thm.nth-root.html}{\sqrt{x}})' = \frac{1}{2\sqrt{x}} \quad (x &gt; 0)," data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.power.html&quot;,&quot;target&quot;:&quot;def.power&quot;},{&quot;href&quot;:&quot;../nodes/thm.nth-root.html&quot;,&quot;target&quot;:&quot;thm.nth-root&quot;}]">$$(x^{n})' = n x^{n-1} \quad (n \in \mathbb{Z}), \qquad (\sqrt{x})' = \frac{1}{2\sqrt{x}} \quad (x &gt; 0),$$</div><a class="pn-xlink" data-xlink="prop.trig-derivatives" href="../nodes/prop.trig-derivatives.html" title="正弦与余弦的复导数"><div class="mx mx-d">$$(\sin x)' = \cos x, \qquad (\cos x)' = -\sin x,$$</div></a><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/prop.exp-properties.html}{(\exp x)'} = \exp x, \qquad \href{../nodes/prop.log-properties.html}{(\ln x)'} = \frac{1}{x} \quad (x &gt; 0)." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/prop.exp-properties.html&quot;,&quot;target&quot;:&quot;prop.exp-properties&quot;},{&quot;href&quot;:&quot;../nodes/prop.log-properties.html&quot;,&quot;target&quot;:&quot;prop.log-properties&quot;}]">$$(\exp x)' = \exp x, \qquad (\ln x)' = \frac{1}{x} \quad (x &gt; 0).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.young-inequality.html">Young 不等式</a> <span class="an-en" lang="en">Young</span> <code>lem.young-inequality</code>
+  <div class="an-stm"><div data-conclusion="lem.young-inequality"><div lang="zh-CN"><p>设 <span class="mx">$a,b\ge0$</span>，<span class="mx">$0&lt;\lambda&lt;1$</span>，约定 <span class="mx">$0^s=0$</span> 对 <span class="mx">$s&gt;0$</span> 成立。则</p><div class="mx mx-d">$$a^\lambda b^{1-\lambda}\le \lambda a+(1-\lambda)b,$$</div><p>等号当且仅当 <span class="mx">$a=b$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.young-inequality"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$a,b\ge0$</span> and <span class="mx">$0&lt;\lambda&lt;1$</span>, with the convention <span class="mx">$0^s=0$</span> for <span class="mx">$s&gt;0$</span>. Then</p><div class="mx mx-d">$$a^\lambda b^{1-\lambda}\le \lambda a+(1-\lambda)b,$$</div><p>with equality if and only if <span class="mx">$a=b$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Comparing adjacent secant slopes of the logarithm by the mean value theorem</h3><div class="proof" lang="en"><p>If either base is zero, the left side vanishes and the right side vanishes precisely when both bases are zero. Equal positive bases clearly give equality. Otherwise interchange the terms and their weights if necessary so that <span class="mx">$0&lt;a&lt;b$</span>, and put <span class="mx">$c=\lambda a+(1-\lambda)b$</span>. The mean value theorem and strict decrease of <span class="mx">$1/x$</span> give <span class="mx">$(\log c-\log a)/(c-a)&gt;(\log b-\log c)/(b-c)$</span>, or <span class="mx">$\log c&gt;\lambda\log a+(1-\lambda)\log b$</span>. Exponentiation gives the strict inequality.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若任一底数为零，则左边为零，而右边为零当且仅当两底数都为零。正底数相等时显然取等。其余情形交换两项及其权重后可设 <span class="mx">$0&lt;a&lt;b$</span>，令 <span class="mx">$c=\lambda a+(1-\lambda)b$</span>。由<a class="pn-xlink" data-xlink="thm.mvt" href="../nodes/thm.mvt.html" title="Lagrange 中值定理">中值定理</a>和 <span class="mx">$1/x$</span> 严格递减，<span class="mx">$(\log c-\log a)/(c-a)&gt;(\log b-\log c)/(b-c)$</span>，即 <span class="mx">$\log c&gt;\lambda\log a+(1-\lambda)\log b$</span>。取指数即得严格不等式。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.young-log">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.young-inequality.html#e-imp.young-log">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.lp.html#proofs">L^p 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.young-log.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考察非零元生成的主理想 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：域 + 理想 + 主理想 + 环 ⟹ 域的理想判据。若为域，任一非零理想含非零元 a ，也含 a^-1a=1 ，故为全环。反之，任取非零 a∈ R ，其主理想 (a) 非零，故等于 R 。于是 1=ab 对某个 b∈ R 成立，故 a 可逆。由 R≠0 和交换含幺环公理知 R 为域。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.field-iff-trivial-ideals.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.field-iff-trivial-ideals</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.field-iff-trivial-ideals</code></p>
+  <h1>考察非零元生成的主理想</h1>
+  <p class="pf-rel big"><a href="../nodes/def.field.html">域</a> <span class="op">+</span> <a href="../nodes/def.ideal.html">理想</a> <span class="op">+</span> <a href="../nodes/def.principal-ideal.html">主理想</a> <span class="op">+</span> <a href="../nodes/def.ring.html">环</a> <span class="op">⟹</span> <a href="../nodes/prop.field-iff-trivial-ideals.html">域的理想判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.field.html">域</a> <span class="an-en" lang="en">Field</span> <code>def.field</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是一个<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$F$</span> 上的两个<strong><a class="pn-xlink" data-xlink="def.binary-operation" href="../nodes/def.binary-operation.html" title="二元运算">二元运算</a></strong>（即两个函数 <span class="mx">$F \times F \to F$</span>）。称 <span class="mx">$(F, +, \cdot)$</span> 是一个<strong>域</strong>，当且仅当：</p><ul><li><span class="mx">$(F, +)$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>；</li><li><span class="mx">$(F \setminus \{0\}, \cdot)$</span> 是<strong>阿贝尔群</strong>（这里 <span class="mx">$0$</span> 是加法群的单位元）；</li><li><strong>分配律</strong> <span class="mx">$a (b + c) = ab + ac$</span> 和 <span class="mx">$(a+b)c=ac+bc$</span> 对一切 <span class="mx">$a, b, c \in F$</span> 成立。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ideal.html">理想</a> <span class="an-en" lang="en">Ideal</span> <code>def.ideal</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是环。<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$I \subseteq A$</span> 叫<strong>（双边）理想</strong>，如果 <span class="mx">$(I, +)$</span> 是<a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群">加法子群</a>，并且对一切 <span class="mx">$a \in A$</span>、<span class="mx">$x \in I$</span> 有</p><div class="mx mx-d">$$a x \in I, \qquad x a \in I.$$</div><p>（只要求 <span class="mx">$a x \in I$</span> 的叫<strong>左理想</strong>，只要求 <span class="mx">$x a \in I$</span> 的叫<strong>右理想</strong>；交换环里三者一致。）</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.principal-ideal.html">主理想</a> <span class="an-en" lang="en">Principal ideal</span> <code>def.principal-ideal</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a>，<span class="mx">$a\in A$</span>。由 <span class="mx">$a$</span> 生成的<strong>主理想</strong>是</p><div class="mx mx-d">$$(a)=aA=\{ax:x\in A\}.$$</div><p>若存在这样的 <span class="mx">$a$</span> 使 <span class="mx">$I=(a)$</span>，就称<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">理想</a> <span class="mx">$I$</span> 为主理想。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ring.html">环</a> <span class="an-en" lang="en">Ring</span> <code>def.ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$A$</span> 上的两个<strong><a class="pn-xlink" data-xlink="def.binary-operation" href="../nodes/def.binary-operation.html" title="二元运算">二元运算</a></strong>。称 <span class="mx">$(A, +, \cdot)$</span> 是一个<strong>环</strong>，当且仅当：</p><ul><li><span class="mx">$(A, +)$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>；</li><li><span class="mx">$(A, \cdot)$</span> 满足<strong>结合律</strong>（不要求单位元，也不要求交换）；</li><li><strong>分配律</strong> <span class="mx">$a(b + c) = ab + ac$</span>、<span class="mx">$(a + b)c = ac + bc$</span> 成立。</li></ul><p>乘法交换的环叫<strong>交换环</strong>。有乘法单位元 <span class="mx">$1 \ne 0$</span> 的环叫<strong>含幺环</strong>，不要求乘法交换。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.field-iff-trivial-ideals.html">域的理想判据</a> <span class="an-en" lang="en">A ring is a field iff it has only trivial ideals</span> <code>prop.field-iff-trivial-ideals</code>
+  <div class="an-stm"><div data-conclusion="prop.field-iff-trivial-ideals"><div lang="zh-CN"><p>非零<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a> <span class="mx">$R$</span> 为域，当且仅当其仅有<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">理想</a> <span class="mx">$(0)$</span> 和 <span class="mx">$R$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.field-iff-trivial-ideals"><strong>Conclusion</strong><div lang="en"><p>A nonzero commutative unital ring <span class="mx">$R$</span> is a field if and only if its only ideals are <span class="mx">$(0)$</span> and <span class="mx">$R$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Consider the principal ideal generated by a nonzero element</h3><div class="proof" lang="en"><p>In a field every nonzero ideal contains a nonzero element <span class="mx">$a$</span>, hence also <span class="mx">$a^{-1}a=1$</span>, and is therefore the whole ring. Conversely, for any nonzero <span class="mx">$a\in R$</span> the principal ideal <span class="mx">$(a)$</span> is nonzero and therefore equals <span class="mx">$R$</span>. Thus <span class="mx">$1=ab$</span> for some <span class="mx">$b\in R$</span>, making <span class="mx">$a$</span> invertible. Since <span class="mx">$R\ne0$</span> and the ring is commutative with identity, <span class="mx">$R$</span> is a field.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若为域，任一非零<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">理想</a>含非零元 <span class="mx">$a$</span>，也含 <span class="mx">$a^{-1}a=1$</span>，故为全环。反之，任取非零 <span class="mx">$a\in R$</span>，其<a class="pn-xlink" data-xlink="def.principal-ideal" href="../nodes/def.principal-ideal.html" title="主理想">主理想</a> <span class="mx">$(a)$</span> 非零，故等于 <span class="mx">$R$</span>。于是 <span class="mx">$1=ab$</span> 对某个 <span class="mx">$b\in R$</span> 成立，故 <span class="mx">$a$</span> 可逆。由 <span class="mx">$R\ne0$</span> 和<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a>公理知 <span class="mx">$R$</span> 为域。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.field-iff-trivial-ideals">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.field-iff-trivial-ideals.html#e-imp.field-iff-trivial-ideals">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.field-iff-trivial-ideals.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

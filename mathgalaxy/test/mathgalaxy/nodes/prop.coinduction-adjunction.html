@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>余诱导是标量限制的右伴随，并保持内射模（Coinduction is right adjoint to restriction of scalars and preserves injective modules） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f:R→ S 是含幺环同态。对左 S -模 N 与左 R -模 M ，有自然同构 HomR(fastN,M)≅HomS(N,HomR(S,M)), u⟼(n↦(t↦ u(tn))), 其逆把 g 送到 n↦ g(n)(1) 。因此标量限制 fast 是余诱导函子的左伴随。 若 M 是内射 R -模，则 Hom… · English: Coinduction is right adjoint to restriction of scalars and preserves injective modules">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.coinduction-adjunction.html">
+<link rel="alternate" type="text/markdown" href="prop.coinduction-adjunction.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.coinduction-adjunction.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.coinduction-adjunction.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.coinduction-adjunction.html">
+<link rel="alternate" hreflang="x-default" href="prop.coinduction-adjunction.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="余诱导是标量限制的右伴随，并保持内射模（Coinduction is right adjoint to restriction of scalars and preserves injective modules） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f:R→ S 是含幺环同态。对左 S -模 N 与左 R -模 M ，有自然同构 HomR(fastN,M)≅HomS(N,HomR(S,M)), u⟼(n↦(t↦ u(tn))), 其逆把 g 送到 n↦ g(n)(1) 。因此标量限制 fast 是余诱导函子的左伴随。 若 M 是内射 R -模，则 Hom… · English: Coinduction is right adjoint to restriction of scalars and preserves injective modules">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.coinduction-adjunction.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.coinduction-adjunction.html#concept","name":"标量限制与余诱导的伴随","alternateName":"Coinduction is right adjoint to restriction of scalars and preserves injective modules","description":"设 f:R→ S 是含幺环同态。对左 S -模 N 与左 R -模 M ，有自然同构 HomR(fastN,M)≅HomS(N,HomR(S,M)), u⟼(n↦(t↦ u(tn))), 其逆把 g 送到 n↦ g(n)(1) 。因此标量限制 fast 是余诱导函子的左伴随。 若 M 是内射 R -模，则 Hom…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.coinduction-adjunction.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 同调代数, 伴随, 换环, 余诱导, 内射"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"内射模与可除群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.injective.html"},{"@type":"ListItem","position":4,"name":"标量限制与余诱导的伴随","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.coinduction-adjunction.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.injective.html">内射模与可除群</a><span class="sep">›</span><span aria-current="page">标量限制与余诱导的伴随</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.coinduction-adjunction.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>标量限制与余诱导的伴随<span class="en" lang="en">Coinduction is right adjoint to restriction of scalars and preserves injective modules</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.coinduction-adjunction">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.coinduction-adjunction.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">余诱导是标量限制的右伴随，并保持内射模</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 19</li><li>同调代数</li><li>内射模与可除群</li></ul>
+    <p class="idline"><code>prop.coinduction-adjunction</code> · 命题 · 同调代数 · 伴随 · 换环 · 余诱导 · 内射</p>
+    <p class="aka"><span class="aka-k">又称</span>标量限制的右伴随<span class="aka-s">·</span>coinduction adjunction</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$f:R\to S$</span> 是<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">含幺环同态</a>。对左 <span class="mx">$S$</span>-模 <span class="mx">$N$</span> 与左 <span class="mx">$R$</span>-模 <span class="mx">$M$</span>，有<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$\operatorname{Hom}_R(f_{\ast}N,M)\cong\operatorname{Hom}_S\bigl(N,\operatorname{Hom}_R(S,M)\bigr),\qquad u\longmapsto\bigl(n\mapsto(t\mapsto u(tn))\bigr),$$</div><p>其逆把 <span class="mx">$g$</span> 送到 <span class="mx">$n\mapsto g(n)(1)$</span>。因此<a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制">标量限制</a> <a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制"><span class="mx">$f_{\ast}$</span></a> 是<a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模">余诱导函子</a>的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。</p><p>若 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a> <span class="mx">$R$</span>-模，则 <a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模"><span class="mx">$\operatorname{Hom}_R(S,M)$</span></a> 是内射 <span class="mx">$S$</span>-模。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.coinduced-module.html">余诱导模</a></section>
+<section class="sec notes"><h2>说明</h2><p>取 <span class="mx">$R=\mathbb Z$</span>，可由<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>造出任意环 <span class="mx">$S$</span> 上的内射左模。<a class="pn-xlink" data-xlink="thm.mod-enough-injectives" href="thm.mod-enough-injectives.html" title="足够多内射对象">足够多内射对象</a> 正是这样得到的。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$f:R\to S$</span> be a unital <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom">ring homomorphism</a>. For a left <span class="mx">$S$</span>-module <span class="mx">$N$</span> and left <span class="mx">$R$</span>-module <span class="mx">$M$</span> there is a <a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.en.html" title="natural transformation">natural isomorphism</a></p><div class="mx mx-d">$$\operatorname{Hom}_R(f_{\ast}N,M)\cong\operatorname{Hom}_S\bigl(N,\operatorname{Hom}_R(S,M)\bigr),\qquad u\longmapsto\bigl(n\mapsto(t\mapsto u(tn))\bigr),$$</div><p>Its inverse sends <span class="mx">$g$</span> to <span class="mx">$n\mapsto g(n)(1)$</span>. Thus restriction of scalars <a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.en.html" title="Restriction of Scalars"><span class="mx">$f_{\ast}$</span></a> is <a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.en.html" title="Adjunction">left adjoint</a> to the coinduction <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a>.</p><p>If <span class="mx">$M$</span> is an injective <span class="mx">$R$</span>-module, then <a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.en.html" title="Coinduced module"><span class="mx">$\operatorname{Hom}_R(S,M)$</span></a> is an injective <span class="mx">$S$</span>-module.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Taking <span class="mx">$R=\mathbb Z$</span> allows one to construct an injective left module over any ring <span class="mx">$S$</span> from an injective <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a>. The theorem <a class="pn-xlink" data-xlink="thm.mod-enough-injectives" href="thm.mod-enough-injectives.en.html" title="Enough Injectives">Enough Injectives</a> is proved in precisely this way.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.enough-injectives">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.character-cogenerator.html">特征标分离点</a> <span class="plus">+</span> <a href="def.coinduced-module.html">余诱导模</a> <span class="arrow">⟹</span> <a href="thm.mod-enough-injectives.html">足够多内射对象</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.enough-injectives.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">嵌入 <span class="mx">$\mathbb{Q}/\mathbb{Z}$</span> 的积，再从 <span class="mx">$\mathbb Z$</span> 余诱导到 <span class="mx">$R$</span></div>
+<div data-conclusion="thm.mod-enough-injectives"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>。<a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">左模范畴</a> <a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴"><span class="mx">$R\text{-}\mathbf{Mod}$</span></a> <strong>有<a class="pn-xlink" data-xlink="def.enough-injectives" href="def.enough-injectives.html" title="足够多内射对象">足够多的内射对象</a></strong>，即每个左 <span class="mx">$R$</span>-模 <span class="mx">$M$</span> 都能嵌入某个内射左 <span class="mx">$R$</span>-模。因而每个<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>都有<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">内射消解</a></p><div class="mx mx-d">$$0\to M\to I^0\to I^1\to I^2\to\cdots.$$</div></div></div>
+  <div class="proof"><p><strong>先嵌入<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。</strong> 对 <span class="mx">$M$</span> 的底层阿贝尔群应用 <a class="pn-xlink" data-xlink="prop.character-cogenerator" href="prop.character-cogenerator.html" title="特征标分离点">特征标分离点</a>，得到加法群的单射 <span class="mx">$j:M\hookrightarrow E$</span>，其中 <span class="mx">$E$</span> 是内射阿贝尔群。</p><p><strong>再嵌入<a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模">余诱导模</a>。</strong> 沿唯一的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">含幺环同态</a> <span class="mx">$\mathbb Z\to R$</span> 取余诱导模 <a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模"><span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(R, E)$</span></a>，左作用为 <span class="mx">$(s\cdot h)(r)=h(rs)$</span>。由 <a class="pn-xlink" data-xlink="prop.coinduction-adjunction" href="prop.coinduction-adjunction.html" title="标量限制与余诱导的伴随">标量限制与余诱导的伴随</a>，加法映射 <span class="mx">$j$</span> 对应 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a></p><div class="mx mx-d">$$M\longrightarrow\operatorname{Hom}_{\mathbb{Z}}(R, E),\qquad m\longmapsto\bigl(r\mapsto j(rm)\bigr).$$</div><p>右端的函数在 <span class="mx">$r=1$</span> 处的值是 <span class="mx">$j(m)$</span>，而 <span class="mx">$j$</span> 单，故这个映射也是单射。因 <span class="mx">$E$</span> 内射，同一命题说明 <span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(R, E)$</span> 是内射左 <span class="mx">$R$</span>-模。</p><p><strong>构造<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">消解</a>。</strong> 于是每个模都能嵌入<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射模</a>。从 <span class="mx">$M\hookrightarrow I^0$</span> 开始，对每个 <span class="mx">$n\ge0$</span>，将进入 <span class="mx">$I^n$</span> 的箭头的<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">余核</a>嵌入内射模 <span class="mx">$I^{n+1}$</span>。以余核投影与该嵌入的复合作为微分。因后者单，复合的核就是余核投影的核，恰为进入 <span class="mx">$I^n$</span> 的箭头的像。逐次构造便得到<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">内射消解</a>。∎</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="ex.divisible-groups" href="ex.divisible-groups.html" title="可除群的例子"><span class="mx">$\mathbb{Q}/\mathbb{Z}$</span></a> 的<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a>性来自<a class="pn-xlink" data-xlink="def.pid" href="def.pid.html" title="主理想整环">主理想整环</a>上的<a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="thm.pid-injective-divisible.html" title="内射等价于可除">可除性判据</a>。这个构造利用了模的元素和底层加法群，一般 Grothendieck 范畴中的存在性要另行证明，见 <a class="pn-xlink" data-xlink="prop.grothendieck-enough-injectives" href="prop.grothendieck-enough-injectives.html" title="Grothendieck 范畴有足够多内射">Grothendieck 范畴有足够多内射</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.coinduction-adjunction">
+  <div class="edge-line"><span class="edge-head"><a href="def.coinduced-module.html">余诱导模</a>、<a href="def.scalar-restriction.html">标量限制</a>、<a href="def.adjoint.html">伴随函子</a>、<a href="prop.scalar-restriction-exact.html">标量限制的正合性</a>、<a href="prop.right-adjoint-injective.html">右伴随保持内射对象</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.coinduction-adjunction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在单位元处取值构造互逆映射，再用限制的正合性</div>
+<div data-conclusion="prop.coinduction-adjunction"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:R\to S$</span> 是<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">含幺环同态</a>。对左 <span class="mx">$S$</span>-模 <span class="mx">$N$</span> 与左 <span class="mx">$R$</span>-模 <span class="mx">$M$</span>，有<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$\operatorname{Hom}_R(f_{\ast}N,M)\cong\operatorname{Hom}_S\bigl(N,\operatorname{Hom}_R(S,M)\bigr),\qquad u\longmapsto\bigl(n\mapsto(t\mapsto u(tn))\bigr),$$</div><p>其逆把 <span class="mx">$g$</span> 送到 <span class="mx">$n\mapsto g(n)(1)$</span>。因此<a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制">标量限制</a> <a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制"><span class="mx">$f_{\ast}$</span></a> 是<a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模">余诱导函子</a>的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。</p><p>若 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a> <span class="mx">$R$</span>-模，则 <a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模"><span class="mx">$\operatorname{Hom}_R(S,M)$</span></a> 是内射 <span class="mx">$S$</span>-模。</p></div></div>
+  <div class="proof"><p><strong>两个映射落在所说的群中。</strong> 给定 <span class="mx">$R$</span>-线性的 <span class="mx">$u:f_{\ast}N\to M$</span>，令 <span class="mx">$g_u(n)(t)=u(tn)$</span>。则 <span class="mx">$g_u(n)(f(r)t)=u(f(r)tn)=r\,g_u(n)(t)$</span>，故 <a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模"><span class="mx">$g_u(n)\in\operatorname{Hom}_R(S,M)$</span></a>。又有 <span class="mx">$g_u(sn)(t)=u(tsn)=g_u(n)(ts)=(s\cdot g_u(n))(t)$</span>，故 <span class="mx">$g_u$</span> 是 <span class="mx">$S$</span>-线性的。</p><p>反过来，给定 <span class="mx">$S$</span>-线性的 <span class="mx">$g$</span>，令 <span class="mx">$u_g(n)=g(n)(1)$</span>。<a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制">标量限制</a>以 <span class="mx">$f(r)n$</span> 为 <span class="mx">$r$</span> 的作用，因此</p><div class="mx mx-d">$$u_g(f(r)n)=(f(r)\cdot g(n))(1)=g(n)(f(r))=r\,g(n)(1)=r\,u_g(n).$$</div><p><strong>互逆与自然性。</strong> 一方面 <span class="mx">$g_u(n)(1)=u(n)$</span>。另一方面 <span class="mx">$u_g(tn)=(t\cdot g(n))(1)=g(n)(t)$</span>。所以两个构造互逆，它们显然保持加法。对 <span class="mx">$S$</span>-线性的 <span class="mx">$a:N'\to N$</span> 与 <span class="mx">$R$</span>-线性的 <span class="mx">$b:M\to M'$</span>，由 <span class="mx">$a(tn')=t\,a(n')$</span> 可知 <span class="mx">$b\circ u\circ a$</span> 对应 <span class="mx">$n'\mapsto b\circ g_u(a(n'))$</span>。同构因而自然，这就是 <a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">伴随函子</a> 中的伴随。</p><p><strong>保持<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射模</a>。</strong> 由 <a class="pn-xlink" data-xlink="prop.scalar-restriction-exact" href="prop.scalar-restriction-exact.html" title="标量限制的正合性">标量限制的正合性</a>，<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a> <a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制"><span class="mx">$f_{\ast}$</span></a> <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">正合</a>，故保持<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">单态射</a>。由 <a class="pn-xlink" data-xlink="prop.right-adjoint-injective" href="prop.right-adjoint-injective.html" title="右伴随保持内射对象">右伴随保持内射对象</a>，<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">右伴随</a>把内射 <span class="mx">$R$</span>-模送到内射 <span class="mx">$S$</span>-模。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.coindadj-coind">
+  <div class="edge-line"><span class="edge-head"><a href="def.coinduced-module.html">余诱导模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随的右侧<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>取<a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模">余诱导模</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.coindadj-restriction">
+  <div class="edge-line"><span class="edge-head"><a href="def.scalar-restriction.html">标量限制</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随的左侧<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>沿 <span class="mx">$f$</span> 限制标量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.coindadj-adjoint">
+  <div class="edge-line"><span class="edge-head"><a href="def.adjoint.html">伴随函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然同构给出<a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制">标量限制</a>与余诱导之间的伴随。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.coindadj-natural">
+  <div class="edge-line"><span class="edge-head"><a href="def.natural-transformation.html">自然变换</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构与 <span class="mx">$N$</span> 上的预合成及 <span class="mx">$M$</span> 上的后合成交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.coindadj-injective">
+  <div class="edge-line"><span class="edge-head"><a href="def.injective-module.html">内射模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二条结论比较两个环上的内射性。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>C. A. Weibel, An Introduction to Homological Algebra (1994), Proposition 2.3.10, p. 41 and Corollary 2.3.11, p. 42（右伴随保持内射与整数环情形；一般环同态的伴随由本条直接证明）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.divisible-module.html">可除模</a><span class="lay">layer 9</span></li><li><a href="def.divisible-group.html">可除群</a><span class="lay">layer 10</span></li><li><a href="def.injective-module.html">内射模</a><span class="lay">layer 10</span></li><li><a href="def.coinduced-module.html">余诱导模</a><span class="lay">layer 11</span></li><li><a href="ex.fg-ideal-test-not-injective.html">有限生成理想检验不足以判定内射</a><span class="lay">layer 11</span></li><li><a href="prop.injective-divisible.html">内射模可除</a><span class="lay">layer 11</span></li><li><a href="thm.baer-criterion.html">内射的理想判据</a><span class="lay">layer 11</span></li><li><a href="cor.baer-noetherian.html">左诺特环上的 Baer 判据</a><span class="lay">layer 12</span></li><li><a href="thm.pid-injective-divisible.html">内射等价于可除</a><span class="lay">layer 13</span></li><li><a href="def.rational-mod-integer-group.html">有理数模整数群</a><span class="lay">layer 16</span></li><li><a href="def.character-module.html">特征模（代数特征对偶）</a><span class="lay">layer 17</span></li><li><a href="ex.divisible-not-injective.html">可除但不内射的模</a><span class="lay">layer 17</span></li><li><a href="prop.divisible-quotient.html">可除群的商</a><span class="lay">layer 17</span></li><li><a href="def.prufer-group.html">Prüfer p-群</a><span class="lay">layer 18</span></li><li><a href="prop.qz-divisible-injective.html">有理数模整数群可除且内射</a><span class="lay">layer 18</span></li><li><a href="prop.character-cogenerator.html">特征标分离点</a><span class="lay">layer 19</span></li><li><a href="prop.prufer-decomposition.html">Prüfer 群分解</a><span class="lay">layer 21</span></li><li><a href="prop.injective-splitting.html">内射的单射可裂</a><span class="lay">layer 22</span></li><li><a href="thm.mod-enough-injectives.html">足够多内射对象</a><span class="lay">layer 22</span></li><li><a href="thm.mod-enough-projectives.html">足够多投射对象</a><span class="lay">layer 22</span></li><li><a href="prop.projective-module-summand.html">投射模的直和项判据</a><span class="lay">layer 23</span></li><li><a href="thm.pid-projective-free.html">PID 上投射即自由</a><span class="lay">layer 24</span></li><li><a href="thm.pid-fg-module-equivalences.html">PID 上有限生成模的自由性判据</a><span class="lay">layer 28</span></li><li><a href="prop.prufer-realizations-divisible.html">Prüfer 群的模型与可除性</a><span class="lay">layer 39</span></li><li><a href="ex.divisible-groups.html">可除群的例子</a><span class="lay">layer 40</span></li><li><a href="thm.divisible-group-classification.html">可除群分类</a><span class="lay">layer 40</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.coinduction-adjunction">在星图里打开「标量限制与余诱导的伴随」</a>　·　
+      <a href="../browse/hom.injective.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.coinduction-adjunction.md">Markdown 原文</a>　·　
+      <a href="prop.coinduction-adjunction.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.coinduction-adjunction</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

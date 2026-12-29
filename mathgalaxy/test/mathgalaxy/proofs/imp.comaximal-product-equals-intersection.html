@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>由 Bézout 分解对理想个数归纳 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：中国剩余定理（环论形式） + 互素理想的单位分解 + 理想的和与积 ⟹ 两两互素理想的积等于交。两个理想 I+J=R 时由互素理想的单位分解取 1=u+v （ u∈ I ， v∈ J ）。对 x∈ I∩ J 有 x=xu+xv∈ IJ ，反向包含显然。 一般情形对 k 归纳。记 J…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.comaximal-product-equals-intersection.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.comaximal-product-equals-intersection</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.comaximal-product-equals-intersection</code></p>
+  <h1>由 Bézout 分解对理想个数归纳</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.crt-rings.html">中国剩余定理（环论形式）</a> <span class="op">+</span> <a href="../nodes/prop.comaximal-unit.html">互素理想的单位分解</a> <span class="op">+</span> <a href="../nodes/def.ideal-sum-product.html">理想的和与积</a> <span class="op">⟹</span> <a href="../nodes/prop.comaximal-product-equals-intersection.html">两两互素理想的积等于交</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.crt-rings.html">中国剩余定理（环论形式）</a> <span class="an-en" lang="en">Chinese remainder theorem for rings</span> <code>thm.crt-rings</code>
+  <div class="an-stm"><p>设 <span class="mx">$I, J$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a> <span class="mx">$A$</span> 的两个<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">理想</a>且 <span class="mx">$I + J = A$</span>。则</p><div class="mx mx-d">$$A/(I \cap J) \;\cong\; A/I \times A/J, \qquad a+(I\cap J) \longmapsto (a \bmod I,\ a \bmod J) .$$</div><p>更一般地：若 <span class="mx">$k\ge1$</span> 且 <span class="mx">$I_{1}, \cdots, I_{k}$</span> <a class="pn-xlink" data-xlink="def.comaximal" href="../nodes/def.comaximal.html" title="互素理想">两两互素</a>，则</p><div class="mx mx-d">$$A\Big/\bigcap_{i} I_{i} \;\cong\; \prod_{i=1}^{k} A/I_{i} .$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.comaximal-unit.html">互素理想的单位分解</a> <span class="an-en" lang="en">Decomposition of unity for comaximal ideals</span> <code>prop.comaximal-unit</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a> <span class="mx">$A$</span> 中，理想 <span class="mx">$I,J$</span> <a class="pn-xlink" data-xlink="def.comaximal" href="../nodes/def.comaximal.html" title="互素理想">互素</a>当且仅当存在 <span class="mx">$u\in I,\ v\in J$</span> 使 <span class="mx">$u+v=1$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ideal-sum-product.html">理想的和与积</a> <span class="an-en" lang="en">Sum and product of ideals</span> <code>def.ideal-sum-product</code>
+  <div class="an-stm"><p>对环 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">双边理想</a> <span class="mx">$I,J$</span>，<strong>和</strong> <span class="mx">$I+J$</span> 由全部 <span class="mx">$a+b$</span> 组成，<strong>积</strong> <span class="mx">$IJ$</span> 由全部有限和 <span class="mx">$\sum a_kb_k$</span> 组成（<span class="mx">$a,a_k\in I$</span>，<span class="mx">$b,b_k\in J$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.comaximal-product-equals-intersection.html">两两互素理想的积等于交</a> <span class="an-en" lang="en">Product equals intersection for pairwise comaximal ideals</span> <code>prop.comaximal-product-equals-intersection</code>
+  <div class="an-stm"><div data-conclusion="prop.comaximal-product-equals-intersection"><div lang="zh-CN"><p>设 <span class="mx">$I_1,\ldots,I_k$</span>（<span class="mx">$k\ge2$</span>）是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺交换环</a> <span class="mx">$R$</span> 中<a class="pn-xlink" data-xlink="def.comaximal" href="../nodes/def.comaximal.html" title="互素理想">两两互素</a>的<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">理想</a>。则 <span class="mx">$I_1\cdots I_k=I_1\cap\cdots\cap I_k$</span>，从而 <span class="mx">$R/(I_1\cdots I_k)\cong\prod_iR/I_i$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.comaximal-product-equals-intersection"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$I_1,\ldots,I_k$</span> (<span class="mx">$k\ge2$</span>) be pairwise comaximal ideals of a commutative ring <span class="mx">$R$</span> with identity. Then <span class="mx">$I_1\cdots I_k=I_1\cap\cdots\cap I_k$</span>, and hence <span class="mx">$R/(I_1\cdots I_k)\cong\prod_iR/I_i$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Induct on the number of ideals using a Bézout decomposition</h3><div class="proof" lang="en"><p>For two ideals satisfying <span class="mx">$I+J=R$</span>, comaximality gives a <a class="pn-xlink" data-xlink="prop.comaximal-unit" href="../nodes/prop.comaximal-unit.en.html" title="Decomposition of unity for comaximal ideals">decomposition of the identity</a> <span class="mx">$1=u+v$</span> (<span class="mx">$u\in I$</span>, <span class="mx">$v\in J$</span>). For <span class="mx">$x\in I\cap J$</span>, <span class="mx">$x=xu+xv\in IJ$</span>, and the reverse inclusion is obvious.</p><p>In general, induct on <span class="mx">$k$</span>. Write <span class="mx">$J=I_k$</span>. For each <span class="mx">$i&lt;k$</span>, choose <span class="mx">$u_i\in I_i$</span> such that <span class="mx">$u_i\equiv1\pmod J$</span>. Then the product <span class="mx">$u_1\cdots u_{k-1}$</span> lies in <span class="mx">$I_1\cdots I_{k-1}$</span> and has residue modulo <span class="mx">$J$</span> equal to <span class="mx">$1$</span>, so the product ideal and <span class="mx">$J$</span> are <a class="pn-xlink" data-xlink="def.comaximal" href="../nodes/def.comaximal.en.html" title="comaximal ideals">comaximal</a>. The two-ideal case and the induction hypothesis give the result. The <a class="pn-xlink" data-xlink="thm.crt-rings" href="../nodes/thm.crt-rings.en.html" title="Chinese remainder theorem for rings">Chinese remainder theorem</a> then gives the isomorphism. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>两个理想 <span class="mx">$I+J=R$</span> 时由<a class="pn-xlink" data-xlink="prop.comaximal-unit" href="../nodes/prop.comaximal-unit.html" title="互素理想的单位分解">互素理想的单位分解</a>取 <span class="mx">$1=u+v$</span>（<span class="mx">$u\in I$</span>，<span class="mx">$v\in J$</span>）。对 <span class="mx">$x\in I\cap J$</span> 有 <span class="mx">$x=xu+xv\in IJ$</span>，反向包含显然。</p><p>一般情形对 <span class="mx">$k$</span> 归纳。记 <span class="mx">$J=I_k$</span>。对每个 <span class="mx">$i&lt;k$</span> 取 <span class="mx">$u_i\in I_i$</span> 使 <span class="mx">$u_i\equiv1\pmod J$</span>，则乘积 <span class="mx">$u_1\cdots u_{k-1}$</span> 属于 <span class="mx">$I_1\cdots I_{k-1}$</span> 且模 <span class="mx">$J$</span> 余 <span class="mx">$1$</span>，故该积与 <span class="mx">$J$</span> <a class="pn-xlink" data-xlink="def.comaximal" href="../nodes/def.comaximal.html" title="互素理想">互素</a>。用两个理想的情形与归纳假设得结论，再由<a class="pn-xlink" data-xlink="thm.crt-rings" href="../nodes/thm.crt-rings.html" title="中国剩余定理（环论形式）">中国剩余定理</a>得同构。 ∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.comaximal-product-equals-intersection">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.comaximal-product-equals-intersection.html#e-imp.comaximal-product-equals-intersection">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.comaximal-product-equals-intersection.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

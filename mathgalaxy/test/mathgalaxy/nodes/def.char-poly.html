@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>特征多项式 \chi_T(x) = \det(x I - T)（characteristic polynomial） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 V 是域 K 上的向量空间， T : V → V 线性、 dim V = n &lt; ∞ 。当 n0 时，任取一组有序基把 T 写成矩阵 A ，定义 χT(x) := det(x In - A) ∈ K[x] 这称为 T 的特征多项式。零维时约定 χT=1 。对方阵 A 也记 χA(x)=det(xI-A) 。若… · English: characteristic polynomial">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.char-poly.html">
+<link rel="alternate" type="text/markdown" href="def.char-poly.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.char-poly.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.char-poly.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.char-poly.html">
+<link rel="alternate" hreflang="x-default" href="def.char-poly.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="特征多项式 \chi_T(x) = \det(x I - T)（characteristic polynomial） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 V 是域 K 上的向量空间， T : V → V 线性、 dim V = n &lt; ∞ 。当 n0 时，任取一组有序基把 T 写成矩阵 A ，定义 χT(x) := det(x In - A) ∈ K[x] 这称为 T 的特征多项式。零维时约定 χT=1 。对方阵 A 也记 χA(x)=det(xI-A) 。若… · English: characteristic polynomial">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.char-poly.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.char-poly.html#concept","name":"特征多项式","alternateName":"characteristic polynomial","description":"设 V 是域 K 上的向量空间， T : V → V 线性、 dim V = n < ∞ 。当 n0 时，任取一组有序基把 T 写成矩阵 A ，定义 χT(x) := det(x In - A) ∈ K[x] 这称为 T 的特征多项式。零维时约定 χT=1 。对方阵 A 也记 χA(x)=det(xI-A) 。若…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.char-poly.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.char-poly","keywords":"定义, 线性代数, 谱, 多项式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"特征多项式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.char-poly.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">特征多项式</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.char-poly.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>特征多项式<span class="en" lang="en">characteristic polynomial</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.char-poly">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.char-poly.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">特征多项式 <span class="mx">$\chi_T(x) = \det(x I - T)$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 11</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
+    <p class="idline"><code>def.char-poly</code> · 定义 · 线性代数 · 谱 · 多项式</p>
+    <p class="aka"><span class="aka-k">又称</span>特征多项式<span class="aka-s">·</span>代数重数</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$T : V \to V$</span> 线性、<span class="mx">$\dim V = n &lt; \infty$</span>。当 <span class="mx">$n&gt;0$</span> 时，任取一组<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">有序基</a>把 <span class="mx">$T$</span> 写成<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a> <span class="mx">$A$</span>，定义</p><div class="mx mx-d">$$\chi_T(x) := \det(x\,I_n - A) \in K[x]$$</div><p>这称为 <span class="mx">$T$</span> 的<strong>特征多项式</strong>。零维时约定 <span class="mx">$\chi_T=1$</span>。对方阵 <span class="mx">$A$</span> 也记 <span class="mx">$\chi_A(x)=\det(xI-A)$</span>。若 <span class="mx">$\lambda\in K$</span> 是 <span class="mx">$\chi_T$</span> 的根，则它作为根的重数称为它的<strong>代数重数</strong>。这些根恰是 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，见 <a class="pn-xlink" data-xlink="prop.char-poly-basic" href="prop.char-poly-basic.html" title="特征多项式的系数与根">特征多项式的系数与根</a>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>特征多项式与基无关，系数公式见 <a class="pn-xlink" data-xlink="prop.char-poly-basic" href="prop.char-poly-basic.html" title="特征多项式的系数与根">特征多项式的系数与根</a>。<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a><a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>上的分解见 <a class="pn-xlink" data-xlink="prop.char-poly-splits" href="prop.char-poly-splits.html" title="复特征多项式的分解与根的和、积">复特征多项式的分解与根的和、积</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$V$</span> be a <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> over a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a> <span class="mx">$K$</span> and let <span class="mx">$T : V \to V$</span> be linear. Suppose <span class="mx">$\dim V = n &lt; \infty$</span>. When <span class="mx">$n&gt;0$</span>, choose an <a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.en.html" title="coordinates">ordered basis</a> and write <span class="mx">$T$</span> as a <a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.en.html" title="matrix">matrix</a> <span class="mx">$A$</span>. Define</p><div class="mx mx-d">$$\chi_T(x) := \det(x\,I_n - A) \in K[x]$$</div><p>This is the <strong>characteristic polynomial</strong> of <span class="mx">$T$</span>. In dimension zero set <span class="mx">$\chi_T=1$</span>. For a square matrix <span class="mx">$A$</span> also write <span class="mx">$\chi_A(x)=\det(xI-A)$</span>. If <span class="mx">$\lambda\in K$</span> is a root of <span class="mx">$\chi_T$</span>, its multiplicity as a root is called its <strong>algebraic multiplicity</strong>. These roots are exactly the <a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvalues</a> of <span class="mx">$T$</span>. See <a class="pn-xlink" data-xlink="prop.char-poly-basic" href="prop.char-poly-basic.en.html" title="Coefficients and roots of the characteristic polynomial">Coefficients and roots of the characteristic polynomial</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The characteristic polynomial is basis-independent; see <a class="pn-xlink" data-xlink="prop.char-poly-basic" href="prop.char-poly-basic.en.html" title="Coefficients and roots of the characteristic polynomial">Coefficients and roots of the characteristic polynomial</a> for its coefficients and <a class="pn-xlink" data-xlink="prop.char-poly-splits" href="prop.char-poly-splits.en.html" title="Factorization of the characteristic polynomial over the complex numbers and the sum and product of its roots">Factorization of the characteristic polynomial over the complex numbers and the sum and product of its roots</a> for its factorization over the <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a> of complex numbers.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.eigenspace-multiplicity">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.vsbasis.html">基扩充定理</a> <span class="plus">+</span> <a href="prop.det-laplace.html">Laplace 展开</a> <span class="arrow">⟹</span> <a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.eigenspace-multiplicity.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把特征子空间的基放在最前面</div>
+<div data-conclusion="prop.eigenspace-multiplicity"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\lambda$</span> 是有限维线性算子 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间"><span class="mx">$E_\lambda$</span></a> 是相应的<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">特征子空间</a>。则 <span class="mx">$1\le\dim E_\lambda\le m_\lambda$</span>，其中 <span class="mx">$m_\lambda$</span> 是 <span class="mx">$\lambda$</span> 在<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>中的重数。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$d=\dim E_\lambda$</span>。<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>非零，故 <span class="mx">$d\ge1$</span>。由<a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a>，把<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">特征子空间</a> <a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间"><span class="mx">$E_\lambda$</span></a> 的一组基扩为全空间的基。算子矩阵 <span class="mx">$A$</span> 的前 <span class="mx">$d$</span> 列分别为 <span class="mx">$\lambda e_i$</span>。因此 <span class="mx">$xI-A$</span> 的前 <span class="mx">$d$</span> 列分别为 <span class="mx">$(x-\lambda)e_i$</span>。连续 <span class="mx">$d$</span> 次沿当前第一列作 <a class="pn-xlink" data-xlink="prop.det-laplace" href="prop.det-laplace.html" title="Laplace 展开">Laplace 展开</a>，每次提出一个 <span class="mx">$x-\lambda$</span>，余下的是右下块的行列式。若没有剩余行列，按空行列式为一处理。因此 <span class="mx">$(x-\lambda)^d$</span> 整除<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.char-poly-basic">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.determinant.html">行列式</a> <span class="plus">+</span> <a href="def.trace.html">迹</a> <span class="plus">+</span> <a href="def.eigenvalue.html">特征值与特征向量</a> <span class="plus">+</span> <a href="thm.change-of-basis.html">基变换与相似</a> <span class="plus">+</span> <a href="prop.polynomial-ring-domain.html">域上多项式环的整环性质与乘积次数</a> <span class="plus">+</span> <a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a> <span class="plus">+</span> <a href="thm.det-multiplicative.html">行列式的乘性</a> <span class="plus">+</span> <a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a> <span class="plus">+</span> <a href="prop.det-invertible.html">行列式非零与可逆性</a> <span class="plus">+</span> <a href="prop.matrix-invertibility.html">方阵可逆的秩与核判据</a> <span class="arrow">⟹</span> <a href="prop.char-poly-basic.html">特征多项式的系数与根</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">11 前提</span><a class="edge-perma" href="../proofs/imp.char-poly-basic.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">换基与置换展开</div>
+<div data-conclusion="prop.char-poly-basic"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上 <span class="mx">$n$</span> 维空间的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">自同态</a>。<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式"><span class="mx">$\chi_T$</span></a> 与基无关，是首一的 <span class="mx">$n$</span> 次多项式，常数项为 <a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式"><span class="mx">$(-1)^n\det T$</span></a>。若 <span class="mx">$n&gt;0$</span>，次高次项系数是 <a class="pn-xlink" data-xlink="def.trace" href="def.trace.html" title="迹"><span class="mx">$-\operatorname{tr} T$</span></a>。它在 <span class="mx">$K$</span> 中的根恰为 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div></div>
+  <div class="proof"><p>零维时<a class="pn-xlink" data-xlink="def.trace" href="def.trace.html" title="迹">迹</a>为空和，<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>为空积，<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>为 <span class="mx">$1$</span>，没有<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。以下设 <span class="mx">$n&gt;0$</span>。由<a class="pn-xlink" data-xlink="thm.change-of-basis" href="thm.change-of-basis.html" title="基变换与相似">换基公式</a>，换基后矩阵从 <span class="mx">$A$</span> 变为 <a class="pn-xlink" data-xlink="thm.change-of-basis" href="thm.change-of-basis.html" title="基变换与相似"><span class="mx">$P^{-1}AP$</span></a>，迹和行列式不变。<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环">多项式环</a> <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$K[x]$</span></a> 是<a class="pn-xlink" data-xlink="prop.polynomial-ring-domain" href="prop.polynomial-ring-domain.html" title="域上多项式环的整环性质与乘积次数">整环</a>，可嵌入<a class="pn-xlink" data-xlink="prop.fraction-field-universal" href="prop.fraction-field-universal.html" title="分式域的构造与泛性质">分式域</a> <a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域"><span class="mx">$K(x)$</span></a>。由 <span class="mx">$P^{-1}(xI-A)P=xI-P^{-1}AP$</span> 及这个域上的<a class="pn-xlink" data-xlink="thm.det-multiplicative" href="thm.det-multiplicative.html" title="行列式的乘性">行列式乘法性</a>，<a class="pn-xlink" data-xlink="thm.det-multiplicative" href="thm.det-multiplicative.html" title="行列式的乘性"><span class="mx">$\det(P^{-1}(xI-A)P)=\det(xI-A)$</span></a>，故两多项式相等。按置换公式，先对矩阵各项求值再取行列式与先取行列式再求值相同。代入零得常数项 <span class="mx">$\det(-A)=(-1)^n\det A$</span>。非恒等置换至少移动两个指标，故只有 <span class="mx">$\prod_i(x-A_{ii})$</span> 贡献最高与次高次项，给出所求系数。最后，由<a class="pn-xlink" data-xlink="prop.det-invertible" href="prop.det-invertible.html" title="行列式非零与可逆性">行列式非零判据</a>与<a class="pn-xlink" data-xlink="prop.matrix-invertibility" href="prop.matrix-invertibility.html" title="方阵可逆的秩与核判据">方阵的秩与核判据</a>，<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式"><span class="mx">$\chi_T(\lambda)=0$</span></a> 当且仅当 <span class="mx">$\lambda I-A$</span> 不可逆，即它有非零<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核向量</a>，也就是 <span class="mx">$T$</span> 有特征值 <span class="mx">$\lambda$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.cayley-hamilton">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="plus">+</span> <a href="prop.polynomial-ring-domain.html">域上多项式环的整环性质与乘积次数</a> <span class="plus">+</span> <a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a> <span class="plus">+</span> <a href="prop.adjugate-identity.html">古典伴随矩阵恒等式</a> <span class="arrow">⟹</span> <a href="thm.cayley-hamilton.html">Cayley–Hamilton 定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.cayley-hamilton.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">特征多项式 + 伴随矩阵 <span class="mx">$\implies$</span> Cayley–Hamilton</div>
+<div data-conclusion="thm.cayley-hamilton"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T : V \to V$</span> 是有限维 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，<span class="mx">$\chi_T$</span> 是它的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>。把 <span class="mx">$\chi_T$</span> 里出现的 <span class="mx">$x$</span> 换成 <span class="mx">$T$</span>（常数项乘 <span class="mx">$I$</span>），得到算子 <span class="mx">$\chi_T(T)$</span>。则</p><div class="mx mx-d">$$\chi_T(T) = 0$$</div><p>右边是<strong>零算子</strong>。</p><p>矩阵形式：对 <span class="mx">$A \in M_n(K)$</span> 有 <span class="mx">$\chi_A(A) = 0$</span>（零矩阵）。</p></div></div>
+  <div class="proof"><p>零维时恒等算子即零算子。否则取基，记矩阵为 <span class="mx">$A$</span>，置 <span class="mx">$B=xI-A$</span>。<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环">多项式环</a> <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$K[x]$</span></a> 是<a class="pn-xlink" data-xlink="prop.polynomial-ring-domain" href="prop.polynomial-ring-domain.html" title="域上多项式环的整环性质与乘积次数">整环</a>，在其<a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域">分式域</a> <a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域"><span class="mx">$K(x)$</span></a> 上应用<a class="pn-xlink" data-xlink="prop.adjugate-identity" href="prop.adjugate-identity.html" title="古典伴随矩阵恒等式">古典伴随矩阵恒等式</a>，得 <a class="pn-xlink" data-xlink="prop.adjugate-identity" href="prop.adjugate-identity.html" title="古典伴随矩阵恒等式"><span class="mx">$B\operatorname{adj} B=\chi_A(x)I$</span></a>。各项都在 <span class="mx">$K[x]$</span> 中，由<a class="pn-xlink" data-xlink="prop.fraction-field-universal" href="prop.fraction-field-universal.html" title="分式域的构造与泛性质">自然嵌入的单射性</a>，这也是多项式恒等式。</p><p>每个<a class="pn-xlink" data-xlink="def.matrix-cofactor" href="def.matrix-cofactor.html" title="余子式与代数余子式">余子式</a>是至多 <span class="mx">$n-1$</span> 个一次或常数因子的乘积之和，故非零余子式的次数至多为 <span class="mx">$n-1$</span>。写 <a class="pn-xlink" data-xlink="def.adjugate-matrix" href="def.adjugate-matrix.html" title="古典伴随矩阵"><span class="mx">$\operatorname{adj}B=\sum_{j=0}^{n-1}B_jx^j$</span></a>，令 <span class="mx">$B_{-1}=B_n=0$</span>，写 <a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式"><span class="mx">$\chi_A=\sum_{k=0}^n c_kx^k$</span></a>。比较系数得</p><div class="mx mx-d">$$B_{k-1}-AB_k=c_kI\qquad(0\le k\le n).$$</div><p>分别左乘 <span class="mx">$A^k$</span> 再求和，得</p><div class="mx mx-d">$$\chi_A(A)=\sum_{k=0}^n A^k B_{k-1}-\sum_{k=0}^n A^{k+1}B_k=0.$$</div><p>两和去掉零端项后只差指标平移。<a class="pn-xlink" data-xlink="thm.matrix-linear-map" href="thm.matrix-linear-map.html" title="线性映射 ⟷ 矩阵">线性映射的复合对应矩阵乘法</a>，加法和数乘也逐项对应，故 <span class="mx">$\chi_T(T)$</span> 的矩阵是 <span class="mx">$\chi_A(A)$</span>，原算子也满足特征方程。</p></div>
+  <div class="edge-note"><p>全程保留 <span class="mx">$B_j$</span> 在右侧，无须假定它与 <span class="mx">$A$</span> 交换。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.matrix-conjugation-invariants">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.invariant-polynomial.html">不变多项式</a> <span class="plus">+</span> <a href="thm.schur-triangularization.html">Schur 三角化</a> <span class="plus">+</span> <a href="thm.diagonalizable.html">可对角化判据</a> <span class="arrow">⟹</span> <a href="prop.matrix-conjugation-invariants.html">共轭不变多项式的生成元</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.matrix-conjugation-invariants.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">限制到对角矩阵并利用对称多项式基本定理</div>
+<div data-conclusion="prop.matrix-conjugation-invariants"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathbb K=\mathbb R$</span> 或 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a>，定义多项式函数 <span class="mx">$c_j$</span> 为</p><div class="mx mx-d">$$\det(tI+A)=\sum_{j=0}^k c_j(A)t^{k-j}.$$</div><p>矩阵元的多项式 <span class="mx">$P$</span> 在共轭下不变，当且仅当 <span class="mx">$P\in\mathbb K[c_1,\ldots,c_k]$</span>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>在相似变换下不变，故每个 <span class="mx">$c_j$</span> 以及它们的多项式都不变。</p><p>反过来，将 <span class="mx">$P$</span> 限制在<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">对角矩阵</a>上。<a class="pn-xlink" data-xlink="def.permutation-matrix" href="def.permutation-matrix.html" title="置换矩阵">置换矩阵</a>的共轭可任意重排对角元，故限制得到对称多项式。对每个齐次分量按字典序取首项，对称性迫使其指数满足 <span class="mx">$a_1\ge\cdots\ge a_k$</span>。令 <span class="mx">$a_{k+1}=0$</span>，初等对称多项式的乘积 <span class="mx">$\prod_{j=1}^k e_j^{a_j-a_{j+1}}$</span> 具有同一首单项式，系数为一。乘相应系数后减去它，首项严格下降且总次数不变，有限步即消尽。因此原限制是初等对称多项式的多项式 <span class="mx">$Q$</span>。因初等对称多项式正是对角阵的 <span class="mx">$c_j$</span>，在可对角化的矩阵上 <span class="mx">$P=Q(c_1,\ldots,c_k)$</span>。</p><p>在<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>域上有互异<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的矩阵稠密。由 Schur 三角化，将任一矩阵酉相似变换为<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角矩阵</a>，稍作扰动使对角元两两不同，再变换回去即可。所得矩阵有 <span class="mx">$k$</span> 个互异的特征值，故可对角化。多项式连续，所以等式处处成立。对实系数 <span class="mx">$P$</span>，先将不变性等式乘上足够高次的 <span class="mx">$\det(g)$</span> 以清除分母。所得多项式恒等式在实<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上成立，因而所有系数为零，故复化后仍有不变性。由对角限制得到的 <span class="mx">$Q$</span> 可取实系数，再将复数域的等式限制回实矩阵即可。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">14</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.char-poly-for-thm-cayley-hamilton">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cayley-hamilton.html">Cayley–Hamilton 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>将算子自身的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>代入该算子，得到零算子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-for-cyclic-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>与<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>比较，判定是否存在循环向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-for-jordan-canonical-form">
+  <div class="edge-line"><span class="edge-head"><a href="thm.jordan-canonical-form.html">Jordan 标准形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>在基域上分裂。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-for-primary-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="thm.primary-decomposition.html">根子空间分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>的不同根索引各个分量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-for-generalized-multiplicity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用特征根的代数重数计算稳定后的核维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-for-diagonalizable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.diagonalizable.html">可对角化判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分裂后逐根比较代数重数与几何重数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-for-minimal-poly-divisor">
+  <div class="edge-line"><span class="edge-head"><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>是整除关系中的被除式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-basic-char-poly">
+  <div class="edge-line"><span class="edge-head"><a href="prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>计算特征多项式的系数与根。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-splits-char-poly">
+  <div class="edge-line"><span class="edge-head"><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>并按代数重数计根。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-for-spectral-theorem">
+  <div class="edge-line"><span class="edge-head"><a href="thm.spectral-theorem.html">谱定理（实对称）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>分解为实一次因式，说明没有非实的复根。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.nilpotent-charpoly">
+  <div class="edge-line"><span class="edge-head"><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>性等价于<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>只有最高次的首一项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.rcf-poly">
+  <div class="edge-line"><span class="edge-head"><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>不变因子之积是<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>，两条多项式链在这里对齐。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.companion-matrix-uses-char-poly">
+  <div class="edge-line"><span class="edge-head"><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.companion-matrix" href="def.companion-matrix.html" title="友矩阵">友矩阵</a>的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>等于构造它所用的首一多项式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-eigenspace-char-poly">
+  <div class="edge-line"><span class="edge-head"><a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>代数重数取自<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.char-poly-uses-eigenvalue">
+  <div class="edge-line"><span class="edge-head"><a href="def.eigenvalue.html">特征值与特征向量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>代数重数是<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>作为根的重数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-uses-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-map.html">线性映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对同一<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上的线性算子取特征多项式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-uses-matrix">
+  <div class="edge-line"><span class="edge-head"><a href="def.matrix.html">矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在有序基下取表示<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.determinant-charpoly">
+  <div class="edge-line"><span class="edge-head"><a href="def.determinant.html">行列式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征多项式 <span class="mx">$\det(xI - A)$</span> 是多项式<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>的<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>，其中变量是标量不定元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.polyring-charpoly">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial-ring.html">多项式环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\det(xI - A)$</span> 的结果落在 <span class="mx">$K[x]$</span> 里，是<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环">多项式环</a>的元素。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 9.63 (real and complex cases)</li><li>Horn–Johnson, Matrix Analysis, 2nd ed., Definitions 1.2.3 and 1.2.5, pp. 49, 51 (complex matrices)</li><li>Hoffman–Kunze, Linear Algebra, Ch. 6</li><li>Lang, Linear Algebra</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.trace.html">迹</a><span class="lay">layer 9</span></li><li><a href="def.companion-matrix.html">友矩阵</a><span class="lay">layer 10</span></li><li><a href="def.cyclic-subspace.html">循环子空间</a><span class="lay">layer 10</span></li><li><a href="def.eigenvalue.html">特征值与特征向量</a><span class="lay">layer 10</span></li><li><a href="def.jordan-block.html">Jordan 块</a><span class="lay">layer 10</span></li><li><a href="def.minimal-poly.html">极小多项式</a><span class="lay">layer 10</span></li><li><a href="def.nilpotent.html">幂零</a><span class="lay">layer 10</span></li><li><a href="def.invariant-subspace.html">不变子空间</a><span class="lay">layer 11</span></li><li><a href="def.similarity.html">相似</a><span class="lay">layer 11</span></li><li><a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a><span class="lay">layer 11</span></li><li><a href="def.eigenspace.html">特征子空间</a><span class="lay">layer 12</span></li><li><a href="def.invariant-factor.html">Smith 标准形与不变因子</a><span class="lay">layer 12</span></li><li><a href="prop.eigenline.html">特征向量与不变直线</a><span class="lay">layer 12</span></li><li><a href="def.diagonalizable.html">可对角化</a><span class="lay">layer 13</span></li><li><a href="def.elementary-divisor.html">初等因子（矩阵）</a><span class="lay">layer 13</span></li><li><a href="def.generalized-eigenvector.html">广义特征向量</a><span class="lay">layer 13</span></li><li><a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a><span class="lay">layer 21</span></li><li><a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a><span class="lay">layer 21</span></li><li><a href="thm.cayley-hamilton.html">Cayley–Hamilton 定理</a><span class="lay">layer 22</span></li><li><a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a><span class="lay">layer 23</span></li><li><a href="cor.pid-elementary-divisor-form.html">PID 上有限生成模的初等因子形式</a><span class="lay">layer 24</span></li><li><a href="prop.char-poly-basic.html">特征多项式的系数与根</a><span class="lay">layer 28</span></li><li><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a><span class="lay">layer 29</span></li><li><a href="prop.operator-presentation.html">算子模的表示矩阵与不变因子</a><span class="lay">layer 29</span></li><li><a href="prop.cyclic-annihilator.html">循环子空间的基与向量零化理想</a><span class="lay">layer 30</span></li><li><a href="prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a><span class="lay">layer 30</span></li><li><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a><span class="lay">layer 30</span></li><li><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a><span class="lay">layer 30</span></li><li><a href="prop.similar-minimal.html">相似矩阵有相同的极小多项式</a><span class="lay">layer 30</span></li><li><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a><span class="lay">layer 30</span></li><li><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a><span class="lay">layer 31</span></li><li><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a><span class="lay">layer 31</span></li><li><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a><span class="lay">layer 31</span></li><li><a href="prop.trace-contraction.html">一上一下两个指标的缩并与迹</a><span class="lay">layer 31</span></li><li><a href="thm.diagonalizable.html">可对角化判据</a><span class="lay">layer 31</span></li><li><a href="thm.primary-decomposition.html">根子空间分解</a><span class="lay">layer 32</span></li><li><a href="thm.rational-canonical-form.html">有理标准形</a><span class="lay">layer 32</span></li><li><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a><span class="lay">layer 33</span></li><li><a href="thm.jordan-canonical-form.html">Jordan 标准形</a><span class="lay">layer 33</span></li><li><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a><span class="lay">layer 34</span></li><li><a href="cor.jordan-uniqueness.html">Jordan 型的唯一性</a><span class="lay">layer 34</span></li><li><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.char-poly">在星图里打开「特征多项式」</a>　·　
+      <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.char-poly.md">Markdown 原文</a>　·　
+      <a href="def.char-poly.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.char-poly</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

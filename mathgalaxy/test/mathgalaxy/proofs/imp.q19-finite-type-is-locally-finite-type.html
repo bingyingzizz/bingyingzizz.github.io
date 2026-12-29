@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>直接验证较一般定义的全部条件 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有限型态射 + 局部有限型概形态射 ⟹ 有限型态射是局部有限型态射。由 def.finite-type-scheme-morphism，有限型要求局部有限型且拟紧。去掉后一个条件仍满足 def.locally-finite-type-scheme-morphism。反之不必成立，例…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.q19-finite-type-is-locally-finite-type.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analytic.adic.html#proofs">adic 空间</a><span class="sep">›</span><span aria-current="page">imp.q19-finite-type-is-locally-finite-type</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.q19-finite-type-is-locally-finite-type</code></p>
+  <h1>直接验证较一般定义的全部条件</h1>
+  <p class="pf-rel big"><a href="../nodes/def.finite-type-scheme-morphism.html">有限型态射</a> <span class="op">+</span> <a href="../nodes/def.locally-finite-type-scheme-morphism.html">局部有限型概形态射</a> <span class="op">⟹</span> <a href="../nodes/prop.q19-finite-type-is-locally-finite-type.html">有限型态射是局部有限型态射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.finite-type-scheme-morphism.html">有限型态射</a> <span class="an-en" lang="en">Morphisms of schemes of finite type</span> <code>def.finite-type-scheme-morphism</code>
+  <div class="an-stm"><p>设 <span class="mx">$f:X\to S$</span> 是<a class="pn-xlink" data-xlink="def.scheme" href="../nodes/def.scheme.html" title="概形">概形态射</a>。若 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.locally-finite-type-scheme-morphism" href="../nodes/def.locally-finite-type-scheme-morphism.html" title="局部有限型概形态射">局部有限型</a>且<a class="pn-xlink" data-xlink="def.quasi-compact-scheme-morphism" href="../nodes/def.quasi-compact-scheme-morphism.html" title="拟紧概形态射">拟紧</a>，就称它为<strong>有限型态射</strong>。此时也说 <span class="mx">$X$</span> 是 <span class="mx">$S$</span> 上的有限型<a class="pn-xlink" data-xlink="def.scheme" href="../nodes/def.scheme.html" title="概形">概形</a>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.locally-finite-type-scheme-morphism.html">局部有限型概形态射</a> <span class="an-en" lang="en">Morphisms of schemes locally of finite type</span> <code>def.locally-finite-type-scheme-morphism</code>
+  <div class="an-stm"><p>设 <span class="mx">$f:X\to S$</span> 为<a class="pn-xlink" data-xlink="def.scheme" href="../nodes/def.scheme.html" title="概形">概形态射</a>。若每个 <span class="mx">$x\in X$</span> 都有<a class="pn-xlink" data-xlink="def.affine-scheme" href="../nodes/def.affine-scheme.html" title="仿射概形">仿射开邻域</a> <span class="mx">$\operatorname{Spec}A\subseteq X$</span> 映入某个<a class="pn-xlink" data-xlink="def.affine-scheme" href="../nodes/def.affine-scheme.html" title="仿射概形">仿射开集</a> <span class="mx">$\operatorname{Spec}R\subseteq S$</span>，且 <span class="mx">$A$</span> 是有限生成的 <span class="mx">$R$</span>-代数，即存在 <span class="mx">$n\ge0$</span> 和满的 <span class="mx">$R$</span>-代数同态</p><div class="mx mx-d">$$R[T_1,\ldots,T_n]\twoheadrightarrow A,$$</div><p>则称 <span class="mx">$f$</span> 局部有限型。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.q19-finite-type-is-locally-finite-type.html">有限型态射是局部有限型态射</a> <span class="an-en" lang="en">Morphisms of finite type are locally of finite type</span> <code>prop.q19-finite-type-is-locally-finite-type</code>
+  <div class="an-stm"><div data-conclusion="prop.q19-finite-type-is-locally-finite-type"><div lang="zh-CN"><p>每个有限型概形态射都是局部有限型概形态射。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.q19-finite-type-is-locally-finite-type"><strong>Conclusion</strong><div lang="en"><p>Every morphism of schemes of finite type is locally of finite type.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Directly verify all conditions of the more general definition</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.finite-type-scheme-morphism" href="../nodes/def.finite-type-scheme-morphism.en.html" title="Morphism of finite type">Morphism of finite type</a>, finite type requires both locally finite type and quasi-compactness. Dropping the latter condition still satisfies <a class="pn-xlink" data-xlink="def.locally-finite-type-scheme-morphism" href="../nodes/def.locally-finite-type-scheme-morphism.en.html" title="Morphisms of schemes locally of finite type">Morphisms of schemes locally of finite type</a>. The converse need not hold; for instance, the structure morphism from a disjoint union of infinitely many copies of <span class="mx">$\operatorname{Spec}k$</span> to <span class="mx">$\operatorname{Spec}k$</span> is locally of finite type but not quasi-compact.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.finite-type-scheme-morphism" href="../nodes/def.finite-type-scheme-morphism.html" title="有限型态射">有限型态射</a>，有限型要求局部有限型且拟紧。去掉后一个条件仍满足 <a class="pn-xlink" data-xlink="def.locally-finite-type-scheme-morphism" href="../nodes/def.locally-finite-type-scheme-morphism.html" title="局部有限型概形态射">局部有限型概形态射</a>。反之不必成立，例如无限个 <span class="mx">$\operatorname{Spec}k$</span> 的不交并到 <span class="mx">$\operatorname{Spec}k$</span> 的结构态射局部有限型却不拟紧。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.q19-finite-type-is-locally-finite-type">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.q19-finite-type-is-locally-finite-type.html#e-imp.q19-finite-type-is-locally-finite-type">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analytic.adic.html#proofs">adic 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.q19-finite-type-is-locally-finite-type.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

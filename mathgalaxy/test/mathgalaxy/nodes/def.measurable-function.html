@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可测函数（measurable function） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (X, M) 与 (Y, N) 是可测空间。函数 f : X → Y 是 (M, N) 可测的，当且仅当每个可测集的原像可测： f^-1(E) ∈ M ∀ E ∈ N · English: measurable function">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measurable-function.html">
+<link rel="alternate" type="text/markdown" href="def.measurable-function.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.measurable-function.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.measurable-function.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.measurable-function.html">
+<link rel="alternate" hreflang="x-default" href="def.measurable-function.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="可测函数（measurable function） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (X, M) 与 (Y, N) 是可测空间。函数 f : X → Y 是 (M, N) 可测的，当且仅当每个可测集的原像可测： f^-1(E) ∈ M ∀ E ∈ N · English: measurable function">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measurable-function.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measurable-function.html#concept","name":"可测函数","alternateName":"measurable function","description":"设 (X, M) 与 (Y, N) 是可测空间。函数 f : X → Y 是 (M, N) 可测的，当且仅当每个可测集的原像可测： f^-1(E) ∈ M ∀ E ∈ N","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measurable-function.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.measurable-function","keywords":"定义, 可测函数","abstract":"Let $(X, \\mathcal{M})$ and $(Y, \\mathcal{N})$ be measurable spaces. A function $f : X \\to Y$ is **$(\\mathcal{M}, \\mathcal{N})$-measurable** if and only if the inverse image of every measurable set is measurable:\n\n$$f^{-1}(E) \\in \\mathcal{M}\\quad  \\forall E \\in \\mathcal{N}$$\n\nMeasurability on a subset means measurability of the restriction with respect to its trace sigma-algebra. The behavior of composition depends on the measurable structures on the intermediate spaces. Criteria using generating families and level sets of real-valued functions are given in `prop.measurable-criterion` and `prop.measurable-level-sets`."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"可测函数与收敛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measurable.html"},{"@type":"ListItem","position":4,"name":"可测函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.measurable-function.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measurable.html">可测函数与收敛</a><span class="sep">›</span><span aria-current="page">可测函数</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.measurable-function.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>可测函数<span class="en" lang="en">measurable function</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.measurable-function">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.measurable-function.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 4</li><li>实变函数</li><li>数学分析</li><li>可测函数与收敛</li></ul>
+    <p class="idline"><code>def.measurable-function</code> · 定义 · 可测函数</p>
+    <p class="aka"><span class="aka-k">又称</span>可测函数<span class="aka-s">·</span>measurable function<span class="aka-s">·</span>可测</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$(X, \mathcal{M})$</span></a> 与 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$(Y, \mathcal{N})$</span></a> 是<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测空间</a>。函数 <span class="mx">$f : X \to Y$</span> 是 <strong><span class="mx">$(\mathcal{M}, \mathcal{N})$</span>可测的</strong>，当且仅当每个<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a>的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>可测：</p><div class="mx mx-d">$$f^{-1}(E) \in \mathcal{M}\quad  \forall E \in \mathcal{N}$$</div>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.measurable-level-sets.html">实值与扩充实值函数的水平集判据</a> · <a href="prop.measurable-criterion.html">可测性的两条判定准则</a> · <a href="prop.measurable-product-and-realimag.html">积空间与实虚部</a> · <a href="prop.measurable-closure.html">可测函数的封闭性</a></section>
+<section class="sec notes"><h2>说明</h2><p>在 <span class="mx">$E\subseteq X$</span> 上可测，指限制映射关于迹 <span class="mx">$\sigma$</span> 代数 <span class="mx">$\mathcal M_E=\{E\cap A:A\in\mathcal M\}$</span> 可测。复合和生成元判据见 <a class="pn-xlink" data-xlink="prop.measurable-criterion" href="prop.measurable-criterion.html" title="可测性的两条判定准则">可测性的两条判定准则</a>，实值函数的水平集判据见 <a class="pn-xlink" data-xlink="prop.measurable-level-sets" href="prop.measurable-level-sets.html" title="实值与扩充实值函数的水平集判据">实值与扩充实值函数的水平集判据</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$(X, \mathcal{M})$</span></a> and <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$(Y, \mathcal{N})$</span></a> be measurable spaces. A function <span class="mx">$f : X \to Y$</span> is <strong><span class="mx">$(\mathcal{M}, \mathcal{N})$</span>-measurable</strong> if and only if the inverse image of every measurable set is measurable:</p><div class="mx mx-d">$$f^{-1}(E) \in \mathcal{M}\quad  \forall E \in \mathcal{N}$$</div><p>Measurability on a <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> means measurability of the restriction with respect to its trace sigma-algebra. The behavior of composition depends on the measurable structures on the intermediate spaces. Criteria using generating families and level sets of real-valued functions are given in <a class="pn-xlink" data-xlink="prop.measurable-criterion" href="prop.measurable-criterion.en.html" title="two criteria for measurability">two criteria for measurability</a> and <a class="pn-xlink" data-xlink="prop.measurable-level-sets" href="prop.measurable-level-sets.en.html" title="Level-set criterion for measurability of real-valued and extended-real-valued functions">Level-set criterion for measurability of real-valued and extended-real-valued functions</a>.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$(X, \mathcal{M})$</span></a> and <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$(Y, \mathcal{N})$</span></a> be measurable spaces. A function <span class="mx">$f : X \to Y$</span> is <strong><span class="mx">$(\mathcal{M}, \mathcal{N})$</span>-measurable</strong> if and only if the preimage of every measurable set is measurable:</p><div class="mx mx-d">$$f^{-1}(E) \in \mathcal{M}\quad  \forall E \in \mathcal{N}$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>Measurability on <span class="mx">$E\subseteq X$</span> means that the restricted map is measurable with respect to the trace <span class="mx">$\sigma$</span>-algebra <span class="mx">$\mathcal M_E=\{E\cap A:A\in\mathcal M\}$</span>. For composition and the generating-family criterion, see <a class="pn-xlink" data-xlink="prop.measurable-criterion" href="prop.measurable-criterion.en.html" title="two criteria for measurability">two criteria for measurability</a>; for the level-set criterion for real-valued functions, see <a class="pn-xlink" data-xlink="prop.measurable-level-sets" href="prop.measurable-level-sets.en.html" title="Level-set criterion for measurability of real-valued and extended-real-valued functions">Level-set criterion for measurability of real-valued and extended-real-valued functions</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.section-measurable">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.section.html">截口</a> <span class="plus">+</span> <a href="prop.product-sigma-generated.html">可数积的生成集</a> <span class="arrow">⟹</span> <a href="prop.section-measurable.html">截口可测</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.section-measurable.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由矩形生成积 <span class="mx">$\sigma$</span> 代数，再对原像取截口</div>
+<div data-conclusion="prop.section-measurable"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$(X,\mathcal M)$</span></a>、<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$(Y,\mathcal N)$</span></a> 和 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$(S,\mathcal S)$</span></a> 为<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测空间</a>。</p><p><strong>(a)</strong> 若 <a class="pn-xlink" data-xlink="def.product-sigma" href="def.product-sigma.html" title="积 σ-代数"><span class="mx">$E\in\mathcal M\otimes\mathcal N$</span></a>，则对每个 <span class="mx">$x\in X$</span> 有 <a class="pn-xlink" data-xlink="def.section" href="def.section.html" title="截口"><span class="mx">$E_x\in\mathcal N$</span></a>，对每个 <span class="mx">$y\in Y$</span> 有 <a class="pn-xlink" data-xlink="def.section" href="def.section.html" title="截口"><span class="mx">$E^y\in\mathcal M$</span></a>。</p><p><strong>(b)</strong> 若 <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数"><span class="mx">$f:(X\times Y,\mathcal M\otimes\mathcal N)\to(S,\mathcal S)$</span></a> 可测，则每个 <a class="pn-xlink" data-xlink="def.section" href="def.section.html" title="截口"><span class="mx">$f_x:Y\to S$</span></a> 和每个 <a class="pn-xlink" data-xlink="def.section" href="def.section.html" title="截口"><span class="mx">$f^y:X\to S$</span></a> 都可测。</p></div></div>
+  <div class="proof"><p><strong>(a)</strong> 令 <span class="mx">$\mathcal R=\{E\subseteq X\times Y:(\forall x\in X,\ E_x\in\mathcal N)\land(\forall y\in Y,\ E^y\in\mathcal M)\}$</span>。</p><ul><li><strong><span class="mx">$\mathcal{R}$</span> 含所有矩形</strong>：若 <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积"><span class="mx">$E = A \times B$</span></a>，则</li></ul><div class="mx mx-d">$$E_x = B\quad  (x \in A), \quad  E_x = \emptyset\quad  (x \notin A)$$</div><p>两边都在 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$\mathcal{N}$</span></a> 里（<span class="mx">$\mathcal{N}$</span> 含 <a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅"><span class="mx">$\emptyset$</span></a>）；横<a class="pn-xlink" data-xlink="def.section" href="def.section.html" title="截口">截口</a>同理。</p><ul><li><strong><span class="mx">$\mathcal{R}$</span> 是 <span class="mx">$\sigma$</span>代数</strong>：截口运算保持并、交、补 —— 例如 <span class="mx">$(\bigcup_n E^{(n)})_x = \bigcup_n E^{(n)}_x$</span>、<a class="pn-xlink" data-xlink="def.section" href="def.section.html" title="截口"><span class="mx">$(E^c)_x = (E_x)^c$</span></a>（左边先在 <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积"><span class="mx">$X \times Y$</span></a> 中<a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集">取补</a>，右边在 <span class="mx">$Y$</span> 中取补）。</li></ul><p>故 <span class="mx">$\mathcal{R}$</span> 对<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">可数并</a>与补封闭。</p><p>由 <a class="pn-xlink" data-xlink="prop.product-sigma-generated" href="prop.product-sigma-generated.html" title="可数积的生成集">可数积的生成集</a>，矩形族生成整个积可测结构，故每个积<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a>都在 <span class="mx">$\mathcal R$</span> 中，(a) 得证。</p><p><strong>(b)</strong> 设 <span class="mx">$f$</span> 是积<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>，<span class="mx">$B$</span> 是值域中的任一可测集。则</p><div class="mx mx-d">$$f_x^{-1}(B) = \{y : f(x, y) \in B\} = (f^{-1}(B))_x$$</div><p>而 <span class="mx">$f^{-1}(B) \in \mathcal{M} \otimes  \mathcal{N}$</span>，由 (a) 它的纵截口属于 <span class="mx">$\mathcal{N}$</span>，即 <a class="pn-xlink" data-xlink="def.section" href="def.section.html" title="截口"><span class="mx">$f_x^{-1}(B) \in \mathcal{N}$</span></a>。所以 <span class="mx">$f_x$</span> 可测。横截口同理。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.l1-dual-semifinite">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.sigma-algebra.html">σ-代数</a> <span class="plus">+</span> <a href="def.measure.html">测度</a> <span class="plus">+</span> <a href="def.semifinite-measure.html">半有限测度</a> <span class="plus">+</span> <a href="def.sigma-finite-measure.html">σ-有限测度</a> <span class="plus">+</span> <a href="prop.duality-isometry.html">对偶等距：范数相等</a> <span class="plus">+</span> <a href="prop.finite-integral-consequences.html">积分有限的后果</a> <span class="plus">+</span> <a href="thm.mct.html">单调收敛定理</a> <span class="arrow">⟹</span> <a href="ex.l1-dual-semifinite.html">半有限测度下 L∞ 不一定穷尽 L¹ 的对偶</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.l1-dual-semifinite.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">可数支撑上的求和泛函与单点测试</div>
+<div data-conclusion="ex.l1-dual-semifinite"><strong>结论</strong><div lang="zh-CN"><p>令 <span class="mx">$X=A\sqcup B$</span>，其中 <span class="mx">$A,B$</span> 均不可数。在 <span class="mx">$X$</span> 的可数<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>及其补集构成的 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">σ-代数</a> <span class="mx">$\mathcal M$</span> 上取计数测度的限制 <span class="mx">$\mu$</span>。则 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.semifinite-measure" href="def.semifinite-measure.html" title="半有限测度">半有限</a>但非 <a class="pn-xlink" data-xlink="def.sigma-finite-measure" href="def.sigma-finite-measure.html" title="σ-有限测度">σ-有限</a>；<a class="pn-xlink" data-xlink="def.duality-map" href="def.duality-map.html" title="对偶配对 φ_g">积分配对</a> <span class="mx" data-mg-linked-tex="\href{def.essential-sup.html}{L^\infty(\mu)}\to\href{def.dual-banach.html}{(L^1(\mu))^*}" data-mg-part-links="[{&quot;href&quot;:&quot;def.essential-sup.html&quot;,&quot;target&quot;:&quot;def.essential-sup&quot;},{&quot;href&quot;:&quot;def.dual-banach.html&quot;,&quot;target&quot;:&quot;def.dual-banach&quot;}]">$L^\infty(\mu)\to(L^1(\mu))^*$</span> 是线性等距嵌入，却不是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div></div>
+  <div class="proof"><p>所给集合族是 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">σ-代数</a>：可数并若全是可数集仍可数；若有余可数成员，其并也余可数。计数测度的限制是测度；任何无穷集含单点，故<a class="pn-xlink" data-xlink="def.semifinite-measure" href="def.semifinite-measure.html" title="半有限测度">半有限</a>；但可数个有限集不能覆盖不可数的 <span class="mx">$X$</span>，因此并非 <a class="pn-xlink" data-xlink="def.sigma-finite-measure" href="def.sigma-finite-measure.html" title="σ-有限测度">σ-有限</a>。由 <a class="pn-xlink" data-xlink="prop.duality-isometry" href="prop.duality-isometry.html" title="对偶等距：范数相等">对偶等距：范数相等</a> 已知积分嵌入等距。对 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f\in L^1(\mu)$</span></a>，由 <a class="pn-xlink" data-xlink="prop.finite-integral-consequences" href="prop.finite-integral-consequences.html" title="积分有限的后果">积分有限的后果</a> 应用于 <span class="mx">$|f|$</span>，非零集可数，因为各 <span class="mx">$\{|f|&gt;1/n\}$</span> 有限，且 <span class="mx">$\sum_{x\in X}|f(x)|=\|f\|_1$</span>（枚举非零集，逐项用<a class="pn-xlink" data-xlink="thm.mct" href="thm.mct.html" title="单调收敛定理">单调收敛定理</a>）。因而</p><div class="mx mx-d">$$\Phi(f)=\sum_{x\in A}f(x)$$</div><p>是绝对收敛的和，定义了<a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.html" title="连续对偶空间">连续线性泛函</a>，<span class="mx">$|\Phi(f)|\le\|f\|_1$</span>。若有 <a class="pn-xlink" data-xlink="def.essential-sup" href="def.essential-sup.html" title="本性上确界与 L∞"><span class="mx">$g\in L^\infty(\mu)$</span></a> 使 <span class="mx">$\Phi(f)=\int fg\,d\mu$</span>，对任意 <span class="mx">$x\in X$</span> 取 <span class="mx">$f=\mathbf1_{\{x\}}$</span>，就得到 <span class="mx">$g(x)=1$</span> 当 <span class="mx">$x\in A$</span>，<span class="mx">$g(x)=0$</span> 当 <span class="mx">$x\in B$</span>。因计数测度的唯一<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a>是<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>，此结论不能通过改代表元回避。但 <span class="mx">$g^{-1}(\{1\})=A\notin\mathcal M$</span>，与<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测性</a>矛盾。故嵌入不<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.measurable-criterion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.sigma-algebra.html">σ-代数</a> <span class="plus">+</span> <a href="def.generated-sigma.html">生成的 σ-代数</a> <span class="arrow">⟹</span> <a href="prop.measurable-criterion.html">可测性的两条判定准则</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.measurable-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取原像的复合与生成族</div>
+<div data-conclusion="prop.measurable-criterion"><strong>结论</strong><div lang="zh-CN"><p><strong>(1) 复合</strong>：若 <span class="mx">$f : X \to Y$</span> 是 <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数"><span class="mx">$(\mathcal{M}, \mathcal{N})$</span></a>-可测、<span class="mx">$g : Y \to Z$</span> 是 <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数"><span class="mx">$(\mathcal{N}, \mathcal{O})$</span></a>-可测，则 <span class="mx">$g \circ  f$</span> 是 <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数"><span class="mx">$(\mathcal{M}, \mathcal{O})$</span></a>-可测。</p><p><strong>(2) 只需验证生成元</strong>：若 <a class="pn-xlink" data-xlink="def.generated-sigma" href="def.generated-sigma.html" title="生成的 σ-代数"><span class="mx">$\mathcal{N} = \mathcal{M}(\mathcal{E})$</span></a>，则 <span class="mx">$f$</span> 可测当且仅当每个生成元的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>都可测：</p><p><span class="mx">$f : X \to Y$</span> <strong>可测</strong> <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$\iff f^{-1}(E) \in \mathcal{M}\quad  \forall E \in \mathcal{E}$</span></a></p></div></div>
+  <div class="proof"><p><strong>(1) 复合</strong>：对 <span class="mx">$E \in \mathcal{O}$</span> 有 <span class="mx">$(g \circ f)^{-1}(E) = f^{-1}\bigl(g^{-1}(E)\bigr)$</span>；由 <span class="mx">$g$</span> 可测得 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$g^{-1}(E) \in \mathcal{N}$</span></a>，再由 <span class="mx">$f$</span> 可测得 <span class="mx">$f^{-1}(\cdot) \in \mathcal{M}$</span> ✓。 <strong>(2) 只需验证生成元</strong>：</p><ul><li><strong><span class="mx">$(\Longleftarrow)$</span></strong> 令 <span class="mx">$\mathcal{C} := \{\, E \subseteq Y : f^{-1}(E) \in \mathcal{M} \,\}$</span>。</li></ul><p><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>保持并、交、补（<span class="mx">$f^{-1}(E^{c}) = X \setminus f^{-1}(E)$</span>），故 <span class="mx">$\mathcal{C}$</span> 是 <span class="mx">$Y$</span> 上的 <strong><span class="mx">$\sigma$</span>代数</strong> ✓；</p><p>由假设 <span class="mx">$\mathcal{E} \subseteq \mathcal{C}$</span>，取生成的 <span class="mx">$\sigma$</span>代数得 <span class="mx">$\mathcal{N} = \mathcal{M}(\mathcal{E}) \subseteq \mathcal{C}$</span>，即一切 <span class="mx">$E \in \mathcal{N}$</span> 的原像都可测 ✓。</p><ul><li><strong><span class="mx">$(\implies)$</span></strong> 按可测的定义即得 ✓。</li></ul><p>同一论证可用于任何「生成它的族」：对 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel</a> 结构只需检验<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>或<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>；若有<a class="pn-xlink" data-xlink="def.second-countable" href="def.second-countable.html" title="第二可数空间">可数基</a>，只需检验该基的元素，因为开集都是它们的<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>并；<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb{R}$</span></a> 上只需 <span class="mx">$(-\infty, a]$</span> 这类射线 ✓。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.simple-approximation">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.simple-function.html">简单函数</a> <span class="plus">+</span> <a href="def.pointwise-convergence.html">逐点收敛</a> <span class="plus">+</span> <a href="def.uniform-convergence.html">一致收敛</a> <span class="plus">+</span> <a href="prop.measurable-product-and-realimag.html">积空间与实虚部</a> <span class="plus">+</span> <a href="prop.measurable-closure.html">可测函数的封闭性</a> <span class="arrow">⟹</span> <a href="thm.simple-approximation.html">简单函数逼近</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.simple-approximation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按二进区间分层取简单函数</div>
+<div data-conclusion="thm.simple-approximation"><strong>结论</strong><div lang="zh-CN"><p><strong>(a)</strong> 若 <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]"><span class="mx">$f : X \to [0, +\infty]$</span></a> <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测</a>，则存在<a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">简单函数</a>列 <a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数"><span class="mx">$\{\varphi_n\}$</span></a>，<strong>逐点递增</strong>地逼近 <span class="mx">$f$</span>：</p><div class="mx mx-d">$$0 \le \varphi_1 \le \varphi_2 \le \cdots \le f, \quad  \varphi_n \to f$$</div><p>并且<strong>在 <span class="mx">$f$</span> 有界的集合上还是<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a></strong>。</p><p><strong>(b)</strong> 一般地（<span class="mx">$f : X \to \mathbb{C}$</span> 可测），可取简单函数列使绝对值逐点递增、且<a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a>到 <span class="mx">$f$</span>：</p><div class="mx mx-d">$$0 \le |\varphi_1| \le |\varphi_2| \le \cdots \le |f|, \quad  \varphi_n \to f$$</div></div></div>
+  <div class="proof"><p><strong>(a)</strong> 对 <span class="mx">$n \ge 1$</span>、<span class="mx">$k = 0, 1, \ldots, 2^{n}n - 1$</span> 令</p><div class="mx mx-d">$$E_{n,k} := f^{-1}\bigl((k2^{-n}, (k+1)2^{-n}]\bigr), \qquad F_{n} := f^{-1}\bigl((n, +\infty]\bigr),$$</div><div class="mx mx-d">$$\varphi_{n} := \sum_{k} k\,2^{-n}\,\chi_{E_{n,k}} \;+\; n\,\chi_{F_{n}} \;+\; 0\cdot\chi_{f^{-1}(\{0\})}.$$</div><ul><li><strong>简单</strong>：每个 <span class="mx">$E_{n,k}$</span>、<span class="mx">$F_{n}$</span> 可测（<span class="mx">$f$</span> 可测 + 区间是 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel 集</a>），只有有限多个取值；</li><li><strong><span class="mx">$0 \le \varphi_{n} \le f$</span></strong>：在 <span class="mx">$E_{n,k}$</span> 上 <span class="mx">$k2^{-n} &lt; f \le (k+1)2^{-n}$</span>；在 <span class="mx">$F_{n}$</span> 上 <span class="mx">$n &lt; f$</span>；其余为零；</li><li><strong>单调</strong>：<span class="mx">$n \to n+1$</span> 时区间按 <span class="mx">$2^{-(n+1)}$</span> 加细、上限从 <span class="mx">$n$</span> 升到 <span class="mx">$n+1$</span>，旧区间被分成两半，新的左端点不小于旧左端点。旧截断值以上各点的新取值也不小于旧截断值，故 <span class="mx">$\varphi_{n} \le \varphi_{n+1}$</span>；</li><li><strong><a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a></strong>：若 <span class="mx">$f(x) &lt; \infty$</span>，取 <span class="mx">$n &gt; f(x)$</span> 后 <span class="mx">$0 \le f(x)-\varphi_{n}(x) \le 2^{-n} \to 0$</span>；若 <span class="mx">$f(x) = +\infty$</span> 则 <span class="mx">$\varphi_{n}(x) = n \to \infty$</span>；</li><li><strong>在有界集上一致</strong>：<span class="mx">$f \le M$</span> 时取 <span class="mx">$n &gt; M$</span>，同样得 <span class="mx">$|f-\varphi_{n}| \le 2^{-n}$</span>，与 <span class="mx">$x$</span> 无关。</li></ul><p><strong>(b)</strong> 一般可测 <span class="mx">$f$</span>：写成 <span class="mx">$f = (f_{1}^{+} - f_{1}^{-}) + i(f_{2}^{+} - f_{2}^{-})$</span>，对四个非负可测部分各用 (a) 得单调列，再把实部虚部、<a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分">正部</a><a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分">负部</a>线性组合起来；每点处同一实分量的正部、负部至少有一个为零，相应逼近也恒为零。因此实部、虚部各自的绝对值都单调不减，模也单调不减。由于每一步都满足 <span class="mx">$|\varphi_{n}| \le |f|$</span>、逐点收敛，结论成立。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">30</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.measurable-function-measurable-level-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.measurable-level-sets.html">实值与扩充实值函数的水平集判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标是将 Borel 集的原像检验化为可数个水平集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-continuous-measurable">
+  <div class="edge-line"><span class="edge-head"><a href="cor.continuous-measurable.html">连续 ⟹ Borel 可测</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判定映射相对于两端 Borel 结构的可测性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-complete-measurable">
+  <div class="edge-line"><span class="edge-head"><a href="prop.complete-measurable.html">完备性 ⟺ 不破坏可测性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>区分不同定义域可测结构下的函数可测性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-completion-measurable-function">
+  <div class="edge-line"><span class="edge-head"><a href="prop.completion-measurable-function.html">完备化后可改在零集上</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>区分不同定义域可测结构下的函数可测性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.thm.simple-approximation-measurable-function">
+  <div class="edge-line"><span class="edge-head"><a href="thm.simple-approximation.html">简单函数逼近</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被逼近的函数假设可测。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measurable-simple">
+  <div class="edge-line"><span class="edge-head"><a href="def.simple-function.html">简单函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>简单函数的定义里带着「可测」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measurable-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.measurable-criterion.html">可测性的两条判定准则</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两条准则都是在可测定义上做的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lebesgue-measurable-def">
+  <div class="edge-line"><span class="edge-head"><a href="def.lebesgue-measurable.html">Lebesgue 可测</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Lebesgue / Borel 可测只是把 <span class="mx">$(\mathcal{M}, \mathcal{N})$</span> 取成具体的两对。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-closure">
+  <div class="edge-line"><span class="edge-head"><a href="prop.measurable-closure.html">可测函数的封闭性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>和、积、逐点上确界与逐点极限的可测性都要求相应映射把可测集拉回为可测集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-realimag-function">
+  <div class="edge-line"><span class="edge-head"><a href="prop.measurable-product-and-realimag.html">积空间与实虚部</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>(1) 中「<span class="mx">$f$</span> 可测」指可测映射，是定义级依赖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-30">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-real.html">扩充实值函数的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正、负部取自扩充实值<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-37">
+  <div class="edge-line"><span class="edge-head"><a href="def.integrable.html">可积 / L¹</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可积性量化可测实值或复值函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-to-convergence-in-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.convergence-in-measure.html">依测度收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各项与极限的<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测性</a>保证误差超过阈值的点集可测，因而其<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>有定义；这是保证误差集可测的充分而非必要条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-to-almost-uniform">
+  <div class="edge-line"><span class="edge-head"><a href="def.almost-uniform-convergence.html">近一致收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数列的各项与极限都是<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-dominated-L1">
+  <div class="edge-line"><span class="edge-head"><a href="cor.dominated-L1-convergence.html">可积控制下的几乎处处收敛蕴含 L¹ 收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各项和指定的极限都假设可测。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-egorov">
+  <div class="edge-line"><span class="edge-head"><a href="thm.egorov.html">Егоров 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数列的各项与极限都假设可测。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-cauchy-thm">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cauchy-in-measure.html">依测度 Cauchy ⟹ 收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论给出的极限函数也可测。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tonelli-measurable-function">
+  <div class="edge-line"><span class="edge-head"><a href="thm.tonelli.html">Tonelli 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>非负函数须联合可测。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-fubini-tonelli">
+  <div class="edge-line"><span class="edge-head"><a href="thm.fubini-tonelli.html">Fubini 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可积代表要求联合可测。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measurable-function-fubini-complete">
+  <div class="edge-line"><span class="edge-head"><a href="thm.fubini-complete.html">完备化上的 Fubini–Tonelli 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>联合可测性取自完备化，截口可测性取自相应因子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measurable-function-section-measurable">
+  <div class="edge-line"><span class="edge-head"><a href="prop.section-measurable.html">截口可测</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><strong>(b)</strong> 说的正是「可测<strong>函数</strong>的<a class="pn-xlink" data-xlink="def.section" href="def.section.html" title="截口">截口</a>仍可测」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.diff-lsc-borel-measurable">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lsc-borel-measurable.html">下半连续函数 Borel 可测</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论为<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.diff-max-lsc-measurable">
+  <div class="edge-line"><span class="edge-head"><a href="prop.maximal-lsc.html">极大函数的下半连续性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论包含 Borel 可测性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-21">
+  <div class="edge-line"><span class="edge-head"><a href="prop.essential-bound.html">本性上确界本身也是几乎处处上界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被考察的函数可测。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measurable-fn-lplus">
+  <div class="edge-line"><span class="edge-head"><a href="def.lplus.html">非负可测函数类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^+$</span> 是「取值在 <span class="mx">$[0, +\infty]$</span> 里的<strong>可测</strong>函数」全体。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measurable-fn-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.convergence-modes.html">五种收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>五种收敛里的 <span class="mx">$f_n$</span> 与 <span class="mx">$f$</span> 都要求<strong>可测</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measurable-fn-cauchy-in-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.cauchy-in-measure.html">依测度 Cauchy</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>依测度 Cauchy 是<strong><a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>列</strong>的性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measurable-fn-locally-integrable">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-integrable.html">局部可积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部可积的对象是<strong><a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a></strong> <span class="mx">$f : \mathbb{R}^n \to \mathbb{C}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measurable-fn-lp-norm">
+  <div class="edge-line"><span class="edge-head"><a href="def.lp-norm.html">L^p 空间与（拟）范数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^p$</span> 的元素要求 <span class="mx">$f$</span> <strong>可测</strong>且 <span class="mx">$\|f\|_p &lt; \infty$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measurable-fn-essential-sup">
+  <div class="edge-line"><span class="edge-head"><a href="def.essential-sup.html">本性上确界与 L∞</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^\infty$</span> 由本性有界的<strong>可测</strong>函数按<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等取等价类得到。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-dep.sigma-algebra-measurable-fn">
+  <div class="edge-line"><span class="edge-head"><a href="def.sigma-algebra.html">σ-代数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可测空间 <span class="mx">$(X, \mathcal{M})$</span> 就是「集合 <span class="mx">$+$</span> <span class="mx">$\sigma$</span> 代数」；可测性说的是原像落在 <span class="mx">$\mathcal{M}$</span> 里。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-measurable-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.function.html">映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可测性的载体是<strong>函数</strong> <span class="mx">$f : X \to Y$</span> —— 先有函数，才谈得上「每个可测集的原像可测」。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudi Weikard, Real Analysis, MA 645/646 (2024), §1.2.1, p. 4（目标为拓扑空间）</li><li>Folland, Real Analysis, §2.1</li><li>Halmos, Measure Theory, §18</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">3 条</span></h2><ul class="hooks"><li><span class="q">怎么判断一个函数可测</span><span class="also">也看 <a href="prop.measurable-criterion.html">可测性的两条判定准则</a></span></li><li><span class="q">可测函数长什么样</span><span class="also">也看 <a href="thm.simple-approximation.html">简单函数逼近</a>、<a href="def.simple-function.html">简单函数</a></span></li><li><span class="q">连续函数一定可测吗</span><span class="also">也看 <a href="cor.continuous-measurable.html">连续 ⟹ Borel 可测</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="prop.measurable-criterion.html">可测性的两条判定准则</a><span class="lay">layer 5</span></li><li><a href="cor.continuous-measurable.html">连续 ⟹ Borel 可测</a><span class="lay">layer 6</span></li><li><a href="def.simple-function.html">简单函数</a><span class="lay">layer 20</span></li><li><a href="prop.measurable-product-and-realimag.html">积空间与实虚部</a><span class="lay">layer 20</span></li><li><a href="def.cauchy-in-measure.html">依测度 Cauchy</a><span class="lay">layer 21</span></li><li><a href="def.convergence-in-measure.html">依测度收敛</a><span class="lay">layer 21</span></li><li><a href="prop.measurable-level-sets.html">实值与扩充实值函数的水平集判据</a><span class="lay">layer 22</span></li><li><a href="def.ae-convergence.html">几乎处处收敛</a><span class="lay">layer 23</span></li><li><a href="def.almost-uniform-convergence.html">近一致收敛</a><span class="lay">layer 23</span></li><li><a href="prop.measurable-closure.html">可测函数的封闭性</a><span class="lay">layer 23</span></li><li><a href="def.lebesgue-measurable.html">Lebesgue 可测</a><span class="lay">layer 24</span></li><li><a href="prop.complete-measurable.html">完备性 ⟺ 不破坏可测性</a><span class="lay">layer 24</span></li><li><a href="thm.egorov.html">Егоров 定理</a><span class="lay">layer 24</span></li><li><a href="thm.simple-approximation.html">简单函数逼近</a><span class="lay">layer 24</span></li><li><a href="def.convergence-modes.html">五种收敛</a><span class="lay">layer 25</span></li><li><a href="prop.almost-uniform-convergence.html">近一致收敛与其他收敛方式</a><span class="lay">layer 25</span></li><li><a href="prop.completion-measurable-function.html">完备化后可改在零集上</a><span class="lay">layer 25</span></li><li><a href="prop.convergence-counterexamples.html">四个标准反例</a><span class="lay">layer 29</span></li><li><a href="prop.markov-integral.html">Markov 不等式</a><span class="lay">layer 29</span></li><li><a href="thm.cauchy-in-measure.html">依测度 Cauchy ⟹ 收敛</a><span class="lay">layer 29</span></li><li><a href="prop.L1-implies-measure.html">L¹ 收敛 ⟹ 依测度收敛</a><span class="lay">layer 30</span></li><li><a href="prop.measure-limit-unique.html">依测度极限的唯一性与收敛子列</a><span class="lay">layer 30</span></li><li><a href="ex.lebesgue-composition.html">连续内函数与 Lebesgue 可测外函数的复合反例</a><span class="lay">layer 31</span></li><li><a href="cor.dominated-L1-convergence.html">可积控制下的几乎处处收敛蕴含 L¹ 收敛</a><span class="lay">layer 34</span></li><li><a href="cor.lusin.html">Лузин 定理</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.measurable-function">在星图里打开「可测函数」</a>　·　
+      <a href="../browse/analysis.measurable.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.measurable-function.md">Markdown 原文</a>　·　
+      <a href="def.measurable-function.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.measurable-function</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

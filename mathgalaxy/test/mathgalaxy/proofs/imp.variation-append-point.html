@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在逼近变差上确界的分割末尾添一点 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有界变差函数 ⟹ T_F ± F 递增。设 x&lt;y ，选以 x 为终点、变差和大于 TF(x)-ε 的分割，再添入 y 。于是 TF(y)≥ TF(x)-ε+|F(y)-F(x)| 。令 εdownarrow0 ，分别以 pm(F(y)-F(x)) 代替绝对值作为下界即得。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.variation-append-point.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">imp.variation-append-point</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.variation-append-point</code></p>
+  <h1>在逼近变差上确界的分割末尾添一点</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bounded-variation.html">有界变差函数</a> <span class="op">⟹</span> <a href="../nodes/lem.variation-monotone.html">T_F ± F 递增</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bounded-variation.html">有界变差函数</a> <span class="an-en" lang="en">Bounded variation</span> <code>def.bounded-variation</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathbb{R} \to \mathbb{C}$</span>。定义它的<strong>全变差函数</strong></p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.variation-monotone.html">T_F ± F 递增</a> <span class="an-en" lang="en">Total variation plus and minus the function is increasing</span> <code>lem.variation-monotone</code>
+  <div class="an-stm"><div data-conclusion="lem.variation-monotone"><div lang="zh-CN"><p>设 <span class="mx">$F$</span> 是<strong>实值</strong><a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数">有界变差函数</a>。则 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F + F$</span></a> 与 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F - F$</span></a> 都是<strong>递增</strong>函数，即</p><div class="mx mx-d">$$x &lt; y \implies T_F(y)+F(y) \ge T_F(x)+F(x),\qquad T_F(y)-F(y) \ge T_F(x)-F(x) .$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.variation-monotone"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$F$</span> be a <strong>real-valued</strong> function of bounded variation. Both <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F + F$</span></a> and <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F - F$</span></a> are <strong>nondecreasing</strong>, that is,</p><div class="mx mx-d">$$x &lt; y \implies T_F(y)+F(y) \ge T_F(x)+F(x),\qquad T_F(y)-F(y) \ge T_F(x)-F(x) .$$</div></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Appending a point to a partition whose sum approaches the supremum defining variation</h3><div class="proof" lang="en"><p>For <span class="mx">$x&lt;y$</span> choose a partition ending at <span class="mx">$x$</span> with variation sum greater than <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F(x)-\varepsilon$</span></a> and append <span class="mx">$y$</span>. Then <span class="mx">$T_F(y)\ge T_F(x)-\varepsilon+|F(y)-F(x)|$</span>. Let <span class="mx">$\varepsilon\downarrow0$</span> and use each of <span class="mx">$\pm(F(y)-F(x))$</span> as a lower bound for the absolute value.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$x&lt;y$</span>，选以 <span class="mx">$x$</span> 为终点、变差和大于 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(x)-\varepsilon$</span></a> 的分割，再添入 <span class="mx">$y$</span>。于是 <span class="mx">$T_F(y)\ge T_F(x)-\varepsilon+|F(y)-F(x)|$</span>。令 <span class="mx">$\varepsilon\downarrow0$</span>，分别以 <span class="mx">$\pm(F(y)-F(x))$</span> 代替绝对值作为下界即得。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.variation-append-point">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.variation-monotone.html#e-imp.variation-append-point">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.variation-append-point.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

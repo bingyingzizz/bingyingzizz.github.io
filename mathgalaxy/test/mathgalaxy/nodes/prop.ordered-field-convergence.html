@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有序域序拓扑下的 ε-收敛判据（The ε-convergence criterion in the order topology of an ordered field） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K 为有序域，取其序拓扑， (xλ) 为 K 中的网， x∈ K 。则 xλ→ x 当且仅当对每个 ε∈ K 、 ε0 ，存在 λ0 使得 λ≥λ0 时 |xλ-x|&lt;ε 。特别地，对自然数作指标的数列，该条件就是 ∀ε∈ K, ε0, ∃ N, ∀ n≥ N: |xn-x|&lt;ε 。 · English: The ε-convergence criterion in the order topology of an ordered field">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ordered-field-convergence.html">
+<link rel="alternate" type="text/markdown" href="prop.ordered-field-convergence.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.ordered-field-convergence.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.ordered-field-convergence.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.ordered-field-convergence.html">
+<link rel="alternate" hreflang="x-default" href="prop.ordered-field-convergence.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="有序域序拓扑下的 ε-收敛判据（The ε-convergence criterion in the order topology of an ordered field） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K 为有序域，取其序拓扑， (xλ) 为 K 中的网， x∈ K 。则 xλ→ x 当且仅当对每个 ε∈ K 、 ε0 ，存在 λ0 使得 λ≥λ0 时 |xλ-x|&lt;ε 。特别地，对自然数作指标的数列，该条件就是 ∀ε∈ K, ε0, ∃ N, ∀ n≥ N: |xn-x|&lt;ε 。 · English: The ε-convergence criterion in the order topology of an ordered field">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ordered-field-convergence.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ordered-field-convergence.html#concept","name":"有序域的收敛判据","alternateName":"The ε-convergence criterion in the order topology of an ordered field","description":"设 K 为有序域，取其序拓扑， (xλ) 为 K 中的网， x∈ K 。则 xλ→ x 当且仅当对每个 ε∈ K 、 ε0 ，存在 λ0 使得 λ≥λ0 时 |xλ-x|<ε 。特别地，对自然数作指标的数列，该条件就是 ∀ε∈ K, ε0, ∃ N, ∀ n≥ N: |xn-x|<ε 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ordered-field-convergence.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 有序域, 序拓扑, 收敛, 网"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"收敛与紧性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.convergence.html"},{"@type":"ListItem","position":4,"name":"有序域的收敛判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ordered-field-convergence.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.convergence.html">收敛与紧性</a><span class="sep">›</span><span aria-current="page">有序域的收敛判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.ordered-field-convergence.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>有序域的收敛判据<span class="en" lang="en">The ε-convergence criterion in the order topology of an ordered field</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.ordered-field-convergence">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.ordered-field-convergence.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">有序域序拓扑下的 ε-收敛判据</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 11</li><li>拓扑学</li><li>数学分析</li><li>收敛与紧性</li></ul>
+    <p class="idline"><code>prop.ordered-field-convergence</code> · 命题 · 有序域 · 序拓扑 · 收敛 · 网</p>
+    <p class="aka"><span class="aka-k">又称</span>有序域收敛<span class="aka-s">·</span>序拓扑下的数列收敛</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$K$</span> 为<a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.html" title="有序域">有序域</a>，取其<a class="pn-xlink" data-xlink="def.ordered-field-topology" href="def.ordered-field-topology.html" title="有序域的序拓扑">序拓扑</a>，<span class="mx">$(x_\lambda)$</span> 为 <span class="mx">$K$</span> 中的<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a>，<span class="mx">$x\in K$</span>。则 <a class="pn-xlink" data-xlink="def.topological-convergence" href="def.topological-convergence.html" title="极限（滤子/网）"><span class="mx">$x_\lambda\to x$</span></a> 当且仅当对每个 <span class="mx">$\varepsilon\in K$</span>、<span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$\lambda_0$</span> 使得 <span class="mx">$\lambda\ge\lambda_0$</span> 时 <a class="pn-xlink" data-xlink="def.abs" href="def.abs.html" title="绝对值 |x|"><span class="mx">$|x_\lambda-x|&lt;\varepsilon$</span></a>。特别地，对<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>作指标的数列，该条件就是 <span class="mx">$\forall\varepsilon\in K,\ \varepsilon&gt;0,\ \exists N,\ \forall n\ge N:\ |x_n-x|&lt;\varepsilon$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.ordered-field-topology.html">有序域的序拓扑</a></section>
+<section class="sec notes"><h2>说明</h2><p>此处量化的是域内所有正数，而非只取正<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>或 <span class="mx">$1/n$</span>。阿基米德<a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.html" title="有序域">有序域</a>可以用有理误差界，但一般有序域不行。Cauchy 性则比较两项之间的差，依赖域的加法一致结构，并不是仅由<a class="pn-xlink" data-xlink="def.ordered-field-topology" href="def.ordered-field-topology.html" title="有序域的序拓扑">序拓扑</a>给出的定义。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$K$</span> be an <a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.en.html" title="ordered field">ordered field</a> with its <a class="pn-xlink" data-xlink="def.ordered-field-topology" href="def.ordered-field-topology.en.html" title="Order topology of an ordered field">order topology</a>, <span class="mx">$(x_\lambda)$</span> a net in <span class="mx">$K$</span>, and <span class="mx">$x\in K$</span>. Then <a class="pn-xlink" data-xlink="def.topological-convergence" href="def.topological-convergence.en.html" title="Limits (filters/nets)"><span class="mx">$x_\lambda\to x$</span></a> if and only if for each <span class="mx">$\varepsilon\in K$</span>, <span class="mx">$\varepsilon&gt;0$</span>, there exists <span class="mx">$\lambda_0$</span> such that whenever <span class="mx">$\lambda\ge\lambda_0$</span>, <a class="pn-xlink" data-xlink="def.abs" href="def.abs.en.html" title="absolute value"><span class="mx">$|x_\lambda-x|&lt;\varepsilon$</span></a>. In particular, for a sequence indexed by the <a class="pn-xlink" data-xlink="def.omega" href="def.omega.en.html" title="Natural numbers and inductive sets">natural numbers</a>, this condition is precisely <span class="mx">$\forall\varepsilon\in K,\ \varepsilon&gt;0,\ \exists N,\ \forall n\ge N:\ |x_n-x|&lt;\varepsilon$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Here the quantifier ranges over all positive elements of the field, not just <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">positive real numbers</a> or <span class="mx">$1/n$</span>. Rational error bounds suffice in an Archimedean <a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.en.html" title="ordered field">ordered field</a> but not in an arbitrary ordered field. The Cauchy property compares the difference between two terms and depends on the additive uniform structure of the field, not just its <a class="pn-xlink" data-xlink="def.ordered-field-topology" href="def.ordered-field-topology.en.html" title="Order topology of an ordered field">order topology</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ordered-field-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ordered-field-neighborhood-basis.html">有序域的对称邻域基</a>、<a href="def.topological-convergence.html">极限（滤子/网）</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.ordered-field-convergence.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把有序域中的对称邻域基代入网收敛定义</div>
+<div data-conclusion="prop.ordered-field-convergence"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 为<a class="pn-xlink" data-xlink="def.ordered-field" href="def.ordered-field.html" title="有序域">有序域</a>，取其<a class="pn-xlink" data-xlink="def.ordered-field-topology" href="def.ordered-field-topology.html" title="有序域的序拓扑">序拓扑</a>，<span class="mx">$(x_\lambda)$</span> 为 <span class="mx">$K$</span> 中的<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a>，<span class="mx">$x\in K$</span>。则 <a class="pn-xlink" data-xlink="def.topological-convergence" href="def.topological-convergence.html" title="极限（滤子/网）"><span class="mx">$x_\lambda\to x$</span></a> 当且仅当对每个 <span class="mx">$\varepsilon\in K$</span>、<span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$\lambda_0$</span> 使得 <span class="mx">$\lambda\ge\lambda_0$</span> 时 <a class="pn-xlink" data-xlink="def.abs" href="def.abs.html" title="绝对值 |x|"><span class="mx">$|x_\lambda-x|&lt;\varepsilon$</span></a>。特别地，对<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>作指标的数列，该条件就是 <span class="mx">$\forall\varepsilon\in K,\ \varepsilon&gt;0,\ \exists N,\ \forall n\ge N:\ |x_n-x|&lt;\varepsilon$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.ordered-field-neighborhood-basis" href="prop.ordered-field-neighborhood-basis.html" title="有序域的对称邻域基">有序域的对称邻域基</a>，集合 <span class="mx">$B_\varepsilon(x)=\{t\in K:|t-x|&lt;\varepsilon\}$</span>（<span class="mx">$\varepsilon\in K$</span>，<span class="mx">$\varepsilon&gt;0$</span>）构成 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>。若<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a>收敛，代入这些<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>即得所述条件。反之任给 <span class="mx">$x$</span> 的邻域 <span class="mx">$U$</span>，选 <span class="mx">$\varepsilon&gt;0$</span> 使 <span class="mx">$B_\varepsilon(x)\subseteq U$</span>，由条件可知网最终落在 <span class="mx">$B_\varepsilon(x)$</span> 中，从而最终落在 <span class="mx">$U$</span> 中。这正是网收敛的定义。取指标集 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> 得最后一式。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.abs-field-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.abs.html">绝对值 |x|</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>误差 <span class="mx">$|x_\lambda-x|$</span> 是域 <span class="mx">$K$</span> 中的绝对值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-topology-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.ordered-field-topology.html">有序域的序拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据针对有序域序拓扑及其全部对称基本<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.net-field-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-convergence.html">极限（滤子/网）</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>网的<a class="pn-xlink" data-xlink="def.topological-convergence" href="def.topological-convergence.html" title="极限（滤子/网）">拓扑收敛</a>要求最终落入每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u1228-object-ordered-field-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.net.html">网</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在有序域中讨论任意非空有向预序集所标记的网。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>R. Maguire, Point-Set Topology, Lecture 17 (Dartmouth Math 54, Summer 2022), Definition 1.1, p. 1, https://math.dartmouth.edu/~rmaguire/teaching/dartmouth_math_054_2022_summer/lectures/2022_summer_point_set_topology_lecture_17.pdf（判据由邻域基及网收敛图内自证）</li><li>D. H. Fremlin, Measure Theory, Vol. 2, §2A3S (filter convergence, version 3.8.2015), https://www1.essex.ac.uk/maths/people/fremlin/chap2a.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">35 个</span></h2><ul class="sibs"><li><a href="def.net.html">网</a><span class="lay">layer 4</span></li><li><a href="def.filter.html">滤子</a><span class="lay">layer 6</span></li><li><a href="def.topological-convergence.html">极限（滤子/网）</a><span class="lay">layer 7</span></li><li><a href="def.first-countable.html">第一可数空间</a><span class="lay">layer 8</span></li><li><a href="def.lindelof-space.html">Lindelöf 空间</a><span class="lay">layer 8</span></li><li><a href="def.second-countable.html">第二可数空间</a><span class="lay">layer 8</span></li><li><a href="prop.net-continuity.html">连续性的网判据</a><span class="lay">layer 8</span></li><li><a href="prop.net-tail-filter-convergence.html">网与尾滤子的收敛等价</a><span class="lay">layer 8</span></li><li><a href="prop.ultrafilter-extension.html">超滤子扩张与互补集判据</a><span class="lay">layer 8</span></li><li><a href="def.compactification.html">紧化</a><span class="lay">layer 9</span></li><li><a href="def.locally-compact-space.html">局部紧空间</a><span class="lay">layer 9</span></li><li><a href="lem.alexander-subbase.html">Alexander 子基引理</a><span class="lay">layer 9</span></li><li><a href="prop.compact-basic-operations.html">紧性的基本操作</a><span class="lay">layer 9</span></li><li><a href="prop.compact-fip.html">紧性的有限交判据</a><span class="lay">layer 9</span></li><li><a href="prop.first-countable-closure.html">第一可数空间的闭包判据</a><span class="lay">layer 9</span></li><li><a href="prop.hausdorff-filter-limit-unique.html">Hausdorff 空间中滤子极限唯一</a><span class="lay">layer 9</span></li><li><a href="prop.net-compactness.html">紧性的收敛子网判据</a><span class="lay">layer 9</span></li><li><a href="prop.net-universal-ultrafilter.html">万有网与超滤子</a><span class="lay">layer 9</span></li><li><a href="prop.second-countable-consequences.html">第二可数空间的可分性与 Lindelöf 性</a><span class="lay">layer 9</span></li><li><a href="prop.ultrafilter-compactness.html">紧性的超滤子判据</a><span class="lay">layer 9</span></li><li><a href="def.one-point-compactification.html">一点紧化</a><span class="lay">layer 10</span></li><li><a href="prop.quotient-of-compact.html">紧空间的商紧</a><span class="lay">layer 10</span></li><li><a href="thm.tykhonov.html">Tychonoff 定理</a><span class="lay">layer 10</span></li><li><a href="prop.compactification-order.html">紧化的支配序</a><span class="lay">layer 11</span></li><li><a href="prop.lch-compact-neighborhood-base.html">局部紧 Hausdorff 空间的紧邻域基</a><span class="lay">layer 11</span></li><li><a href="prop.one-point-hausdorff.html">一点紧化的分离性</a><span class="lay">layer 11</span></li><li><a href="prop.compact-vs-sequential.html">紧与列紧的双向反例</a><span class="lay">layer 16</span></li><li><a href="def.limsup-filter.html">上、下极限（滤子/网）</a><span class="lay">layer 20</span></li><li><a href="prop.metric-countability.html">度量空间的三种可数性</a><span class="lay">layer 20</span></li><li><a href="prop.limsup-filter-basis.html">上下极限可沿滤子基计算</a><span class="lay">layer 21</span></li><li><a href="prop.limsup-sequence-filter-specialization.html">数列上下极限是尾滤子特例</a><span class="lay">layer 22</span></li><li><a href="prop.limsup-function-filter-specialization.html">函数上下极限是邻域滤子特例</a><span class="lay">layer 23</span></li><li><a href="prop.hausdorff-compactification.html">Hausdorff 紧化的存在判据</a><span class="lay">layer 29</span></li><li><a href="prop.compactification-extremes.html">最小与最大的 Hausdorff 紧化</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.ordered-field-convergence">在星图里打开「有序域的收敛判据」</a>　·　
+      <a href="../browse/topology.convergence.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.ordered-field-convergence.md">Markdown 原文</a>　·　
+      <a href="prop.ordered-field-convergence.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.ordered-field-convergence</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wilson 定理：用阶乘同余判定素数（Wilson theorem） · 数学星图 MathGalaxy</title>
+<meta name="description" content="整数 p ≥ 2 ： p 是素数 ⟺ (p - 1)! ≡ -1 pmod p 。 Wilson 定理给出素性的充要条件。直接计算阶乘模 n 需要逐项相乘，通常不适合检验很大的整数。 合数情形要注意 n=4 。此时 3!≡2pmod4 ，而大于四的合数都满足 (n-1)!≡0pmod n 。 · English: Wilson theorem">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.wilson.html">
+<link rel="alternate" type="text/markdown" href="cor.wilson.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="cor.wilson.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="cor.wilson.en.html">
+<link rel="alternate" hreflang="zh-CN" href="cor.wilson.html">
+<link rel="alternate" hreflang="x-default" href="cor.wilson.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Wilson 定理：用阶乘同余判定素数（Wilson theorem） · 数学星图 MathGalaxy">
+<meta property="og:description" content="整数 p ≥ 2 ： p 是素数 ⟺ (p - 1)! ≡ -1 pmod p 。 Wilson 定理给出素性的充要条件。直接计算阶乘模 n 需要逐项相乘，通常不适合检验很大的整数。 合数情形要注意 n=4 。此时 3!≡2pmod4 ，而大于四的合数都满足 (n-1)!≡0pmod n 。 · English: Wilson theorem">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.wilson.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#6E8B3D">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.wilson.html#concept","name":"Wilson 定理","alternateName":"Wilson theorem","description":"整数 p ≥ 2 ： p 是素数 ⟺ (p - 1)! ≡ -1 pmod p 。 Wilson 定理给出素性的充要条件。直接计算阶乘模 n 需要逐项相乘，通常不适合检验很大的整数。 合数情形要注意 n=4 。此时 3!≡2pmod4 ，而大于四的合数都满足 (n-1)!≡0pmod n 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.wilson.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"数论, 同余, 素数, 推论"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number"},{"@type":"ListItem","position":3,"name":"整除与同余","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.basic.html"},{"@type":"ListItem","position":4,"name":"Wilson 定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.wilson.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#6E8B3D">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number">数论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.basic.html">整除与同余</a><span class="sep">›</span><span aria-current="page">Wilson 定理</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="cor.wilson.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Wilson 定理<span class="en" lang="en">Wilson theorem</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=cor.wilson">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="cor.wilson.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Wilson 定理：用阶乘同余判定素数</p>
+    <ul class="facts"><li>推论</li><li>依赖深度 layer 21</li><li>数论</li><li>整除与同余</li></ul>
+    <p class="idline"><code>cor.wilson</code> · 数论 · 同余 · 素数 · 推论</p>
+    <p class="aka"><span class="aka-k">又称</span>威尔逊定理</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$p \ge 2$</span>：<span class="mx">$p$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$\iff$</span> <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{(p - 1)!} \href{def.congruence.html}{\equiv} -1 \pmod p" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.congruence.html&quot;,&quot;target&quot;:&quot;def.congruence&quot;}]">$(p - 1)! \equiv -1 \pmod p$</span>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>Wilson 定理给出素性的充要条件。直接计算<a class="pn-xlink" data-xlink="def.factorial" href="def.factorial.html" title="阶乘">阶乘</a>模 <span class="mx">$n$</span> 需要逐项相乘，通常不适合检验很大的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。</p><p><a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">合数</a>情形要注意 <span class="mx">$n=4$</span>。此时 <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{3!}\href{def.congruence.html}{\equiv}2\pmod4" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.congruence.html&quot;,&quot;target&quot;:&quot;def.congruence&quot;}]">$3!\equiv2\pmod4$</span>，而大于四的合数都满足 <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{(n-1)!}\href{def.congruence.html}{\equiv}0\pmod n" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.congruence.html&quot;,&quot;target&quot;:&quot;def.congruence&quot;}]">$(n-1)!\equiv0\pmod n$</span>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>For an integer <span class="mx">$p \ge 2$</span>, <span class="mx">$p$</span> is prime <span class="mx">$\iff$</span> <span class="mx" data-mg-linked-tex="\href{def.factorial.en.html}{(p - 1)!} \href{def.congruence.en.html}{\equiv} -1 \pmod p" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.en.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.congruence.en.html&quot;,&quot;target&quot;:&quot;def.congruence&quot;}]">$(p - 1)! \equiv -1 \pmod p$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Wilson’s theorem gives a necessary and sufficient condition for primality. Directly computing the factorial modulo <span class="mx">$n$</span> requires successive multiplications and is usually impractical for very large integers.</p><p>Among composite numbers, <span class="mx">$n=4$</span> is exceptional. In this case <span class="mx" data-mg-linked-tex="\href{def.factorial.en.html}{3!}\href{def.congruence.en.html}{\equiv}2\pmod4" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.en.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.congruence.en.html&quot;,&quot;target&quot;:&quot;def.congruence&quot;}]">$3!\equiv2\pmod4$</span>, whereas every composite number greater than four satisfies <span class="mx" data-mg-linked-tex="\href{def.factorial.en.html}{(n-1)!}\href{def.congruence.en.html}{\equiv}0\pmod n" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.en.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.congruence.en.html&quot;,&quot;target&quot;:&quot;def.congruence&quot;}]">$(n-1)!\equiv0\pmod n$</span>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.nt-wilson">
+  <div class="edge-line"><span class="edge-head"><a href="prop.zmodn-field.html">剩余类环的域判据</a>、<a href="prop.root-bound.html">根的个数不超过次数</a>、<a href="def.factorial.html">阶乘</a>、<a href="def.prime.html">素数</a>、<a href="def.zmodn.html">剩余类环</a>、<a href="def.congruence.html">同余</a>、<a href="prop.integer-divisibility-laws.html">整除的基本性质</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.nt-wilson.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Wilson 定理：把单位群的元素两两配对成逆</div>
+<div data-conclusion="cor.wilson"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$p \ge 2$</span>：<span class="mx">$p$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$\iff$</span> <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{(p - 1)!} \href{def.congruence.html}{\equiv} -1 \pmod p" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.congruence.html&quot;,&quot;target&quot;:&quot;def.congruence&quot;}]">$(p - 1)! \equiv -1 \pmod p$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.zmodn-field" href="prop.zmodn-field.html" title="剩余类环的域判据">剩余类环的域判据</a>，模<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span> 所得的<a class="pn-xlink" data-xlink="def.zmodn" href="def.zmodn.html" title="剩余类环">剩余类环</a>是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>。由<a class="pn-xlink" data-xlink="prop.root-bound" href="prop.root-bound.html" title="根的个数不超过次数">多项式根数上界</a>，其中二次方程至多有两个不同的根。</p><p><strong>正向：设 <span class="mx">$p$</span> 是素数。</strong> <span class="mx">$p=2$</span>：<span class="mx" data-mg-linked-tex="\href{def.factorial.html}{(2-1)!}=1\equiv-1\pmod2" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$(2-1)!=1\equiv-1\pmod2$</span>。设 <span class="mx">$p$</span> 为奇素数，<a class="pn-xlink" data-xlink="prop.zmodn-units" href="prop.zmodn-units.html" title="剩余类环的单位群"><span class="mx">$G=(\mathbb{Z}/p\mathbb{Z})^{\times}=\{1,\ldots,p-1\}$</span></a>（因 <span class="mx">$p$</span> 素）。域 <a class="pn-xlink" data-xlink="prop.zmodn-field" href="prop.zmodn-field.html" title="剩余类环的域判据"><span class="mx">$\mathbb{F}_p$</span></a> 中 <span class="mx">$x^2=1$</span> 至多两根，即 <span class="mx">$[1]$</span> 与 <span class="mx">$[-1]$</span>，且 <span class="mx">$p$</span> 奇故 <span class="mx">$[1]\ne[-1]$</span>。其余 <span class="mx">$p-3$</span> 个元素按 <span class="mx">$x\leftrightarrow x^{-1}$</span> 配成 <span class="mx">$(p-3)/2$</span> 对不同元素（<span class="mx">$x=x^{-1}$</span> 即 <span class="mx">$x^2=1$</span>），每对乘积为 <span class="mx">$1$</span>。故</p><div class="mx mx-d" data-mg-linked-tex="\href{def.factorial.html}{(p-1)!}\equiv1\cdot(-1)\cdot1^{(p-3)/2}=-1\pmod p." data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$(p-1)!\equiv1\cdot(-1)\cdot1^{(p-3)/2}=-1\pmod p.$$</div><p><strong>逆向的反证：<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">合数</a> <span class="mx">$n$</span> 不满足<a class="pn-xlink" data-xlink="def.congruence" href="def.congruence.html" title="同余">同余</a>式。</strong> 设 <span class="mx">$n\ge2$</span> 为合数，要证 <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{(n-1)!}\not\equiv-1\pmod n" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$(n-1)!\not\equiv-1\pmod n$</span>。</p><ul><li><span class="mx">$n=4$</span>：<span class="mx" data-mg-linked-tex="\href{def.factorial.html}{3!}=6\equiv2\not\equiv3" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$3!=6\equiv2\not\equiv3$</span>。</li><li><span class="mx">$n&gt;4$</span> 且 <span class="mx">$n=ab$</span>，<span class="mx">$1&lt;a&lt;b&lt;n$</span>：<span class="mx">$a,b$</span> 是 <span class="mx">$1,\ldots,n-1$</span> 中两个不同的因子，故 <span class="mx" data-mg-linked-tex="ab=n\mid\href{def.factorial.html}{(n-1)!}" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$ab=n\mid(n-1)!$</span>。</li><li><span class="mx">$n&gt;4$</span> 且所有非平凡正因子分解的两个因子均相等，则 <span class="mx">$n=p^2$</span> 且 <span class="mx">$p$</span> 是素数；若平方根为合数，取其真因子就会给出不等的因子分解。因 <span class="mx">$n=4$</span> 已处理，故 <span class="mx">$p\ge3$</span>：<span class="mx">$p&lt;2p\le p^2-1$</span>（<span class="mx">$p\ge3$</span>），所以 <span class="mx">$p$</span> 与 <span class="mx">$2p$</span> 是 <span class="mx">$1,\ldots,n-1$</span> 中两个不同的因子，<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$2p^2\mid(n-1)!$</span></a>，从而 <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$n\mid(n-1)!$</span></a>。</li></ul><p>于是对 <span class="mx">$n&gt;4$</span> 的合数有 <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{(n-1)!}\equiv0\not\equiv-1\pmod n" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$(n-1)!\equiv0\not\equiv-1\pmod n$</span>（<span class="mx">$n&gt;1$</span>）；<span class="mx">$n=4$</span> 已单独验证余 <span class="mx">$2$</span>。因此 <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{(n-1)!}\equiv-1\pmod n" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$(n-1)!\equiv-1\pmod n$</span> 推出 <span class="mx">$n$</span> 是素数。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.rework30-factorial-wilson">
+  <div class="edge-line"><span class="edge-head"><a href="def.factorial.html">阶乘</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Wilson 判据的<a class="pn-xlink" data-xlink="def.congruence" href="def.congruence.html" title="同余">同余</a>式包含<a class="pn-xlink" data-xlink="def.factorial" href="def.factorial.html" title="阶乘">阶乘</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.wilson-prime">
+  <div class="edge-line"><span class="edge-head"><a href="def.prime.html">素数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述要求 <span class="mx">$p$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.wilson-congr">
+  <div class="edge-line"><span class="edge-head"><a href="def.congruence.html">同余</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论是<a class="pn-xlink" data-xlink="def.congruence" href="def.congruence.html" title="同余">同余</a>式 <span class="mx">$(p-1)!\equiv-1\pmod p$</span>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>华罗庚《数论导引》第二章</li><li>F. Al-Faisal, PMATH 340 Elementary Number Theory (2026-09-14), Lecture 18, Problems 18.4(d) and 18.5(c), p. 102（素数方向；反向见此处证明）, https://www.math.uwaterloo.ca/~f2alfais/notes/pm340-notes.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">54 个</span></h2><ul class="sibs"><li><a href="def.absolute-value.html">域上的绝对值</a><span class="lay">layer 8</span></li><li><a href="def.nonarch-absolute-value.html">非 Archimedes 绝对值</a><span class="lay">layer 9</span></li><li><a href="def.local-valued-field.html">局部域</a><span class="lay">layer 10</span></li><li><a href="def.divides.html">整除</a><span class="lay">layer 16</span></li><li><a href="def.congruence.html">同余</a><span class="lay">layer 17</span></li><li><a href="def.gcd.html">最大公因数</a><span class="lay">layer 17</span></li><li><a href="def.prime.html">素数</a><span class="lay">layer 17</span></li><li><a href="prop.integer-divisibility-laws.html">整除的基本性质</a><span class="lay">layer 17</span></li><li><a href="thm.int-division.html">整数的带余除法</a><span class="lay">layer 17</span></li><li><a href="def.euler-phi.html">Euler 函数</a><span class="lay">layer 18</span></li><li><a href="def.p-adic-valuation.html">有理数上的 p 进赋值</a><span class="lay">layer 18</span></li><li><a href="def.zmodn.html">剩余类环</a><span class="lay">layer 18</span></li><li><a href="prop.integer-congruence-laws.html">同余的运算相容性</a><span class="lay">layer 18</span></li><li><a href="thm.bezout.html">Bézout 恒等式</a><span class="lay">layer 18</span></li><li><a href="thm.euclid-algorithm.html">辗转相除法</a><span class="lay">layer 18</span></li><li><a href="thm.euclid-infinite-primes.html">素数有无穷多个</a><span class="lay">layer 18</span></li><li><a href="def.p-adic-absolute-value.html">p 进绝对值</a><span class="lay">layer 19</span></li><li><a href="lem.euclid-prime-divisor.html">Euclid 引理与素数的乘积判据</a><span class="lay">layer 19</span></li><li><a href="lem.hensel-simple-congruence.html">Hensel 引理：单根逐级提升</a><span class="lay">layer 19</span></li><li><a href="prop.euler-phi-divisor-sum.html">Euler 函数的因数和</a><span class="lay">layer 19</span></li><li><a href="prop.linear-congruence.html">一次同余方程的可解判据与解集</a><span class="lay">layer 19</span></li><li><a href="prop.zmodn-units.html">剩余类环的单位群</a><span class="lay">layer 19</span></li><li><a href="thm.crt.html">中国剩余定理（整数）</a><span class="lay">layer 19</span></li><li><a href="prop.zmodn-field.html">剩余类环的域判据</a><span class="lay">layer 20</span></li><li><a href="thm.euler-theorem.html">Euler 定理</a><span class="lay">layer 20</span></li><li><a href="thm.fundamental-arithmetic.html">算术基本定理</a><span class="lay">layer 20</span></li><li><a href="lem.valuation-laws.html">p 进赋值的基本性质</a><span class="lay">layer 21</span></li><li><a href="prop.euler-phi-product.html">Euler 函数的乘积公式</a><span class="lay">layer 21</span></li><li><a href="thm.fermat-little.html">Fermat 小定理</a><span class="lay">layer 21</span></li><li><a href="prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a><span class="lay">layer 22</span></li><li><a href="def.p-adic-field.html">p 进数域</a><span class="lay">layer 23</span></li><li><a href="def.p-adic-integers.html">p 进整数环</a><span class="lay">layer 24</span></li><li><a href="prop.local-field-complete.html">局部域的完备性</a><span class="lay">layer 24</span></li><li><a href="thm.valued-field-completion.html">绝对值域的完备化</a><span class="lay">layer 31</span></li><li><a href="thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a><span class="lay">layer 32</span></li><li><a href="lem.p-adic-value-group.html">p 进绝对值的值群</a><span class="lay">layer 33</span></li><li><a href="prop.p-adic-integer-ball.html">p 进整数的单位闭球刻画</a><span class="lay">layer 33</span></li><li><a href="prop.p-adic-integers-ring.html">p 进整数构成子环</a><span class="lay">layer 33</span></li><li><a href="prop.p-adic-series-convergence.html">p 进级数收敛判据</a><span class="lay">layer 33</span></li><li><a href="thm.p-adic-compact.html">p 进整数环紧致</a><span class="lay">layer 33</span></li><li><a href="cor.p-adic-fraction-field.html">p 进整数环的分式域</a><span class="lay">layer 34</span></li><li><a href="cor.p-adic-residue-quotients.html">p 进整数环的有限商环</a><span class="lay">layer 34</span></li><li><a href="cor.p-adic-units.html">p 进整数的单位</a><span class="lay">layer 34</span></li><li><a href="cor.qp-local-field.html">p 进数域是非 Archimedes 局部域</a><span class="lay">layer 34</span></li><li><a href="thm.p-adic-integer-ideals.html">p 进整数环的理想分类</a><span class="lay">layer 34</span></li><li><a href="prop.archimedean-prime-field.html">Archimedes 绝对值在素域上的限制</a><span class="lay">layer 35</span></li><li><a href="prop.ostrowski-nonarch.html">有理数域上的非 Archimedes 绝对值分类</a><span class="lay">layer 35</span></li><li><a href="thm.p-adic-digit-expansion.html">p 进展开的存在唯一性</a><span class="lay">layer 35</span></li><li><a href="thm.p-adic-integers-inverse-limit.html">p 进整数环是逆极限</a><span class="lay">layer 35</span></li><li><a href="thm.hensel-p-adic-simple-root.html">Hensel 引理：p 进单根提升</a><span class="lay">layer 36</span></li><li><a href="thm.ostrowski.html">Ostrowski 定理</a><span class="lay">layer 36</span></li><li><a href="thm.p-adic-purely-periodic-expansion.html">纯循环 p 进展开</a><span class="lay">layer 36</span></li><li><a href="thm.archimedean-local-field-classification.html">Archimedes 局部域的分类</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=cor.wilson">在星图里打开「Wilson 定理」</a>　·　
+      <a href="../browse/number.basic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="cor.wilson.md">Markdown 原文</a>　·　
+      <a href="cor.wilson.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>cor.wilson</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

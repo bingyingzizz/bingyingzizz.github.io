@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中心化子：与给定集合逐元素交换的元素（centralizer） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 G 是群， S ⊆ G 。集合 CG(S) := { g ∈ G : g s = s g ∀ s ∈ S } 称为 S 在 G 中的中心化子； CG(x) := CG({x}) 。约定 CG(∅) = G 。 CG(G)=Z(G) 称为群的中心。 · English: centralizer">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.centralizer.html">
+<link rel="alternate" type="text/markdown" href="def.centralizer.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.centralizer.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.centralizer.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.centralizer.html">
+<link rel="alternate" hreflang="x-default" href="def.centralizer.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="中心化子：与给定集合逐元素交换的元素（centralizer） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 G 是群， S ⊆ G 。集合 CG(S) := { g ∈ G : g s = s g ∀ s ∈ S } 称为 S 在 G 中的中心化子； CG(x) := CG({x}) 。约定 CG(∅) = G 。 CG(G)=Z(G) 称为群的中心。 · English: centralizer">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.centralizer.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.centralizer.html#concept","name":"中心化子","alternateName":"centralizer","description":"设 G 是群， S ⊆ G 。集合 CG(S) := { g ∈ G : g s = s g ∀ s ∈ S } 称为 S 在 G 中的中心化子； CG(x) := CG({x}) 。约定 CG(∅) = G 。 CG(G)=Z(G) 称为群的中心。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.centralizer.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.centralizer","keywords":"定义, 代数, 群, 中心化子, 共轭"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"群作用与置换","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.group-action.html"},{"@type":"ListItem","position":4,"name":"中心化子","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.centralizer.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.group-action.html">群作用与置换</a><span class="sep">›</span><span aria-current="page">中心化子</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.centralizer.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>中心化子<span class="en" lang="en">centralizer</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.centralizer">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.centralizer.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">中心化子：与给定集合逐元素交换的元素</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 6</li><li>抽象代数</li><li>群作用与置换</li></ul>
+    <p class="idline"><code>def.centralizer</code> · 定义 · 代数 · 群 · 中心化子 · 共轭</p>
+    <p class="aka"><span class="aka-k">又称</span>中心化子<span class="aka-s">·</span>centralizer subgroup<span class="aka-s">·</span>centralizer of a set</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$S \subseteq G$</span>。集合</p><div class="mx mx-d">$$C_G(S) := \{\, g \in G : g s = s g \quad\forall s \in S \,\}$$</div><p>称为 <span class="mx">$S$</span> 在 <span class="mx">$G$</span> 中的<strong>中心化子</strong>；<span class="mx">$C_G(x) := C_G(\{x\})$</span>。约定 <span class="mx">$C_G(\emptyset) = G$</span>。</p><p><span class="mx">$C_G(G)=Z(G)$</span> 称为群的中心。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>中心化子的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>性质见 <a class="pn-xlink" data-xlink="prop.centralizer-subgroup" href="prop.centralizer-subgroup.html" title="中心化子是子群">中心化子是子群</a>，单个元素与<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>的关系见 <a class="pn-xlink" data-xlink="prop.centralizer-stabilizer" href="prop.centralizer-stabilizer.html" title="共轭作用的稳定子">共轭作用的稳定子</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$G$</span> be a group and let <span class="mx">$S \subseteq G$</span>. The set</p><div class="mx mx-d">$$C_G(S) := \{\, g \in G : g s = s g \quad\forall s \in S \,\}$$</div><p>is called the <strong>centralizer</strong> of <span class="mx">$S$</span> in <span class="mx">$G$</span>. Write <span class="mx">$C_G(x) := C_G(\{x\})$</span>. By convention, <span class="mx">$C_G(\emptyset) = G$</span>.</p><p>The set <span class="mx">$C_G(G)=Z(G)$</span> is called the center of the <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">group</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For the <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.en.html" title="subgroup">subgroup</a> property of the centralizer see <a class="pn-xlink" data-xlink="prop.centralizer-subgroup" href="prop.centralizer-subgroup.en.html" title="Centralizers are subgroups">Centralizers are subgroups</a>. For the connection with the <a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.en.html" title="orbit">conjugation action</a> in the case of a single element see <a class="pn-xlink" data-xlink="prop.centralizer-stabilizer" href="prop.centralizer-stabilizer.en.html" title="Stabilizers of the conjugation action">Stabilizers of the conjugation action</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.centralizer-subgroup">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.subgroup-test.html">子群判据</a> <span class="arrow">⟹</span> <a href="prop.centralizer-subgroup.html">中心化子是子群</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.centralizer-subgroup.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">应用子群判据</div>
+<div data-conclusion="prop.centralizer-subgroup"><strong>结论</strong><div lang="zh-CN"><p>对群 <span class="mx">$G$</span> 的任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$S$</span>，有 <span class="mx" data-mg-linked-tex="\href{def.centralizer.html}{C_G(S)}\le G" data-mg-part-links="[{&quot;href&quot;:&quot;def.centralizer.html&quot;,&quot;target&quot;:&quot;def.centralizer&quot;}]">$C_G(S)\le G$</span>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>属于<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>。若 <span class="mx">$a,b\in C_G(S)$</span>，则对每个 <span class="mx">$s\in S$</span>，由 <span class="mx">$bs=sb$</span> 得 <span class="mx">$b^{-1}s=sb^{-1}$</span>，于是 <span class="mx">$ab^{-1}s=asb^{-1}=sab^{-1}$</span>。故 <span class="mx">$ab^{-1}\in C_G(S)$</span>。由<a class="pn-xlink" data-xlink="prop.subgroup-test" href="prop.subgroup-test.html" title="子群判据">子群判据</a>可知中心化子是子群。</p></div>
+  <div class="edge-note"><p>对群 <span class="mx">$G$</span> 的任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$S$</span>，有 <span class="mx" data-mg-linked-tex="\href{def.centralizer.html}{C_G(S)}\le G" data-mg-part-links="[{&quot;href&quot;:&quot;def.centralizer.html&quot;,&quot;target&quot;:&quot;def.centralizer&quot;}]">$C_G(S)\le G$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-dep.centralizer-stab">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.stabilizer.html">稳定子</a> <span class="plus">+</span> <a href="def.group-action.html">群作用</a> <span class="plus">+</span> <a href="def.orbit.html">轨道</a> <span class="arrow">⟹</span> <a href="prop.centralizer-stabilizer.html">共轭作用的稳定子</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/dep.centralizer-stab.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把共轭不动条件改写为交换关系</div>
+<div data-conclusion="prop.centralizer-stabilizer"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 在自身上按<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>时，元素 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>为 <span class="mx">$C_G(x)$</span>。</p></div></div>
+  <div class="proof"><p>在<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>中令 <span class="mx">$g\cdot x=gxg^{-1}$</span>。<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>固定每个元素，且 <span class="mx">$(gh)x(gh)^{-1}=g(hxh^{-1})g^{-1}$</span>，故这是<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>。于是 <span class="mx" data-mg-linked-tex="g\in \href{def.stabilizer.html}{G_x}" data-mg-part-links="[{&quot;href&quot;:&quot;def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$g\in G_x$</span> 当且仅当 <span class="mx">$gxg^{-1}=x$</span>，即 <span class="mx">$gx=xg$</span>，按<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>的定义，这正是 <span class="mx">$g\in C_G(x)$</span>。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 在自身上按<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>时，元素 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>为 <span class="mx">$C_G(x)$</span>。</p><p><a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>可用交换关系独立定义，也可理解为共轭作用的稳定子。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.group-extension-action">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.group-extension.html">阿贝尔核群扩张</a> <span class="plus">+</span> <a href="def.normal-subgroup.html">正规子群</a> <span class="plus">+</span> <a href="def.inner-automorphism.html">内自同构</a> <span class="plus">+</span> <a href="def.group-action.html">群作用</a> <span class="plus">+</span> <a href="def.group-hom.html">群同态</a> <span class="plus">+</span> <a href="def.abelian-group.html">阿贝尔群</a> <span class="plus">+</span> <a href="def.central-extension.html">中心扩张</a> <span class="arrow">⟹</span> <a href="prop.group-extension-action.html">阿贝尔核的共轭作用</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.group-extension-action.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">核交换保证共轭作用下降到商群</div>
+<div data-conclusion="prop.group-extension-action"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.group-extension" href="def.group-extension.html" title="阿贝尔核群扩张"><span class="mx">$1\to A\xrightarrow{i}E\xrightarrow{\pi}G\to1$</span></a> 是<a class="pn-xlink" data-xlink="def.group-extension" href="def.group-extension.html" title="阿贝尔核群扩张">阿贝尔核群扩张</a>。定义</p><div class="mx mx-d">$$i(g\cdot a)=\tilde g\,i(a)\,\tilde g^{-1},\qquad \pi(\tilde g)=g.$$</div><p>这与提升 <span class="mx">$\tilde g$</span> 的选择无关，给出 <span class="mx">$G$</span> 在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>。它平凡当且仅当 <span class="mx">$i(A)$</span> 包含于 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心</a>。<a class="pn-xlink" data-xlink="def.group-extension-general" href="def.group-extension-general.html" title="群扩张">扩张等价</a>保留此作用。</p></div></div>
+  <div class="proof"><p>由正合性，<span class="mx" data-mg-linked-tex="i(A)=\href{def.group-kernel.html}{\ker}\pi" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$i(A)=\ker\pi$</span> 正规，因此由任一提升 <span class="mx">$\tilde g$</span> 作<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">共轭</a>给出 <span class="mx">$i(A)$</span> 的自同构。任意另一提升是 <span class="mx">$\tilde g i(a_0)$</span>；因 <span class="mx">$A$</span> 交换，<span class="mx">$i(a_0)$</span> 在 <span class="mx">$i(A)$</span> 上的共轭为恒等，所以两个提升的共轭在<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>上相同。单位元可用 <span class="mx">$E$</span> 的单位元提升；<span class="mx">$gh$</span> 可用 <span class="mx">$\tilde g\tilde h$</span> 提升，共轭的复合等于乘积的共轭。借 <span class="mx">$i$</span> 传回 <span class="mx">$A$</span>，即得由群自同构给出的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>。平凡性等价于所有 <span class="mx">$e\in E$</span> 对核中的所有元素共轭不变，亦即核在<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心</a>。若<a class="pn-xlink" data-xlink="def.group-extension-general" href="def.group-extension-general.html" title="群扩张">扩张等价</a> <span class="mx">$F:E\to E'$</span>，则 <span class="mx">$F$</span> 固定核上的标识且 <span class="mx">$F(\tilde g)$</span> 仍提升 <span class="mx">$g$</span>，所以诱导的作用不变。</p><p>按 <a class="pn-xlink" data-xlink="def.central-extension" href="def.central-extension.html" title="中心扩张">中心扩张</a> 的定义，刚才证明的平凡性条件正等价于这是<a class="pn-xlink" data-xlink="def.central-extension" href="def.central-extension.html" title="中心扩张">中心扩张</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.finite-p-group-solvable">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.lagrange.html">Lagrange 定理</a> <span class="plus">+</span> <a href="cor.p-group-center.html">非平凡有限 p 群的中心非平凡</a> <span class="plus">+</span> <a href="thm.solvable-quotients.html">可解群的子群、商群与扩张</a> <span class="plus">+</span> <a href="def.solvable-group.html">可解群</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="arrow">⟹</span> <a href="cor.finite-p-group-solvable.html">有限 p-群可解</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.finite-p-group-solvable.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对中心商归纳，再用可解群的扩张封闭性</div>
+<div data-conclusion="cor.finite-p-group-solvable"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$p$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>。每个有限 <span class="mx">$p$</span>-群都是<a class="pn-xlink" data-xlink="def.solvable-group" href="def.solvable-group.html" title="可解群">可解群</a>。</p></div></div>
+  <div class="proof"><p>对 <span class="mx">$|G|$</span> <a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳</a>。平凡群可解。设 <span class="mx">$G\ne\{e\}$</span>，则其<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心</a> <span class="mx">$Z$</span> 非平凡。<span class="mx">$Z$</span> <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换</a>，故可解。由 <a class="pn-xlink" data-xlink="thm.lagrange" href="thm.lagrange.html" title="Lagrange 定理">Lagrange 定理</a>，<span class="mx" data-mg-linked-tex="|\href{def.quotient-group.html}{G/Z}|=\href{thm.lagrange.html}{|G|/|Z|}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-group.html&quot;,&quot;target&quot;:&quot;def.quotient-group&quot;},{&quot;href&quot;:&quot;thm.lagrange.html&quot;,&quot;target&quot;:&quot;thm.lagrange&quot;}]">$|G/Z|=|G|/|Z|$</span> 仍为 <span class="mx">$p$</span> 的幂，且严格小于 <span class="mx">$|G|$</span>。故 <span class="mx" data-mg-linked-tex="\href{def.quotient-group.html}{G/Z}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-group.html&quot;,&quot;target&quot;:&quot;def.quotient-group&quot;}]">$G/Z$</span> 由归纳假设可解。由<a class="pn-xlink" data-xlink="thm.solvable-quotients" href="thm.solvable-quotients.html" title="可解群的子群、商群与扩张">可解性的扩张封闭性</a>，<span class="mx">$G$</span> 可解。 ∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">13</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.centralizer-for-nilpotent-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.nilpotent-group.html">幂零群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>中与所有元素交换的元素组成中心，决定上中心列的下一项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.centralizer-for-inner-automorphism-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="prop.inner-automorphism-quotient.html">内自同构群与中心商</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>与全群交换的元素恰好以共轭方式平凡作用，给出同态的核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.centralizer-for-p-group-center">
+  <div class="edge-line"><span class="edge-head"><a href="cor.p-group-center.html">非平凡有限 p 群的中心非平凡</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>中心由全群的公共<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>给出，其元素恰好形成单点共轭类。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dihedral-classeq">
+  <div class="edge-line"><span class="edge-head"><a href="ex.dihedral-class-equation.html">二面体群的类方程</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭类</a>分解 <span class="mx" data-mg-linked-tex="\href{def.dihedral-group.html}{D_n}" data-mg-part-links="[{&quot;href&quot;:&quot;def.dihedral-group.html&quot;,&quot;target&quot;:&quot;def.dihedral-group&quot;}]">$D_n$</span>，将各类的大小相加就得到二面体群的类方程。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cyclic-central-quotient-uses-centralizer">
+  <div class="edge-line"><span class="edge-head"><a href="lem.cyclic-central-quotient.html">中心商循环则交换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的每个元素都在中心中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.centralizer-for-normalizer-action">
+  <div class="edge-line"><span class="edge-head"><a href="prop.normalizer-action.html">正规化子对其子群的共轭作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐点固定<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的元素构成<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>的核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.centralizer-subgroup-centralizer">
+  <div class="edge-line"><span class="edge-head"><a href="prop.centralizer-subgroup.html">中心化子是子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>考察与<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>逐元素交换的元素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.centralizer-stabilizer-centralizer">
+  <div class="edge-line"><span class="edge-head"><a href="prop.centralizer-stabilizer.html">共轭作用的稳定子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>与指定元素交换的<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>构成其<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.centralizer-class">
+  <div class="edge-line"><span class="edge-head"><a href="thm.class-equation.html">类方程</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>类方程中非中心<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭类</a>的大小是 <span class="mx">$[G:C_G(x)]$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q21.central-extension-center">
+  <div class="edge-line"><span class="edge-head"><a href="def.central-extension.html">中心扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>中心为整个群的<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.110">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-extension-action.html">阿贝尔核的共轭作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">平凡作用</a>等价于<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>包含于<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.centralizer-gl3f2-conjugacy-classes">
+  <div class="edge-line"><span class="edge-head"><a href="ex.gl3f2-conjugacy-classes.html">GL(3,2) 的六个共轭类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表中列出<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>的阶。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-centralizer-prop-character-table-columns">
+  <div class="edge-line"><span class="edge-head"><a href="prop.character-table-columns.html">特征标表的加权列正交关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对角项为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>中的<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>阶在域中的像。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.centralizer-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>中心化子由与指定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>逐元素交换的<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>组成。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Lang, Algebra, Ch. I §6</li><li>Dummit–Foote, Abstract Algebra, §4.3</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">56 个</span></h2><ul class="sibs"><li><a href="def.group-action.html">群作用</a><span class="lay">layer 6</span></li><li><a href="def.equivariant-map.html">等变映射</a><span class="lay">layer 7</span></li><li><a href="def.normalizer.html">正规化子</a><span class="lay">layer 7</span></li><li><a href="def.orbit.html">轨道</a><span class="lay">layer 7</span></li><li><a href="def.permutation-group.html">置换群与对称群</a><span class="lay">layer 7</span></li><li><a href="def.stabilizer.html">稳定子</a><span class="lay">layer 7</span></li><li><a href="def.alternating-group.html">符号与交错群</a><span class="lay">layer 8</span></li><li><a href="def.torsor.html">群挠集</a><span class="lay">layer 8</span></li><li><a href="lem.stabilizers-in-orbit-conjugate.html">同一轨道上的稳定子共轭</a><span class="lay">layer 8</span></li><li><a href="prop.centralizer-stabilizer.html">共轭作用的稳定子</a><span class="lay">layer 8</span></li><li><a href="lem.left-coset-action.html">左陪集上的作用与稳定子</a><span class="lay">layer 9</span></li><li><a href="prop.action-partition.html">轨道构成划分</a><span class="lay">layer 16</span></li><li><a href="def.cyclic-group.html">循环群</a><span class="lay">layer 17</span></li><li><a href="lem.cyclic-central-quotient.html">中心商循环则交换</a><span class="lay">layer 18</span></li><li><a href="prop.permutation-cycles.html">循环分解、阶与共轭</a><span class="lay">layer 18</span></li><li><a href="prop.symmetric-group-order.html">对称群的阶</a><span class="lay">layer 18</span></li><li><a href="thm.lagrange.html">Lagrange 定理</a><span class="lay">layer 18</span></li><li><a href="def.sylow-subgroup.html">Sylow 子群</a><span class="lay">layer 19</span></li><li><a href="lem.group-hom-injective.html">群同态的单射判据</a><span class="lay">layer 19</span></li><li><a href="lem.prime-transposition.html">素数个点上的传递群与换位</a><span class="lay">layer 19</span></li><li><a href="prop.centralizer-subgroup.html">中心化子是子群</a><span class="lay">layer 19</span></li><li><a href="prop.cyclic-model.html">循环子群与元素的阶</a><span class="lay">layer 19</span></li><li><a href="prop.finite-subgroup-product-cardinality.html">两个有限子群乘积的元素个数</a><span class="lay">layer 19</span></li><li><a href="prop.permutation-sign.html">置换符号的乘法性与换位奇偶性</a><span class="lay">layer 19</span></li><li><a href="prop.stabilizer-subgroup.html">稳定子是子群</a><span class="lay">layer 19</span></li><li><a href="cor.prime-order-cyclic.html">素数阶群的非单位元都是生成元</a><span class="lay">layer 20</span></li><li><a href="prop.action-permutations.html">群作用与置换表示</a><span class="lay">layer 20</span></li><li><a href="prop.cyclic-subgroups.html">循环群的子群</a><span class="lay">layer 20</span></li><li><a href="prop.normalizer-maximal.html">正规化子的最大性</a><span class="lay">layer 20</span></li><li><a href="prop.orbit-coset-bijection.html">轨道与稳定子陪集的双射</a><span class="lay">layer 20</span></li><li><a href="prop.order-of-power.html">幂的阶与循环群的生成元</a><span class="lay">layer 20</span></li><li><a href="prop.three-cycles.html">三循环生成交错群</a><span class="lay">layer 20</span></li><li><a href="thm.subgroup-correspondence.html">子群对应定理</a><span class="lay">layer 20</span></li><li><a href="thm.cayley.html">Cayley 定理</a><span class="lay">layer 21</span></li><li><a href="thm.orbit-stabilizer.html">轨道–稳定子定理</a><span class="lay">layer 21</span></li><li><a href="lem.binomial-prime-power-valuation.html">素数幂二项式系数的赋值</a><span class="lay">layer 22</span></li><li><a href="lem.p-group-fixed-count.html">有限 p 群作用的不动点同余</a><span class="lay">layer 22</span></li><li><a href="prop.alternating-index.html">交错群的正规性与指数</a><span class="lay">layer 22</span></li><li><a href="prop.normalizer-action.html">正规化子对其子群的共轭作用</a><span class="lay">layer 22</span></li><li><a href="thm.burnside.html">Burnside 计数引理</a><span class="lay">layer 22</span></li><li><a href="thm.class-equation.html">类方程</a><span class="lay">layer 22</span></li><li><a href="thm.second-group-iso.html">群的第二同构定理</a><span class="lay">layer 22</span></li><li><a href="thm.third-group-iso.html">群的第三同构定理</a><span class="lay">layer 22</span></li><li><a href="lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a><span class="lay">layer 23</span></li><li><a href="prop.sylow-existence.html">Sylow 子群的存在性</a><span class="lay">layer 23</span></li><li><a href="cor.group-order-prime-square-abelian.html">素数平方阶群是阿贝尔群</a><span class="lay">layer 24</span></li><li><a href="ex.dihedral-class-equation.html">二面体群的类方程</a><span class="lay">layer 24</span></li><li><a href="prop.a5-simple.html">五次交错群的单性</a><span class="lay">layer 24</span></li><li><a href="prop.sylow-containment.html">Sylow 子群的包含性与共轭性</a><span class="lay">layer 24</span></li><li><a href="thm.sylow.html">Sylow 定理</a><span class="lay">layer 25</span></li><li><a href="prop.group-order-132-not-simple.html">132 阶群不是单群</a><span class="lay">layer 26</span></li><li><a href="prop.group-order-pq-normal-sylow.html">pq 阶群的正规 Sylow 子群</a><span class="lay">layer 26</span></li><li><a href="cor.pq-cyclic.html">两素数乘积阶群的循环性判据</a><span class="lay">layer 27</span></li><li><a href="ex.group-order-105-normal-sylow-three-abelian.html">105 阶群与正规的 3 阶子群</a><span class="lay">layer 28</span></li><li><a href="ex.gl3f2-conjugacy-classes.html">GL(3,2) 的六个共轭类</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.centralizer">在星图里打开「中心化子」</a>　·　
+      <a href="../browse/algebra.group-action.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.centralizer.md">Markdown 原文</a>　·　
+      <a href="def.centralizer.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.centralizer</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

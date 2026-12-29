@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.chebyshev-estimate">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>\pi(x) 与 x/\log x 同阶（初等上下界）（Chebyshev estimate） · 数学星图 MathGalaxy</title>
+<meta name="description" content="存在常数 0 &lt; c1 &lt; c2 使对一切 x ≥ 2 ， c1 (x)/(log x) &lt; π(x) &lt; c2 (x)/(log x) . （ π(x) ≍ x/log x ；初等证明给出的常数例如 0.28 与 6 。） · English: Chebyshev estimate">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.chebyshev-estimate.html">
+<link rel="alternate" type="text/markdown" href="thm.chebyshev-estimate.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.chebyshev-estimate.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.chebyshev-estimate.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.chebyshev-estimate.html">
+<link rel="alternate" hreflang="x-default" href="thm.chebyshev-estimate.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="\pi(x) 与 x/\log x 同阶（初等上下界）（Chebyshev estimate） · 数学星图 MathGalaxy">
+<meta property="og:description" content="存在常数 0 &lt; c1 &lt; c2 使对一切 x ≥ 2 ， c1 (x)/(log x) &lt; π(x) &lt; c2 (x)/(log x) . （ π(x) ≍ x/log x ；初等证明给出的常数例如 0.28 与 6 。） · English: Chebyshev estimate">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.chebyshev-estimate.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#6E8B3D">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.chebyshev-estimate.html#concept","name":"Чебышёв 估计","alternateName":"Chebyshev estimate","description":"存在常数 0 < c1 < c2 使对一切 x ≥ 2 ， c1 (x)/(log x) < π(x) < c2 (x)/(log x) . （ π(x) ≍ x/log x ；初等证明给出的常数例如 0.28 与 6 。）","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.chebyshev-estimate.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"数论, 素数分布, 定理"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number"},{"@type":"ListItem","position":3,"name":"数论函数与素数分布","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.functions.html"},{"@type":"ListItem","position":4,"name":"Чебышёв 估计","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.chebyshev-estimate.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#6E8B3D">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number">数论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.functions.html">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">Чебышёв 估计</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.chebyshev-estimate.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Чебышёв 估计<span class="en" lang="en">Chebyshev estimate</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.chebyshev-estimate">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.chebyshev-estimate.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full"><span class="mx">$\pi(x)$</span> 与 <span class="mx">$x/\log x$</span> 同阶（初等上下界）</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 31</li><li>数论</li><li>数论函数与素数分布</li></ul>
+    <p class="idline"><code>thm.chebyshev-estimate</code> · 数论 · 素数分布 · 定理</p>
+    <p class="aka"><span class="aka-k">又称</span>切比雪夫估计<span class="aka-s">·</span>π(x) 的初等界</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>存在常数 <span class="mx">$0 &lt; c_{1} &lt; c_{2}$</span> 使对一切 <span class="mx">$x \ge 2$</span>，</p><div class="mx mx-d" data-mg-linked-tex="c_{1}\,\frac{x}{\log x} &lt; \href{def.prime-counting.html}{\pi(x)} &lt; c_{2}\,\frac{x}{\log x} ." data-mg-part-links="[{&quot;href&quot;:&quot;def.prime-counting.html&quot;,&quot;target&quot;:&quot;def.prime-counting&quot;}]">$$c_{1}\,\frac{x}{\log x} &lt; \pi(x) &lt; c_{2}\,\frac{x}{\log x} .$$</div><p>（<a class="pn-xlink" data-xlink="def.prime-counting" href="def.prime-counting.html" title="素数计数函数"><span class="mx">$\pi(x) \asymp x/\log x$</span></a>；初等证明给出的常数例如 <span class="mx">$0.28$</span> 与 <span class="mx">$6$</span>。）</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>估计给出<a class="pn-xlink" data-xlink="def.prime-counting" href="def.prime-counting.html" title="素数计数函数">素数计数函数</a>的增长量级，尚未给出渐近等价。下界来自中央<a class="pn-xlink" data-xlink="def.binomial-coefficient" href="def.binomial-coefficient.html" title="二项式系数">二项式系数</a>的大小与其<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素因子</a>贡献的比较，见 <a class="pn-xlink" data-xlink="lem.central-binomial-valuation" href="lem.central-binomial-valuation.html" title="中央二项式系数的素因子">中央二项式系数的素因子</a>。上界先控制素数的对数和，见 <a class="pn-xlink" data-xlink="lem.primorial-bound" href="lem.primorial-bound.html" title="素数乘积的上界">素数乘积的上界</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>There exist constants <span class="mx">$0 &lt; c_{1} &lt; c_{2}$</span> such that for every <span class="mx">$x \ge 2$</span>,</p><div class="mx mx-d" data-mg-linked-tex="c_{1}\,\frac{x}{\log x} &lt; \href{def.prime-counting.en.html}{\pi(x)} &lt; c_{2}\,\frac{x}{\log x} ." data-mg-part-links="[{&quot;href&quot;:&quot;def.prime-counting.en.html&quot;,&quot;target&quot;:&quot;def.prime-counting&quot;}]">$$c_{1}\,\frac{x}{\log x} &lt; \pi(x) &lt; c_{2}\,\frac{x}{\log x} .$$</div><p>(<a class="pn-xlink" data-xlink="def.prime-counting" href="def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\pi(x) \asymp x/\log x$</span></a>. Examples of constants from the elementary proof are <span class="mx">$0.28$</span> and <span class="mx">$6$</span>.)</p><h3>Notes <span class="abs-state">draft</span></h3><p>These estimates determine the order of growth of the <a class="pn-xlink" data-xlink="def.prime-counting" href="def.prime-counting.en.html" title="prime counting functions">prime-counting function</a>, but not an asymptotic equivalent. The lower bound compares the size of the <a class="pn-xlink" data-xlink="def.binomial-coefficient" href="def.binomial-coefficient.en.html" title="Binomial coefficient">central binomial coefficient</a> with the contributions of its prime factors; see <a class="pn-xlink" data-xlink="lem.central-binomial-valuation" href="lem.central-binomial-valuation.en.html" title="central binomial prime exponents">central binomial prime exponents</a>. The upper bound first estimates the sum of the logarithms of the <a class="pn-xlink" data-xlink="def.prime" href="def.prime.en.html" title="prime number">primes</a>; see <a class="pn-xlink" data-xlink="lem.primorial-bound" href="lem.primorial-bound.en.html" title="primorial bound">primorial bound</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.nt-chebyshev">
+  <div class="edge-line"><span class="edge-head"><a href="lem.central-binomial-valuation.html">中央二项式系数的素因子</a>、<a href="lem.primorial-bound.html">素数乘积的上界</a>、<a href="thm.fundamental-arithmetic.html">算术基本定理</a>、<a href="thm.binomial.html">二项式定理</a>、<a href="thm.mvt.html">Lagrange 中值定理</a>、<a href="def.binomial-coefficient.html">二项式系数</a>、<a href="prop.binomial-coefficient-laws.html">二项式系数的基本性质</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.nt-chebyshev.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">中央二项式系数给下界，素数的对数和给上界</div>
+<div data-conclusion="thm.chebyshev-estimate"><strong>结论</strong><div lang="zh-CN"><p>存在常数 <span class="mx">$0 &lt; c_{1} &lt; c_{2}$</span> 使对一切 <span class="mx">$x \ge 2$</span>，</p><div class="mx mx-d" data-mg-linked-tex="c_{1}\,\frac{x}{\log x} &lt; \href{def.prime-counting.html}{\pi(x)} &lt; c_{2}\,\frac{x}{\log x} ." data-mg-part-links="[{&quot;href&quot;:&quot;def.prime-counting.html&quot;,&quot;target&quot;:&quot;def.prime-counting&quot;}]">$$c_{1}\,\frac{x}{\log x} &lt; \pi(x) &lt; c_{2}\,\frac{x}{\log x} .$$</div><p>（<a class="pn-xlink" data-xlink="def.prime-counting" href="def.prime-counting.html" title="素数计数函数"><span class="mx">$\pi(x) \asymp x/\log x$</span></a>；初等证明给出的常数例如 <span class="mx">$0.28$</span> 与 <span class="mx">$6$</span>。）</p></div></div>
+  <div class="proof"><p><strong>下界。</strong> 对<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n \ge 1$</span> 令 <span class="mx" data-mg-linked-tex="N := \href{def.binomial-coefficient.html}{\binom{2n}{n}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$N := \binom{2n}{n}$</span>。由 <a class="pn-xlink" data-xlink="thm.binomial" href="thm.binomial.html" title="二项式定理"><span class="mx">$\sum_{k=0}^{2n}\binom{2n}{k} = 4^{n}$</span></a>、且 <a class="pn-xlink" data-xlink="def.binomial-coefficient" href="def.binomial-coefficient.html" title="二项式系数"><span class="mx">$\binom{2n}{n}$</span></a> 是其中最大的一项（相邻项之比为 <span class="mx">$(2n-k)/(k+1)$</span>，在 <span class="mx">$k&lt;n$</span> 时大于一，之后小于一），得</p><div class="mx mx-d">$$\frac{4^{n}}{2n+1} \le N \le 4^{n}.$$</div><p>另一方面，<span class="mx">$N$</span> 的<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素因子</a>都<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a> <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{(2n)!}" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$(2n)!$</span>，故不超过 <span class="mx">$2n$</span>。由 <a class="pn-xlink" data-xlink="lem.central-binomial-valuation" href="lem.central-binomial-valuation.html" title="中央二项式系数的素因子">中央二项式系数的素因子</a>，每个<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span> 都满足 <span class="mx">$p^{\operatorname{ord}_p(N)} \le 2n$</span>。由<a class="pn-xlink" data-xlink="thm.fundamental-arithmetic" href="thm.fundamental-arithmetic.html" title="算术基本定理">算术基本定理</a>把这些素数幂相乘，得</p><div class="mx mx-d">$$N = \prod_{p \le 2n} p^{\operatorname{ord}_p(N)} \le (2n)^{\pi(2n)}.$$</div><p>与 <span class="mx">$N \ge 4^{n}/(2n+1)$</span> 合并、<a class="pn-xlink" data-xlink="def.log-function" href="def.log-function.html" title="对数函数与 e">取对数</a>：</p><div class="mx mx-d">$$\pi(2n) \ge \frac{n\log 4 - \log(2n+1)}{\log(2n)} = \frac{\log 4}{2}\cdot\frac{2n}{\log(2n)} - \frac{\log(2n+1)}{\log(2n)}.$$</div><p>若 <span class="mx">$x\ge16$</span> 为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>，取 <span class="mx">$n=\lfloor x/2\rfloor$</span>，<span class="mx">$y=2n\ge16$</span>。有 <span class="mx">$\log(y+1)\le2\log y$</span>，且由<a class="pn-xlink" data-xlink="thm.mvt" href="thm.mvt.html" title="Lagrange 中值定理">中值定理</a>，<span class="mx">$\log y/y$</span> 在 <span class="mx">$y\ge e$</span> 时递减，故 <span class="mx">$\pi(x)\ge\pi(y)\ge(\log2-2\log16/16)y/\log y=(\log2)y/(2\log y)$</span>。又 <span class="mx">$x&lt;y+2\le9y/8$</span>，故 <span class="mx">$\pi(x)&gt;(4\log2/9)x/\log x&gt;0.28x/\log x$</span>。</p><p><strong>上界。</strong> 由 <a class="pn-xlink" data-xlink="lem.primorial-bound" href="lem.primorial-bound.html" title="素数乘积的上界">素数乘积的上界</a>，<a class="pn-xlink" data-xlink="def.prime-counting" href="def.prime-counting.html" title="素数计数函数"><span class="mx">$\theta(x)\le x\log4$</span></a>。现在数素数。不超过 <span class="mx">$\sqrt x$</span> 的素数至多 <span class="mx">$\sqrt{x}$</span> 个。而每个 <span class="mx">$\sqrt{x} &lt; p \le x$</span> 满足 <span class="mx">$\log p \ge \tfrac12\log x$</span>，这样的 <span class="mx">$p$</span> 至多 <span class="mx">$2(\theta(x)-\theta(\sqrt{x}))/\log x$</span> 个。故对实数 <span class="mx">$x\ge2$</span>，</p><div class="mx mx-d">$$\pi(x) \le \sqrt{x} + \frac{2\theta(x)}{\log x} \le \sqrt{x} + \frac{4x\log 2}{\log x}.$$</div><p>当 <span class="mx">$x\ge16$</span> 时，<span class="mx">$\log x\le\sqrt x$</span>，故 <span class="mx">$\sqrt x\le x/\log x$</span>，从而 <span class="mx">$\pi(x)\le(1+4\log2)x/\log x&lt;6x/\log x$</span>。</p><p><strong>较小的 <span class="mx">$x$</span>。</strong> 当 <span class="mx">$2\le x&lt;16$</span> 时，<span class="mx">$\log x&lt;6$</span>，故 <span class="mx">$\pi(x)\le x&lt;6x/\log x$</span>。函数 <span class="mx">$t/\log t$</span> 先减后增，在 <span class="mx">$[2,3]$</span> 上小于 <span class="mx">$3$</span>，在 <span class="mx">$[3,16]$</span> 上小于 <span class="mx">$6$</span>。当 <span class="mx">$2\le x&lt;3$</span> 与 <span class="mx">$3\le x&lt;16$</span> 时，<a class="pn-xlink" data-xlink="def.prime-counting" href="def.prime-counting.html" title="素数计数函数"><span class="mx">$\pi(x)$</span></a> 分别至少为 <span class="mx">$1$</span> 和 <span class="mx">$2$</span>，而 <span class="mx">$0.28\cdot3&lt;1$</span>、<span class="mx">$0.28\cdot6&lt;2$</span>，故下界也成立。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-e145.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.prime-counting.html">素数计数函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>估计的对象就是 <span class="mx">$\pi(x)$</span>；证明里还要用 <span class="mx">$\theta$</span> 做过渡。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Apostol, Introduction to Analytic Number Theory, Ch. 4 (Chebyshev estimates)</li><li>Z. Rudnick, Analytic Number Theory (Spring 2022), Lecture 1: The Elementary Theory of Primes, Theorem 3.1, pp. 5–8, https://www.math.tau.ac.il/~rudnick/courses/analytic%20number%20theory%202022/elementary_primes_in_AP.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">36 个</span></h2><ul class="sibs"><li><a href="def.divisor-function.html">除数函数 τ 与 σ</a><span class="lay">layer 17</span></li><li><a href="def.mobius-function.html">Möbius 函数</a><span class="lay">layer 18</span></li><li><a href="def.dirichlet-character.html">Dirichlet 特征标</a><span class="lay">layer 19</span></li><li><a href="def.dirichlet-convolution.html">Dirichlet 卷积</a><span class="lay">layer 20</span></li><li><a href="def.multiplicative-function.html">积性函数</a><span class="lay">layer 20</span></li><li><a href="prop.dirichlet-convolution-laws.html">Dirichlet 卷积的运算律与积性</a><span class="lay">layer 21</span></li><li><a href="prop.dirichlet-multiplicative.html">Dirichlet 特征标的完全积性</a><span class="lay">layer 21</span></li><li><a href="prop.multiplicative-prime-powers.html">积性函数的素数幂取值</a><span class="lay">layer 21</span></li><li><a href="thm.divisor-formula.html">τ 与 σ 的乘积公式</a><span class="lay">layer 21</span></li><li><a href="thm.mu-sum.html">Möbius 和的恒等式</a><span class="lay">layer 21</span></li><li><a href="prop.legendre-factorial.html">阶乘的素因子指数公式</a><span class="lay">layer 22</span></li><li><a href="thm.mobius-inversion.html">Möbius 反演</a><span class="lay">layer 22</span></li><li><a href="lem.central-binomial-valuation.html">中央二项式系数的素因子</a><span class="lay">layer 23</span></li><li><a href="def.dirichlet-l-function.html">Dirichlet L 函数</a><span class="lay">layer 24</span></li><li><a href="def.riemann-zeta.html">Riemann ζ 函数</a><span class="lay">layer 24</span></li><li><a href="def.von-mangoldt.html">von Mangoldt 函数</a><span class="lay">layer 25</span></li><li><a href="def.prime-counting.html">素数计数函数</a><span class="lay">layer 26</span></li><li><a href="lem.primorial-bound.html">素数乘积的上界</a><span class="lay">layer 27</span></li><li><a href="lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a><span class="lay">layer 27</span></li><li><a href="prop.mangoldt-divisor-sum.html">von Mangoldt 函数的因数和与阶乘</a><span class="lay">layer 27</span></li><li><a href="def.laplace-transform.html">Laplace 变换</a><span class="lay">layer 28</span></li><li><a href="lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a><span class="lay">layer 28</span></li><li><a href="prop.dirichlet-euler-product.html">Dirichlet L 函数的 Euler 乘积</a><span class="lay">layer 31</span></li><li><a href="thm.bertrand.html">Bertrand 假设</a><span class="lay">layer 31</span></li><li><a href="lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a><span class="lay">layer 32</span></li><li><a href="thm.euler-product.html">Euler 乘积</a><span class="lay">layer 32</span></li><li><a href="cor.dirichlet-principal-euler-product.html">主特征标的 L 函数</a><span class="lay">layer 33</span></li><li><a href="lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a><span class="lay">layer 33</span></li><li><a href="cor.dirichlet-orthogonality.html">Dirichlet 特征标的正交性</a><span class="lay">layer 38</span></li><li><a href="lem.newman-tauberian.html">Newman 解析定理</a><span class="lay">layer 41</span></li><li><a href="prop.zeta-series-holomorphic.html">ζ 级数的收敛、全纯性与逐项求导</a><span class="lay">layer 45</span></li><li><a href="prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a><span class="lay">layer 46</span></li><li><a href="prop.zeta-log-derivative.html">ζ 的对数分支与 von Mangoldt 级数</a><span class="lay">layer 46</span></li><li><a href="thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a><span class="lay">layer 47</span></li><li><a href="thm.prime-number-theorem.html">素数定理</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.chebyshev-estimate">在星图里打开「Чебышёв 估计」</a>　·　
+      <a href="../browse/number.functions.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.chebyshev-estimate.md">Markdown 原文</a>　·　
+      <a href="thm.chebyshev-estimate.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.chebyshev-estimate</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

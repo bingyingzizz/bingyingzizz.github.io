@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分离最后一项，对其余权重归一化 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：凸集 + 凸组合 ⟹ 凸集的有限凸组合判据。设 C 凸。对凸组合的项数 n 归纳。只有一项时，权重必为一。设结论对 n-1 项成立，取 x1,…,xn∈ C 及非负实权重 λi ，其和为一。记 t=λn 。 若 t=1 ，其余权重全为零，所得点是 xn 。若 t&lt;1 ，前 n-1…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.convex-finite-combinations.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.hilbert.html#proofs">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">imp.convex-finite-combinations</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.convex-finite-combinations</code></p>
+  <h1>分离最后一项，对其余权重归一化</h1>
+  <p class="pf-rel big"><a href="../nodes/def.convex-set.html">凸集</a> <span class="op">+</span> <a href="../nodes/def.convex-combination.html">凸组合</a> <span class="op">⟹</span> <a href="../nodes/prop.convex-finite-combinations.html">凸集的有限凸组合判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.convex-set.html">凸集</a> <span class="an-en" lang="en">Convex set</span> <code>def.convex-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是实<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$C \subseteq V$</span>。称 <span class="mx">$C$</span> 为<strong>凸集</strong>，若对任意 <span class="mx">$x, y \in C$</span>、<span class="mx">$t \in [0,1]$</span>，</p><div class="mx mx-d">$$(1-t)x + ty \in C.$$</div><p>等价地：<span class="mx">$C$</span> 包含任意两点之间的整条线段。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.convex-combination.html">凸组合</a> <span class="an-en" lang="en">Convex combination</span> <code>def.convex-combination</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是实<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$n\ge1$</span>，<span class="mx">$x_1,\ldots,x_n\in V$</span>。取<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$\lambda_i\ge0$</span> 满足 <span class="mx">$\sum_{i=1}^n\lambda_i=1$</span>。称下式为这些点的一个<strong>凸组合</strong>。</p><div class="mx mx-d">$$\sum_{i=1}^n\lambda_i x_i.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.convex-finite-combinations.html">凸集的有限凸组合判据</a> <span class="an-en" lang="en">Convexity and closure under finite convex combinations</span> <code>prop.convex-finite-combinations</code>
+  <div class="an-stm"><div data-conclusion="prop.convex-finite-combinations"><div lang="zh-CN"><p>实<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$C$</span> 是<a class="pn-xlink" data-xlink="def.convex-set" href="../nodes/def.convex-set.html" title="凸集">凸集</a>，当且仅当 <span class="mx">$C$</span> 中任意有限个点的每个<a class="pn-xlink" data-xlink="def.convex-combination" href="../nodes/def.convex-combination.html" title="凸组合">凸组合</a>都属于 <span class="mx">$C$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.convex-finite-combinations"><strong>Conclusion</strong><div lang="en"><p>A <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> <span class="mx">$C$</span> of a real <a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.en.html" title="vector space">vector space</a> <span class="mx">$V$</span> is convex if and only if every convex combination of finitely many points of <span class="mx">$C$</span> belongs to <span class="mx">$C$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Separate the last term and normalize the other weights</h3><div class="proof" lang="en"><p>Suppose <span class="mx">$C$</span> is convex. Induct on the number <span class="mx">$n$</span> of terms in a convex combination. A single term must have weight one. Assume the result for <span class="mx">$n-1$</span> terms and take <span class="mx">$x_1,\ldots,x_n\in C$</span> with nonnegative real weights <span class="mx">$\lambda_i$</span> summing to one. Write <span class="mx">$t=\lambda_n$</span>.</p><p>If <span class="mx">$t=1$</span>, all other weights vanish and the result is <span class="mx">$x_n$</span>. If <span class="mx">$t&lt;1$</span>, the first <span class="mx">$n-1$</span> weights sum to <span class="mx">$1-t&gt;0$</span>, so the induction hypothesis gives</p><div class="mx mx-d">$$y=\sum_{i=1}^{n-1}\frac{\lambda_i}{1-t}x_i\in C.$$</div><p>The original point is <span class="mx">$(1-t)y+tx_n$</span>, which belongs to <span class="mx">$C$</span> by convexity.</p><p>Conversely, for any <span class="mx">$x,y\in C$</span> choose the weights <span class="mx">$1-t,t$</span> with <span class="mx">$0\le t\le1$</span>. All such two-term combinations belong to <span class="mx">$C$</span>, so <span class="mx">$C$</span> is convex. For empty <span class="mx">$C$</span>, both universal conditions hold vacuously.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$C$</span> 凸。对<a class="pn-xlink" data-xlink="def.convex-combination" href="../nodes/def.convex-combination.html" title="凸组合">凸组合</a>的项数 <span class="mx">$n$</span> 归纳。只有一项时，权重必为一。设结论对 <span class="mx">$n-1$</span> 项成立，取 <span class="mx">$x_1,\ldots,x_n\in C$</span> 及非负实权重 <span class="mx">$\lambda_i$</span>，其和为一。记 <span class="mx">$t=\lambda_n$</span>。</p><p>若 <span class="mx">$t=1$</span>，其余权重全为零，所得点是 <span class="mx">$x_n$</span>。若 <span class="mx">$t&lt;1$</span>，前 <span class="mx">$n-1$</span> 个权重之和为 <span class="mx">$1-t&gt;0$</span>，所以由归纳假设有</p><div class="mx mx-d">$$y=\sum_{i=1}^{n-1}\frac{\lambda_i}{1-t}x_i\in C.$$</div><p>原来的点是 <span class="mx">$(1-t)y+tx_n$</span>，由<a class="pn-xlink" data-xlink="def.convex-set" href="../nodes/def.convex-set.html" title="凸集">凸性</a>仍在 <span class="mx">$C$</span> 中。</p><p>反过来，对任意 <span class="mx">$x,y\in C$</span> 取权重 <span class="mx">$1-t,t$</span>，其中 <span class="mx">$0\le t\le1$</span>。两项凸组合都在 <span class="mx">$C$</span> 中，故 <span class="mx">$C$</span> 凸。若 <span class="mx">$C$</span> 为空，两侧的全称条件都成立。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.convex-finite-combinations">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.convex-finite-combinations.html#e-imp.convex-finite-combinations">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.hilbert.html#proofs">Hilbert 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.convex-finite-combinations.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

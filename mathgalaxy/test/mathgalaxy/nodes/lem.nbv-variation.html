@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T_F(-\infty) = 0；F 右连续 \implies T_F 右连续（properties of the total variation function） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 F ∈ BV 。则 TF(-∞) = 0 ； 若 F 右连续，则 TF 也右连续，因而 TF∈ NBV 。 即使原函数在负无穷处有非零极限，全变差函数也从零起算。右连续性使得 TF 本身能作为归一化分布函数。 · English: properties of the total variation function">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.nbv-variation.html">
+<link rel="alternate" type="text/markdown" href="lem.nbv-variation.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="lem.nbv-variation.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="lem.nbv-variation.en.html">
+<link rel="alternate" hreflang="zh-CN" href="lem.nbv-variation.html">
+<link rel="alternate" hreflang="x-default" href="lem.nbv-variation.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="T_F(-\infty) = 0；F 右连续 \implies T_F 右连续（properties of the total variation function） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 F ∈ BV 。则 TF(-∞) = 0 ； 若 F 右连续，则 TF 也右连续，因而 TF∈ NBV 。 即使原函数在负无穷处有非零极限，全变差函数也从零起算。右连续性使得 TF 本身能作为归一化分布函数。 · English: properties of the total variation function">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.nbv-variation.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.nbv-variation.html#concept","name":"全变差的规范有界变差性质","alternateName":"properties of the total variation function","description":"设 F ∈ BV 。则 TF(-∞) = 0 ； 若 F 右连续，则 TF 也右连续，因而 TF∈ NBV 。 即使原函数在负无穷处有非零极限，全变差函数也从零起算。右连续性使得 TF 本身能作为归一化分布函数。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.nbv-variation.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"引理, 全变差, NBV"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"有界变差与绝对连续","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.bv.html"},{"@type":"ListItem","position":4,"name":"全变差的规范有界变差性质","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.nbv-variation.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.bv.html">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">全变差的规范有界变差性质</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.nbv-variation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>全变差的规范有界变差性质<span class="en" lang="en">properties of the total variation function</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=lem.nbv-variation">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="lem.nbv-variation.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full"><span class="mx">$T_F(-\infty) = 0$</span>；F 右连续 <span class="mx">$\implies T_F$</span> 右连续</p>
+    <ul class="facts"><li>引理</li><li>依赖深度 layer 22</li><li>实变函数</li><li>数学分析</li><li>有界变差与绝对连续</li></ul>
+    <p class="idline"><code>lem.nbv-variation</code> · 引理 · 全变差 · NBV</p>
+    <p class="aka"><span class="aka-k">又称</span>全变差的 NBV 性质</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$F \in BV$</span></a>。则</p><ul><li><a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(-\infty) = 0$</span></a>；</li><li>若 <span class="mx">$F$</span> <strong><a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数">右连续</a></strong>，则 <span class="mx">$T_F$</span> 也右连续，因而 <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数"><span class="mx">$T_F\in NBV$</span></a>。</li></ul>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.bounded-variation.html">有界变差函数</a></section>
+<section class="sec notes"><h2>说明</h2><p>即使原函数在负无穷处有非零极限，<a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数">全变差函数</a>也从零起算。<a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数">右连续</a>性使得 <span class="mx">$T_F$</span> 本身能作为<a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数">归一化分布函数</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Suppose <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.en.html" title="bounded variation"><span class="mx">$F \in BV$</span></a>. Then</p><ul><li><a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F(-\infty) = 0$</span></a>;</li><li>If <span class="mx">$F$</span> is <strong><a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.en.html" title="normalised function of bounded variation">right-continuous</a></strong>, then <span class="mx">$T_F$</span> is also right-continuous, and hence <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.en.html" title="normalised function of bounded variation"><span class="mx">$T_F\in NBV$</span></a>.</li></ul><h3>Notes <span class="abs-state">reviewed</span></h3><p>Even when the original function has a nonzero limit at negative infinity, its <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.en.html" title="bounded variation">total variation function</a> starts at zero. Right continuity allows <span class="mx">$T_F$</span> itself to serve as a distribution function normalized to vanish at minus infinity.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.borel-nbv">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.bv-jordan.html">有界变差函数的 Jordan 分解</a> <span class="plus">+</span> <a href="lem.variation-monotone.html">T_F ± F 递增</a> <span class="plus">+</span> <a href="thm.jordan-decomposition.html">Jordan 分解定理</a> <span class="plus">+</span> <a href="thm.ls-exists.html">分布函数与 Borel 测度的对应</a> <span class="plus">+</span> <a href="cor.algebra-monotone-class.html">集合代数生成的单调类</a> <span class="plus">+</span> <a href="prop.total-variation-basics.html">全变差的基本性质</a> <span class="plus">+</span> <a href="prop.variation-additive.html">全变差的区间可加性</a> <span class="plus">+</span> <a href="prop.measure-basic.html">测度的基本性质</a> <span class="plus">+</span> <a href="prop.borel-half-open.html">实轴的半开区间生成 Borel 族</a> <span class="plus">+</span> <a href="def.bounded-variation.html">有界变差函数</a> <span class="plus">+</span> <a href="def.measure-total-variation.html">测度的全变差</a> <span class="arrow">⟹</span> <a href="thm.borel-measure-nbv.html">测度与规范有界变差函数的一一对应</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">12 前提</span><a class="edge-perma" href="../proofs/imp.borel-nbv.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">正负变差分解、单调类唯一性与全变差控制</div>
+<div data-conclusion="thm.borel-measure-nbv"><strong>结论</strong><div lang="zh-CN"><p><strong>(1)</strong> 若 <span class="mx">$\mu$</span> 是<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb{R}$</span></a> 上的<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">有限复 Borel 测度</a>，<span class="mx">$F(x) := \mu((-\infty, x])$</span>，则 <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数"><span class="mx">$F \in NBV$</span></a>。</p><p><strong>(2)</strong> 反之，若 <span class="mx">$F \in NBV$</span>，则存在<strong>唯一</strong>的有限复 Borel 测度 <span class="mx">$\mu_F$</span> 使</p><div class="mx mx-d">$$F(x) = \mu_F((-\infty, x])$$</div><p>而且</p><div class="mx mx-d" data-mg-linked-tex="\href{def.measure-total-variation.html}{|\mu_F|} = \mu_{\href{def.bounded-variation.html}{T_F}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.measure-total-variation.html&quot;,&quot;target&quot;:&quot;def.measure-total-variation&quot;},{&quot;href&quot;:&quot;def.bounded-variation.html&quot;,&quot;target&quot;:&quot;def.bounded-variation&quot;}]">$$|\mu_F| = \mu_{T_F}$$</div></div></div>
+  <div class="proof"><p><strong>相互构造。</strong> 将<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>的实、虚部分别作<a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.html" title="Jordan 分解定理">符号测度的 Jordan 分解</a>，所得四个正测度均有限。每个正测度的分布函数有界递增，按<a class="pn-xlink" data-xlink="prop.measure-basic" href="prop.measure-basic.html" title="测度的基本性质">测度上下连续性</a>，它右连续且在负无穷处极限为零。线性组合即得 <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数"><span class="mx">$F\in NBV$</span></a>。反过来，对 <span class="mx">$F$</span> 的实部和虚部各记作 <span class="mx">$u$</span>，取<a class="pn-xlink" data-xlink="thm.bv-jordan" href="thm.bv-jordan.html" title="有界变差函数的 Jordan 分解">有界变差函数的 Jordan 分解</a>项 <a class="pn-xlink" data-xlink="lem.variation-monotone" href="lem.variation-monotone.html" title="T_F ± F 递增"><span class="mx">$(T_u\pm u)/2$</span></a>。由 <a class="pn-xlink" data-xlink="lem.variation-monotone" href="lem.variation-monotone.html" title="T_F ± F 递增">T_F ± F 递增</a>，两项递增。它们有界，且由 <a class="pn-xlink" data-xlink="lem.nbv-variation" href="lem.nbv-variation.html" title="全变差的规范有界变差性质">全变差的规范有界变差性质</a> 得右连续和负无穷处的零极限。由 <a class="pn-xlink" data-xlink="thm.ls-exists" href="thm.ls-exists.html" title="分布函数与 Borel 测度的对应">Lebesgue–Stieltjes 定理</a>，各项唯一对应一个<a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度">有限正测度</a>，作同样的线性组合就得到 <span class="mx">$\mu_F$</span>。</p><p><strong>唯一性。</strong> <a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">有限复测度</a>由各左半直线上的值决定，因为由差与极限得到一切<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">半开区间</a>、尾射线及其有限不交并的值。将所有有限端点排序作共同细分，便知这些有限并构成<a class="pn-xlink" data-xlink="def.set-ring" href="def.set-ring.html" title="集合环与集合代数">集合代数</a>，由 <a class="pn-xlink" data-xlink="prop.borel-half-open" href="prop.borel-half-open.html" title="实轴的半开区间生成 Borel 族">实轴的半开区间生成 Borel 族</a> 知它生成 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel 族</a>。有限复测度可分为四个有限正测度的线性组合，故沿<a class="pn-xlink" data-xlink="prop.measure-basic" href="prop.measure-basic.html" title="测度的基本性质">两种单调列</a>均有连续性。这样，两测度取值相等的集构成<a class="pn-xlink" data-xlink="def.monotone-class" href="def.monotone-class.html" title="单调类">单调类</a>，由 <a class="pn-xlink" data-xlink="cor.algebra-monotone-class" href="cor.algebra-monotone-class.html" title="集合代数生成的单调类">集合代数生成的单调类</a> 即得唯一性。</p><p><strong><a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差">全变差</a>。</strong> 令 <span class="mx">$\nu=\mu_{T_F}$</span>。任一以 <span class="mx">$x$</span> 为终点的分割上，增量的模之和不超过 <a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差"><span class="mx">$|\mu_F|((-\infty,x])$</span></a>，故 <span class="mx">$\nu((-\infty,x])\le|\mu_F|((-\infty,x])$</span>。反向先在半开区间 <a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间"><span class="mx">$I=(a,b]$</span></a> 上用 <span class="mx">$|F(b)-F(a)|\le T_F(b)-T_F(a)$</span> 得 <span class="mx">$|\mu_F(I)|\le\nu(I)$</span>。取极限并对有限不交并用三角不等式，得同一不等式在上述代数上成立。保持不等式的集合仍为单调类，故此界对所有 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel 集</a>成立。对任意 Borel 集的有限或可数<a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差">可测分割</a>求和再取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>，得 <a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差"><span class="mx">$|\mu_F|\le\nu$</span></a>。两者在每条左半直线上相等，由唯一性即得结论。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.nbv-variation-tail">
+  <div class="edge-line"><span class="edge-head"><a href="prop.variation-additive.html">全变差的区间可加性</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><a class="edge-perma" href="../proofs/imp.nbv-variation-tail.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用分割的首段估计两端极限</div>
+<div data-conclusion="lem.nbv-variation"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$F \in BV$</span></a>。则</p><ul><li><a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(-\infty) = 0$</span></a>；</li><li>若 <span class="mx">$F$</span> <strong><a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数">右连续</a></strong>，则 <span class="mx">$T_F$</span> 也右连续，因而 <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数"><span class="mx">$T_F\in NBV$</span></a>。</li></ul></div></div>
+  <div class="proof"><p>固定 <span class="mx">$x$</span>，取以 <span class="mx">$x$</span> 为终点、变差和大于 <span class="mx">$T_F(x)-\varepsilon$</span> 的分割，记起点为 <span class="mx">$a$</span>。任意以 <span class="mx">$a$</span> 为终点的分割可接在其前，故 <span class="mx">$T_F(y)\le T_F(a)\le\varepsilon$</span> 对 <span class="mx">$y\le a$</span> 成立。于是 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(-\infty)=0$</span></a>。</p><p>若 <span class="mx">$F$</span> 右连续，取 <span class="mx">$b&gt;x$</span> 充分近使 <span class="mx">$|F(t)-F(x)|&lt;\varepsilon$</span> 对 <span class="mx">$x&lt;t\le b$</span> 成立。任一 <a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间"><span class="mx">$[x,b]$</span></a> 分割的首段终点记为 <span class="mx">$t$</span>。首段变差小于 <span class="mx">$\varepsilon$</span>，余下的变差和不超过 <span class="mx">$T_F(b)-T_F(t)\le T_F(b)-T_F(x+)$</span>。取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>得 <span class="mx">$T_F(b)-T_F(x)\le\varepsilon+T_F(b)-T_F(x+)$</span>。消去 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(b)$</span></a> 并令 <span class="mx">$\varepsilon\downarrow0$</span>，即得右连续。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.lem.nbv-variation-bounded-variation">
+  <div class="edge-line"><span class="edge-head"><a href="def.bounded-variation.html">有界变差函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论中的<a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数">全变差函数</a>由分割和的上确界定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.nbv-lemma">
+  <div class="edge-line"><span class="edge-head"><a href="def.nbv.html">规范有界变差函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原函数右连续时，<a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数">全变差函数</a>右连续且在负无穷处极限为零。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Folland, Real Analysis, 2nd ed., Lemma 3.28, p. 104</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">20 个</span></h2><ul class="sibs"><li><a href="def.ac-function.html">绝对连续函数</a><span class="lay">layer 20</span></li><li><a href="def.bounded-variation.html">有界变差函数</a><span class="lay">layer 20</span></li><li><a href="def.nbv.html">规范有界变差函数</a><span class="lay">layer 21</span></li><li><a href="lem.ac-subset-bv.html">绝对连续蕴含有界变差</a><span class="lay">layer 21</span></li><li><a href="lem.variation-monotone.html">T_F ± F 递增</a><span class="lay">layer 21</span></li><li><a href="prop.bv-extension.html">有界变差函数的限制与常值延拓</a><span class="lay">layer 21</span></li><li><a href="prop.variation-additive.html">全变差的区间可加性</a><span class="lay">layer 21</span></li><li><a href="thm.bv-jordan.html">有界变差函数的 Jordan 分解</a><span class="lay">layer 22</span></li><li><a href="prop.bv-oscillation.html">幂次振荡函数有界变差的临界指数</a><span class="lay">layer 36</span></li><li><a href="thm.borel-measure-nbv.html">测度与规范有界变差函数的一一对应</a><span class="lay">layer 36</span></li><li><a href="prop.bv-examples.html">有界变差函数的例子与基本性质</a><span class="lay">layer 37</span></li><li><a href="prop.nbv-atom.html">规范有界变差函数的跳跃与复测度的单点质量</a><span class="lay">layer 37</span></li><li><a href="prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a><span class="lay">layer 39</span></li><li><a href="prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a><span class="lay">layer 40</span></li><li><a href="thm.monotone-differentiable.html">单调函数几乎处处可导</a><span class="lay">layer 40</span></li><li><a href="cor.integral-is-ac-nbv.html">积分得到的函数绝对连续且规范有界变差</a><span class="lay">layer 41</span></li><li><a href="prop.bv-regularity.html">有界变差函数的正则性</a><span class="lay">layer 41</span></li><li><a href="prop.monotone-integral-derivative.html">递增函数的导数积分不等式</a><span class="lay">layer 41</span></li><li><a href="thm.ftc-lebesgue.html">微积分基本定理（Lebesgue 版）</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=lem.nbv-variation">在星图里打开「全变差的规范有界变差性质」</a>　·　
+      <a href="../browse/analysis.bv.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="lem.nbv-variation.md">Markdown 原文</a>　·　
+      <a href="lem.nbv-variation.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>lem.nbv-variation</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

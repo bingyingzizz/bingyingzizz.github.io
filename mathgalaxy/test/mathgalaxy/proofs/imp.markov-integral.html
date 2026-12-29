@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>以示性函数从下估计被积函数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：简单函数的积分 + 非负积分的单调性与零集不变性 ⟹ Markov 不等式。令 A={h≥ t} ，则 tmathbf1A≤ h 。两边积分得 tμ(A)≤∫ h dμ ，除以 t 即得。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.markov-integral.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measurable.html#proofs">可测函数与收敛</a><span class="sep">›</span><span aria-current="page">imp.markov-integral</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.markov-integral</code></p>
+  <h1>以示性函数从下估计被积函数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.integral-simple.html">简单函数的积分</a> <span class="op">+</span> <a href="../nodes/prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="op">⟹</span> <a href="../nodes/prop.markov-integral.html">Markov 不等式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.integral-simple.html">简单函数的积分</a> <span class="an-en" lang="en">Integral of a simple function</span> <code>def.integral-simple</code>
+  <div class="an-stm"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。设 <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.html" title="非负可测函数类"><span class="mx">$\varphi\in L^+$</span></a> 是非负有限值<a class="pn-xlink" data-xlink="def.simple-function" href="../nodes/def.simple-function.html" title="简单函数">简单函数</a>，写成 <a class="pn-xlink" data-xlink="def.simple-function" href="../nodes/def.simple-function.html" title="简单函数"><span class="mx">$\varphi=\sum_{j=1}^n a_j\chi_{E_j}$</span></a>，其中 <span class="mx">$a_j\in[0,\infty)$</span>，<a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数"><span class="mx">$E_j\in\mathcal M$</span></a> 两两不交。未被这些集合覆盖的部分视作零值层。定义</p><div class="mx mx-d" data-mg-linked-tex="\int\varphi\,d\mu:=\sum_{j=1}^n a_j\href{../nodes/def.measure.html}{\mu(E_j)}." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.measure.html&quot;,&quot;target&quot;:&quot;def.measure&quot;}]">$$\int\varphi\,d\mu:=\sum_{j=1}^n a_j\mu(E_j).$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="an-en" lang="en">Monotonicity and null-set invariance of nonnegative integrals</span> <code>prop.nonnegative-integral-order</code>
+  <div class="an-stm"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。若 <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.html" title="非负可测函数类"><span class="mx">$f,g\in L^+$</span></a> 且 <span class="mx">$f\le g$</span> <a class="pn-xlink" data-xlink="def.ae" href="../nodes/def.ae.html" title="几乎处处">几乎处处</a>成立，则 <span class="mx">$\int f\le\int g$</span>。几乎处处相等时积分相同。若<a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">可测集</a> <span class="mx">$E\in\mathcal M$</span> 且 <a class="pn-xlink" data-xlink="def.null-set" href="../nodes/def.null-set.html" title="零集"><span class="mx">$\mu(E)=0$</span></a>，则 <a class="pn-xlink" data-xlink="def.integral-over-set" href="../nodes/def.integral-over-set.html" title="集合上的积分"><span class="mx">$\int_E f=0$</span></a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.markov-integral.html">Markov 不等式</a> <span class="an-en" lang="en">Markov's inequality</span> <code>prop.markov-integral</code>
+  <div class="an-stm"><div data-conclusion="prop.markov-integral"><div lang="zh-CN"><p>若 <span class="mx">$h$</span> 为<a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.html" title="非负可测函数类">非负可测函数</a>，<span class="mx">$t&gt;0$</span>，则</p><div class="mx mx-d">$$\mu(\{h\ge t\})\le t^{-1}\int h\,d\mu.$$</div><p>允许<a class="pn-xlink" data-xlink="def.integral-nonneg" href="../nodes/def.integral-nonneg.html" title="非负函数的积分">积分</a>为正无穷。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.markov-integral"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx">$h$</span> is a <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.en.html" title="the class of non-negative measurable functions">nonnegative measurable function</a> and <span class="mx">$t&gt;0$</span>, then</p><div class="mx mx-d">$$\mu(\{h\ge t\})\le t^{-1}\int h\,d\mu.$$</div><p>The <a class="pn-xlink" data-xlink="def.integral-nonneg" href="../nodes/def.integral-nonneg.en.html" title="integral of a non-negative function">integral</a> may be positive infinity.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Use a scaled indicator function to bound the integrand from below</h3><div class="proof" lang="en"><p>Set <span class="mx">$A=\{h\ge t\}$</span>, so <a class="pn-xlink" data-xlink="def.number-function" href="../nodes/def.number-function.en.html" title="function"><span class="mx">$t\mathbf1_A\le h$</span></a>. Integrating both sides gives <span class="mx">$t\mu(A)\le\int h\,d\mu$</span>; divide by <span class="mx">$t$</span> to obtain the result.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>令 <span class="mx">$A=\{h\ge t\}$</span>，则 <a class="pn-xlink" data-xlink="def.number-function" href="../nodes/def.number-function.html" title="函数"><span class="mx">$t\mathbf1_A\le h$</span></a>。<a class="pn-xlink" data-xlink="prop.nonnegative-integral-order" href="../nodes/prop.nonnegative-integral-order.html" title="非负积分的单调性与零集不变性">两边积分</a>得 <span class="mx">$t\mu(A)\le\int h\,d\mu$</span>，除以 <span class="mx">$t$</span> 即得。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.markov-integral">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.markov-integral.html#e-imp.markov-integral">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measurable.html#proofs">可测函数与收敛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.markov-integral.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

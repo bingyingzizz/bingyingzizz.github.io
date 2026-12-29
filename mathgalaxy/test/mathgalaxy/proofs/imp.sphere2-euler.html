@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从正四面体边界径向投影 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：球面 S² + 连续双射的同胚判据 + Euler 示性数 ⟹ 二维球面的 Euler 示性数。将正四面体的中心置于原点。因四面体有界、凸且原点在内部，每条从原点出发的射线在其中截出以原点起始的闭线段，除远端外各点都是内点。故边界到 ex.sphere 的径向投影 x↦ x/|x|…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.sphere2-euler.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.surfaces.html#proofs">曲面的地形</a><span class="sep">›</span><span aria-current="page">imp.sphere2-euler</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sphere2-euler</code></p>
+  <h1>从正四面体边界径向投影</h1>
+  <p class="pf-rel big"><a href="../nodes/ex.sphere.html">球面 S²</a> <span class="op">+</span> <a href="../nodes/prop.homeomorphism-criteria.html">连续双射的同胚判据</a> <span class="op">+</span> <a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> <span class="op">⟹</span> <a href="../nodes/prop.sphere2-euler.html">二维球面的 Euler 示性数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.sphere.html">球面 S²</a> <span class="an-en" lang="en">2-sphere</span> <code>ex.sphere</code>
+  <div class="an-stm"><p>在 <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面">单位球面</a> 中取 <span class="mx">$n=2$</span>，得到带<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>的<strong>二维球面</strong></p><div class="mx mx-d">$$S^2=\{(x,y,z)\in\mathbb R^3:x^2+y^2+z^2=1\}.$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.homeomorphism-criteria.html">连续双射的同胚判据</a> <span class="an-en" lang="en">Homeomorphism criteria for continuous bijections</span> <code>prop.homeomorphism-criteria</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续双射</a> <span class="mx">$f:X\to Y$</span> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="../nodes/def.homeomorphism.html" title="同胚">同胚</a>当且仅当它是<a class="pn-xlink" data-xlink="def.open-map" href="../nodes/def.open-map.html" title="开映射">开映射</a>，也当且仅当它是<a class="pn-xlink" data-xlink="def.closed-map" href="../nodes/def.closed-map.html" title="闭映射">闭映射</a>。若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧</a>且 <span class="mx">$Y$</span> 为 <a class="pn-xlink" data-xlink="def.hausdorff" href="../nodes/def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>，则 <span class="mx">$f$</span> 必为同胚。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> <span class="an-en" lang="en">Euler characteristic</span> <code>thm.euler-characteristic</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是有限<a class="pn-xlink" data-xlink="def.simplicial-complex" href="../nodes/def.simplicial-complex.html" title="单纯复形">单纯复形</a>，<span class="mx">$\alpha_p$</span> 是 <span class="mx">$p$</span> 维单形数，<span class="mx" data-mg-linked-tex="\href{../nodes/def.betti-number.html}{\beta_p}=\href{../nodes/def.abelian-group-rank.html}{\operatorname{rank}}\href{../nodes/def.simplicial-homology.html}{H_p(K;\mathbb Z)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.betti-number.html&quot;,&quot;target&quot;:&quot;def.betti-number&quot;},{&quot;href&quot;:&quot;../nodes/def.abelian-group-rank.html&quot;,&quot;target&quot;:&quot;def.abelian-group-rank&quot;},{&quot;href&quot;:&quot;../nodes/def.simplicial-homology.html&quot;,&quot;target&quot;:&quot;def.simplicial-homology&quot;}]">$\beta_p=\operatorname{rank}H_p(K;\mathbb Z)$</span> 是第 <span class="mx">$p$</span> 个<a class="pn-xlink" data-xlink="def.betti-number" href="../nodes/def.betti-number.html" title="Betti 数">单纯 Betti 数</a>。则</p><div class="mx mx-d">$$\chi(K):=\sum_{p\ge 0}(-1)^p\alpha_p=\sum_{p\ge 0}(-1)^p\beta_p.$$</div><p>由<a class="pn-xlink" data-xlink="thm.simplicial-singular-comparison" href="../nodes/thm.simplicial-singular-comparison.html" title="单纯同调与奇异同调的比较">同调比较</a>，右端也等于<a class="pn-xlink" data-xlink="def.simplicial-complex" href="../nodes/def.simplicial-complex.html" title="单纯复形">几何实现</a>的整<a class="pn-xlink" data-xlink="def.singular-homology" href="../nodes/def.singular-homology.html" title="奇异同调群">奇异同调</a>秩的交错和。因此它只依赖于实现的<a class="pn-xlink" data-xlink="def.homotopy-maps" href="../nodes/def.homotopy-maps.html" title="映射同伦">同伦型</a>，特别地与有限剖分的选择无关。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sphere2-euler.html">二维球面的 Euler 示性数</a> <span class="an-en" lang="en">Euler characteristic of the 2-sphere</span> <code>prop.sphere2-euler</code>
+  <div class="an-stm"><div data-conclusion="prop.sphere2-euler"><div lang="zh-CN"><p><span class="mx" data-mg-linked-tex="\href{../nodes/thm.euler-characteristic.html}{\chi}(\href{../nodes/ex.sphere.html}{S^2})=2" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/thm.euler-characteristic.html&quot;,&quot;target&quot;:&quot;thm.euler-characteristic&quot;},{&quot;href&quot;:&quot;../nodes/ex.sphere.html&quot;,&quot;target&quot;:&quot;ex.sphere&quot;}]">$\chi(S^2)=2$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.sphere2-euler"><strong>Conclusion</strong><div lang="en"><p><span class="mx" data-mg-linked-tex="\href{../nodes/thm.euler-characteristic.en.html}{\chi}(\href{../nodes/ex.sphere.en.html}{S^2})=2" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/thm.euler-characteristic.en.html&quot;,&quot;target&quot;:&quot;thm.euler-characteristic&quot;},{&quot;href&quot;:&quot;../nodes/ex.sphere.en.html&quot;,&quot;target&quot;:&quot;ex.sphere&quot;}]">$\chi(S^2)=2$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Radial projection from the boundary of a regular tetrahedron</h3><div class="proof" lang="en"><p>Place the center of the regular tetrahedron at the origin. Since the tetrahedron is bounded and convex with the origin in its interior, each ray from the origin meets it in a closed segment beginning at the origin, with every point except its far endpoint in the interior. Thus radial projection from the boundary to <a class="pn-xlink" data-xlink="ex.sphere" href="../nodes/ex.sphere.en.html" title="2-sphere">2-sphere</a>, given by <span class="mx">$x\mapsto x/\|x\|$</span>, is a continuous bijection. The boundary is a finite union of compact triangles and the sphere is Hausdorff, so by <a class="pn-xlink" data-xlink="prop.homeomorphism-criteria" href="../nodes/prop.homeomorphism-criteria.en.html" title="Criteria for a continuous bijection to be a homeomorphism">Criteria for a continuous bijection to be a homeomorphism</a> the map is a homeomorphism. By <a class="pn-xlink" data-xlink="thm.euler-characteristic" href="../nodes/thm.euler-characteristic.en.html" title="Euler characteristic">Euler characteristic</a>, <span class="mx">$\chi(S^2)=4-6+4=2$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>将正四面体的中心置于原点。因四面体有界、凸且原点在内部，每条从原点出发的射线在其中截出以原点起始的闭线段，除远端外各点都是内点。故边界到 <a class="pn-xlink" data-xlink="ex.sphere" href="../nodes/ex.sphere.html" title="球面 S²">球面 S²</a> 的径向投影 <span class="mx">$x\mapsto x/\|x\|$</span> 为连续双射。边界是有限个紧三角形的并，球面为 Hausdorff 空间，故由 <a class="pn-xlink" data-xlink="prop.homeomorphism-criteria" href="../nodes/prop.homeomorphism-criteria.html" title="连续双射的同胚判据">连续双射的同胚判据</a> 此映射是同胚。由 <a class="pn-xlink" data-xlink="thm.euler-characteristic" href="../nodes/thm.euler-characteristic.html" title="Euler 示性数">Euler 示性数</a> 得 <span class="mx">$\chi(S^2)=4-6+4=2$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sphere2-euler">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.sphere2-euler.html#e-imp.sphere2-euler">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.surfaces.html#proofs">曲面的地形 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sphere2-euler.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

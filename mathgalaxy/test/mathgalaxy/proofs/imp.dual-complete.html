@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>取值空间为标量域 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：B(E,F) 完备 + Cauchy 收敛准则 ⟹ 连续对偶空间完备。实数 Cauchy 列收敛，复数 Cauchy 列的实部与虚部分别收敛，故标量域 mathbb K 完备。在有界算子空间完备定理中取 F=mathbb K ，得到 B(E,mathbb K)=E^ 完备。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.dual-complete.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.dual-complete</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dual-complete</code></p>
+  <h1>取值空间为标量域</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="op">⟹</span> <a href="../nodes/prop.dual-complete.html">连续对偶空间完备</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a> <span class="an-en" lang="en">Bounded operators form a Banach space</span> <code>thm.bounded-operators-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> <a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.html" title="赋范空间">赋范</a>、<span class="mx">$F$</span> Banach。则 <a class="pn-xlink" data-xlink="def.bounded-operator" href="../nodes/def.bounded-operator.html" title="有界线性算子"><span class="mx">$(B(E, F), \|\cdot\|)$</span></a> 是 <a class="pn-xlink" data-xlink="def.banach-space" href="../nodes/def.banach-space.html" title="Banach 空间">Banach 空间</a>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="an-en" lang="en">Cauchy criterion</span> <code>thm.cauchy-criterion</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>列 <span class="mx">$\{x_n\}$</span> <a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限">收敛</a>（到某个实数），当且仅当它是 <a class="pn-xlink" data-xlink="def.cauchy-sequence" href="../nodes/def.cauchy-sequence.html" title="Cauchy 列">Cauchy 列</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.dual-complete.html">连续对偶空间完备</a> <span class="an-en" lang="en">The continuous dual of a normed space is complete</span> <code>prop.dual-complete</code>
+  <div class="an-stm"><div data-conclusion="prop.dual-complete"><div lang="zh-CN"><p>任意实或复<a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.html" title="赋范空间">赋范空间</a> <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.dual-banach" href="../nodes/def.dual-banach.html" title="连续对偶空间">连续对偶</a> <a class="pn-xlink" data-xlink="def.dual-banach" href="../nodes/def.dual-banach.html" title="连续对偶空间"><span class="mx">$E^*$</span></a> 在<a class="pn-xlink" data-xlink="def.bounded-operator" href="../nodes/def.bounded-operator.html" title="有界线性算子">算子范数</a>下都是 <a class="pn-xlink" data-xlink="def.banach-space" href="../nodes/def.banach-space.html" title="Banach 空间">Banach 空间</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.dual-complete"><strong>Conclusion</strong><div lang="en"><p>For any real or complex <a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.en.html" title="Normed Space">normed space</a> <span class="mx">$E$</span>, its <a class="pn-xlink" data-xlink="def.dual-banach" href="../nodes/def.dual-banach.en.html" title="the continuous dual space">continuous dual</a> <a class="pn-xlink" data-xlink="def.dual-banach" href="../nodes/def.dual-banach.en.html" title="the continuous dual space"><span class="mx">$E^*$</span></a> is a <a class="pn-xlink" data-xlink="def.banach-space" href="../nodes/def.banach-space.en.html" title="Banach Space">Banach space</a> in the <a class="pn-xlink" data-xlink="def.bounded-operator" href="../nodes/def.bounded-operator.en.html" title="bounded operator and operator norm">operator norm</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Taking the scalar field as the codomain</h3><div class="proof" lang="en"><p><a class="pn-xlink" data-xlink="def.cauchy-sequence" href="../nodes/def.cauchy-sequence.en.html" title="Cauchy sequence">Real Cauchy sequences</a> converge, and the real and imaginary parts of <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="../nodes/def.metric-cauchy-sequence.en.html" title="Cauchy sequence in a metric space">complex Cauchy sequences</a> converge separately, so the <a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.en.html" title="field">scalar field</a> <span class="mx">$\mathbb K$</span> is <a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.en.html" title="complete">complete</a>. In the <a class="pn-xlink" data-xlink="thm.bounded-operators-banach" href="../nodes/thm.bounded-operators-banach.en.html" title="bounded operators form a Banach space">theorem on completeness of bounded operator spaces</a>, take <span class="mx">$F=\mathbb K$</span> to obtain completeness of <span class="mx" data-mg-linked-tex="\href{../nodes/def.bounded-operator.en.html}{B(E,\mathbb K)}=\href{../nodes/def.dual-banach.en.html}{E^*}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.bounded-operator.en.html&quot;,&quot;target&quot;:&quot;def.bounded-operator&quot;},{&quot;href&quot;:&quot;../nodes/def.dual-banach.en.html&quot;,&quot;target&quot;:&quot;def.dual-banach&quot;}]">$B(E,\mathbb K)=E^*$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="def.cauchy-sequence" href="../nodes/def.cauchy-sequence.html" title="Cauchy 列">实数 Cauchy 列</a>收敛，<a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="../nodes/def.metric-cauchy-sequence.html" title="度量 Cauchy 列">复数 Cauchy 列</a>的实部与虚部分别收敛，故<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">标量域</a> <span class="mx">$\mathbb K$</span> <a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.html" title="完备">完备</a>。在<a class="pn-xlink" data-xlink="thm.bounded-operators-banach" href="../nodes/thm.bounded-operators-banach.html" title="B(E,F) 完备">有界算子空间完备定理</a>中取 <span class="mx">$F=\mathbb K$</span>，得到 <span class="mx" data-mg-linked-tex="\href{../nodes/def.bounded-operator.html}{B(E,\mathbb K)}=\href{../nodes/def.dual-banach.html}{E^*}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.bounded-operator.html&quot;,&quot;target&quot;:&quot;def.bounded-operator&quot;},{&quot;href&quot;:&quot;../nodes/def.dual-banach.html&quot;,&quot;target&quot;:&quot;def.dual-banach&quot;}]">$B(E,\mathbb K)=E^*$</span> 完备。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dual-complete">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.dual-complete.html#e-imp.dual-complete">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dual-complete.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

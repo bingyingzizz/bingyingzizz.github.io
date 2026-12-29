@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>将 Cauchy 列的尾部放进紧邻域的平移 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：局部域 + 紧的三个等价刻画 ⟹ 局部域的完备性。由 def.local-valued-field，零有紧邻域 C ，取 ε0 使 B(0,ε)⊆ C 。若 (xn) 是 Cauchy 列，则存在 N ，使得对每个 n≥ N 都有 |xn-xN|&lt;ε 。所以尾部落在 xN+C 中。…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.local-field-complete.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.local-field-complete</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.local-field-complete</code></p>
+  <h1>将 Cauchy 列的尾部放进紧邻域的平移</h1>
+  <p class="pf-rel big"><a href="../nodes/def.local-valued-field.html">局部域</a> <span class="op">+</span> <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="op">⟹</span> <a href="../nodes/prop.local-field-complete.html">局部域的完备性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.local-valued-field.html">局部域</a> <span class="an-en" lang="en">Local field</span> <code>def.local-valued-field</code>
+  <div class="an-stm"><p>若域 <span class="mx">$F$</span> 配备一个非平凡<a class="pn-xlink" data-xlink="def.absolute-value" href="../nodes/def.absolute-value.html" title="域上的绝对值">绝对值</a> <span class="mx">$|\cdot|$</span>，且由<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">距离</a> <span class="mx">$d(x,y)=|x-y|$</span> 诱导的拓扑使 <span class="mx">$F$</span> 成为<a class="pn-xlink" data-xlink="def.locally-compact-space" href="../nodes/def.locally-compact-space.html" title="局部紧空间">局部紧空间</a>，则称该赋值域为局部域。若该绝对值满足<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="../nodes/def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">强三角不等式</a>，则称为非 Archimedes 局部域，否则称为 Archimedes 局部域。这里非平凡指存在非零 <span class="mx">$x$</span> 使 <span class="mx">$|x|\ne1$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="an-en" lang="en">Compactness in metric spaces: three equivalent characterizations</span> <code>thm.metric-compact-equiv</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">距离空间</a>，度量记作 <span class="mx">$d$</span>。则以下三条<strong>彼此等价</strong>：</p><ul><li>(a) <span class="mx">$X$</span> <strong><a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧</a></strong>：每个<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>有<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>；</li><li>(b) <span class="mx">$X$</span> <strong><a class="pn-xlink" data-xlink="def.sequentially-compact" href="../nodes/def.sequentially-compact.html" title="列紧">列紧</a></strong>：每个序列都有<a class="pn-xlink" data-xlink="def.metric-convergence" href="../nodes/def.metric-convergence.html" title="度量收敛">收敛</a>（于 <span class="mx">$X$</span> 中）的子列；</li><li>(c) <span class="mx">$X$</span> <strong><a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.html" title="完备">完备</a>且<a class="pn-xlink" data-xlink="def.totally-bounded" href="../nodes/def.totally-bounded.html" title="全有界">全有界</a></strong>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.local-field-complete.html">局部域的完备性</a> <span class="an-en" lang="en">Completeness of local fields</span> <code>prop.local-field-complete</code>
+  <div class="an-stm"><div data-conclusion="prop.local-field-complete"><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.local-valued-field" href="../nodes/def.local-valued-field.html" title="局部域">局部域</a> <span class="mx">$F$</span> 关于<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">距离</a> <span class="mx">$d(x,y)=|x-y|$</span> 都是<a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.html" title="完备">完备</a>的。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.local-field-complete"><strong>Conclusion</strong><div lang="en"><p>Every local field <span class="mx">$F$</span> is complete for the metric <span class="mx">$d(x,y)=|x-y|$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Place the tail of a Cauchy sequence in a translate of a compact neighborhood</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.local-valued-field" href="../nodes/def.local-valued-field.en.html" title="Local field">Local field</a>, zero has a compact neighborhood <span class="mx">$C$</span>. Choose <span class="mx">$\varepsilon&gt;0$</span> with <span class="mx">$B(0,\varepsilon)\subseteq C$</span>. If <span class="mx">$(x_n)$</span> is a Cauchy sequence, some <span class="mx">$N$</span> satisfies <span class="mx">$|x_n-x_N|&lt;\varepsilon$</span> for every <span class="mx">$n\ge N$</span>. Thus the tail lies in <span class="mx">$x_N+C$</span>.</p><p>Translation preserves distance, so <span class="mx">$x_N+C$</span> is compact. By <a class="pn-xlink" data-xlink="thm.metric-compact-equiv" href="../nodes/thm.metric-compact-equiv.en.html" title="Metric compactness criteria">Metric compactness criteria</a>, it is complete as a <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space">metric space</a>. The tail converges there, and the original sequence therefore converges in <span class="mx">$F$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.local-valued-field" href="../nodes/def.local-valued-field.html" title="局部域">局部域</a>，零有<a class="pn-xlink" data-xlink="def.locally-compact-space" href="../nodes/def.locally-compact-space.html" title="局部紧空间">紧邻域</a> <span class="mx">$C$</span>，取 <span class="mx">$\varepsilon&gt;0$</span> 使 <span class="mx">$B(0,\varepsilon)\subseteq C$</span>。若 <span class="mx">$(x_n)$</span> 是 <a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.html" title="完备">Cauchy 列</a>，则存在 <span class="mx">$N$</span>，使得对每个 <span class="mx">$n\ge N$</span> 都有 <span class="mx">$|x_n-x_N|&lt;\varepsilon$</span>。所以尾部落在 <span class="mx">$x_N+C$</span> 中。</p><p>平移保持<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">距离</a>，故 <span class="mx">$x_N+C$</span> <a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧</a>。由 <a class="pn-xlink" data-xlink="thm.metric-compact-equiv" href="../nodes/thm.metric-compact-equiv.html" title="紧的三个等价刻画">紧的三个等价刻画</a>，它作为<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>是<a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.html" title="完备">完备</a>的。列的尾部在其中收敛，故原列也在 <span class="mx">$F$</span> 中收敛。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.local-field-complete">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.local-field-complete.html#e-imp.local-field-complete">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.local-field-complete.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

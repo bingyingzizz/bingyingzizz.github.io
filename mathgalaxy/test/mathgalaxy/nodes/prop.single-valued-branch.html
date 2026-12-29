@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全纯对数分支的原函数与闭路积分判据（criterion for a single-valued branch） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 D⊆mathbb C 为区域。单值支的定义见 def.branch。 以下假设 0∉ D 。对对数（ F(z) = { w : e^w = z } ）下列三条等价： log 在 D 上存在全纯单值支； 1/z 在 D 上有原函数； 对 D 中每条分段光滑闭曲线 γ 都有 displaystyleointγ (… · English: criterion for a single-valued branch">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.single-valued-branch.html">
+<link rel="alternate" type="text/markdown" href="prop.single-valued-branch.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.single-valued-branch.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.single-valued-branch.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.single-valued-branch.html">
+<link rel="alternate" hreflang="x-default" href="prop.single-valued-branch.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="全纯对数分支的原函数与闭路积分判据（criterion for a single-valued branch） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 D⊆mathbb C 为区域。单值支的定义见 def.branch。 以下假设 0∉ D 。对对数（ F(z) = { w : e^w = z } ）下列三条等价： log 在 D 上存在全纯单值支； 1/z 在 D 上有原函数； 对 D 中每条分段光滑闭曲线 γ 都有 displaystyleointγ (… · English: criterion for a single-valued branch">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.single-valued-branch.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3E7FB8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.single-valued-branch.html#concept","name":"单值支的存在判据","alternateName":"criterion for a single-valued branch","description":"设 D⊆mathbb C 为区域。单值支的定义见 def.branch。 以下假设 0∉ D 。对对数（ F(z) = { w : e^w = z } ）下列三条等价： log 在 D 上存在全纯单值支； 1/z 在 D 上有原函数； 对 D 中每条分段光滑闭曲线 γ 都有 displaystyleointγ (…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.single-valued-branch.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"复变函数, 多值函数, 分支, 单值支, 原函数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"复变函数基础","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html"},{"@type":"ListItem","position":4,"name":"单值支的存在判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.single-valued-branch.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3E7FB8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html">复变函数基础</a><span class="sep">›</span><span aria-current="page">单值支的存在判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.single-valued-branch.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>单值支的存在判据<span class="en" lang="en">criterion for a single-valued branch</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.single-valued-branch">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.single-valued-branch.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">全纯对数分支的原函数与闭路积分判据</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 43</li><li>复变函数</li><li>复变函数基础</li></ul>
+    <p class="idline"><code>prop.single-valued-branch</code> · 复变函数 · 多值函数 · 分支 · 单值支 · 原函数</p>
+    <p class="aka"><span class="aka-k">又称</span>单值支的存在判据</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$D\subseteq\mathbb C$</span> 为区域。单值支的定义见 <a class="pn-xlink" data-xlink="def.branch" href="def.branch.html" title="多值函数与分支">多值函数与分支</a>。</p><p>以下假设 <span class="mx">$0\notin D$</span>。对<strong>对数</strong>（<span class="mx">$F(z) = \{\, w : e^{w} = z \,\}$</span>）下列三条等价：</p><ol><li value="1"><a class="pn-xlink" data-xlink="def.logarithm-branch" href="def.logarithm-branch.html" title="对数与幂的分支"><span class="mx">$\log$</span></a> 在 <span class="mx">$D$</span> 上存在<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>单值支；</li><li value="2"><span class="mx">$1/z$</span> 在 <span class="mx">$D$</span> 上有<a class="pn-xlink" data-xlink="def.holomorphic-primitive" href="def.holomorphic-primitive.html" title="复原函数">原函数</a>；</li><li value="3">对 <span class="mx">$D$</span> 中每条分段光滑闭曲线 <span class="mx">$\gamma$</span> 都有 <span class="mx">$\displaystyle\oint_{\gamma} \frac{\mathrm{d}z}{z} = 0$</span>。</li></ol>
+  </section>
+
+  <section class="sec"><h2>一般结论</h2><a href="prop.holomorphic-log-criterion.html">全纯对数存在判据</a></section><section class="sec"><h2>所属主题</h2><a href="def.branch.html">多值函数与分支</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.simply-connected" href="def.simply-connected.html" title="单连通">单连通</a>是充分条件：在避开原点的单连通区域上，<span class="mx">$1/z$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>，<a class="pn-xlink" data-xlink="def.contour-integral" href="def.contour-integral.html" title="复围道积分">闭路积分</a>为零。它并非必要条件，右半平面删去点 <span class="mx">$1$</span> 后不再单连通，仍可限制<a class="pn-xlink" data-xlink="def.logarithm-branch" href="def.logarithm-branch.html" title="对数与幂的分支">主值对数</a>。相反，环域 <span class="mx">$1&lt;|z|&lt;2$</span> 中沿正向圆 <span class="mx">$|z|=3/2$</span> 的积分为 <span class="mx">$2\pi i$</span>，所以无全纯对数分支。</p><p>一般无零点<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>的判据见 <a class="pn-xlink" data-xlink="prop.holomorphic-log-criterion" href="prop.holomorphic-log-criterion.html" title="全纯对数存在判据">全纯对数存在判据</a>，连续对数的全纯性见 <a class="pn-xlink" data-xlink="prop.continuous-log-holomorphic" href="prop.continuous-log-holomorphic.html" title="连续对数的全纯性">连续对数的全纯性</a>。复幂与开方的分支分别见 <a class="pn-xlink" data-xlink="prop.complex-power-global-branch" href="prop.complex-power-global-branch.html" title="复幂的全局分支">复幂的全局分支</a>、<a class="pn-xlink" data-xlink="prop.complex-root-branches-on-log-domain" href="prop.complex-root-branches-on-log-domain.html" title="具有对数区域的 n 次根分支">具有对数区域的 n 次根分支</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$D\subseteq\mathbb C$</span> be a domain. See <a class="pn-xlink" data-xlink="def.branch" href="def.branch.en.html" title="multivalued functions and branches">multivalued functions and branches</a> for the definition of a single-valued branch.</p><p>Assume henceforth that <span class="mx">$0\notin D$</span>. For the <strong>logarithm</strong> (<span class="mx">$F(z) = \{\, w : e^{w} = z \,\}$</span>), the following three conditions are equivalent.</p><ol><li value="1"><a class="pn-xlink" data-xlink="def.logarithm-branch" href="def.logarithm-branch.en.html" title="branches of the logarithm and of powers"><span class="mx">$\log$</span></a> admits a single-valued holomorphic branch on <span class="mx">$D$</span>.</li><li value="2"><span class="mx">$1/z$</span> has a primitive on <span class="mx">$D$</span>.</li><li value="3">In <span class="mx">$D$</span> every piecewise smooth closed curve <span class="mx">$\gamma$</span> satisfies <span class="mx">$\displaystyle\oint_{\gamma} \frac{\mathrm{d}z}{z} = 0$</span>.</li></ol><h3>Notes <span class="abs-state">draft</span></h3><p>Simple connectivity suffices. On a simply connected domain avoiding the origin, <span class="mx">$1/z$</span> is holomorphic and its integral around every closed contour vanishes. Simple connectivity is unnecessary, however. Removing the point <span class="mx">$1$</span> from the right half-plane destroys simple connectivity, yet the principal logarithm still restricts to the resulting domain. By contrast, in the annulus <span class="mx">$1&lt;|z|&lt;2$</span> the integral around the positively oriented circle <span class="mx">$|z|=3/2$</span> is <span class="mx">$2\pi i$</span>, so there is no holomorphic branch of the logarithm.</p><p>See <a class="pn-xlink" data-xlink="prop.holomorphic-log-criterion" href="prop.holomorphic-log-criterion.en.html" title="Criterion for the existence of a holomorphic logarithm">Criterion for the existence of a holomorphic logarithm</a> for the criterion for a general nowhere-zero <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.en.html" title="Holomorphic Function">holomorphic function</a> and <a class="pn-xlink" data-xlink="prop.continuous-log-holomorphic" href="prop.continuous-log-holomorphic.en.html" title="Holomorphy of continuous logarithms">Holomorphy of continuous logarithms</a> for holomorphy of a continuous logarithm. For branches of complex powers and roots, see <a class="pn-xlink" data-xlink="prop.complex-power-global-branch" href="prop.complex-power-global-branch.en.html" title="Global branches of complex powers">Global branches of complex powers</a> and <a class="pn-xlink" data-xlink="prop.complex-root-branches-on-log-domain" href="prop.complex-root-branches-on-log-domain.en.html" title="Branches of n-th roots on domains with a logarithm">Branches of n-th roots on domains with a logarithm</a>, respectively.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-e5.implication">
+  <div class="edge-line"><span class="edge-head"><a href="prop.holomorphic-log-criterion.html">全纯对数存在判据</a>、<a href="def.logarithm-branch.html">对数与幂的分支</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/e5.implication.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">令一般全纯对数判据中的函数为恒等函数</div>
+<div data-conclusion="prop.single-valued-branch"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$D\subseteq\mathbb C$</span> 为区域。单值支的定义见 <a class="pn-xlink" data-xlink="def.branch" href="def.branch.html" title="多值函数与分支">多值函数与分支</a>。</p><p>以下假设 <span class="mx">$0\notin D$</span>。对<strong>对数</strong>（<span class="mx">$F(z) = \{\, w : e^{w} = z \,\}$</span>）下列三条等价：</p><ol><li value="1"><a class="pn-xlink" data-xlink="def.logarithm-branch" href="def.logarithm-branch.html" title="对数与幂的分支"><span class="mx">$\log$</span></a> 在 <span class="mx">$D$</span> 上存在<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>单值支；</li><li value="2"><span class="mx">$1/z$</span> 在 <span class="mx">$D$</span> 上有<a class="pn-xlink" data-xlink="def.holomorphic-primitive" href="def.holomorphic-primitive.html" title="复原函数">原函数</a>；</li><li value="3">对 <span class="mx">$D$</span> 中每条分段光滑闭曲线 <span class="mx">$\gamma$</span> 都有 <span class="mx">$\displaystyle\oint_{\gamma} \frac{\mathrm{d}z}{z} = 0$</span>。</li></ol></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.logarithm-branch" href="def.logarithm-branch.html" title="对数与幂的分支">对数与幂的分支</a>，对数 <span class="mx">$\log z$</span> 的<a class="pn-xlink" data-xlink="def.logarithm-branch" href="def.logarithm-branch.html" title="对数与幂的分支">全纯单值支</a>正是满足 <span class="mx">$e^L=z$</span> 的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a> <span class="mx">$L$</span>。在 <a class="pn-xlink" data-xlink="prop.holomorphic-log-criterion" href="prop.holomorphic-log-criterion.html" title="全纯对数存在判据">全纯对数存在判据</a> 中取无零点全纯函数 <span class="mx">$h(z)=z$</span>（已假设 <span class="mx">$0\notin D$</span>），于是 <span class="mx">$h\prime/h=1/z$</span>。三条等价条件逐项成为本命题三条条件，<a class="pn-xlink" data-xlink="def.simply-connected" href="def.simply-connected.html" title="单连通">单连通</a>的充分性也直接继承。</p></div>
+  <div class="edge-note"><p>局部<a class="pn-xlink" data-xlink="def.holomorphic-logarithm" href="def.holomorphic-logarithm.html" title="全纯对数">全纯对数</a>总能在非零点附近选取。要将这些局部选取拼成整体单值支，还需沿区域中的每条分段光滑闭曲线积分 <span class="mx">$\mathrm dz/z$</span> 都得到零。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.branch-to-single-valued-branch">
+  <div class="edge-line"><span class="edge-head"><a href="def.branch.html">多值函数与分支</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从每点的全部对数值中选出一个相容的单值函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-single-valued-branch">
+  <div class="edge-line"><span class="edge-head"><a href="def.holomorphic.html">全纯函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所选的对数支必须在整个区域上全纯，局部选值还须能拼接。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.simply-connected-to-single-valued-branch">
+  <div class="edge-line"><span class="edge-head"><a href="def.simply-connected.html">单连通</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>区域避开原点且<a class="pn-xlink" data-xlink="def.simply-connected" href="def.simply-connected.html" title="单连通">单连通</a>时，恒等函数有整体全纯对数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.contour-integral-to-single-valued-branch">
+  <div class="edge-line"><span class="edge-head"><a href="def.contour-integral.html">复围道积分</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>检查倒数函数沿每条闭路的积分是否为零，以判别是否存在全局对数支。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q22-old-primitive">
+  <div class="edge-line"><span class="edge-head"><a href="def.holomorphic-primitive.html">复原函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用到<a class="pn-xlink" data-xlink="def.holomorphic-primitive" href="def.holomorphic-primitive.html" title="复原函数">复原函数</a>概念。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-single-valued-branch-analytic-continuation">
+  <div class="edge-line"><span class="edge-head"><a href="def.analytic-continuation.html">解析延拓</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在避开原点的平面区域内，从同一点的同一个对数函数芽沿道路作<a class="pn-xlink" data-xlink="def.analytic-continuation" href="def.analytic-continuation.html" title="解析延拓">解析延拓</a>。存在全纯单值对数支，当且仅当延拓到同一终点所得的芽与所选道路无关。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>王晓光《复变函数》，高等教育出版社，2025，§16.1</li><li>Ahlfors, Complex Analysis (3rd ed.), Ch. 2 §3.4; Ch. 4 §§2.1, 4.2</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">40 个</span></h2><ul class="sibs"><li><a href="def.riemann-sphere.html">扩充复平面与球极投影</a><span class="lay">layer 20</span></li><li><a href="def.mobius.html">分式线性变换</a><span class="lay">layer 21</span></li><li><a href="prop.stereographic-homeomorphism.html">球极投影是同胚</a><span class="lay">layer 21</span></li><li><a href="prop.stereographic-circle.html">球极投影保圆且共形</a><span class="lay">layer 22</span></li><li><a href="def.contour-integral.html">复围道积分</a><span class="lay">layer 23</span></li><li><a href="def.holomorphic.html">全纯函数</a><span class="lay">layer 24</span></li><li><a href="def.isolated-singularity.html">孤立奇点及其分类</a><span class="lay">layer 24</span></li><li><a href="def.biholomorphic.html">双全纯映射</a><span class="lay">layer 25</span></li><li><a href="def.branch.html">多值函数与分支</a><span class="lay">layer 25</span></li><li><a href="def.holomorphic-logarithm.html">全纯对数</a><span class="lay">layer 25</span></li><li><a href="def.holomorphic-primitive.html">复原函数</a><span class="lay">layer 25</span></li><li><a href="def.winding-number.html">绕数</a><span class="lay">layer 25</span></li><li><a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a><span class="lay">layer 25</span></li><li><a href="prop.complex-triangle.html">模长的三角不等式</a><span class="lay">layer 25</span></li><li><a href="def.complex-partial.html">复偏导数</a><span class="lay">layer 26</span></li><li><a href="def.logarithm-branch.html">对数与幂的分支</a><span class="lay">layer 26</span></li><li><a href="def.riemann-surface.html">Riemann 曲面</a><span class="lay">layer 26</span></li><li><a href="def.complex-elementary.html">复数初等函数</a><span class="lay">layer 27</span></li><li><a href="prop.wirtinger-expansion.html">Wirtinger 导数与实微分</a><span class="lay">layer 27</span></li><li><a href="prop.complex-partial-rules.html">复偏导数的运算法则</a><span class="lay">layer 28</span></li><li><a href="thm.cauchy-riemann.html">Cauchy–Riemann 方程</a><span class="lay">layer 28</span></li><li><a href="prop.conformal-iff.html">保角性</a><span class="lay">layer 29</span></li><li><a href="prop.extended-plane-compact.html">扩充复平面是紧的</a><span class="lay">layer 29</span></li><li><a href="prop.holomorphic-real-jacobian.html">复可微映射的实 Jacobi 行列式</a><span class="lay">layer 29</span></li><li><a href="prop.contour-length-estimate.html">围道积分长度估计</a><span class="lay">layer 31</span></li><li><a href="prop.contour-sum-estimate.html">围道积分的分割和与长度估计</a><span class="lay">layer 32</span></li><li><a href="prop.holomorphic-primitive-criterion.html">复原函数存在判据</a><span class="lay">layer 32</span></li><li><a href="ex.contour-1-over-z.html">∮dz/z</a><span class="lay">layer 33</span></li><li><a href="prop.complex-exp-polar.html">复指数的极坐标表示与周期</a><span class="lay">layer 36</span></li><li><a href="prop.complex-power-global-branch.html">复幂的全局分支</a><span class="lay">layer 37</span></li><li><a href="prop.exp-local-inverse.html">指数函数的局部逆</a><span class="lay">layer 37</span></li><li><a href="lem.cauchy-green.html">Cauchy–Green 恒等式</a><span class="lay">layer 38</span></li><li><a href="prop.continuous-log-holomorphic.html">连续对数的全纯性</a><span class="lay">layer 38</span></li><li><a href="prop.winding-integral.html">绕数的积分表示</a><span class="lay">layer 38</span></li><li><a href="prop.complex-root-branches-on-log-domain.html">具有对数区域的 n 次根分支</a><span class="lay">layer 39</span></li><li><a href="thm.winding-homotopy.html">绕数的同伦不变性</a><span class="lay">layer 40</span></li><li><a href="prop.winding-components.html">绕数在补集分支上恒定</a><span class="lay">layer 41</span></li><li><a href="prop.holomorphic-log-criterion.html">全纯对数存在判据</a><span class="lay">layer 42</span></li><li><a href="prop.univalent-inverse.html">全纯单射到像上双全纯</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.single-valued-branch">在星图里打开「单值支的存在判据」</a>　·　
+      <a href="../browse/analysis.complex.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.single-valued-branch.md">Markdown 原文</a>　·　
+      <a href="prop.single-valued-branch.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.single-valued-branch</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧致性定理：每个有限子集可满足 \implies 整个公式集可满足（compactness theorem） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 Γ 是任意一阶语言中的公式集。若 Γ 的每个有限子集都可满足，则 Γ 可满足，即有一个结构和一个赋值使 Γ 的全部公式同时成立。 等价地，若 Γ⊨φ ，则存在有限子集 Γ0⊆Γ 使 Γ0⊨φ 。 · English: compactness theorem">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.compactness.html">
+<link rel="alternate" type="text/markdown" href="thm.compactness.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.compactness.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.compactness.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.compactness.html">
+<link rel="alternate" hreflang="x-default" href="thm.compactness.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="紧致性定理：每个有限子集可满足 \implies 整个公式集可满足（compactness theorem） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 Γ 是任意一阶语言中的公式集。若 Γ 的每个有限子集都可满足，则 Γ 可满足，即有一个结构和一个赋值使 Γ 的全部公式同时成立。 等价地，若 Γ⊨φ ，则存在有限子集 Γ0⊆Γ 使 Γ0⊨φ 。 · English: compactness theorem">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.compactness.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#8A63E8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.compactness.html#concept","name":"紧致性定理","alternateName":"compactness theorem","description":"设 Γ 是任意一阶语言中的公式集。若 Γ 的每个有限子集都可满足，则 Γ 可满足，即有一个结构和一个赋值使 Γ 的全部公式同时成立。 等价地，若 Γ⊨φ ，则存在有限子集 Γ0⊆Γ 使 Γ0⊨φ 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.compactness.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 数理逻辑, 元定理"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数理逻辑","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#logic"},{"@type":"ListItem","position":3,"name":"一阶语言与公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/logic.fol.html"},{"@type":"ListItem","position":4,"name":"紧致性定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.compactness.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#8A63E8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#logic">数理逻辑</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/logic.fol.html">一阶语言与公式</a><span class="sep">›</span><span aria-current="page">紧致性定理</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.compactness.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>紧致性定理<span class="en" lang="en">compactness theorem</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.compactness">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.compactness.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">紧致性定理：每个有限子集可满足 <span class="mx">$\implies$</span> 整个公式集可满足</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 17</li><li>数理逻辑</li><li>一阶语言与公式</li></ul>
+    <p class="idline"><code>thm.compactness</code> · 定理 · 数理逻辑 · 元定理</p>
+    <p class="aka"><span class="aka-k">又称</span>紧致性定理<span class="aka-s">·</span>紧致性<span class="aka-s">·</span>有限可满足</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\Gamma$</span> 是任意<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a>中的<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式集</a>。若 <span class="mx">$\Gamma$</span> 的每个有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>都<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">可满足</a>，则 <span class="mx">$\Gamma$</span> 可满足，即有一个<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>和一个<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">赋值</a>使 <span class="mx">$\Gamma$</span> 的全部<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>同时成立。</p><p>等价地，若 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系"><span class="mx">$\Gamma\models\varphi$</span></a>，则存在有限子集 <span class="mx">$\Gamma_0\subseteq\Gamma$</span> 使 <span class="mx">$\Gamma_0\models\varphi$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="cor.finiteness-not-first-order.html">有限性不能由一阶语句刻画</a></section>
+<section class="sec notes"><h2>说明</h2><p>允许不同的有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>选用不同的<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>和<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">赋值</a>。结论给出一组同时满足全部<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>的结构和赋值。语言的符号集和 <span class="mx">$\Gamma$</span> 都可以不可数。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\Gamma$</span> be a <a class="pn-xlink" data-xlink="def.formula" href="def.formula.en.html" title="well-formed formula">formula</a> set in an arbitrary first-order language. If every finite <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of <span class="mx">$\Gamma$</span> is satisfiable, then <span class="mx">$\Gamma$</span> is satisfiable, i.e. one <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">structure</a> and one <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">assignment</a> simultaneously satisfy all <a class="pn-xlink" data-xlink="def.formula" href="def.formula.en.html" title="well-formed formula">formulas</a> of <span class="mx">$\Gamma$</span>.</p><p>Equivalently, if <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction"><span class="mx">$\Gamma\models\varphi$</span></a> then there is a finite subset <span class="mx">$\Gamma_0\subseteq\Gamma$</span> such that <span class="mx">$\Gamma_0\models\varphi$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Different <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">finite subsets</a> may use different <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">structures</a> and <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">assignments</a>. The conclusion gives one <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">structure</a> and <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">assignment</a> simultaneously satisfying every <a class="pn-xlink" data-xlink="def.formula" href="def.formula.en.html" title="well-formed formula">formula</a>. Both the language&#39;s symbol set and <span class="mx">$\Gamma$</span> may be uncountable.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.finiteness-not-first-order">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.satisfaction.html">满足关系</a> <span class="arrow">⟹</span> <a href="cor.finiteness-not-first-order.html">有限性不能由一阶语句刻画</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.finiteness-not-first-order.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">加入“至少有 <span class="mx">$n$</span> 个元素”的语句并用紧致性</div>
+<div data-conclusion="cor.finiteness-not-first-order"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal L$</span> 是任意<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a>，<span class="mx">$\Sigma$</span> 是 <span class="mx">$\mathcal L$</span> 的<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">语句集</a>。</p><ol><li value="1">若对每个<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a> <span class="mx">$N$</span>，<span class="mx">$\Sigma$</span> 都有至少含 <span class="mx">$N$</span> 个元素的有限<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">模型</a>，则 <span class="mx">$\Sigma$</span> 有无限模型。</li><li value="2">没有一个语句集，其模型恰为所有论域有限的 <span class="mx">$\mathcal L$</span> <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>。特别地，在只含等号的语言中，没有一个<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">一阶语句</a>恰好在所有有限非空集合上成立。</li><li value="3">论域无限可以由一个语句集刻画，但不能由单个语句刻画。</li></ol></div></div>
+  <div class="proof"><p>对 <span class="mx">$n\ge2$</span> 令</p><div class="mx mx-d">$$\theta_n=\exists x_1\cdots\exists x_n\,\bigwedge_{1\le i&lt;j\le n}\neg(x_i=x_j).$$</div><p>由<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">满足关系</a>的定义，一个<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>满足 <span class="mx">$\theta_n$</span>，当且仅当其论域至少有 <span class="mx">$n$</span> 个元素。</p><p><strong>第 1 条。</strong> 取 <span class="mx">$\Gamma=\Sigma\cup\{\theta_n:n\ge2\}$</span>。<span class="mx">$\Gamma$</span> 的任一有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>只含有限多个 <span class="mx">$\theta_n$</span>，可取 <span class="mx">$N\ge2$</span> 为这些下标的共同上界。按假设，<span class="mx">$\Sigma$</span> 有至少含 <span class="mx">$N$</span> 个元素的有限<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">模型</a>，它满足该有限子集。由<a class="pn-xlink" data-xlink="thm.compactness" href="thm.compactness.html" title="紧致性定理">紧致性</a>，<span class="mx">$\Gamma$</span> <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">可满足</a>。<span class="mx">$\Gamma$</span> 由<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">语句</a>组成，所得结构就是 <span class="mx">$\Gamma$</span> 的模型。它满足每个 <span class="mx">$\theta_n$</span>，所以论域无限，同时它是 <span class="mx">$\Sigma$</span> 的模型。</p><p><strong>第 2 条。</strong> 对每个 <span class="mx">$N\ge1$</span>，都有论域恰含 <span class="mx">$N$</span> 个元素的 <span class="mx">$\mathcal L$</span> 结构。例如把所有常元解释为同一个固定元素，把<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">函数符号</a>解释为取该元素的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">常值映射</a>，把关系符号解释为空关系。若 <span class="mx">$\Sigma$</span> 的模型恰为所有论域有限的结构，则 <span class="mx">$\Sigma$</span> 满足第 1 条的假设，从而有无限模型，矛盾。单个语句 <span class="mx">$\sigma$</span> 的情形取 <span class="mx">$\Sigma=\{\sigma\}$</span>。</p><p><strong>第 3 条。</strong> 语句集 <span class="mx">$\{\theta_n:n\ge2\}$</span> 的模型恰为论域无限的结构。若单个语句 <span class="mx">$\tau$</span> 的模型也恰为这些结构，则 <span class="mx">$\neg\tau$</span> 的模型恰为论域有限的结构，与第 2 条矛盾。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">类比 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-e178.analogy">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact.html">紧</a></span><span class="kind">类比</span></div>
+  <div class="edge-title">两种「紧」：有限可满足 vs 有限子覆盖</div>
+  
+  <div class="edge-note"><p>拓扑紧性可用<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>描述。若一族闭集的每个有限子族都有非空交，则整族也有非空交。</p><p>以命题逻辑为例，令 <span class="mx">$P$</span> 为命题变元集。真值赋值构成 Stone 空间（<a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>）<span class="mx">$\{0,1\}^P$</span>。每个命题公式只用有限多个变元，所以满足它的赋值构成开闭集。有限可满足性正好给出这些闭集的有限交性质，紧性于是给出一个同时满足全部公式的赋值。这说明了命题逻辑的情形；<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">一阶公式</a>还涉及量词和论域。</p></div>
+</li>
+<li class="edge weak" data-kind="analogy" id="e-e179.analogy">
+  <div class="edge-line"><span class="edge-head"><a href="thm.tykhonov.html">Tychonoff 定理</a></span><span class="kind">类比</span></div>
+  <div class="edge-title">有限性原理的两个化身：紧致性定理与 Tychonoff</div>
+  
+  <div class="edge-note"><p>Tychonoff 定理给出任意族紧空间的乘积仍紧。对命题变元集 <span class="mx">$P$</span>，每个坐标上的两个真值组成紧离散空间，因而所有赋值的空间 <span class="mx">$\{0,1\}^P$</span> 也紧。</p><p>每条命题公式规定的条件只涉及有限多个坐标。若所有条件不能同时满足，各条公式的违反集就组成开覆盖。有限子覆盖意味着已有有限多条公式无法同时满足。这是逻辑紧致性在命题逻辑中的逆否表述。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.completeness-compactness">
+  <div class="edge-line"><span class="edge-head"><a href="thm.completeness-first-order.html">完备性定理</a>、<a href="thm.soundness-first-order.html">可靠性定理</a>、<a href="def.provability.html">可证明性</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.completeness-compactness.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">证明只用有限多个前提</div>
+<div data-conclusion="thm.compactness"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\Gamma$</span> 是任意<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a>中的<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式集</a>。若 <span class="mx">$\Gamma$</span> 的每个有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>都<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">可满足</a>，则 <span class="mx">$\Gamma$</span> 可满足，即有一个<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>和一个<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">赋值</a>使 <span class="mx">$\Gamma$</span> 的全部<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>同时成立。</p><p>等价地，若 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系"><span class="mx">$\Gamma\models\varphi$</span></a>，则存在有限子集 <span class="mx">$\Gamma_0\subseteq\Gamma$</span> 使 <span class="mx">$\Gamma_0\models\varphi$</span>。</p></div></div>
+  <div class="proof"><p>设 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系"><span class="mx">$\Gamma\models\varphi$</span></a>。由<a class="pn-xlink" data-xlink="thm.completeness-first-order" href="thm.completeness-first-order.html" title="完备性定理">完备性</a>，存在从 <span class="mx">$\Gamma$</span> 到 <span class="mx">$\varphi$</span> 的<a class="pn-xlink" data-xlink="def.provability" href="def.provability.html" title="可证明性">推导</a>。推导只有有限多行，所以末行依赖的前提组成有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$\Gamma_0\subseteq\Gamma$</span>。原推导可能还有末行没有用到的行，其中引用的前提不一定属于 <span class="mx">$\Gamma_0$</span>。删去这些行，只保留从末行按规则回溯到的各行，便得到只引用 <span class="mx">$\Gamma_0$</span> 中前提的推导。故 <a class="pn-xlink" data-xlink="def.provability" href="def.provability.html" title="可证明性"><span class="mx">$\Gamma_0\vdash\varphi$</span></a>，由<a class="pn-xlink" data-xlink="thm.soundness-first-order" href="thm.soundness-first-order.html" title="可靠性定理">可靠性</a>知 <span class="mx">$\Gamma_0\models\varphi$</span>。</p><p>若 <span class="mx">$\Gamma$</span> 不<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">可满足</a>，它就<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">语义蕴含</a>恒假的<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">语句</a> <span class="mx">$\neg\forall x\,(x=x)$</span>，所以某个有限子集也语义蕴含该语句，因而不可满足。取逆否即得可满足性形式。</p><p>反过来，从可满足性形式也能推出语义后承形式。若 <span class="mx">$\Gamma\models\varphi$</span>，则 <span class="mx">$\Gamma\cup\{\neg\varphi\}$</span> 不可满足。取它的一个不可满足的有限子集，去掉其中可能出现的 <span class="mx">$\neg\varphi$</span>，记余下部分为 <span class="mx">$\Gamma_0$</span>。凡使 <span class="mx">$\Gamma_0$</span> 全部成立的<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>和<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">赋值</a>都不能使 <span class="mx">$\neg\varphi$</span> 成立，故 <span class="mx">$\Gamma_0\models\varphi$</span>。两种形式等价。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.formula-to-compactness">
+  <div class="edge-line"><span class="edge-head"><a href="def.formula.html">公式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可满足性从<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>集的有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>传到整个公式集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-compactness">
+  <div class="edge-line"><span class="edge-head"><a href="def.first-order-language.html">一阶语言</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>取自同一门任意的<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a>，其符号集可以不可数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.n12-provability-compactness">
+  <div class="edge-line"><span class="edge-head"><a href="def.satisfaction.html">满足关系</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>紧致性定理中的可满足性指存在同一个结构和赋值，使给定的所有<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>同时为真。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Herbert B. Enderton, A Mathematical Introduction to Logic, 2nd ed. (Academic Press, 2001), §2.5, Compactness Theorem, p.142</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">16 个</span></h2><ul class="sibs"><li><a href="def.first-order-language.html">一阶语言</a><span class="lay">layer 0</span></li><li><a href="def.formula.html">公式</a><span class="lay">layer 1</span></li><li><a href="def.substitution.html">代入</a><span class="lay">layer 2</span></li><li><a href="def.provability.html">可证明性</a><span class="lay">layer 3</span></li><li><a href="def.satisfaction.html">满足关系</a><span class="lay">layer 4</span></li><li><a href="thm.deduction-theorem.html">演绎定理</a><span class="lay">layer 4</span></li><li><a href="lem.constants-to-variables.html">新常元换为变元</a><span class="lay">layer 5</span></li><li><a href="lem.unique-readability.html">唯一可读性</a><span class="lay">layer 7</span></li><li><a href="prop.formula-induction.html">公式的结构归纳</a><span class="lay">layer 7</span></li><li><a href="lem.assignment-coincidence.html">赋值在自由变元上一致</a><span class="lay">layer 8</span></li><li><a href="prop.satisfaction-well-defined.html">满足关系的存在唯一性</a><span class="lay">layer 8</span></li><li><a href="lem.semantic-substitution.html">代入引理</a><span class="lay">layer 9</span></li><li><a href="thm.soundness-first-order.html">可靠性定理</a><span class="lay">layer 10</span></li><li><a href="thm.completeness-first-order.html">完备性定理</a><span class="lay">layer 16</span></li><li><a href="cor.finiteness-not-first-order.html">有限性不能由一阶语句刻画</a><span class="lay">layer 18</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.compactness">在星图里打开「紧致性定理」</a>　·　
+      <a href="../browse/logic.fol.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.compactness.md">Markdown 原文</a>　·　
+      <a href="thm.compactness.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.compactness</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对指数函数的奇偶分解求导 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正弦与余弦 + Euler 公式 + 指数函数的加法公式与复导数 ⟹ 正弦与余弦的复导数。由 Euler 公式和级数的奇偶性， 2cos z=exp(iz)+exp(-iz) ， 2isin z=exp(iz)-exp(-iz) 。对 a=pm i ，令 k=ah ，则 exp(a…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.trig-derivatives.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">imp.trig-derivatives</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.trig-derivatives</code></p>
+  <h1>对指数函数的奇偶分解求导</h1>
+  <p class="pf-rel big"><a href="../nodes/def.trig-function.html">正弦与余弦</a> <span class="op">+</span> <a href="../nodes/thm.euler-formula.html">Euler 公式</a> <span class="op">+</span> <a href="../nodes/prop.exp-properties.html">指数函数的加法公式与复导数</a> <span class="op">⟹</span> <a href="../nodes/prop.trig-derivatives.html">正弦与余弦的复导数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.trig-function.html">正弦与余弦</a> <span class="an-en" lang="en">Sine and cosine</span> <code>def.trig-function</code>
+  <div class="an-stm"><p>对 <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ"><span class="mx">$z \in \mathbb{C}$</span></a>，定义</p><div class="mx mx-d" data-mg-linked-tex="\cos z := \sum_{k=0}^{\infty} \frac{(-1)^{k}}{\href{../nodes/def.factorial.html}{(2k)!}}\, z^{2k}, \qquad \sin z := \sum_{k=0}^{\infty} \frac{(-1)^{k}}{\href{../nodes/def.factorial.html}{(2k+1)!}}\, z^{2k+1}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;../nodes/def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$\cos z := \sum_{k=0}^{\infty} \frac{(-1)^{k}}{(2k)!}\, z^{2k}, \qquad \sin z := \sum_{k=0}^{\infty} \frac{(-1)^{k}}{(2k+1)!}\, z^{2k+1}$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.euler-formula.html">Euler 公式</a> <span class="an-en" lang="en">Euler's formula</span> <code>thm.euler-formula</code>
+  <div class="an-stm"><p>对一切<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>（或<a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ">复数</a>）<span class="mx">$\theta$</span>，</p><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.exp-function.html}{\exp(i\theta)} = \href{../nodes/def.exp-function.html}{e^{i\theta}} = \href{../nodes/def.trig-function.html}{\cos\theta} + i\href{../nodes/def.trig-function.html}{\sin\theta}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.exp-function.html&quot;,&quot;target&quot;:&quot;def.exp-function&quot;},{&quot;href&quot;:&quot;../nodes/def.exp-function.html&quot;,&quot;target&quot;:&quot;def.exp-function&quot;},{&quot;href&quot;:&quot;../nodes/def.trig-function.html&quot;,&quot;target&quot;:&quot;def.trig-function&quot;},{&quot;href&quot;:&quot;../nodes/def.trig-function.html&quot;,&quot;target&quot;:&quot;def.trig-function&quot;}]">$$\exp(i\theta) = e^{i\theta} = \cos\theta + i\sin\theta$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.exp-properties.html">指数函数的加法公式与复导数</a> <span class="an-en" lang="en">Addition formula and complex derivative of the exponential function</span> <code>prop.exp-properties</code>
+  <div class="an-stm"><p>对任意 <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ"><span class="mx">$z,w\in\mathbb C$</span></a>，<span class="mx">$\exp(z+w)=\exp z\exp w$</span>，<span class="mx">$\exp 0=1$</span>，<span class="mx">$\exp z\ne0$</span>，且 <a class="pn-xlink" data-xlink="def.exp-function" href="../nodes/def.exp-function.html" title="指数函数"><span class="mx">$\exp$</span></a> 在全平面<a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">全纯</a>，<span class="mx">$(\exp z)'=\exp z$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.trig-derivatives.html">正弦与余弦的复导数</a> <span class="an-en" lang="en">Complex derivatives of sine and cosine</span> <code>prop.trig-derivatives</code>
+  <div class="an-stm"><div data-conclusion="prop.trig-derivatives"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.trig-function" href="../nodes/def.trig-function.html" title="正弦与余弦">正弦</a>和<a class="pn-xlink" data-xlink="def.trig-function" href="../nodes/def.trig-function.html" title="正弦与余弦">余弦</a>在整个复平面上<a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">全纯</a>，对 <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ"><span class="mx">$z\in\mathbb C$</span></a> 有 <a class="pn-xlink" data-xlink="def.trig-function" href="../nodes/def.trig-function.html" title="正弦与余弦"><span class="mx">$\cos' z=-\sin z$</span></a>，<a class="pn-xlink" data-xlink="def.trig-function" href="../nodes/def.trig-function.html" title="正弦与余弦"><span class="mx">$\sin' z=\cos z$</span></a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.trig-derivatives"><strong>Conclusion</strong><div lang="en"><p>The <a class="pn-xlink" data-xlink="def.trig-function" href="../nodes/def.trig-function.en.html" title="sine and cosine">sine and cosine functions</a> are <a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.en.html" title="Holomorphic Function">holomorphic</a> on the entire complex plane, and for <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.en.html" title="complex numbers"><span class="mx">$z\in\mathbb C$</span></a>, <a class="pn-xlink" data-xlink="def.trig-function" href="../nodes/def.trig-function.en.html" title="sine and cosine"><span class="mx">$\cos' z=-\sin z$</span></a>, <a class="pn-xlink" data-xlink="def.trig-function" href="../nodes/def.trig-function.en.html" title="sine and cosine"><span class="mx">$\sin' z=\cos z$</span></a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Differentiating the even and odd decomposition of the exponential function</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="thm.euler-formula" href="../nodes/thm.euler-formula.en.html" title="Euler's formula">Euler&#39;s formula</a> and the parity of the series, <a class="pn-xlink" data-xlink="thm.euler-formula" href="../nodes/thm.euler-formula.en.html" title="Euler's formula"><span class="mx">$2\cos z=\exp(iz)+\exp(-iz)$</span></a>, <a class="pn-xlink" data-xlink="thm.euler-formula" href="../nodes/thm.euler-formula.en.html" title="Euler's formula"><span class="mx">$2i\sin z=\exp(iz)-\exp(-iz)$</span></a>. For <span class="mx">$a=\pm i$</span>, put <span class="mx">$k=ah$</span>; the <a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.en.html" title="Holomorphic Function">difference quotient</a> of <a class="pn-xlink" data-xlink="def.exp-function" href="../nodes/def.exp-function.en.html" title="the exponential function"><span class="mx">$\exp(az)$</span></a> is then <span class="mx">$a(\exp(az+k)-\exp(az))/k$</span>, tending to <span class="mx">$a\exp(az)$</span>. Taking the limits of the difference quotients of the two identities gives the conclusion.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.euler-formula" href="../nodes/thm.euler-formula.html" title="Euler 公式">Euler 公式</a>和级数的奇偶性，<a class="pn-xlink" data-xlink="thm.euler-formula" href="../nodes/thm.euler-formula.html" title="Euler 公式"><span class="mx">$2\cos z=\exp(iz)+\exp(-iz)$</span></a>，<a class="pn-xlink" data-xlink="thm.euler-formula" href="../nodes/thm.euler-formula.html" title="Euler 公式"><span class="mx">$2i\sin z=\exp(iz)-\exp(-iz)$</span></a>。对 <span class="mx">$a=\pm i$</span>，令 <span class="mx">$k=ah$</span>，则 <a class="pn-xlink" data-xlink="def.exp-function" href="../nodes/def.exp-function.html" title="指数函数"><span class="mx">$\exp(az)$</span></a> 的<a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">差商</a>为 <span class="mx">$a(\exp(az+k)-\exp(az))/k$</span>，趋于 <span class="mx">$a\exp(az)$</span>。两式分别取差商极限即得结论。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.trig-derivatives">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.trig-derivatives.html#e-imp.trig-derivatives">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.trig-derivatives.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

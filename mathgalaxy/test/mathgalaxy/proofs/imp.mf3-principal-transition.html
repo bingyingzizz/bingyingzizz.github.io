@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>等变换图由单位元的像确定 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：主丛 + Lie 群 ⟹ 主丛的转移函数。在任一平凡化中，由 (b,g) 右移至 (b,g') 的唯一群元是 g^-1g' 。若换图在纤维上写为 Fb ，等变性给出 Fb(gh)=Fb(g)h ，故 Fb(h)=Fb(e)h 。令 gαβ(b)=Fb(e) ，这是光滑换图在光滑单位…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mf3-principal-transition.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.characteristic.html#proofs">丛的示性类</a><span class="sep">›</span><span aria-current="page">imp.mf3-principal-transition</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf3-principal-transition</code></p>
+  <h1>等变换图由单位元的像确定</h1>
+  <p class="pf-rel big"><a href="../nodes/def.principal-bundle.html">主丛</a> <span class="op">+</span> <a href="../nodes/def.lie-group.html">Lie 群</a> <span class="op">⟹</span> <a href="../nodes/prop.principal-bundle-transitions.html">主丛的转移函数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.principal-bundle.html">主丛</a> <span class="an-en" lang="en">Principal Bundle</span> <code>def.principal-bundle</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是 <a class="pn-xlink" data-xlink="def.lie-group" href="../nodes/def.lie-group.html" title="Lie 群">Lie 群</a>。底流形 <span class="mx">$B$</span> 上的<strong>主 <span class="mx">$G$</span>-丛</strong>是光滑<a class="pn-xlink" data-xlink="def.fiber-bundle" href="../nodes/def.fiber-bundle.html" title="纤维丛">纤维丛</a> <span class="mx">$\pi:P\to B$</span> 连同总空间 <span class="mx">$P$</span> 上的光滑右作用 <span class="mx">$(u,h)\mapsto u\cdot h$</span>，使每一点附近都存在覆盖底恒等的等变<a class="pn-xlink" data-xlink="def.local-trivialization" href="../nodes/def.local-trivialization.html" title="局部平凡化">局部平凡化</a></p><div class="mx mx-d">$$\Phi:\pi^{-1}(U)\longrightarrow U\times G,\qquad \Phi(u\cdot h)=(b,gh)\quad\text{if }\Phi(u)=(b,g).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-group.html">Lie 群</a> <span class="an-en" lang="en">Lie Group</span> <code>def.lie-group</code>
+  <div class="an-stm"><p>Lie 群的乘法与取逆都是<a class="pn-xlink" data-xlink="def.smooth-map" href="../nodes/def.smooth-map.html" title="光滑映射">光滑映射</a>，因而可以用微积分研究<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a>运算。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.principal-bundle-transitions.html">主丛的转移函数</a> <span class="an-en" lang="en">Transition functions of principal bundles</span> <code>prop.principal-bundle-transitions</code>
+  <div class="an-stm"><div data-conclusion="prop.principal-bundle-transitions"><div lang="zh-CN"><p>主 <span class="mx">$G$</span> 丛的每条纤维在<a class="pn-xlink" data-xlink="def.group-action" href="../nodes/def.group-action.html" title="群作用">右作用</a>下都是一个<a class="pn-xlink" data-xlink="def.torsor" href="../nodes/def.torsor.html" title="群挠集">挠集</a>。两张等变<a class="pn-xlink" data-xlink="def.local-trivialization" href="../nodes/def.local-trivialization.html" title="局部平凡化">平凡化</a>的换图满足</p><div class="mx mx-d">$$\Phi_\alpha\Phi_\beta^{-1}(b,g)=(b,g_{\alpha\beta}(b)g),$$</div><p>其中 <span class="mx">$g_{\alpha\beta}$</span> 光滑，且三重交上 <span class="mx">$g_{\alpha\beta}g_{\beta\gamma}=g_{\alpha\gamma}$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.principal-bundle-transitions"><strong>Conclusion</strong><div lang="en"><p>Every fiber of a principal <span class="mx">$G$</span> bundle is a torsor under the right action. The transition between two equivariant trivializations satisfies</p><div class="mx mx-d">$$\Phi_\alpha\Phi_\beta^{-1}(b,g)=(b,g_{\alpha\beta}(b)g),$$</div><p>where <span class="mx">$g_{\alpha\beta}$</span> is smooth and on triple overlaps <span class="mx">$g_{\alpha\beta}g_{\beta\gamma}=g_{\alpha\gamma}$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>An equivariant transition map is determined by the image of the identity element</h3><div class="proof" lang="en"><p>In any trivialization the unique group element taking <span class="mx">$(b,g)$</span> to <span class="mx">$(b,g')$</span> by right multiplication is <span class="mx">$g^{-1}g'$</span>. If the fiber transition map is written <span class="mx">$F_b$</span>, equivariance gives <span class="mx">$F_b(gh)=F_b(g)h$</span>, hence <span class="mx">$F_b(h)=F_b(e)h$</span>. Put <span class="mx">$g_{\alpha\beta}(b)=F_b(e)$</span>; it is the value of the smooth transition map on the smooth identity section and hence is smooth. Composing transitions through three trivializations cancels the middle one; substituting the identity gives the stated multiplication relation.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>在任一<a class="pn-xlink" data-xlink="def.local-trivialization" href="../nodes/def.local-trivialization.html" title="局部平凡化">平凡化</a>中，由 <span class="mx">$(b,g)$</span> 右移至 <span class="mx">$(b,g')$</span> 的唯一群元是 <span class="mx">$g^{-1}g'$</span>。若换图在纤维上写为 <span class="mx">$F_b$</span>，<a class="pn-xlink" data-xlink="def.principal-bundle" href="../nodes/def.principal-bundle.html" title="主丛">等变性</a>给出 <span class="mx">$F_b(gh)=F_b(g)h$</span>，故 <span class="mx">$F_b(h)=F_b(e)h$</span>。令 <span class="mx">$g_{\alpha\beta}(b)=F_b(e)$</span>，这是光滑换图在光滑单位截面上的取值，故光滑。三次平凡化之间的换图复合消掉中间的平凡化，代入单位元就得到所述乘法关系。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf3-principal-transition">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.principal-bundle-transitions.html#e-imp.mf3-principal-transition">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.characteristic.html#proofs">丛的示性类 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf3-principal-transition.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

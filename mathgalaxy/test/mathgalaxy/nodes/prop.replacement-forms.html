@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>替换公理模式的部分函数、全函数与包含形式（Partial-function, total-function, and containment forms of the replacement schema） · 数学星图 MathGalaxy</title>
+<meta name="description" content="考虑集合论语言中的下列公理模式。 φ(x,y,p) 取遍该语言的公式， p 表示有限个参数， A,B 取不出现于 φ 中的新变元。 部分函数形式 mathsf P 由 ax.repl 中的全部公理组成。 全函数形式 mathsf T 要求每个 x∈ A 都恰有一个对应的 y ： beginaligned ∀ p∀… · English: Partial-function, total-function, and containment forms of the replacement schema">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.replacement-forms.html">
+<link rel="alternate" type="text/markdown" href="prop.replacement-forms.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.replacement-forms.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.replacement-forms.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.replacement-forms.html">
+<link rel="alternate" hreflang="x-default" href="prop.replacement-forms.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="替换公理模式的部分函数、全函数与包含形式（Partial-function, total-function, and containment forms of the replacement schema） · 数学星图 MathGalaxy">
+<meta property="og:description" content="考虑集合论语言中的下列公理模式。 φ(x,y,p) 取遍该语言的公式， p 表示有限个参数， A,B 取不出现于 φ 中的新变元。 部分函数形式 mathsf P 由 ax.repl 中的全部公理组成。 全函数形式 mathsf T 要求每个 x∈ A 都恰有一个对应的 y ： beginaligned ∀ p∀… · English: Partial-function, total-function, and containment forms of the replacement schema">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.replacement-forms.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4F7CF5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.replacement-forms.html#concept","name":"替换公理模式的几种形式","alternateName":"Partial-function, total-function, and containment forms of the replacement schema","description":"考虑集合论语言中的下列公理模式。 φ(x,y,p) 取遍该语言的公式， p 表示有限个参数， A,B 取不出现于 φ 中的新变元。 部分函数形式 mathsf P 由 ax.repl 中的全部公理组成。 全函数形式 mathsf T 要求每个 x∈ A 都恰有一个对应的 y ： beginaligned ∀ p∀…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.replacement-forms.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"替换公理模式, 部分函数, 公理模式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"集合论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory"},{"@type":"ListItem","position":3,"name":"ZFC 公理系统","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.zfc.html"},{"@type":"ListItem","position":4,"name":"替换公理模式的几种形式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.replacement-forms.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#4F7CF5">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory">集合论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.zfc.html">ZFC 公理系统</a><span class="sep">›</span><span aria-current="page">替换公理模式的几种形式</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.replacement-forms.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>替换公理模式的几种形式<span class="en" lang="en">Partial-function, total-function, and containment forms of the replacement schema</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.replacement-forms">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.replacement-forms.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">替换公理模式的部分函数、全函数与包含形式</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 10</li><li>集合论</li><li>ZFC 公理系统</li></ul>
+    <p class="idline"><code>prop.replacement-forms</code> · 替换公理模式 · 部分函数 · 公理模式</p>
+    <p class="aka"><span class="aka-k">又称</span>替换公理的全函数形式<span class="aka-s">·</span>替换公理的部分函数形式<span class="aka-s">·</span>替换公理的包含形式<span class="aka-s">·</span>替换公理模式的等价形式</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>考虑<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">集合论语言</a>中的下列公理模式。<span class="mx">$\varphi(x,y,p)$</span> 取遍该语言的<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>，<span class="mx">$p$</span> 表示有限个参数，<span class="mx">$A,B$</span> 取不出现于 <span class="mx">$\varphi$</span> 中的新变元。</p><p><strong>部分函数形式</strong> <a class="pn-xlink" data-xlink="ax.repl" href="ax.repl.html" title="替换公理模式"><span class="mx">$\mathsf P$</span></a> 由 <a class="pn-xlink" data-xlink="ax.repl" href="ax.repl.html" title="替换公理模式">替换公理模式</a> 中的全部公理组成。</p><p><strong>全函数形式</strong> <span class="mx">$\mathsf T$</span> 要求每个 <span class="mx">$x\in A$</span> 都恰有一个对应的 <span class="mx">$y$</span>：</p><div class="mx mx-d">$$\begin{aligned}
+\forall p\forall A\,\bigl[\,&amp;\forall x\in A\ \exists!y\ \varphi(x,y,p)\\
+&amp;\to\exists B\forall y\,(y\in B\leftrightarrow\exists x\in A\ \varphi(x,y,p))\,\bigr].
+\end{aligned}$$</div><p><strong>包含形式</strong> <span class="mx">$\mathsf K$</span> 的前提相同，只要求 <span class="mx">$B$</span> 含有这些对应的 <span class="mx">$y$</span>：</p><div class="mx mx-d">$$\begin{aligned}
+\forall p\forall A\,\bigl[\,&amp;\forall x\in A\ \exists!y\ \varphi(x,y,p)\\
+&amp;\to\exists B\,\forall x\in A\ \exists y\in B\ \varphi(x,y,p)\,\bigr].
+\end{aligned}$$</div><p>再以 <a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.html" title="分离公理模式"><span class="mx">$\mathsf S$</span></a> 表示 <a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.html" title="分离公理模式">分离公理模式</a> 中的全部公理，以 <span class="mx">$\mathsf E$</span> 表示语句 <span class="mx">$\exists B\forall x\,(x\notin B)$</span>。对集合论语言的任意<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a> <span class="mx">$\mathfrak M$</span>，有</p><ol><li value="1"><span class="mx">$\mathfrak M$</span> 满足 <span class="mx">$\mathsf P$</span>，当且仅当 <span class="mx">$\mathfrak M$</span> 满足 <span class="mx">$\mathsf T$</span> 和 <span class="mx">$\mathsf E$</span>。</li><li value="2"><span class="mx">$\mathfrak M$</span> 满足 <span class="mx">$\mathsf P$</span>，当且仅当 <span class="mx">$\mathfrak M$</span> 满足 <span class="mx">$\mathsf K$</span> 和 <span class="mx">$\mathsf S$</span>。</li></ol><p>这里不预先假定 <span class="mx">$\mathfrak M$</span> 满足任何集合论公理。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="ax.repl.html">替换公理模式</a></section>
+<section class="sec notes"><h2>说明</h2><p>由 <a class="pn-xlink" data-xlink="thm.completeness-first-order" href="thm.completeness-first-order.html" title="完备性定理">完备性定理</a>，两边的公理也能在一阶逻辑中互相推出。</p><p>附加条件 <span class="mx">$\mathsf E$</span> 和 <a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.html" title="分离公理模式"><span class="mx">$\mathsf S$</span></a> 都不能删去。考虑只有一个元素 <span class="mx">$q$</span> 且 <span class="mx">$q\in q$</span> 的<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>。它满足 <span class="mx">$\mathsf T$</span> 和 <span class="mx">$\mathsf K$</span>，因为 <span class="mx">$A$</span> 只能取 <span class="mx">$q$</span>，对应的 <span class="mx">$y$</span> 也只能是 <span class="mx">$q$</span>，取 <span class="mx">$B=q$</span> 即可。但其中没有<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>，对恒假<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>的分离公理也不成立。</p><p>引用替换公理时，先看所用的关系是否在 <span class="mx">$A$</span> 的每个元素处都有定义，再看所得的 <span class="mx">$B$</span> 恰是像，还是仅仅含有像。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Consider the following axiom schemas in the <a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.en.html" title="first-order logic">language of set theory</a>. Let <span class="mx">$\varphi(x,y,p)$</span> range over <a class="pn-xlink" data-xlink="def.formula" href="def.formula.en.html" title="well-formed formula">formulas</a> of the language, let <span class="mx">$p$</span> denote finitely many parameters, and let <span class="mx">$A,B$</span> be fresh variables not occurring in <span class="mx">$\varphi$</span>.</p><p>The <strong>partial-function form</strong> <a class="pn-xlink" data-xlink="ax.repl" href="ax.repl.en.html" title="replacement"><span class="mx">$\mathsf P$</span></a> consists of all instances of the <a class="pn-xlink" data-xlink="ax.repl" href="ax.repl.en.html" title="replacement">replacement</a> schema.</p><p>The <strong>total-function form</strong> <span class="mx">$\mathsf T$</span> requires that each <span class="mx">$x\in A$</span> correspond to exactly one <span class="mx">$y$</span>.</p><div class="mx mx-d">$$\begin{aligned}
+\forall p\forall A\,\bigl[\,&amp;\forall x\in A\ \exists!y\ \varphi(x,y,p)\\
+&amp;\to\exists B\forall y\,(y\in B\leftrightarrow\exists x\in A\ \varphi(x,y,p))\,\bigr].
+\end{aligned}$$</div><p>The <strong>containment form</strong> <span class="mx">$\mathsf K$</span> has the same hypothesis, but only requires <span class="mx">$B$</span> to contain the corresponding <span class="mx">$y$</span>:</p><div class="mx mx-d">$$\begin{aligned}
+\forall p\forall A\,\bigl[\,&amp;\forall x\in A\ \exists!y\ \varphi(x,y,p)\\
+&amp;\to\exists B\,\forall x\in A\ \exists y\in B\ \varphi(x,y,p)\,\bigr].
+\end{aligned}$$</div><p>Let <a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.en.html" title="separation schema"><span class="mx">$\mathsf S$</span></a> denote all axioms in the <a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.en.html" title="separation schema">separation schema</a>, and let <span class="mx">$\mathsf E$</span> denote the sentence <span class="mx">$\exists B\forall x\,(x\notin B)$</span>. For any <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">structure</a> <span class="mx">$\mathfrak M$</span> in the language of set theory,</p><ol><li value="1"><span class="mx">$\mathfrak M$</span> satisfies <span class="mx">$\mathsf P$</span> if and only if <span class="mx">$\mathfrak M$</span> satisfies <span class="mx">$\mathsf T$</span> and <span class="mx">$\mathsf E$</span>.</li><li value="2"><span class="mx">$\mathfrak M$</span> satisfies <span class="mx">$\mathsf P$</span> if and only if <span class="mx">$\mathfrak M$</span> satisfies <span class="mx">$\mathsf K$</span> and <span class="mx">$\mathsf S$</span>.</li></ol><p>No set-theoretic axioms are assumed in advance for <span class="mx">$\mathfrak M$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>By the <a class="pn-xlink" data-xlink="thm.completeness-first-order" href="thm.completeness-first-order.en.html" title="Gödel completeness theorem">Gödel completeness theorem</a>, the axioms on either side can also be derived from those on the other in first-order logic.</p><p>Neither additional condition <span class="mx">$\mathsf E$</span> nor <a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.en.html" title="separation schema"><span class="mx">$\mathsf S$</span></a> can be dropped. Consider the <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">structure</a> with a single element <span class="mx">$q$</span> and <span class="mx">$q\in q$</span>. It satisfies <span class="mx">$\mathsf T$</span> and <span class="mx">$\mathsf K$</span>, since <span class="mx">$A$</span> can only be <span class="mx">$q$</span> and the corresponding <span class="mx">$y$</span> can only be <span class="mx">$q$</span>, so one may take <span class="mx">$B=q$</span>. But there is no <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> in the structure, and the separation axiom for an identically false <a class="pn-xlink" data-xlink="def.formula" href="def.formula.en.html" title="well-formed formula">formula</a> fails.</p><p>When invoking replacement, first check whether the relation is defined on every element of <span class="mx">$A$</span>, then whether the resulting <span class="mx">$B$</span> is exactly the image or merely contains it.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.replacement-forms">
+  <div class="edge-line"><span class="edge-head"><a href="def.satisfaction.html">满足关系</a>、<a href="def.formula.html">公式</a>、<a href="lem.assignment-coincidence.html">赋值在自由变元上一致</a>、<a href="lem.semantic-substitution.html">代入引理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.replacement-forms.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在任意结构中逐条比较公理的含义</div>
+<div data-conclusion="prop.replacement-forms"><strong>结论</strong><div lang="zh-CN"><p>考虑<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">集合论语言</a>中的下列公理模式。<span class="mx">$\varphi(x,y,p)$</span> 取遍该语言的<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>，<span class="mx">$p$</span> 表示有限个参数，<span class="mx">$A,B$</span> 取不出现于 <span class="mx">$\varphi$</span> 中的新变元。</p><p><strong>部分函数形式</strong> <a class="pn-xlink" data-xlink="ax.repl" href="ax.repl.html" title="替换公理模式"><span class="mx">$\mathsf P$</span></a> 由 <a class="pn-xlink" data-xlink="ax.repl" href="ax.repl.html" title="替换公理模式">替换公理模式</a> 中的全部公理组成。</p><p><strong>全函数形式</strong> <span class="mx">$\mathsf T$</span> 要求每个 <span class="mx">$x\in A$</span> 都恰有一个对应的 <span class="mx">$y$</span>：</p><div class="mx mx-d">$$\begin{aligned}
+\forall p\forall A\,\bigl[\,&amp;\forall x\in A\ \exists!y\ \varphi(x,y,p)\\
+&amp;\to\exists B\forall y\,(y\in B\leftrightarrow\exists x\in A\ \varphi(x,y,p))\,\bigr].
+\end{aligned}$$</div><p><strong>包含形式</strong> <span class="mx">$\mathsf K$</span> 的前提相同，只要求 <span class="mx">$B$</span> 含有这些对应的 <span class="mx">$y$</span>：</p><div class="mx mx-d">$$\begin{aligned}
+\forall p\forall A\,\bigl[\,&amp;\forall x\in A\ \exists!y\ \varphi(x,y,p)\\
+&amp;\to\exists B\,\forall x\in A\ \exists y\in B\ \varphi(x,y,p)\,\bigr].
+\end{aligned}$$</div><p>再以 <a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.html" title="分离公理模式"><span class="mx">$\mathsf S$</span></a> 表示 <a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.html" title="分离公理模式">分离公理模式</a> 中的全部公理，以 <span class="mx">$\mathsf E$</span> 表示语句 <span class="mx">$\exists B\forall x\,(x\notin B)$</span>。对集合论语言的任意<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a> <span class="mx">$\mathfrak M$</span>，有</p><ol><li value="1"><span class="mx">$\mathfrak M$</span> 满足 <span class="mx">$\mathsf P$</span>，当且仅当 <span class="mx">$\mathfrak M$</span> 满足 <span class="mx">$\mathsf T$</span> 和 <span class="mx">$\mathsf E$</span>。</li><li value="2"><span class="mx">$\mathfrak M$</span> 满足 <span class="mx">$\mathsf P$</span>，当且仅当 <span class="mx">$\mathfrak M$</span> 满足 <span class="mx">$\mathsf K$</span> 和 <span class="mx">$\mathsf S$</span>。</li></ol><p>这里不预先假定 <span class="mx">$\mathfrak M$</span> 满足任何集合论公理。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$\mathfrak M$</span> 是<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">集合论语言</a>的<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>，论域为 <span class="mx">$M$</span>，<span class="mx">$E$</span> 是 <span class="mx">$\in$</span> 的解释。下面不假定它满足任何集合论公理。</p><p><strong>翻译各条公理。</strong> 对 <span class="mx">$a\in M$</span>，记 <span class="mx">$a_E=\{d\in M:(d,a)\in E\}$</span>。固定参数 <span class="mx">$p$</span> 的值，以 <span class="mx">$\varphi(d,b)$</span> 表示 <span class="mx">$x,y$</span> 分别取 <span class="mx">$d,b$</span> 时 <span class="mx">$\varphi$</span> 为真，并记</p><div class="mx mx-d">$$\varphi[a]=\{b\in M:\exists d\in a_E,\ \varphi(d,b)\}.$$</div><p>变元 <span class="mx">$A,B$</span> 不出现在 <span class="mx">$\varphi$</span> 中，由 <a class="pn-xlink" data-xlink="lem.assignment-coincidence" href="lem.assignment-coincidence.html" title="赋值在自由变元上一致">赋值在自由变元上一致</a>，给它们赋值不影响 <span class="mx">$\varphi$</span> 的真假。变元 <span class="mx">$z$</span> 也不出现在 <span class="mx">$\varphi$</span> 中，所以 <span class="mx">$z$</span> 对 <span class="mx">$y$</span> <a class="pn-xlink" data-xlink="def.substitution" href="def.substitution.html" title="代入">可自由代入</a>，<span class="mx">$\varphi(x,z,p)$</span> 就是 <a class="pn-xlink" data-xlink="def.substitution" href="def.substitution.html" title="代入"><span class="mx">$\varphi[z/y]$</span></a>。由 <a class="pn-xlink" data-xlink="lem.semantic-substitution" href="lem.semantic-substitution.html" title="代入引理">代入引理</a>，它在 <span class="mx">$x,z$</span> 取 <span class="mx">$d,b$</span> 时为真，当且仅当 <span class="mx">$\varphi(d,b)$</span>。于是按 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">满足关系</a>，<span class="mx">$\mathfrak M$</span> 满足各条公理的含义如下，其中参数取遍所有值。</p><ul><li><span class="mx">$\mathsf P$</span>：若每个 <span class="mx">$d\in M$</span> 至多有一个 <span class="mx">$b$</span> 使 <span class="mx">$\varphi(d,b)$</span>，则对每个 <span class="mx">$a\in M$</span> 都有 <span class="mx">$c\in M$</span> 满足 <span class="mx">$c_E=\varphi[a]$</span>。</li><li><span class="mx">$\mathsf T$</span>：对每个 <span class="mx">$a\in M$</span>，若每个 <span class="mx">$d\in a_E$</span> 恰有一个 <span class="mx">$b$</span> 使 <span class="mx">$\varphi(d,b)$</span>，则有 <span class="mx">$c\in M$</span> 满足 <span class="mx">$c_E=\varphi[a]$</span>。</li><li><span class="mx">$\mathsf K$</span>：前提与 <span class="mx">$\mathsf T$</span> 相同，结论改为有 <span class="mx">$c\in M$</span> 满足 <span class="mx">$\varphi[a]\subseteq c_E$</span>。</li><li><span class="mx">$\mathsf S$</span>：对每个<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a> <span class="mx">$\chi(x,p)$</span> 和每个 <span class="mx">$a\in M$</span>，有 <span class="mx">$c\in M$</span> 满足 <span class="mx">$c_E=\{d\in a_E:\chi(d)\}$</span>。</li><li><span class="mx">$\mathsf E$</span>：有 <span class="mx">$c\in M$</span> 满足 <span class="mx">$c_E=\emptyset$</span>。</li></ul><p>以下每次扩充公式所用的 <span class="mx">$u,v,z$</span> 都取新变元，并把 <span class="mx">$u,v$</span> 作为增添的参数。由同样两条引理，原公式的真假不变。</p><p><strong>由 <span class="mx">$\mathsf P$</span> 推出其余各条。</strong> <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">论域非空</a>，任取 <span class="mx">$a\in M$</span>。对公式 <span class="mx">$\neg(x=x)$</span> 用 <span class="mx">$\mathsf P$</span>，它的像为空，得到 <span class="mx">$\mathsf E$</span>。</p><p>给定 <span class="mx">$\chi(x,p)$</span>，取不出现于其中的变元 <span class="mx">$y$</span>，令 <span class="mx">$\psi$</span> 为 <span class="mx">$x=y\wedge\chi(x,p)$</span>。则 <span class="mx">$\psi(d,b)$</span> 当且仅当 <span class="mx">$b=d$</span> 且 <span class="mx">$\chi(d)$</span>，所以每个 <span class="mx">$d$</span> 至多对应一个 <span class="mx">$b$</span>，且 <span class="mx">$\psi[a]=\{d\in a_E:\chi(d)\}$</span>。对 <span class="mx">$\psi$</span> 用 <span class="mx">$\mathsf P$</span> 得到 <span class="mx">$\mathsf S$</span>。</p><p>设 <span class="mx">$a$</span> 与 <span class="mx">$\varphi$</span> 满足 <span class="mx">$\mathsf T$</span> 的前提。令 <span class="mx">$\rho$</span> 为 <span class="mx">$x\in u\wedge\varphi(x,y,p)$</span>，并让 <span class="mx">$u$</span> 取值 <span class="mx">$a$</span>。若 <span class="mx">$d\in a_E$</span>，恰有一个 <span class="mx">$b$</span> 使 <span class="mx">$\rho(d,b)$</span>。若 <span class="mx">$d\notin a_E$</span>，则没有这样的 <span class="mx">$b$</span>。对 <span class="mx">$\rho$</span> 用 <span class="mx">$\mathsf P$</span>，由 <span class="mx">$\rho[a]=\varphi[a]$</span> 得到 <span class="mx">$\mathsf T$</span> 的结论，因而也得到 <span class="mx">$\mathsf K$</span> 的结论。</p><p><strong>由 <span class="mx">$\mathsf T$</span> 和 <span class="mx">$\mathsf E$</span> 推出 <span class="mx">$\mathsf P$</span>。</strong> 设每个 <span class="mx">$d\in M$</span> 至多有一个 <span class="mx">$b$</span> 使 <span class="mx">$\varphi(d,b)$</span>，并取 <span class="mx">$a\in M$</span>。若 <span class="mx">$\varphi[a]=\emptyset$</span>，用 <span class="mx">$\mathsf E$</span> 即可。否则取 <span class="mx">$d_0\in a_E$</span> 与 <span class="mx">$b_0$</span> 使 <span class="mx">$\varphi(d_0,b_0)$</span>，令</p><div class="mx mx-d">$$\theta(x,y,p,v):\equiv\varphi(x,y,p)\vee\bigl(\neg\exists z\,\varphi(x,z,p)\wedge y=v\bigr),$$</div><p>并让 <span class="mx">$v$</span> 取值 <span class="mx">$b_0$</span>。若 <span class="mx">$d$</span> 原来有对应的 <span class="mx">$b$</span>，使 <span class="mx">$\theta(d,\cdot)$</span> 成立的仍只有它。若原来没有，则只有 <span class="mx">$b_0$</span>。故每个 <span class="mx">$d\in a_E$</span> 恰对应一个 <span class="mx">$b$</span>，由 <span class="mx">$\mathsf T$</span> 得到 <span class="mx">$c$</span> 满足 <span class="mx">$c_E=\theta[a]$</span>。新增的值只可能是 <span class="mx">$b_0$</span>，而 <span class="mx">$b_0\in\varphi[a]$</span>，所以 <span class="mx">$\theta[a]=\varphi[a]$</span>。</p><p><strong>由 <span class="mx">$\mathsf K$</span> 和 <span class="mx">$\mathsf S$</span> 推出 <span class="mx">$\mathsf P$</span>。</strong> 同样设 <span class="mx">$\varphi$</span> 处处至多对应一个值，并取 <span class="mx">$a\in M$</span>。对公式 <span class="mx">$\exists y\,\varphi(x,y,p)$</span> 用 <span class="mx">$\mathsf S$</span>，得到 <span class="mx">$a'\in M$</span>，使 <span class="mx">$a'_E$</span> 由 <span class="mx">$a_E$</span> 中有对应值的 <span class="mx">$d$</span> 组成。于是 <span class="mx">$\varphi[a']=\varphi[a]$</span>，且 <span class="mx">$a'$</span> 满足 <span class="mx">$\mathsf K$</span> 的前提，故有 <span class="mx">$c\in M$</span> 满足 <span class="mx">$\varphi[a]\subseteq c_E$</span>。再以 <span class="mx">$y$</span> 为被筛选的变元，对公式 <span class="mx">$\exists x\,(x\in u\wedge\varphi(x,y,p))$</span> 用 <span class="mx">$\mathsf S$</span>，其中 <span class="mx">$u$</span> 取值 <span class="mx">$a$</span>，从 <span class="mx">$c$</span> 中筛出 <span class="mx">$c'\in M$</span>，满足</p><div class="mx mx-d">$$c'_E=\{b\in c_E:b\in\varphi[a]\}=\varphi[a].$$</div><p>这就是 <span class="mx">$\mathsf P$</span> 的结论。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.formula-replacement-forms">
+  <div class="edge-line"><span class="edge-head"><a href="def.formula.html">公式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>三种形式都对每个<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a> <span class="mx">$\varphi(x,y,p)$</span> 各给出一条公理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.empty-replacement-forms">
+  <div class="edge-line"><span class="edge-head"><a href="def.empty.html">空集 ∅</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>语句 <span class="mx">$\mathsf E$</span> 断言结构中有一个没有元素的集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.satisfaction-replacement-forms">
+  <div class="edge-line"><span class="edge-head"><a href="def.satisfaction.html">满足关系</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两条等价都断言同一个结构满足哪些公理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.language-replacement-forms">
+  <div class="edge-line"><span class="edge-head"><a href="def.first-order-language.html">一阶语言</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各公理模式中的<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>和所考虑的结构都属于集合论语言。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Itay Ben-Yaacov, MATH 770: Foundations of Mathematics (Fall 2005), §5.1, p.85（部分函数形式）</li><li>Andrew Marks, Set Theory (Updated January 31, 2026), §2, pp.12–13, Replacement and Exercise 2.4（全函数形式）</li><li>Kenneth Kunen, Set Theory: An Introduction to Independence Proofs (North-Holland, 1980), Introduction §7, Axiom 6, p. xv（包含形式；三种模式等价及反例为自证）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">13 个</span></h2><ul class="sibs"><li><a href="ax.ext.html">外延公理</a><span class="lay">layer 0</span></li><li><a href="ax.pair.html">配对公理</a><span class="lay">layer 0</span></li><li><a href="ax.power.html">幂集公理</a><span class="lay">layer 1</span></li><li><a href="ax.found.html">正则公理</a><span class="lay">layer 2</span></li><li><a href="ax.sep.html">分离公理模式</a><span class="lay">layer 2</span></li><li><a href="ax.union.html">并集公理</a><span class="lay">layer 2</span></li><li><a href="ax.inf.html">无穷公理</a><span class="lay">layer 3</span></li><li><a href="ax.repl.html">替换公理模式</a><span class="lay">layer 3</span></li><li><a href="prop.no-universal-set.html">不存在包含一切集合的集合</a><span class="lay">layer 3</span></li><li><a href="thm.noself.html">无自属集合</a><span class="lay">layer 3</span></li><li><a href="prop.membership-descent.html">正则公理排除隶属下降链</a><span class="lay">layer 4</span></li><li><a href="prop.no-descent-foundation.html">无隶属下降链推出正则公理</a><span class="lay">layer 6</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.replacement-forms">在星图里打开「替换公理模式的几种形式」</a>　·　
+      <a href="../browse/set.zfc.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.replacement-forms.md">Markdown 原文</a>　·　
+      <a href="prop.replacement-forms.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.replacement-forms</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用参数切向量和叉积构造适配标架 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：曲面与参数化 + 适配标架 + 叉积的运算律 ⟹ 曲面片上适配标架的存在性。取 e1=ru/|ru| ， e3=n=(ru× rv)/|ru× rv| ，再取 e2=n× e1 。正则性保证两处分母在 U 上处处非零。由 prop.cross-product-laws， n 与 r…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.dg-frame-exists.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">imp.dg-frame-exists</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dg-frame-exists</code></p>
+  <h1>用参数切向量和叉积构造适配标架</h1>
+  <p class="pf-rel big"><a href="../nodes/def.regular-surface.html">曲面与参数化</a> <span class="op">+</span> <a href="../nodes/def.adapted-frame.html">适配标架</a> <span class="op">+</span> <a href="../nodes/prop.cross-product-laws.html">叉积的运算律</a> <span class="op">⟹</span> <a href="../nodes/prop.adapted-frame-exists.html">曲面片上适配标架的存在性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.regular-surface.html">曲面与参数化</a> <span class="an-en" lang="en">Regular Surface and Gauss Map</span> <code>def.regular-surface</code>
+  <div class="an-stm"><p>设 <span class="mx">$U\subseteq\mathbb R^2$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>，<span class="mx">$r:U\to\mathbb R^3$</span> 是 <span class="mx">$C^2$</span> 映射。若每个参数点 <span class="mx">$p=(u,v)$</span> 都满足</p><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.cross-product.html}{r_u(p)\times r_v(p)}\ne0," data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.cross-product.html&quot;,&quot;target&quot;:&quot;def.cross-product&quot;}]">$$r_u(p)\times r_v(p)\ne0,$$</div><p>就称 <span class="mx">$r$</span> 是<strong>正则参数曲面</strong>。<a class="pn-xlink" data-xlink="def.total-differential" href="../nodes/def.total-differential.html" title="可微与全微分">全微分</a> <span class="mx" data-mg-linked-tex="\mathrm dr_p:\href{../nodes/def.tangent-space-manifold.html}{T_pU}\to\mathbb R^3" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.tangent-space-manifold.html&quot;,&quot;target&quot;:&quot;def.tangent-space-manifold&quot;}]">$\mathrm dr_p:T_pU\to\mathbb R^3$</span> 把 <span class="mx">$\partial_u,\partial_v$</span> 分别送到 <span class="mx">$r_u(p),r_v(p)$</span>。其像是这一支的切向量空间，平移到 <span class="mx">$r(p)$</span> 就得到切平面。</p><p>按参数的次序选取单位法向量</p><div class="mx mx-d">$$n(p)=\frac{r_u(p)\times r_v(p)}{\|r_u(p)\times r_v(p)\|}.$$</div><p>映射 <span class="mx" data-mg-linked-tex="n:U\to \href{../nodes/ex.sphere.html}{S^2}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/ex.sphere.html&quot;,&quot;target&quot;:&quot;ex.sphere&quot;}]">$n:U\to S^2$</span> 称为 <strong>Gauss 映射</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.adapted-frame.html">适配标架</a> <span class="an-en" lang="en">Adapted frame</span> <code>def.adapted-frame</code>
+  <div class="an-stm"><p>设 <span class="mx">$r:U\to\mathbb R^3$</span> 是<a class="pn-xlink" data-xlink="def.regular-surface" href="../nodes/def.regular-surface.html" title="曲面与参数化">正则曲面片</a>，选定沿 <span class="mx">$r$</span> 的连续单位法向 <span class="mx">$n:U\to\mathbb R^3$</span>。沿 <span class="mx">$r$</span> 的<a class="pn-xlink" data-xlink="def.moving-frame" href="../nodes/def.moving-frame.html" title="活动标架">活动标架</a> <span class="mx">$(e_1,e_2,e_3)$</span> 若处处满足 <span class="mx">$e_3=n$</span>，就称为关于 <span class="mx">$n$</span> 的<strong>适配标架</strong>。</p><p>此时 <span class="mx">$e_1,e_2$</span> 在每一点构成切向量空间 <span class="mx">$\mathrm dr_p(T_pU)$</span> 的<a class="pn-xlink" data-xlink="def.orthonormal-basis-algebraic" href="../nodes/def.orthonormal-basis-algebraic.html" title="代数标准正交基">标准正交基</a>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cross-product-laws.html">叉积的运算律</a> <span class="an-en" lang="en">Determinant characterization, norm and orthogonal transformations of the cross product</span> <code>prop.cross-product-laws</code>
+  <div class="an-stm"><p>设 <span class="mx">$u,v,w\in\mathbb R^3$</span>，用 <span class="mx">$\det(u,v,w)$</span> 表示依次以三者为列的矩阵的<a class="pn-xlink" data-xlink="def.determinant" href="../nodes/def.determinant.html" title="行列式">行列式</a>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.adapted-frame-exists.html">曲面片上适配标架的存在性</a> <span class="an-en" lang="en">Adapted frames on regular parametrized surface patches</span> <code>prop.adapted-frame-exists</code>
+  <div class="an-stm"><div data-conclusion="prop.adapted-frame-exists"><div lang="zh-CN"><p>每个 <span class="mx">$C^k$</span> <a class="pn-xlink" data-xlink="def.regular-surface" href="../nodes/def.regular-surface.html" title="曲面与参数化">正则参数曲面片</a> <span class="mx">$r:U\to\mathbb R^3$</span>（<span class="mx">$k\ge2$</span>）在整个参数域上都有 <span class="mx">$C^{k-1}$</span> <a class="pn-xlink" data-xlink="def.adapted-frame" href="../nodes/def.adapted-frame.html" title="适配标架">适配标架</a>，其第三个向量为按参数次序确定的单位法向。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.adapted-frame-exists"><strong>Conclusion</strong><div lang="en"><p>Every <span class="mx">$C^k$</span> <a class="pn-xlink" data-xlink="def.regular-surface" href="../nodes/def.regular-surface.en.html" title="Regular Surface">regular parameterized surface patch</a> <span class="mx">$r:U\to\mathbb R^3$</span> (<span class="mx">$k\ge2$</span>) admits a <span class="mx">$C^{k-1}$</span> <a class="pn-xlink" data-xlink="def.adapted-frame" href="../nodes/def.adapted-frame.en.html" title="Adapted frame">adapted frame</a> on its entire parameter domain, with third vector the unit normal determined by the parameter ordering.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Construct an adapted frame using parameter tangent vectors and the cross product</h3><div class="proof" lang="en"><p>Take <span class="mx">$e_1=r_u/\|r_u\|$</span> and <span class="mx">$e_3=n=(r_u\times r_v)/\|r_u\times r_v\|$</span>, and then take <span class="mx">$e_2=n\times e_1$</span>. Regularity guarantees that both denominators are nonzero everywhere on <span class="mx">$U$</span>. By <a class="pn-xlink" data-xlink="prop.cross-product-laws" href="../nodes/prop.cross-product-laws.en.html" title="Properties of the cross product">Properties of the cross product</a>, <span class="mx">$n$</span> is orthogonal to each of <span class="mx">$r_u,r_v$</span>, and <span class="mx">$e_2$</span> is a unit vector orthogonal to both <span class="mx">$n,e_1$</span>. Hence the three vectors are pointwise orthonormal, the first two span the tangent plane, and the third is the specified unit normal, satisfying the adapted-frame conditions. For a <span class="mx">$C^k$</span> surface patch, the first partial derivatives are of class <span class="mx">$C^{k-1}$</span>; cross products and division by nonzero norms preserve this regularity.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$e_1=r_u/\|r_u\|$</span>，<span class="mx">$e_3=n=(r_u\times r_v)/\|r_u\times r_v\|$</span>，再取 <span class="mx">$e_2=n\times e_1$</span>。正则性保证两处分母在 <span class="mx">$U$</span> 上处处非零。由 <a class="pn-xlink" data-xlink="prop.cross-product-laws" href="../nodes/prop.cross-product-laws.html" title="叉积的运算律">叉积的运算律</a>，<span class="mx">$n$</span> 与 <span class="mx">$r_u,r_v$</span> 都正交，<span class="mx">$e_2$</span> 是与 <span class="mx">$n,e_1$</span> 都正交的单位向量。于是三个向量逐点标准正交，前两个张成<a class="pn-xlink" data-xlink="def.regular-surface" href="../nodes/def.regular-surface.html" title="曲面与参数化">切平面</a>，第三个是指定的单位法向，满足<a class="pn-xlink" data-xlink="def.adapted-frame" href="../nodes/def.adapted-frame.html" title="适配标架">适配标架</a>的条件。对 <span class="mx">$C^k$</span> 曲面片，一阶偏导为 <span class="mx">$C^{k-1}$</span>，<a class="pn-xlink" data-xlink="def.cross-product" href="../nodes/def.cross-product.html" title="叉积">叉积</a>及除以非零范数保持这一正则性。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dg-frame-exists">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.adapted-frame-exists.html#e-imp.dg-frame-exists">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dg-frame-exists.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

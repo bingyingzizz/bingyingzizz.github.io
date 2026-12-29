@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>子群（subgroup） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (G, ·) 是群， H ⊆ G 。称 H 是 G 的子群（记 H ≤ G ），如果 H 在限制过来的运算下自己构成一个群 —— 也就是： e ∈ H ； a, b ∈ H ⟹ ab ∈ H （对运算封闭）； a ∈ H ⟹ a^-1 ∈ H （对逆封闭）。 （结合律是从 G 里继承的，不必重查。） · English: subgroup">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subgroup.html">
+<link rel="alternate" type="text/markdown" href="def.subgroup.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.subgroup.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.subgroup.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.subgroup.html">
+<link rel="alternate" hreflang="x-default" href="def.subgroup.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="子群（subgroup） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (G, ·) 是群， H ⊆ G 。称 H 是 G 的子群（记 H ≤ G ），如果 H 在限制过来的运算下自己构成一个群 —— 也就是： e ∈ H ； a, b ∈ H ⟹ ab ∈ H （对运算封闭）； a ∈ H ⟹ a^-1 ∈ H （对逆封闭）。 （结合律是从 G 里继承的，不必重查。） · English: subgroup">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subgroup.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subgroup.html#concept","name":"子群","alternateName":"subgroup","description":"设 (G, ·) 是群， H ⊆ G 。称 H 是 G 的子群（记 H ≤ G ），如果 H 在限制过来的运算下自己构成一个群 —— 也就是： e ∈ H ； a, b ∈ H ⟹ ab ∈ H （对运算封闭）； a ∈ H ⟹ a^-1 ∈ H （对逆封闭）。 （结合律是从 G 里继承的，不必重查。）","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subgroup.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.subgroup","keywords":"代数, 群, 子群"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"代数结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.structures.html"},{"@type":"ListItem","position":4,"name":"子群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subgroup.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.structures.html">代数结构</a><span class="sep">›</span><span aria-current="page">子群</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.subgroup.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>子群<span class="en" lang="en">subgroup</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.subgroup">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.subgroup.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 6</li><li>抽象代数</li><li>代数结构</li></ul>
+    <p class="idline"><code>def.subgroup</code> · 代数 · 群 · 子群</p>
+    <p class="aka"><span class="aka-k">又称</span>子群<span class="aka-s">·</span>subgroup</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$(G, \cdot)$</span> 是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$H \subseteq G$</span>。称 <span class="mx">$H$</span> 是 <span class="mx">$G$</span> 的<strong>子群</strong>（记 <span class="mx">$H \le G$</span>），如果 <span class="mx">$H$</span> 在<strong>限制过来的运算</strong>下自己构成一个群 —— 也就是：</p><ul><li><span class="mx">$e \in H$</span>；</li><li><span class="mx">$a, b \in H \implies ab \in H$</span>（对运算封闭）；</li><li><span class="mx">$a \in H \implies a^{-1} \in H$</span>（对逆封闭）。</li></ul><p>（<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">结合律</a>是从 <span class="mx">$G$</span> 里继承的，不必重查。）</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.open-subgroup.html">开子群</a> · <a href="def.closed-subgroup.html">闭子群</a></section><section class="sec"><h2>进一步的特例</h2><a href="def.compact-open-subgroup.html">紧开子群</a> · <a href="def.closed-discrete-subgroup.html">闭离散子群</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.finite-subgroup-product-cardinality.html">两个有限子群乘积的元素个数</a></section>
+<section class="sec notes"><h2>说明</h2><p>除<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>外还含其他元素的子群叫<strong>非平凡子群</strong>。拓扑群中的四种带拓扑条件的子群见 <a class="pn-xlink" data-xlink="def.open-subgroup" href="def.open-subgroup.html" title="开子群">开子群</a>、<a class="pn-xlink" data-xlink="def.closed-subgroup" href="def.closed-subgroup.html" title="闭子群">闭子群</a>、<a class="pn-xlink" data-xlink="def.compact-open-subgroup" href="def.compact-open-subgroup.html" title="紧开子群">紧开子群</a>、<a class="pn-xlink" data-xlink="def.closed-discrete-subgroup" href="def.closed-discrete-subgroup.html" title="闭离散子群">闭离散子群</a>。</p><p><a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>对取逆和乘法都封闭，却不含单位元。见 <a class="pn-xlink" data-xlink="prop.subgroup-test" href="prop.subgroup-test.html" title="子群判据">子群判据</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$(G, \cdot)$</span> be a group and <span class="mx">$H \subseteq G$</span>. We say that <span class="mx">$H$</span> is a <strong>subgroup</strong> of <span class="mx">$G$</span> (written <span class="mx">$H \le G$</span>) if <span class="mx">$H$</span> is itself a group under the <strong>restricted operation</strong> — that is:</p><ul><li><span class="mx">$e \in H$</span>;</li></ul><ul><li><span class="mx">$a, b \in H \implies ab \in H$</span> (closed under the operation);</li></ul><ul><li><span class="mx">$a \in H \implies a^{-1} \in H$</span> (closed under inverses).</li></ul><p>(Associativity is inherited from <span class="mx">$G$</span> and need not be checked again.)</p><h3>Notes <span class="abs-state">draft</span></h3><p>A subgroup containing an element other than the identity is called a <strong>nontrivial subgroup</strong>. For four types of subgroups of a topological group defined by topological conditions, see <a class="pn-xlink" data-xlink="def.open-subgroup" href="def.open-subgroup.en.html" title="open subgroup">open subgroup</a>, <a class="pn-xlink" data-xlink="def.closed-subgroup" href="def.closed-subgroup.en.html" title="Closed subgroup">Closed subgroup</a>, <a class="pn-xlink" data-xlink="def.compact-open-subgroup" href="def.compact-open-subgroup.en.html" title="compact open subgroup">compact open subgroup</a>, and <a class="pn-xlink" data-xlink="def.closed-discrete-subgroup" href="def.closed-discrete-subgroup.en.html" title="closed discrete subgroup">closed discrete subgroup</a>.</p><p>The <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> is closed under inversion and multiplication but does not contain the identity. See <a class="pn-xlink" data-xlink="prop.subgroup-test" href="prop.subgroup-test.en.html" title="Subgroup criterion">Subgroup criterion</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.generated-subgroup">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.generated-subgroup.html">子集生成的子群</a> <span class="plus">+</span> <a href="prop.group-basic.html">群的基本性质</a> <span class="arrow">⟹</span> <a href="prop.generated-subgroup.html">生成子群的最小性与有限积刻画</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.generated-subgroup.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较子群的交与有限乘积集</div>
+<div data-conclusion="prop.generated-subgroup"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X\subseteq G$</span>，其中 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>。<a class="pn-xlink" data-xlink="def.generated-subgroup" href="def.generated-subgroup.html" title="子集生成的子群"><span class="mx">$\langle X\rangle$</span></a> 是唯一最小的包含 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。它恰由 <span class="mx">$X$</span> 中元素及其<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">逆元</a>的一切有限乘积组成，允许重复和<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">空积</a>。特别地，<span class="mx">$\langle\emptyset\rangle=\{e\}$</span>。</p></div></div>
+  <div class="proof"><p>全群包含 <span class="mx">$X$</span>，故取交的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>族非空。每个成员都含<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>，且对乘法和取逆封闭，<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>也有这三个性质，因而是子群。它包含 <span class="mx">$X$</span> 又包含于每个含 <span class="mx">$X$</span> 的子群，故最小。若有两个最小者，它们互相包含。</p><p>记题述乘积的集合为 <span class="mx">$P$</span>。每个含 <span class="mx">$X$</span> 的子群都含 <span class="mx">$P$</span>。反过来，空积给出单位元，拼接给出乘积，由<a class="pn-xlink" data-xlink="prop.group-basic" href="prop.group-basic.html" title="群的基本性质">乘积取逆公式</a>，倒序并逐项取逆仍得到这样的乘积。故 <span class="mx">$P$</span> 本身是含 <span class="mx">$X$</span> 的子群，两者相等。若 <span class="mx">$X$</span> 为空，只剩空积。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.coset-partition">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.normal-subgroup.html">正规子群</a> <span class="plus">+</span> <a href="prop.group-basic.html">群的基本性质</a> <span class="plus">+</span> <a href="def.subgroup-index.html">子群指数</a> <span class="arrow">⟹</span> <a href="prop.coset-partition.html">左右陪集的划分与对应</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.coset-partition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按共同元素重写陪集，再取逆</div>
+<div data-conclusion="prop.coset-partition"><strong>结论</strong><div lang="zh-CN"><p>对任意<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群"><span class="mx">$H\le G$</span></a>，不同的<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集</a>构成 <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="prop.quotient-partition" href="prop.quotient-partition.html" title="等价类与划分">划分</a>，且 <span class="mx">$aH=bH\iff a^{-1}b\in H$</span>。<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">右陪集</a>也构成划分。取逆给出从左陪集全体到右陪集全体的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a> <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群"><span class="mx">$gH\mapsto Hg^{-1}$</span></a>，故两者的<a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a>都等于 <a class="pn-xlink" data-xlink="def.subgroup-index" href="def.subgroup-index.html" title="子群指数"><span class="mx">$[G:H]$</span></a>。</p></div></div>
+  <div class="proof"><p>每个<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集</a> <span class="mx">$aH$</span> 与 <span class="mx">$H$</span> 等势，因为左乘 <span class="mx">$a$</span> 的逆映射是左乘 <span class="mx">$a^{-1}$</span>。对 <span class="mx">$h\in H$</span>，有 <span class="mx">$hH=H$</span>，因为左乘 <span class="mx">$h$</span> 与左乘 <span class="mx">$h^{-1}$</span> 都保持 <span class="mx">$H$</span> 且互逆。若 <span class="mx">$b=ah$</span>，则 <span class="mx">$bH=aH$</span>。反过来若两陪集相等，则 <span class="mx">$b\in bH=aH$</span>，即 <span class="mx">$a^{-1}b\in H$</span>。所以每个元素 <span class="mx">$b$</span> 所在的左陪集只能是 <span class="mx">$bH$</span>，这证明了划分。</p><p>取逆是 <span class="mx">$G$</span> 上的自逆<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。由 <span class="mx">$(gh)^{-1}=h^{-1}g^{-1}$</span> 及 <span class="mx">$H$</span> 对取逆封闭，它把 <span class="mx">$gH$</span> 恰好送到 <span class="mx">$Hg^{-1}$</span>，所有<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">右陪集</a>都这样得到。故右陪集也构成划分，其数目等于按左陪集定义的<a class="pn-xlink" data-xlink="def.subgroup-index" href="def.subgroup-index.html" title="子群指数">子群指数</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.automorphism-group">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.automorphism-group.html">自同构群</a> <span class="plus">+</span> <a href="def.permutation-group.html">置换群与对称群</a> <span class="plus">+</span> <a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="arrow">⟹</span> <a href="prop.automorphism-group.html">自同构群的复合与取逆</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.automorphism-group.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在置换群中检验子群条件</div>
+<div data-conclusion="prop.automorphism-group"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 的全体<a class="pn-xlink" data-xlink="def.automorphism-group" href="def.automorphism-group.html" title="自同构群">自同构</a>在映射复合下构成<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a> <a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群"><span class="mx">$\operatorname{Sym}(G)$</span></a> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <a class="pn-xlink" data-xlink="def.automorphism-group" href="def.automorphism-group.html" title="自同构群"><span class="mx">$\operatorname{Aut}(G)$</span></a>。</p></div></div>
+  <div class="proof"><p>每个<a class="pn-xlink" data-xlink="def.automorphism-group" href="def.automorphism-group.html" title="自同构群">自同构</a>都是<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>。置换的复合具有结合律，恒等映射为单位元，逆置换是双侧逆。恒等映射保乘法，故属于 <span class="mx">$\operatorname{Aut}(G)$</span>。两个自同构的复合仍是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，且由<a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.html" title="群同态保单位元、逆元和整数幂">群同态的运算律</a>仍保乘法。由同一结论，自同构的逆映射也是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>。故<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的三个条件都满足。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.subgroup-test">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.group-basic.html">群的基本性质</a> <span class="arrow">⟹</span> <a href="prop.subgroup-test.html">子群判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.subgroup-test.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">依次取出单位元、逆元和乘积</div>
+<div data-conclusion="prop.subgroup-test"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$H\subseteq G$</span>。则 <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群"><span class="mx">$H\le G$</span></a> 当且仅当 <span class="mx">$H\ne\emptyset$</span> 且对所有 <span class="mx">$a,b\in H$</span> 有 <span class="mx">$ab^{-1}\in H$</span>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>含<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>，对取逆和乘法封闭，故满足条件。反之取 <span class="mx">$h\in H$</span>，得 <span class="mx">$e=hh^{-1}\in H$</span>。于是对 <span class="mx">$b\in H$</span> 有 <span class="mx">$b^{-1}=eb^{-1}\in H$</span>，再对 <span class="mx">$a,b^{-1}\in H$</span> 使用条件，由<a class="pn-xlink" data-xlink="prop.group-basic" href="prop.group-basic.html" title="群的基本性质">逆元的逆等于原元素</a>得 <span class="mx">$ab=a(b^{-1})^{-1}\in H$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.lagrange">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-partition.html">等价类与划分</a> <span class="plus">+</span> <a href="prop.group-basic.html">群的基本性质</a> <span class="arrow">⟹</span> <a href="thm.lagrange.html">Lagrange 定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.lagrange.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按等大的左陪集划分有限群</div>
+<div data-conclusion="thm.lagrange"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$H$</span> 是有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。则不同的<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集</a>构成 <span class="mx">$G$</span> 的划分，且<a class="pn-xlink" data-xlink="def.subgroup-index" href="def.subgroup-index.html" title="子群指数">子群指数</a>满足</p><div class="mx mx-d" data-mg-linked-tex="\href{def.group-order.html}{|G|}=[G:H]\,|H|." data-mg-part-links="[{&quot;href&quot;:&quot;def.group-order.html&quot;,&quot;target&quot;:&quot;def.group-order&quot;}]">$$|G|=[G:H]\,|H|.$$</div><p>特别地，<span class="mx">$|H|$</span> <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a> <span class="mx">$|G|$</span>。</p></div></div>
+  <div class="proof"><p><strong>第一步：<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集</a>是<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>。</strong> 取<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <span class="mx">$H$</span>，在 <span class="mx">$G$</span> 上定义关系 <span class="mx">$g_1 \sim g_2 :\iff g_1^{-1} g_2 \in H$</span>。</p><p>它自反（<span class="mx">$g^{-1}g = e \in H$</span>）、对称（<span class="mx">$g_1^{-1}g_2 \in H \implies (g_1^{-1}g_2)^{-1} = g_2^{-1}g_1 \in H$</span>）、传递（相乘仍属 <span class="mx">$H$</span>），故是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>。又有</p><div class="mx mx-d">$$g_1 \sim g_2 \iff g_1^{-1} g_2 \in H \iff g_2 \in g_1 H,$$</div><p>所以等价类正是左陪集。由 <a class="pn-xlink" data-xlink="prop.quotient-partition" href="prop.quotient-partition.html" title="等价类与划分">等价类与划分</a>，不同的左陪集两两不交且覆盖 <span class="mx">$G$</span>。</p><p><strong>第二步：每个左陪集与 <span class="mx">$H$</span> 等势。</strong> <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> <span class="mx">$\varphi : H \to gH$</span>，<span class="mx">$h \mapsto gh$</span>，有逆 <span class="mx">$gh \mapsto h$</span>（由 <a class="pn-xlink" data-xlink="prop.group-basic" href="prop.group-basic.html" title="群的基本性质">群的基本性质</a> 中的<a class="pn-xlink" data-xlink="prop.group-basic" href="prop.group-basic.html" title="群的基本性质">左消去律</a>，<span class="mx">$gh_1 = gh_2 \implies h_1 = h_2$</span>）。故 <span class="mx">$|gH| = |H|$</span>。</p><p><strong>第三步：按陪集计数。</strong> 设不同左陪集为 <span class="mx">$g_1H, \ldots, g_k H$</span>。由第一步 <span class="mx">$G = \bigsqcup_{i} g_i H$</span>，两边取<a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a>并用第二步：</p><div class="mx mx-d">$$|G| = \sum_{i=1}^{k} |g_i H| = k \, |H|,$$</div><p>故 <span class="mx">$|H| \mid |G|$</span> 且 <span class="mx">$k = |G|/|H| = [G : H]$</span>。∎</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$H$</span> 是有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。则不同的<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集</a>构成 <span class="mx">$G$</span> 的划分，且<a class="pn-xlink" data-xlink="def.subgroup-index" href="def.subgroup-index.html" title="子群指数">子群指数</a>满足</p><div class="mx mx-d" data-mg-linked-tex="\href{def.group-order.html}{|G|}=[G:H]\,|H|." data-mg-part-links="[{&quot;href&quot;:&quot;def.group-order.html&quot;,&quot;target&quot;:&quot;def.group-order&quot;}]">$$|G|=[G:H]\,|H|.$$</div><p>特别地，<span class="mx">$|H|$</span> <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a> <span class="mx">$|G|$</span>。</p><p>子群 <span class="mx">$H$</span> 的左陪集把群分成等大的块。划分用到子群对乘法和取逆封闭，各块等大则由左平移是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>得到。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.upper-triangular-diagonal-quotient">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.matrix-operations.html">矩阵的加法与乘法</a> <span class="plus">+</span> <a href="prop.matrix-invertibility.html">方阵可逆的秩与核判据</a> <span class="plus">+</span> <a href="prop.matrix-inverse-laws.html">逆矩阵的唯一性与乘积求逆</a> <span class="plus">+</span> <a href="def.group-hom.html">群同态</a> <span class="plus">+</span> <a href="def.group-kernel.html">群同态的核</a> <span class="plus">+</span> <a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a> <span class="plus">+</span> <a href="thm.first-iso.html">群的第一同构定理</a> <span class="arrow">⟹</span> <a href="ex.upper-triangular-diagonal-quotient.html">上三角群模幺三角群</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.upper-triangular-diagonal-quotient.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对角映射的核与商群</div>
+<div data-conclusion="ex.upper-triangular-diagonal-quotient"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$n\ge1$</span>，<span class="mx">$B_n$</span> 为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>域上<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆</a><a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角</a> <span class="mx">$n\times n$</span> <a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>群，<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群"><span class="mx">$U_n\subseteq B_n$</span></a> 为对角元全为 <span class="mx">$1$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。则 <span class="mx">$U_n$</span> 是 <span class="mx">$B_n$</span> 的<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规子群</a>，且 <span class="mx" data-mg-linked-tex="\href{def.quotient-group.html}{B_n/U_n}\cong(\href{def.ring-unit.html}{\mathbb R^{\times}})^n" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-group.html&quot;,&quot;target&quot;:&quot;def.quotient-group&quot;},{&quot;href&quot;:&quot;def.ring-unit.html&quot;,&quot;target&quot;:&quot;def.ring-unit&quot;}]">$B_n/U_n\cong(\mathbb R^{\times})^n$</span>。右端取逐分量乘法。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.matrix-invertibility" href="prop.matrix-invertibility.html" title="方阵可逆的秩与核判据">方阵可逆判据</a>，<span class="mx">$A$</span> 可逆当且仅当 <span class="mx">$Ax=b$</span> 对每个右端有唯一解。若<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角矩阵</a> <span class="mx">$A$</span> 有对角元为零，取最大的此类下标 <span class="mx">$j$</span>。若 <span class="mx">$Ax=e_j$</span>，由最后一行向上回代，先得 <span class="mx">$x_k=0$</span> 对一切 <span class="mx">$k&gt;j$</span> 成立，再由第 <span class="mx">$j$</span> 行得 <span class="mx">$0=1$</span>，矛盾。若对角元都非零，则回代对每个右端给出唯一解。对右端 <span class="mx">$e_j$</span> 有 <span class="mx">$x_k=0$</span> 对 <span class="mx">$k&gt;j$</span> 成立，而该解正是逆矩阵的第 <span class="mx">$j$</span> 列，故逆矩阵仍为上三角矩阵。</p><p>对两个上三角矩阵，由<a class="pn-xlink" data-xlink="def.matrix-operations" href="def.matrix-operations.html" title="矩阵的加法与乘法">矩阵乘法公式</a>，<span class="mx">$(AB)_{ij}=\sum_k A_{ik}B_{kj}$</span> 中的非零项要求 <span class="mx">$i\le k\le j$</span>。故乘积仍为上三角矩阵，且 <span class="mx">$(AB)_{ii}=A_{ii}B_{ii}$</span>。由 <a class="pn-xlink" data-xlink="prop.matrix-inverse-laws" href="prop.matrix-inverse-laws.html" title="逆矩阵的唯一性与乘积求逆">逆矩阵的唯一性与乘积求逆</a>，<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a>在乘法下构成<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">一般线性群</a> <span class="mx">$\operatorname{GL}_n(\mathbb R)$</span>。其中 <span class="mx">$B_n$</span> 含单位矩阵，又对乘法和取逆封闭，故是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p><p>对角元的乘法公式说明 <span class="mx">$A\mapsto(A_{11},\ldots,A_{nn})$</span> 是到 <span class="mx">$(\mathbb R^\times)^n$</span> 的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。任一元组由相应的对角矩阵给出，故它是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。对角元组是单位元恰好表示所有对角元为一，故<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>恰为 <span class="mx">$U_n$</span>，由<a class="pn-xlink" data-xlink="lem.group-hom-kernel-normal" href="lem.group-hom-kernel-normal.html" title="群同态的核是正规子群">核的正规性</a>知 <span class="mx">$U_n\trianglelefteq B_n$</span>。由<a class="pn-xlink" data-xlink="thm.first-iso" href="thm.first-iso.html" title="群的第一同构定理">群的第一同构定理</a>，<span class="mx">$A U_n\mapsto(A_{11},\ldots,A_{nn})$</span> 给出所述同构。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.compact-group-open-subgroup">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.compact.html">紧</a> <span class="plus">+</span> <a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a> <span class="plus">+</span> <a href="def.subgroup-index.html">子群指数</a> <span class="plus">+</span> <a href="prop.open-subgroup-closed.html">开子群必为闭子群</a> <span class="arrow">⟹</span> <a href="prop.compact-group-open-subgroup.html">紧群的开子群判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.compact-group-open-subgroup.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用陪集覆盖与紧性</div>
+<div data-conclusion="prop.compact-group-open-subgroup"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.topological-group" href="def.topological-group.html" title="拓扑群">紧拓扑群</a>，<span class="mx">$H$</span> 是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。则 <span class="mx">$H$</span> 开当且仅当 <span class="mx">$H$</span> 闭且<a class="pn-xlink" data-xlink="def.subgroup-index" href="def.subgroup-index.html" title="子群指数">指数</a> <span class="mx">$[G:H]$</span> 有限。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集</a> <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群"><span class="mx">$gH$</span></a> 是 <span class="mx">$H$</span> 在<a class="pn-xlink" data-xlink="prop.topological-group-translations" href="prop.topological-group-translations.html" title="拓扑群的平移是同胚">左平移</a> <a class="pn-xlink" data-xlink="prop.topological-group-translations" href="prop.topological-group-translations.html" title="拓扑群的平移是同胚"><span class="mx">$L_g$</span></a> 下的像。由 <a class="pn-xlink" data-xlink="prop.topological-group-translations" href="prop.topological-group-translations.html" title="拓扑群的平移是同胚">拓扑群的平移是同胚</a>，<span class="mx">$L_g$</span> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，所以 <span class="mx">$H$</span> 开时每个左陪集都开，<span class="mx">$H$</span> 闭时每个左陪集都闭。</p><p>若 <span class="mx">$H$</span> 开，则全部左陪集是覆盖 <span class="mx">$G$</span> 的两两不交<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。由<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧性</a>，其中有限个已覆盖 <span class="mx">$G$</span>，而各陪集非空且两两不交，所以陪集只有有限个，即<a class="pn-xlink" data-xlink="def.subgroup-index" href="def.subgroup-index.html" title="子群指数">指数</a>有限。由 <a class="pn-xlink" data-xlink="prop.open-subgroup-closed" href="prop.open-subgroup-closed.html" title="开子群必为闭子群">开子群必为闭子群</a>，<span class="mx">$H$</span> 闭。</p><p>反之若 <span class="mx">$H$</span> 闭且指数有限，则其余有限多个陪集之并闭，<span class="mx">$H$</span> 是它的补集，故开。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">54</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g10-def-generated-subgroup-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.generated-subgroup.html">子集生成的子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>包含给定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的所有<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>用来规定所取的交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-generated-subgroup-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.generated-subgroup.html">生成子群的最小性与有限积刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>最小性是在包含给定集合的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>之间按包含关系比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-coset-partition-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.coset-partition.html">左右陪集的划分与对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取逆与相乘都在给定<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>内封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-automorphism-group-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.automorphism-group.html">自同构群的复合与取逆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要检验所取集合含恒等映射且对复合与取逆封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-automorphism-group-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.automorphism-group.html">自同构群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自同构群是对称群中由所有保乘法置换组成的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-thm-finite-multiplicative-subgroup-cyclic-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="thm.finite-multiplicative-subgroup-cyclic.html">域的乘法群的有限子群是循环群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定集合须在域的非零元乘法下为<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-ex-upper-triangular-diagonal-quotient-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="ex.upper-triangular-diagonal-quotient.html">上三角群模幺三角群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对角元全为一限定出上三角群的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-abelian-group-rank-additivity-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abelian-group-rank-additivity.html">秩的可加性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>取作<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a>的首项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-index-uses-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.subgroup-index.html">子群指数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指数是对<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>相对于所在群定义的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-for-normal-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.normal-subgroup.html">正规子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正规性在<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>条件之外要求每个元素对应的左、右陪集相同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-for-p-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.p-group.html">p-群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判定 <span class="mx">$H$</span> 是否为 <span class="mx">$G$</span> 的 <span class="mx">$p$</span>-<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，先要求 <span class="mx">$H$</span> 是 <span class="mx">$G$</span> 的子群，再检查 <span class="mx">$H$</span> 的阶。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-test-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subgroup-test.html">子群判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>在原运算下是否为<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subgroup-index-two-normal">
+  <div class="edge-line"><span class="edge-head"><a href="lem.index-two-subgroup-normal.html">指数为二的子群正规</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>在原运算下封闭，左右陪集均相对于这个子群取。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subgroup-normality-not-transitive">
+  <div class="edge-line"><span class="edge-head"><a href="ex.normality-not-transitive.html">正规性不具有传递性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一个<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>由反射生成，另一个由同一反射和半周旋转共同生成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.commutator-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.commutator-subgroup.html">换位子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>换位子群是由交换子生成的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-for-submodule">
+  <div class="edge-line"><span class="edge-head"><a href="def.submodule.html">子模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子模首先是加法<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，再要求对环中任意元素的数乘封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-subgroup-to-connected-abelian-lie-coordinates">
+  <div class="edge-line"><span class="edge-head"><a href="lem.connected-abelian-lie-coordinates.html">连通交换 Lie 群的坐标</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核为<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">闭离散子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cyclic-model-uses-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclic-model.html">循环子群与元素的阶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>最小性是指每个含 <span class="mx">$g$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>都包含它的全部整数幂。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sylow-subgroup-uses-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.sylow-subgroup.html">Sylow 子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>中按阶选出 Sylow 子群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.normalizer-action-uses-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.normalizer-action.html">正规化子对其子群的共轭作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对给定<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>考察共轭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.normalizer-maximal-uses-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.normalizer-maximal.html">正规化子的最大性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.normalizer" href="def.normalizer.html" title="正规化子">正规化子</a>本身满足<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>公理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-uses-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.permutation-group.html">置换群与对称群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>置换群定义为对称群的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cayley-uses-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cayley.html">Cayley 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左乘表示的像是<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.left-coset-action-uses-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="lem.left-coset-action.html">左陪集上的作用与稳定子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$H$</span> 和 <span class="mx">$K$</span> 都是 <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。<span class="mx">$H$</span> 确定陪集，<span class="mx">$K$</span> 用来检验哪些陪集被它的每个元素固定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.solvable16-subgroup-derived-series-functorial">
+  <div class="edge-line"><span class="edge-head"><a href="prop.derived-series-functorial.html">导出列与群同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述比较<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的导出子群及全群导出子群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.solvable16-subgroup-solvable-quotients">
+  <div class="edge-line"><span class="edge-head"><a href="thm.solvable-quotients.html">可解群的子群、商群与扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一部分讨论任意<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的可解性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-for-sylow-existence">
+  <div class="edge-line"><span class="edge-head"><a href="prop.sylow-existence.html">Sylow 子群的存在性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要在原群中找到指定阶的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-for-cyclic-subgroups">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclic-subgroups.html">循环群的子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>考察任意<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>能否由单个元素生成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.centralizer-subgroup-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.centralizer-subgroup.html">中心化子是子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>断言<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>构成<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-stabilizer">
+  <div class="edge-line"><span class="edge-head"><a href="prop.stabilizer-subgroup.html">稳定子是子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论断言稳定子是子群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-lagrange">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lagrange.html">Lagrange 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Lagrange 定理讲的是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <span class="mx">$H$</span> 的阶与群的阶的关系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-solvable">
+  <div class="edge-line"><span class="edge-head"><a href="def.subnormal-series.html">次正规列</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>次正规列由给定全群的一串<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>构成，并以平凡群为下端。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.stabilizer-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.stabilizer.html">稳定子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平凡稳定子指只含<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>的平凡<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.034">
+  <div class="edge-line"><span class="edge-head"><a href="prop.semidirect-construction.html">半直积的群结构与内分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正规因子与补因子均为<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-subgroup-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.lie-subgroup.html">Lie 子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$H$</span> 作为抽象群是 <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，运算由 <span class="mx">$G$</span> 限制而来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.legendre-multiplicativity.html">Legendre 符号的完全积性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核是非零平方组成的单位群<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-subgroup-galois-open-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.galois-open-subgroup.html">Krull 拓扑下的开子群与有限中间域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐点固定<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">中间域</a>的自同构对<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>运算封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-subgroup-fixed-field-order">
+  <div class="edge-line"><span class="edge-head"><a href="prop.fixed-field-order.html">不动域与子群包含反向</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较同一<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构群</a>中两个<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的包含关系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-subgroup-artin-fixed-field-degree">
+  <div class="edge-line"><span class="edge-head"><a href="thm.artin-fixed-field-degree.html">Artin 不动域定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求给定的<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>对复合与取逆封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-subgroup-infinite-galois-normal-intermediate">
+  <div class="edge-line"><span class="edge-head"><a href="prop.infinite-galois-normal-intermediate.html">正规中间域与正规子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">共轭</a>公式适用于任意<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，不要求它是<a class="pn-xlink" data-xlink="def.closed-subgroup" href="def.closed-subgroup.html" title="闭子群">闭子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-subgroup-krull-galois-correspondence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.krull-galois-correspondence.html">一般 Galois 扩张的闭子群对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从群的一侧出发，取<a class="pn-xlink" data-xlink="def.fixed-field" href="def.fixed-field.html" title="不动域">不动域</a>后再取逐点固定<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-subgroup-galois-correspondence-lattice">
+  <div class="edge-line"><span class="edge-head"><a href="prop.galois-correspondence-lattice.html">Galois 对应下的合成与交</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交与共同生成均指在同一个<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构群</a>中对两个<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>操作。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-for-def-fixed-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.fixed-field.html">不动域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取固定基域的自同构群的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <span class="mx">$H$</span>，要求不动域中的元素同时被 <span class="mx">$H$</span> 的所有成员固定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-for-thm-galois-correspondence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.galois-correspondence.html">Galois 基本定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个中间域对应于逐点固定它的自同构组成的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，包含两个端点对应的全群和平凡子群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subgroup-for-krull-neighborhoods">
+  <div class="edge-line"><span class="edge-head"><a href="prop.krull-neighborhoods.html">Krull 拓扑的邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取自同构群的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <span class="mx">$H$</span>，逐层检查其元素能否实现给定的限制。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.trivial-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="ex.trivial-group.html">平凡群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只有单位元的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>称为平凡子群，环境群平凡时两者重合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-subgroup-prop-induced-character-formula">
+  <div class="edge-line"><span class="edge-head"><a href="prop.induced-character-formula.html">诱导表示的特征标公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> H 的表示诱导到 G。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-ind-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.induction-restriction-representation.html">诱导表示与限制表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>包含，作用限制到子群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.ideal-quotientgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.ideal.html">理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>理想首先是环的加法群的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-afa2bed4a851289f2e95">
+  <div class="edge-line"><span class="edge-head"><a href="thm.second-group-iso.html">群的第二同构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论首先要确认两个<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的集合乘积在原群运算下仍为子群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subgroup-finite-subgroup-product-cardinality">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-subgroup-product-cardinality.html">两个有限子群乘积的元素个数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分别计算两个<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">有限子群</a>及其交的阶，乘积集本身未必是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subgroup-group-hom-kernel-normal">
+  <div class="edge-line"><span class="edge-head"><a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核与像分别是源群与目标群的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subgroup-subgroup-correspondence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.subgroup-correspondence.html">子群对应定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对应只取原群中包含指定核的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>一侧则取所有子群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subgroup-compact-group-open-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.compact-group-open-subgroup.html">紧群的开子群判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据针对乘法与取逆封闭的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，利用它的陪集分割全群。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g10-def-subgroup-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.subset.html">子集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子群的底层集合包含于原群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subgroup-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子群是<strong><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a></strong>的子结构（限制过来的运算）。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Group Theory, v4.01, Subgroups, p. 12</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">66 个</span></h2><ul class="sibs"><li><a href="def.binary-operation.html">二元运算</a><span class="lay">layer 4</span></li><li><a href="def.group.html">群</a><span class="lay">layer 5</span></li><li><a href="def.monoid.html">幺半群</a><span class="lay">layer 5</span></li><li><a href="def.abelian-group.html">阿贝尔群</a><span class="lay">layer 6</span></li><li><a href="def.free-group.html">自由群</a><span class="lay">layer 6</span></li><li><a href="def.free-product.html">群的自由积</a><span class="lay">layer 6</span></li><li><a href="def.group-hom.html">群同态</a><span class="lay">layer 6</span></li><li><a href="def.dihedral-group.html">二面体群</a><span class="lay">layer 7</span></li><li><a href="def.generated-subgroup.html">子集生成的子群</a><span class="lay">layer 7</span></li><li><a href="def.group-image.html">群同态的像</a><span class="lay">layer 7</span></li><li><a href="def.group-kernel.html">群同态的核</a><span class="lay">layer 7</span></li><li><a href="def.normal-subgroup.html">正规子群</a><span class="lay">layer 7</span></li><li><a href="ex.trivial-group.html">平凡群</a><span class="lay">layer 7</span></li><li><a href="prop.free-word-reduction.html">自由群的约化正规形</a><span class="lay">layer 7</span></li><li><a href="def.automorphism-group.html">自同构群</a><span class="lay">layer 8</span></li><li><a href="def.commutator-subgroup.html">换位子群</a><span class="lay">layer 8</span></li><li><a href="def.group-normal-closure.html">群中子集的正规闭包</a><span class="lay">layer 8</span></li><li><a href="def.inner-automorphism.html">内自同构</a><span class="lay">layer 9</span></li><li><a href="def.subgroup-index.html">子群指数</a><span class="lay">layer 9</span></li><li><a href="def.quotient-group.html">商群</a><span class="lay">layer 15</span></li><li><a href="def.amalgamated-free-product.html">融合自由积</a><span class="lay">layer 16</span></li><li><a href="def.group-power.html">群的整数幂</a><span class="lay">layer 16</span></li><li><a href="def.group-presentation.html">群的生成元与关系展示</a><span class="lay">layer 16</span></li><li><a href="def.nilpotent-group.html">幂零群</a><span class="lay">layer 16</span></li><li><a href="def.abelian-group-rank.html">阿贝尔群的秩</a><span class="lay">layer 17</span></li><li><a href="def.group-order.html">群的阶与元素的阶</a><span class="lay">layer 17</span></li><li><a href="prop.group-basic.html">群的基本性质</a><span class="lay">layer 17</span></li><li><a href="thm.localization-prime-correspondence.html">局部化中的理想与素理想</a><span class="lay">layer 17</span></li><li><a href="def.p-group.html">p-群</a><span class="lay">layer 18</span></li><li><a href="prop.coset-partition.html">左右陪集的划分与对应</a><span class="lay">layer 18</span></li><li><a href="prop.generated-subgroup.html">生成子群的最小性与有限积刻画</a><span class="lay">layer 18</span></li><li><a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a><span class="lay">layer 18</span></li><li><a href="prop.subgroup-test.html">子群判据</a><span class="lay">layer 18</span></li><li><a href="def.free-group-universal.html">自由群的泛性质</a><span class="lay">layer 19</span></li><li><a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a><span class="lay">layer 19</span></li><li><a href="lem.index-two-subgroup-normal.html">指数为二的子群正规</a><span class="lay">layer 19</span></li><li><a href="prop.automorphism-group.html">自同构群的复合与取逆</a><span class="lay">layer 19</span></li><li><a href="prop.free-product-universal.html">自由积的约化与泛性质</a><span class="lay">layer 19</span></li><li><a href="prop.group-normal-closure.html">正规闭包的共轭生成刻画</a><span class="lay">layer 19</span></li><li><a href="prop.quotient-group-construction.html">商群乘法与自然投影</a><span class="lay">layer 19</span></li><li><a href="prop.commutator-quotient-criterion.html">交换商与换位子群</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-group-universal.html">商群的泛性质</a><span class="lay">layer 20</span></li><li><a href="prop.abelianization.html">交换化</a><span class="lay">layer 21</span></li><li><a href="prop.central-series-test.html">上下中心列判据</a><span class="lay">layer 21</span></li><li><a href="prop.cyclic-automorphisms.html">有限循环群的自同构群</a><span class="lay">layer 21</span></li><li><a href="prop.cyclic-by-power-count.html">用幂方程的解数判别循环群</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-by-relations.html">按关系取商的同态分解判据</a><span class="lay">layer 21</span></li><li><a href="thm.first-iso.html">群的第一同构定理</a><span class="lay">layer 21</span></li><li><a href="prop.amalgamated-free-product-universal.html">融合自由积的泛性质</a><span class="lay">layer 22</span></li><li><a href="prop.group-presentation.html">群展示的泛性质</a><span class="lay">layer 22</span></li><li><a href="thm.finite-multiplicative-subgroup-cyclic.html">域的乘法群的有限子群是循环群</a><span class="lay">layer 22</span></li><li><a href="cor.p-group-center.html">非平凡有限 p 群的中心非平凡</a><span class="lay">layer 23</span></li><li><a href="prop.cauchy-group-order.html">Cauchy 素数阶元素定理</a><span class="lay">layer 23</span></li><li><a href="prop.dihedral-normal-form.html">二面体群的正规形</a><span class="lay">layer 23</span></li><li><a href="prop.inner-automorphism-quotient.html">内自同构群与中心商</a><span class="lay">layer 23</span></li><li><a href="prop.maximal-prime.html">极大理想是素理想</a><span class="lay">layer 23</span></li><li><a href="ex.normality-not-transitive.html">正规性不具有传递性</a><span class="lay">layer 24</span></li><li><a href="prop.abelian-rationalization.html">阿贝尔群的有理化</a><span class="lay">layer 24</span></li><li><a href="prop.finite-abelian-cyclic-factors.html">有限阿贝尔群的循环分解</a><span class="lay">layer 24</span></li><li><a href="prop.finite-p-group-nilpotent.html">有限 p 群是幂零群</a><span class="lay">layer 24</span></li><li><a href="prop.p-group-order-test.html">有限 p 群的元素阶判据</a><span class="lay">layer 24</span></li><li><a href="prop.abelian-group-rank-additivity.html">秩的可加性</a><span class="lay">layer 25</span></li><li><a href="prop.abelian-group-rank-sum.html">直和与挠群的秩</a><span class="lay">layer 25</span></li><li><a href="ex.upper-triangular-diagonal-quotient.html">上三角群模幺三角群</a><span class="lay">layer 27</span></li><li><a href="prop.finite-abelian-unit-quotient.html">有限阿贝尔群是剩余类环单位群的商</a><span class="lay">layer 42</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.subgroup">在星图里打开「子群」</a>　·　
+      <a href="../browse/algebra.structures.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.subgroup.md">Markdown 原文</a>　·　
+      <a href="def.subgroup.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.subgroup</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

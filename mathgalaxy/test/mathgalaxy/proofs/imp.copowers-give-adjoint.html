@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>余积的分支对应一族态射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：积 / 余积 + 伴随函子 ⟹ 有余幂则可表示函子有伴随。对函数 u:I→ J ，余积泛性质唯一给出 X^(I)→ X^(J) ，将第 i 个分支送入第 u(i) 个分支。由唯一性可知恒等与复合都被保持。给出 X^(I)→ Y 等价于给每个 i 一张 X→ Y ，即给出 I→Hom…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.copowers-give-adjoint.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp.copowers-give-adjoint</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.copowers-give-adjoint</code></p>
+  <h1>余积的分支对应一族态射</h1>
+  <p class="pf-rel big"><a href="../nodes/def.product.html">积 / 余积</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/prop.copowers-give-adjoint.html">有余幂则可表示函子有伴随</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.product.html">积 / 余积</a> <span class="an-en" lang="en">Product and coproduct</span> <code>def.product</code>
+  <div class="an-stm"><p>取 <span class="mx">$I$</span> 为<strong>离散<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">范畴</a></strong>（只有对象，没有非恒等的态射），<a class="pn-xlink" data-xlink="def.commutative-diagram" href="../nodes/def.commutative-diagram.html" title="图（指标函子）">图</a> <span class="mx">$D : I \to \mathcal{C}$</span> 就只是一族对象 <span class="mx">$(X_i)_{i \in I}$</span>。它的<a class="pn-xlink" data-xlink="def.limit" href="../nodes/def.limit.html" title="极限/余极限">极限</a>叫<strong>积</strong> <span class="mx">$\prod_{i} X_i$</span>，<a class="pn-xlink" data-xlink="def.limit" href="../nodes/def.limit.html" title="极限/余极限">余极限</a>叫<strong>余积</strong> <span class="mx">$\coprod_{i} X_i$</span>。若积存在，则与各投影复合给出关于 <span class="mx">$Y$</span> 自然的<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a></p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="an-en" lang="en">Adjoint Functors</span> <code>def.adjoint</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal C,\mathcal D$</span> <a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">局部小</a>，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>、<span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 是一对<a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">函子</a>。<span class="mx">$(F, G)$</span> 叫一对<strong>伴随函子</strong>，如果存在对 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">反变</a>、对 <span class="mx">$Y$</span> <a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">协变</a>的<a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}\bigl(F(X),\ Y\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ G(Y)\bigr) \qquad (X \in \mathcal{C},\ Y \in \mathcal{D})$$</div><p>这时记 <span class="mx">$F \dashv G$</span>：<span class="mx">$F$</span> 叫 <span class="mx">$G$</span> 的<strong>左伴随</strong>，<span class="mx">$G$</span> 叫 <span class="mx">$F$</span> 的<strong>右伴随</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.copowers-give-adjoint.html">有余幂则可表示函子有伴随</a> <span class="an-en" lang="en">Copowers Give Adjoints to Representables</span> <code>prop.copowers-give-adjoint</code>
+  <div class="an-stm"><div data-conclusion="prop.copowers-give-adjoint"><div lang="zh-CN"><p>设 <span class="mx">$\mathcal C$</span> <a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">局部小</a>，固定 <span class="mx">$X\in\mathcal C$</span>。若对每个小集合 <span class="mx">$I$</span>，<a class="pn-xlink" data-xlink="def.product" href="../nodes/def.product.html" title="积 / 余积">余幂</a> <span class="mx">$X^{(I)}=\coprod_{i\in I}X$</span> 都存在并已选定，则 <span class="mx">$I\mapsto X^{(I)}$</span> 是 <span class="mx">$\operatorname{Hom}_{\mathcal C}(X,-)$</span> 的<a class="pn-xlink" data-xlink="def.adjoint" href="../nodes/def.adjoint.html" title="伴随函子">左伴随</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.copowers-give-adjoint"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$\mathcal C$</span> be locally small and fix <span class="mx">$X\in\mathcal C$</span>. If for each small set <span class="mx">$I$</span> the copower <span class="mx">$X^{(I)}=\coprod_{i\in I}X$</span> exists and has been chosen, then <span class="mx">$I\mapsto X^{(I)}$</span> is left adjoint to <span class="mx">$\operatorname{Hom}_{\mathcal C}(X,-)$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>The summands of a coproduct give a family of morphisms</h3><div class="proof" lang="en"><p>For a function <span class="mx">$u:I\to J$</span> the coproduct property gives a unique <span class="mx">$X^{(I)}\to X^{(J)}$</span> sending summand <span class="mx">$i$</span> into summand <span class="mx">$u(i)$</span> by the identity. Uniqueness gives preservation of identities and composition. Specifying <span class="mx">$X^{(I)}\to Y$</span> amounts to giving one map <span class="mx">$X\to Y$</span> for each <span class="mx">$i$</span>, hence to giving <span class="mx">$I\to\operatorname{Hom}(X,Y)$</span>. Reindexing corresponds to precomposition and changing the target to postcomposition on each summand, so the bijection is natural. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对函数 <span class="mx">$u:I\to J$</span>，<a class="pn-xlink" data-xlink="def.product" href="../nodes/def.product.html" title="积 / 余积">余积</a>泛性质唯一给出 <span class="mx">$X^{(I)}\to X^{(J)}$</span>，将第 <span class="mx">$i$</span> 个分支送入第 <span class="mx">$u(i)$</span> 个分支。由唯一性可知恒等与复合都被保持。给出 <span class="mx">$X^{(I)}\to Y$</span> 等价于给每个 <span class="mx">$i$</span> 一张 <span class="mx">$X\to Y$</span>，即给出 <span class="mx">$I\to\operatorname{Hom}(X,Y)$</span>。重编号对应预合成，改变目标对应逐分支后合成，故所得<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a>自然。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.copowers-give-adjoint">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.copowers-give-adjoint.html#e-imp.copowers-give-adjoint">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.copowers-give-adjoint.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

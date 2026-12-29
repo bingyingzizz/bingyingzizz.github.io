@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>导数级数在端点收敛时的单侧导数（One-sided derivative at an endpoint） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 x0,b 为不同的实数， an 为实数或复数。记 S(x)=∑n≥0an(x-x0)^n, T(x)=∑n≥1n an(x-x0)^n-1. 若导数级数在 b 收敛，则原级数在 x0 与 b 之间的闭区间上一致收敛。若 bx0 ，则左导数 S'-(b)=T(b) ；若 b&lt;x0 ，则右导数 S'+(b)=T(… · English: One-sided derivative at an endpoint">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.power-series-endpoint-derivative.html">
+<link rel="alternate" type="text/markdown" href="prop.power-series-endpoint-derivative.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.power-series-endpoint-derivative.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.power-series-endpoint-derivative.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.power-series-endpoint-derivative.html">
+<link rel="alternate" hreflang="x-default" href="prop.power-series-endpoint-derivative.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="导数级数在端点收敛时的单侧导数（One-sided derivative at an endpoint） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 x0,b 为不同的实数， an 为实数或复数。记 S(x)=∑n≥0an(x-x0)^n, T(x)=∑n≥1n an(x-x0)^n-1. 若导数级数在 b 收敛，则原级数在 x0 与 b 之间的闭区间上一致收敛。若 bx0 ，则左导数 S'-(b)=T(b) ；若 b&lt;x0 ，则右导数 S'+(b)=T(… · English: One-sided derivative at an endpoint">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.power-series-endpoint-derivative.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.power-series-endpoint-derivative.html#concept","name":"导数级数在端点收敛时的单侧导数","alternateName":"One-sided derivative at an endpoint","description":"设 x0,b 为不同的实数， an 为实数或复数。记 S(x)=∑n≥0an(x-x0)^n, T(x)=∑n≥1n an(x-x0)^n-1. 若导数级数在 b 收敛，则原级数在 x0 与 b 之间的闭区间上一致收敛。若 bx0 ，则左导数 S'-(b)=T(b) ；若 b<x0 ，则右导数 S'+(b)=T(…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.power-series-endpoint-derivative.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"函数列、幂级数与初等函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html"},{"@type":"ListItem","position":4,"name":"导数级数在端点收敛时的单侧导数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.power-series-endpoint-derivative.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">导数级数在端点收敛时的单侧导数</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.power-series-endpoint-derivative.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>导数级数在端点收敛时的单侧导数<span class="en" lang="en">One-sided derivative at an endpoint</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.power-series-endpoint-derivative">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.power-series-endpoint-derivative.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 33</li><li>数学分析</li><li>函数列、幂级数与初等函数</li></ul>
+    <p class="idline"><code>prop.power-series-endpoint-derivative</code> · 命题</p>
+    <p class="aka"><span class="aka-k">又称</span>One-sided derivative at an endpoint</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$x_0,b$</span> 为不同的<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>，<span class="mx">$a_n$</span> 为实数或<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>。记</p><div class="mx mx-d" data-mg-linked-tex="S(x)=\href{def.power-series.html}{\sum_{n\ge0}a_n(x-x_0)^n},\qquad T(x)=\href{def.power-series.html}{\sum_{n\ge1}n a_n(x-x_0)^{n-1}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;},{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;}]">$$S(x)=\sum_{n\ge0}a_n(x-x_0)^n,\qquad T(x)=\sum_{n\ge1}n a_n(x-x_0)^{n-1}.$$</div><p>若<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">导数级数</a>在 <span class="mx">$b$</span> 收敛，则原级数在 <span class="mx">$x_0$</span> 与 <span class="mx">$b$</span> 之间的<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭区间</a>上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>。若 <span class="mx">$b&gt;x_0$</span>，则<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">左导数</a> <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$S'_-(b)=T(b)$</span></a>；若 <span class="mx">$b&lt;x_0$</span>，则<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">右导数</a> <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$S'_+(b)=T(b)$</span></a>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.power-series.html">幂级数</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$x_0,b$</span> be distinct <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real numbers</a> and let the coefficients <span class="mx">$a_n$</span> be real or <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers">complex</a>. Write</p><div class="mx mx-d" data-mg-linked-tex="S(x)=\href{def.power-series.en.html}{\sum_{n\ge0}a_n(x-x_0)^n},\qquad T(x)=\href{def.power-series.en.html}{\sum_{n\ge1}n a_n(x-x_0)^{n-1}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.power-series.en.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;},{&quot;href&quot;:&quot;def.power-series.en.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;}]">$$S(x)=\sum_{n\ge0}a_n(x-x_0)^n,\qquad T(x)=\sum_{n\ge1}n a_n(x-x_0)^{n-1}.$$</div><p>If the differentiated series converges at <span class="mx">$b$</span>, the original series <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">converges uniformly</a> on the <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">closed interval</a> with endpoints <span class="mx">$x_0$</span> and <span class="mx">$b$</span>. If <span class="mx">$b&gt;x_0$</span>, the left derivative satisfies <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.en.html" title="derivative"><span class="mx">$S'_-(b)=T(b)$</span></a>. If <span class="mx">$b&lt;x_0$</span>, the right derivative satisfies <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.en.html" title="derivative"><span class="mx">$S'_+(b)=T(b)$</span></a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.power-series-endpoint-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="thm.convergence-radius.html">收敛半径</a>、<a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a>、<a href="thm.uniform-limit-derivative.html">导数与极限交换</a>、<a href="prop.continuous-arithmetic.html">连续函数的运算</a>、<a href="thm.derivative-rules.html">求导法则</a>、<a href="def.complex.html">复数 ℂ</a>、<a href="prop.complex-triangle.html">模长的三角不等式</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.power-series-endpoint-derivative.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对导数级数用闭区间一致收敛，再取单侧导数</div>
+<div data-conclusion="prop.power-series-endpoint-derivative"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$x_0,b$</span> 为不同的<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>，<span class="mx">$a_n$</span> 为实数或<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>。记</p><div class="mx mx-d" data-mg-linked-tex="S(x)=\href{def.power-series.html}{\sum_{n\ge0}a_n(x-x_0)^n},\qquad T(x)=\href{def.power-series.html}{\sum_{n\ge1}n a_n(x-x_0)^{n-1}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;},{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;}]">$$S(x)=\sum_{n\ge0}a_n(x-x_0)^n,\qquad T(x)=\sum_{n\ge1}n a_n(x-x_0)^{n-1}.$$</div><p>若<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">导数级数</a>在 <span class="mx">$b$</span> 收敛，则原级数在 <span class="mx">$x_0$</span> 与 <span class="mx">$b$</span> 之间的<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭区间</a>上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>。若 <span class="mx">$b&gt;x_0$</span>，则<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">左导数</a> <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$S'_-(b)=T(b)$</span></a>；若 <span class="mx">$b&lt;x_0$</span>，则<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">右导数</a> <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$S'_+(b)=T(b)$</span></a>。</p></div></div>
+  <div class="proof"><p>先设系数为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>。由<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径定理</a>，<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>级数在 <span class="mx">$b$</span> 收敛，其半径至少是 <span class="mx">$|b-x_0|$</span>。因此它在 <span class="mx">$x_0$</span> 与 <span class="mx">$b$</span> 之间的开区间及中心也收敛。由<a class="pn-xlink" data-xlink="thm.power-series-uniform-on-convergence-interval" href="thm.power-series-uniform-on-convergence-interval.html" title="幂级数在收敛区间内闭区间上的一致收敛">幂级数在闭区间上的一致收敛定理</a>，它在整个闭区间上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到 <span class="mx">$T$</span>。</p><p>设 <span class="mx">$P_N$</span> 为原级数到 <span class="mx">$N$</span> 次的<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a>。由<a class="pn-xlink" data-xlink="thm.derivative-rules" href="thm.derivative-rules.html" title="求导法则">求导法则</a>对次数归纳，<span class="mx">$P_N'$</span> 正是导数级数到 <span class="mx">$N-1$</span> 次的部分和，由<a class="pn-xlink" data-xlink="prop.continuous-arithmetic" href="prop.continuous-arithmetic.html" title="连续函数的运算">连续函数的运算法则</a>知它连续。又 <span class="mx">$P_N(x_0)=a_0$</span>，故<a class="pn-xlink" data-xlink="thm.uniform-limit-derivative" href="thm.uniform-limit-derivative.html" title="导数与极限交换">一致极限的求导定理</a>保证 <span class="mx">$P_N$</span> 一致收敛且和函数的导数为 <span class="mx">$T$</span>。端点取区间内的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">单侧导数</a>，因此 <span class="mx">$b&gt;x_0$</span> 时取<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">左导数</a>，<span class="mx">$b&lt;x_0$</span> 时取<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">右导数</a>。</p><p>若系数为<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>，端点部分和的<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">实部</a>、<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">虚部</a>各自收敛，因为分量误差不超过复误差的模。分别使用上述结论，再由<a class="pn-xlink" data-xlink="prop.complex-triangle" href="prop.complex-triangle.html" title="模长的三角不等式">模长的三角不等式</a>将两分量的一致误差和差商误差合并即可。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.u36-complex-power-series-endpoint-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数可取<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>，增量仍沿实轴取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-uniform-convergence-power-series-endpoint-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.uniform-convergence.html">一致收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>部分和的误差在包含端点的闭区间上一致趋于零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.power-series-power-series-endpoint-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.power-series.html">幂级数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在同一展开中心逐项求导，检验所得<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>在所取端点 <span class="mx">$b$</span> 的收敛性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.derivative-power-series-endpoint-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.derivative.html">导数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>差商从区间内部取极限。若 <span class="mx">$b&gt;x_0$</span>，取右端点的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">左导数</a>。若 <span class="mx">$b&lt;x_0$</span>，取左端点的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">右导数</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>K. Conrad, Boundary Behavior of Power Series: Abel’s Theorem, Theorem 3 and Corollary 5</li><li>W. Rudin, Principles of Mathematical Analysis, 3rd ed., Theorem 7.17 (uniform convergence of derivatives)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">46 个</span></h2><ul class="sibs"><li><a href="def.formal-power-series.html">形式幂级数</a><span class="lay">layer 8</span></li><li><a href="prop.formal-series-laws.html">形式幂级数的运算</a><span class="lay">layer 9</span></li><li><a href="thm.lagrange-inversion.html">Lagrange 反演公式</a><span class="lay">layer 18</span></li><li><a href="def.pointwise-convergence.html">逐点收敛</a><span class="lay">layer 21</span></li><li><a href="def.power-series.html">幂级数</a><span class="lay">layer 22</span></li><li><a href="def.uniform-convergence.html">一致收敛</a><span class="lay">layer 22</span></li><li><a href="def.absolute-uniform-convergence.html">绝对一致收敛</a><span class="lay">layer 23</span></li><li><a href="def.compact-interval-uniform-convergence.html">内闭一致收敛</a><span class="lay">layer 23</span></li><li><a href="def.exp-function.html">指数函数</a><span class="lay">layer 23</span></li><li><a href="def.trig-function.html">正弦与余弦</a><span class="lay">layer 23</span></li><li><a href="def.uniform-cauchy.html">一致 Cauchy 列</a><span class="lay">layer 23</span></li><li><a href="thm.dini.html">Dini 定理</a><span class="lay">layer 23</span></li><li><a href="thm.uniform-limit-continuous.html">一致收敛保连续</a><span class="lay">layer 23</span></li><li><a href="def.log-function.html">对数函数与 e</a><span class="lay">layer 24</span></li><li><a href="def.pi.html">圆周率 π</a><span class="lay">layer 24</span></li><li><a href="prop.uniform-sup-criterion.html">一致收敛与一致 Cauchy 的上确界判据</a><span class="lay">layer 24</span></li><li><a href="thm.uniform-limit-integral.html">积分与极限交换</a><span class="lay">layer 27</span></li><li><a href="thm.convergence-radius.html">收敛半径</a><span class="lay">layer 28</span></li><li><a href="lem.power-series-calculus-radius.html">幂级数逐项微分与积分的半径不变性</a><span class="lay">layer 29</span></li><li><a href="prop.trig-series-radius.html">正弦与余弦的收敛半径</a><span class="lay">layer 29</span></li><li><a href="prop.uniform-cauchy-criterion.html">实值函数列的一致 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.uniform-cauchy-series.html">函数项级数一致收敛的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a><span class="lay">layer 30</span></li><li><a href="prop.exp-convergence.html">指数级数在全平面绝对收敛</a><span class="lay">layer 30</span></li><li><a href="prop.weierstrass-m-test.html">Weierstrass 判别法</a><span class="lay">layer 30</span></li><li><a href="ex.continuous-nowhere-differentiable-base4.html">处处不可导的连续函数</a><span class="lay">layer 31</span></li><li><a href="lem.abel-means-bounded-partial-sums.html">Abel 平均有界时的部分和有界性</a><span class="lay">layer 31</span></li><li><a href="thm.abel-endpoint.html">Abel 第二定理</a><span class="lay">layer 31</span></li><li><a href="thm.complex-power-series-derivative.html">复幂级数的逐项求导</a><span class="lay">layer 31</span></li><li><a href="thm.euler-formula.html">Euler 公式</a><span class="lay">layer 31</span></li><li><a href="thm.radius-ratio-bounds.html">收敛半径的比值上下界</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-abel-dirichlet.html">一致收敛的 Abel 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-dirichlet-test.html">一致收敛的 Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-limit-derivative.html">导数与极限交换</a><span class="lay">layer 31</span></li><li><a href="prop.exp-properties.html">指数函数的加法公式与复导数</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-analytic.html">幂级数的逐项运算</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a><span class="lay">layer 32</span></li><li><a href="cor.power-series-integral-at-convergent-endpoints.html">含收敛端点的幂级数逐项积分</a><span class="lay">layer 33</span></li><li><a href="prop.exp-real-range.html">实指数函数的单调性与值域</a><span class="lay">layer 33</span></li><li><a href="prop.trig-derivatives.html">正弦与余弦的复导数</a><span class="lay">layer 33</span></li><li><a href="prop.log-properties.html">实对数的乘积公式与导数</a><span class="lay">layer 34</span></li><li><a href="prop.pi-exists.html">余弦的首个正零点</a><span class="lay">layer 34</span></li><li><a href="cor.abel-alternating-harmonic.html">交错调和级数的和</a><span class="lay">layer 35</span></li><li><a href="prop.trig-period.html">正弦、余弦的周期与 Euler 恒等式</a><span class="lay">layer 35</span></li><li><a href="prop.sine-harmonic-series-local-uniform.html">正弦调和级数的内闭一致收敛</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.power-series-endpoint-derivative">在星图里打开「导数级数在端点收敛时的单侧导数」</a>　·　
+      <a href="../browse/analysis.uniform.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.power-series-endpoint-derivative.md">Markdown 原文</a>　·　
+      <a href="prop.power-series-endpoint-derivative.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.power-series-endpoint-derivative</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

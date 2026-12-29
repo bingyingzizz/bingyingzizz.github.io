@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banach 空间上的隐函数定理（Implicit Function Theorem in Banach Spaces） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 E,F,G 是同一标量域上的 Banach 空间， U⊆ E× F 开， F0:U→ G 是 C^1 映射。设 (a,b)∈ U ， F0(a,b)=0 ，且对第二个变量的 Fréchet 偏导数 DyF0(a,b):F→ G 是拓扑线性同构。 则存在开邻域 Vni a 、 Wni b ，满足 V× W⊆ U… · English: Implicit Function Theorem in Banach Spaces">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.implicit-function-banach.html">
+<link rel="alternate" type="text/markdown" href="thm.implicit-function-banach.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.implicit-function-banach.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.implicit-function-banach.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.implicit-function-banach.html">
+<link rel="alternate" hreflang="x-default" href="thm.implicit-function-banach.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Banach 空间上的隐函数定理（Implicit Function Theorem in Banach Spaces） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 E,F,G 是同一标量域上的 Banach 空间， U⊆ E× F 开， F0:U→ G 是 C^1 映射。设 (a,b)∈ U ， F0(a,b)=0 ，且对第二个变量的 Fréchet 偏导数 DyF0(a,b):F→ G 是拓扑线性同构。 则存在开邻域 Vni a 、 Wni b ，满足 V× W⊆ U… · English: Implicit Function Theorem in Banach Spaces">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.implicit-function-banach.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.implicit-function-banach.html#concept","name":"隐函数定理（Banach 版）","alternateName":"Implicit Function Theorem in Banach Spaces","description":"设 E,F,G 是同一标量域上的 Banach 空间， U⊆ E× F 开， F0:U→ G 是 C^1 映射。设 (a,b)∈ U ， F0(a,b)=0 ，且对第二个变量的 Fréchet 偏导数 DyF0(a,b):F→ G 是拓扑线性同构。 则存在开邻域 Vni a 、 Wni b ，满足 V× W⊆ U…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.implicit-function-banach.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 泛函, Banach, 隐函数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"多元微分","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.multivariable.html"},{"@type":"ListItem","position":4,"name":"隐函数定理（Banach 版）","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.implicit-function-banach.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.multivariable.html">多元微分</a><span class="sep">›</span><span aria-current="page">隐函数定理（Banach 版）</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.implicit-function-banach.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>隐函数定理（Banach 版）<span class="en" lang="en">Implicit Function Theorem in Banach Spaces</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.implicit-function-banach">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.implicit-function-banach.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Banach 空间上的隐函数定理</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 33</li><li>数学分析</li><li>多元微分</li></ul>
+    <p class="idline"><code>thm.implicit-function-banach</code> · 定理 · 泛函 · Banach · 隐函数</p>
+    <p class="aka"><span class="aka-k">又称</span>巴拿赫隐函数定理</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$E,F,G$</span> 是同一标量域上的 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，<span class="mx">$U\subseteq E\times F$</span> 开，<span class="mx">$F_0:U\to G$</span> 是 <a class="pn-xlink" data-xlink="thm.frechet-derivative" href="thm.frechet-derivative.html" title="Fréchet 导数"><span class="mx">$C^1$</span></a> 映射。设 <span class="mx">$(a,b)\in U$</span>，<span class="mx">$F_0(a,b)=0$</span>，且对第二个变量的 <a class="pn-xlink" data-xlink="thm.frechet-derivative" href="thm.frechet-derivative.html" title="Fréchet 导数">Fréchet 偏导数</a> <span class="mx" data-mg-linked-tex="\href{thm.frechet-derivative.html}{D_yF_0}(a,b):F\to G" data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$D_yF_0(a,b):F\to G$</span> 是拓扑线性同构。</p><p>则存在<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$V\ni a$</span>、<span class="mx">$W\ni b$</span>，满足 <span class="mx">$V\times W\subseteq U$</span>，以及唯一的 <span class="mx">$C^1$</span> 映射 <span class="mx">$g:V\to W$</span>，使 <span class="mx">$g(a)=b$</span> 且在 <span class="mx">$V\times W$</span> 中 <span class="mx">$F_0(x,y)=0$</span> 当且仅当 <span class="mx">$y=g(x)$</span>。此外，</p><div class="mx mx-d" data-mg-linked-tex="\href{thm.frechet-derivative.html}{Dg(x)}=-\bigl(\href{thm.frechet-derivative.html}{D_yF_0}(x,g(x))\bigr)^{-1}\href{thm.frechet-derivative.html}{D_xF_0}(x,g(x))." data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;},{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;},{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$$Dg(x)=-\bigl(D_yF_0(x,g(x))\bigr)^{-1}D_xF_0(x,g(x)).$$</div>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="thm.implicit-function.html">隐函数定理</a></section>
+<section class="sec notes"><h2>说明</h2><p>拓扑线性同构要求这个 <a class="pn-xlink" data-xlink="thm.frechet-derivative" href="thm.frechet-derivative.html" title="Fréchet 导数">Fréchet 偏导数</a>是<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界线性</a><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，且逆映射有界。这里 <a class="pn-xlink" data-xlink="thm.frechet-derivative" href="thm.frechet-derivative.html" title="Fréchet 导数"><span class="mx">$D_yF_0$</span></a> 从未知量空间 <span class="mx">$F$</span> 映到方程的值域空间 <span class="mx">$G$</span>，两者无需是同一个空间。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$E,F,G$</span> be <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.en.html" title="Banach Space">Banach spaces</a> over the same scalar field, let <span class="mx">$U\subseteq E\times F$</span> be open, and let <span class="mx">$F_0:U\to G$</span> be a <a class="pn-xlink" data-xlink="thm.frechet-derivative" href="thm.frechet-derivative.en.html" title="Fréchet Derivative"><span class="mx">$C^1$</span></a> map. Suppose <span class="mx">$(a,b)\in U$</span>, <span class="mx">$F_0(a,b)=0$</span>, and the Fréchet partial derivative in the second variable <span class="mx" data-mg-linked-tex="\href{thm.frechet-derivative.en.html}{D_yF_0}(a,b):F\to G" data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.en.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$D_yF_0(a,b):F\to G$</span> is a topological linear isomorphism. Then there exist <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhoods</a> <span class="mx">$V\ni a$</span> and <span class="mx">$W\ni b$</span> satisfying <span class="mx">$V\times W\subseteq U$</span>, and a unique <span class="mx">$C^1$</span> map <span class="mx">$g:V\to W$</span> such that <span class="mx">$g(a)=b$</span> and, in <span class="mx">$V\times W$</span>, <span class="mx">$F_0(x,y)=0$</span> if and only if <span class="mx">$y=g(x)$</span>. Moreover,</p><div class="mx mx-d" data-mg-linked-tex="\href{thm.frechet-derivative.en.html}{Dg(x)}=-\bigl(\href{thm.frechet-derivative.en.html}{D_yF_0}(x,g(x))\bigr)^{-1}\href{thm.frechet-derivative.en.html}{D_xF_0}(x,g(x))." data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.en.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;},{&quot;href&quot;:&quot;thm.frechet-derivative.en.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;},{&quot;href&quot;:&quot;thm.frechet-derivative.en.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$$Dg(x)=-\bigl(D_yF_0(x,g(x))\bigr)^{-1}D_xF_0(x,g(x)).$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>A topological linear isomorphism requires this Fréchet partial derivative to be a <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.en.html" title="bounded operator and operator norm">bounded</a> linear <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">bijection</a> whose inverse is bounded. Here <a class="pn-xlink" data-xlink="thm.frechet-derivative" href="thm.frechet-derivative.en.html" title="Fréchet Derivative"><span class="mx">$D_yF_0$</span></a> maps from the space of unknowns <span class="mx">$F$</span> to the target space of the equation <span class="mx">$G$</span>; these need not be the same space.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.implicit-function-banach">
+  <div class="edge-line"><span class="edge-head"><a href="thm.inverse-function-banach.html">逆映射定理（Banach 版）</a>、<a href="prop.frechet-calculus.html">Fréchet 导数的基本性质</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.implicit-function-banach.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在 Banach 积空间上反演分块下三角导数</div>
+<div data-conclusion="thm.implicit-function-banach"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E,F,G$</span> 是同一标量域上的 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，<span class="mx">$U\subseteq E\times F$</span> 开，<span class="mx">$F_0:U\to G$</span> 是 <a class="pn-xlink" data-xlink="thm.frechet-derivative" href="thm.frechet-derivative.html" title="Fréchet 导数"><span class="mx">$C^1$</span></a> 映射。设 <span class="mx">$(a,b)\in U$</span>，<span class="mx">$F_0(a,b)=0$</span>，且对第二个变量的 <a class="pn-xlink" data-xlink="thm.frechet-derivative" href="thm.frechet-derivative.html" title="Fréchet 导数">Fréchet 偏导数</a> <span class="mx" data-mg-linked-tex="\href{thm.frechet-derivative.html}{D_yF_0}(a,b):F\to G" data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$D_yF_0(a,b):F\to G$</span> 是拓扑线性同构。</p><p>则存在<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$V\ni a$</span>、<span class="mx">$W\ni b$</span>，满足 <span class="mx">$V\times W\subseteq U$</span>，以及唯一的 <span class="mx">$C^1$</span> 映射 <span class="mx">$g:V\to W$</span>，使 <span class="mx">$g(a)=b$</span> 且在 <span class="mx">$V\times W$</span> 中 <span class="mx">$F_0(x,y)=0$</span> 当且仅当 <span class="mx">$y=g(x)$</span>。此外，</p><div class="mx mx-d" data-mg-linked-tex="\href{thm.frechet-derivative.html}{Dg(x)}=-\bigl(\href{thm.frechet-derivative.html}{D_yF_0}(x,g(x))\bigr)^{-1}\href{thm.frechet-derivative.html}{D_xF_0}(x,g(x))." data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;},{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;},{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$$Dg(x)=-\bigl(D_yF_0(x,g(x))\bigr)^{-1}D_xF_0(x,g(x)).$$</div></div></div>
+  <div class="proof"><p>给积空间赋予最大范数；<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>在两分量上分别收敛，故积空间完备。令 <span class="mx">$\Phi:U\to E\times G$</span> 为 <span class="mx">$\Phi(x,y)=(x,F_0(x,y))$</span>。它是 <a class="pn-xlink" data-xlink="thm.frechet-derivative" href="thm.frechet-derivative.html" title="Fréchet 导数"><span class="mx">$C^1$</span></a> 的。在任一点记 <span class="mx" data-mg-linked-tex="A=\href{thm.frechet-derivative.html}{D_xF_0}" data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$A=D_xF_0$</span>、<span class="mx" data-mg-linked-tex="B=\href{thm.frechet-derivative.html}{D_yF_0}" data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$B=D_yF_0$</span>，其导数是分块下三角算子</p><div class="mx mx-d">$$D\Phi(h,k)=(h,Ah+Bk).$$</div><p>若 <span class="mx">$B$</span> 是拓扑同构，则 <span class="mx">$(u,v)\mapsto (u,B^{-1}(v-Au))$</span> 给出有界逆；反过来若 <span class="mx">$D\Phi$</span> 有有界逆，将其限制在 <span class="mx">$\{0\}\times G$</span>，由第一分量不变可知它恰将 <span class="mx">$(0,v)$</span> 送到 <span class="mx">$(0,B^{-1}v)$</span>，故 <span class="mx">$B$</span> 也是拓扑同构。</p><p>在 <span class="mx">$(a,b)$</span> 处应用 <a class="pn-xlink" data-xlink="thm.inverse-function-banach" href="thm.inverse-function-banach.html" title="逆映射定理（Banach 版）">Banach 空间逆映射定理</a>，得<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$O\subset U$</span>、<span class="mx">$P\ni(a,0)$</span> 和 <span class="mx">$C^1$</span> 逆映射 <span class="mx">$\Theta:P\to O$</span>。定理给出 <span class="mx">$D\Theta(\Phi(x,y))=D\Phi(x,y)^{-1}$</span>，故 <span class="mx">$O$</span> 上每一点的 <span class="mx">$B$</span> 都有有界逆。</p><p>取开邻域 <span class="mx">$V_0\ni a$</span>、<span class="mx">$W\ni b$</span> 使 <span class="mx">$V_0\times W\subset O$</span>。设 <span class="mx">$\pi_F$</span> 为向第二分量的投影，在 <span class="mx">$(x,0)\in P$</span> 时定义 <span class="mx">$g(x)=\pi_F\Theta(x,0)$</span>。于是 <span class="mx">$\Theta(x,0)=(x,g(x))$</span>，<span class="mx">$g(a)=b$</span>。限制到<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界线性</a>嵌入 <span class="mx">$x\mapsto(x,0)$</span> 并作有界线性投影保留 <span class="mx">$C^1$</span> 性，且 <span class="mx" data-mg-linked-tex="\href{thm.frechet-derivative.html}{Dg(x)}h=\pi_F D\Theta(x,0)(h,0)" data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$Dg(x)h=\pi_F D\Theta(x,0)(h,0)$</span>。</p><p>取开邻域 <span class="mx">$V=V_0\cap g^{-1}(W)$</span>。若 <span class="mx">$(x,y)\in V\times W$</span>，则 <span class="mx">$F_0(x,y)=0$</span> 等价于 <span class="mx">$\Phi(x,y)=(x,0)$</span>，即 <span class="mx">$(x,y)=\Theta(x,0)$</span>。这给出逐点唯一性；在 <span class="mx">$(x,g(x))$</span> 处使用上面的分块逆公式就得 <span class="mx" data-mg-linked-tex="\href{thm.frechet-derivative.html}{Dg(x)}h=-B^{-1}Ah" data-mg-part-links="[{&quot;href&quot;:&quot;thm.frechet-derivative.html&quot;,&quot;target&quot;:&quot;thm.frechet-derivative&quot;}]">$Dg(x)h=-B^{-1}Ah$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mv-frechet-derivative-in-implicit-function-banach">
+  <div class="edge-line"><span class="edge-head"><a href="thm.frechet-derivative.html">Fréchet 导数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个变量的偏导数均取 Fréchet 意义下的有界线性算子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.banachspace-implicit-banach">
+  <div class="edge-line"><span class="edge-head"><a href="def.banach-space.html">Banach 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里要求三个环境空间 <span class="mx">$E,F,G$</span> 都完备，并不要求定义域 <span class="mx">$U$</span> 完备。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>O. E. Lanford III, Lectures on Dynamical Systems, §3.3, Theorem 3.3.1 and Corollary 3.3.2</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">40 个</span></h2><ul class="sibs"><li><a href="def.multi-index.html">多重指标</a><span class="lay">layer 4</span></li><li><a href="def.contraction.html">压缩映射</a><span class="lay">layer 21</span></li><li><a href="def.normed-space.html">赋范空间</a><span class="lay">layer 22</span></li><li><a href="def.banach-space.html">Banach 空间</a><span class="lay">layer 23</span></li><li><a href="def.partial-derivative.html">偏导数</a><span class="lay">layer 24</span></li><li><a href="def.directional-derivative.html">方向导数</a><span class="lay">layer 25</span></li><li><a href="def.hessian.html">Hessian 矩阵</a><span class="lay">layer 25</span></li><li><a href="def.total-differential.html">可微与全微分</a><span class="lay">layer 25</span></li><li><a href="thm.banach-fixed-point.html">压缩映射原理</a><span class="lay">layer 25</span></li><li><a href="def.gradient.html">梯度</a><span class="lay">layer 26</span></li><li><a href="def.jacobian.html">Jacobi 矩阵</a><span class="lay">layer 26</span></li><li><a href="def.submersion-immersion.html">浸入 / 淹没 / 嵌入</a><span class="lay">layer 26</span></li><li><a href="ex.zero-directional-discontinuous.html">方向导数全为零但不连续</a><span class="lay">layer 26</span></li><li><a href="prop.differential-directions.html">全微分决定方向导数</a><span class="lay">layer 26</span></li><li><a href="def.critical-point.html">正则点与临界点</a><span class="lay">layer 27</span></li><li><a href="thm.chain-rule-multi.html">多元链式法则</a><span class="lay">layer 27</span></li><li><a href="thm.smooth-autonomous-ode.html">光滑自治方程的初值问题</a><span class="lay">layer 27</span></li><li><a href="def.morse-index.html">Morse 指数</a><span class="lay">layer 28</span></li><li><a href="def.nondegenerate-critical-point.html">非退化临界点</a><span class="lay">layer 28</span></li><li><a href="def.regular-value.html">正则值与临界值</a><span class="lay">layer 28</span></li><li><a href="prop.gradient-directions.html">梯度与最速上升方向</a><span class="lay">layer 28</span></li><li><a href="ex.continuous-integral-norm.html">连续函数的积分范数</a><span class="lay">layer 31</span></li><li><a href="thm.continuous-partials-differentiable.html">偏导连续蕴含可微</a><span class="lay">layer 31</span></li><li><a href="thm.mean-value-multi.html">多元中值定理</a><span class="lay">layer 31</span></li><li><a href="thm.mixed-partials.html">混合偏导相等</a><span class="lay">layer 31</span></li><li><a href="lem.linear-ode-system.html">连续系数线性方程组的整体解</a><span class="lay">layer 32</span></li><li><a href="prop.hessian-coordinate-change.html">Hessian 的坐标变换</a><span class="lay">layer 32</span></li><li><a href="thm.inverse-function.html">逆映射定理</a><span class="lay">layer 32</span></li><li><a href="thm.inverse-function-banach.html">逆映射定理（Banach 版）</a><span class="lay">layer 32</span></li><li><a href="thm.taylor-multi.html">多元 Taylor 公式</a><span class="lay">layer 32</span></li><li><a href="cor.rank-theorem.html">常秩定理</a><span class="lay">layer 33</span></li><li><a href="prop.taylor-peano-multi.html">多元 Taylor–Peano 公式</a><span class="lay">layer 33</span></li><li><a href="thm.implicit-function.html">隐函数定理</a><span class="lay">layer 33</span></li><li><a href="lem.kneser-glaeser-compact.html">Kneser–Glaeser 复合引理</a><span class="lay">layer 34</span></li><li><a href="thm.morse-lemma.html">Morse 引理</a><span class="lay">layer 34</span></li><li><a href="thm.regular-value.html">正则值原像定理</a><span class="lay">layer 34</span></li><li><a href="thm.lagrange-multiplier.html">Lagrange 乘子法</a><span class="lay">layer 35</span></li><li><a href="thm.sard.html">Sard 定理</a><span class="lay">layer 36</span></li><li><a href="thm.second-derivative-test.html">极值判别（Hessian 判据）</a><span class="lay">layer 40</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.implicit-function-banach">在星图里打开「隐函数定理（Banach 版）」</a>　·　
+      <a href="../browse/analysis.multivariable.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.implicit-function-banach.md">Markdown 原文</a>　·　
+      <a href="thm.implicit-function-banach.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.implicit-function-banach</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>局部平凡化：把丛的一块摊平成一个乘积（Local Trivialization） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在说什么：丛之所以叫「丛」，全靠这一条 —— 它在局部一定能摊平成一个乘积。纤维丛、向量丛、主丛、覆叠空间的定义里那句「每点有邻域使…」，说的都是它。 设 π : E→ B 是连续满射， F 是拓扑空间， U⊆ B 是开集。连续映射 Φ : π^-1(U)⟶ U× F 叫 π 在 U 上的一个局部平凡化，若 Φ… · English: Local Trivialization">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.local-trivialization.html">
+<link rel="alternate" type="text/markdown" href="def.local-trivialization.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.local-trivialization.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.local-trivialization.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.local-trivialization.html">
+<link rel="alternate" hreflang="x-default" href="def.local-trivialization.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="局部平凡化：把丛的一块摊平成一个乘积（Local Trivialization） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在说什么：丛之所以叫「丛」，全靠这一条 —— 它在局部一定能摊平成一个乘积。纤维丛、向量丛、主丛、覆叠空间的定义里那句「每点有邻域使…」，说的都是它。 设 π : E→ B 是连续满射， F 是拓扑空间， U⊆ B 是开集。连续映射 Φ : π^-1(U)⟶ U× F 叫 π 在 U 上的一个局部平凡化，若 Φ… · English: Local Trivialization">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.local-trivialization.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.local-trivialization.html#concept","name":"局部平凡化","alternateName":"Local Trivialization","description":"在说什么：丛之所以叫「丛」，全靠这一条 —— 它在局部一定能摊平成一个乘积。纤维丛、向量丛、主丛、覆叠空间的定义里那句「每点有邻域使…」，说的都是它。 设 π : E→ B 是连续满射， F 是拓扑空间， U⊆ B 是开集。连续映射 Φ : π^-1(U)⟶ U× F 叫 π 在 U 上的一个局部平凡化，若 Φ…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.local-trivialization.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.local-trivialization","keywords":"定义, 微分几何, 纤维丛, 局部平凡化, 平凡化"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"流形与向量丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html"},{"@type":"ListItem","position":4,"name":"局部平凡化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.local-trivialization.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html">流形与向量丛</a><span class="sep">›</span><span aria-current="page">局部平凡化</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.local-trivialization.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>局部平凡化<span class="en" lang="en">Local Trivialization</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.local-trivialization">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.local-trivialization.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">局部平凡化：把丛的一块摊平成一个乘积</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 21</li><li>微分几何</li><li>流形与向量丛</li></ul>
+    <p class="idline"><code>def.local-trivialization</code> · 定义 · 微分几何 · 纤维丛 · 局部平凡化 · 平凡化</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><strong>在说什么</strong>：丛之所以叫「丛」，全靠这一条 —— 它在局部一定能摊平成一个乘积。纤维丛、向量丛、主丛、覆叠空间的定义里那句「每点有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>使…」，说的都是它。</p><p>设 <span class="mx">$\pi : E\to B$</span> 是连续满射，<span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$U\subseteq B$</span> 是开集。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a></p><div class="mx mx-d">$$\Phi : \pi^{-1}(U)\longrightarrow U\times F$$</div><p>叫 <span class="mx">$\pi$</span> 在 <span class="mx">$U$</span> 上的一个<strong>局部平凡化</strong>，若 <span class="mx">$\Phi$</span> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>、且与投影交换：</p><div class="mx mx-d">$$\operatorname{pr}_{1}\circ\Phi = \pi .$$</div><p>于是 <span class="mx">$\Phi$</span> 把丛在 <span class="mx">$U$</span> 上的那一块摊成了<strong>平凡积</strong> <span class="mx">$U\times F$</span>：每根纤维 <span class="mx">$E_{b} := \pi^{-1}(b)$</span> 被送到 <span class="mx">$\{b\}\times F$</span>，从而同胚于 <span class="mx">$F$</span>。若 <span class="mx">$B$</span> 的每点都有这样的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>与局部平凡化，就说 <span class="mx">$\pi$</span> 是<strong>局部平凡</strong>的。</p><p><strong>光滑情形</strong>：<span class="mx">$E, B, F$</span> 都是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>、<span class="mx">$\pi$</span> 光滑时，定义里把「同胚」换成「<strong><a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">微分同胚</a></strong>」，例如切丛的坐标平凡化就是微分同胚。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>局部平凡化用同一模型刻画<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>上所有纤维。</p><p><a class="pn-xlink" data-xlink="def.topological-fiber-bundle" href="def.topological-fiber-bundle.html" title="拓扑纤维丛">拓扑纤维丛</a> / <a class="pn-xlink" data-xlink="def.topological-vector-bundle" href="def.topological-vector-bundle.html" title="拓扑向量丛">拓扑向量丛</a> / <a class="pn-xlink" data-xlink="def.principal-bundle" href="def.principal-bundle.html" title="主丛">主丛</a> / <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.html" title="覆叠空间">覆叠空间</a> / <a class="pn-xlink" data-xlink="def.tangent-bundle" href="def.tangent-bundle.html" title="切丛">切丛</a> / <a class="pn-xlink" data-xlink="def.bundle-section" href="def.bundle-section.html" title="丛的截面">丛的截面</a> 都涉及局部乘积 <span class="mx">$U\times F$</span>。</p><p><strong>定义本身是拓扑的</strong>：<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>就够了，不需要光滑。光滑丛的对应情形见 <a class="pn-xlink" data-xlink="def.fiber-bundle" href="def.fiber-bundle.html" title="纤维丛">纤维丛</a> 与 <a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>。</p><p><strong>它和截面的关系</strong>：局部平凡化把丛上的一块摊平之后，丛上的问题就都变回底空间上的「一族函数 / 一族向量」—— 截面的局部表示 <span class="mx">$\sigma : U\to\mathbb{R}^{k}$</span>（<a class="pn-xlink" data-xlink="def.bundle-section" href="def.bundle-section.html" title="丛的截面">丛的截面</a>）就是这么得来的。</p><p>⚠️ <strong>局部平凡 <span class="mx">$\ne$</span> 平凡</strong>：全空间未必等于 <span class="mx">$B\times F$</span>。覆叠空间（<span class="mx">$F$</span> 离散）、切丛都可能局部平凡却不整体平凡 —— 「扭」由转移函数 <span class="mx">$g_{\alpha\beta}$</span> 记（<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>）。</p><p>同一区域上的平凡化未必唯一。两个平凡化之间的坐标变换保持底点，并在各个纤维上给出自同胚。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p><strong>What it does</strong>: this is the whole reason a bundle is called a bundle — locally it can always be flattened into a product. The clause &quot;every point has a neighbourhood such that…&quot; in the definitions of fiber bundles, vector bundles, principal bundles and covering spaces is exactly this statement.</p><p>Let <span class="mx">$\pi : E\to B$</span> be a continuous surjection, <span class="mx">$F$</span> a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and <span class="mx">$U\subseteq B$</span> an open set. A <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous map</a></p><div class="mx mx-d">$$\Phi : \pi^{-1}(U)\longrightarrow U\times F$$</div><p>is called a <strong>local trivialization</strong> of <span class="mx">$\pi$</span> over <span class="mx">$U$</span> if <span class="mx">$\Phi$</span> is a homeomorphism and commutes with the projection:</p><div class="mx mx-d">$$\operatorname{pr}_{1}\circ\Phi = \pi .$$</div><p>Thus <span class="mx">$\Phi$</span> flattens the piece of the bundle over <span class="mx">$U$</span> into the <strong>trivial product</strong> <span class="mx">$U\times F$</span>: each fiber <span class="mx">$E_{b} := \pi^{-1}(b)$</span> is sent to <span class="mx">$\{b\}\times F$</span>, and is therefore homeomorphic to <span class="mx">$F$</span>. If every point of <span class="mx">$B$</span> has such an open neighbourhood with a local trivialization, <span class="mx">$\pi$</span> is called <strong>locally trivial</strong>.</p><p><strong>Smooth case</strong>: when <span class="mx">$E, B, F$</span> are smooth manifolds and <span class="mx">$\pi$</span> is smooth, one replaces &quot;homeomorphism&quot; by &quot;<strong>diffeomorphism</strong>&quot; in the definition; for example, the local trivializations of the tangent bundle induced by charts are diffeomorphisms.</p><h3>Notes <span class="abs-state">draft</span></h3><p>A local trivialization describes all fibers over a neighborhood using the same model.</p><p><a class="pn-xlink" data-xlink="def.topological-fiber-bundle" href="def.topological-fiber-bundle.en.html" title="Topological fiber bundle">Topological fiber bundle</a> / <a class="pn-xlink" data-xlink="def.topological-vector-bundle" href="def.topological-vector-bundle.en.html" title="Topological vector bundle">Topological vector bundle</a> / <a class="pn-xlink" data-xlink="def.principal-bundle" href="def.principal-bundle.en.html" title="Principal Bundle">Principal Bundle</a> / <a class="pn-xlink" data-xlink="def.covering-space" href="def.covering-space.en.html" title="covering space">covering space</a> / <a class="pn-xlink" data-xlink="def.tangent-bundle" href="def.tangent-bundle.en.html" title="Tangent Bundle">Tangent Bundle</a> / <a class="pn-xlink" data-xlink="def.bundle-section" href="def.bundle-section.en.html" title="Section">Section</a> all involve a local product <span class="mx">$U\times F$</span>.</p><p><strong>The definition itself is topological:</strong> a homeomorphism suffices; smoothness is not required. For the corresponding smooth cases, see <a class="pn-xlink" data-xlink="def.fiber-bundle" href="def.fiber-bundle.en.html" title="Fiber Bundle">Fiber Bundle</a> and <a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.en.html" title="Vector Bundle">Vector Bundle</a>.</p><p><strong>Relation to sections:</strong> a local trivialization straightens out part of a bundle, reducing questions on that part to families of functions or vectors on the base. The local representation <span class="mx">$\sigma : U\to\mathbb{R}^{k}$</span> of a section (<a class="pn-xlink" data-xlink="def.bundle-section" href="def.bundle-section.en.html" title="Section">Section</a>) comes from this construction.</p><p>⚠️ <strong>Local triviality <span class="mx">$\ne$</span> global triviality:</strong> the total space need not be a product <span class="mx">$B\times F$</span>. Covering spaces (with <span class="mx">$F$</span> discrete) and tangent bundles may be locally trivial without being globally trivial. The twisting is recorded by the transition functions <span class="mx">$g_{\alpha\beta}$</span> (<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.en.html" title="Transition Function">Transition Function</a>).</p><p>Trivializations over the same region need not be unique. The coordinate change between two trivializations preserves the base point and induces a self-homeomorphism on each fiber.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">15</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mf3-triv-vbundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle.html">向量丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>向量丛的定义里那条「<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a> <span class="mx">$\Phi : \pi^{-1}(U)\to U\times\mathbb K^{k}$</span>，且在每根纤维上是 <span class="mx">$\mathbb K$</span> <a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>」—— 前半句就是这一条，后半句是额外的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-fbundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.fiber-bundle.html">纤维丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑纤维丛的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>要求保投影的微分同胚，仅有同胚不够。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-section">
+  <div class="edge-line"><span class="edge-head"><a href="def.bundle-section.html">丛的截面</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>截面的局部表示 <span class="mx">$\sigma : U\to\mathbb K^{k}$</span> 就是在平凡化下写出来的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-tbundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.tangent-bundle.html">切丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>切丛的坐标把每根纤维线性地识别为坐标空间。用底<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>的逆映射还原第一坐标，就得到保投影的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-cotbundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.cotangent-bundle.html">余切丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>坐标图 <span class="mx">$\Phi$</span> 的第一分量是 <span class="mx">$\varphi(p)$</span>。与 <span class="mx">$\varphi^{-1}\times\mathrm{id}$</span> 复合后才得到覆盖 <span class="mx">$U$</span> 上恒等映射的平凡化。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-bclass">
+  <div class="edge-line"><span class="edge-head"><a href="thm.bundle-classification.html">丛的分类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>由重叠区域上的一个<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>与另一个局部平凡化的逆复合得到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-form">
+  <div class="edge-line"><span class="edge-head"><a href="def.form-on-manifold.html">微分形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「<span class="mx">$\Omega^{k}(M) = \Gamma(\Lambda^{k}T^{\ast}M)$</span>」这个等价说法能成立，靠的就是外积丛有<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-prin">
+  <div class="edge-line"><span class="edge-head"><a href="def.principal-bundle.html">主丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>主丛的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>还要与右作用等变。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-tdist">
+  <div class="edge-line"><span class="edge-head"><a href="def.tangent-distribution.html">切分布</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子丛条件要求<a class="pn-xlink" data-xlink="def.tangent-bundle" href="def.tangent-bundle.html" title="切丛">切丛</a>有光滑的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>，把各点选定的子空间同时变为 <span class="mx">$\mathbb R^n$</span> 中固定的 <span class="mx">$k$</span> 维坐标子空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topological-fiber-bundle-local-trivialization">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-fiber-bundle.html">拓扑纤维丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义要求保持底点的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topological-vector-bundle-local-trivialization">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-vector-bundle.html">拓扑向量丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指定线性结构的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>是定义条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fr-localt">
+  <div class="edge-line"><span class="edge-head"><a href="def.frame-bundle.html">帧丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>帧丛的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>来自<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>的局部平凡化（<span class="mx">$U \times \mathrm{GL}(k)$</span>）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-tf-localt">
+  <div class="edge-line"><span class="edge-head"><a href="def.transition-function.html">转移函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>转移函数描述重叠处两套<strong><a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a></strong>之间的坐标变换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-sg-localt">
+  <div class="edge-line"><span class="edge-head"><a href="def.structure-group.html">结构群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>粘合数据包括选定的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>，纤维坐标 <span class="mx">$y_i$</span> 由它们读出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q26-r2-operations-triv">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-bundle-operations.html">拓扑向量丛的逐纤维运算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拓扑由局部线性平凡化诱导的坐标规定。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mf3-triv-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平凡化定义使用底空间的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>和总空间上的子空间拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-product">
+  <div class="edge-line"><span class="edge-head"><a href="def.product-topology.html">积拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平凡积 <span class="mx">$U\times F$</span> 就是<a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">积拓扑</a>；离开它，「摊平」没有意义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-homeo">
+  <div class="edge-line"><span class="edge-head"><a href="def.homeomorphism.html">同胚</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部平凡化的核心要求就是「连 <span class="mx">$\Phi$</span> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>」—— 光滑情形换成微分同胚。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-local-trivialization-smooth-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-manifold.html">光滑流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑局部平凡化要求总空间、底空间和典型纤维都是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，局部平凡化映射为微分同胚。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §§7.1, 27.1 (vector and principal bundles)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">72 个</span></h2><ul class="sibs"><li><a href="def.topological-manifold-with-boundary.html">带边拓扑流形</a><span class="lay">layer 9</span></li><li><a href="def.invariant-polynomial.html">不变多项式</a><span class="lay">layer 10</span></li><li><a href="def.manifold-chart.html">图卡</a><span class="lay">layer 19</span></li><li><a href="def.topological-manifold.html">拓扑流形</a><span class="lay">layer 19</span></li><li><a href="prop.maximal-atlas.html">极大图册</a><span class="lay">layer 20</span></li><li><a href="def.embedded-submanifold.html">嵌入子流形</a><span class="lay">layer 21</span></li><li><a href="def.topological-fiber-bundle.html">拓扑纤维丛</a><span class="lay">layer 22</span></li><li><a href="def.topological-vector-bundle.html">拓扑向量丛</a><span class="lay">layer 23</span></li><li><a href="def.unit-sphere.html">单位球面</a><span class="lay">layer 23</span></li><li><a href="def.continuous-bundle-section.html">丛的连续截面</a><span class="lay">layer 24</span></li><li><a href="def.topological-bundle-operations.html">拓扑向量丛的逐纤维运算</a><span class="lay">layer 24</span></li><li><a href="def.transition-function.html">转移函数</a><span class="lay">layer 24</span></li><li><a href="prop.sphere-atlas.html">球面的球极图册</a><span class="lay">layer 24</span></li><li><a href="def.complexified-bundle.html">复化丛</a><span class="lay">layer 25</span></li><li><a href="def.oriented-vector-bundle.html">定向向量丛</a><span class="lay">layer 25</span></li><li><a href="def.smooth-map.html">光滑映射</a><span class="lay">layer 25</span></li><li><a href="def.boundary-manifold.html">带边流形</a><span class="lay">layer 26</span></li><li><a href="def.fiber-bundle.html">纤维丛</a><span class="lay">layer 26</span></li><li><a href="def.tangent-bundle.html">切丛</a><span class="lay">layer 26</span></li><li><a href="prop.complex-bundle-real-orientation.html">复向量丛的复定向良定义</a><span class="lay">layer 26</span></li><li><a href="prop.sphere-connected.html">单位球面的连通性</a><span class="lay">layer 26</span></li><li><a href="prop.topological-bundle-operations.html">逐纤维运算的连续换图</a><span class="lay">layer 26</span></li><li><a href="def.smooth-partition-unity.html">光滑单位分解的从属条件</a><span class="lay">layer 27</span></li><li><a href="def.tangent-space-with-boundary.html">切空间（含边界点）</a><span class="lay">layer 27</span></li><li><a href="def.vector-bundle.html">向量丛</a><span class="lay">layer 27</span></li><li><a href="def.bundle-operations.html">向量丛的逐纤维运算</a><span class="lay">layer 28</span></li><li><a href="def.bundle-section.html">丛的截面</a><span class="lay">layer 28</span></li><li><a href="def.cotangent-bundle.html">余切丛</a><span class="lay">layer 28</span></li><li><a href="def.manifold-immersion.html">流形间的浸入与淹没</a><span class="lay">layer 28</span></li><li><a href="def.orientable-manifold.html">可定向流形</a><span class="lay">layer 28</span></li><li><a href="def.pullback-bundle.html">拉回丛</a><span class="lay">layer 28</span></li><li><a href="def.regular-value-manifold.html">流形映射的正则值</a><span class="lay">layer 28</span></li><li><a href="def.vector-bundle-morphism.html">向量丛同态</a><span class="lay">layer 28</span></li><li><a href="prop.smooth-map-local-composition.html">光滑映射的局部判据与复合</a><span class="lay">layer 28</span></li><li><a href="def.boundary-orientation.html">边界的诱导定向</a><span class="lay">layer 29</span></li><li><a href="def.fiber-metric.html">纤维度量</a><span class="lay">layer 29</span></li><li><a href="def.immersed-submanifold.html">浸入子流形</a><span class="lay">layer 29</span></li><li><a href="def.parallelizable-manifold.html">可平行化流形</a><span class="lay">layer 29</span></li><li><a href="prop.bundle-isomorphism-criterion.html">丛同构的逐纤维判据</a><span class="lay">layer 29</span></li><li><a href="prop.sphere-compact.html">单位球面的闭性与紧性</a><span class="lay">layer 29</span></li><li><a href="def.euler-class.html">Euler 类</a><span class="lay">layer 30</span></li><li><a href="def.stiefel-whitney-class.html">Stiefel–Whitney 类</a><span class="lay">layer 30</span></li><li><a href="prop.bundle-section-frame.html">整体标架判据</a><span class="lay">layer 30</span></li><li><a href="def.pontryagin-class.html">Pontryagin 类</a><span class="lay">layer 31</span></li><li><a href="prop.euler-class-properties.html">Euler 类的基本性质</a><span class="lay">layer 31</span></li><li><a href="prop.invariance-of-dimension.html">维数不变性</a><span class="lay">layer 32</span></li><li><a href="prop.topological-manifold-boundary.html">带边拓扑流形的内在边界</a><span class="lay">layer 32</span></li><li><a href="thm.smooth-partition-unity.html">光滑单位分解</a><span class="lay">layer 33</span></li><li><a href="prop.bundle-metric.html">纤维度量的存在性</a><span class="lay">layer 34</span></li><li><a href="prop.volume-form-orientation.html">体积与定向</a><span class="lay">layer 34</span></li><li><a href="prop.orientable-iff-w1.html">定向与 w1 消失</a><span class="lay">layer 35</span></li><li><a href="prop.parallelizable-criterion.html">可平行化的判据</a><span class="lay">layer 35</span></li><li><a href="lem.bundle-structure-from-trivializations.html">由局部纤维坐标构造向量丛</a><span class="lay">layer 36</span></li><li><a href="prop.tangent-space-boundary-coordinates.html">带边切空间的坐标刻画</a><span class="lay">layer 36</span></li><li><a href="ex.s1-tangent-bundle.html">圆的切丛是平凡丛</a><span class="lay">layer 37</span></li><li><a href="prop.immersion-local-form.html">浸入与淹没的局部标准形</a><span class="lay">layer 37</span></li><li><a href="prop.manifold-boundary.html">边界的流形结构</a><span class="lay">layer 37</span></li><li><a href="prop.manifold-orientation-atlas.html">定向的图册判据</a><span class="lay">layer 37</span></li><li><a href="prop.pullback-bundle-smooth.html">拉回丛的光滑结构与复合</a><span class="lay">layer 37</span></li><li><a href="prop.sphere-manifold.html">单位球面的流形结构</a><span class="lay">layer 37</span></li><li><a href="prop.tangent-bundle-smooth.html">切丛的光滑结构</a><span class="lay">layer 37</span></li><li><a href="thm.hairy-ball.html">毛球定理</a><span class="lay">layer 37</span></li><li><a href="prop.boundary-orientation.html">诱导定向的良定义性</a><span class="lay">layer 38</span></li><li><a href="prop.bundle-operations-smooth.html">丛运算的光滑结构</a><span class="lay">layer 38</span></li><li><a href="prop.embedded-submanifold-structure.html">嵌入子流形的光滑结构</a><span class="lay">layer 38</span></li><li><a href="prop.complexification-decomposition.html">复化丛的分解</a><span class="lay">layer 39</span></li><li><a href="prop.cotangent-bundle-smooth.html">余切丛的换卡公式</a><span class="lay">layer 39</span></li><li><a href="prop.matrix-conjugation-invariants.html">共轭不变多项式的生成元</a><span class="lay">layer 39</span></li><li><a href="thm.regular-value-manifold.html">流形间映射的正则值定理</a><span class="lay">layer 39</span></li><li><a href="prop.real-complexification-classes.html">复化丛的陈类与 Pontryagin 类</a><span class="lay">layer 40</span></li><li><a href="prop.euler-pfaffian.html">Euler 类的 Pfaffian 公式</a><span class="lay">layer 44</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.local-trivialization">在星图里打开「局部平凡化」</a>　·　
+      <a href="../browse/diffgeom.manifold.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.local-trivialization.md">Markdown 原文</a>　·　
+      <a href="def.local-trivialization.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.local-trivialization</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

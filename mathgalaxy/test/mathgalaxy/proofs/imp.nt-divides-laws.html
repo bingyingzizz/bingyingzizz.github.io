@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>代入整数倍表示并消去非零因子 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：整除 ⟹ 整除的基本性质。写 b=ax ，则 bc=a(xc) 。若 c=by ，则 c=a(xy) ；若 c=az ，则 mb+nc=a(mx+nz) 。若 a=bu 且 a 非零，则 a=axu ，故 xu=1 ，整数 x 只能是 1 或 -1 。反过来，相等或互为相反数的两个…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.nt-divides-laws.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.nt-divides-laws</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-divides-laws</code></p>
+  <h1>代入整数倍表示并消去非零因子</h1>
+  <p class="pf-rel big"><a href="../nodes/def.divides.html">整除</a> <span class="op">⟹</span> <a href="../nodes/prop.integer-divisibility-laws.html">整除的基本性质</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.divides.html">整除</a> <span class="an-en" lang="en">Divisibility</span> <code>def.divides</code>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span>。若存在 <span class="mx">$c \in \mathbb{Z}$</span> 使 <span class="mx">$b = ac$</span>，就说 <strong><span class="mx">$a$</span> 整除 <span class="mx">$b$</span></strong>，记 <span class="mx">$a \mid b$</span>；否则记 <span class="mx">$a \nmid b$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integer-divisibility-laws.html">整除的基本性质</a> <span class="an-en" lang="en">Transitivity, linear combinations and mutual divisibility for integer divisibility</span> <code>prop.integer-divisibility-laws</code>
+  <div class="an-stm"><div data-conclusion="prop.integer-divisibility-laws"><div lang="zh-CN"><p>设 <span class="mx">$a,b,c$</span> 为<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>。<span class="mx">$a \mid b \implies a \mid bc$</span>；<a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$a \mid b$</span></a> 且 <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$b \mid c$</span></a> <span class="mx">$\implies$</span> <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$a \mid c$</span></a>；<span class="mx">$a \mid b$</span> 且 <span class="mx">$a \mid c$</span> <span class="mx">$\implies$</span> <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$a \mid (mb + nc)$</span></a> 对一切 <span class="mx">$m, n \in \mathbb{Z}$</span>；</p><p>若 <span class="mx">$a, b \ne 0$</span>，则 <span class="mx">$a \mid b$</span> 且 <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$b \mid a$</span></a> <span class="mx">$\iff$</span> <span class="mx">$a = \pm b$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.integer-divisibility-laws"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$a,b,c$</span> be <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integers</a>. Then <span class="mx">$a \mid b \implies a \mid bc$</span>; <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility"><span class="mx">$a \mid b$</span></a> and <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility"><span class="mx">$b \mid c$</span></a> <span class="mx">$\implies$</span> <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility"><span class="mx">$a \mid c$</span></a>; <span class="mx">$a \mid b$</span> and <span class="mx">$a \mid c$</span> <span class="mx">$\implies$</span> <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility"><span class="mx">$a \mid (mb + nc)$</span></a> for all <span class="mx">$m, n \in \mathbb{Z}$</span>;</p><p>if <span class="mx">$a, b \ne 0$</span>, then <span class="mx">$a \mid b$</span> and <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility"><span class="mx">$b \mid a$</span></a> <span class="mx">$\iff$</span> <span class="mx">$a = \pm b$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Substituting integer-multiple expressions and cancelling a nonzero factor</h3><div class="proof" lang="en"><p>Write <span class="mx">$b=ax$</span>; then <span class="mx">$bc=a(xc)$</span>. If <span class="mx">$c=by$</span>, then <span class="mx">$c=a(xy)$</span>; if <span class="mx">$c=az$</span>, then <span class="mx">$mb+nc=a(mx+nz)$</span>. If <span class="mx">$a=bu$</span> and <span class="mx">$a$</span> is nonzero, then <span class="mx">$a=axu$</span>, so <span class="mx">$xu=1$</span>, and the <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integer</a> <span class="mx">$x$</span> can only be <span class="mx">$1$</span> or <span class="mx">$-1$</span>. Conversely, two <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integers</a> that are equal or negatives of each other clearly <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility">divide</a> each other.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>写 <span class="mx">$b=ax$</span>，则 <span class="mx">$bc=a(xc)$</span>。若 <span class="mx">$c=by$</span>，则 <span class="mx">$c=a(xy)$</span>；若 <span class="mx">$c=az$</span>，则 <span class="mx">$mb+nc=a(mx+nz)$</span>。若 <span class="mx">$a=bu$</span> 且 <span class="mx">$a$</span> 非零，则 <span class="mx">$a=axu$</span>，故 <span class="mx">$xu=1$</span>，<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$x$</span> 只能是 <span class="mx">$1$</span> 或 <span class="mx">$-1$</span>。反过来，相等或互为相反数的两个整数显然相互<a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除">整除</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-divides-laws">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.integer-divisibility-laws.html#e-imp.nt-divides-laws">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-divides-laws.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

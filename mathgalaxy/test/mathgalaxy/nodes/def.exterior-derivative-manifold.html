@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>流形上的外微分（Exterior derivative on manifolds） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 M 为光滑流形（允许带边，边界卡中的偏导由局部光滑延拓给出）， ω∈Ω^k(M) 。在任一坐标卡 (U,x) 中写 ω|U=∑I aI mathrm dx^I 。外微分 mathrm dω 按下式在各卡上给出： (mathrm dω)|U=∑Imathrm daI∧mathrm dx^I, mathrm da… · English: Exterior derivative on manifolds">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.exterior-derivative-manifold.html">
+<link rel="alternate" type="text/markdown" href="def.exterior-derivative-manifold.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.exterior-derivative-manifold.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.exterior-derivative-manifold.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.exterior-derivative-manifold.html">
+<link rel="alternate" hreflang="x-default" href="def.exterior-derivative-manifold.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="流形上的外微分（Exterior derivative on manifolds） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 M 为光滑流形（允许带边，边界卡中的偏导由局部光滑延拓给出）， ω∈Ω^k(M) 。在任一坐标卡 (U,x) 中写 ω|U=∑I aI mathrm dx^I 。外微分 mathrm dω 按下式在各卡上给出： (mathrm dω)|U=∑Imathrm daI∧mathrm dx^I, mathrm da… · English: Exterior derivative on manifolds">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.exterior-derivative-manifold.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.exterior-derivative-manifold.html#concept","name":"流形上的外微分","alternateName":"Exterior derivative on manifolds","description":"设 M 为光滑流形（允许带边，边界卡中的偏导由局部光滑延拓给出）， ω∈Ω^k(M) 。在任一坐标卡 (U,x) 中写 ω|U=∑I aI mathrm dx^I 。外微分 mathrm dω 按下式在各卡上给出： (mathrm dω)|U=∑Imathrm daI∧mathrm dx^I, mathrm da…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.exterior-derivative-manifold.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.exterior-derivative-manifold","keywords":"微分几何, 微分形式, 流形上的外微分"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"微分形式、积分与 de Rham","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.form.html"},{"@type":"ListItem","position":4,"name":"流形上的外微分","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.exterior-derivative-manifold.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.form.html">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">流形上的外微分</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.exterior-derivative-manifold.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>流形上的外微分<span class="en" lang="en">Exterior derivative on manifolds</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.exterior-derivative-manifold">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.exterior-derivative-manifold.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 30</li><li>微分几何</li><li>微分形式、积分与 de Rham</li></ul>
+    <p class="idline"><code>def.exterior-derivative-manifold</code> · 微分几何 · 微分形式 · 流形上的外微分</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$M$</span> 为光滑流形（允许带边，边界卡中的偏导由局部光滑延拓给出），<span class="mx" data-mg-linked-tex="\omega\in\href{def.form-on-manifold.html}{\Omega^k}(M)" data-mg-part-links="[{&quot;href&quot;:&quot;def.form-on-manifold.html&quot;,&quot;target&quot;:&quot;def.form-on-manifold&quot;}]">$\omega\in\Omega^k(M)$</span>。在任一<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">坐标卡</a> <span class="mx">$(U,x)$</span> 中写 <span class="mx">$\omega|_U=\sum_I a_I\,\mathrm dx^I$</span>。<strong>外微分</strong> <span class="mx">$\mathrm d\omega$</span> 按下式在各卡上给出：</p><div class="mx mx-d" data-mg-linked-tex="(\mathrm d\omega)|_U=\sum_I\mathrm da_I\href{def.exterior-algebra.html}{\wedge}\mathrm dx^I,\qquad\mathrm da_I=\sum_j\frac{\partial a_I}{\partial x^j}\,\mathrm dx^j." data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;}]">$$(\mathrm d\omega)|_U=\sum_I\mathrm da_I\wedge\mathrm dx^I,\qquad\mathrm da_I=\sum_j\frac{\partial a_I}{\partial x^j}\,\mathrm dx^j.$$</div><p>这里 <span class="mx">$I=(i_1&lt;\cdots&lt;i_k)$</span>，<span class="mx" data-mg-linked-tex="\mathrm dx^I=\mathrm dx^{i_1}\href{def.exterior-algebra.html}{\wedge}\cdots\href{def.exterior-algebra.html}{\wedge}\mathrm dx^{i_k}" data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;},{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;}]">$\mathrm dx^I=\mathrm dx^{i_1}\wedge\cdots\wedge\mathrm dx^{i_k}$</span>。当 <span class="mx">$k=0$</span> 时取空指标，<span class="mx">$\mathrm dx^\emptyset=1$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.exterior-derivative-manifold.html">外微分的良定性与运算律</a></section>
+<section class="sec notes"><h2>说明</h2><p>坐标公式采用 <a class="pn-xlink" data-xlink="def.exterior-derivative" href="def.exterior-derivative.html" title="外微分（欧氏开集）">外微分（欧氏开集）</a> 的约定。换卡相容性、运算律和唯一性见 <a class="pn-xlink" data-xlink="prop.exterior-derivative-manifold" href="prop.exterior-derivative-manifold.html" title="外微分的良定性与运算律">外微分的良定性与运算律</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$M$</span> be a smooth manifold (possibly with boundary, with partial derivatives in boundary <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">charts</a> given by local smooth extension) and let <span class="mx" data-mg-linked-tex="\omega\in\href{def.form-on-manifold.en.html}{\Omega^k}(M)" data-mg-part-links="[{&quot;href&quot;:&quot;def.form-on-manifold.en.html&quot;,&quot;target&quot;:&quot;def.form-on-manifold&quot;}]">$\omega\in\Omega^k(M)$</span>. In any <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">coordinate chart</a> <span class="mx">$(U,x)$</span>, write <span class="mx">$\omega|_U=\sum_I a_I\,\mathrm dx^I$</span>. The <strong>exterior derivative</strong> <span class="mx">$\mathrm d\omega$</span> is given in each <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">chart</a> by</p><div class="mx mx-d" data-mg-linked-tex="(\mathrm d\omega)|_U=\sum_I\mathrm da_I\href{def.exterior-algebra.en.html}{\wedge}\mathrm dx^I,\qquad\mathrm da_I=\sum_j\frac{\partial a_I}{\partial x^j}\,\mathrm dx^j." data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-algebra.en.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;}]">$$(\mathrm d\omega)|_U=\sum_I\mathrm da_I\wedge\mathrm dx^I,\qquad\mathrm da_I=\sum_j\frac{\partial a_I}{\partial x^j}\,\mathrm dx^j.$$</div><p>Here <span class="mx">$I=(i_1&lt;\cdots&lt;i_k)$</span> and <span class="mx" data-mg-linked-tex="\mathrm dx^I=\mathrm dx^{i_1}\href{def.exterior-algebra.en.html}{\wedge}\cdots\href{def.exterior-algebra.en.html}{\wedge}\mathrm dx^{i_k}" data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-algebra.en.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;},{&quot;href&quot;:&quot;def.exterior-algebra.en.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;}]">$\mathrm dx^I=\mathrm dx^{i_1}\wedge\cdots\wedge\mathrm dx^{i_k}$</span>. When <span class="mx">$k=0$</span>, use the empty multi-index, with <span class="mx">$\mathrm dx^\emptyset=1$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The coordinate formula uses the convention in <a class="pn-xlink" data-xlink="def.exterior-derivative" href="def.exterior-derivative.en.html" title="Exterior Derivative (Euclidean Open Sets)">Exterior Derivative (Euclidean Open Sets)</a>. For compatibility under changes of <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">charts</a>, operation laws, and uniqueness, see <a class="pn-xlink" data-xlink="prop.exterior-derivative-manifold" href="prop.exterior-derivative-manifold.en.html" title="Exterior Derivative">Exterior Derivative</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-dep.mf3-dm-pullback">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.exterior-derivative-laws.html">欧氏开集上的外微分运算律</a> <span class="plus">+</span> <a href="prop.pullback-forms.html">拉回（开集间）</a> <span class="plus">+</span> <a href="thm.smooth-partition-unity.html">光滑单位分解</a> <span class="arrow">⟹</span> <a href="prop.exterior-derivative-manifold.html">外微分的良定性与运算律</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/dep.mf3-dm-pullback.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用拉回验证换卡相容性，用截断函数证明唯一性</div>
+<div data-conclusion="prop.exterior-derivative-manifold"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">流形上的外微分</a> 的局部公式在重叠处相容，因而定义了全局<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">外微分</a>。</p><p>设 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>（允许带边）。存在<strong>唯一</strong>的一族算子 <span class="mx" data-mg-linked-tex="\mathrm{d} : \href{def.form-on-manifold.html}{\Omega^{k}}(M)\to\Omega^{k+1}(M)" data-mg-part-links="[{&quot;href&quot;:&quot;def.form-on-manifold.html&quot;,&quot;target&quot;:&quot;def.form-on-manifold&quot;}]">$\mathrm{d} : \Omega^{k}(M)\to\Omega^{k+1}(M)$</span>（<span class="mx">$k\ge 0$</span>）使</p><ol><li value="1">在函数上 <span class="mx">$\mathrm{d}f$</span> 就是 <span class="mx">$f$</span> 的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">微分</a>：<span class="mx">$\mathrm{d}f_{p}(v) = v(f)$</span> 对 <span class="mx">$v\in T_{p}M$</span>；</li><li value="2"><span class="mx">$\mathrm{d}$</span> 是 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb{R}$</span></a>-线性的；</li><li value="3"><strong><a class="pn-xlink" data-xlink="prop.exterior-derivative-laws" href="prop.exterior-derivative-laws.html" title="欧氏开集上的外微分运算律">反导子</a></strong>：<span class="mx">$\omega$</span> 是 <span class="mx">$k$</span>-形式时 <span class="mx" data-mg-linked-tex="\mathrm{d}(\omega\href{def.exterior-algebra.html}{\wedge}\tau) = \mathrm{d}\omega\href{def.exterior-algebra.html}{\wedge}\tau + (-1)^{k}\omega\href{def.exterior-algebra.html}{\wedge}\mathrm{d}\tau" data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;},{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;},{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;}]">$\mathrm{d}(\omega\wedge\tau) = \mathrm{d}\omega\wedge\tau + (-1)^{k}\omega\wedge\mathrm{d}\tau$</span>；</li><li value="4"><span class="mx">$\mathrm{d}^{2} = 0$</span>。</li></ol><p>这族算子正是上述外微分。</p></div></div>
+  <div class="proof"><p><strong>坐标<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</strong> 在每张卡中按 <a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">流形上的外微分</a> 的坐标公式定义局部算子 <span class="mx">$D$</span>。它在函数上给出通常的微分，实线性、<a class="pn-xlink" data-xlink="prop.exterior-derivative-laws" href="prop.exterior-derivative-laws.html" title="欧氏开集上的外微分运算律">分次乘积法则</a>与 <span class="mx">$D^2=0$</span> 由 <a class="pn-xlink" data-xlink="prop.exterior-derivative-laws" href="prop.exterior-derivative-laws.html" title="欧氏开集上的外微分运算律">欧氏开集上的外微分运算律</a> 给出。反过来，任何满足这四条公理的局部算子都使 <span class="mx">$D(\mathrm dx^i)=D^2x^i=0$</span>，故按乘积法则只能给出上述公式。</p><p><strong>相容与存在。</strong> 两张卡的<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">转移映射</a> <span class="mx">$F$</span> 为开集间的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">微分同胚</a>。两种坐标表示由 <span class="mx" data-mg-linked-tex="\href{def.pullback-form-manifold.html}{F^*}" data-mg-part-links="[{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;}]">$F^*$</span> 联系，由欧氏开集上的 <a class="pn-xlink" data-xlink="prop.pullback-forms" href="prop.pullback-forms.html" title="拉回（开集间）">拉回（开集间）</a>，<a class="pn-xlink" data-xlink="prop.pullback-forms" href="prop.pullback-forms.html" title="拉回（开集间）">拉回</a>与<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">外微分</a>交换，<span class="mx" data-mg-linked-tex="D(\href{def.pullback-form-manifold.html}{F^*}\omega)=\href{def.pullback-form-manifold.html}{F^*}(D\omega)" data-mg-part-links="[{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;},{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;}]">$D(F^*\omega)=F^*(D\omega)$</span>，所以两个局部结果在<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>上表示同一个形式。也可将算子经 <span class="mx" data-mg-linked-tex="\href{def.pullback-form-manifold.html}{F^*}" data-mg-part-links="[{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;}]">$F^*$</span> 与其逆共轭，因拉回保持楔积且对函数微分满足链式法则，共轭后的算子仍满足四条公理，由刚证的局部唯一性得出相容性。局部结果遂拼成光滑形式，四条公理都可在卡内验证。</p><p><strong>全局唯一性。</strong> 设 <span class="mx">$D'$</span> 是在全局形式上满足四条公理的算子。对 <span class="mx">$p\in U$</span>，取从属于 <span class="mx">$\{U,M\setminus\{p\}\}$</span> 的<a class="pn-xlink" data-xlink="thm.smooth-partition-unity" href="thm.smooth-partition-unity.html" title="光滑单位分解">光滑单位分解</a>。对应 <span class="mx">$U$</span> 的函数 <span class="mx">$\chi$</span> 支撑在 <span class="mx">$U$</span> 内，在 <span class="mx">$p$</span> 的某个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>恒为一，因为另一函数的支撑不含 <span class="mx">$p$</span>。若全局形式 <span class="mx">$\eta$</span> 在 <span class="mx">$U$</span> 上为零，则</p><div class="mx mx-d" data-mg-linked-tex="0=D'(\chi\eta)=d\chi\href{def.exterior-algebra.html}{\wedge}\eta+\chi D'\eta." data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;}]">$$0=D'(\chi\eta)=d\chi\wedge\eta+\chi D'\eta.$$</div><p>在 <span class="mx">$p$</span> 处得到 <span class="mx">$(D'\eta)_p=0$</span>。所以 <span class="mx">$D'$</span> 在一点的取值只依赖该点附近的形式。</p><p>现在取 <span class="mx">$U$</span> 为坐标域，把局部系数 <span class="mx">$a_I$</span> 和坐标函数 <span class="mx">$x^j$</span> 分别乘 <span class="mx">$\chi$</span> 后按零延拓为全局函数 <span class="mx">$A_I,X^j$</span>。它们在 <span class="mx">$p$</span> 附近等于原函数。全局形式 <span class="mx">$\sum_I A_I\,dX^I$</span> 在该邻域与 <span class="mx">$\omega$</span> 相同，且 <span class="mx">$D'(dX^j)=(D')^2X^j=0$</span>。由局部性及乘积法则，<span class="mx" data-mg-linked-tex="(D'\omega)_p=\sum_I(da_I\href{def.exterior-algebra.html}{\wedge} dx^I)_p" data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;}]">$(D'\omega)_p=\sum_I(da_I\wedge dx^I)_p$</span>，即与构造的外微分相同。</p><p><strong>带边情形。</strong> 在半空间的相对开集内，形式系数与换卡映射按定义逐点有光滑延拓；不同延拓的各阶导数由内部的相等及连续性在边界也相等。因此上述局部公式与换卡相容性成立到边界。全局唯一性可先在每个内点用支撑在内点坐标球内的光滑截断函数验证（欧氏球内取光滑截断，再零延拓）；两种算子的输出皆光滑，正维带边流形的内部稠密，故等式延至边界。零维时外微分全为零。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="prop.pullback-forms" href="prop.pullback-forms.html" title="拉回（开集间）">拉回</a>处理重叠处的相容性，光滑截断函数用于证明全局算子的局部性。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">26</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mf-extd-derham">
+  <div class="edge-line"><span class="edge-head"><a href="def.de-rham-complex.html">de Rham 上同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复形中的各箭头都是<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">流形上的外微分</a>。证明其平方为零见 <a class="pn-xlink" data-xlink="prop.exterior-derivative-manifold" href="prop.exterior-derivative-manifold.html" title="外微分的良定性与运算律">外微分的良定性与运算律</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-13-divergence-calculus-exterior-derivative-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="prop.divergence-calculus.html">散度的坐标式与乘积律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>外微分与函数微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-riemannian-gradient">
+  <div class="edge-line"><span class="edge-head"><a href="def.riemannian-gradient.html">黎曼梯度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>零次形式的外微分给出要用内积表示的线性泛函。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-green-first-identity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.green-first-identity.html">Green 第一公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>外法向导数是函数的微分在外单位法向量上的值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-green-second-identity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.green-second-identity.html">Green 第二公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在同一个外法向量上分别计算两个函数的微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-to-stokes-chain">
+  <div class="edge-line"><span class="edge-head"><a href="thm.stokes-chain.html">链上的 Stokes 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对流形上的形式先取外微分，所得次数与链的方块维数相同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-7-simplex-stokes-exterior-derivative-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="lem.simplex-stokes.html">光滑单形的 Stokes 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公式中的外微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-frobenius">
+  <div class="edge-line"><span class="edge-head"><a href="prop.codimension-one-involutive.html">余维一分布的对合判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二、三个条件考察定义一形式的外微分及其与该一形式的楔积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-de-rham">
+  <div class="edge-line"><span class="edge-head"><a href="thm.de-rham.html">de Rham 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>形式复形的微分须由积分映成奇异上链的余边界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.d-one-form-exterior">
+  <div class="edge-line"><span class="edge-head"><a href="prop.exterior-derivative-one-form.html">一形式外微分的括号公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左边是流形上一形式的外微分在两个<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>上的取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-exterior-derivative-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="prop.exterior-derivative-manifold.html">外微分的良定性与运算律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在两组坐标下分别计算系数的外微分，再验证所得局部表达式在交叠处一致。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-pullback-form-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pullback-form-manifold.html">拉回的光滑性与运算律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交换公式的两侧分别在目标流形和源流形上应用外微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-dm-cartan">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cartan-formula.html">Cartan 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Cartan 公式中的 <span class="mx">$\mathrm{d}$</span> 是流形上作用于 <span class="mx">$\Omega^{k}(M)$</span> 的外微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-stokes-dmanifold">
+  <div class="edge-line"><span class="edge-head"><a href="thm.stokes.html">Stokes 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Stokes 定理将<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">流形上的外微分</a>与边界上的积分联系起来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-mc-dmanifold">
+  <div class="edge-line"><span class="edge-head"><a href="thm.maurer-cartan.html">Maurer–Cartan 方程</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Maurer–Cartan 方程中的 <span class="mx">$\mathrm{d}$</span> 是 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a>作为光滑流形的外微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-symplectic-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.symplectic-manifold.html">辛流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭性条件要求所给二形式的外微分为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-cotangent-symplectic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对典范一形式取外微分再取负号，得到<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a>上的<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-lagrangian-graph">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lagrangian-graph.html">Lagrange 图判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把典范<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>限制到一形式的图上，所得拉回正好是该一形式外微分的负值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.closed-extd">
+  <div class="edge-line"><span class="edge-head"><a href="def.closed-form.html">闭形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义 <span class="mx">$d\omega = 0$</span> 用的是<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">流形上的外微分</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exact-extd">
+  <div class="edge-line"><span class="edge-head"><a href="def.exact-form.html">恰当形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义 <span class="mx">$\omega = d\eta$</span> 用的是外微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-vector-bundle-connection">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle-connection.html">向量丛上的联络与曲率</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对函数与截面的乘积应用 Leibniz 法则时，函数贡献微分项 <span class="mx">$\mathrm df\otimes s$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-chern-weil">
+  <div class="edge-line"><span class="edge-head"><a href="thm.chern-weil.html">陈–Weil 同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐项对联络矩阵求外微分得到 <span class="mx">$\mathrm dA$</span>，并以 <span class="mx">$\mathrm dP(F)=0$</span> 检验闭性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.exterior-derivative-manifold-to-chern-class-line-bundle">
+  <div class="edge-line"><span class="edge-head"><a href="prop.chern-class-line-bundle.html">线丛的陈类计算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一形式与自身的外积为零，故线丛曲率只余 <span class="mx">$\mathrm d\theta$</span> 一项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-8-codifferential-exterior-derivative-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.codifferential.html">余微分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>余微分定义使用外微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-13-codifferential-adjoint-exterior-derivative-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="prop.codifferential-adjoint.html">余微分的平方与形式伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较<a class="pn-xlink" data-xlink="def.codifferential" href="def.codifferential.html" title="余微分">余微分</a>与外微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-16-hodge-laplacian-exterior-derivative-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.hodge-laplacian.html">Hodge–de Rham Laplace 算子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>算子由外微分和<a class="pn-xlink" data-xlink="def.codifferential" href="def.codifferential.html" title="余微分">余微分</a>复合。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.form-on-manifold-to-exterior-derivative-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.form-on-manifold.html">微分形式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部公式以光滑 <span class="mx">$k$</span> 形式为输入，对其系数求导后得到 <span class="mx">$k+1$</span> 形式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.manifold-chart-to-exterior-derivative-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.manifold-chart.html">图卡</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>给出坐标函数 <span class="mx">$x^i$</span>，据此写出系数的偏导数及坐标微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-dm-extd">
+  <div class="edge-line"><span class="edge-head"><a href="def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>将形式写在坐标像上，对系数函数取欧氏外微分，再与相应的坐标微分作楔积。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>L. W. Tu, An Introduction to Manifolds, 2nd ed., §§19.1–19.4</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">47 个</span></h2><ul class="sibs"><li><a href="def.singular-cube.html">奇异方块</a><span class="lay">layer 21</span></li><li><a href="def.singular-chain.html">奇异方块链</a><span class="lay">layer 22</span></li><li><a href="def.boundary-operator.html">方块链边界算子</a><span class="lay">layer 23</span></li><li><a href="prop.boundary-squared-zero.html">边界算子平方为零</a><span class="lay">layer 24</span></li><li><a href="def.smooth-singular-complex.html">光滑奇异单形链</a><span class="lay">layer 26</span></li><li><a href="def.form-on-manifold.html">微分形式</a><span class="lay">layer 29</span></li><li><a href="def.form-pointwise-inner-product.html">形式的逐点内积</a><span class="lay">layer 29</span></li><li><a href="def.volume-density.html">体积密度</a><span class="lay">layer 29</span></li><li><a href="def.pullback-form-manifold.html">流形上微分形式的拉回</a><span class="lay">layer 30</span></li><li><a href="def.volume-form.html">体积形式</a><span class="lay">layer 30</span></li><li><a href="prop.boundary-sign-convention.html">边界的符号约定</a><span class="lay">layer 30</span></li><li><a href="def.de-rham-complex.html">de Rham 上同调</a><span class="lay">layer 31</span></li><li><a href="def.hodge-star.html">Hodge 星号</a><span class="lay">layer 31</span></li><li><a href="def.riemannian-gradient.html">黎曼梯度</a><span class="lay">layer 31</span></li><li><a href="def.submanifold-volume.html">诱导体积</a><span class="lay">layer 31</span></li><li><a href="prop.riemannian-volume-form.html">黎曼体积形式存在唯一性</a><span class="lay">layer 31</span></li><li><a href="def.closed-form.html">闭形式</a><span class="lay">layer 32</span></li><li><a href="def.codifferential.html">余微分</a><span class="lay">layer 32</span></li><li><a href="def.divergence.html">散度</a><span class="lay">layer 32</span></li><li><a href="def.exact-form.html">恰当形式</a><span class="lay">layer 32</span></li><li><a href="def.integral-on-chain.html">链上的积分</a><span class="lay">layer 32</span></li><li><a href="prop.hodge-star-formula.html">Hodge 星号的局部公式</a><span class="lay">layer 32</span></li><li><a href="prop.riemannian-gradient-well-defined.html">黎曼梯度的存在唯一性与光滑性</a><span class="lay">layer 32</span></li><li><a href="thm.de-rham-h0.html">零次上同调</a><span class="lay">layer 32</span></li><li><a href="def.hodge-laplacian.html">Hodge–de Rham Laplace 算子</a><span class="lay">layer 33</span></li><li><a href="def.laplace-beltrami.html">Laplace–Beltrami 算子</a><span class="lay">layer 33</span></li><li><a href="prop.exterior-derivative-manifold.html">外微分的良定性与运算律</a><span class="lay">layer 34</span></li><li><a href="lem.single-cube-stokes.html">方块上的 Stokes 公式</a><span class="lay">layer 37</span></li><li><a href="prop.pullback-form-manifold.html">拉回的光滑性与运算律</a><span class="lay">layer 37</span></li><li><a href="lem.simplex-stokes.html">光滑单形的 Stokes 公式</a><span class="lay">layer 38</span></li><li><a href="prop.codifferential-adjoint.html">余微分的平方与形式伴随</a><span class="lay">layer 38</span></li><li><a href="prop.de-rham-pullback.html">de Rham 上同调的拉回</a><span class="lay">layer 38</span></li><li><a href="prop.integral-chain-linear.html">链上积分的双线性</a><span class="lay">layer 38</span></li><li><a href="thm.change-of-variables-manifold.html">流形上的换元公式</a><span class="lay">layer 38</span></li><li><a href="thm.mayer-vietoris.html">Mayer–Vietoris 正合列（de Rham）</a><span class="lay">layer 38</span></li><li><a href="prop.de-rham-homotopy.html">光滑同伦公式</a><span class="lay">layer 39</span></li><li><a href="prop.volume-density-well-defined.html">密度与定向无关</a><span class="lay">layer 39</span></li><li><a href="thm.stokes-chain.html">链上的 Stokes 定理</a><span class="lay">layer 39</span></li><li><a href="lem.poincare-lemma.html">Poincaré 引理</a><span class="lay">layer 40</span></li><li><a href="thm.de-rham.html">de Rham 定理</a><span class="lay">layer 41</span></li><li><a href="thm.compact-de-rham-betti.html">紧光滑流形的 Betti 数</a><span class="lay">layer 42</span></li><li><a href="prop.divergence-calculus.html">散度的坐标式与乘积律</a><span class="lay">layer 43</span></li><li><a href="prop.hodge-laplacian-functions.html">Hodge Laplace 的零次符号</a><span class="lay">layer 44</span></li><li><a href="thm.divergence-theorem.html">散度定理</a><span class="lay">layer 44</span></li><li><a href="thm.green-first-identity.html">Green 第一公式</a><span class="lay">layer 45</span></li><li><a href="thm.green-second-identity.html">Green 第二公式</a><span class="lay">layer 46</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.exterior-derivative-manifold">在星图里打开「流形上的外微分」</a>　·　
+      <a href="../browse/diffgeom.form.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.exterior-derivative-manifold.md">Markdown 原文</a>　·　
+      <a href="def.exterior-derivative-manifold.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.exterior-derivative-manifold</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

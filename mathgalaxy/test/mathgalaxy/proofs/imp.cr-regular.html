@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保留单点闭，再取分离函数的原像 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：完全正则空间 ⟹ 正则空间。完全正则空间同时满足 T3.5 与 T1 ，正则空间同时满足 T3 与 T1 。只需由 T3.5 推出 T3 。 设 F 闭且 x∉ F 。取连续函数 f:X→[0,1] ，使 f(x…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.cr-regular.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.separation.html#proofs">分离公理</a><span class="sep">›</span><span aria-current="page">imp.cr-regular</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.cr-regular</code></p>
+  <h1>保留单点闭，再取分离函数的原像</h1>
+  <p class="pf-rel big"><a href="../nodes/def.completely-regular-space.html">完全正则空间</a> <span class="op">⟹</span> <a href="../nodes/def.regular-space.html">正则空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.completely-regular-space.html">完全正则空间</a> <span class="an-en" lang="en">Completely Regular Space</span> <code>def.completely-regular-space</code>
+  <div class="an-stm"><p>同时满足 <a class="pn-xlink" data-xlink="def.t35-space" href="../nodes/def.t35-space.html" title="T3.5 空间"><span class="mx">$T_{3.5}$</span></a> 和 <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.html" title="T1 空间"><span class="mx">$T_1$</span></a> 的空间称为<strong>完全正则空间</strong>，也称 <strong>Tychonoff 空间</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.regular-space.html">正则空间</a> <span class="an-en" lang="en">Regular Space</span> <code>def.regular-space</code>
+  <div class="an-stm"><div data-conclusion="def.regular-space"><div lang="zh-CN"><p>同时满足 <a class="pn-xlink" data-xlink="def.t3-space" href="../nodes/def.t3-space.html" title="T3 空间"><span class="mx">$T_3$</span></a> 和 <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.html" title="T1 空间"><span class="mx">$T_1$</span></a> 的<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>称为<strong>正则空间</strong>。也就是说，单点集闭，且点与不含该点的<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭集</a>可用不交开集分离。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="def.regular-space"><strong>Conclusion</strong><div lang="en"><p>A <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">topological space</a> satisfying both <a class="pn-xlink" data-xlink="def.t3-space" href="../nodes/def.t3-space.en.html" title="T3 Space"><span class="mx">$T_3$</span></a> and <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.en.html" title="T1 Space"><span class="mx">$T_1$</span></a> is called a <strong>regular space</strong>. That is, singletons are closed, and a point and a <a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.en.html" title="closed set and closure">closed set</a> not containing it admit disjoint open sets separating them.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Retain closedness of singletons and take preimages under the separating function</h3><div class="proof" lang="en"><p>Completely regular spaces satisfy both <a class="pn-xlink" data-xlink="def.t35-space" href="../nodes/def.t35-space.en.html" title="T3.5 Space"><span class="mx">$T_{3.5}$</span></a> and <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.en.html" title="T1 Space"><span class="mx">$T_{1}$</span></a>, while regular spaces satisfy both <a class="pn-xlink" data-xlink="def.t3-space" href="../nodes/def.t3-space.en.html" title="T3 Space"><span class="mx">$T_{3}$</span></a> and <span class="mx">$T_{1}$</span>. It suffices to show that <span class="mx">$T_{3.5}$</span> implies <span class="mx">$T_{3}$</span>.</p><p>Suppose <span class="mx">$F$</span> is closed and <span class="mx">$x\notin F$</span>. Take a <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous function</a> <span class="mx">$f:X\to[0,1]$</span> such that <span class="mx">$f(x)=0$</span> and <span class="mx">$f$</span> is identically one on <span class="mx">$F$</span>. Then <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage"><span class="mx">$f^{-1}([0,1/2))$</span></a> and <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage"><span class="mx">$f^{-1}((1/2,1])$</span></a> are disjoint open sets containing <span class="mx">$x$</span> and <span class="mx">$F$</span> respectively.</p></div><div class="proof" lang="en"><p>In a completely regular space, for each point and each <a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.en.html" title="closed set and closure">closed set</a> not containing it, there is a <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous function</a> separating them. Choose disjoint relatively open sets in the codomain containing the respective values. Their <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage">preimages</a> establish regularity.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="def.completely-regular-space" href="../nodes/def.completely-regular-space.html" title="完全正则空间">完全正则空间</a>同时满足 <a class="pn-xlink" data-xlink="def.t35-space" href="../nodes/def.t35-space.html" title="T3.5 空间"><span class="mx">$T_{3.5}$</span></a> 与 <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.html" title="T1 空间"><span class="mx">$T_{1}$</span></a>，正则空间同时满足 <a class="pn-xlink" data-xlink="def.t3-space" href="../nodes/def.t3-space.html" title="T3 空间"><span class="mx">$T_{3}$</span></a> 与 <span class="mx">$T_{1}$</span>。只需由 <span class="mx">$T_{3.5}$</span> 推出 <span class="mx">$T_{3}$</span>。</p><p>设 <span class="mx">$F$</span> 闭且 <span class="mx">$x\notin F$</span>。取<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续函数</a> <span class="mx">$f:X\to[0,1]$</span>，使 <span class="mx">$f(x)=0$</span> 且 <span class="mx">$f$</span> 在 <span class="mx">$F$</span> 上恒为一。则 <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><span class="mx">$f^{-1}([0,1/2))$</span></a> 与 <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><span class="mx">$f^{-1}((1/2,1])$</span></a> 是分别包含 <span class="mx">$x$</span> 和 <span class="mx">$F$</span> 的不交<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><a class="pn-xlink" data-xlink="def.completely-regular-space" href="../nodes/def.completely-regular-space.html" title="完全正则空间">完全正则空间</a>可用<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续函数</a>分离点和不含它的<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭集</a>，取值域中两个不交<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>即可得到正则性。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cr-regular">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.regular-space.html#e-imp.cr-regular">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.separation.html#proofs">分离公理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cr-regular.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

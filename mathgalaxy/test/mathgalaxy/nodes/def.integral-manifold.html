@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>积分流形与叶片坐标（integral manifold） · 数学星图 MathGalaxy</title>
+<meta name="description" content="积分流形在每一点的切空间都恰好等于给定分布在该点指定的子空间。 设 D 是 M 上的光滑 k 阶切分布。 M 的 k 维浸入子流形（即单射浸入 i : N^k → M 的像： i 是光滑单射且 di 处处单射）叫 D 的积分流形，如果 dip(TpN) = Di(p) (p ∈ N). 两边都是 k 维，所以「包… · English: integral manifold">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integral-manifold.html">
+<link rel="alternate" type="text/markdown" href="def.integral-manifold.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.integral-manifold.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.integral-manifold.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.integral-manifold.html">
+<link rel="alternate" hreflang="x-default" href="def.integral-manifold.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="积分流形与叶片坐标（integral manifold） · 数学星图 MathGalaxy">
+<meta property="og:description" content="积分流形在每一点的切空间都恰好等于给定分布在该点指定的子空间。 设 D 是 M 上的光滑 k 阶切分布。 M 的 k 维浸入子流形（即单射浸入 i : N^k → M 的像： i 是光滑单射且 di 处处单射）叫 D 的积分流形，如果 dip(TpN) = Di(p) (p ∈ N). 两边都是 k 维，所以「包… · English: integral manifold">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integral-manifold.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integral-manifold.html#concept","name":"积分流形","alternateName":"integral manifold","description":"积分流形在每一点的切空间都恰好等于给定分布在该点指定的子空间。 设 D 是 M 上的光滑 k 阶切分布。 M 的 k 维浸入子流形（即单射浸入 i : N^k → M 的像： i 是光滑单射且 di 处处单射）叫 D 的积分流形，如果 dip(TpN) = Di(p) (p ∈ N). 两边都是 k 维，所以「包…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integral-manifold.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.integral-manifold","keywords":"定义, 微分流形, 积分流形, 叶片坐标, 叶状结构"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"向量场与 Lie 结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html"},{"@type":"ListItem","position":4,"name":"积分流形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integral-manifold.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">积分流形</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.integral-manifold.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>积分流形<span class="en" lang="en">integral manifold</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.integral-manifold">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.integral-manifold.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">积分流形与叶片坐标</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 30</li><li>微分几何</li><li>向量场与 Lie 结构</li></ul>
+    <p class="idline"><code>def.integral-manifold</code> · 定义 · 微分流形 · 积分流形 · 叶片坐标 · 叶状结构</p>
+    <p class="aka"><span class="aka-k">又称</span>积分流形</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>积分流形在每一点的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>都恰好等于给定分布在该点指定的子空间。</p><p>设 <span class="mx">$\mathcal{D}$</span> 是 <span class="mx">$M$</span> 上的光滑 <span class="mx">$k$</span> 阶<a class="pn-xlink" data-xlink="def.tangent-distribution" href="def.tangent-distribution.html" title="切分布">切分布</a>。<span class="mx">$M$</span> 的 <span class="mx">$k$</span> 维<strong><a class="pn-xlink" data-xlink="def.immersed-submanifold" href="def.immersed-submanifold.html" title="浸入子流形">浸入子流形</a></strong>（即<a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.html" title="流形间的浸入与淹没">单射浸入</a> <span class="mx">$i : N^{k} \to M$</span> 的像：<span class="mx">$i$</span> 是光滑<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>且 <span class="mx">$\mathrm{d}i$</span> 处处单射）叫 <span class="mx">$\mathcal{D}$</span> 的<strong>积分流形</strong>，如果</p><div class="mx mx-d">$$\mathrm{d}i_{p}\bigl(T_{p}N\bigr) = \mathcal{D}_{i(p)}\qquad (p \in N).$$</div><p>两边都是 <span class="mx">$k$</span> 维，所以「包含」与「相等」等价：条件就是 <span class="mx">$\mathrm{d}i_{p}(T_{p}N) \subseteq \mathcal{D}_{i(p)}$</span> 对每点成立。</p><p><strong>局部形式（叶片坐标）</strong>：若 <span class="mx">$p$</span> 附近有坐标 <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡"><span class="mx">$(x^{1},\ldots,x^{n})$</span></a> 使 <span class="mx">$\mathcal{D}$</span> 由 <span class="mx">$\partial_{1},\ldots,\partial_{k}$</span> 生成，则每块<strong>叶片</strong></p><div class="mx mx-d">$$\{x^{k+1} = c^{k+1},\ \ldots,\ x^{n} = c^{n}\}$$</div><p>（<span class="mx">$c^{k+1},\ldots,c^{n}$</span> 是常数，且该集合非空）都是积分流形。这样的坐标叫<strong>平坦坐标</strong>，也叫叶片坐标。</p><p>极大<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>积分流形称为<strong>叶</strong>。<a class="pn-xlink" data-xlink="def.involutive-distribution" href="def.involutive-distribution.html" title="对合分布">对合分布</a>的叶经过每点存在且唯一，见 <a class="pn-xlink" data-xlink="thm.frobenius" href="thm.frobenius.html" title="Frobenius 定理">Frobenius 定理</a>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.immersed-submanifold.html">浸入子流形</a></section><section class="sec"><h2>相关性质与结果</h2><a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a> · <a href="lem.integral-manifold-involutive.html">积分流形上的括号</a></section>
+<section class="sec notes"><h2>说明</h2><p>积分流形的维数必须等于分布的秩。秩一分布局部由一个<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">无零点向量场</a>张成，它的<a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.html" title="积分曲线">积分曲线</a>给出局部积分流形。对高秩分布，仅仅要求曲线的速度处处落在分布内是不够的。</p><p>叶的拓扑由局部叶片给出，可能严格细于环境流形的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。例如环面 <span class="mx">$\mathbb T^2$</span> 上无理斜率直线的像是一条稠密的浸入叶，并非<a class="pn-xlink" data-xlink="def.embedded-submanifold" href="def.embedded-submanifold.html" title="嵌入子流形">嵌入子流形</a>。分布的对合性与叶片坐标的存在性之间的关系见 <a class="pn-xlink" data-xlink="thm.frobenius" href="thm.frobenius.html" title="Frobenius 定理">Frobenius 定理</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>An integral manifold has, at every point, <a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.en.html" title="Tangent Space">tangent space</a> exactly equal to the subspace specified by the distribution.</p><p>Let <span class="mx">$\mathcal{D}$</span> be a smooth <a class="pn-xlink" data-xlink="def.tangent-distribution" href="def.tangent-distribution.en.html" title="tangent distribution">tangent distribution</a> on <span class="mx">$M$</span> of rank <span class="mx">$k$</span>. An <strong><a class="pn-xlink" data-xlink="def.immersed-submanifold" href="def.immersed-submanifold.en.html" title="Immersed submanifold">immersed submanifold</a></strong> of <span class="mx">$M$</span> of dimension <span class="mx">$k$</span> (the image of an <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">injective immersion</a> <span class="mx">$i : N^{k} \to M$</span>, with <span class="mx">$i$</span> smooth and injective and <span class="mx">$\mathrm{d}i$</span> injective everywhere) is called an <strong>integral manifold</strong> of <span class="mx">$\mathcal{D}$</span> if</p><div class="mx mx-d">$$\mathrm{d}i_{p}\bigl(T_{p}N\bigr) = \mathcal{D}_{i(p)}\qquad (p \in N).$$</div><p>Both sides have dimension <span class="mx">$k$</span>, so inclusion and equality are equivalent: the condition is <span class="mx">$\mathrm{d}i_{p}(T_{p}N) \subseteq \mathcal{D}_{i(p)}$</span> at every point.</p><p><strong>Local form (foliation coordinates):</strong> if near <span class="mx">$p$</span> there are coordinates <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart"><span class="mx">$(x^{1},\ldots,x^{n})$</span></a> in which <span class="mx">$\mathcal{D}$</span> is generated by <span class="mx">$\partial_{1},\ldots,\partial_{k}$</span>, each <strong>plaque</strong></p><div class="mx mx-d">$$\{x^{k+1} = c^{k+1},\ \ldots,\ x^{n} = c^{n}\}$$</div><p>(with <span class="mx">$c^{k+1},\ldots,c^{n}$</span> constant and the set nonempty) is an integral manifold. Such coordinates are called <strong>flat coordinates</strong>, also known as foliation coordinates.</p><p>Maximal <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connected</a> integral manifolds are called <strong>leaves</strong>. An <a class="pn-xlink" data-xlink="def.involutive-distribution" href="def.involutive-distribution.en.html" title="involutive distribution">involutive distribution</a> has a unique leaf through every point; see <a class="pn-xlink" data-xlink="thm.frobenius" href="thm.frobenius.en.html" title="Frobenius theorem">Frobenius theorem</a>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The dimension of an integral manifold must equal the rank of the distribution. A rank-one distribution is locally spanned by a nonvanishing vector field whose integral curves give local integral manifolds. For higher rank, a curve whose velocity lies in the distribution everywhere does not suffice.</p><p>The topology of a leaf comes from local plaques and may be strictly finer than the subspace topology from the ambient manifold. For instance, on the torus <span class="mx">$\mathbb T^2$</span> the image of a line of irrational slope is a dense immersed leaf and is not an embedded submanifold. See <a class="pn-xlink" data-xlink="thm.frobenius" href="thm.frobenius.en.html" title="Frobenius theorem">Frobenius theorem</a> for the relationship between involutivity and the existence of foliation charts.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.flat-distribution-leaves">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.second-countable-consequences.html">第二可数空间的可分性与 Lindelöf 性</a> <span class="plus">+</span> <a href="lem.lebesgue-number.html">Lebesgue 数引理</a> <span class="plus">+</span> <a href="thm.inverse-function.html">逆映射定理</a> <span class="arrow">⟹</span> <a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.flat-distribution-leaves.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">以积分片为图卡，按有限次换盒计数</div>
+<div data-conclusion="lem.flat-distribution-leaves"><strong>结论</strong><div lang="zh-CN"><p>设光滑<a class="pn-xlink" data-xlink="def.tangent-distribution" href="def.tangent-distribution.html" title="切分布">分布</a> <span class="mx">$\mathcal D$</span> 在每点附近有<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">平坦坐标</a>，即在坐标盒中由前 <span class="mx">$k$</span> 个坐标向量场张成。若两点能由分段光滑且各段处处切于 <span class="mx">$\mathcal D$</span> 的曲线连接，就称它们等价。每个<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价类</a>都有以坐标盒内的<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>积分片为<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>的流形结构，其拓扑第二可数（见 <a class="pn-xlink" data-xlink="def.second-countable" href="def.second-countable.html" title="第二可数空间">第二可数空间</a>），含入是<a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.html" title="流形间的浸入与淹没">单射浸入</a>。它是经过其中任一点的唯一极大连通<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分流形</a>。</p></div></div>
+  <div class="proof"><p><strong>等价类与积分片。</strong> 常曲线、反向与拼接分别给出<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">自反、对称和传递性</a>。把坐标域缩成开盒，把固定后 <span class="mx">$n-k$</span> 个坐标的片称为积分片。在盒内一段切曲线的横向坐标导数全为零，故该段落在一片内。反之同一片内的点可在坐标中用线段连接。</p><p><strong><a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>与拓扑。</strong> 同一等价类中两片若在一点相交，则在第一片的足够小<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a><a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内，第二盒的横向坐标沿第一片的导数为零，故恒定。交换两片可知它们的交在各自的片中都是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。以各片中的开集为基赋予等价类拓扑，坐标变换来自环境坐标变换的限制，因而光滑。每个环境开集与各片相交都开，含入连续，故叶 Hausdorff。含入在片中是固定横向坐标的嵌入，像切空间恰为分布。切曲线在叶拓扑中连续，因为每点附近的一小段都在一张片内，故叶<a class="pn-xlink" data-xlink="def.path-connected" href="def.path-connected.html" title="道路连通">道路连通</a>。</p><p><strong><a class="pn-xlink" data-xlink="def.second-countable" href="def.second-countable.html" title="第二可数空间">第二可数性</a>。</strong> 由 <a class="pn-xlink" data-xlink="prop.second-countable-consequences" href="prop.second-countable-consequences.html" title="第二可数空间的可分性与 Lindelöf 性">第二可数空间的可分性与 Lindelöf 性</a> 取可数平坦坐标盒覆盖。从含起点的一片出发，它与任一盒的交是欧氏开集，只有至多可数个<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分支</a>，因为分支开且各含一个有理坐标点。每个分支落在新盒的一片内，因此一步可达的片至多可数。对曲线参数区间的拉回覆盖应用 <a class="pn-xlink" data-xlink="lem.lebesgue-number" href="lem.lebesgue-number.html" title="Lebesgue 数引理">Lebesgue 数引理</a>，每条切曲线都能在有限步内走完。对步数取可数并便得一组可数图册，各图卡中的可数基合起来是叶的可数基。</p><p><strong>极大性。</strong> 连通流形中从一点经分段光滑曲线可达的点集及其补集都开，所以任一连通<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分流形</a>中两点可如此相连。其像因此落在一个等价类内，局部的横向坐标恒定也说明到该叶的因子映射光滑。这个因子映射是同维流形间的单射<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">浸入</a>，由 <a class="pn-xlink" data-xlink="thm.inverse-function" href="thm.inverse-function.html" title="逆映射定理">逆映射定理</a> 是局部<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">微分同胚</a>，所以原积分流形是叶的开子流形。叶本身连通，故极大的连通积分流形只能是整片叶，结构也与叶相同。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.integral-manifold-involutive">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.involutive-distribution.html">对合分布</a> <span class="plus">+</span> <a href="prop.related-vector-fields.html">相关向量场的括号</a> <span class="plus">+</span> <a href="prop.det-invertible.html">行列式非零与可逆性</a> <span class="plus">+</span> <a href="lem.matrix-inverse-regularity.html">可逆矩阵取逆的连续性与光滑性</a> <span class="arrow">⟹</span> <a href="lem.integral-manifold-involutive.html">积分流形上的括号</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.integral-manifold-involutive.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把两个场提升到积分流形，再用相关向量场的括号</div>
+<div data-conclusion="lem.integral-manifold-involutive"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal D$</span> 是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a> <span class="mx">$M$</span> 上的<a class="pn-xlink" data-xlink="def.tangent-distribution" href="def.tangent-distribution.html" title="切分布">光滑切分布</a>，<span class="mx">$i:N\to M$</span> 是它的<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分流形</a>，<span class="mx">$U\subseteq M$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。若 <span class="mx">$X,Y$</span> 是 <span class="mx">$U$</span> 上取值于 <span class="mx">$\mathcal D$</span> 的<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">光滑向量场</a>，则对每个满足 <span class="mx">$i(q)\in U$</span> 的 <span class="mx">$q\in N$</span>，</p><a class="pn-xlink" data-xlink="def.lie-bracket" href="def.lie-bracket.html" title="Lie 括号"><div class="mx mx-d">$$[X,Y]_{i(q)}\in\mathcal D_{i(q)}.$$</div></a><p>因此，若 <span class="mx">$M$</span> 的每点都落在 <span class="mx">$\mathcal D$</span> 的某个积分流形上，则 <span class="mx">$\mathcal D$</span> <a class="pn-xlink" data-xlink="def.involutive-distribution" href="def.involutive-distribution.html" title="对合分布">对合</a>。</p></div></div>
+  <div class="proof"><p>在 <span class="mx">$N$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开子集</a> <span class="mx">$N'=i^{-1}(U)$</span> 上，<span class="mx">$\mathrm di_q:T_qN\to\mathcal D_{i(q)}$</span> 是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，所以有唯一的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切向量</a> <span class="mx">$\tilde X_q\in T_qN$</span> 满足 <span class="mx">$\mathrm di_q(\tilde X_q)=X_{i(q)}$</span>。同样定义 <span class="mx">$\tilde Y_q$</span>。</p><p><strong>光滑性。</strong> 设 <span class="mx">$k=\dim N$</span>，<span class="mx">$q_0\in N'$</span>。在 <span class="mx">$q_0$</span> 与 <span class="mx">$i(q_0)$</span> 附近取坐标，记 <span class="mx">$J(q)$</span> 为 <span class="mx">$i$</span> 的 <a class="pn-xlink" data-xlink="def.jacobian" href="def.jacobian.html" title="Jacobi 矩阵">Jacobi 矩阵</a>，它有 <span class="mx">$k$</span> 列且列满秩。选取 <span class="mx">$k$</span> 行，使所得子方阵 <span class="mx">$B(q)$</span> 在 <span class="mx">$q_0$</span> 处可逆。<span class="mx">$\det B$</span> 连续，故在 <span class="mx">$q_0$</span> 附近非零，由 <a class="pn-xlink" data-xlink="prop.det-invertible" href="prop.det-invertible.html" title="行列式非零与可逆性">行列式非零与可逆性</a>，<span class="mx">$B$</span> 在那里可逆；由 <a class="pn-xlink" data-xlink="lem.matrix-inverse-regularity" href="lem.matrix-inverse-regularity.html" title="可逆矩阵取逆的连续性与光滑性">可逆矩阵取逆的连续性与光滑性</a>，<span class="mx">$B^{-1}$</span> 光滑。取方程 <span class="mx">$\mathrm di_q(\tilde X_q)=X_{i(q)}$</span> 的这 <span class="mx">$k$</span> 个分量，<span class="mx">$\tilde X$</span> 的分量列等于 <span class="mx">$B(q)^{-1}$</span> 乘以 <span class="mx">$X\circ i$</span> 的相应分量列，因而光滑。<span class="mx">$\tilde Y$</span> 同理。<span class="mx">$k=0$</span> 时两个场都为零，无须计算。</p><p><strong>括号。</strong> 按构造，<span class="mx">$\tilde X$</span> 与 <span class="mx">$X$</span>、<span class="mx">$\tilde Y$</span> 与 <span class="mx">$Y$</span> 沿 <span class="mx">$i:N'\to U$</span> <a class="pn-xlink" data-xlink="def.related-vector-fields" href="def.related-vector-fields.html" title="相关向量场">相关</a>。由 <a class="pn-xlink" data-xlink="prop.related-vector-fields" href="prop.related-vector-fields.html" title="相关向量场的括号">相关向量场的括号</a>，</p><div class="mx mx-d">$$[X,Y]_{i(q)}=\mathrm di_q\bigl([\tilde X,\tilde Y]_q\bigr)\in\mathrm di_q(T_qN)=\mathcal D_{i(q)}.$$</div><p>若每点都落在某个<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分流形</a>上，则对任意<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U$</span> 和 <span class="mx">$U$</span> 上取值于 <span class="mx">$\mathcal D$</span> 的光滑向量场 <span class="mx">$X,Y$</span>，<span class="mx">$[X,Y]$</span> 在 <span class="mx">$U$</span> 的每点都取值于 <span class="mx">$\mathcal D$</span>，这就是<a class="pn-xlink" data-xlink="def.involutive-distribution" href="def.involutive-distribution.html" title="对合分布">对合性</a>。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.integral-manifold-to-flat-distribution-leaves">
+  <div class="edge-line"><span class="edge-head"><a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个等价类的切空间须恰等于给定方向空间，且要包含过该点的一切连通<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分流形</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral-manifold-frobenius">
+  <div class="edge-line"><span class="edge-head"><a href="thm.frobenius.html">Frobenius 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部积分片与极大叶均为<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分流形</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral-involutive-integral">
+  <div class="edge-line"><span class="edge-head"><a href="lem.integral-manifold-involutive.html">积分流形上的括号</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论比较<a class="pn-xlink" data-xlink="def.integral-manifold" href="def.integral-manifold.html" title="积分流形">积分流形</a>的切空间与分布内两个场的括号。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mf2-distribution-integral">
+  <div class="edge-line"><span class="edge-head"><a href="def.tangent-distribution.html">切分布</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「积分流形」永远是「某个分布 <span class="mx">$\mathcal{D}$</span> 的积分流形」；定义里 <span class="mx">$\mathrm{d}i(TN) = \mathcal{D}$</span> 的右边就是分布。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf2-diff-integral">
+  <div class="edge-line"><span class="edge-head"><a href="def.differential-map.html">切映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件写成 <span class="mx">$\mathrm{d}i_{p}(T_{p}N) = \mathcal{D}_{i(p)}$</span>，用的是<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>的像 —— 不写下 <span class="mx">$\mathrm{d}i$</span>，就无法把「<span class="mx">$N$</span> 的切空间」搬到 <span class="mx">$M$</span> 里比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral-manifold-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.manifold-immersion.html">流形间的浸入与淹没</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分流形由光滑单射 <span class="mx">$i:N\to M$</span> 给出，浸入条件要求它的微分处处单射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral-manifold-chart">
+  <div class="edge-line"><span class="edge-head"><a href="def.manifold-chart.html">图卡</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平坦坐标是使分布由前 <span class="mx">$k$</span> 个坐标向量场生成的<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-integral-imm">
+  <div class="edge-line"><span class="edge-head"><a href="def.immersed-submanifold.html">浸入子流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分流形带自身的光滑结构，包含映射为浸入。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. M. Lee, Introduction to Smooth Manifolds, 2nd ed., pp. 491, 496–497, 501–502（积分流形、平坦坐标和叶）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">42 个</span></h2><ul class="sibs"><li><a href="def.lie-algebra.html">Lie 代数</a><span class="lay">layer 10</span></li><li><a href="prop.commutator-lie-algebra.html">交换子 Lie 代数</a><span class="lay">layer 11</span></li><li><a href="ex-sl2-commutator.html">sl₂ 的交换子</a><span class="lay">layer 12</span></li><li><a href="def.differential-map.html">切映射</a><span class="lay">layer 27</span></li><li><a href="def.vector-field.html">向量场</a><span class="lay">layer 27</span></li><li><a href="def.integral-curve.html">积分曲线</a><span class="lay">layer 28</span></li><li><a href="def.lie-bracket.html">Lie 括号</a><span class="lay">layer 28</span></li><li><a href="def.related-vector-fields.html">相关向量场</a><span class="lay">layer 28</span></li><li><a href="def.tangent-distribution.html">切分布</a><span class="lay">layer 28</span></li><li><a href="def.flow.html">流</a><span class="lay">layer 29</span></li><li><a href="def.involutive-distribution.html">对合分布</a><span class="lay">layer 29</span></li><li><a href="def.tensor-field.html">张量场</a><span class="lay">layer 29</span></li><li><a href="def.interior-product.html">内乘</a><span class="lay">layer 30</span></li><li><a href="def.maximal-flow.html">极大流</a><span class="lay">layer 30</span></li><li><a href="def.tensor-contraction.html">缩并</a><span class="lay">layer 30</span></li><li><a href="def.tensor-pullback.html">张量场的拉回</a><span class="lay">layer 30</span></li><li><a href="thm.flow-local.html">局部流</a><span class="lay">layer 30</span></li><li><a href="def.lie-derivative.html">Lie 导数</a><span class="lay">layer 31</span></li><li><a href="prop.interior-product-laws.html">内乘的反导子律与坐标公式</a><span class="lay">layer 31</span></li><li><a href="thm.maximal-flow.html">极大流定理</a><span class="lay">layer 31</span></li><li><a href="thm.flow-complete.html">流完备性</a><span class="lay">layer 32</span></li><li><a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a><span class="lay">layer 33</span></li><li><a href="prop.differential-chain-rule.html">切映射的链式法则</a><span class="lay">layer 36</span></li><li><a href="prop.distribution-local-frame.html">切分布的局部标架判据</a><span class="lay">layer 38</span></li><li><a href="prop.tensor-bundle-smooth.html">张量丛的换卡公式</a><span class="lay">layer 38</span></li><li><a href="prop.vector-field-derivation.html">光滑向量场与导子</a><span class="lay">layer 38</span></li><li><a href="prop.distribution-one-form-kernel.html">余维一分布与一形式的核</a><span class="lay">layer 39</span></li><li><a href="prop.lie-bracket-coordinate.html">Lie 括号的坐标公式</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-contraction-laws.html">缩并的良定义性与运算律</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-pullback-laws.html">张量拉回的运算律</a><span class="lay">layer 39</span></li><li><a href="prop.exterior-derivative-one-form.html">一形式外微分的括号公式</a><span class="lay">layer 40</span></li><li><a href="prop.flow-lie-derivative.html">沿流拉回的时间导数</a><span class="lay">layer 40</span></li><li><a href="prop.involutive-frame.html">对合性的局部标架判据</a><span class="lay">layer 40</span></li><li><a href="prop.related-vector-fields.html">相关向量场的括号</a><span class="lay">layer 40</span></li><li><a href="prop.vector-fields-lie-algebra.html">光滑向量场的 Lie 代数</a><span class="lay">layer 40</span></li><li><a href="lem.integral-manifold-involutive.html">积分流形上的括号</a><span class="lay">layer 41</span></li><li><a href="prop.codimension-one-involutive.html">余维一分布的对合判据</a><span class="lay">layer 41</span></li><li><a href="prop.lie-derivative-laws.html">Lie 导数的张量运算律与交换子公式</a><span class="lay">layer 41</span></li><li><a href="prop.commuting-flows.html">交换向量场与流</a><span class="lay">layer 42</span></li><li><a href="thm.cartan-formula.html">Cartan 公式</a><span class="lay">layer 42</span></li><li><a href="thm.frobenius.html">Frobenius 定理</a><span class="lay">layer 42</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.integral-manifold">在星图里打开「积分流形」</a>　·　
+      <a href="../browse/diffgeom.vector.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.integral-manifold.md">Markdown 原文</a>　·　
+      <a href="def.integral-manifold.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.integral-manifold</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>环与交换环（ring） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A 是集合， + 与 · 是 A 上的两个二元运算。称 (A, +, ·) 是一个环，当且仅当： (A, +) 是阿贝尔群； (A, ·) 满足结合律（不要求单位元，也不要求交换）； 分配律 a(b + c) = ab + ac 、 (a + b)c = ac + bc 成立。 乘法交换的环叫交换环。有乘法单… · English: ring">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ring.html">
+<link rel="alternate" type="text/markdown" href="def.ring.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.ring.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.ring.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.ring.html">
+<link rel="alternate" hreflang="x-default" href="def.ring.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="环与交换环（ring） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A 是集合， + 与 · 是 A 上的两个二元运算。称 (A, +, ·) 是一个环，当且仅当： (A, +) 是阿贝尔群； (A, ·) 满足结合律（不要求单位元，也不要求交换）； 分配律 a(b + c) = ab + ac 、 (a + b)c = ac + bc 成立。 乘法交换的环叫交换环。有乘法单… · English: ring">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ring.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ring.html#concept","name":"环","alternateName":"ring","description":"设 A 是集合， + 与 · 是 A 上的两个二元运算。称 (A, +, ·) 是一个环，当且仅当： (A, +) 是阿贝尔群； (A, ·) 满足结合律（不要求单位元，也不要求交换）； 分配律 a(b + c) = ab + ac 、 (a + b)c = ac + bc 成立。 乘法交换的环叫交换环。有乘法单…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ring.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.ring","keywords":"代数, 环, 交换环","abstract":"Let $A$ be a **set** and let $+$ and $\\cdot$ be two **binary operations** on $A$. Then $(A, +, \\cdot)$ is a **ring** if and only if:\n\n- $(A, +)$ is an **abelian group**;\n- $(A, \\cdot)$ satisfies the **associative law** (neither an identity element nor commutativity is required);\n- the **distributive laws** $a(b + c) = ab + ac$ and $(a + b)c = ac + bc$ hold.\n\nA ring with commutative multiplication is called a **commutative ring**. A ring with a multiplicative identity $1 \\ne 0$ is called a **unital ring**; its multiplication need not be commutative.\nA ring need not have a multiplicative identity, and its multiplication need not be commutative. For example, $2\\mathbb Z$ is closed under ordinary addition and multiplication but has no multiplicative identity. The ring of real two-by-two matrices has the identity matrix, but $E_{11}E_{12}=E_{12}$ while $E_{12}E_{11}=0$.\n\nThe zero ring satisfies the ring axioms. Here, calling a ring unital also requires $1\\ne0$; zero quotient rings are mentioned separately when they arise."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"环、理想与局部化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html"},{"@type":"ListItem","position":4,"name":"环","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ring.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html">环、理想与局部化</a><span class="sep">›</span><span aria-current="page">环</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.ring.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>环<span class="en" lang="en">ring</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.ring">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.ring.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">环与交换环</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 7</li><li>抽象代数</li><li>环、理想与局部化</li></ul>
+    <p class="idline"><code>def.ring</code> · 代数 · 环 · 交换环</p>
+    <p class="aka"><span class="aka-k">又称</span>环<span class="aka-s">·</span>ring<span class="aka-s">·</span>交换环<span class="aka-s">·</span>含幺环</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A$</span> 是<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$A$</span> 上的两个<strong><a class="pn-xlink" data-xlink="def.binary-operation" href="def.binary-operation.html" title="二元运算">二元运算</a></strong>。称 <span class="mx">$(A, +, \cdot)$</span> 是一个<strong>环</strong>，当且仅当：</p><ul><li><span class="mx">$(A, +)$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>；</li><li><span class="mx">$(A, \cdot)$</span> 满足<strong>结合律</strong>（不要求单位元，也不要求交换）；</li><li><strong>分配律</strong> <span class="mx">$a(b + c) = ab + ac$</span>、<span class="mx">$(a + b)c = ac + bc$</span> 成立。</li></ul><p>乘法交换的环叫<strong>交换环</strong>。有乘法单位元 <span class="mx">$1 \ne 0$</span> 的环叫<strong>含幺环</strong>，不要求乘法交换。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.division-ring.html">除环</a></section><section class="sec"><h2>进一步的特例</h2><a href="def.field.html">域</a> · <a href="ex.finite-field.html">四元域</a> · <a href="def.perfect-positive-char.html">正特征完全域</a> · <a href="def.finite-field.html">有限域</a> · <a href="def.perfect-field.html">完全域</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.field-rules.html">环与域的基本等式</a></section>
+<section class="sec notes"><h2>说明</h2><p>环可以没有乘法单位元，乘法也可以不交换。例如 <span class="mx">$2\mathbb Z$</span> 对通常的加法和乘法封闭，却没有乘法单位元。实二阶<a class="pn-xlink" data-xlink="thm.matrix-ring" href="thm.matrix-ring.html" title="M_n(K) 是环">矩阵环</a>有单位矩阵，但 <span class="mx">$E_{11}E_{12}=E_{12}$</span> 而 <span class="mx">$E_{12}E_{11}=0$</span>。</p><p>零环满足环公理。这里称环为含幺环时还要求 <span class="mx">$1\ne0$</span>，讨论零商环时会单独说明。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> be a <strong>set</strong> and let <span class="mx">$+$</span> and <span class="mx">$\cdot$</span> be two <strong>binary operations</strong> on <span class="mx">$A$</span>. Then <span class="mx">$(A, +, \cdot)$</span> is a <strong>ring</strong> if and only if:</p><ul><li><span class="mx">$(A, +)$</span> is an <strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a></strong>;</li><li><span class="mx">$(A, \cdot)$</span> satisfies the <strong>associative law</strong> (neither an identity element nor commutativity is required);</li><li>the <strong>distributive laws</strong> <span class="mx">$a(b + c) = ab + ac$</span> and <span class="mx">$(a + b)c = ac + bc$</span> hold.</li></ul><p>A ring with commutative multiplication is called a <strong>commutative ring</strong>. A ring with a multiplicative identity <span class="mx">$1 \ne 0$</span> is called a <strong>unital ring</strong>; its multiplication need not be commutative. A ring need not have a multiplicative identity, and its multiplication need not be commutative. For example, <span class="mx">$2\mathbb Z$</span> is closed under ordinary addition and multiplication but has no multiplicative identity. The ring of real two-by-two matrices has the identity matrix, but <span class="mx">$E_{11}E_{12}=E_{12}$</span> while <span class="mx">$E_{12}E_{11}=0$</span>.</p><p>The zero ring satisfies the ring axioms. Here, calling a ring unital also requires <span class="mx">$1\ne0$</span>; zero quotient rings are mentioned separately when they arise.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$A$</span> be a <strong>set</strong> and <span class="mx">$+$</span>, <span class="mx">$\cdot$</span> two <strong>binary operations</strong> on <span class="mx">$A$</span>. Then <span class="mx">$(A, +, \cdot)$</span> is a <strong>ring</strong> if and only if:</p><ul><li><span class="mx">$(A, +)$</span> is an <strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a></strong>;</li><li><span class="mx">$(A, \cdot)$</span> satisfies <strong>associativity</strong> (neither an identity nor commutativity is required);</li><li>the <strong>distributive laws</strong> <span class="mx">$a(b + c) = ab + ac$</span>, <span class="mx">$(a + b)c = ac + bc$</span> hold.</li></ul><p>A ring with commutative multiplication is a <strong>commutative ring</strong>. A ring with a multiplicative identity <span class="mx">$1 \ne 0$</span> is a <strong>ring with identity</strong>, whether or not multiplication is commutative.</p><h3>Notes <span class="abs-state">draft</span></h3><p>A ring need not have a multiplicative identity, and its multiplication need not be commutative. For example, <span class="mx">$2\mathbb Z$</span> is closed under ordinary addition and multiplication but has no multiplicative identity. The ring of real two-by-two matrices has the identity matrix, but <span class="mx">$E_{11}E_{12}=E_{12}$</span> while <span class="mx">$E_{12}E_{11}=0$</span>.</p><p>The zero ring satisfies the ring axioms. Here, calling a ring unital also requires <span class="mx">$1\ne0$</span>; zero quotient rings are mentioned separately when they arise.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">18</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.module-unital-decomposition">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.module.html">模</a> <span class="plus">+</span> <a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a> <span class="arrow">⟹</span> <a href="lem.module-unital-decomposition.html">模的幺部分分解</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.module-unital-decomposition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">单位元的作用是幂等投影</div>
+<div data-conclusion="lem.module-unital-decomposition"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，带双加性且满足 <span class="mx">$r(sm)=(rs)m$</span> 的作用 <span class="mx">$R\times M\to M$</span>（<strong>不</strong>要求 <span class="mx">$1m=m$</span>）。令</p><div class="mx mx-d">$$M_1=\{m\in M:1m=m\},\qquad M_0=\{m\in M:rm=0\ \text{for all }r\in R\}.$$</div><p>则 <span class="mx">$M_1,M_0$</span> 是对作用封闭的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，加法群（即<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">整数模</a>）有<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a>分解 <span class="mx" data-mg-linked-tex="M=\href{def.module-internal-direct-sum.html}{M_1\oplus M_0}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-internal-direct-sum.html&quot;,&quot;target&quot;:&quot;def.module-internal-direct-sum&quot;}]">$M=M_1\oplus M_0$</span>，且 <span class="mx">$M_1$</span> 是含幺左 <span class="mx">$R$</span>-模。</p></div></div>
+  <div class="proof"><p><span class="mx">$m\mapsto 1m$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">加法同态</a>，且 <span class="mx">$1(1m)=(1\cdot1)m=1m$</span>。记该同态为 <span class="mx">$P$</span>。由定义 <span class="mx">$M_1$</span> 是 <span class="mx">$P$</span> 的不动点集，即 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker(P-\operatorname{id}_M)$</span></a>。又 <span class="mx">$M_0$</span> 就是加法同态的核 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker P$</span></a>，因为 <span class="mx">$1m=0$</span> 时对每个 <span class="mx">$r$</span> 有 <span class="mx">$rm=r(1m)=0$</span>，反向只需取 <span class="mx">$r=1$</span>。由于 <span class="mx">$M$</span> 交换，<span class="mx">$P-\operatorname{id}_M$</span> 也是加法同态。由<a class="pn-xlink" data-xlink="lem.group-hom-kernel-normal" href="lem.group-hom-kernel-normal.html" title="群同态的核是正规子群">群同态的核是子群</a>可知，<span class="mx">$M_1$</span> 和 <span class="mx">$M_0$</span> 都是 <span class="mx">$M$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。故对任意 <span class="mx">$m$</span>，分解</p><div class="mx mx-d">$$m=1m+(m-1m)$$</div><p>中第一项在 <span class="mx">$M_1$</span>；第二项对任意 <span class="mx">$r$</span> 满足 <span class="mx">$r(m-1m)=rm-(r\cdot1)m=0$</span>，在 <span class="mx">$M_0$</span>。若 <span class="mx">$m\in M_1\cap M_0$</span>，则 <span class="mx">$m=1m=0$</span>。故每个元素的分解唯一，作为加法群（即<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">整数模</a>）有<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a> <span class="mx" data-mg-linked-tex="M=\href{def.module-internal-direct-sum.html}{M_1\oplus M_0}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-internal-direct-sum.html&quot;,&quot;target&quot;:&quot;def.module-internal-direct-sum&quot;}]">$M=M_1\oplus M_0$</span>。</p><p>对 <span class="mx">$m\in M_1$</span> 有 <span class="mx">$1(rm)=(1r)m=rm$</span>，故 <span class="mx">$M_1$</span> 对作用封闭，且 <span class="mx">$1$</span> 在其上作用为恒等；若 <span class="mx">$m\in M_0$</span>，则 <span class="mx">$rm=0$</span>，故 <span class="mx">$M_0$</span> 对作用也封闭。<span class="mx">$\blacksquare$</span></p></div>
+  <div class="edge-note"><p>所证结论：在双加性且满足结合律的作用下，加法群是含幺部分与零作用部分的<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a>。前者为含幺左模，后者非零时不是含幺左模。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.quotient-ring-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quotient-ring.html">商环</a> <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="plus">+</span> <a href="prop.quotient-group-construction.html">商群乘法与自然投影</a> <span class="plus">+</span> <a href="def.ring-hom.html">环同态</a> <span class="plus">+</span> <a href="def.normal-subgroup.html">正规子群</a> <span class="arrow">⟹</span> <a href="prop.quotient-ring-construction.html">商环的运算与自然投影</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.quotient-ring-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">展开代表元之积</div>
+<div data-conclusion="prop.quotient-ring-construction"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$I$</span> 是环 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>。<a class="pn-xlink" data-xlink="def.quotient-ring" href="def.quotient-ring.html" title="商环">商环</a> <span class="mx">$A/I$</span> 的运算良定义，投影 <span class="mx">$\pi$</span> 为保持加法和乘法的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，<span class="mx">$\pi^{-1}(0)=I$</span>。若 <span class="mx">$A$</span> 含幺且 <span class="mx">$I\ne A$</span>，则 <span class="mx">$1_A+I$</span> 是非零单位元，<span class="mx">$\pi$</span> 是保幺<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>。若 <span class="mx">$I=A$</span>，则商为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">零环</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$I$</span> 是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">加法子群</a>。加法交换给出 <span class="mx">$a+I=I+a$</span>，所以 <span class="mx">$I$</span> 是<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规子群</a>。由<a class="pn-xlink" data-xlink="prop.quotient-group-construction" href="prop.quotient-group-construction.html" title="商群乘法与自然投影">加法商群</a>的构造，投影满射且零陪集的原像为 <span class="mx">$I$</span>。若 <span class="mx">$x,y\in I$</span>，则 <span class="mx">$(a+x)(b+y)-ab=ay+xb+xy\in I$</span>，故乘法良定义，投影保持乘法。结合律、<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">分配律</a>及加法交换律都由代表元上的等式传下。若 <span class="mx">$A$</span> 含幺，则 <span class="mx">$1_A+I$</span> 乘任意陪集不改变它，且 <span class="mx">$1_A\in I$</span> 将推出所有 <span class="mx">$a=a1_A\in I$</span>。当 <span class="mx">$I=A$</span> 时只有零陪集。</p></div>
+  <div class="edge-note"><p>环 <span class="mx">$A$</span> 对双边<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$I$</span> 的<a class="pn-xlink" data-xlink="def.quotient-ring" href="def.quotient-ring.html" title="商环">商环</a>运算良定义，投影 <span class="mx">$\pi$</span> 是保持加法和乘法的满射，<span class="mx">$\pi^{-1}(0)=I$</span>。若 <span class="mx">$A$</span> 含幺且 <span class="mx">$I\ne A$</span>，则 <span class="mx">$1_A+I$</span> 是非零单位元，投影保幺。若 <span class="mx">$I=A$</span>，商为零环。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-dep.ringhom-ideal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ring-hom.html">环同态</a> <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="arrow">⟹</span> <a href="prop.ring-kernel-image.html">环同态的核与像</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/dep.ringhom-ideal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">检验差与乘积的封闭性</div>
+<div data-conclusion="prop.ring-kernel-image"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:R\to S$</span> 是<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>，则 <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$\ker f$</span></a> 是 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>，<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$\operatorname{im} f$</span></a> 是含 <span class="mx">$1_S$</span> 的子环，即含单位元且对减法和乘法封闭的非空<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。且 <span class="mx">$f$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>当且仅当 <span class="mx">$\ker f=\{0\}$</span>。</p></div></div>
+  <div class="proof"><p>加法性给出 <span class="mx">$f(0)=f(0)+f(0)$</span>，故 <span class="mx">$f(0)=0$</span>，进而 <span class="mx">$f(x-y)=f(x)-f(y)$</span>。核含零且对减法封闭，因而也对取负和加法封闭，因为 <span class="mx">$-x=0-x$</span> 且 <span class="mx">$x+y=x-(-y)$</span>。若 <span class="mx">$x$</span> 在核中，则任意 <span class="mx">$a\in R$</span> 都满足 <span class="mx">$f(ax)=f(a)f(x)=0=f(xa)$</span>，故核为<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>。像含 <span class="mx">$f(1_R)=1_S$</span>，对差和积封闭，因为 <span class="mx">$f(x)f(y)=f(xy)$</span>，故为含幺子环。最后 <span class="mx">$f(x)=f(y)\iff x-y\in\ker f$</span>，从而<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>等价于核为零。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>的核是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>，像是含单位元的子环，核为零恰好等价于<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.boolean-ring-algebra">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.boolean-ring.html">布尔环</a> <span class="plus">+</span> <a href="prop.boolean-ring-laws.html">布尔环的加法与交换律</a> <span class="plus">+</span> <a href="def.boolean-algebra.html">布尔代数</a> <span class="plus">+</span> <a href="prop.boolean-algebra-laws.html">布尔代数的补元与 De Morgan 律</a> <span class="arrow">⟹</span> <a href="prop.boolean-ring-algebra.html">布尔代数与含幺布尔环的对应</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.boolean-ring-algebra.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐条验证两种构造，再比较复合</div>
+<div data-conclusion="prop.boolean-ring-algebra"><strong>结论</strong><div lang="zh-CN"><p>有乘法单位元的<a class="pn-xlink" data-xlink="def.boolean-ring" href="def.boolean-ring.html" title="布尔环">布尔环</a>与<a class="pn-xlink" data-xlink="def.boolean-algebra" href="def.boolean-algebra.html" title="布尔代数">布尔代数</a>可以在同一底集上互相构造，这里允许 <span class="mx">$0=1$</span>。</p><ol><li value="1">设 <span class="mx">$B$</span> 是有乘法单位元的布尔环。规定 <span class="mx">$a\le b$</span> 当且仅当 <span class="mx">$ab=a$</span>，则 <span class="mx">$B$</span> 成为布尔代数，且</li></ol><div class="mx mx-d">$$a\wedge b=ab,\qquad a\vee b=a+b+ab,\qquad \neg a=1+a.$$</div><ol><li value="2">设 <span class="mx">$B$</span> 是布尔代数。规定</li></ol><div class="mx mx-d">$$a+b=\bigl(a\wedge(\neg b)\bigr)\vee\bigl((\neg a)\wedge b\bigr),\qquad ab=a\wedge b,$$</div><p>则 <span class="mx">$B$</span> 成为以 <span class="mx">$1$</span> 为乘法单位元的布尔环。</p><p>两种构造互逆。在此对应下，保单位的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>恰是布尔代数的同态。</p></div></div>
+  <div class="proof"><p><strong>从环到代数。</strong> 由 <a class="pn-xlink" data-xlink="prop.boolean-ring-laws" href="prop.boolean-ring-laws.html" title="布尔环的加法与交换律">布尔环的加法与交换律</a>，<span class="mx">$B$</span> 交换，且 <span class="mx">$2x=0$</span>。先验证 <span class="mx">$a\le b\iff ab=a$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="def.poset.html" title="偏序集">偏序</a>。自反性即 <span class="mx">$a^2=a$</span>。若 <span class="mx">$ab=a$</span> 且 <span class="mx">$ba=b$</span>，由交换性 <span class="mx">$a=b$</span>。若 <span class="mx">$ab=a$</span>、<span class="mx">$bc=b$</span>，则 <span class="mx">$ac=abc=ab=a$</span>。</p><p>由 <span class="mx">$(ab)a=ab=(ab)b$</span>，<span class="mx">$ab$</span> 是 <span class="mx">$a,b$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">下界</a>。若 <span class="mx">$c\le a$</span> 且 <span class="mx">$c\le b$</span>，则 <span class="mx">$c(ab)=cb=c$</span>，故 <span class="mx">$ab$</span> 是<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">下确界</a>。令 <span class="mx">$s=a+b+ab$</span>，则 <span class="mx">$as=a+ab+ab=a$</span>，同理 <span class="mx">$bs=b$</span>，所以 <span class="mx">$s$</span> 是<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a>。若 <span class="mx">$ac=a$</span> 且 <span class="mx">$bc=b$</span>，则 <span class="mx">$sc=s$</span>，故 <span class="mx">$s$</span> 是<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>。又 <span class="mx">$0\cdot a=0$</span>、<span class="mx">$a\cdot1=a$</span>，所以 <span class="mx">$0$</span> 和 <span class="mx">$1$</span> 是<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">最小元</a>和<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">最大元</a>。</p><p>分配律的两边都等于 <span class="mx">$ab+ac+abc$</span>，因为 <span class="mx">$(ab)(ac)=abc$</span>。最后 <span class="mx">$a(1+a)=0$</span>，且 <span class="mx">$a\vee(1+a)=a+(1+a)+0=1$</span>，所以 <span class="mx">$1+a$</span> 是 <span class="mx">$a$</span> 的<a class="pn-xlink" data-xlink="def.boolean-algebra" href="def.boolean-algebra.html" title="布尔代数">补元</a>。</p><p><strong>从代数到环。</strong> 以下省去 <span class="mx">$\wedge$</span>，写 <span class="mx">$ab=a\wedge b$</span>，乘积先于 <span class="mx">$\vee$</span> 计算，乘积中的补元都加括号。下确界满足结合律、交换律与 <span class="mx">$a^2=a$</span>，以 <span class="mx">$1$</span> 为单位元。加法显然交换，<span class="mx">$a+0=a$</span>，<span class="mx">$a+a=0$</span>，所以每个元素是自身的加法逆元。由 <a class="pn-xlink" data-xlink="prop.boolean-algebra-laws" href="prop.boolean-algebra-laws.html" title="布尔代数的补元与 De Morgan 律">布尔代数的补元与 De Morgan 律</a> 的 <a class="pn-xlink" data-xlink="prop.boolean-algebra-laws" href="prop.boolean-algebra-laws.html" title="布尔代数的补元与 De Morgan 律">De Morgan 律</a>，</p><div class="mx mx-d">$$\neg(a+b)=\bigl((\neg a)\vee b\bigr)\wedge\bigl(a\vee(\neg b)\bigr)=ab\vee(\neg a)(\neg b).$$</div><p>因此</p><div class="mx mx-d">$$\begin{aligned}(a+b)+c&amp;=(a+b)(\neg c)\vee\bigl(\neg(a+b)\bigr)c\\&amp;=a(\neg b)(\neg c)\vee(\neg a)b(\neg c)\vee(\neg a)(\neg b)c\vee abc.\end{aligned}$$</div><p>右边关于 <span class="mx">$a,b,c$</span> 对称，由加法交换性得结合律。又由 <span class="mx">$\neg(cb)=(\neg c)\vee(\neg b)$</span> 和 <span class="mx">$\neg(ca)=(\neg c)\vee(\neg a)$</span>，</p><div class="mx mx-d">$$\begin{aligned}ca+cb&amp;=ca\bigl((\neg c)\vee(\neg b)\bigr)\vee\bigl((\neg c)\vee(\neg a)\bigr)cb\\&amp;=ca(\neg b)\vee c(\neg a)b=c(a+b),\end{aligned}$$</div><p>乘法对加法的分配律成立。所以 <span class="mx">$B$</span> 是有乘法单位元的<a class="pn-xlink" data-xlink="def.boolean-ring" href="def.boolean-ring.html" title="布尔环">布尔环</a>。</p><p><strong>两种构造互逆。</strong> 从环出发，记 <span class="mx">$x=a(1+b)$</span>、<span class="mx">$y=(1+a)b$</span>，由 <span class="mx">$a(1+a)=0$</span> 有 <span class="mx">$xy=0$</span>，所以</p><div class="mx mx-d">$$x\vee y=x+y=a+ab+b+ab=a+b,$$</div><p>乘法也相同。从代数出发，新偏序 <span class="mx">$ab=a$</span> 就是原来的 <span class="mx">$a\le b$</span>。偏序决定上、下确界以及最小元和最大元，再由补元的唯一性决定 <span class="mx">$\neg$</span>，所以得到原来的<a class="pn-xlink" data-xlink="def.boolean-algebra" href="def.boolean-algebra.html" title="布尔代数">布尔代数</a>。</p><p><strong>同态。</strong> <span class="mx">$\wedge,\vee,\neg,0,1$</span> 都由 <span class="mx">$+,\cdot,0,1$</span> 的公式给出，反过来 <span class="mx">$+,\cdot$</span> 也由 <span class="mx">$\wedge,\vee,\neg$</span> 的公式给出，因此映射保持其中一组运算当且仅当它保持另一组。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.boolean-ring-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.boolean-ring.html">布尔环</a> <span class="arrow">⟹</span> <a href="prop.boolean-ring-laws.html">布尔环的加法与交换律</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.boolean-ring-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">分别展开二倍元与两元素和的平方</div>
+<div data-conclusion="prop.boolean-ring-laws"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.boolean-ring" href="def.boolean-ring.html" title="布尔环">布尔环</a> <span class="mx">$B$</span> 中任意 <span class="mx">$x,y$</span> 满足 <span class="mx">$2x=0$</span>、<span class="mx">$xy=yx$</span>。因此非零布尔环的<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">加法群</a>指数为二。若有乘法单位元，则 <span class="mx">$x(1+x)=0$</span>。</p></div></div>
+  <div class="proof"><p>由幂等性和分配律，<span class="mx">$2x=(2x)^2=4x^2=4x$</span>，故 <span class="mx">$2x=0$</span>。于是每个元素是自身的加法逆元，任一非零元素的加法阶为二。</p><p>展开 <span class="mx">$x+y=(x+y)^2=x^2+xy+yx+y^2$</span>，代入 <span class="mx">$x^2=x$</span> 和 <span class="mx">$y^2=y$</span> 并消去，得 <span class="mx">$xy+yx=0$</span>，即 <span class="mx">$xy=-yx=yx$</span>。若存在单位元，则 <span class="mx">$x(1+x)=x+x^2=2x=0$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.transpose-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.matrix-operations.html">矩阵的加法与乘法</a> <span class="plus">+</span> <a href="def.transpose.html">转置</a> <span class="plus">+</span> <a href="def.invertible-matrix.html">可逆矩阵</a> <span class="arrow">⟹</span> <a href="prop.transpose-laws.html">转置的运算律</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.transpose-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较第一个与第二个指标</div>
+<div data-conclusion="prop.transpose-laws"><strong>结论</strong><div lang="zh-CN"><p>设矩阵的系数取在同一个<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺交换环</a>中。在尺寸相容时，<span class="mx" data-mg-linked-tex="(aA+bB)^{\mathsf T}=a\href{def.transpose.html}{A^{\mathsf T}}+bB^{\mathsf T}" data-mg-part-links="[{&quot;href&quot;:&quot;def.transpose.html&quot;,&quot;target&quot;:&quot;def.transpose&quot;}]">$(aA+bB)^{\mathsf T}=aA^{\mathsf T}+bB^{\mathsf T}$</span>，<span class="mx">$(A^{\mathsf T})^{\mathsf T}=A$</span>，<span class="mx">$(AB)^{\mathsf T}=B^{\mathsf T}A^{\mathsf T}$</span>。若 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆</a>，则 <span class="mx">$(A^{-1})^{\mathsf T}=(A^{\mathsf T})^{-1}$</span>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.transpose" href="def.transpose.html" title="转置">交换下标</a>不改变逐项线性组合，交换两次恢复原下标。对<a class="pn-xlink" data-xlink="def.matrix-operations" href="def.matrix-operations.html" title="矩阵的加法与乘法">矩阵乘积</a>，用<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">系数环的交换律</a>调换每项中的两个因子，得到 <span class="mx">$(AB)_{ji}=\sum_k A_{jk}B_{ki}=\sum_k(B^{\mathsf T})_{ik}(A^{\mathsf T})_{kj}$</span>。将乘积公式用于 <span class="mx">$A^{-1}A=AA^{-1}=I$</span>，得 <span class="mx">$(A^{-1})^{\mathsf T}$</span> 与 <span class="mx">$A^{\mathsf T}$</span> 的两个次序的乘积都为 <span class="mx">$I$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.matrix-ring">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.matrix-operations.html">矩阵的加法与乘法</a> <span class="arrow">⟹</span> <a href="thm.matrix-ring.html">M_n(K) 是环</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.matrix-ring.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按矩阵元素核对环公理与乘法的双线性</div>
+<div data-conclusion="thm.matrix-ring"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>。在 <span class="mx" data-mg-linked-tex="\href{def.matrix.html}{M_n(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$M_n(K)$</span> 上定义逐分量加法与<a class="pn-xlink" data-xlink="def.matrix-operations" href="def.matrix-operations.html" title="矩阵的加法与乘法">矩阵乘法</a>。则</p><ul><li><span class="mx" data-mg-linked-tex="(\href{def.matrix.html}{M_n(K)}, +)" data-mg-part-links="[{&quot;href&quot;:&quot;def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$(M_n(K), +)$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>（零元是零矩阵）；</li><li>乘法结合、对加法双向分配、有<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">单位元</a> <span class="mx">$I_n$</span>（对角为 <span class="mx">$1$</span>、其余为 <span class="mx">$0$</span>）；</li><li>于是 <span class="mx" data-mg-linked-tex="\href{def.matrix.html}{M_n(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$M_n(K)$</span> 是<strong>环</strong>，若 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，则它还是 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">代数</a>（加法与数乘使它成为 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，乘法与之相容）。</li></ul><p>当 <span class="mx">$n\ge 2$</span> 时，矩阵乘法不交换。</p></div></div>
+  <div class="proof"><p>逐条验证。</p><ol><li value="1"><strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">加法群</a></strong>：逐分量加法继承 <span class="mx">$K$</span> 的加法群结构，零元是<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">零矩阵</a>，<span class="mx">$-A$</span> 是逐分量取负。</li><li value="2"><strong><a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">乘法结合</a></strong>：<span class="mx">$(AB)C$</span> 与 <span class="mx">$A(BC)$</span> 的 <span class="mx">$(i,j)$</span> 元素都是 <span class="mx">$\sum_{k,l} a_{ik} b_{kl} c_{lj}$</span>（两次求和次序可换，因为都是有限和）。</li><li value="3"><strong><a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">分配律</a></strong>：<span class="mx">$(A + B)C$</span> 与 <span class="mx">$AC + BC$</span> 的 <span class="mx">$(i,j)$</span> 元素都是 <span class="mx">$\sum_k (a_{ik} + b_{ik}) c_{kj}$</span>。左乘和式时，同样把右因子的每个元素按加法展开，得到另一条分配律。</li><li value="4"><strong><a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">单位元</a></strong>：<span class="mx">$(I_n A)_{ij} = \sum_k \delta_{ik} a_{kj} = a_{ij}$</span>，同理 <span class="mx">$A I_n = A$</span>。</li><li value="5"><strong><span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">代数</a></strong>：设 <span class="mx">$K$</span> 为域。数乘与加法的相容（<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间公理</a>）逐分量成立，且 <span class="mx">$c(AB) = (cA)B = A(cB)$</span> 由有限和的线性性得到。</li></ol><p>当 <span class="mx">$n\ge2$</span> 时，取 <span class="mx">$A=E_{12}$</span>、<span class="mx">$B=E_{21}$</span>，其中 <span class="mx">$E_{ij}$</span> 仅第 <span class="mx">$(i,j)$</span> 项为 <span class="mx">$1$</span>，其余为零。于是 <span class="mx">$AB=E_{11}$</span>、<span class="mx">$BA=E_{22}$</span>，二者的左上角分别为 <span class="mx">$1$</span> 和 <span class="mx">$0$</span>，故不相等。</p></div>
+  <div class="edge-note"><p>第 5 步验证 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">代数</a>的数乘与乘法相容。等式 <span class="mx">$c(AB) = A(cB)$</span> 用到了标量与<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>各项交换，这在一般含幺环上未必成立。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.field-rules">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.group-basic.html">群的基本性质</a> <span class="arrow">⟹</span> <a href="prop.field-rules.html">环与域的基本等式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.field-rules.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">环公理 <span class="mx">$\implies$</span> 基本等式</div>
+<div data-conclusion="prop.field-rules"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">环</a>，<span class="mx">$a, b \in A$</span>。则</p><p><strong>(i)</strong> <span class="mx">$0 \cdot a = a \cdot 0 = 0$</span>；</p><p><strong>(ii)</strong> <span class="mx">$(-a)b = -(ab) = a(-b)$</span>，且 <span class="mx">$(-a)(-b) = ab$</span>；</p><p><strong>(iii)</strong> 若 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺元</a> <span class="mx">$1$</span>，则 <span class="mx">$(-1)a = -a$</span>。</p></div></div>
+  <div class="proof"><p><strong>(i)</strong> <span class="mx">$0 \cdot a = (0 + 0)\cdot a = 0 \cdot a + 0 \cdot a$</span>。两边加上 <span class="mx">$-(0 \cdot a)$</span> 得 <span class="mx">$0 = 0 \cdot a$</span>；<span class="mx">$a \cdot 0 = 0$</span> 同理。</p><p><strong>(ii)</strong> <span class="mx">$(-a)b + ab = ((-a) + a)b = 0 \cdot b = 0$</span>，故 <span class="mx">$(-a)b = -(ab)$</span>（<a class="pn-xlink" data-xlink="prop.group-basic" href="prop.group-basic.html" title="群的基本性质">加法逆元唯一</a>）。同理 <span class="mx">$a(-b) = -(ab)$</span>。再用一次：</p><div class="mx mx-d">$$(-a)(-b) = -\bigl(a(-b)\bigr) = -\bigl(-(ab)\bigr) = ab.$$</div><p><strong>(iii)</strong> <span class="mx">$(-1)a = -(1 \cdot a) = -a$</span>（用 (ii) 与幺元）。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ideal-basic">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="plus">+</span> <a href="def.ideal-sum-product.html">理想的和与积</a> <span class="arrow">⟹</span> <a href="prop.ideal-basic.html">理想的交、和、积</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.ideal-basic.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐项检验加法与双边吸收性</div>
+<div data-conclusion="prop.ideal-basic"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$I,J$</span> 为环 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>。则 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$I\cap J$</span></a>、<a class="pn-xlink" data-xlink="def.ideal-sum-product" href="def.ideal-sum-product.html" title="理想的和与积"><span class="mx">$I+J$</span></a> 与 <a class="pn-xlink" data-xlink="def.ideal-sum-product" href="def.ideal-sum-product.html" title="理想的和与积"><span class="mx">$IJ$</span></a> 均为双边理想，且 <span class="mx">$I+J$</span> 是包含 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$I\cup J$</span></a> 的最小<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>，<span class="mx">$IJ\subseteq I\cap J$</span>。</p></div></div>
+  <div class="proof"><p>含零且对差封闭的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">加法子群</a>，因为 <span class="mx">$-x=0-x$</span> 且 <span class="mx">$x+y=x-(-y)$</span>。</p><p><strong>(i)</strong> <span class="mx">$I \cap J$</span>：含零且对差封闭；对 <span class="mx">$a \in A$</span>、<span class="mx">$x \in I\cap J$</span> 有 <span class="mx">$ax, xa \in I$</span> 且 <span class="mx">$\in J$</span>。</p><p><a class="pn-xlink" data-xlink="def.ideal-sum-product" href="def.ideal-sum-product.html" title="理想的和与积"><span class="mx">$I+J$</span></a> 含零，且 <span class="mx">$(x+y)-(x_1+y_1)=(x-x_1)+(y-y_1)\in I+J$</span>，所以它是加法子群；</p><p>对 <span class="mx">$x + y \in I + J$</span>，<span class="mx">$a(x+y) = ax + ay \in I + J$</span>，右乘同理。</p><p>包含性：<span class="mx">$I = I + 0 \subseteq I + J$</span>，同理 <span class="mx">$J$</span>；</p><p>若<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$K \supseteq I \cup J$</span>，则对 <span class="mx">$x + y \in I + J$</span> 有 <span class="mx">$x, y \in K$</span>，故 <span class="mx">$x + y \in K$</span>，即 <span class="mx">$I + J \subseteq K$</span>。</p><p><strong>(ii)</strong> <a class="pn-xlink" data-xlink="def.ideal-sum-product" href="def.ideal-sum-product.html" title="理想的和与积"><span class="mx">$IJ$</span></a> 对加法封闭（两个有限和相加仍是有限和）。零可写成两个零的积，将每项的左因子换成其相反数就得到和的相反数。</p><p>对 <span class="mx">$a \in A$</span>，<span class="mx">$a\sum x_k y_k = \sum (a x_k) y_k$</span>，而 <span class="mx">$a x_k \in I$</span>，故仍在 <span class="mx">$IJ$</span>；</p><p>右乘同理。</p><p><span class="mx">$IJ \subseteq I \cap J$</span>：每个 <span class="mx">$x_k y_k \in I$</span>（<span class="mx">$x_k \in I$</span>，<span class="mx">$I$</span> 是理想）且 <span class="mx">$\in J$</span>（<span class="mx">$y_k \in J$</span>），有限和仍在 <span class="mx">$I \cap J$</span>。</p></div>
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>的交、和、积仍是双边理想。和是包含两者的最小<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>，积包含于交。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.zorn-maximal-ideal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.zorn.html">Zorn 引理</a> <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="plus">+</span> <a href="def.maximal-ideal.html">极大理想</a> <span class="arrow">⟹</span> <a href="thm.maximal-ideal-existence.html">极大理想存在定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.zorn-maximal-ideal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Zorn 引理：每个真理想都含在极大理想里</div>
+<div data-conclusion="thm.maximal-ideal-existence"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺交换环</a>，<span class="mx">$I$</span> 是它的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">真理想</a>。则存在<a class="pn-xlink" data-xlink="def.maximal-ideal" href="def.maximal-ideal.html" title="极大理想">极大理想</a> <span class="mx">$M$</span> 使得 <span class="mx">$I\subseteq M$</span>。特别地，每个非零含幺交换环都有极大理想。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$A \ne 0$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺交换环</a>，<span class="mx">$I \subset A$</span> 是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">真理想</a>。考虑</p><div class="mx mx-d">$$\mathcal{S} := \{\, J \trianglelefteq A : I \subseteq J,\ J \ne A \,\},$$</div><p>按<strong>包含</strong>排序。<span class="mx">$\mathcal{S}$</span> 非空（<span class="mx">$I \in \mathcal{S}$</span>）。</p><p><strong><a class="pn-xlink" data-xlink="def.chain" href="def.chain.html" title="链">链</a>有<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a></strong>：空链以 <span class="mx">$I$</span> 为上界。对非空链 <span class="mx">$\{J_{\alpha}\}$</span>，令 <span class="mx">$J := \bigcup_{\alpha} J_{\alpha}$</span>。</p><p><a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>含有所给<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。任意两个元素必落在同一个 <span class="mx">$J_{\alpha}$</span> 里，因为链是全序，故它们的差仍在并中。任一元素与任意环元的乘积也仍在容纳它的理想中，所以并集是理想。</p><p>若某个 <span class="mx">$J_{\alpha}$</span> 含 <span class="mx">$1$</span>，则对每个 <span class="mx">$a\in A$</span> 都有 <span class="mx">$a=a1\in J_{\alpha}$</span>，与它是真理想矛盾。故 <span class="mx">$1\notin J$</span>，并集也是真理想。</p><p>所以 <span class="mx">$J \in \mathcal{S}$</span>。</p><p>由 <a class="pn-xlink" data-xlink="lem.zorn" href="lem.zorn.html" title="Zorn 引理">Zorn 引理</a>，<span class="mx">$\mathcal{S}$</span> 有<a class="pn-xlink" data-xlink="def.extremal-element" href="def.extremal-element.html" title="极大元、极小元与最大元、最小元">极大元</a> <span class="mx">$M$</span>。<span class="mx">$M$</span> 就是含 <span class="mx">$I$</span> 的<a class="pn-xlink" data-xlink="def.maximal-ideal" href="def.maximal-ideal.html" title="极大理想">极大理想</a>：若 <span class="mx">$M \subset J' \ne A$</span> 也是理想，则 <span class="mx">$J' \in \mathcal{S}$</span> 且严格大于 <span class="mx">$M$</span>，矛盾。</p><p>最后，非零环的零理想是真理想。对它应用以上结论，就知每个非零含幺交换环都有极大理想。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺交换环</a>的每个<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">真理想</a> <span class="mx">$I$</span> 都包含在某个<a class="pn-xlink" data-xlink="def.maximal-ideal" href="def.maximal-ideal.html" title="极大理想">极大理想</a> <span class="mx">$M$</span> 中。特别地，取 <span class="mx">$I=(0)$</span> 就得到极大理想的存在性。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.frobenius-endomorphism">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.binomial.html">二项式定理</a> <span class="plus">+</span> <a href="prop.zmodn-field.html">剩余类环的域判据</a> <span class="plus">+</span> <a href="def.binomial-coefficient.html">二项式系数</a> <span class="plus">+</span> <a href="prop.binomial-coefficient-laws.html">二项式系数的基本性质</a> <span class="plus">+</span> <a href="lem.field-hom-injective.html">保单位域同态为单射</a> <span class="plus">+</span> <a href="prop.prime-subfield.html">域的特征与素域分类</a> <span class="arrow">⟹</span> <a href="prop.frobenius-endomorphism.html">Frobenius 同态</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.frobenius-endomorphism.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">模素数消去二项展开的中间项</div>
+<div data-conclusion="prop.frobenius-endomorphism"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$p$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>，<span class="mx">$A$</span> 是满足 <span class="mx">$p\cdot1_A=0$</span> 的<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺交换环</a>。映射 <span class="mx">$a\mapsto a^p$</span> 是保幺<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>。对任意非负<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$r$</span>，迭代 <span class="mx">$r$</span> 次得到 <span class="mx">$a\mapsto a^{p^r}$</span>。若 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">为域</a>，则其<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为 <span class="mx">$p$</span>，且上述映射是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div></div>
+  <div class="proof"><p>当 <span class="mx">$0&lt;k&lt;p$</span> 时，<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>等式 <span class="mx" data-mg-linked-tex="k\href{def.binomial-coefficient.html}{\binom pk}=p\href{def.binomial-coefficient.html}{\binom{p-1}{k-1}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;},{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$k\binom pk=p\binom{p-1}{k-1}$</span> 在<a class="pn-xlink" data-xlink="prop.zmodn-field" href="prop.zmodn-field.html" title="剩余类环的域判据">剩余类域</a> <a class="pn-xlink" data-xlink="prop.zmodn-field" href="prop.zmodn-field.html" title="剩余类环的域判据"><span class="mx">$\mathbb F_p$</span></a> 中右端为零，而 <span class="mx">$k$</span> 可逆。故 <span class="mx">$p$</span> <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a> <a class="pn-xlink" data-xlink="def.binomial-coefficient" href="def.binomial-coefficient.html" title="二项式系数"><span class="mx">$\binom pk$</span></a>。由 <span class="mx">$p\cdot1_A=0$</span>，这些系数在 <span class="mx">$A$</span> 中全为零。<a class="pn-xlink" data-xlink="thm.binomial" href="thm.binomial.html" title="二项式定理">二项式定理</a>给出 <span class="mx">$(a+b)^p=a^p+b^p$</span>。</p><p>交换律给出 <span class="mx">$(ab)^p=a^pb^p$</span>，且 <span class="mx">$1^p=1$</span>。零次迭代为恒等映射，逐次复合即得迭代公式。若 <span class="mx">$A$</span> 是域，则 <span class="mx">$p$</span> 在整数到 <span class="mx">$A$</span> 的自然<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>的核中。由 <a class="pn-xlink" data-xlink="prop.prime-subfield" href="prop.prime-subfield.html" title="域的特征与素域分类">域的特征与素域分类</a>，该核由<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>这一<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>生成，这个素数整除 <span class="mx">$p$</span>，故特征等于 <span class="mx">$p$</span>。各次迭代都是保单位域同态，由<a class="pn-xlink" data-xlink="lem.field-hom-injective" href="lem.field-hom-injective.html" title="保单位域同态为单射">保单位域同态的单射性</a>可知它是单射。</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$p$</span> 为<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>，<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺交换环</a> <span class="mx">$A$</span> 满足 <span class="mx">$p\cdot1_A=0$</span>。映射 <span class="mx">$a\mapsto a^p$</span> 及其迭代 <span class="mx">$a\mapsto a^{p^r}$</span> 都是保幺环自同态，在域上还是单射，此时<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>为 <span class="mx">$p$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ring-tensor-coproduct">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.tensor-module.html">张量积</a> <span class="plus">+</span> <a href="prop.balanced-tensor-universal.html">平衡映射的万有性质</a> <span class="plus">+</span> <a href="def.ring-hom.html">环同态</a> <span class="plus">+</span> <a href="def.balanced-map.html">平衡双加性映射</a> <span class="plus">+</span> <a href="def.fibered-product.html">纤维积 / 纤维余积</a> <span class="arrow">⟹</span> <a href="prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.ring-tensor-coproduct.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">验证推出的泛性质</div>
+<div data-conclusion="prop.ring-tensor-coproduct"><strong>结论</strong><div lang="zh-CN"><p>在有乘法单位元的<strong><a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换环</a></strong>与保单位同态组成的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中，这里允许零环。沿 <span class="mx">$A \to B$</span> 和 <span class="mx">$A \to C$</span> 的<strong><a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">推出</a></strong>是 <a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积"><span class="mx">$B \otimes_{A} C$</span></a>，配以两条自然映射。若只允许非零环，则此结论限于<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">张量积</a>非零的情形。张量积为零时，不存在以非零环为顶点的<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">余锥</a>。例如 <span class="mx">$\mathbb F_2$</span> 和 <span class="mx">$\mathbb F_3$</span> 在<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>环上的张量积为零。</p></div></div>
+  <div class="proof"><p>先处理 <span class="mx">$A=0$</span>。保单位同态也保零，故 <span class="mx">$B=C=0$</span>，任何<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">余锥</a>的顶点也只能是零环。此时约定仍从以 <span class="mx">$B\times C$</span> 为基的<a class="pn-xlink" data-xlink="def.free-abelian-group" href="def.free-abelian-group.html" title="自由阿贝尔群">自由阿贝尔群</a>出发，模去两变量的加法关系及平衡关系 <span class="mx">$(ab)\otimes c=b\otimes(ac)$</span>。唯一生成元 <span class="mx">$x=0\otimes0$</span> 满足 <span class="mx">$x=(0+0)\otimes0=x+x$</span>，所以 <span class="mx">$x=0$</span>。所得零群上只有零环的乘法，单位元也是零。两条自然映射和到任一这样的顶点的保单位同态都唯一，故这个余锥是<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">推出</a>。</p><p>以下设 <span class="mx">$A\ne0$</span>。在底环上取模<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">张量积</a> <a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积"><span class="mx">$D=B\otimes_A C$</span></a>。规定</p><div class="mx mx-d">$$(b\otimes c)(b'\otimes c')=bb'\otimes cc'.$$</div><p>右侧对四个变量分别可加，且在每对张量因子间移动底环标量不改变结果。固定后一对变量，先由<a class="pn-xlink" data-xlink="prop.balanced-tensor-universal" href="prop.balanced-tensor-universal.html" title="平衡映射的万有性质">张量积的泛性质</a>把前一对变量诱导为加法映射。后一对变量的双加性和平衡等式在前一对的纯张量上成立，由可加性在整个张量积上成立。再对后一对应用同一泛性质，就得到良定义且分别可加的乘法。结合律、交换律和单位元 <span class="mx">$1\otimes1$</span> 可在纯张量上验证。</p><p>任给一个余锥，即有单位元的交换环 <span class="mx">$E$</span> 和在底环上相容的保幺同态 <span class="mx">$f:B\to E$</span>、<span class="mx">$g:C\to E$</span>，映射 <span class="mx">$(b,c)\mapsto f(b)g(c)$</span> 是<a class="pn-xlink" data-xlink="def.balanced-map" href="def.balanced-map.html" title="平衡双加性映射">平衡双加性映射</a>，因为 <span class="mx">$f$</span> 与 <span class="mx">$g$</span> 在 <span class="mx">$A$</span> 上一致，底环标量移到另一因子不改变乘积。故诱导唯一加法映射 <span class="mx">$\varphi:D\to E$</span>。它把 <span class="mx">$1\otimes1$</span> 送到 <span class="mx">$1_E$</span>，并由交换性在纯张量上保持乘法，因而处处保持乘法。</p><p>自然同态 <span class="mx">$\beta(b)=b\otimes1$</span>、<span class="mx">$\gamma(c)=1\otimes c$</span> 保幺且在底环上一致。上面的映射满足 <span class="mx">$\varphi\beta=f$</span>、<span class="mx">$\varphi\gamma=g$</span>，而这些等式和 <span class="mx">$b\otimes c=\beta(b)\gamma(c)$</span> 唯一确定该同态。因此得到推出。</p><p>若 <span class="mx">$D=0$</span> 而目标环非零，上述加法映射必须把零送到 <span class="mx">$1_E\ne0$</span>，矛盾。故此时不存在以非零环为顶点的余锥。例中用到的两个素数互素，张量积同时被二和三杀死，故为零。</p></div>
+  <div class="edge-note"><p>在允许零环的有单位交换环与保单位同态<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中，<span class="mx">$A\to B$</span> 与 <span class="mx">$A\to C$</span> 的<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">推出</a>是 <a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积"><span class="mx">$B\otimes_A C$</span></a>，两支为 <span class="mx">$b\mapsto b\otimes1$</span>、<span class="mx">$c\mapsto1\otimes c$</span>。任一相容的 <span class="mx">$f:B\to E$</span>、<span class="mx">$g:C\to E$</span> 唯一诱导保单位同态 <span class="mx">$b\otimes c\mapsto f(b)g(c)$</span>。若只允许非零环，须<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">张量积</a>非零，否则连非零顶点的<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">余锥</a>也不存在。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.field-iff-trivial-ideals">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.field.html">域</a> <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="plus">+</span> <a href="def.principal-ideal.html">主理想</a> <span class="arrow">⟹</span> <a href="prop.field-iff-trivial-ideals.html">域的理想判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.field-iff-trivial-ideals.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">考察非零元生成的主理想</div>
+<div data-conclusion="prop.field-iff-trivial-ideals"><strong>结论</strong><div lang="zh-CN"><p>非零<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a> <span class="mx">$R$</span> 为域，当且仅当其仅有<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$(0)$</span> 和 <span class="mx">$R$</span>。</p></div></div>
+  <div class="proof"><p>若为域，任一非零<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>含非零元 <span class="mx">$a$</span>，也含 <span class="mx">$a^{-1}a=1$</span>，故为全环。反之，任取非零 <span class="mx">$a\in R$</span>，其<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a> <span class="mx">$(a)$</span> 非零，故等于 <span class="mx">$R$</span>。于是 <span class="mx">$1=ab$</span> 对某个 <span class="mx">$b\in R$</span> 成立，故 <span class="mx">$a$</span> 可逆。由 <span class="mx">$R\ne0$</span> 和<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>公理知 <span class="mx">$R$</span> 为域。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ring-center-subring">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ring-center.html">环的中心</a> <span class="arrow">⟹</span> <a href="prop.ring-center-subring.html">环的中心是交换子环</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.ring-center-subring.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐项检验中心的减法、乘法与单位元</div>
+<div data-conclusion="prop.ring-center-subring"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是有乘法<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">单位元</a>的结合环，允许<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">零环</a>。其<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心">中心</a> <a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心"><span class="mx">$Z(R)$</span></a> 是交换子环，即它含 <span class="mx">$1_R$</span>，对差和积封闭，并且从 <span class="mx">$R$</span> 继承的乘法在其中可交换。这里加法也沿用 <span class="mx">$R$</span> 的加法。特别地，若 <span class="mx">$R$</span> 非零，则 <span class="mx">$Z(R)$</span> 也是非零含幺交换环；若 <span class="mx">$R$</span> 交换，则 <span class="mx">$Z(R)=R$</span>。零环的中心仍为零环。</p></div></div>
+  <div class="proof"><p>对任意 <span class="mx">$r\in R$</span>，有 <span class="mx">$0r=r0$</span> 及 <span class="mx">$1_Rr=r1_R$</span>，故 <span class="mx">$0,1_R\in Z(R)$</span>。若 <span class="mx">$z,w\in Z(R)$</span>，则由<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">分配律</a>和<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">结合律</a>，</p><div class="mx mx-d">$$(z-w)r=zr-wr=rz-rw=r(z-w),\qquad (zw)r=z(wr)=z(rw)=(zr)w=r(zw).$$</div><p>因此 <a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心"><span class="mx">$Z(R)$</span></a> 对减法和乘法封闭，继承 <span class="mx">$R$</span> 的结合律和分配律，单位元仍为 <span class="mx">$1_R$</span>。由定义，任取 <span class="mx">$z,w\in Z(R)$</span>，把 <span class="mx">$w$</span> 视作 <span class="mx">$R$</span> 中的元素即得 <span class="mx">$zw=wz$</span>，所以<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心">中心</a><a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换</a>。若 <span class="mx">$R$</span> 交换，每个元素都<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心">居中</a>，故中心为全环；若 <span class="mx">$R$</span> 为零环，该结论同样成立。</p></div>
+  <div class="edge-note"><p>有乘法单位元的环 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心">中心</a> <a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心"><span class="mx">$Z(R)$</span></a> 在原运算下是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换</a>子环，单位元仍是 <span class="mx">$1_R$</span>。若 <span class="mx">$R$</span> 非零，中心也非零。若 <span class="mx">$R$</span> 交换，则 <span class="mx">$Z(R)=R$</span>，包括零环。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.end-regular-left">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="plus">+</span> <a href="def.opposite-ring.html">反环</a> <span class="plus">+</span> <a href="def.ring-hom.html">环同态</a> <span class="arrow">⟹</span> <a href="prop.end-regular-left.html">左正则模的自同态环</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.end-regular-left.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在单位元处求值，按复合次序计算右乘</div>
+<div data-conclusion="prop.end-regular-left"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，令 <span class="mx">$R$</span> 按左乘作用在自身上，得到<strong><a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左正则模</a></strong> <span class="mx">${}_R R$</span>。在自同态环 <span class="mx" data-mg-linked-tex="\href{def.module-hom.html}{\operatorname{End}_R({}_R R)}=\href{def.module-hom.html}{\operatorname{Hom}_R({}_R R,{}_R R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-hom.html&quot;,&quot;target&quot;:&quot;def.module-hom&quot;},{&quot;href&quot;:&quot;def.module-hom.html&quot;,&quot;target&quot;:&quot;def.module-hom&quot;}]">$\operatorname{End}_R({}_R R)=\operatorname{Hom}_R({}_R R,{}_R R)$</span> 中，加法逐点定义，乘法取映射复合。</p><p>右乘给出从<a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.html" title="反环">反环</a>出发的典范<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同构</a></p><div class="mx mx-d" data-mg-linked-tex="\href{def.opposite-ring.html}{R^{\mathrm{op}}}\xrightarrow{\sim}\href{def.module-hom.html}{\operatorname{End}_R({}_R R)},\qquad a\longmapsto r_a,\quad r_a(x)=xa." data-mg-part-links="[{&quot;href&quot;:&quot;def.opposite-ring.html&quot;,&quot;target&quot;:&quot;def.opposite-ring&quot;},{&quot;href&quot;:&quot;def.module-hom.html&quot;,&quot;target&quot;:&quot;def.module-hom&quot;}]">$$R^{\mathrm{op}}\xrightarrow{\sim}\operatorname{End}_R({}_R R),\qquad a\longmapsto r_a,\quad r_a(x)=xa.$$</div><p>逆映射是在单位元处求值，即 <span class="mx">$f\mapsto f(1)$</span>。</p></div></div>
+  <div class="proof"><p>对每个 <span class="mx">$a\in R$</span>，分配律给出 <span class="mx">$r_a(x+y)=r_a(x)+r_a(y)$</span>，结合律给出 <span class="mx">$r_a(bx)=(bx)a=b(xa)=br_a(x)$</span>。因此 <span class="mx">$r_a$</span> 确是<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">左模同态</a>。</p><p>反过来，任一左模自同态 <span class="mx">$f$</span> 都满足 <span class="mx">$f(x)=f(x\cdot 1)=xf(1)$</span>，所以 <span class="mx">$f=r_{f(1)}$</span>。又 <span class="mx">$r_a(1)=a$</span>，故右乘与在单位元处求值互为逆映射。</p><p>逐点计算得 <span class="mx">$r_{a+b}=r_a+r_b$</span>，且 <span class="mx">$r_1=\mathrm{id}_R$</span>。最后，先右乘 <span class="mx">$b$</span> 再右乘 <span class="mx">$a$</span> 给出</p><div class="mx mx-d">$$(r_a\circ r_b)(x)=(xb)a=x(ba)=r_{ba}(x).$$</div><p>在<a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.html" title="反环">反环</a>中 <a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.html" title="反环"><span class="mx">$a\cdot_{\mathrm{op}} b=ba$</span></a>，故该双射也保持乘法。</p></div>
+  <div class="edge-note"><p>对含幺环 <span class="mx">$R$</span>，右乘给出典范<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同构</a> <span class="mx" data-mg-linked-tex="\href{def.opposite-ring.html}{R^{\mathrm{op}}}\cong\href{def.module-hom.html}{\operatorname{End}_R({}_R R)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.opposite-ring.html&quot;,&quot;target&quot;:&quot;def.opposite-ring&quot;},{&quot;href&quot;:&quot;def.module-hom.html&quot;,&quot;target&quot;:&quot;def.module-hom&quot;}]">$R^{\mathrm{op}}\cong\operatorname{End}_R({}_R R)$</span>，<span class="mx">$a\mapsto(x\mapsto xa)$</span>。逆映射是 <span class="mx">$f\mapsto f(1)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.semisimple-ring-finite-left-ideals">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.simple-module.html">单模</a> <span class="plus">+</span> <a href="def.submodule.html">子模</a> <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="plus">+</span> <a href="def.module-internal-direct-sum.html">模的内直和</a> <span class="arrow">⟹</span> <a href="lem.semisimple-ring-finite-left-ideals.html">半单环分解为有限个极小左理想</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.semisimple-ring-finite-left-ideals.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由单位元的有限支撑</div>
+<div data-conclusion="lem.semisimple-ring-finite-left-ideals"><strong>结论</strong><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a> <span class="mx">$R$</span> 作为左自模是<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单子模</a>的<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">直和</a>。则 <span class="mx">$R$</span> 是有限多个极小<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">左理想</a>的直和。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$R=\bigoplus_{\alpha}I_\alpha$</span>，各 <span class="mx">$I_\alpha$</span> 是<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单子模</a>。左自模的<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>就是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">左理想</a>，所以单子模正是极小左理想，即不真包含其他非零左理想的非零左理想。由<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和的定义</a>，元素 <span class="mx">$1$</span> 只在有限多个直和项中有非零分量，设这些项的指标为有限集 <span class="mx">$S$</span>。</p><p>对任意 <span class="mx">$r\in R$</span> 有 <span class="mx">$r=r\cdot1\in\sum_{\alpha\in S}I_\alpha$</span>。独立子模族的子族仍独立，故 <span class="mx">$R=\bigoplus_{\alpha\in S}I_\alpha$</span>。 ∎</p></div>
+  <div class="edge-note"><p>若含幺环 <span class="mx">$R$</span> 的左正则模是<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单子模</a>的内直和，则 <span class="mx">$R$</span> 是有限多个极小<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">左理想</a>的内直和。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.commutative-ring-localization">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ring-localization.html">交换环的局部化</a> <span class="plus">+</span> <a href="def.ring-hom.html">环同态</a> <span class="plus">+</span> <a href="def.equivalence-relation.html">等价关系</a> <span class="plus">+</span> <a href="def.multiplicative-subset.html">乘性子集</a> <span class="arrow">⟹</span> <a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.commutative-ring-localization.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">构造分式等价类并验证泛性质</div>
+<div data-conclusion="prop.commutative-ring-localization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">有乘法单位元的交换环</a>，允许<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">零环</a>，<span class="mx">$S$</span> 是其<a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.html" title="乘性子集">乘性子集</a>。局部化的分式关系是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>，分式的加法与乘法良定义，使 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$S^{-1}R$</span></a> 成为交换环。若 <span class="mx">$0\notin S$</span>，它是含幺环；若 <span class="mx">$0\in S$</span>，它是零环。<a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化">局部化映射</a> <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$\iota:R\to S^{-1}R$</span></a> 是保幺<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>，且把 <span class="mx">$S$</span> 中的元素送到单位。</p><p>若保幺环同态 <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$f:R\to T$</span></a> 把 <span class="mx">$S$</span> 中的元素送到交换环 <span class="mx">$T$</span> 的单位，则存在唯一的保幺环同态 <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$g:S^{-1}R\to T$</span></a> 使 <span class="mx">$g\circ\iota=f$</span>。局部化和目标环都允许是零环。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">自反性</a>可取见证 <span class="mx">$1$</span>，对称性只需对等式取负。验证<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">传递性</a>时，设 <span class="mx">$u(ta-sb)=0$</span>，<span class="mx">$v(rb-tc)=0$</span>。则</p><div class="mx mx-d">$$uvt(ra-sc)=rv\,u(ta-sb)+su\,v(rb-tc)=0,$$</div><p>而 <span class="mx">$uvt\in S$</span>。加法 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$(at+bs)/st$</span></a> 与乘法 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$ab/st$</span></a> 都与代表元无关。仍取第一个等式的见证，但另任取第三个<a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化">分式</a>。把第一个分式 <span class="mx">$a/s$</span> 换为 <span class="mx">$b/t$</span>，第二个固定为 <span class="mx">$c/r$</span>，和与积各自交叉相乘所得的差分别为 <span class="mx">$r^2(ta-sb)$</span> 和 <span class="mx">$cr(ta-sb)$</span>，都被 <span class="mx">$u$</span> 消去。由对称性也可更换第二个分式。通分后结合律、分配律与交换律由 <span class="mx">$R$</span> 的相应恒等式得到。零元、单位元、加法逆元分别为 <span class="mx">$0/1,1/1,-a/s$</span>，取分母为一即知 <span class="mx">$a\mapsto a/1$</span> 保持运算与单位。每个 <span class="mx">$s/1$</span> 有逆 <span class="mx">$1/s$</span>。</p><p>定义 <span class="mx">$a/s\mapsto f(a)f(s)^{-1}$</span>。若 <span class="mx">$u(ta-sb)=0$</span>，则可消去可逆元 <span class="mx">$f(u)$</span>，得到 <span class="mx">$f(t)f(a)=f(s)f(b)$</span>。两边乘以 <span class="mx">$f(st)^{-1}$</span> 即知映射良定义。和的像为 <span class="mx">$(f(a)f(t)+f(b)f(s))f(st)^{-1}$</span>，恰为两像之和。积的像为 <span class="mx">$f(a)f(b)f(st)^{-1}$</span>，恰为两像之积。它把 <span class="mx">$1/1$</span> 送到单位元，在分母为一的分式上与 <span class="mx">$f$</span> 一致。因 <span class="mx">$a/s=(a/1)(s/1)^{-1}$</span>，分解唯一。由分式关系，<span class="mx">$1/1=0/1$</span> 当且仅当存在 <span class="mx">$u\in S$</span> 满足 <span class="mx">$u=0$</span>。此时所有分式都相等；又因 <span class="mx">$f(0)=0$</span> 必须可逆，目标环也只能是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">零环</a>。</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$R$</span> 为有单位元的交换环，<span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.html" title="乘性子集">乘性子集</a>。由 <span class="mx">$\exists u\in S,\ u(ta-sb)=0$</span> 定义的<a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化">分式</a>关系是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>。和 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$(at+bs)/(st)$</span></a> 与积 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$ab/(st)$</span></a> 良定义，使 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$S^{-1}R$</span></a> 成为交换环。它为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">零环</a>当且仅当 <span class="mx">$0\in S$</span>。映射 <span class="mx">$\iota(a)=a/1$</span> 保持运算和单位元，并使每个 <span class="mx">$s\in S$</span> 的像 <span class="mx">$\iota(s)$</span> 可逆，逆为 <span class="mx">$1/s$</span>。对任意将 <span class="mx">$S$</span> 映入可逆元的保幺<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a> <span class="mx">$f:R\to T$</span>，其中 <span class="mx">$T$</span> 为交换环且允许零环，存在唯一保幺环同态 <span class="mx">$g:S^{-1}R\to T$</span> 满足 <span class="mx">$g\circ\iota=f$</span>，即 <span class="mx">$g(a/s)=f(a)f(s)^{-1}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ring-unitization">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.module.html">模</a> <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="arrow">⟹</span> <a href="prop.ring-unitization.html">非含幺环的单位化</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.ring-unitization.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">直接验证环公理与嵌入</div>
+<div data-conclusion="prop.ring-unitization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">结合环</a>（不要求有单位）。在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的<a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">直和</a> <span class="mx" data-mg-linked-tex="R\href{def.module-constructions.html}{\oplus}\href{def.int.html}{\mathbb Z}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-constructions.html&quot;,&quot;target&quot;:&quot;def.module-constructions&quot;},{&quot;href&quot;:&quot;def.int.html&quot;,&quot;target&quot;:&quot;def.int&quot;}]">$R\oplus\mathbb Z$</span> 上按分量相加，并规定 <span class="mx">$(r,n)(s,m)=(rs+ns+mr,nm)$</span>，得到以 <span class="mx">$(0,1)$</span> 为单位的环，<span class="mx">$r\mapsto(r,0)$</span> 把 <span class="mx">$R$</span> 嵌为<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。若阿贝尔群 <span class="mx">$M$</span> 带结合且双加的 <span class="mx">$R$</span>-作用，则 <span class="mx">$(r,n)v=rv+nv$</span> 使 <span class="mx">$M$</span> 成为<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">含幺模</a>。</p></div></div>
+  <div class="proof"><p>分配律由公式直接得到。对第三个元素 <span class="mx">$(t,k)$</span>，两种结合方式的第一分量都等于 <span class="mx">$rst+nst+mrt+krs+nmt+nks+mkr$</span>；第二分量都是 <span class="mx">$nmk$</span>。</p><p>乘以 <span class="mx">$(0,1)$</span> 保持任意元素。<span class="mx">$(s,m)(r,0)$</span> 与 <span class="mx">$(r,0)(s,m)$</span> 的第二分量为零，故像是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>，嵌入显然单且保乘法。</p><p>对模中元素 <span class="mx">$x$</span>，两次作用与乘积作用展开后都等于 <span class="mx">$r(sx)+n(sx)+m(rx)+nm x$</span>，这里用了原作用的结合性和双加性，<span class="mx">$(0,1)$</span> 作用为恒等。 ∎</p></div>
+  <div class="edge-note"><p>结合环 <span class="mx">$R$</span> 的单位化是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a> <span class="mx" data-mg-linked-tex="R\href{def.module-constructions.html}{\oplus}\href{def.int.html}{\mathbb Z}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-constructions.html&quot;,&quot;target&quot;:&quot;def.module-constructions&quot;},{&quot;href&quot;:&quot;def.int.html&quot;,&quot;target&quot;:&quot;def.int&quot;}]">$R\oplus\mathbb Z$</span>，乘法为 <span class="mx">$(r,n)(s,m)=(rs+ns+mr,nm)$</span>，单位元为 <span class="mx">$(0,1)$</span>。映射 <span class="mx">$r\mapsto(r,0)$</span> 把 <span class="mx">$R$</span> 嵌为双边<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$M$</span> 上结合且双加的 <span class="mx">$R$</span>-作用按 <span class="mx">$(r,n)v=rv+nv$</span> 延拓为<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">含幺模</a>作用。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">94</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g10-prop-maximal-prime-ring">
+  <div class="edge-line"><span class="edge-head"><a href="prop.maximal-prime.html">极大理想是素理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>环的乘法须交换并有异于零的单位元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-thm-localization-prime-correspondence-ring">
+  <div class="edge-line"><span class="edge-head"><a href="thm.localization-prime-correspondence.html">局部化中的理想与素理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部化的源环乘法交换且有单位元，这里明许零环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-module-unital-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="lem.module-unital-decomposition.html">模的幺部分分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>含幺环的单位元作用两次与作用一次相同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-def-finitely-generated-ideal">
+  <div class="edge-line"><span class="edge-head"><a href="def.finitely-generated-ideal.html">有限生成理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>生成元的系数取自含幺交换环，单位元保证每个生成元都在所列集合中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-prop-end-regular-left">
+  <div class="edge-line"><span class="edge-head"><a href="prop.end-regular-left.html">左正则模的自同态环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左正则模以含幺环自身为底集，逆映射在乘法单位元处取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-def-multiplicative-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.multiplicative-subset.html">乘性子集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭合性针对交换环的乘法，所要求的单位元是环的乘法单位元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-def-prime-ideal">
+  <div class="edge-line"><span class="edge-head"><a href="def.prime-ideal.html">素理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>素性在含幺交换环内用两个环元的乘积检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-def-maximal-ideal">
+  <div class="edge-line"><span class="edge-head"><a href="def.maximal-ideal.html">极大理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极大性在含幺交换环的所有真<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>中比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-thm-maximal-ideal-existence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.maximal-ideal-existence.html">极大理想存在定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在含幺交换环中寻找包含给定真<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>的<a class="pn-xlink" data-xlink="def.maximal-ideal" href="def.maximal-ideal.html" title="极大理想">极大理想</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-thm-matrix-ring-two-sided-ideals">
+  <div class="edge-line"><span class="edge-head"><a href="thm.matrix-ring-two-sided-ideals.html">矩阵环的双边理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>矩阵的系数取自含幺环，不要求交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-lem-semisimple-ring-finite-left-ideals">
+  <div class="edge-line"><span class="edge-head"><a href="lem.semisimple-ring-finite-left-ideals.html">半单环分解为有限个极小左理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左自模的标量环是含幺环 <span class="mx">$R$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-thm-ring-first-isomorphism">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ring-first-isomorphism.html">环的第一同构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>源与靶都是含幺环，特别要求靶的单位元不为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-prop-two-sided-maximal-simple-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="prop.two-sided-maximal-simple-quotient.html">双边极大理想与单商环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所取的商来自含幺环，原环的乘法可以不交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-prop-prime-ideal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.prime-ideal.html">素理想与极大理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个判据都要求原环为含幺交换环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-prop-quotient-ring-construction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-ring-construction.html">商环的运算与自然投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.quotient-ring" href="def.quotient-ring.html" title="商环">商环</a>构造不要求单位元，关于非零单位元的结论另要求原环含幺。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-prop-quotient-ring-universal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-ring-universal.html">商环的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一般分解只要求保持环的加法和乘法，含幺时另论保幺性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-local-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.local-ring.html">局部环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在非零含幺环内按双侧可逆性区分单位与非单位。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.principal-domain">
+  <div class="edge-line"><span class="edge-head"><a href="def.principal-ideal.html">主理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里需要交换含幺环，允许有零因子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ringhom-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-hom.html">环同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>环同态是含幺环之间的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-ring.html">商环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商环的加法与乘法来自原环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fp-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.finitely-presented-module.html">有限可表示模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标量取自含幺环，乘法次序固定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fp-ring-crit">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finitely-presented-module-criterion.html">有限可表示模的有限自由表示判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限自由表示使用给定含幺环的左作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.72-ring-to-condensed-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.condensed-ring.html">凝聚态环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各测试截面有结合环运算和单位，此处允许零环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.zmod-ring">
+  <div class="edge-line"><span class="edge-head"><a href="prop.zmod-is-ab.html">Z-模就是阿贝尔群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>代数的乘法满足结合律且有单位元。这里允许<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">零环</a>，其单位元是零。环之间的态射须保幺。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-lagrange-inversion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lagrange-inversion.html">Lagrange 反演公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数取自交换环，只有可逆的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>才能作为除数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-formal-series-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.formal-series-laws.html">形式幂级数的运算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判断可逆性时要求系数环有单位元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-fps">
+  <div class="edge-line"><span class="edge-head"><a href="def.formal-power-series.html">形式幂级数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数取自交换环，逐项加法和卷积乘法只使用环运算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-transpose-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.transpose-laws.html">转置的运算律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.transpose" href="def.transpose.html" title="转置">转置</a>乘积时需要交换每一对系数的乘法次序。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.matrix17-ring-matrix-minor">
+  <div class="edge-line"><span class="edge-head"><a href="def.matrix-minor.html">矩阵的子矩阵与子式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子式在含幺交换环中取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-matrix">
+  <div class="edge-line"><span class="edge-head"><a href="def.matrix.html">矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>矩阵条目取自同一含幺环，行列相乘要按原次序使用环乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.det-block-triangular-ring">
+  <div class="edge-line"><span class="edge-head"><a href="prop.det-block-triangular.html">分块三角矩阵的行列式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数环含幺且乘法交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-polyring">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial-ring.html">多项式环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>多项式的加法与卷积乘法使 <span class="mx">$K[x]$</span> 成为交换环，乘法单位元是常数多项式 <span class="mx">$1$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-polynomial">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial.html">一元多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数属于同一个非零<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>。首项系数等于这个环的单位元时称为首一，并不要求一般首项系数可逆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q06.multilinear-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.multilinear-map.html">多线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数环取交换含幺环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-to-field-rules">
+  <div class="edge-line"><span class="edge-head"><a href="prop.field-rules.html">环与域的基本等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从分配律与加法逆元推出零和负号的乘法规则。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-to-power-rules">
+  <div class="edge-line"><span class="edge-head"><a href="prop.power-rules.html">指数律与幂的单调性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先在环中讨论非负<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>次幂。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-to-binomial">
+  <div class="edge-line"><span class="edge-head"><a href="thm.binomial.html">二项式定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在环中展开时需要两个加数彼此交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-integer-power">
+  <div class="edge-line"><span class="edge-head"><a href="def.power.html">整数幂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>零次幂与递推分别使用环的单位元和乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adic75-ring-to-ring-valuation">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-valuation.html">交换环上的赋值</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>赋值的定义域为含幺交换环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adic75-ring-to-valuation-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.valuation-ring.html">赋值环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对域中非零元素的逆施加子环归属条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adic75-ring-to-integral-closure-in-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-closure-in-ring.html">环中的整闭包</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>整闭包在含同一单位元的交换子环之间定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-huber">
+  <div class="edge-line"><span class="edge-head"><a href="def.discrete-huber-pair.html">离散 Huber 对</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Huber 对的第一步是一个<strong>环</strong> <span class="mx">$A$</span>；整闭子环 <span class="mx">$A^+$</span> 是在它里面挑「有界元」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dual-koszul-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.koszul-complex.html">Koszul 复形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Koszul 复形以交换含幺环为基底。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dual-core-1">
+  <div class="edge-line"><span class="edge-head"><a href="def.regular-sequence.html">正则序列</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐次取交换环的模商。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.m77-rework-ring-bimodule">
+  <div class="edge-line"><span class="edge-head"><a href="def.bimodule.html">双模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左右标量分别取含幺环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.m77-rework-ring-balanced-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.balanced-map.html">平衡双加性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定含幺标量环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.m77-rework-ring-module-dual">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-dual.html">模的代数对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>到含幺正则模的对偶。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.m77-rework-ring-exterior-algebra-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.exterior-algebra-module.html">交换环上模的外代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底环是交换含幺环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.m77-rework-ring-tensor-algebra-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-algebra-module.html">模的张量代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底环是交换含幺环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.scalarres-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.scalar-restriction.html">标量限制</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标量限制沿含幺环同态 <span class="mx">$f : R \to S$</span> 改变标量作用，保留下垫加法群。若 <span class="mx">$f$</span> 是恒等映射，则模结构不变。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q20-ring-tensor-symmetry">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-symmetry.html">交换环上张量积的对称律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对称律仅在此处的交换含幺环上断言。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.014">
+  <div class="edge-line"><span class="edge-head"><a href="prop.invariants-evaluation.html">不变量函子的表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原系数是交换<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.032">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-average-acyclic.html">平均法消去高次群上同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群阶在系数环中可逆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.036">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-ring-inversion.html">群环取逆与反环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环">群环</a>及<a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.html" title="反环">反环</a>的系数环含幺。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.040">
+  <div class="edge-line"><span class="edge-head"><a href="def.g-module.html">群模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模的系数为交换<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.043">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-cohomology.html">群上同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指定固定交换含幺系数环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.047">
+  <div class="edge-line"><span class="edge-head"><a href="def.bar-resolution.html">标准消解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环">群环</a>系数是交换<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.050">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-cohom-compute.html">用标准消解计算群上同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数环固定为交换<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.group-ring-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-ring.html">群环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群环同时是环：系数取自环 <span class="mx">$R$</span>，加法与数乘都按 <span class="mx">$R$</span> 逐项做。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.107-ring-to-p-adic-integers-ring">
+  <div class="edge-line"><span class="edge-head"><a href="prop.p-adic-integers-ring.html">p 进整数构成子环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭包内的加法、乘法和取负保持其中元素，且含有单位元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e121.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.zmodn.html">剩余类环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mathbb{Z}/n\mathbb{Z}$</span> 是环：加法、乘法、单位元全由 <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb{Z}$</span></a> 的运算导出，环公理逐条继承。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r104-ring-for-domain-cancellation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.domain-cancellation.html">整环的消去律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等价命题先假定非零交换含幺环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r104-ring-for-comaximal-unit">
+  <div class="edge-line"><span class="edge-head"><a href="prop.comaximal-unit.html">互素理想的单位分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所讨论的理想属于交换含幺环，且结论用其乘法的单位元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r104-ring-for-ring-unit">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-unit.html">环的可逆元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可逆元在含幺环中定义，要求与逆元的两个乘积都等于乘法单位元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e127.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.int-domain.html">整环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在 <a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">环</a> 的基础上，整环要求交换、含幺、非零且无零因子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-frobenius-endomorphism">
+  <div class="edge-line"><span class="edge-head"><a href="prop.frobenius-endomorphism.html">Frobenius 同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>乘法交换保证 <span class="mx">$(ab)^p=a^pb^p$</span>，单位元则用于表述 <span class="mx">$p\cdot1_A=0$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.simple-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.simple-algebra.html">单代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单代数的乘法结合且含幺，因而可讨论底环的双边<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.alg-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebra-over-ring.html">环上的代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基环 <span class="mx">$R$</span> 是交换含幺环，代数自身的乘法另行指定，可以不满足结合律。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-atlas.dep.ring-rng">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-rings.html">环范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mathbf{Rng}$</span> 的对象按 <a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">环</a> 的约定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-atlas.dep.ring-alg">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-algebras.html">R-代数范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$R$</span> 是环，代数对象带环结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-atlas.dep.ring-mod">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-category.html">模范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$R\text{-}\mathbf{Mod}$</span> 的对象是 <span class="mx">$R$</span>-模，<span class="mx">$R$</span> 是环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-atlas.module-properties.ring">
+  <div class="edge-line"><span class="edge-head"><a href="prop.module-category-properties.html">模范畴的正合性与生成元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数环要求含幺，乘法无需交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.ideal-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.ideal.html">理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>理想是<strong>环</strong>的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，且对乘法吸收。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.module-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.module.html">模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模是<strong>环</strong>在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>上的作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.freyd-module">
+  <div class="edge-line"><span class="edge-head"><a href="thm.freyd-mitchell.html">Freyd–Mitchell 嵌入定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标<a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">模范畴</a>以某个含幺环为系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.ringloc-ring">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ring-localization.html">交换环局部化的单对象范畴解释</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交换环的乘法给出单对象<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的复合，单位元给出恒等态射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.ringtensor-ring">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>说的是<strong>交换环</strong><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.boolring-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.boolean-ring.html">布尔环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>布尔环首先是<strong>环</strong>，只是每个元素都幂等。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-intring">
+  <div class="edge-line"><span class="edge-head"><a href="thm.int-ring.html">ℤ 是交换整环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>环定理把环结构赋予整数集；整数集本身不是环定义的一部分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-matrixring">
+  <div class="edge-line"><span class="edge-head"><a href="thm.matrix-ring.html">M_n(K) 是环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>矩阵环定理把环结构赋予矩阵集；矩阵集本身不是环定义的一部分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-45c04b19b79d88e3b9d3">
+  <div class="edge-line"><span class="edge-head"><a href="def.noetherian-ring.html">Noether 环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>此处对含单位的交换环规定 Noether 条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-75b48f71c5c1209d28e1">
+  <div class="edge-line"><span class="edge-head"><a href="prop.noetherian-acc.html">Noether 环的升链判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据的适用范围是含单位交换环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-division-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.division-ring.html">除环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>除环是特殊的含幺环</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-polynomial-ring-over-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial-ring-over-ring.html">交换环上的多项式环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数环的加法用于合并同次项，乘法与有限求和共同给出卷积系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-gaussian-integer-norm">
+  <div class="edge-line"><span class="edge-head"><a href="def.gaussian-integer-norm.html">Gauss 整数及其范数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>高斯<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>沿用<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>的加法与乘法，实部和虚部都限制为整数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-field-iff-trivial-ideals">
+  <div class="edge-line"><span class="edge-head"><a href="prop.field-iff-trivial-ideals.html">域的理想判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设环交换、有单位元且非零，以排除零环满足<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>条件的例外。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-exterior-power-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.exterior-power-module.html">交换环上模的外幂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数环交换，使同一个模可按相同的标量作用反复作<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">张量积</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-ring-to-center">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-center.html">环的中心</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>中心由与给定环中每个元素乘法交换的元素组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-ring-to-center-subring">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ring-center-subring.html">环的中心是交换子环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子环继承原环的减法、乘法、分配与结合，并共用单位元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-simple-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.simple-ring.html">单环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单环是附加<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>条件的含幺环，因而非零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-for-ring-localization">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-localization.html">交换环的局部化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分子取自有乘法单位元的交换环，分母取自其中的<a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.html" title="乘性子集">乘性子集</a>，允许底环为零环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-commutative-ring-localization">
+  <div class="edge-line"><span class="edge-head"><a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分式等价类须在分式加法与乘法下满足环公理，允许所得环为零环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-opposite-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.opposite-ring.html">反环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保持原环的加法不变，只对调乘法中两个因子的次序。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ring-ring-unitization">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ring-unitization.html">非含幺环的单位化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原环可无单位，添加<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>分量后须检验结合律与新单位元的作用。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.binary-operation-for-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.binary-operation.html">二元运算</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>加法和乘法都从底集的有序对取值，并且结果仍在底集中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.ring-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group.html">阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>环的加法部分是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Dummit &amp; Foote, Abstract Algebra, 3rd ed., §7.1, Basic Definitions and Examples</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">5 条</span></h2><ul class="hooks"><li><span class="q">除以零</span><span class="also">也看 <a href="def.field.html">域</a></span></li><li><span class="q">为什么不能除以零</span><span class="also">也看 <a href="def.field.html">域</a></span></li><li><span class="q">什么是环</span><span class="also">也看 <a href="def.ideal.html">理想</a>、<a href="def.field.html">域</a></span></li><li><span class="q">什么是模</span><span class="also">也看 <a href="def.module.html">模</a>、<a href="def.abelian-category.html">阿贝尔范畴</a></span></li><li><span class="q">群和环到底差在哪</span><span class="also">也看 <a href="def.group.html">群</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">44 个</span></h2><ul class="sibs"><li><a href="def.field.html">域</a><span class="lay">layer 7</span></li><li><a href="def.characteristic.html">域的特征</a><span class="lay">layer 8</span></li><li><a href="def.ideal.html">理想</a><span class="lay">layer 8</span></li><li><a href="def.multiplicative-subset.html">乘性子集</a><span class="lay">layer 8</span></li><li><a href="def.opposite-ring.html">反环</a><span class="lay">layer 8</span></li><li><a href="def.ordered-field.html">有序域</a><span class="lay">layer 8</span></li><li><a href="def.ring-center.html">环的中心</a><span class="lay">layer 8</span></li><li><a href="def.ring-hom.html">环同态</a><span class="lay">layer 8</span></li><li><a href="def.division-ring.html">除环</a><span class="lay">layer 9</span></li><li><a href="def.finitely-generated-ideal.html">有限生成理想</a><span class="lay">layer 9</span></li><li><a href="def.ideal-extension-contraction.html">理想的扩张与收缩</a><span class="lay">layer 9</span></li><li><a href="def.ideal-sum-product.html">理想的和与积</a><span class="lay">layer 9</span></li><li><a href="def.local-ring.html">局部环</a><span class="lay">layer 9</span></li><li><a href="def.maximal-ideal.html">极大理想</a><span class="lay">layer 9</span></li><li><a href="def.prime-ideal.html">素理想</a><span class="lay">layer 9</span></li><li><a href="def.principal-ideal.html">主理想</a><span class="lay">layer 9</span></li><li><a href="def.simple-ring.html">单环</a><span class="lay">layer 9</span></li><li><a href="prop.field-domain.html">域是整环</a><span class="lay">layer 9</span></li><li><a href="prop.ring-center-subring.html">环的中心是交换子环</a><span class="lay">layer 9</span></li><li><a href="prop.ring-kernel-image.html">环同态的核与像</a><span class="lay">layer 9</span></li><li><a href="lem.center-simple-ring-field.html">单环的中心是域</a><span class="lay">layer 10</span></li><li><a href="prop.end-regular-left.html">左正则模的自同态环</a><span class="lay">layer 10</span></li><li><a href="prop.ideal-basic.html">理想的交、和、积</a><span class="lay">layer 10</span></li><li><a href="thm.maximal-ideal-existence.html">极大理想存在定理</a><span class="lay">layer 10</span></li><li><a href="lem.semisimple-ring-finite-left-ideals.html">半单环分解为有限个极小左理想</a><span class="lay">layer 12</span></li><li><a href="thm.matrix-ring-two-sided-ideals.html">矩阵环的双边理想</a><span class="lay">layer 12</span></li><li><a href="def.ring-localization.html">交换环的局部化</a><span class="lay">layer 15</span></li><li><a href="def.field-of-fractions.html">分式域</a><span class="lay">layer 16</span></li><li><a href="def.quotient-ring.html">商环</a><span class="lay">layer 16</span></li><li><a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a><span class="lay">layer 16</span></li><li><a href="prop.ring-unitization.html">非含幺环的单位化</a><span class="lay">layer 16</span></li><li><a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a><span class="lay">layer 17</span></li><li><a href="prop.ring-localization.html">交换环局部化的单对象范畴解释</a><span class="lay">layer 17</span></li><li><a href="lem.field-hom-injective.html">保单位域同态为单射</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-ring-construction.html">商环的运算与自然投影</a><span class="lay">layer 20</span></li><li><a href="prop.prime-subfield.html">域的特征与素域分类</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ideal-correspondence.html">商环的理想对应</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ring-universal.html">商环的泛性质</a><span class="lay">layer 21</span></li><li><a href="prop.frobenius-endomorphism.html">Frobenius 同态</a><span class="lay">layer 22</span></li><li><a href="prop.prime-ideal.html">素理想与极大理想</a><span class="lay">layer 22</span></li><li><a href="prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a><span class="lay">layer 22</span></li><li><a href="prop.two-sided-maximal-simple-quotient.html">双边极大理想与单商环</a><span class="lay">layer 22</span></li><li><a href="thm.ring-first-isomorphism.html">环的第一同构定理</a><span class="lay">layer 22</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.ring">在星图里打开「环」</a>　·　
+      <a href="../browse/algebra.ring-structure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.ring.md">Markdown 原文</a>　·　
+      <a href="def.ring.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.ring</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

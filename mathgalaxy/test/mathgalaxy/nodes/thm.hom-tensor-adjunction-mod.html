@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>\operatorname{Hom}(M \otimes_{R} N, P) \cong \operatorname{Hom}(M, \operatorname{Hom}(N, P))（Hom-Tensor Adjunction） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 是交换含幺环， M,N,P 是 R -模。存在自然同构 HomR(M⊗R N,P)≅HomR(M,HomR(N,P)), f↦(m↦(n↦ f(m⊗ n))). 固定第二变量，得到模范畴中的伴随 (-)⊗R N⊣HomR(N,-). · English: Hom-Tensor Adjunction">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.hom-tensor-adjunction-mod.html">
+<link rel="alternate" type="text/markdown" href="thm.hom-tensor-adjunction-mod.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.hom-tensor-adjunction-mod.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.hom-tensor-adjunction-mod.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.hom-tensor-adjunction-mod.html">
+<link rel="alternate" hreflang="x-default" href="thm.hom-tensor-adjunction-mod.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="\operatorname{Hom}(M \otimes_{R} N, P) \cong \operatorname{Hom}(M, \operatorname{Hom}(N, P))（Hom-Tensor Adjunction） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 是交换含幺环， M,N,P 是 R -模。存在自然同构 HomR(M⊗R N,P)≅HomR(M,HomR(N,P)), f↦(m↦(n↦ f(m⊗ n))). 固定第二变量，得到模范畴中的伴随 (-)⊗R N⊣HomR(N,-). · English: Hom-Tensor Adjunction">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.hom-tensor-adjunction-mod.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.hom-tensor-adjunction-mod.html#concept","name":"张量与内同态的伴随","alternateName":"Hom-Tensor Adjunction","description":"设 R 是交换含幺环， M,N,P 是 R -模。存在自然同构 HomR(M⊗R N,P)≅HomR(M,HomR(N,P)), f↦(m↦(n↦ f(m⊗ n))). 固定第二变量，得到模范畴中的伴随 (-)⊗R N⊣HomR(N,-).","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.hom-tensor-adjunction-mod.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 同调代数, 张量积, 伴随, 内同态"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"模的张量积与标量限制","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html"},{"@type":"ListItem","position":4,"name":"张量与内同态的伴随","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.hom-tensor-adjunction-mod.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">张量与内同态的伴随</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.hom-tensor-adjunction-mod.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>张量与内同态的伴随<span class="en" lang="en">Hom-Tensor Adjunction</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.hom-tensor-adjunction-mod">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.hom-tensor-adjunction-mod.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full"><span class="mx">$\operatorname{Hom}(M \otimes_{R} N, P) \cong \operatorname{Hom}(M, \operatorname{Hom}(N, P))$</span></p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 23</li><li>同调代数</li><li>模的张量积与标量限制</li></ul>
+    <p class="idline"><code>thm.hom-tensor-adjunction-mod</code> · 定理 · 同调代数 · 张量积 · 伴随 · 内同态</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>，<span class="mx">$M,N,P$</span> 是 <span class="mx">$R$</span>-模。存在<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$\operatorname{Hom}_R(M\otimes_R N,P)\cong\operatorname{Hom}_R(M,\operatorname{Hom}_R(N,P)),\qquad f\mapsto(m\mapsto(n\mapsto f(m\otimes n))).$$</div><p>固定第二变量，得到<a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">模范畴</a>中的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">伴随</a></p><div class="mx mx-d">$$(-)\otimes_R N\dashv\operatorname{Hom}_R(N,-).$$</div>
+  </section>
+
+  <section class="sec"><h2>一般结论</h2><a href="thm.hom-tensor-adjunction-ring-hom.html">沿环同态的 Hom–张量伴随</a></section><section class="sec"><h2>特例</h2><a href="prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a></section>
+<section class="sec notes"><h2>说明</h2><p>此处两个 <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">Hom</a> 都在<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换环</a>的<a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">模范畴</a>中取，<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>还保留<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">模结构</a>。若只要求加法群同构，可用 <a class="pn-xlink" data-xlink="thm.balanced-hom-tensor-adjunction" href="thm.balanced-hom-tensor-adjunction.html" title="双模的张量与 Hom 伴随">双模的张量与 Hom 伴随</a> 中的双模版本。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$R$</span> be a commutative unital ring and <span class="mx">$M,N,P$</span> be <span class="mx">$R$</span>-modules. There is a natural isomorphism</p><div class="mx mx-d">$$\operatorname{Hom}_R(M\otimes_R N,P)\cong\operatorname{Hom}_R(M,\operatorname{Hom}_R(N,P)),\qquad f\mapsto(m\mapsto(n\mapsto f(m\otimes n))).$$</div><p>Fixing the second variable gives an adjunction of module categories</p><div class="mx mx-d">$$(-)\otimes_R N\dashv\operatorname{Hom}_R(N,-).$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>Both <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom">Hom</a> objects here are taken in the category of modules over a commutative ring, and the isomorphism preserves the module structure. If only an isomorphism of additive groups is needed, use the bimodule version in <a class="pn-xlink" data-xlink="thm.balanced-hom-tensor-adjunction" href="thm.balanced-hom-tensor-adjunction.en.html" title="Tensor–Hom adjunction for bimodules">Tensor–Hom adjunction for bimodules</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.tensor-hom-adjunction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.tensor-universal-property.html">张量积的万有性质</a> <span class="arrow">⟹</span> <a href="prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.tensor-hom-adjunction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将模的张量与 Hom 伴随限制到域</div>
+<div data-conclusion="prop.tensor-hom-adjunction"><strong>结论</strong><div lang="zh-CN"><p>固定域 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span>。对一切 <span class="mx">$K$</span>-向量空间 <span class="mx">$W, U$</span> 有自然同构</p><div class="mx mx-d" data-mg-linked-tex="\href{def.linear-hom-functor.html}{\operatorname{Hom}_K}(\href{def.tensor-product-vs.html}{W \otimes V},\ U) \;\cong\; \href{def.linear-hom-functor.html}{\operatorname{Hom}_K}\bigl( W,\ \href{def.linear-hom-functor.html}{\operatorname{Hom}_K}(V, U) \bigr)" data-mg-part-links="[{&quot;href&quot;:&quot;def.linear-hom-functor.html&quot;,&quot;target&quot;:&quot;def.linear-hom-functor&quot;},{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;},{&quot;href&quot;:&quot;def.linear-hom-functor.html&quot;,&quot;target&quot;:&quot;def.linear-hom-functor&quot;},{&quot;href&quot;:&quot;def.linear-hom-functor.html&quot;,&quot;target&quot;:&quot;def.linear-hom-functor&quot;}]">$$\operatorname{Hom}_K(W \otimes V,\ U) \;\cong\; \operatorname{Hom}_K\bigl( W,\ \operatorname{Hom}_K(V, U) \bigr)$$</div><p>即<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$(-) \otimes V$</span> 是 <span class="mx">$\operatorname{Hom}(V, -)$</span> 的<strong><a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a></strong>：</p><div class="mx mx-d" data-mg-linked-tex="(-) \otimes_K V \;\dashv\; \href{def.linear-hom-functor.html}{\operatorname{Hom}_K}(V, -)" data-mg-part-links="[{&quot;href&quot;:&quot;def.linear-hom-functor.html&quot;,&quot;target&quot;:&quot;def.linear-hom-functor&quot;}]">$$(-) \otimes_K V \;\dashv\; \operatorname{Hom}_K(V, -)$$</div></div></div>
+  <div class="proof"><p>在<a class="pn-xlink" data-xlink="thm.hom-tensor-adjunction-mod" href="thm.hom-tensor-adjunction-mod.html" title="张量与内同态的伴随">模的伴随同构</a>中取 <span class="mx">$R=K$</span>、<span class="mx">$M=W$</span>、<span class="mx">$N=V$</span>、<span class="mx">$P=U$</span>。<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>正是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。经<a class="pn-xlink" data-xlink="thm.tensor-universal-property" href="thm.tensor-universal-property.html" title="张量积的万有性质">张量积万有性质</a>给出的保<a class="pn-xlink" data-xlink="def.tensor-product-vs" href="def.tensor-product-vs.html" title="张量积（向量空间）">纯张量</a>同构，<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">模的张量积</a>可换为按基构造的空间，故对应仍为 <span class="mx">$f\mapsto(w\mapsto(v\mapsto f(w\otimes v)))$</span>。</p><p>给定线性映射 <span class="mx">$a:W'\to W$</span>、<span class="mx">$b:U\to U'$</span>，万有性质给出 <span class="mx">$a\otimes 1_V:w'\otimes v\mapsto a(w')\otimes v$</span>。由纯张量张成，恒等映射与复合在张量化后分别保持恒等与复合，因而这确实给出<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。将 <span class="mx">$b\circ f\circ(a\otimes 1_V)$</span> 代入上式，所得映射在 <span class="mx">$w',v$</span> 处取值为 <span class="mx">$b(f(a(w')\otimes v))$</span>，恰是先作对应再分别预合成与后合成的结果。故对应对两个变量自然。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.watts">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.tensor-right-exact.html">张量函子右正合</a> <span class="plus">+</span> <a href="def.exact-functor.html">正合函子</a> <span class="plus">+</span> <a href="thm.right-adjoint-preserves-limits.html">伴随保极限与余极限</a> <span class="arrow">⟹</span> <a href="thm.watts.html">张量函子的刻画</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.watts.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由秩一自由模的比较映射诱导余核同构</div>
+<div data-conclusion="thm.watts"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>。若 <span class="mx">$R$</span>-线性<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$F:R\text{-}\mathbf{Mod}\to R\text{-}\mathbf{Mod}$</span> <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">右正合</a>且保持任意直和，则有关于 <span class="mx">$M$</span> 的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$M\otimes_R F(R)\xrightarrow{\ \sim\ }F(M),\qquad m\otimes y\longmapsto F(\rho_m)(y),$$</div><p>其中 <span class="mx">$\rho_m:R\to M$</span> 由 <span class="mx">$r\mapsto rm$</span> 给出。</p></div></div>
+  <div class="proof"><p>令 <span class="mx">$P=F(R)$</span>。映射 <span class="mx">$M\to\operatorname{Hom}_R(P,F(M))$</span> 把 <span class="mx">$m$</span> 送到 <span class="mx">$F(\rho_m)$</span>。因 <span class="mx">$\rho_{am+bm'}=a\rho_m+b\rho_{m'}$</span> 且 <span class="mx">$F$</span> 是 <span class="mx">$R$</span>-线性的，这个映射线性。由 <a class="pn-xlink" data-xlink="thm.hom-tensor-adjunction-mod" href="thm.hom-tensor-adjunction-mod.html" title="张量与内同态的伴随">张量与内同态的伴随</a> 的伴随，它对应于陈述中的 <span class="mx">$\tau_M:M\otimes_R P\to F(M)$</span>。任意 <span class="mx">$h:M\to N$</span> 都满足 <span class="mx">$h\rho_m=\rho_{h(m)}$</span>，故 <span class="mx">$\tau$</span> 自然。</p><p><span class="mx">$\tau_R$</span> 将 <span class="mx">$r\otimes y$</span> 送到 <span class="mx">$ry$</span>，逆为 <span class="mx">$y\mapsto1\otimes y$</span>。由 <a class="pn-xlink" data-xlink="thm.right-adjoint-preserves-limits" href="thm.right-adjoint-preserves-limits.html" title="伴随保极限与余极限">伴随保极限与余极限</a> 的对偶结论，张量<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>作为左伴随保持直和，<span class="mx">$F$</span> 按假设也保持直和。对每个直和含入用自然性，得到 <span class="mx">$\tau_{R^{(I)}}$</span> 就是各个 <span class="mx">$\tau_R$</span> 的直和，因而是同构。</p><p>取以 <span class="mx">$M$</span> 的元素为基的自由模映满 <span class="mx">$M$</span>，再取以核的元素为基的自由模映满该核，得到正合列</p><div class="mx mx-d">$$R^{(J)}\xrightarrow{u}R^{(I)}\longrightarrow M\longrightarrow0.$$</div><p>分别施以 <span class="mx">$-\otimes_R P$</span> 和 <span class="mx">$F$</span>。由 <a class="pn-xlink" data-xlink="prop.tensor-right-exact" href="prop.tensor-right-exact.html" title="张量函子右正合">张量函子右正合</a> 与题设，两行都右正合，且前两项的同构把 <span class="mx">$\operatorname{im}(u\otimes1)$</span> 映到 <span class="mx">$\operatorname{im}F(u)$</span>。取商得到的同构由自然性正是 <span class="mx">$\tau_M$</span>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.hom-tensor-adjunction-mod">
+  <div class="edge-line"><span class="edge-head"><a href="prop.module-tensor-universal.html">张量积对双线性映射万有</a>、<a href="prop.tensor-bifunctor.html">张量积的双函子性与逐变量加法性</a>、<a href="def.adjoint.html">伴随函子</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.hom-tensor-adjunction-mod.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将双线性映射写成取值于 Hom 的线性映射</div>
+<div data-conclusion="thm.hom-tensor-adjunction-mod"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>，<span class="mx">$M,N,P$</span> 是 <span class="mx">$R$</span>-模。存在<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$\operatorname{Hom}_R(M\otimes_R N,P)\cong\operatorname{Hom}_R(M,\operatorname{Hom}_R(N,P)),\qquad f\mapsto(m\mapsto(n\mapsto f(m\otimes n))).$$</div><p>固定第二变量，得到<a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">模范畴</a>中的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">伴随</a></p><div class="mx mx-d">$$(-)\otimes_R N\dashv\operatorname{Hom}_R(N,-).$$</div></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>上，由 <a class="pn-xlink" data-xlink="prop.module-tensor-universal" href="prop.module-tensor-universal.html" title="张量积对双线性映射万有">张量积对双线性映射万有</a>，<span class="mx">$f$</span> 唯一对应<a class="pn-xlink" data-xlink="prop.module-tensor-universal" href="prop.module-tensor-universal.html" title="张量积对双线性映射万有">双线性映射</a> <span class="mx">$B(m,n)=f(m\otimes n)$</span>。令 <span class="mx">$g(m)(n)=B(m,n)$</span>。第二变量线性使 <span class="mx">$g(m)$</span> 属于 <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态"><span class="mx">$\operatorname{Hom}_R(N,P)$</span></a>，第一变量线性使 <span class="mx">$g$</span> 线性。反向由 <span class="mx">$g$</span> 逐点求值得到双线性映射，再恢复 <span class="mx">$f$</span>。两个对应互逆并逐点保持加法与标量乘法。</p><p>对同态 <span class="mx">$a:M'\to M$</span>、<span class="mx">$b:N'\to N$</span>、<span class="mx">$c:P\to P'$</span>，由<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">张量积</a>的双<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>性，映射 <span class="mx">$c\circ f\circ(a\otimes b)$</span> 对应于 <span class="mx">$m'\mapsto c\circ g(a(m'))\circ b$</span>，因为在 <span class="mx">$n'$</span> 处两者的值同为 <span class="mx">$c(f(a(m')\otimes b(n')))$</span>。故<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>自然，固定 <span class="mx">$N$</span> 即得伴随。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.natural-transformation-to-hom-tensor-adjunction-mod">
+  <div class="edge-line"><span class="edge-head"><a href="def.natural-transformation.html">自然变换</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构与两个源模上的预合成和目标模上的后合成交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tensor-module-to-hom-tensor-adjunction-mod">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-module.html">张量积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左侧同态的定义域是两个模的张量积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-hom-to-hom-tensor-adjunction-mod">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-hom.html">模同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两侧的 Hom 取<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>并逐点运算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adjoint-to-hom-tensor-adjunction-mod">
+  <div class="edge-line"><span class="edge-head"><a href="def.adjoint.html">伴随函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定第二个模后，自然同构给出伴随。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-thm-hom-tensor-adjunction-mod">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随在交换环上的模范畴中成立。两侧的同态集按逐点加法都是 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的对象，伴随同构也保持加法。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>The Stacks Project, Commutative Algebra, Tag 00DE</li><li>Cartan–Eilenberg, Homological Algebra, Chapter II, adjoint associativity of Hom and tensor</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">46 个</span></h2><ul class="sibs"><li><a href="def.annihilator-element.html">模元素的零化子</a><span class="lay">layer 9</span></li><li><a href="def.balanced-map.html">平衡双加性映射</a><span class="lay">layer 9</span></li><li><a href="def.finitely-generated-module.html">有限生成模</a><span class="lay">layer 9</span></li><li><a href="def.torsion-element.html">挠元</a><span class="lay">layer 9</span></li><li><a href="def.bimodule.html">双模</a><span class="lay">layer 10</span></li><li><a href="def.module-dual.html">模的代数对偶</a><span class="lay">layer 10</span></li><li><a href="def.scalar-restriction.html">标量限制</a><span class="lay">layer 10</span></li><li><a href="def.simple-module.html">单模</a><span class="lay">layer 10</span></li><li><a href="prop.annihilator-element-ideal.html">元素的零化子是左理想</a><span class="lay">layer 10</span></li><li><a href="def.module-internal-direct-sum.html">模的内直和</a><span class="lay">layer 11</span></li><li><a href="def.semisimple-module.html">半单模</a><span class="lay">layer 11</span></li><li><a href="prop.hom-bimodule-source-action.html">源双模在 Hom 上的作用</a><span class="lay">layer 11</span></li><li><a href="prop.hom-bimodule-target-action.html">目标双模在 Hom 上的作用</a><span class="lay">layer 11</span></li><li><a href="prop.scalar-restriction-fg.html">标量限制保持有限生成</a><span class="lay">layer 11</span></li><li><a href="prop.hom-fg-direct-sum.html">有限生成模的 Hom 与直和交换</a><span class="lay">layer 12</span></li><li><a href="thm.schur-lemma-simple-modules.html">单模的 Schur 引理</a><span class="lay">layer 12</span></li><li><a href="def.finitely-presented-module.html">有限可表示模</a><span class="lay">layer 13</span></li><li><a href="prop.scalar-restriction-exact.html">标量限制的正合性</a><span class="lay">layer 15</span></li><li><a href="def.tensor-module.html">张量积</a><span class="lay">layer 16</span></li><li><a href="def.scalar-extension.html">标量扩张</a><span class="lay">layer 17</span></li><li><a href="def.tensor-algebra-module.html">模的张量代数</a><span class="lay">layer 17</span></li><li><a href="ex.rational-tensor-torsion-zero.html">有理数与 Q/Z 的张量积为零</a><span class="lay">layer 17</span></li><li><a href="def.exterior-algebra-module.html">交换环上模的外代数</a><span class="lay">layer 18</span></li><li><a href="prop.fg-module-base-change.html">有限生成模的标量扩张仍有限生成</a><span class="lay">layer 18</span></li><li><a href="prop.fraction-field-submodule-dual.html">分式域子模的对偶</a><span class="lay">layer 18</span></li><li><a href="prop.semisimple-middle-exact-sequence-splits.html">中间项半单的短正合列分裂</a><span class="lay">layer 20</span></li><li><a href="prop.balanced-tensor-universal.html">平衡映射的万有性质</a><span class="lay">layer 21</span></li><li><a href="thm.semisimple-iff-direct-sum-of-simples.html">半单模等价于单子模的直和</a><span class="lay">layer 21</span></li><li><a href="cor.tensor-quotient.html">商环与模的张量积</a><span class="lay">layer 22</span></li><li><a href="prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-associativity.html">双模张量积的结合律</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-bifunctor.html">张量积的双函子性与逐变量加法性</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-symmetry.html">交换环上张量积的对称律</a><span class="lay">layer 22</span></li><li><a href="thm.hom-tensor-adjunction-ring-hom.html">沿环同态的 Hom–张量伴随</a><span class="lay">layer 22</span></li><li><a href="cor.tensor-two-quotient-rings.html">两个商环的张量积</a><span class="lay">layer 23</span></li><li><a href="prop.finitely-presented-module-criterion.html">有限可表示模的有限自由表示判据</a><span class="lay">layer 23</span></li><li><a href="prop.scalar-extension-coproduct.html">纤维余积与基变换</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-algebra-universal.html">张量代数的万有性质</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-preserves-direct-sums.html">张量积保持直和</a><span class="lay">layer 23</span></li><li><a href="thm.balanced-hom-tensor-adjunction.html">双模的张量与 Hom 伴随</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-algebra-components.html">外代数的齐次分量与万有性质</a><span class="lay">layer 24</span></li><li><a href="prop.module-dual-tensor-hom.html">对偶张量到 Hom 的自然映射</a><span class="lay">layer 24</span></li><li><a href="prop.tensor-unit.html">张量积的左右单位同构</a><span class="lay">layer 24</span></li><li><a href="cor.finite-free-tensor-dual.html">有限投射模张量积的对偶</a><span class="lay">layer 25</span></li><li><a href="prop.tensor-functor-properties.html">张量积的函子性质</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.hom-tensor-adjunction-mod">在星图里打开「张量与内同态的伴随」</a>　·　
+      <a href="../browse/hom.module.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.hom-tensor-adjunction-mod.md">Markdown 原文</a>　·　
+      <a href="thm.hom-tensor-adjunction-mod.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.hom-tensor-adjunction-mod</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

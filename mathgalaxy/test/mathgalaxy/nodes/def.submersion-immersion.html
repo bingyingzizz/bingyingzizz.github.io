@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>浸入 / 淹没 / 嵌入（Immersion, Submersion and Embedding） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 U ⊆ ℝ^n 开， f : U → ℝ^m 是 C^1 ， a ∈ U 。 f 在 a 是浸入，当且仅当 Df(a) 是单射（等价地 rank Df(a) = n ≤ m ）； f 在 a 是淹没，当且仅当 Df(a) 是满射（等价地 rank Df(a) = m ≤ n ）； f 是嵌入，当且仅当它是浸入… · English: Immersion, Submersion and Embedding">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.submersion-immersion.html">
+<link rel="alternate" type="text/markdown" href="def.submersion-immersion.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.submersion-immersion.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.submersion-immersion.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.submersion-immersion.html">
+<link rel="alternate" hreflang="x-default" href="def.submersion-immersion.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="浸入 / 淹没 / 嵌入（Immersion, Submersion and Embedding） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 U ⊆ ℝ^n 开， f : U → ℝ^m 是 C^1 ， a ∈ U 。 f 在 a 是浸入，当且仅当 Df(a) 是单射（等价地 rank Df(a) = n ≤ m ）； f 在 a 是淹没，当且仅当 Df(a) 是满射（等价地 rank Df(a) = m ≤ n ）； f 是嵌入，当且仅当它是浸入… · English: Immersion, Submersion and Embedding">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.submersion-immersion.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.submersion-immersion.html#concept","name":"浸入 / 淹没 / 嵌入","alternateName":"Immersion, Submersion and Embedding","description":"设 U ⊆ ℝ^n 开， f : U → ℝ^m 是 C^1 ， a ∈ U 。 f 在 a 是浸入，当且仅当 Df(a) 是单射（等价地 rank Df(a) = n ≤ m ）； f 在 a 是淹没，当且仅当 Df(a) 是满射（等价地 rank Df(a) = m ≤ n ）； f 是嵌入，当且仅当它是浸入…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.submersion-immersion.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.submersion-immersion","keywords":"定义, 微积分, 流形"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"多元微分","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.multivariable.html"},{"@type":"ListItem","position":4,"name":"浸入 / 淹没 / 嵌入","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.submersion-immersion.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.multivariable.html">多元微分</a><span class="sep">›</span><span aria-current="page">浸入 / 淹没 / 嵌入</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.submersion-immersion.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>浸入 / 淹没 / 嵌入<span class="en" lang="en">Immersion, Submersion and Embedding</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.submersion-immersion">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.submersion-immersion.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">浸入、淹没与嵌入</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 26</li><li>数学分析</li><li>多元微分</li></ul>
+    <p class="idline"><code>def.submersion-immersion</code> · 定义 · 微积分 · 流形</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <a class="pn-xlink" data-xlink="def.partial-derivative" href="def.partial-derivative.html" title="偏导数"><span class="mx">$C^{1}$</span></a>，<span class="mx">$a \in U$</span>。</p><ul><li><span class="mx">$f$</span> 在 <span class="mx">$a$</span> 是<strong>浸入</strong>，当且仅当 <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分"><span class="mx">$Df(a)$</span></a> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>（等价地 <span class="mx" data-mg-linked-tex="\href{def.rank.html}{\operatorname{rank}} \href{def.total-differential.html}{Df(a)} = n \le m" data-mg-part-links="[{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;},{&quot;href&quot;:&quot;def.total-differential.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;}]">$\operatorname{rank} Df(a) = n \le m$</span>）；</li><li><span class="mx">$f$</span> 在 <span class="mx">$a$</span> 是<strong>淹没</strong>，当且仅当 <span class="mx">$Df(a)$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>（等价地 <span class="mx" data-mg-linked-tex="\href{def.rank.html}{\operatorname{rank}} \href{def.total-differential.html}{Df(a)} = m \le n" data-mg-part-links="[{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;},{&quot;href&quot;:&quot;def.total-differential.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;}]">$\operatorname{rank} Df(a) = m \le n$</span>）；</li><li><span class="mx">$f$</span> 是<strong>嵌入</strong>，当且仅当它是浸入，且 <span class="mx">$f$</span> 是 <span class="mx">$U \to f(U)$</span> 的<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，其中像取<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。</li></ul>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>若在每一点都是浸入或淹没，就称整个映射为浸入或淹没。两种局部标准形分别是包含与投影，见 <a class="pn-xlink" data-xlink="cor.rank-theorem" href="cor.rank-theorem.html" title="常秩定理">常秩定理</a>。</p><p>嵌入还要求到像的逆连续。曲线 <span class="mx">$t\mapsto(\sin 2t,\sin t)$</span> 的两个速度分量从不同时为零，但 <span class="mx">$0$</span> 与 <span class="mx">$\pi$</span> 有相同的像。反过来，<span class="mx">$t\mapsto t^3$</span> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，却在零点失去浸入性。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> be open, let <span class="mx">$f : U \to \mathbb{R}^{m}$</span> be <a class="pn-xlink" data-xlink="def.partial-derivative" href="def.partial-derivative.en.html" title="Partial Derivative"><span class="mx">$C^{1}$</span></a>, and let <span class="mx">$a \in U$</span>.</p><ul><li><span class="mx">$f$</span> is an <strong>immersion</strong> at <span class="mx">$a$</span> if and only if <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential"><span class="mx">$Df(a)$</span></a> is <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">injective</a> (equivalently, <span class="mx" data-mg-linked-tex="\href{def.rank.en.html}{\operatorname{rank}} \href{def.total-differential.en.html}{Df(a)} = n \le m" data-mg-part-links="[{&quot;href&quot;:&quot;def.rank.en.html&quot;,&quot;target&quot;:&quot;def.rank&quot;},{&quot;href&quot;:&quot;def.total-differential.en.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;}]">$\operatorname{rank} Df(a) = n \le m$</span>);</li><li><span class="mx">$f$</span> is a <strong>submersion</strong> at <span class="mx">$a$</span> if and only if <span class="mx">$Df(a)$</span> is <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">surjective</a> (equivalently, <span class="mx" data-mg-linked-tex="\href{def.rank.en.html}{\operatorname{rank}} \href{def.total-differential.en.html}{Df(a)} = m \le n" data-mg-part-links="[{&quot;href&quot;:&quot;def.rank.en.html&quot;,&quot;target&quot;:&quot;def.rank&quot;},{&quot;href&quot;:&quot;def.total-differential.en.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;}]">$\operatorname{rank} Df(a) = m \le n$</span>);</li><li><span class="mx">$f$</span> is an <strong>embedding</strong> if and only if it is an immersion and <span class="mx">$f$</span> is a <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphism</a> <span class="mx">$U \to f(U)$</span>, where the image carries the <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace topology</a>.</li></ul><h3>Notes <span class="abs-state">draft</span></h3><p>If a map is an immersion or submersion at every point, it is called an immersion or submersion, respectively. Their local normal forms are inclusion and projection, respectively; see <a class="pn-xlink" data-xlink="cor.rank-theorem" href="cor.rank-theorem.en.html" title="Rank Theorem">Rank Theorem</a>.</p><p>An embedding additionally requires the inverse on the image to be continuous. The two velocity components of the curve <span class="mx">$t\mapsto(\sin 2t,\sin t)$</span> never vanish simultaneously, yet <span class="mx">$0$</span> and <span class="mx">$\pi$</span> have the same image. Conversely, <span class="mx">$t\mapsto t^3$</span> is a <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphism</a> but fails to be an immersion at zero.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.submersion-immersion-to-fundamental-theorem-surfaces">
+  <div class="edge-line"><span class="edge-head"><a href="thm.fundamental-theorem-surfaces.html">曲面论基本定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>重建出的映射须在每点有两个线性无关的偏导向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.regsurf-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.regular-surface.html">曲面与参数化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则参数化的微分在每一点都单射，因此参数化是浸入。这是局部条件，不保证整个像是嵌入曲面。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mv-total-differential-in-submersion-immersion">
+  <div class="edge-line"><span class="edge-head"><a href="def.total-differential.html">可微与全微分</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐点检验微分的单射性或满射性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mv-homeomorphism-in-submersion-immersion">
+  <div class="edge-line"><span class="edge-head"><a href="def.homeomorphism.html">同胚</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>嵌入还要求映射到像是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mv-subspace-topology-in-submersion-immersion">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace-topology.html">子空间拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>像取值域赋予的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.rank-submersion">
+  <div class="edge-line"><span class="edge-head"><a href="def.rank.html">秩</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>浸入 / 淹没都是用 Jacobi 矩阵的<strong>秩</strong>说的（秩满两种方向）。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Lang, Undergraduate Analysis, Ch. XVI</li><li>Guillemin–Pollack, Differential Topology, §1</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">40 个</span></h2><ul class="sibs"><li><a href="def.multi-index.html">多重指标</a><span class="lay">layer 4</span></li><li><a href="def.contraction.html">压缩映射</a><span class="lay">layer 21</span></li><li><a href="def.normed-space.html">赋范空间</a><span class="lay">layer 22</span></li><li><a href="def.banach-space.html">Banach 空间</a><span class="lay">layer 23</span></li><li><a href="def.partial-derivative.html">偏导数</a><span class="lay">layer 24</span></li><li><a href="def.directional-derivative.html">方向导数</a><span class="lay">layer 25</span></li><li><a href="def.hessian.html">Hessian 矩阵</a><span class="lay">layer 25</span></li><li><a href="def.total-differential.html">可微与全微分</a><span class="lay">layer 25</span></li><li><a href="thm.banach-fixed-point.html">压缩映射原理</a><span class="lay">layer 25</span></li><li><a href="def.gradient.html">梯度</a><span class="lay">layer 26</span></li><li><a href="def.jacobian.html">Jacobi 矩阵</a><span class="lay">layer 26</span></li><li><a href="ex.zero-directional-discontinuous.html">方向导数全为零但不连续</a><span class="lay">layer 26</span></li><li><a href="prop.differential-directions.html">全微分决定方向导数</a><span class="lay">layer 26</span></li><li><a href="def.critical-point.html">正则点与临界点</a><span class="lay">layer 27</span></li><li><a href="thm.chain-rule-multi.html">多元链式法则</a><span class="lay">layer 27</span></li><li><a href="thm.smooth-autonomous-ode.html">光滑自治方程的初值问题</a><span class="lay">layer 27</span></li><li><a href="def.morse-index.html">Morse 指数</a><span class="lay">layer 28</span></li><li><a href="def.nondegenerate-critical-point.html">非退化临界点</a><span class="lay">layer 28</span></li><li><a href="def.regular-value.html">正则值与临界值</a><span class="lay">layer 28</span></li><li><a href="prop.gradient-directions.html">梯度与最速上升方向</a><span class="lay">layer 28</span></li><li><a href="ex.continuous-integral-norm.html">连续函数的积分范数</a><span class="lay">layer 31</span></li><li><a href="thm.continuous-partials-differentiable.html">偏导连续蕴含可微</a><span class="lay">layer 31</span></li><li><a href="thm.mean-value-multi.html">多元中值定理</a><span class="lay">layer 31</span></li><li><a href="thm.mixed-partials.html">混合偏导相等</a><span class="lay">layer 31</span></li><li><a href="lem.linear-ode-system.html">连续系数线性方程组的整体解</a><span class="lay">layer 32</span></li><li><a href="prop.hessian-coordinate-change.html">Hessian 的坐标变换</a><span class="lay">layer 32</span></li><li><a href="thm.inverse-function.html">逆映射定理</a><span class="lay">layer 32</span></li><li><a href="thm.inverse-function-banach.html">逆映射定理（Banach 版）</a><span class="lay">layer 32</span></li><li><a href="thm.taylor-multi.html">多元 Taylor 公式</a><span class="lay">layer 32</span></li><li><a href="cor.rank-theorem.html">常秩定理</a><span class="lay">layer 33</span></li><li><a href="prop.taylor-peano-multi.html">多元 Taylor–Peano 公式</a><span class="lay">layer 33</span></li><li><a href="thm.implicit-function.html">隐函数定理</a><span class="lay">layer 33</span></li><li><a href="thm.implicit-function-banach.html">隐函数定理（Banach 版）</a><span class="lay">layer 33</span></li><li><a href="lem.kneser-glaeser-compact.html">Kneser–Glaeser 复合引理</a><span class="lay">layer 34</span></li><li><a href="thm.morse-lemma.html">Morse 引理</a><span class="lay">layer 34</span></li><li><a href="thm.regular-value.html">正则值原像定理</a><span class="lay">layer 34</span></li><li><a href="thm.lagrange-multiplier.html">Lagrange 乘子法</a><span class="lay">layer 35</span></li><li><a href="thm.sard.html">Sard 定理</a><span class="lay">layer 36</span></li><li><a href="thm.second-derivative-test.html">极值判别（Hessian 判据）</a><span class="lay">layer 40</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.submersion-immersion">在星图里打开「浸入 / 淹没 / 嵌入」</a>　·　
+      <a href="../browse/analysis.multivariable.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.submersion-immersion.md">Markdown 原文</a>　·　
+      <a href="def.submersion-immersion.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.submersion-immersion</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

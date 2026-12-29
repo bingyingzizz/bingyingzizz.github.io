@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.bernstein-approximation">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bernstein 多项式逼近（Weierstrass 定理的显式证明）（Bernstein polynomial approximation） · 数学星图 MathGalaxy</title>
+<meta name="description" content="对连续函数 f:[0,1]→mathbb R 及正整数 n ，令 Bn f(x) := ∑k=0^n binomnk f ((k)/(n)) x^k (1 - x)^n-k . 则 |Bn f - f|∞ → 0 。 · English: Bernstein polynomial approximation">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bernstein-approximation.html">
+<link rel="alternate" type="text/markdown" href="thm.bernstein-approximation.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.bernstein-approximation.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.bernstein-approximation.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.bernstein-approximation.html">
+<link rel="alternate" hreflang="x-default" href="thm.bernstein-approximation.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Bernstein 多项式逼近（Weierstrass 定理的显式证明）（Bernstein polynomial approximation） · 数学星图 MathGalaxy">
+<meta property="og:description" content="对连续函数 f:[0,1]→mathbb R 及正整数 n ，令 Bn f(x) := ∑k=0^n binomnk f ((k)/(n)) x^k (1 - x)^n-k . 则 |Bn f - f|∞ → 0 。 · English: Bernstein polynomial approximation">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bernstein-approximation.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bernstein-approximation.html#concept","name":"Bernstein 多项式逼近","alternateName":"Bernstein polynomial approximation","description":"对连续函数 f:[0,1]→mathbb R 及正整数 n ，令 Bn f(x) := ∑k=0^n binomnk f ((k)/(n)) x^k (1 - x)^n-k . 则 |Bn f - f|∞ → 0 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bernstein-approximation.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"泛函分析, 连续函数空间, 逼近"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"C(K) 与 Stone–Weierstrass","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.ck.html"},{"@type":"ListItem","position":4,"name":"Bernstein 多项式逼近","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bernstein-approximation.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.ck.html">C(K) 与 Stone–Weierstrass</a><span class="sep">›</span><span aria-current="page">Bernstein 多项式逼近</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.bernstein-approximation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Bernstein 多项式逼近<span class="en" lang="en">Bernstein polynomial approximation</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.bernstein-approximation">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.bernstein-approximation.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Bernstein 多项式逼近（Weierstrass 定理的显式证明）</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 30</li><li>泛函分析</li><li>C(K) 与 Stone–Weierstrass</li></ul>
+    <p class="idline"><code>thm.bernstein-approximation</code> · 泛函分析 · 连续函数空间 · 逼近</p>
+    <p class="aka"><span class="aka-k">又称</span>Bernstein 多项式<span class="aka-s">·</span>伯恩斯坦多项式<span class="aka-s">·</span>Bernstein</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>对<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续函数</a> <span class="mx">$f:[0,1]\to\mathbb R$</span> 及正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，令</p><div class="mx mx-d" data-mg-linked-tex="B_n f(x) := \sum_{k=0}^{n} \href{def.binomial-coefficient.html}{\binom{n}{k}} f\!\left(\frac{k}{n}\right) x^k (1 - x)^{n-k} ." data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$$B_n f(x) := \sum_{k=0}^{n} \binom{n}{k} f\!\left(\frac{k}{n}\right) x^k (1 - x)^{n-k} .$$</div><p>则 <span class="mx">$\|B_n f - f\|_\infty \to 0$</span>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>Bernstein 多项式给出显式逼近。因权重为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>，对<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">复值函数</a>可分别逼近实部和虚部。用仿射变换可推广到任意非退化紧区间。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>For a continuous function <span class="mx">$f:[0,1]\to\mathbb R$</span> and a positive integer <span class="mx">$n$</span>, set</p><div class="mx mx-d" data-mg-linked-tex="B_n f(x) := \sum_{k=0}^{n} \href{def.binomial-coefficient.en.html}{\binom{n}{k}} f\!\left(\frac{k}{n}\right) x^k (1 - x)^{n-k} ." data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.en.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$$B_n f(x) := \sum_{k=0}^{n} \binom{n}{k} f\!\left(\frac{k}{n}\right) x^k (1 - x)^{n-k} .$$</div><p>Then <span class="mx">$\|B_n f - f\|_\infty \to 0$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Bernstein polynomials give explicit approximations. Since the weights are real, the real and imaginary parts of a complex-valued function can be approximated separately. An affine change of variables extends the result to any nondegenerate compact interval.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.subalgebra-lattice-proof">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.algebra-over-ring.html">环上的代数</a> <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a> <span class="arrow">⟹</span> <a href="lem.closed-subalgebra-lattice.html">闭子代数是格</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.subalgebra-lattice-proof.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用 Bernstein 多项式一致逼近绝对值</div>
+<div data-conclusion="lem.closed-subalgebra-lattice"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a>，<a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$A \subseteq C(K, \mathbb{R})$</span></a> 是<strong>含单位</strong>的<strong>闭</strong><a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">子代数</a>。则 <span class="mx">$A$</span> 对 <span class="mx">$\min, \max$</span> 封闭。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">环上的代数</a>，<span class="mx">$A$</span> 对实线性运算和逐点乘法封闭；含单位意味着常值函数 <span class="mx">$1$</span> 属于 <span class="mx">$A$</span>，因而所有实常值函数属于 <span class="mx">$A$</span>。</p><p>任取 <span class="mx">$f\in A$</span>。若 <span class="mx">$M=\|f\|_\infty=0$</span>，则 <span class="mx">$|f|=0\in A$</span>。否则取 <span class="mx">$u=(f/M+1)/2\in A$</span>，它的值落在 <span class="mx">$[0,1]$</span>。由 <a class="pn-xlink" data-xlink="thm.bernstein-approximation" href="thm.bernstein-approximation.html" title="Bernstein 多项式逼近">Bernstein 多项式逼近</a>，存在实多项式 <span class="mx">$P_n$</span> 在 <span class="mx">$[0,1]$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致逼近</a> <span class="mx">$h(t)=|2t-1|$</span>。由于 <span class="mx">$A$</span> 含常数并对乘法封闭，<span class="mx">$MP_n(u)\in A$</span>，且</p><div class="mx mx-d">$$\|MP_n(u)-|f|\|_\infty\le M\sup_{0\le t\le1}|P_n(t)-h(t)|\to0.$$</div><p>由<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭性</a> <span class="mx">$|f|\in A$</span>。对 <span class="mx">$f,g\in A$</span> 用</p><div class="mx mx-d">$$\max(f,g)=(f+g+|f-g|)/2,\qquad\min(f,g)=(f+g-|f-g|)/2$$</div><p>即得结论。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.weierstrass-polynomial-approximation">
+  <div class="edge-line"><span class="edge-head">本页 <span class="arrow">⟹</span> <a href="thm.weierstrass-polynomial-approximation.html">Weierstrass 多项式逼近定理</a></span><span class="kind">推出</span><a class="edge-perma" href="../proofs/imp.weierstrass-polynomial-approximation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">仿射换元后对实部、虚部分别作 Bernstein 逼近</div>
+<div data-conclusion="thm.weierstrass-polynomial-approximation"><strong>结论</strong><div lang="zh-CN"><p>闭<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a> <span class="mx">$[a,b]$</span> 上的每个复值连续函数 <span class="mx">$f$</span> 都是复系数<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">多项式</a>的<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致极限</a>；当 <span class="mx">$f$</span> 取实值时可取实系数多项式。</p></div></div>
+  <div class="proof"><p>先设 <span class="mx">$f$</span> 实值且 <span class="mx">$a&lt;b$</span>。函数 <span class="mx">$t\mapsto f(a+(b-a)t)$</span> 在 <span class="mx">$[0,1]$</span> 上连续，其 Bernstein 多项式<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>于它。代回仿射变量 <span class="mx">$t=(x-a)/(b-a)$</span> 仍为实系数多项式。<span class="mx">$a=b$</span> 时取常数。</p><p>一般的复值 <span class="mx">$f$</span>：对实部与虚部分别取逼近多项式，以虚数单位组合。误差不超过两部分误差之和。 ∎</p></div>
+  <div class="edge-note"><p>逼近多项式由函数在等分点的值显式写出，误差只靠二项权重的一阶、二阶矩和<a class="pn-xlink" data-xlink="def.uniform-continuity" href="def.uniform-continuity.html" title="一致连续">一致连续</a>性控制。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.bernstein-approximation">
+  <div class="edge-line"><span class="edge-head"><a href="thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a>、<a href="cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a>、<a href="prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a>、<a href="thm.binomial.html">二项式定理</a>、<a href="def.binomial-coefficient.html">二项式系数</a>、<a href="prop.binomial-coefficient-laws.html">二项式系数的基本性质</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.bernstein-approximation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用二项权重的二阶矩控制一致误差</div>
+<div data-conclusion="thm.bernstein-approximation"><strong>结论</strong><div lang="zh-CN"><p>对<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续函数</a> <span class="mx">$f:[0,1]\to\mathbb R$</span> 及正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，令</p><div class="mx mx-d" data-mg-linked-tex="B_n f(x) := \sum_{k=0}^{n} \href{def.binomial-coefficient.html}{\binom{n}{k}} f\!\left(\frac{k}{n}\right) x^k (1 - x)^{n-k} ." data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$$B_n f(x) := \sum_{k=0}^{n} \binom{n}{k} f\!\left(\frac{k}{n}\right) x^k (1 - x)^{n-k} .$$</div><p>则 <span class="mx">$\|B_n f - f\|_\infty \to 0$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="cor.heine-borel" href="cor.heine-borel.html" title="有界闭 ⟺ 紧（ℝⁿ）">有界闭 ⟺ 紧（ℝⁿ）</a>，闭区间紧。由 <a class="pn-xlink" data-xlink="prop.continuous-bounded-on-compact" href="prop.continuous-bounded-on-compact.html" title="紧集上连续 ⟹ 有界">紧集上连续 ⟹ 有界</a> 和 <a class="pn-xlink" data-xlink="thm.uniform-continuity-compact" href="thm.uniform-continuity-compact.html" title="紧集上连续 ⟹ 一致连续">紧集上连续 ⟹ 一致连续</a>，<span class="mx">$f$</span> 有界且<a class="pn-xlink" data-xlink="def.uniform-continuity" href="def.uniform-continuity.html" title="一致连续">一致连续</a>。给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$\delta&gt;0$</span> 使 <span class="mx">$|s-t|&lt;\delta$</span> 时 <span class="mx">$|f(s)-f(t)|&lt;\varepsilon/2$</span>。 固定 <span class="mx">$x\in[0,1]$</span>，令 <span class="mx" data-mg-linked-tex="w_k=\href{def.binomial-coefficient.html}{\binom nk} x^k(1-x)^{n-k}" data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$w_k=\binom nk x^k(1-x)^{n-k}$</span>。端点处按多项式求值，零次幂取一。这些权重非负，由 <a class="pn-xlink" data-xlink="thm.binomial" href="thm.binomial.html" title="二项式定理">二项式定理</a> <span class="mx">$\sum_{k=0}^nw_k=1$</span>。对 <span class="mx">$k\ge1$</span> 用 <span class="mx" data-mg-linked-tex="k\href{def.binomial-coefficient.html}{\binom nk}=n\href{def.binomial-coefficient.html}{\binom{n-1}{k-1}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;},{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$k\binom nk=n\binom{n-1}{k-1}$</span>，对 <span class="mx">$k\ge2$</span> 用 <span class="mx" data-mg-linked-tex="k(k-1)\href{def.binomial-coefficient.html}{\binom nk}=n(n-1)\href{def.binomial-coefficient.html}{\binom{n-2}{k-2}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;},{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$k(k-1)\binom nk=n(n-1)\binom{n-2}{k-2}$</span>，移位后再用二项式定理，得</p><div class="mx mx-d">$$\sum k w_k=nx,\qquad\sum k(k-1)w_k=n(n-1)x^2.$$</div><p>第二式在 <span class="mx">$n=1$</span> 时两边均为零。由 <span class="mx">$k^2=k(k-1)+k$</span> 得</p><div class="mx mx-d">$$\sum (k/n-x)^2 w_k=\frac{x(1-x)}n\le\frac1{4n}.$$</div><p>当 <span class="mx">$|k/n-x|\ge\delta$</span> 时，每个 <span class="mx">$w_k\le (k/n-x)^2w_k/\delta^2$</span>，故这些权重之和至多为 <span class="mx">$1/(4n\delta^2)$</span>。其余项使用一致连续性，便有</p><div class="mx mx-d">$$|B_nf(x)-f(x)|\le\sum w_k|f(k/n)-f(x)|\le\varepsilon/2+\frac{\|f\|_\infty}{2n\delta^2}.$$</div><p>取 <span class="mx">$n&gt;\|f\|_\infty/(\varepsilon\delta^2)$</span>，右端与 <span class="mx">$x$</span> 无关且小于 <span class="mx">$\varepsilon$</span>，故<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.rework30-binomial-coefficient-bernstein-approximation">
+  <div class="edge-line"><span class="edge-head"><a href="def.binomial-coefficient.html">二项式系数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Bernstein 多项式的权重含<a class="pn-xlink" data-xlink="def.binomial-coefficient" href="def.binomial-coefficient.html" title="二项式系数">二项式系数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ck-bernstein-polynomial">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial.html">一元多项式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每项都是实系数多项式，次数至多为给定的正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ck-bernstein-uniform">
+  <div class="edge-line"><span class="edge-head"><a href="def.uniform-convergence.html">一致收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求在整个单位区间上同时控制逼近误差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-ck-bernstein">
+  <div class="edge-line"><span class="edge-head"><a href="def.ck-space.html">C(K,E)</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「<span class="mx">$\|B_n f - f\|_\infty \to 0$</span>」里的 <span class="mx">$\|\cdot\|_\infty$</span> 就是 <span class="mx">$C[0,1]$</span> 上的一致范数。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>UC San Diego, Math 210A (Fall 2017), Polynomial Approximation, §1.1, Lemma 1.2 and proof of Theorem 1.1, pp. 5–7</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">14 个</span></h2><ul class="sibs"><li><a href="def.ck-space.html">C(K,E)</a><span class="lay">layer 22</span></li><li><a href="def.equicontinuous.html">等度连续</a><span class="lay">layer 23</span></li><li><a href="def.subalgebra-separating.html">子代数与分离点</a><span class="lay">layer 23</span></li><li><a href="def.uniformly-equicontinuous.html">一致等度连续</a><span class="lay">layer 23</span></li><li><a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a><span class="lay">layer 23</span></li><li><a href="prop.uniform-equicontinuity-pointwise.html">一致等度连续蕴含等度连续</a><span class="lay">layer 24</span></li><li><a href="thm.arzela-ascoli-general.html">广义 Arzelà–Ascoli</a><span class="lay">layer 24</span></li><li><a href="thm.ck-complete.html">C(K,E) 完备</a><span class="lay">layer 24</span></li><li><a href="thm.equicontinuous-uniform.html">等度连续与一致等度连续</a><span class="lay">layer 24</span></li><li><a href="lem.closed-subalgebra-lattice.html">闭子代数是格</a><span class="lay">layer 31</span></li><li><a href="thm.weierstrass-polynomial-approximation.html">Weierstrass 多项式逼近定理</a><span class="lay">layer 31</span></li><li><a href="thm.stone-weierstrass.html">Stone–Weierstrass 定理</a><span class="lay">layer 32</span></li><li><a href="thm.stone-weierstrass-complex.html">Stone–Weierstrass（复情形）</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.bernstein-approximation">在星图里打开「Bernstein 多项式逼近」</a>　·　
+      <a href="../browse/fa.ck.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.bernstein-approximation.md">Markdown 原文</a>　·　
+      <a href="thm.bernstein-approximation.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.bernstein-approximation</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

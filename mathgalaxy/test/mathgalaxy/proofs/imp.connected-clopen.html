@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>由分离构造两点值映射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：连通与连通分量 + 闭开集 + 连续映射 ⟹ 连通性的闭开集判据。非空真闭开集与其补给出分离，反之分离的任一块均为非空真闭开集。连续映射到离散两点空间若取到两个值，两单点的原像便形成分离。反之，在分离的两块上分别取两个值即得连续满射，因为每个开集的原像都是这些块的并。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.connected-clopen.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">imp.connected-clopen</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.connected-clopen</code></p>
+  <h1>由分离构造两点值映射</h1>
+  <p class="pf-rel big"><a href="../nodes/def.connected.html">连通与连通分量</a> <span class="op">+</span> <a href="../nodes/def.clopen.html">闭开集</a> <span class="op">+</span> <a href="../nodes/def.continuous-map.html">连续映射</a> <span class="op">⟹</span> <a href="../nodes/prop.connected-clopen.html">连通性的闭开集判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.connected.html">连通与连通分量</a> <span class="an-en" lang="en">Connected</span> <code>def.connected</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 叫<strong>不连通的</strong>，如果它可以写成两个不交非空开集之并 <span class="mx">$X = U \sqcup V$</span>，这样的 <span class="mx">$U,V$</span> 称为 <span class="mx">$X$</span> 的一个<strong>分离</strong>；否则叫<strong>连通的</strong>。<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$A\subseteq X$</span> <strong>连通</strong>，是指 <span class="mx">$A$</span> 取<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>后连通。</p><p>包含 <span class="mx">$x$</span> 的<strong>连通分量</strong> <span class="mx">$C(x)$</span> 定义为所有含 <span class="mx">$x$</span> 的连通子集的并。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.clopen.html">闭开集</a> <span class="an-en" lang="en">Clopen</span> <code>def.clopen</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$K\subseteq X$</span> 同时开且闭时称为<strong>闭开集</strong>，等价地，<span class="mx">$K$</span> 和 <span class="mx">$X\setminus K$</span> 都开。若两者均非空，就给出 <span class="mx">$X$</span> 的一个<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">分离</a>。</p><p>若对任意两个不同点，都有闭开集包含其中一点而不含另一点，就称空间 <span class="mx">$X$</span> <strong>全分离</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.continuous-map.html">连续映射</a> <span class="an-en" lang="en">Continuous map</span> <code>def.continuous-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>。映射 <span class="mx">$f : X \to Y$</span> <strong>连续</strong>，当且仅当<strong>每个开集的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>是开集</strong>：</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><div class="mx mx-d">$$V \in \mathcal{T}_Y \implies f^{-1}(V) \in \mathcal{T}_X$$</div></a></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.connected-clopen.html">连通性的闭开集判据</a> <span class="an-en" lang="en">Clopen-set criterion for connectedness</span> <code>prop.connected-clopen</code>
+  <div class="an-stm"><div data-conclusion="prop.connected-clopen"><div lang="zh-CN"><p>空间 <span class="mx">$X$</span> 连通当且仅当<a class="pn-xlink" data-xlink="def.clopen" href="../nodes/def.clopen.html" title="闭开集">闭开子集</a>只有 <span class="mx">$\emptyset,X$</span>，也当且仅当从 <span class="mx">$X$</span> 到<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">离散两点空间</a>的每个<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续映射</a>的像至多有一点。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.connected-clopen"><strong>Conclusion</strong><div lang="en"><p>A space <span class="mx">$X$</span> is <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">connected</a> if and only if its only <a class="pn-xlink" data-xlink="def.clopen" href="../nodes/def.clopen.en.html" title="clopen">clopen subsets</a> are <span class="mx">$\emptyset,X$</span>, or equivalently if and only if every <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous map</a> from <span class="mx">$X$</span> to a <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">discrete</a> two-point space has image containing at most one point.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Construct a two-valued map from a separation</h3><div class="proof" lang="en"><p>A nonempty proper <a class="pn-xlink" data-xlink="def.clopen" href="../nodes/def.clopen.en.html" title="clopen">clopen set</a> and its complement constitute a <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">separation</a>; conversely either piece of a separation is a nonempty proper clopen set. If a <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous map</a> into the <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">discrete</a> two-point space takes both values, the <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage">preimages</a> of the two singletons form a separation. Conversely, assigning distinct values to the two pieces of a separation gives a continuous map that is a <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">surjection</a>, since the <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage">preimage</a> of every <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open set</a> is a union of these pieces.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>非空真<a class="pn-xlink" data-xlink="def.clopen" href="../nodes/def.clopen.html" title="闭开集">闭开集</a>与其补给出<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">分离</a>，反之分离的任一块均为非空真闭开集。<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续映射</a>到<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">离散两点空间</a>若取到两个值，两单点的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>便形成分离。反之，在分离的两块上分别取两个值即得连续满射，因为每个<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>的原像都是这些块的并。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.connected-clopen">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.connected-clopen.html#e-imp.connected-clopen">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.connected-clopen.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

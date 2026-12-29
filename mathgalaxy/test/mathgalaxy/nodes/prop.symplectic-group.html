@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>辛矩阵与辛基的变换（Symplectic matrices and changes of symplectic basis） · 数学星图 MathGalaxy</title>
+<meta name="description" content="矩阵 A 为辛矩阵当且仅当它保持标准辛形式，也当且仅当其列按次序构成辛基。每个辛矩阵都可逆，所有辛矩阵在乘法下构成群。 · English: Symplectic matrices and changes of symplectic basis">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.symplectic-group.html">
+<link rel="alternate" type="text/markdown" href="prop.symplectic-group.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.symplectic-group.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.symplectic-group.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.symplectic-group.html">
+<link rel="alternate" hreflang="x-default" href="prop.symplectic-group.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="辛矩阵与辛基的变换（Symplectic matrices and changes of symplectic basis） · 数学星图 MathGalaxy">
+<meta property="og:description" content="矩阵 A 为辛矩阵当且仅当它保持标准辛形式，也当且仅当其列按次序构成辛基。每个辛矩阵都可逆，所有辛矩阵在乘法下构成群。 · English: Symplectic matrices and changes of symplectic basis">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.symplectic-group.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.symplectic-group.html#concept","name":"辛矩阵与辛基的变换","alternateName":"Symplectic matrices and changes of symplectic basis","description":"矩阵 A 为辛矩阵当且仅当它保持标准辛形式，也当且仅当其列按次序构成辛基。每个辛矩阵都可逆，所有辛矩阵在乘法下构成群。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.symplectic-group.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"线性代数, 辛矩阵与辛基的变换"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"多重线性与张量","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html"},{"@type":"ListItem","position":4,"name":"辛矩阵与辛基的变换","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.symplectic-group.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html">多重线性与张量</a><span class="sep">›</span><span aria-current="page">辛矩阵与辛基的变换</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.symplectic-group.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>辛矩阵与辛基的变换<span class="en" lang="en">Symplectic matrices and changes of symplectic basis</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.symplectic-group">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.symplectic-group.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 26</li><li>抽象代数</li><li>多重线性与张量</li></ul>
+    <p class="idline"><code>prop.symplectic-group</code> · 线性代数 · 辛矩阵与辛基的变换</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>矩阵 <span class="mx">$A$</span> 为<a class="pn-xlink" data-xlink="def.symplectic-matrix" href="def.symplectic-matrix.html" title="辛矩阵与辛群">辛矩阵</a>当且仅当它保持标准<a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.html" title="辛形式">辛形式</a>，也当且仅当其列按次序构成<a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基">辛基</a>。每个辛矩阵都可逆，所有辛矩阵在乘法下构成群。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.symplectic-matrix.html">辛矩阵与辛群</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A matrix <span class="mx">$A$</span> is symplectic if and only if it preserves the standard <a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.en.html" title="Symplectic Form">symplectic form</a>, equivalently if its columns in order form a symplectic basis. Every symplectic matrix is invertible, and all symplectic matrices form a group under multiplication.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.symplectic-determinant">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.det-exists-unique.html">行列式的存在唯一性</a> <span class="plus">+</span> <a href="prop.alternating-sign.html">交错性与置换变号</a> <span class="plus">+</span> <a href="prop.permutation-sign.html">置换符号的乘法性与换位奇偶性</a> <span class="arrow">⟹</span> <a href="prop.symplectic-determinant.html">辛矩阵的行列式为一</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.symplectic-determinant.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把辛配对组合成非零的最高次交错型</div>
+<div data-conclusion="prop.symplectic-determinant"><strong>结论</strong><div lang="zh-CN"><p>任意域 <span class="mx">$K$</span> 上，若 <span class="mx" data-mg-linked-tex="A\in\href{def.symplectic-matrix.html}{\mathrm{Sp}(2n,K)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.symplectic-matrix.html&quot;,&quot;target&quot;:&quot;def.symplectic-matrix&quot;}]">$A\in\mathrm{Sp}(2n,K)$</span>，则<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a> <a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式"><span class="mx">$\det A$</span></a> 等于 <span class="mx">$1$</span>。</p></div></div>
+  <div class="proof"><p>零维时空<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>为一。其余情形对 <span class="mx">$2n$</span> 个位置的每种无序配对 <span class="mx">$M$</span>，把各对依次写成 <span class="mx">$(i_1,j_1),\ldots,(i_n,j_n)$</span>。设 <span class="mx">$\sigma_M$</span> 的值依次是这串下标，令</p><div class="mx mx-d" data-mg-linked-tex="F(v_1,\ldots,v_{2n})=\sum_M\href{prop.permutation-sign.html}{\operatorname{sgn}(\sigma_M)}\prod_{r=1}^n\omega(v_{i_r},v_{j_r})." data-mg-part-links="[{&quot;href&quot;:&quot;prop.permutation-sign.html&quot;,&quot;target&quot;:&quot;prop.permutation-sign&quot;}]">$$F(v_1,\ldots,v_{2n})=\sum_M\operatorname{sgn}(\sigma_M)\prod_{r=1}^n\omega(v_{i_r},v_{j_r}).$$</div><p>交换两对相当于<a class="pn-xlink" data-xlink="prop.permutation-sign" href="prop.permutation-sign.html" title="置换符号的乘法性与换位奇偶性">偶置换</a>。交换一对内部的次序时，<a class="pn-xlink" data-xlink="prop.permutation-sign" href="prop.permutation-sign.html" title="置换符号的乘法性与换位奇偶性">置换的符号</a>与辛配对同时变号。故每项与写法无关，每个位置只出现一次，故 <span class="mx">$F$</span> 多重线性。</p><p>若两个输入相同，把它们配在一起的项为零。其余配对交换这两个位置后两两成对，乘积相同而符号相反，和为零。这直接证明<a class="pn-xlink" data-xlink="def.alternating-form" href="def.alternating-form.html" title="交错型">交错性</a>，<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为二时仍有效。</p><p>在标准<a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基">辛基</a>上，只有把每个 <span class="mx">$e_i$</span> 与 <span class="mx">$f_i$</span> 配在一起的一项非零，故所得常数 <span class="mx">$c$</span> 为 <span class="mx">$1$</span> 或 <span class="mx">$-1$</span>。由<a class="pn-xlink" data-xlink="thm.det-exists-unique" href="thm.det-exists-unique.html" title="行列式的存在唯一性">行列式的存在唯一性</a>，<span class="mx">$F/c$</span> 是相对于该基的规范化行列式。由<a class="pn-xlink" data-xlink="prop.symplectic-group" href="prop.symplectic-group.html" title="辛矩阵与辛基的变换">辛矩阵的保配对判据</a>，<a class="pn-xlink" data-xlink="def.symplectic-matrix" href="def.symplectic-matrix.html" title="辛矩阵与辛群">辛矩阵</a>保持每个配对，故把基向量同时换成它的各列后 <span class="mx">$F$</span> 仍为 <span class="mx">$c$</span>。所以行列式 <a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式"><span class="mx">$\det A$</span></a> 等于 <span class="mx">$c/c=1$</span>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.symplectic-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.form-coordinates.html">双线性型的坐标与合同换基</a>、<a href="def.symplectic-matrix.html">辛矩阵与辛群</a>、<a href="cor.linear-full-rank.html">秩与单满射判据</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.symplectic-group.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">检验列向量两两配对，再检验核</div>
+<div data-conclusion="prop.symplectic-group"><strong>结论</strong><div lang="zh-CN"><p>矩阵 <span class="mx">$A$</span> 为<a class="pn-xlink" data-xlink="def.symplectic-matrix" href="def.symplectic-matrix.html" title="辛矩阵与辛群">辛矩阵</a>当且仅当它保持标准<a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.html" title="辛形式">辛形式</a>，也当且仅当其列按次序构成<a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基">辛基</a>。每个辛矩阵都可逆，所有辛矩阵在乘法下构成群。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.transpose" href="def.transpose.html" title="转置">转置</a>为 <a class="pn-xlink" data-xlink="def.transpose" href="def.transpose.html" title="转置"><span class="mx">$A^{\mathsf T}$</span></a>。由<a class="pn-xlink" data-xlink="prop.form-coordinates" href="prop.form-coordinates.html" title="双线性型的坐标与合同换基">双线性型的坐标公式</a>，<span class="mx" data-mg-linked-tex="\omega(Ax,Ay)=\href{def.transpose.html}{x^{\mathsf T}}\href{def.transpose.html}{A^{\mathsf T}}\href{def.symplectic-basis.html}{J_0}Ay" data-mg-part-links="[{&quot;href&quot;:&quot;def.transpose.html&quot;,&quot;target&quot;:&quot;def.transpose&quot;},{&quot;href&quot;:&quot;def.transpose.html&quot;,&quot;target&quot;:&quot;def.transpose&quot;},{&quot;href&quot;:&quot;def.symplectic-basis.html&quot;,&quot;target&quot;:&quot;def.symplectic-basis&quot;}]">$\omega(Ax,Ay)=x^{\mathsf T}A^{\mathsf T}J_0Ay$</span>。令 <span class="mx">$x,y$</span> 遍历标准基向量，得到保持配对恰好要求列向量的配对表是 <a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基"><span class="mx">$J_0$</span></a>。由标准矩阵 <span class="mx" data-mg-linked-tex="\href{def.symplectic-basis.html}{J_0}^2=-I_{2n}" data-mg-part-links="[{&quot;href&quot;:&quot;def.symplectic-basis.html&quot;,&quot;target&quot;:&quot;def.symplectic-basis&quot;}]">$J_0^2=-I_{2n}$</span>，标准<a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.html" title="辛形式">辛形式</a><a class="pn-xlink" data-xlink="def.nondegenerate-form" href="def.nondegenerate-form.html" title="双线性型的非退化性">非退化</a>。若 <span class="mx">$Ax=0$</span>，则 <span class="mx">$\omega(x,y)=0$</span> 对所有 <span class="mx">$y$</span> 成立，<a class="pn-xlink" data-xlink="def.nondegenerate-form" href="def.nondegenerate-form.html" title="双线性型的非退化性">非退化性</a>给出 <span class="mx">$x=0$</span>。<a class="pn-xlink" data-xlink="cor.linear-full-rank" href="cor.linear-full-rank.html" title="秩与单满射判据">秩与单满射判据</a>说明 <span class="mx">$A$</span> 可逆，所以这些列确实构成基。</p><p>恒等变换保持配对，两个保持配对的变换复合后仍保持配对。把 <span class="mx">$x,y$</span> 换成 <span class="mx">$A^{-1}u,A^{-1}v$</span>，即得逆变换也保持配对。结合律来自矩阵乘法。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.group-for-symplectic-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所有保持标准<a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.html" title="辛形式">辛形式</a>的矩阵对乘法和求逆封闭，并包含单位矩阵。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.symplectic-basis-for-symplectic-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.symplectic-basis.html">辛基</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>矩阵的各列按标准配对次序排列，构成一组<a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基">辛基</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.symplectic-matrix-for-symplectic-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.symplectic-matrix.html">辛矩阵与辛群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把保持标准<a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.html" title="辛形式">辛形式</a>写成矩阵恒等式，就是对辛矩阵的定义条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.spm-invert">
+  <div class="edge-line"><span class="edge-head"><a href="def.invertible-matrix.html">可逆矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可逆性从保持配对推出。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>K. Conrad, Bilinear Forms, §5, Theorem 5.4 and Corollary 5.5</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">61 个</span></h2><ul class="sibs"><li><a href="def.bilinear-form.html">双线性型</a><span class="lay">layer 10</span></li><li><a href="def.bilinear-map.html">双线性映射</a><span class="lay">layer 10</span></li><li><a href="def.multilinear-map.html">多线性映射</a><span class="lay">layer 10</span></li><li><a href="def.algebraic-perfect-pairing.html">代数完美配对</a><span class="lay">layer 11</span></li><li><a href="def.alternating-map.html">交错多线性映射</a><span class="lay">layer 11</span></li><li><a href="def.form-orthogonal-complement.html">双线性型的正交补</a><span class="lay">layer 11</span></li><li><a href="def.isotropic-vector.html">迷向向量</a><span class="lay">layer 11</span></li><li><a href="def.nondegenerate-form.html">双线性型的非退化性</a><span class="lay">layer 11</span></li><li><a href="def.tensor-product-vs.html">张量积（向量空间）</a><span class="lay">layer 11</span></li><li><a href="def.form-isometry.html">双线性空间的等距同构</a><span class="lay">layer 12</span></li><li><a href="def.isotropic-subspace.html">迷向子空间</a><span class="lay">layer 12</span></li><li><a href="def.matrix-of-bilinear-form.html">双线性型的矩阵</a><span class="lay">layer 12</span></li><li><a href="def.symplectic-form.html">辛形式</a><span class="lay">layer 12</span></li><li><a href="def.hyperbolic-plane.html">双曲平面</a><span class="lay">layer 13</span></li><li><a href="def.lagrangian-subspace.html">Lagrange 子空间</a><span class="lay">layer 13</span></li><li><a href="def.symplectic-basis.html">辛基</a><span class="lay">layer 13</span></li><li><a href="lem.equal-norm-isometry.html">等二次型值向量的等距变换</a><span class="lay">layer 13</span></li><li><a href="def.symplectic-matrix.html">辛矩阵与辛群</a><span class="lay">layer 14</span></li><li><a href="def.exterior-power.html">外幂</a><span class="lay">layer 16</span></li><li><a href="def.symmetric-power.html">对称幂</a><span class="lay">layer 16</span></li><li><a href="def.exterior-algebra.html">外代数</a><span class="lay">layer 17</span></li><li><a href="def.symmetric-algebra.html">对称代数</a><span class="lay">layer 17</span></li><li><a href="def.exterior-power-module.html">交换环上模的外幂</a><span class="lay">layer 18</span></li><li><a href="def.symmetric-algebra-module.html">交换环上模的对称代数</a><span class="lay">layer 18</span></li><li><a href="def.symmetric-power-module.html">交换环上模的对称幂</a><span class="lay">layer 18</span></li><li><a href="prop.tensor-vs-basis.html">纯张量映射的双线性与张量积维数</a><span class="lay">layer 20</span></li><li><a href="def.congruent-matrices.html">合同矩阵</a><span class="lay">layer 21</span></li><li><a href="def.gram-matrix.html">Gram 矩阵</a><span class="lay">layer 21</span></li><li><a href="prop.form-coordinates.html">双线性型的坐标与合同换基</a><span class="lay">layer 22</span></li><li><a href="def.inertia-index.html">惯性指数</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-module-universal-and-operations.html">模外幂的泛性质与运算</a><span class="lay">layer 23</span></li><li><a href="prop.gram-positive.html">Gram 矩阵的正定性与线性无关</a><span class="lay">layer 23</span></li><li><a href="thm.tensor-universal-property.html">张量积的万有性质</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-universal-vs.html">外幂的万有性质与诱导映射</a><span class="lay">layer 24</span></li><li><a href="prop.symmetric-algebra-components-universal.html">对称代数的齐次分量与万有性质</a><span class="lay">layer 24</span></li><li><a href="prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a><span class="lay">layer 24</span></li><li><a href="thm.exterior-power-direct-sum.html">直和的外幂分解</a><span class="lay">layer 24</span></li><li><a href="thm.exterior-power-finite-free-basis.html">有限自由模外幂的基</a><span class="lay">layer 24</span></li><li><a href="prop.determinant-finite-free-top-exterior.html">顶外幂给出的行列式</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-basis-vs.html">外幂的基与维数</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-complementary-perfect-pairing.html">互补次数外幂的完美配对</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-graded-product.html">外积的良定义与分次交换律</a><span class="lay">layer 25</span></li><li><a href="prop.gram-coordinates.html">内积的坐标与 Gram 矩阵换基</a><span class="lay">layer 25</span></li><li><a href="prop.symmetric-power-finite-free-basis.html">有限自由模对称幂的单项式基</a><span class="lay">layer 25</span></li><li><a href="prop.form-splitting.html">非退化子空间的正交分解</a><span class="lay">layer 26</span></li><li><a href="prop.symmetric-monomials.html">对称幂的单项式基与维数</a><span class="lay">layer 26</span></li><li><a href="thm.det-as-exterior.html">行列式 = 最高外幂上的作用</a><span class="lay">layer 26</span></li><li><a href="thm.lagrange-identity.html">Lagrange 恒等式</a><span class="lay">layer 26</span></li><li><a href="lem.witt-extension.html">Witt 延拓引理</a><span class="lay">layer 27</span></li><li><a href="prop.adjoint-gram.html">一般基下的伴随矩阵公式</a><span class="lay">layer 27</span></li><li><a href="prop.symplectic-determinant.html">辛矩阵的行列式为一</a><span class="lay">layer 27</span></li><li><a href="thm.sylvester-law-inertia.html">惯性定理</a><span class="lay">layer 27</span></li><li><a href="thm.symplectic-normal-form.html">辛标准形定理</a><span class="lay">layer 27</span></li><li><a href="cor.inertia-rank.html">惯性指数与秩、定性</a><span class="lay">layer 28</span></li><li><a href="prop.form-complement-dimension.html">正交补的维数与二重正交补</a><span class="lay">layer 28</span></li><li><a href="prop.gram-determinant.html">Gram 行列式与正交化</a><span class="lay">layer 28</span></li><li><a href="thm.witt-cancellation.html">Witt 消去定理</a><span class="lay">layer 28</span></li><li><a href="prop.lagrangian-criteria.html">Lagrange 子空间判据</a><span class="lay">layer 29</span></li><li><a href="thm.witt-decomposition.html">Witt 分解定理</a><span class="lay">layer 29</span></li><li><a href="cor.witt-index.html">Witt 指标与双曲平面的个数</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.symplectic-group">在星图里打开「辛矩阵与辛基的变换」</a>　·　
+      <a href="../browse/algebra.multilinear.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.symplectic-group.md">Markdown 原文</a>　·　
+      <a href="prop.symplectic-group.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.symplectic-group</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>阿贝尔群范畴 \mathbf{Ab}（category of abelian groups） · 数学星图 MathGalaxy</title>
+<meta name="description" content="阿贝尔群范畴 Ab ：对象是阿贝尔群，态射是群同态；它是 Grp 的全子范畴。 遗忘函子 Ab→Set 把阿贝尔群送到其底层集合； mathbb Z-Mod 与 Ab 等价，因为整数作用由反复加法与取负唯一确定。小极限与小余极限见 prop.set-top-ab-complete。 · English: category of abelian groups">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-abelian-groups.html">
+<link rel="alternate" type="text/markdown" href="def.category-of-abelian-groups.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.category-of-abelian-groups.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.category-of-abelian-groups.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.category-of-abelian-groups.html">
+<link rel="alternate" hreflang="x-default" href="def.category-of-abelian-groups.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="阿贝尔群范畴 \mathbf{Ab}（category of abelian groups） · 数学星图 MathGalaxy">
+<meta property="og:description" content="阿贝尔群范畴 Ab ：对象是阿贝尔群，态射是群同态；它是 Grp 的全子范畴。 遗忘函子 Ab→Set 把阿贝尔群送到其底层集合； mathbb Z-Mod 与 Ab 等价，因为整数作用由反复加法与取负唯一确定。小极限与小余极限见 prop.set-top-ab-complete。 · English: category of abelian groups">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-abelian-groups.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-abelian-groups.html#concept","name":"阿贝尔群范畴 Ab","alternateName":"category of abelian groups","description":"阿贝尔群范畴 Ab ：对象是阿贝尔群，态射是群同态；它是 Grp 的全子范畴。 遗忘函子 Ab→Set 把阿贝尔群送到其底层集合； mathbb Z-Mod 与 Ab 等价，因为整数作用由反复加法与取负唯一确定。小极限与小余极限见 prop.set-top-ab-complete。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-abelian-groups.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.category-of-abelian-groups","keywords":"范畴论, 阿贝尔群, 阿贝尔范畴"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"范畴与图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.basic.html"},{"@type":"ListItem","position":4,"name":"阿贝尔群范畴 Ab","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-abelian-groups.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.basic.html">范畴与图</a><span class="sep">›</span><span aria-current="page">阿贝尔群范畴 Ab</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.category-of-abelian-groups.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>阿贝尔群范畴 Ab<span class="en" lang="en">category of abelian groups</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.category-of-abelian-groups">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.category-of-abelian-groups.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">阿贝尔群范畴 <span class="mx">$\mathbf{Ab}$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 8</li><li>范畴论</li><li>抽象代数</li><li>范畴与图</li></ul>
+    <p class="idline"><code>def.category-of-abelian-groups</code> · 范畴论 · 阿贝尔群 · 阿贝尔范畴</p>
+    <p class="aka"><span class="aka-k">又称</span>阿贝尔群范畴<span class="aka-s">·</span>Ab</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><strong>阿贝尔群范畴</strong> <span class="mx">$\mathbf{Ab}$</span>：对象是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">态射</a>是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>；它是 <a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp"><span class="mx">$\mathbf{Grp}$</span></a> 的<strong><a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.html" title="子范畴">全子范畴</a></strong>。</p><p><a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a> <span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> 把阿贝尔群送到其底层集合；<span class="mx">$\mathbb Z\text{-}\mathbf{Mod}$</span> 与 <span class="mx">$\mathbf{Ab}$</span> <a class="pn-xlink" data-xlink="def.cat-equivalence" href="def.cat-equivalence.html" title="范畴等价">等价</a>，因为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>作用由反复加法与取负唯一确定。<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小极限</a>与<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小余极限</a>见 <a class="pn-xlink" data-xlink="prop.set-top-ab-complete" href="prop.set-top-ab-complete.html" title="Set、Top、Ab 的完备性">Set、Top、Ab 的完备性</a>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.module-category.html">模范畴</a></section>
+<section class="sec notes"><h2>说明</h2><p>取<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>环为底环，<a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">模范畴</a>与阿贝尔群范畴的对应见 <a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">Z-模就是阿贝尔群</a>。由此可用 <a class="pn-xlink" data-xlink="prop.module-category-properties" href="prop.module-category-properties.html" title="模范畴的正合性与生成元">模范畴的正合性与生成元</a> 和 <a class="pn-xlink" data-xlink="thm.mod-enough-projectives" href="thm.mod-enough-projectives.html" title="足够多投射对象">足够多投射对象</a>。</p><p><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">态射</a>逐点相加，复合对两个变量分别可加。<a class="pn-xlink" data-xlink="def.biproduct" href="def.biproduct.html" title="双积">有限直和</a>同时是积与<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">余积</a>。<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">群同态的核与余核</a>分别是通常的核子群与按像取商的群。</p><p>取 <a class="pn-xlink" data-xlink="thm.hom-tensor-adjunction-mod" href="thm.hom-tensor-adjunction-mod.html" title="张量与内同态的伴随">张量与内同态的伴随</a> 中的底环为整数环。<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">张量积</a>的单位对象是 <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a>。内 Hom 是带逐点加法的同态群，闭结构由下列<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a>给出：</p><div class="mx mx-d">$$\operatorname{Hom}(A\otimes_{\mathbb Z}B,C)\cong\operatorname{Hom}(A,\operatorname{Hom}(B,C)).$$</div><p>这里的对应把 <span class="mx">$u$</span> 送到 <span class="mx">$a\mapsto(b\mapsto u(a\otimes b))$</span>。</p><p>自由阿贝尔群是<a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射对象</a>。<span class="mx">$\mathbb Q/\mathbb Z$</span> 是内射余生成元，典范嵌入的靶通常是它的积：</p><div class="mx mx-d">$$A\longrightarrow\prod_{\chi:A\to\mathbb Q/\mathbb Z}\mathbb Q/\mathbb Z,\quad a\longmapsto(\chi(a))_\chi.$$</div><p>单射性见 <a class="pn-xlink" data-xlink="prop.character-cogenerator" href="prop.character-cogenerator.html" title="特征标分离点">特征标分离点</a>。指标 <span class="mx">$\chi$</span> 遍历所有<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>The <strong>category of abelian groups</strong> <span class="mx">$\mathbf{Ab}$</span>: objects are abelian groups, and morphisms are <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.en.html" title="group homomorphism">group homomorphisms</a>. It is a <strong><a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.en.html" title="subcategory">full subcategory</a></strong> of <a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.en.html" title="category of groups"><span class="mx">$\mathbf{Grp}$</span></a>.</p><p>The forgetful <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> sends each <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a> to its underlying set. <span class="mx">$\mathbb Z\text{-}\mathbf{Mod}$</span> is <a class="pn-xlink" data-xlink="def.cat-equivalence" href="def.cat-equivalence.en.html" title="equivalence of categories">equivalent</a> to <span class="mx">$\mathbf{Ab}$</span> because integer action is uniquely determined by repeated addition and negation. For small limits and colimits see <a class="pn-xlink" data-xlink="prop.set-top-ab-complete" href="prop.set-top-ab-complete.en.html" title="Limits in Set, Top and Ab">Limits in Set, Top and Ab</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For the correspondence between modules over the integers and abelian groups see <a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.en.html" title="Z-Mod and Ab">Z-Mod and Ab</a>. Thus <a class="pn-xlink" data-xlink="prop.module-category-properties" href="prop.module-category-properties.en.html" title="exactness and generators in module categories">exactness and generators in module categories</a> and <a class="pn-xlink" data-xlink="thm.mod-enough-projectives" href="thm.mod-enough-projectives.en.html" title="Enough Projectives">Enough Projectives</a> apply.</p><p>In this category morphisms are added pointwise, and composition is additive in each variable. <a class="pn-xlink" data-xlink="def.biproduct" href="def.biproduct.en.html" title="Biproduct">Finite direct sums</a> are both products and <a class="pn-xlink" data-xlink="def.product" href="def.product.en.html" title="product and coproduct">coproducts</a>. The <a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.en.html" title="Kernel and Cokernel">kernel and cokernel</a> of a homomorphism are the ordinary group-theoretic kernel and quotient by the image, respectively.</p><p>Take the base ring of <a class="pn-xlink" data-xlink="thm.hom-tensor-adjunction-mod" href="thm.hom-tensor-adjunction-mod.en.html" title="Hom-Tensor Adjunction">Hom-Tensor Adjunction</a> to be the integer ring. The tensor unit is <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers"><span class="mx">$\mathbb Z$</span></a>. Internal Hom is the homomorphism group with pointwise addition; the closed structure is given by the <a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.en.html" title="natural transformation">natural isomorphism</a></p><div class="mx mx-d">$$\operatorname{Hom}(A\otimes_{\mathbb Z}B,C)\cong\operatorname{Hom}(A,\operatorname{Hom}(B,C)).$$</div><p>The correspondence sends <span class="mx">$u$</span> to <span class="mx">$a\mapsto(b\mapsto u(a\otimes b))$</span>.</p><p>Free abelian groups are <a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.en.html" title="Projective and Injective">projective objects</a>. <span class="mx">$\mathbb Q/\mathbb Z$</span> is an injective cogenerator, and the target of the canonical embedding is usually a product of copies of it:</p><div class="mx mx-d">$$A\longrightarrow\prod_{\chi:A\to\mathbb Q/\mathbb Z}\mathbb Q/\mathbb Z,\quad a\longmapsto(\chi(a))_\chi.$$</div><p>For injectivity see <a class="pn-xlink" data-xlink="prop.character-cogenerator" href="prop.character-cogenerator.en.html" title="characters separate points">characters separate points</a>; the index <span class="mx">$\chi$</span> ranges over all <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.en.html" title="group homomorphism">group homomorphisms</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.balanced-examples">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.balanced-category.html">平衡范畴</a> <span class="plus">+</span> <a href="def.mono.html">单态射与满态射</a> <span class="plus">+</span> <a href="prop.set-mono-epi.html">集合范畴中的单态射与满态射</a> <span class="plus">+</span> <a href="prop.bijection-inverse.html">双射与双侧逆</a> <span class="plus">+</span> <a href="def.quotient-group.html">商群</a> <span class="plus">+</span> <a href="def.category-of-rings.html">环范畴</a> <span class="arrow">⟹</span> <a href="prop.balanced-examples.html">集合、阿贝尔群与环范畴的平衡性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.balanced-examples.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">商群检测满性，分数给出不可逆的单满环同态</div>
+<div data-conclusion="prop.balanced-examples"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>和<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>是<a class="pn-xlink" data-xlink="def.balanced-category" href="def.balanced-category.html" title="平衡范畴">平衡范畴</a>。<a class="pn-xlink" data-xlink="def.category-of-rings" href="def.category-of-rings.html" title="环范畴">环范畴</a> <a class="pn-xlink" data-xlink="def.category-of-rings" href="def.category-of-rings.html" title="环范畴"><span class="mx">$\mathbf{Rng}$</span></a> 不是平衡范畴，<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>与<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">保幺同态</a>构成的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>也不是。</p></div></div>
+  <div class="proof"><p>集合情形由单满即<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>及双射的逆得到。若<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>同态 <span class="mx">$f:G\to H$</span> 单且满，则核的含入与零映射经 <span class="mx">$f$</span> 后相同，故核为零。<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商映射</a> <span class="mx">$H\to H/f(G)$</span> 与零映射预合成 <span class="mx">$f$</span> 后相同，故<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>为零。因此 <span class="mx">$f$</span> 双射，其逆由加法的保持性也是同态。</p><p>含入 <span class="mx">$\mathbb Z\to\mathbb Q$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，因而<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">左可消</a>。它不是双射，而<a class="pn-xlink" data-xlink="def.category-of-rings" href="def.category-of-rings.html" title="环范畴">环范畴</a>中的同构必有双侧逆映射，所以它不是同构。任意两个从 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 到同一环 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.category-of-rings" href="def.category-of-rings.html" title="环范畴">环同态</a>若在<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>上一致，设 <span class="mx">$1$</span> 的共同像为幂等元 <span class="mx">$e$</span>。两者的像均落在以 <span class="mx">$e$</span> 为单位的环 <span class="mx">$eRe$</span>，且 <span class="mx">$1/n$</span> 的像必须是 <span class="mx">$ne$</span> 在其中的唯一逆元。故二者在所有分数上一致，即含入也是<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a>。保幺情形令 <span class="mx">$e=1$</span> 即可。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fp-abelian-set-hom-equivalence">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.finitely-presented.html">有限可表示对象</a> <span class="plus">+</span> <a href="def.finitely-presented-abelian.html">阿贝尔范畴中的有限可表示对象</a> <span class="plus">+</span> <a href="prop.filtered-finite-cocones.html">滤过性的有限余锥判据</a> <span class="arrow">⟹</span> <a href="prop.fp-abelian-set-hom-equivalence.html">有限可表示对象的群值与集合值判据等价</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.fp-abelian-set-hom-equivalence.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">遗忘函子保持小滤过余极限并反映同构</div>
+<div data-conclusion="prop.fp-abelian-set-hom-equivalence"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal A$</span> 为局部小阿贝尔范畴，且有所有小滤过余极限。固定对象 <span class="mx">$X$</span>。按 <a class="pn-xlink" data-xlink="def.finitely-presented" href="def.finitely-presented.html" title="有限可表示对象">有限可表示对象</a> 的集合值 Hom 条件，<span class="mx">$X$</span> 有限可表示，当且仅当按 <a class="pn-xlink" data-xlink="def.finitely-presented-abelian" href="def.finitely-presented-abelian.html" title="阿贝尔范畴中的有限可表示对象">阿贝尔范畴中的有限可表示对象</a> 的<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>值 Hom 条件，<span class="mx">$X$</span> 有限可表示。</p></div></div>
+  <div class="proof"><p>在给定的<a class="pn-xlink" data-xlink="def.abelian-category" href="def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>中，复合对加法分配，故固定源对象的 <a class="pn-xlink" data-xlink="def.hom-functor" href="def.hom-functor.html" title="Hom 函子">Hom 函子</a>可取值于<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。令 <span class="mx" data-mg-linked-tex="\href{def.forgetful-functor.html}{U}:\href{def.category-of-abelian-groups.html}{\mathbf{Ab}}\to\href{def.category-of-sets.html}{\mathbf{Set}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.forgetful-functor.html&quot;,&quot;target&quot;:&quot;def.forgetful-functor&quot;},{&quot;href&quot;:&quot;def.category-of-abelian-groups.html&quot;,&quot;target&quot;:&quot;def.category-of-abelian-groups&quot;},{&quot;href&quot;:&quot;def.category-of-sets.html&quot;,&quot;target&quot;:&quot;def.category-of-sets&quot;}]">$U:\mathbf{Ab}\to\mathbf{Set}$</span> 为 <a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>。先说明 <span class="mx">$U$</span> 保<a class="pn-xlink" data-xlink="def.filtered-category" href="def.filtered-category.html" title="滤过范畴">小滤过余极限</a>。取小滤过图的<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">底集余极限</a>；由 <a class="pn-xlink" data-xlink="prop.filtered-finite-cocones" href="prop.filtered-finite-cocones.html" title="滤过性的有限余锥判据">滤过性的有限余锥判据</a>，有限多个代表以及它们之间的相等见证可送到共同阶段。把两个代表送到共同阶段后做加法，负元及零元同理，所得运算与选择无关，并在共同阶段检验阿贝尔群公理。相容的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>在底集余极限上诱导唯一映射， 由该构造它仍是群同态。因此这个群满足阿贝尔群余极限的泛性质。</p><p>对任意小滤过图 <span class="mx">$D$</span>，群值 Hom 比较映射取底集后正是集合值 Hom 的比较映射，因为 <span class="mx">$U$</span> 保该滤过余极限，而且余锥两边的比较都是阶段态射与余锥箭头的复合。阿贝尔群同态为<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>，当且仅当其底集映射为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>（逆映射自动保持加法）。于是两个定义的比较条件相互等价。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.strict-morphism-examples">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.mono.html">单态射与满态射</a> <span class="plus">+</span> <a href="prop.set-mono-epi.html">集合范畴中的单态射与满态射</a> <span class="plus">+</span> <a href="def.strict-morphism.html">严格态射</a> <span class="plus">+</span> <a href="def.image.html">像 / 余像</a> <span class="plus">+</span> <a href="def.quotient-group.html">商群</a> <span class="plus">+</span> <a href="def.category-of-topological-spaces.html">拓扑空间范畴 Top</a> <span class="arrow">⟹</span> <a href="prop.strict-morphism-examples.html">集合、阿贝尔群与拓扑空间中的严格态射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.strict-morphism-examples.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">经值域分解，再用不连续的逆函数给出反例</div>
+<div data-conclusion="prop.strict-morphism-examples"><strong>结论</strong><div lang="zh-CN"><p>在 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 与 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 中每个态射都<a class="pn-xlink" data-xlink="def.strict-morphism" href="def.strict-morphism.html" title="严格态射">严格</a>。在 <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.html" title="拓扑空间范畴 Top"><span class="mx">$\mathbf{Top}$</span></a> 中，从离散实直线到通常实直线的恒等函数<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">既单又满</a>，却不严格。</p></div></div>
+  <div class="proof"><p>在集合中，<a class="pn-xlink" data-xlink="prop.set-mono-epi" href="prop.set-mono-epi.html" title="集合范畴中的单态射与满态射">单、满态射</a>分别是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>、<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>中也如此。单射与满射的<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">消去性</a>显然。若核含非零元，用把 <span class="mx">$1$</span> 送到该元的 <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a> 上的同态与零同态检验，就不满足<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">左消去律</a>。若像为<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">真子群</a>，<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商去像的投影</a>与零同态不同，但预合成后相等。</p><p>在这两个<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中把 <span class="mx">$f:X\to Y$</span> 写成满射 <span class="mx">$q:X\to f(X)$</span> 后接含入 <span class="mx">$m:f(X)\to Y$</span>。若 <span class="mx">$f=m'a'$</span> 且 <span class="mx">$m'$</span> 单，则 <span class="mx">$f(x)\mapsto a'(x)$</span> 良定义，且是唯一的<a class="pn-xlink" data-xlink="def.image" href="def.image.html" title="像 / 余像">像比较映射</a>。若 <span class="mx">$f=b'q'$</span> 且 <span class="mx">$q'$</span> 满，则 <span class="mx">$q'(x)\mapsto f(x)$</span> 良定义，且是唯一的<a class="pn-xlink" data-xlink="def.image" href="def.image.html" title="像 / 余像">余像比较映射</a>。对于群，两式逐项相加即知保持加法。故像和余像的中间对象都可取 <span class="mx">$f(X)$</span>，恒等同构给出<a class="pn-xlink" data-xlink="def.strict-morphism" href="def.strict-morphism.html" title="严格态射">严格性</a>。</p><p>拓扑例中的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a> <span class="mx">$f$</span> 可<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">左右消去</a>，故<a class="pn-xlink" data-xlink="def.image" href="def.image.html" title="像 / 余像">像分解</a>可取 <span class="mx">$f=f1_X$</span>，<a class="pn-xlink" data-xlink="def.image" href="def.image.html" title="像 / 余像">余像分解</a>可取 <span class="mx">$f=1_Yf$</span>，比较映射只能是逆函数。但单点集在离散实直线开，在通常实直线不开，逆函数不连续。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp-link.adjadd-subcatadd">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="plus">+</span> <a href="def.adjoint.html">伴随函子</a> <span class="plus">+</span> <a href="def.additive-category.html">加法范畴</a> <span class="plus">+</span> <a href="prop.abelian-category-criteria.html">阿贝尔范畴的判据</a> <span class="plus">+</span> <a href="prop.image-kernel-cokernel.html">像就是余核的核</a> <span class="plus">+</span> <a href="prop.zero-object-final-criterion.html">零对象与终对象</a> <span class="plus">+</span> <a href="prop.biproduct-is-product.html">二元积与余积的等价性</a> <span class="plus">+</span> <a href="def.product.html">积 / 余积</a> <span class="plus">+</span> <a href="prop.torsion-submodule-quotient.html">模去挠子模</a> <span class="arrow">⟹</span> <a href="prop.subcat-additive.html">子范畴继承加法与阿贝尔性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">10 前提</span><a class="edge-perma" href="../proofs/imp-link.adjadd-subcatadd.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用全忠实搬运加法并以伴随构造双积</div>
+<div data-conclusion="prop.subcat-additive"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F:\mathcal C\to\mathcal D$</span> <a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">全忠实</a>且有<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>或<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">右伴随</a>。若 <span class="mx">$\mathcal D$</span> 加法，则 <span class="mx">$\mathcal C$</span> 可赋予使 <span class="mx">$F$</span> 加法的<a class="pn-xlink" data-xlink="def.additive-category" href="def.additive-category.html" title="加法范畴">加法范畴</a>结构。若进一步 <span class="mx">$\mathcal D$</span> <a class="pn-xlink" data-xlink="def.abelian-category" href="def.abelian-category.html" title="阿贝尔范畴">阿贝尔</a>，<span class="mx">$\mathcal C$</span> 有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限极限</a>和<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限余极限</a>且 <span class="mx">$F$</span> 保持这些极限和余极限，则 <span class="mx">$\mathcal C$</span> 阿贝尔。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$F : \mathcal{C} \hookrightarrow \mathcal{D}$</span> <a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">全忠实</a>，<span class="mx">$\mathcal{D}$</span> 加法。</p><p><strong>预加法。</strong> <span class="mx">$F$</span> 在 Hom 集上是双射，把 <a class="pn-xlink" data-xlink="def.hom-functor" href="def.hom-functor.html" title="Hom 函子"><span class="mx">$\operatorname{Hom}_{\mathcal{D}}(FX,FY)$</span></a> 的加群结构搬回 <a class="pn-xlink" data-xlink="def.hom-functor" href="def.hom-functor.html" title="Hom 函子"><span class="mx">$\operatorname{Hom}_{\mathcal{C}}(X,Y)$</span></a>；<span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>且在 <a class="pn-xlink" data-xlink="def.hom-functor" href="def.hom-functor.html" title="Hom 函子">Hom</a> 上双射，所以复合双线性。<span class="mx">$\mathcal{C}$</span> 是<a class="pn-xlink" data-xlink="def.pre-additive-category" href="def.pre-additive-category.html" title="预加法范畴">预加法范畴</a>。</p><p><strong><a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">有限积</a>（<span class="mx">$F$</span> 有<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">右伴随</a> <span class="mx">$G$</span> 时）。</strong> 对 <span class="mx">$X,Y\in\mathcal{C}$</span>，令 <span class="mx">$P:=G(FX\oplus FY)$</span>。则对任意 <span class="mx">$Z\in\mathcal{C}$</span>，</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(Z,P)\cong\operatorname{Hom}_{\mathcal{D}}(FZ,FX\oplus FY)\cong\operatorname{Hom}_{\mathcal{D}}(FZ,FX)\times\operatorname{Hom}_{\mathcal{D}}(FZ,FY)\cong\operatorname{Hom}_{\mathcal{C}}(Z,X)\times\operatorname{Hom}_{\mathcal{C}}(Z,Y),$$</div><p>第一步是<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">伴随</a>，第二步 <span class="mx">$\mathcal{D}$</span> 的<a class="pn-xlink" data-xlink="def.zero-object" href="def.zero-object.html" title="零对象">双积</a>是积，第三步 <span class="mx">$F$</span> 全忠实。所以 <span class="mx">$P$</span> 是 <span class="mx">$X,Y$</span> 在 <span class="mx">$\mathcal{C}$</span> 中的积（这里不能预先假定「<span class="mx">$\mathcal{D}$</span> 里选定的双积落在 <span class="mx">$F$</span> 的本质像中」，要靠伴随的泛性质造出 <span class="mx">$P$</span>）。同理 <span class="mx">$G(0)$</span> 是 <span class="mx">$\mathcal{C}$</span> 的<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">终对象</a>。<strong><span class="mx">$F$</span> 有<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a> <span class="mx">$L$</span> 时</strong>对偶：<span class="mx">$L(FX\oplus FY)$</span> 是余积，<span class="mx">$L(0)$</span> 是<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">始对象</a>。</p><p><strong>加法。</strong> 在预加法范畴里，<a class="pn-xlink" data-xlink="prop.zero-object-final-criterion" href="prop.zero-object-final-criterion.html" title="零对象与终对象">始对象或终对象都是零对象</a>，<a class="pn-xlink" data-xlink="prop.biproduct-is-product" href="prop.biproduct-is-product.html" title="二元积与余积的等价性">二元积或余积都给出双积</a>。因此源<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>为<a class="pn-xlink" data-xlink="def.additive-category" href="def.additive-category.html" title="加法范畴">加法范畴</a>，且第一步的加法使 <span class="mx">$F$</span> 成为<a class="pn-xlink" data-xlink="def.additive-functor" href="def.additive-functor.html" title="加法函子">加法函子</a>。</p><p><strong>阿贝尔（附加假设）。</strong> 进一步假设 <span class="mx">$\mathcal D$</span> 阿贝尔，<span class="mx">$\mathcal{C}$</span> 有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限极限</a>与<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限余极限</a>且 <span class="mx">$F$</span> 保持它们（<span class="mx">$F$</span> 正合）。对 <span class="mx">$\mathcal{C}$</span> 中的态射 <span class="mx">$u$</span>：<span class="mx">$F(\operatorname{coker}\ker u)\cong\operatorname{coker}\ker F(u)\cong\ker\operatorname{coker}F(u)\cong F(\ker\operatorname{coker}u)$</span>（第二步用到<a class="pn-xlink" data-xlink="def.abelian-category" href="def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>中<a class="pn-xlink" data-xlink="prop.image-kernel-cokernel" href="prop.image-kernel-cokernel.html" title="像就是余核的核">余像到像的典范同构</a>），其中源范畴中的比较态射先用泛性质构造。记 <span class="mx">$q=\operatorname{coker}(\ker u)$</span>，<span class="mx">$m=\ker(\operatorname{coker}u)$</span>。先由<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">余核</a>得到 <span class="mx">$u=bq$</span>。因 <span class="mx">$(\operatorname{coker}u)bq=0$</span> 且 <span class="mx">$q$</span> 满，<span class="mx">$b$</span> 唯一地经 <span class="mx">$m$</span> 分解，故有唯一 <span class="mx">$d$</span> 满足 <span class="mx">$mdq=u$</span>。由 <span class="mx">$F$</span> 保持<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核</a>和余核，<span class="mx">$F(d)$</span> 正是目标范畴中上式给出的典范同构。由全忠实性中的满性可把目标中的逆提升为源范畴的态射，再用忠实性验证两种复合均为恒等，故 <a class="pn-xlink" data-xlink="prop.abelian-category-criteria" href="prop.abelian-category-criteria.html" title="阿贝尔范畴的判据"><span class="mx">$\operatorname{coker}\ker u\cong\ker\operatorname{coker}u$</span></a>（按典范态射）。于是 <span class="mx">$\mathcal{C}$</span> 加法、有核余核且每个典范比较态射可逆，由 <a class="pn-xlink" data-xlink="prop.abelian-category-criteria" href="prop.abelian-category-criteria.html" title="阿贝尔范畴的判据">阿贝尔范畴的判据</a> 知它是阿贝尔范畴。</p><p><strong>仅忠实的反例。</strong> 取对象为<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$p:A\to\mathbb Z$</span>，其中 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，态射 <span class="mx">$h:p\to p'$</span> 满足 <span class="mx">$p'h=p$</span>。<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a> <span class="mx">$p\mapsto A$</span> 忠实但不满，例如 <span class="mx">$p=1_{\mathbb Z}$</span> 时零同态不保持 <span class="mx">$p$</span>。它有右伴随 <span class="mx">$B\mapsto(B\times\mathbb Z\to\mathbb Z)$</span>，因为到这个投影的态射恰为 <span class="mx">$(h,p)$</span>，其中 <span class="mx">$h:A\to B$</span> 任意。这一对应自然。源范畴的始对象 <span class="mx">$0\to\mathbb Z$</span> 与终对象 <span class="mx">$1_{\mathbb Z}$</span> 不同构，故没有<a class="pn-xlink" data-xlink="def.zero-object" href="def.zero-object.html" title="零对象">零对象</a>。</p><p><strong>缺少正合性的反例。</strong> <a class="pn-xlink" data-xlink="def.torsion-free-module" href="def.torsion-free-module.html" title="无挠模">无挠</a>阿贝尔群到 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的包含函子全忠实。由 <a class="pn-xlink" data-xlink="prop.torsion-submodule-quotient" href="prop.torsion-submodule-quotient.html" title="模去挠子模">模去挠子模</a>（取底环为 <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a>），它有左伴随 <span class="mx">$A\mapsto A/A_{\mathrm{tors}}$</span>。可是无挠<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>不是阿贝尔范畴（<span class="mx">$2:\mathbb{Z}\to\mathbb{Z}$</span> 是单态射且不可逆，若两个到无挠群的同态在偶数上相等，则差同态的值都被二消去，只能为零，所以它也是<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a>）。而在阿贝尔范畴中，单且满的箭头是零余核箭头的核，与恒等箭头同为该核，必为同构。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.currying">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.adjoint.html">伴随函子</a> <span class="plus">+</span> <a href="def.category-of-g-sets.html">G-集范畴</a> <span class="plus">+</span> <a href="prop.forgetful-exactness.html">遗忘函子的正合性</a> <span class="arrow">⟹</span> <a href="prop.currying.html">函数的柯里化</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.currying.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐点求值并用零对象检验反例</div>
+<div data-conclusion="prop.currying"><strong>结论</strong><div lang="zh-CN"><p>固定集合 <span class="mx">$Y$</span>。存在关于 <span class="mx">$X,Z$</span> 自然的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a></p><div class="mx mx-d" data-mg-linked-tex="\operatorname{Hom}(\href{def.product.html}{X\times Y},Z)\cong\operatorname{Hom}(X,\href{def.power-object.html}{Z^Y}),\qquad Z^Y=\operatorname{Hom}(Y,Z)." data-mg-part-links="[{&quot;href&quot;:&quot;def.product.html&quot;,&quot;target&quot;:&quot;def.product&quot;},{&quot;href&quot;:&quot;def.power-object.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;}]">$$\operatorname{Hom}(X\times Y,Z)\cong\operatorname{Hom}(X,Z^Y),\qquad Z^Y=\operatorname{Hom}(Y,Z).$$</div><p>因此在<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>中 <span class="mx">$(-)\times Y\dashv(-)^Y$</span>。在 <span class="mx">$G$</span><a class="pn-xlink" data-xlink="def.category-of-g-sets" href="def.category-of-g-sets.html" title="G-集范畴">-集范畴</a>中同样有这个伴随，此时 <span class="mx">$Z^Y$</span> 的底集是所有函数，作用为 <span class="mx">$(g\cdot u)(y)=g\cdot u(g^{-1}\cdot y)$</span>，双射两侧的态射须<a class="pn-xlink" data-xlink="def.equivariant-map" href="def.equivariant-map.html" title="等变映射">等变</a>。<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>一般没有这样的<a class="pn-xlink" data-xlink="def.cartesian-closed-category" href="def.cartesian-closed-category.html" title="笛卡尔闭范畴">笛卡尔伴随</a>。</p></div></div>
+  <div class="proof"><p>把 <span class="mx">$f$</span> 送到 <span class="mx">$x\mapsto(y\mapsto f(x,y))$</span>，反向把 <span class="mx">$g$</span> 送到 <span class="mx">$(x,y)\mapsto g(x)(y)$</span>。两次转换按点取值都还原原映射。在第一变量预合成或在目标后合成都与这两个公式交换，所以<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>自然。</p><p>由 <a class="pn-xlink" data-xlink="prop.forgetful-exactness" href="prop.forgetful-exactness.html" title="遗忘函子的正合性">遗忘函子的正合性</a> 的逐点构造，两个 <span class="mx">$G$</span>-集的积带对角作用。函数集上的公式给出作用，因为 <span class="mx">$1$</span> 保持每个函数，且 <span class="mx">$(g\cdot(h\cdot u))(y)=gh\cdot u((gh)^{-1}\cdot y)$</span>。若 <span class="mx">$v(x)(y)=f(x,y)$</span>，则 <span class="mx">$v(gx)=g\cdot v(x)$</span> 等价于 <span class="mx">$f(gx,y)=g\cdot f(x,g^{-1}y)$</span>。把 <span class="mx">$y$</span> 换成 <span class="mx">$gy$</span>，恰得 <span class="mx">$f$</span> 的<a class="pn-xlink" data-xlink="def.equivariant-map" href="def.equivariant-map.html" title="等变映射">等变</a>条件。因此原双射限制为等变态射间的自然双射。</p><p>在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>中取 <span class="mx">$X=0$</span>、<span class="mx">$Y=Z=\mathbb Z$</span>。此时左侧为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>加法群的自同态集，含有彼此不同的零映射和恒等映射。对任何对象 <span class="mx">$E$</span>，右侧 <span class="mx">$\operatorname{Hom}(0,E)$</span> 却只有一个元素。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.forgetful-faithful-not-full">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="plus">+</span> <a href="def.category-of-topological-spaces.html">拓扑空间范畴 Top</a> <span class="arrow">⟹</span> <a href="prop.forgetful-faithful-not-full.html">遗忘函子忠实但不满</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.forgetful-faithful-not-full.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">检验同态集映射的单射性与满射性</div>
+<div data-conclusion="prop.forgetful-faithful-not-full"><strong>结论</strong><div lang="zh-CN"><p><span class="mx">$\mathbf{Top}\to\mathbf{Set}$</span> 和 <span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> 这两个<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>都<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">忠实</a>，但都<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">不满</a>。</p></div></div>
+  <div class="proof"><p>在两个<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中，态射相等都等价于底层函数相等，故态射集到映射集的函数都是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，两个<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>都<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">忠实</a>。</p><p>从两点密着空间到同一集合上的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散空间</a>，恒等函数<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">不连续</a>，因为离散空间的单点集是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，它的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>在密着空间中却不开。在<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>加法群上，常值为 <span class="mx">$1$</span> 的函数不保零元，因而不是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。这两个函数都不来自源范畴的态射，因此两个函子都<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">不满</a>。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ab6">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.filtered-category.html">滤过范畴</a> <span class="plus">+</span> <a href="prop.filtered-finite-cocones.html">滤过性的有限余锥判据</a> <span class="plus">+</span> <a href="ax.choice.html">选择公理</a> <span class="plus">+</span> <a href="def.module-category.html">模范畴</a> <span class="plus">+</span> <a href="def.limit.html">极限/余极限</a> <span class="plus">+</span> <a href="def.product.html">积 / 余积</a> <span class="arrow">⟹</span> <a href="prop.ab6.html">AB6：滤过余极限与积交换</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.ab6.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐坐标选取代表元与使其归零的阶段</div>
+<div data-conclusion="prop.ab6"><strong>结论</strong><div lang="zh-CN"><p>在 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>（以及 <a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴"><span class="mx">$A\text{-}\mathbf{Mod}$</span></a>）里<strong>一族滤过余极限与积交换</strong>，这是 <strong><a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB6</a></strong> 在 <a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB5</a> 之外要求的交换公式。对任意小指标集 <span class="mx">$J$</span>（在<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>下）、<strong>各自</strong>的小<a class="pn-xlink" data-xlink="def.filtered-category" href="def.filtered-category.html" title="滤过范畴">滤过范畴</a> <span class="mx">$I_{j}$</span>（<span class="mx">$j \in J$</span>）与<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$M_{j} : I_{j} \to \mathbf{Ab}$</span>，自然映射</p><div class="mx mx-d" data-mg-linked-tex="\href{def.limit.html}{\varinjlim_{(i_{j})_{j} \in \prod_{j} I_{j}}} \ \href{def.product.html}{\prod_{j \in J} M_{j}(i_{j})} \longrightarrow \href{def.product.html}{\prod_{j \in J}} \href{def.limit.html}{\varinjlim_{i_{j} \in I_{j}}} M_{j}(i_{j})" data-mg-part-links="[{&quot;href&quot;:&quot;def.limit.html&quot;,&quot;target&quot;:&quot;def.limit&quot;},{&quot;href&quot;:&quot;def.product.html&quot;,&quot;target&quot;:&quot;def.product&quot;},{&quot;href&quot;:&quot;def.product.html&quot;,&quot;target&quot;:&quot;def.product&quot;},{&quot;href&quot;:&quot;def.limit.html&quot;,&quot;target&quot;:&quot;def.limit&quot;}]">$$\varinjlim_{(i_{j})_{j} \in \prod_{j} I_{j}} \ \prod_{j \in J} M_{j}(i_{j}) \longrightarrow \prod_{j \in J} \varinjlim_{i_{j} \in I_{j}} M_{j}(i_{j})$$</div><p>是同构。</p></div></div>
+  <div class="proof"><p>在<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>或<a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">模范畴</a>中考虑滤过图。余极限的元素可用某一阶段的元素表示。两个代表等价，当且仅当它们沿箭头映到某个共同阶段后相等。确实，由 <a class="pn-xlink" data-xlink="prop.filtered-finite-cocones" href="prop.filtered-finite-cocones.html" title="滤过性的有限余锥判据">滤过性的有限余锥判据</a>，<a class="pn-xlink" data-xlink="def.filtered-category" href="def.filtered-category.html" title="滤过范畴">滤过范畴</a>中的有限图有余锥，故可合并两次这样的比较，得到传递性。加法在共同阶段计算，再取共同余锥可知结果与选择无关。负元和标量乘法同样相容。任意余锥在代表元上的取值给出唯一的同态分解，所以这就是余极限。</p><p>根据 <a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>，<span class="mx">$\prod_j I_j$</span> 非空。对其中任意有限图，在各坐标选择余锥并拼合，得到积<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中的余锥。因此该范畴也是滤过的。</p><p>给定右端元素 <span class="mx">$(t_j)_j$</span>，为每个 <span class="mx">$j$</span> 选取阶段 <span class="mx">$i_j$</span> 与代表元 <span class="mx">$x_j\in M_j(i_j)$</span>。它们组成左端在阶段 <span class="mx">$(i_j)_j$</span> 的代表元，故比较同态是满射。</p><p>若阶段 <span class="mx">$(i_j)_j$</span> 的代表元 <span class="mx">$(x_j)_j$</span> 映为零，则可在每个坐标选择使 <span class="mx">$x_j$</span> 归零的箭头 <span class="mx">$i_j\to i'_j$</span>。拼成的箭头使整个族归零，故比较同态也是单射。指标集为空时两端都是零对象。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">40</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.balanced-examples-category-of-abelian-groups">
+  <div class="edge-line"><span class="edge-head"><a href="prop.balanced-examples.html">集合、阿贝尔群与环范畴的平衡性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二个平衡的例子。既单又满的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>是双射，逆映射仍保持加法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-condab-section">
+  <div class="edge-line"><span class="edge-head"><a href="prop.condab-section.html">截面函子保极限余极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>截面函子取值于<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-def-pre-additive-category">
+  <div class="edge-line"><span class="edge-head"><a href="def.pre-additive-category.html">预加法范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>预加法范畴的态射集带有 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 中的对象结构，固定一个变量的复合是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complex-structure.def.category-of-abelian-groups.def.hom-complex">
+  <div class="edge-line"><span class="edge-head"><a href="def.hom-complex.html">普通 Hom 复形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>普通 Hom 复形取值于<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sheaf66-abp-ab">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-presheaf.html">阿贝尔群预层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>靶<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>为<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-def-abelian-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-sheaf.html">阿贝尔层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>阿贝尔层取值于<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-thm-topos-abelian-grothendieck">
+  <div class="edge-line"><span class="edge-head"><a href="thm.topos-abelian-grothendieck.html">拓扑斯上的阿贝尔群是 Grothendieck 范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在景上表示<a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">拓扑斯</a>时，<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a>取值于<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-def-internal-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.internal-hom.html">内 Hom</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内 Hom 的截面具有逐点加法，形成 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 中的对象。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-def-tensor-abelian-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在景上的层模型中，张量积先逐对象在 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 中计算，再作层化。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.category-of-abelian-groups-to-ab-of-categories">
+  <div class="edge-line"><span class="edge-head"><a href="ex.ab-of-categories.html">Ab(C) 的例子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>集合中的<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>对象及保结构映射就是通常的阿贝尔群与<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fp-groups">
+  <div class="edge-line"><span class="edge-head"><a href="def.finitely-presented-abelian.html">阿贝尔范畴中的有限可表示对象</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左侧取同态群的余极限，两侧在<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>内比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.category-of-abelian-groups-to-strict-morphism-examples">
+  <div class="edge-line"><span class="edge-head"><a href="prop.strict-morphism-examples.html">集合、阿贝尔群与拓扑空间中的严格态射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>中值域是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，像与余像的比较映射及其逆都保持加法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-abelianization">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abelianization.html">交换化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交换化是从<a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp">群范畴</a>到<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-ab6">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ab6.html">AB6：滤过余极限与积交换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题在 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 及<a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">模范畴</a>中比较滤过余极限与积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.breen-deligne-groups-category-of-abelian-groups">
+  <div class="edge-line"><span class="edge-head"><a href="thm.breen-deligne-groups.html">阿贝尔群的 Breen–Deligne 消解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">消解</a>在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>中进行。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-ab5-implications">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ab5-implications.html">拓扑斯上阿贝尔层的 AB 公理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公式中的 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 表示<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，所讨论的是<a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">拓扑斯</a>中的阿贝尔群对象。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-ab-axioms-examples">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ab-axioms-examples.html">AB 公理的例子表</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 是这些例子之一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-ext-abelian-groups">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ext-abelian-groups.html">阿贝尔群的 Ext</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两变量均取<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，零次 Ext 由<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>给出，高次计算用<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模的消解。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-def-free-abelian-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-abelian-sheaf.html">自由阿贝尔群层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自由<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a>在景的每个对象上取值于<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-thm-abelian-sheaf-equiv">
+  <div class="edge-line"><span class="edge-head"><a href="thm.abelian-sheaf-equiv.html">阿贝尔层即拓扑斯里的阿贝尔群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等价把取值于 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的层与层<a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">拓扑斯</a>中的<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a>联系起来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-presheaf-free-projective">
+  <div class="edge-line"><span class="edge-head"><a href="prop.presheaf-free-projective.html">可表自由阿贝尔预层投射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.abelian-presheaf" href="def.abelian-presheaf.html" title="阿贝尔群预层">阿贝尔预层</a>取值于 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-generators-abelian-sheaves">
+  <div class="edge-line"><span class="edge-head"><a href="prop.generators-abelian-sheaves.html">生成元给出阿贝尔层的生成元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 标记<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>结构。生成族所在的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是<a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">拓扑斯</a>中的阿贝尔群对象范畴。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-topos-morphism-abelian-adjunction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.topos-morphism-abelian-adjunction.html">拓扑斯态射在阿贝尔群上给出伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 表示<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>。拉回作用于两个拓扑斯各自的阿贝尔群对象之间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-abelian-slice-adjunction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abelian-slice-adjunction.html">切片上的正合左伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 表示<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>。拉回把<a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">拓扑斯</a>中的阿贝尔群对象送到切片拓扑斯中的阿贝尔群对象。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.set-top-ab-ab">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-top-ab-complete.html">Set、Top、Ab 的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题讨论的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>之一是<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.currying-category-of-abelian-groups">
+  <div class="edge-line"><span class="edge-head"><a href="prop.currying.html">函数的柯里化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从零对象出发的态射唯一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ab-exact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-exactness.html">遗忘函子的正合性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个平凡群的余积说明遗忘不保余积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-zmod-is-ab">
+  <div class="edge-line"><span class="edge-head"><a href="prop.zmod-is-ab.html">Z-模就是阿贝尔群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>的数乘由<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>加法唯一确定，<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>自动保持这种数乘，因此与整数模的态射一致。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-forgetful-faithful-not-full">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-faithful-not-full.html">遗忘函子忠实但不满</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二个<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>以<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 为定义域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-def-solid-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.solid-group.html">固态阿贝尔群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>是取值于<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的层，固态性是这类层的附加条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-free-solid-solid">
+  <div class="edge-line"><span class="edge-head"><a href="prop.free-solid-solid.html">自由固态阿贝尔群的固态性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里的<a class="pn-xlink" data-xlink="def.free-solid-group" href="def.free-solid-group.html" title="自由固态阿贝尔群">自由固态群</a>是<a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>，取值于 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-thm-solid-abelian">
+  <div class="edge-line"><span class="edge-head"><a href="thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.solid-group" href="def.solid-group.html" title="固态阿贝尔群">固态阿贝尔群</a>是取值于 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的<a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>中的一类。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-thm-solid-derived">
+  <div class="edge-line"><span class="edge-head"><a href="thm.solid-derived.html">固态复形与导出范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>导出范畴的比较在<a class="pn-xlink" data-xlink="def.solid-group" href="def.solid-group.html" title="固态阿贝尔群">固态阿贝尔群</a>与<a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>之间进行，后者是取值于 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的层。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-tensor-functor-properties">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-functor-properties.html">张量积的函子性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>右模与左模的张量积是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，故这里双<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的值域为 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-thm-hom-tensor-adjunction-mod">
+  <div class="edge-line"><span class="edge-head"><a href="thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随在交换环上的模范畴中成立。两侧的同态集按逐点加法都是 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的对象，伴随同构也保持加法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-tensor-right-exact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-right-exact.html">张量函子右正合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定左模后，右模的张量<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>取值于 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>，右正合性在该<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-def-flat-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.flat-module.html">平坦模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>与给定右模张量得到取值于 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。平坦性要求该函子正合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-prop-skyscraper-injective">
+  <div class="edge-line"><span class="edge-head"><a href="prop.skyscraper-injective.html">天际线层是内射层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数群的内射性在 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 中检验，天际线层的内射性则在阿贝尔群层<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-thm-pushforward-enough-injectives">
+  <div class="edge-line"><span class="edge-head"><a href="thm.pushforward-enough-injectives.html">足够多内射层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 中，把各茎嵌入内射群即可，特别可选取各自的内射包。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-ab-def-etale-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.etale-sheaf.html">平展层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里的平展层取值于<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a> <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.subcategory-to-category-of-abelian-groups">
+  <div class="edge-line"><span class="edge-head"><a href="def.subcategory.html">子范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在<a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp">群范畴</a>中限制对象为<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>，同时保留它们之间的全部<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ab-full-grp">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-groups.html">群范畴 Grp</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是<a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp">群范畴</a>的全<a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.html" title="子范畴">子范畴</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ab-object-law">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group.html">阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象满足<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>公理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ab-hom-arrows">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-hom.html">群同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>之间仍取<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.category-abelian-groups">
+  <div class="edge-line"><span class="edge-head"><a href="def.category.html">范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>为对象、<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>为态射，复合与恒等同态沿用<a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp">群范畴</a>中的规定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.group-abelian-groups">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象是运算满足交换律的群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-category-of-abelian-groups">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-sets.html">集合范畴 Set</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的遗忘函子以<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 为靶<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Bernard Le Stum, An introduction to condensed mathematics (2025), §1.1.1, Example 8; Exercises 1.21, 1.38</li><li>C. A. Weibel, An Introduction to Homological Algebra (Cambridge, 1994), Appendix A §1, Example A.1.3, p. 417 (the category of abelian groups)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">47 个</span></h2><ul class="sibs"><li><a href="def.universe.html">Grothendieck 宇宙</a><span class="lay">layer 2</span></li><li><a href="ax.grothendieck-universe.html">Grothendieck 宇宙公理</a><span class="lay">layer 3</span></li><li><a href="def.graph.html">图</a><span class="lay">layer 4</span></li><li><a href="def.category.html">范畴</a><span class="lay">layer 5</span></li><li><a href="def.graph-morphism.html">图的态射</a><span class="lay">layer 5</span></li><li><a href="def.category-of-monoids.html">幺半群范畴</a><span class="lay">layer 6</span></li><li><a href="def.category-of-sets.html">集合范畴 Set</a><span class="lay">layer 6</span></li><li><a href="def.isomorphism.html">同构</a><span class="lay">layer 6</span></li><li><a href="def.open-set-category.html">开集范畴</a><span class="lay">layer 6</span></li><li><a href="def.opposite-category.html">反范畴</a><span class="lay">layer 6</span></li><li><a href="def.right-calculus-of-fractions.html">右分式演算</a><span class="lay">layer 6</span></li><li><a href="def.section-retraction.html">截面与收缩</a><span class="lay">layer 6</span></li><li><a href="def.subcategory.html">子范畴</a><span class="lay">layer 6</span></li><li><a href="def.category-of-groups.html">群范畴 Grp</a><span class="lay">layer 7</span></li><li><a href="def.category-of-topological-spaces.html">拓扑空间范畴 Top</a><span class="lay">layer 7</span></li><li><a href="def.groupoid.html">群胚</a><span class="lay">layer 7</span></li><li><a href="prop.iso-unique-section.html">同构的截面与收缩唯一</a><span class="lay">layer 7</span></li><li><a href="prop.universe-closure.html">小集合的封闭性</a><span class="lay">layer 7</span></li><li><a href="def.category-of-g-sets.html">G-集范畴</a><span class="lay">layer 8</span></li><li><a href="def.localization.html">范畴的局部化</a><span class="lay">layer 8</span></li><li><a href="prop.functor-preserves-sections.html">函子保截面与收缩</a><span class="lay">layer 8</span></li><li><a href="prop.small-sets-category-size.html">集合范畴的大小</a><span class="lay">layer 8</span></li><li><a href="def.category-of-fields.html">域范畴</a><span class="lay">layer 9</span></li><li><a href="prop.calculus-of-fractions.html">分式演算下的局部化</a><span class="lay">layer 9</span></li><li><a href="prop.localization-paths.html">小范畴的局部化存在</a><span class="lay">layer 9</span></li><li><a href="def.zero-morphism.html">零态射</a><span class="lay">layer 10</span></li><li><a href="def.category-of-algebras.html">R-代数范畴</a><span class="lay">layer 11</span></li><li><a href="def.arrow-category.html">箭头范畴</a><span class="lay">layer 12</span></li><li><a href="prop.localization-hom-colim.html">局部化的 Hom 是滤过余极限</a><span class="lay">layer 13</span></li><li><a href="prop.localization-functor-exact.html">右分式局部化保有限极限</a><span class="lay">layer 14</span></li><li><a href="prop.projective-universal-epi.html">投射对象与满态射的截面</a><span class="lay">layer 14</span></li><li><a href="def.category-of-rings.html">环范畴</a><span class="lay">layer 15</span></li><li><a href="prop.preorder-as-category.html">预序集就是「Hom 至多一元」的小范畴</a><span class="lay">layer 15</span></li><li><a href="prop.set-initial-final.html">集合范畴的始对象与终对象</a><span class="lay">layer 15</span></li><li><a href="def.category-of-vector-spaces.html">向量空间范畴 Vect</a><span class="lay">layer 16</span></li><li><a href="def.mor-domain-codomain.html">态射范畴上的域与余域函子</a><span class="lay">layer 16</span></li><li><a href="prop.cat-final-initial-products.html">Cat 的终始对象与有限积</a><span class="lay">layer 17</span></li><li><a href="ex.top-no-exponential.html">有理数空间上的指数对象反例</a><span class="lay">layer 18</span></li><li><a href="prop.grp-zero.html">平凡群是群范畴的零对象</a><span class="lay">layer 18</span></li><li><a href="prop.grp-obstructions.html">群范畴既非加法范畴也非笛卡尔闭范畴</a><span class="lay">layer 19</span></li><li><a href="prop.set-power-object.html">集合范畴的子对象分类子与幂对象</a><span class="lay">layer 19</span></li><li><a href="prop.grp-kernel-image.html">群范畴中的核与像</a><span class="lay">layer 20</span></li><li><a href="prop.field-category-limits.html">域范畴中的特征障碍与等化子</a><span class="lay">layer 21</span></li><li><a href="prop.matrix-category.html">矩阵范畴</a><span class="lay">layer 21</span></li><li><a href="prop.monoid-group-completion.html">幺半群的群化</a><span class="lay">layer 21</span></li><li><a href="prop.g-sets-topos.html">群作用与拓扑斯</a><span class="lay">layer 23</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.category-of-abelian-groups">在星图里打开「阿贝尔群范畴 Ab」</a>　·　
+      <a href="../browse/cat.basic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.category-of-abelian-groups.md">Markdown 原文</a>　·　
+      <a href="def.category-of-abelian-groups.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.category-of-abelian-groups</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

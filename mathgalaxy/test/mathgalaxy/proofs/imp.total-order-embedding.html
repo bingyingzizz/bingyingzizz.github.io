@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用全序性反射比较关系 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：偏序集 + 序同构 + 全序集 + 保序映射 ⟹ 全序集上的保序单射。两侧的序都记作 ≤ ，相应的严格序记作 &lt; 。限制陪域到像后， f 是保序双射。若 f(x)≤ f(y) 却没有 x≤ y ，全序性给出 y&lt;x 。于是 f(y)≤ f(x) ，反对称性迫使两像相等，与单射性矛盾…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.total-order-embedding.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/order.structure.html#proofs">序结构</a><span class="sep">›</span><span aria-current="page">imp.total-order-embedding</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.total-order-embedding</code></p>
+  <h1>用全序性反射比较关系</h1>
+  <p class="pf-rel big"><a href="../nodes/def.poset.html">偏序集</a> <span class="op">+</span> <a href="../nodes/def.order-iso.html">序同构</a> <span class="op">+</span> <a href="../nodes/def.total-order.html">全序集</a> <span class="op">+</span> <a href="../nodes/def.order-preserving.html">保序映射</a> <span class="op">⟹</span> <a href="../nodes/prop.total-order-embedding.html">全序集上的保序单射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.poset.html">偏序集</a> <span class="an-en" lang="en">Partial order</span> <code>def.poset</code>
+  <div class="an-stm"><p>设 <span class="mx">$\preceq$</span> 是集合 <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">二元关系</a>。<span class="mx">$\preceq$</span> 是 <strong><span class="mx">$A$</span> 上的偏序</strong>，当且仅当：</p><ul><li><strong>自反</strong>：<span class="mx">$\forall x \in A, x \preceq x$</span>；</li><li><strong>反对称</strong>：<span class="mx">$\forall x, y \in A ( x \preceq y \wedge y \preceq x \to x = y )$</span>；</li><li><strong>传递</strong>：<span class="mx">$\forall x, y, z \in A ( x \preceq y \wedge y \preceq z \to x \preceq z )$</span>。</li></ul><p>称 <span class="mx">$(A, \preceq)$</span> 为<strong>偏序集</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.order-iso.html">序同构</a> <span class="an-en" lang="en">Order isomorphism</span> <code>def.order-iso</code>
+  <div class="an-stm"><p>设 <span class="mx">$(A,\preceq)$</span> 与 <span class="mx">$(B,\sqsubseteq)$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>。<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a> <span class="mx">$f : A \to B$</span> 称为<strong>序同构</strong>，当且仅当</p><div class="mx mx-d">$$\forall a, b \in A\; ( a \preceq b \iff f(a) \sqsubseteq f(b) )$$</div><p>即 <span class="mx">$f$</span> 与 <span class="mx">$f^{-1}$</span> <strong>都<a class="pn-xlink" data-xlink="def.order-preserving" href="../nodes/def.order-preserving.html" title="保序映射">保序</a></strong>。此时称 <span class="mx">$A$</span> 与 <span class="mx">$B$</span> <strong>序同构</strong>，记 <span class="mx">$A \cong B$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.total-order.html">全序集</a> <span class="an-en" lang="en">Totally ordered set (linear order)</span> <code>def.total-order</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a> <span class="mx">$(A,\preceq)$</span> 若满足任意 <span class="mx">$x,y\in A$</span> 可比，即</p><div class="mx mx-d">$$x\preceq y\lor y\preceq x,$$</div><p>则称为<strong>全序集</strong>（线性序集），称 <span class="mx">$\preceq$</span> 为全序。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.order-preserving.html">保序映射</a> <span class="an-en" lang="en">Order-preserving maps (weakly monotone)</span> <code>def.order-preserving</code>
+  <div class="an-stm"><p>设 <span class="mx">$(A,\preceq)$</span>、<span class="mx">$(B,\sqsubseteq)$</span> 是<a class="pn-xlink" data-xlink="def.preorder" href="../nodes/def.preorder.html" title="预序">预序集</a>。<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a> <span class="mx">$f:A\to B$</span> 称为<strong>保序映射</strong>，若对任意 <span class="mx">$a,b\in A$</span>，</p><div class="mx mx-d">$$a\preceq b\implies f(a)\sqsubseteq f(b).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.total-order-embedding.html">全序集上的保序单射</a> <span class="an-en" lang="en">Order-preserving injections from totally ordered sets</span> <code>prop.total-order-embedding</code>
+  <div class="an-stm"><div data-conclusion="prop.total-order-embedding"><div lang="zh-CN"><p>从<a class="pn-xlink" data-xlink="def.total-order" href="../nodes/def.total-order.html" title="全序集">全序集</a>到<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>的<a class="pn-xlink" data-xlink="def.order-preserving" href="../nodes/def.order-preserving.html" title="保序映射">保序</a><a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>是到其像的<a class="pn-xlink" data-xlink="def.order-iso" href="../nodes/def.order-iso.html" title="序同构">序同构</a>，其中像带有限制的序。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.total-order-embedding"><strong>Conclusion</strong><div lang="en"><p>An <a class="pn-xlink" data-xlink="def.order-iso" href="../nodes/def.order-iso.en.html" title="order isomorphism">order-preserving</a> <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">injection</a> from a <a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.en.html" title="partial order">totally ordered set</a> to a <a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.en.html" title="partial order">partially ordered set</a> is an <a class="pn-xlink" data-xlink="def.order-iso" href="../nodes/def.order-iso.en.html" title="order isomorphism">order isomorphism</a> onto its <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage">image</a>, where the image has the restricted order.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Use totality to reflect the comparison relation</h3><div class="proof" lang="en"><p>Write both orders as <span class="mx">$\le$</span> and their corresponding strict orders as <span class="mx">$&lt;$</span>. After restricting the codomain to the image, <span class="mx">$f$</span> is an order-preserving bijection. If <span class="mx">$f(x)\le f(y)$</span> but not <span class="mx">$x\le y$</span>, totality gives <span class="mx">$y&lt;x$</span>. Consequently <span class="mx">$f(y)\le f(x)$</span>, and antisymmetry forces the two images to be equal, contradicting injectivity. Thus the inverse map is also order-preserving.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>两侧的序都记作 <span class="mx">$\le$</span>，相应的严格序记作 <span class="mx">$&lt;$</span>。限制陪域到像后，<span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.order-preserving" href="../nodes/def.order-preserving.html" title="保序映射">保序</a>双射。若 <span class="mx">$f(x)\le f(y)$</span> 却没有 <span class="mx">$x\le y$</span>，<a class="pn-xlink" data-xlink="def.total-order" href="../nodes/def.total-order.html" title="全序集">全序性</a>给出 <span class="mx">$y&lt;x$</span>。于是 <span class="mx">$f(y)\le f(x)$</span>，<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">反对称性</a>迫使两像相等，与<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射性</a>矛盾。故逆映射也保序。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.total-order-embedding">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.total-order-embedding.html#e-imp.total-order-embedding">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/order.structure.html#proofs">序结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.total-order-embedding.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

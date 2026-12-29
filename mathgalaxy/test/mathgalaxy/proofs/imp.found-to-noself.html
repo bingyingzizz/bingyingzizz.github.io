@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对单点集 \{A\} 应用正则公理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正则公理 + 配对公理 ⟹ 无自属集合。由 ax.pair，令两个分量都等于 A ，得到单点集 {A} 。它非空，故正则公理给出 x∈{A} 使 x∩{A}=∅ 。唯一可能的 x 是 A 。若 A∈ A ，则 A 同时属于 A 和 {A} ，与交集为空矛盾。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.found-to-noself.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.zfc.html#proofs">ZFC 公理系统</a><span class="sep">›</span><span aria-current="page">imp.found-to-noself</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.found-to-noself</code></p>
+  <h1>对单点集 <span class="mx">$\{A\}$</span> 应用正则公理</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.found.html">正则公理</a> <span class="op">+</span> <a href="../nodes/ax.pair.html">配对公理</a> <span class="op">⟹</span> <a href="../nodes/thm.noself.html">无自属集合</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.found.html">正则公理</a> <span class="an-en" lang="en">Foundation</span> <code>ax.found</code>
+  <div class="an-stm"><p>每个非空集合都有一个 <span class="mx">$\in$</span>-极小元，即</p><div class="mx mx-d">$$\forall A\,(A\ne\emptyset\ \to\ \exists x\in A\ (x\cap A=\emptyset)).$$</div><p>这也称为隶属关系的良基性。</p></div></li><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.pair.html">配对公理</a> <span class="an-en" lang="en">Axiom of pairing</span> <code>ax.pair</code>
+  <div class="an-stm"><p>任给两个集合，存在恰以它们为元素的集合：</p><div class="mx mx-d">$$\forall a \forall b \exists A \forall x [ x \in A \leftrightarrow  ( x = a \vee  x = b ) ]$$</div><p>由<a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.html" title="外延公理">外延公理</a> <span class="mx">$A$</span> 唯一，记作 <span class="mx">$\{a,b\}$</span>（无序对）。取 <span class="mx">$a = b$</span> 即得单点集 <span class="mx">$\{a\}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.noself.html">无自属集合</a> <span class="an-en" lang="en">No set is an element of itself</span> <code>thm.noself</code>
+  <div class="an-stm"><div data-conclusion="thm.noself"><div lang="zh-CN"><p>对任意集合 <span class="mx">$A$</span>，都有 <span class="mx">$A\notin A$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.noself"><strong>Conclusion</strong><div lang="en"><p>For every set <span class="mx">$A$</span>, we have <span class="mx">$A\notin A$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Apply foundation to the singleton <span class="mx">$\{A\}$</span></h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="ax.pair" href="../nodes/ax.pair.en.html" title="axiom of pairing">axiom of pairing</a>, taking both components equal to <span class="mx">$A$</span> gives the singleton <a class="pn-xlink" data-xlink="ax.pair" href="../nodes/ax.pair.en.html" title="axiom of pairing"><span class="mx">$\{A\}$</span></a>. It is nonempty, so foundation gives <span class="mx">$x\in\{A\}$</span> satisfying <span class="mx">$x\cap\{A\}=\emptyset$</span>. The only possible <span class="mx">$x$</span> is <span class="mx">$A$</span>. If <span class="mx">$A\in A$</span>, then <span class="mx">$A$</span> belongs to both <span class="mx">$A$</span> and <span class="mx">$\{A\}$</span>, contradicting emptiness of their intersection.</p></div><div class="proof" lang="en"><p>Only the pairing axiom is used here to construct the singleton. For membership cycles of arbitrary finite length, see <a class="pn-xlink" data-xlink="prop.membership-descent" href="../nodes/prop.membership-descent.en.html" title="Foundation excludes infinite descending membership chains and membership cycles">Foundation excludes infinite descending membership chains and membership cycles</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="ax.pair" href="../nodes/ax.pair.html" title="配对公理">配对公理</a>，令两个分量都等于 <span class="mx">$A$</span>，得到<a class="pn-xlink" data-xlink="ax.pair" href="../nodes/ax.pair.html" title="配对公理">单点集</a> <a class="pn-xlink" data-xlink="ax.pair" href="../nodes/ax.pair.html" title="配对公理"><span class="mx">$\{A\}$</span></a>。它非空，故<a class="pn-xlink" data-xlink="ax.found" href="../nodes/ax.found.html" title="正则公理">正则公理</a>给出 <span class="mx">$x\in\{A\}$</span> 使 <span class="mx">$x\cap\{A\}=\emptyset$</span>。唯一可能的 <span class="mx">$x$</span> 是 <span class="mx">$A$</span>。若 <span class="mx">$A\in A$</span>，则 <span class="mx">$A$</span> 同时属于 <span class="mx">$A$</span> 和 <span class="mx">$\{A\}$</span>，与<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">交集</a>为空矛盾。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这里只用<a class="pn-xlink" data-xlink="ax.pair" href="../nodes/ax.pair.html" title="配对公理">配对公理</a>构造<a class="pn-xlink" data-xlink="ax.pair" href="../nodes/ax.pair.html" title="配对公理">单点集</a>。任意有限长度的隶属循环见 <a class="pn-xlink" data-xlink="prop.membership-descent" href="../nodes/prop.membership-descent.html" title="正则公理排除隶属下降链">正则公理排除隶属下降链</a>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.found-to-noself">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.noself.html#e-imp.found-to-noself">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.zfc.html#proofs">ZFC 公理系统 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.found-to-noself.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

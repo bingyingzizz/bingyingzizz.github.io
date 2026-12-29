@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用旋转的速度场给出整体标架 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正则水平集定理 + 整体标架判据 ⟹ 圆的切丛是平凡丛。S^1 是 z↦|z|^2 在 mathbb C=mathbb R^2 上取值为 1 的水平集。由 thm.regular-level-set， TzS^1 由与 z 正交的向量组成，它是一维空间。 iz 与 z 正交且 |i…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.s1-tangent-bundle.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">imp.s1-tangent-bundle</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.s1-tangent-bundle</code></p>
+  <h1>用旋转的速度场给出整体标架</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.regular-level-set.html">正则水平集定理</a> <span class="op">+</span> <a href="../nodes/prop.bundle-section-frame.html">整体标架判据</a> <span class="op">⟹</span> <a href="../nodes/ex.s1-tangent-bundle.html">圆的切丛是平凡丛</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.regular-level-set.html">正则水平集定理</a> <span class="an-en" lang="en">Regular Level Set Theorem</span> <code>thm.regular-level-set</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给一台「批量生产流形」的机器 —— 一个方程组的解集，只要导数满秩，就是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="../nodes/def.smooth-manifold.html" title="光滑流形">光滑流形</a>，维数 = 变量数减方程数。这是分析通往几何的那座桥。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.bundle-section-frame.html">整体标架判据</a> <span class="an-en" lang="en">Module structure of sections and triviality of vector bundles</span> <code>prop.bundle-section-frame</code>
+  <div class="an-stm"><p>设 <span class="mx">$E\to M$</span> 为秩 <span class="mx">$k$</span> 的光滑 <span class="mx">$\mathbb K$</span> <a class="pn-xlink" data-xlink="def.vector-bundle" href="../nodes/def.vector-bundle.html" title="向量丛">向量丛</a>（<span class="mx">$\mathbb K=\mathbb R$</span> 或 <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a>）。逐点加法与数乘使 <span class="mx">$\Gamma(E)$</span> 成为 <span class="mx">$C^\infty(M,\mathbb K)$</span> 模。<span class="mx">$E$</span> 光滑平凡当且仅当它有整体标架，此时标架也是截面模的一组基。特别地，线丛平凡当且仅当有处处非零的光滑截面。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.s1-tangent-bundle.html">圆的切丛是平凡丛</a> <span class="an-en" lang="en">Tangent bundle of the circle</span> <code>ex.s1-tangent-bundle</code>
+  <div class="an-stm"><div data-conclusion="ex.s1-tangent-bundle"><div lang="zh-CN"><p>把 <span class="mx">$S^{1} = \{\, z \in \mathbb{C} : |z| = 1 \,\}$</span> 看成光滑流形。它的<a class="pn-xlink" data-xlink="def.tangent-bundle" href="../nodes/def.tangent-bundle.html" title="切丛">切丛</a></p><div class="mx mx-d">$$TS^{1} = \bigsqcup_{z \in S^{1}} T_{z}S^{1}$$</div><p>与乘积丛 <span class="mx">$S^{1} \times \mathbb{R}$</span> 有覆盖 <span class="mx">$S^1$</span> 上恒等映射的<a class="pn-xlink" data-xlink="def.vector-bundle-morphism" href="../nodes/def.vector-bundle-morphism.html" title="向量丛同态">光滑向量丛同构</a>：把 <span class="mx">$(z, \lambda)$</span> 送到 <span class="mx">$\lambda\, iz$</span>（<span class="mx">$iz$</span> 是 <span class="mx">$z$</span> 处的单位切向量）。 因而 <span class="mx">$S^1$</span> <a class="pn-xlink" data-xlink="def.parallelizable-manifold" href="../nodes/def.parallelizable-manifold.html" title="可平行化流形">可平行化</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="ex.s1-tangent-bundle"><strong>Conclusion</strong><div lang="en"><p>Regard <span class="mx">$S^{1} = \{\, z \in \mathbb{C} : |z| = 1 \,\}$</span> as a smooth manifold. Its tangent bundle</p><div class="mx mx-d">$$TS^{1} = \bigsqcup_{z \in S^{1}} T_{z}S^{1}$$</div><p>is isomorphic to the product bundle <span class="mx">$S^{1} \times \mathbb{R}$</span> as a smooth vector bundle over the identity of <span class="mx">$S^1$</span>: send <span class="mx">$(z, \lambda)$</span> to <span class="mx">$\lambda\, iz$</span> (where <span class="mx">$iz$</span> is a unit tangent vector at <span class="mx">$z$</span>). Consequently <span class="mx">$S^1$</span> is parallelizable.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Use the rotational velocity field to construct a global frame</h3><div class="proof" lang="en"><p>The circle <span class="mx">$S^1$</span> is the level set of <span class="mx">$z\mapsto|z|^2$</span> on <span class="mx">$\mathbb C=\mathbb R^2$</span> at value <span class="mx">$1$</span>. By <a class="pn-xlink" data-xlink="thm.regular-level-set" href="../nodes/thm.regular-level-set.en.html" title="Regular Level Set Theorem">Regular Level Set Theorem</a>, <span class="mx">$T_zS^1$</span> consists of vectors orthogonal to <span class="mx">$z$</span> and is one-dimensional. Since <span class="mx">$iz$</span> is orthogonal to <span class="mx">$z$</span> and <span class="mx">$|iz|=1$</span>, the field <span class="mx">$z\mapsto iz$</span> is nowhere zero and tangent to <span class="mx">$S^1$</span>. It is the restriction of a <a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.en.html" title="linear map">linear map</a> on <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.en.html" title="complex numbers"><span class="mx">$\mathbb C$</span></a>, hence smooth.</p><p>Since <span class="mx">$TS^1$</span> has rank one, this section alone forms a global frame. By <a class="pn-xlink" data-xlink="prop.bundle-section-frame" href="../nodes/prop.bundle-section-frame.en.html" title="Global frame criterion">Global frame criterion</a>, <span class="mx">$TS^1$</span> is trivial, and the corresponding bundle isomorphism sends <span class="mx">$(z,\lambda)$</span> to <span class="mx">$\lambda\,iz$</span>. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$S^1$</span> 是 <span class="mx">$z\mapsto|z|^2$</span> 在 <span class="mx">$\mathbb C=\mathbb R^2$</span> 上取值为 <span class="mx">$1$</span> 的水平集。由 <a class="pn-xlink" data-xlink="thm.regular-level-set" href="../nodes/thm.regular-level-set.html" title="正则水平集定理">正则水平集定理</a>，<span class="mx">$T_zS^1$</span> 由与 <span class="mx">$z$</span> 正交的向量组成，它是一维空间。<span class="mx">$iz$</span> 与 <span class="mx">$z$</span> 正交且 <span class="mx">$|iz|=1$</span>，所以 <span class="mx">$z\mapsto iz$</span> 是 <span class="mx">$S^1$</span> 上处处非零的切向量场。它是 <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a> 上<a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.html" title="线性映射">线性映射</a>的限制，因而光滑。</p><p><span class="mx">$TS^1$</span> 的秩为一，这一个截面就组成整体标架。由 <a class="pn-xlink" data-xlink="prop.bundle-section-frame" href="../nodes/prop.bundle-section-frame.html" title="整体标架判据">整体标架判据</a>，<span class="mx">$TS^1$</span> 平凡，相应的<a class="pn-xlink" data-xlink="def.vector-bundle-morphism" href="../nodes/def.vector-bundle-morphism.html" title="向量丛同态">丛同构</a>把 <span class="mx">$(z,\lambda)$</span> 送到 <span class="mx">$\lambda\,iz$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.s1-tangent-bundle">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/ex.s1-tangent-bundle.html#e-imp.s1-tangent-bundle">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.s1-tangent-bundle.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

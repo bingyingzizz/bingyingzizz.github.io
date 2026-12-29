@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>辛基：让辛形式变成标准形的那组基（Symplectic Basis） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (V,ω) 是辛空间。若有序基 e1,…,en,f1,…,fn 满足 ω(ei,ej)=ω(fi,fj)=0, ω(ei,fj)=δij, 就称它为辛基。相应的标准矩阵记为 J0=beginpmatrix0&amp;In-In&amp;0endpmatrix. · English: Symplectic Basis">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symplectic-basis.html">
+<link rel="alternate" type="text/markdown" href="def.symplectic-basis.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.symplectic-basis.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.symplectic-basis.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.symplectic-basis.html">
+<link rel="alternate" hreflang="x-default" href="def.symplectic-basis.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="辛基：让辛形式变成标准形的那组基（Symplectic Basis） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (V,ω) 是辛空间。若有序基 e1,…,en,f1,…,fn 满足 ω(ei,ej)=ω(fi,fj)=0, ω(ei,fj)=δij, 就称它为辛基。相应的标准矩阵记为 J0=beginpmatrix0&amp;In-In&amp;0endpmatrix. · English: Symplectic Basis">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symplectic-basis.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symplectic-basis.html#concept","name":"辛基","alternateName":"Symplectic Basis","description":"设 (V,ω) 是辛空间。若有序基 e1,…,en,f1,…,fn 满足 ω(ei,ej)=ω(fi,fj)=0, ω(ei,fj)=δij, 就称它为辛基。相应的标准矩阵记为 J0=beginpmatrix0&In-In&0endpmatrix.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symplectic-basis.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.symplectic-basis","keywords":"定义, 线性代数, 辛基, 辛标准形, Hamilton 矩阵"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"多重线性与张量","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html"},{"@type":"ListItem","position":4,"name":"辛基","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symplectic-basis.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html">多重线性与张量</a><span class="sep">›</span><span aria-current="page">辛基</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.symplectic-basis.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>辛基<span class="en" lang="en">Symplectic Basis</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.symplectic-basis">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.symplectic-basis.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">辛基：让辛形式变成标准形的那组基</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 13</li><li>抽象代数</li><li>多重线性与张量</li></ul>
+    <p class="idline"><code>def.symplectic-basis</code> · 定义 · 线性代数 · 辛基 · 辛标准形 · Hamilton 矩阵</p>
+    <p class="aka"><span class="aka-k">又称</span>辛基</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$(V,\omega)$</span> 是<a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.html" title="辛形式">辛空间</a>。若<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">有序基</a> <span class="mx">$e_1,\ldots,e_n,f_1,\ldots,f_n$</span> 满足</p><div class="mx mx-d">$$\omega(e_i,e_j)=\omega(f_i,f_j)=0,\qquad\omega(e_i,f_j)=\delta_{ij},$$</div><p>就称它为<strong>辛基</strong>。相应的标准矩阵记为</p><div class="mx mx-d">$$J_0=\begin{pmatrix}0&amp;I_n\\-I_n&amp;0\end{pmatrix}.$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>基向量按两组排列。若改为逐对排列，矩阵就由相应的二阶块沿对角线排成。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$(V,\omega)$</span> be a <a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.en.html" title="Symplectic Form">symplectic space</a>. An ordered basis <span class="mx">$e_1,\ldots,e_n,f_1,\ldots,f_n$</span> satisfying</p><div class="mx mx-d">$$\omega(e_i,e_j)=\omega(f_i,f_j)=0,\qquad\omega(e_i,f_j)=\delta_{ij},$$</div><p>is called a <strong>symplectic basis</strong>. Its standard matrix is denoted</p><div class="mx mx-d">$$J_0=\begin{pmatrix}0&amp;I_n\\-I_n&amp;0\end{pmatrix}.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>The basis vectors are arranged in two groups. If they are instead arranged in pairs, the corresponding two-by-two blocks form a block-diagonal matrix.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.symplectic-basis-for-symplectic-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.symplectic-group.html">辛矩阵与辛基的变换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>矩阵的各列按标准配对次序排列，构成一组<a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基">辛基</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.snf-sb">
+  <div class="edge-line"><span class="edge-head"><a href="thm.symplectic-normal-form.html">辛标准形定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理断言：非退化交错型总有<a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基">辛基</a>，于是维数必偶。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.spm-sb">
+  <div class="edge-line"><span class="edge-head"><a href="def.symplectic-matrix.html">辛矩阵与辛群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标准<a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.html" title="辛形式">辛形式</a>的矩阵由<a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基">辛基</a>的排列顺序确定。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.sb-sympl">
+  <div class="edge-line"><span class="edge-head"><a href="def.symplectic-form.html">辛形式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>辛基是「把<a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.html" title="辛形式">辛形式</a>化成标准形」的那组基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sb-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.coordinate.html">坐标</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>辛基是一组有序基，前后两半向量按次序配对。</p></div>
+</li></ul>
+<h3 class="kind-h">类比 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-dep.sb-hyper">
+  <div class="edge-line"><span class="edge-head"><a href="def.hyperbolic-plane.html">双曲平面</a></span><span class="kind">类比</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基">辛基</a>中的每一对 <span class="mx">$e_i, f_i$</span> 与双曲平面的标准基都由两个自身配对为零的向量组成，按这个次序配对得 <span class="mx">$1$</span>。交换次序后，<a class="pn-xlink" data-xlink="def.alternating-form" href="def.alternating-form.html" title="交错型">交错型</a>给出 <span class="mx">$-1$</span>，对称型给出 <span class="mx">$1$</span>。两种情形都可分出一个<a class="pn-xlink" data-xlink="def.nondegenerate-form" href="def.nondegenerate-form.html" title="双线性型的非退化性">非退化</a>二维正交直和项。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>K. Conrad, Bilinear Forms, §5, Theorem 5.4 and Corollary 5.5</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">61 个</span></h2><ul class="sibs"><li><a href="def.bilinear-form.html">双线性型</a><span class="lay">layer 10</span></li><li><a href="def.bilinear-map.html">双线性映射</a><span class="lay">layer 10</span></li><li><a href="def.multilinear-map.html">多线性映射</a><span class="lay">layer 10</span></li><li><a href="def.algebraic-perfect-pairing.html">代数完美配对</a><span class="lay">layer 11</span></li><li><a href="def.alternating-map.html">交错多线性映射</a><span class="lay">layer 11</span></li><li><a href="def.form-orthogonal-complement.html">双线性型的正交补</a><span class="lay">layer 11</span></li><li><a href="def.isotropic-vector.html">迷向向量</a><span class="lay">layer 11</span></li><li><a href="def.nondegenerate-form.html">双线性型的非退化性</a><span class="lay">layer 11</span></li><li><a href="def.tensor-product-vs.html">张量积（向量空间）</a><span class="lay">layer 11</span></li><li><a href="def.form-isometry.html">双线性空间的等距同构</a><span class="lay">layer 12</span></li><li><a href="def.isotropic-subspace.html">迷向子空间</a><span class="lay">layer 12</span></li><li><a href="def.matrix-of-bilinear-form.html">双线性型的矩阵</a><span class="lay">layer 12</span></li><li><a href="def.symplectic-form.html">辛形式</a><span class="lay">layer 12</span></li><li><a href="def.hyperbolic-plane.html">双曲平面</a><span class="lay">layer 13</span></li><li><a href="def.lagrangian-subspace.html">Lagrange 子空间</a><span class="lay">layer 13</span></li><li><a href="lem.equal-norm-isometry.html">等二次型值向量的等距变换</a><span class="lay">layer 13</span></li><li><a href="def.symplectic-matrix.html">辛矩阵与辛群</a><span class="lay">layer 14</span></li><li><a href="def.exterior-power.html">外幂</a><span class="lay">layer 16</span></li><li><a href="def.symmetric-power.html">对称幂</a><span class="lay">layer 16</span></li><li><a href="def.exterior-algebra.html">外代数</a><span class="lay">layer 17</span></li><li><a href="def.symmetric-algebra.html">对称代数</a><span class="lay">layer 17</span></li><li><a href="def.exterior-power-module.html">交换环上模的外幂</a><span class="lay">layer 18</span></li><li><a href="def.symmetric-algebra-module.html">交换环上模的对称代数</a><span class="lay">layer 18</span></li><li><a href="def.symmetric-power-module.html">交换环上模的对称幂</a><span class="lay">layer 18</span></li><li><a href="prop.tensor-vs-basis.html">纯张量映射的双线性与张量积维数</a><span class="lay">layer 20</span></li><li><a href="def.congruent-matrices.html">合同矩阵</a><span class="lay">layer 21</span></li><li><a href="def.gram-matrix.html">Gram 矩阵</a><span class="lay">layer 21</span></li><li><a href="prop.form-coordinates.html">双线性型的坐标与合同换基</a><span class="lay">layer 22</span></li><li><a href="def.inertia-index.html">惯性指数</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-module-universal-and-operations.html">模外幂的泛性质与运算</a><span class="lay">layer 23</span></li><li><a href="prop.gram-positive.html">Gram 矩阵的正定性与线性无关</a><span class="lay">layer 23</span></li><li><a href="thm.tensor-universal-property.html">张量积的万有性质</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-universal-vs.html">外幂的万有性质与诱导映射</a><span class="lay">layer 24</span></li><li><a href="prop.symmetric-algebra-components-universal.html">对称代数的齐次分量与万有性质</a><span class="lay">layer 24</span></li><li><a href="prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a><span class="lay">layer 24</span></li><li><a href="thm.exterior-power-direct-sum.html">直和的外幂分解</a><span class="lay">layer 24</span></li><li><a href="thm.exterior-power-finite-free-basis.html">有限自由模外幂的基</a><span class="lay">layer 24</span></li><li><a href="prop.determinant-finite-free-top-exterior.html">顶外幂给出的行列式</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-basis-vs.html">外幂的基与维数</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-complementary-perfect-pairing.html">互补次数外幂的完美配对</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-graded-product.html">外积的良定义与分次交换律</a><span class="lay">layer 25</span></li><li><a href="prop.gram-coordinates.html">内积的坐标与 Gram 矩阵换基</a><span class="lay">layer 25</span></li><li><a href="prop.symmetric-power-finite-free-basis.html">有限自由模对称幂的单项式基</a><span class="lay">layer 25</span></li><li><a href="prop.form-splitting.html">非退化子空间的正交分解</a><span class="lay">layer 26</span></li><li><a href="prop.symmetric-monomials.html">对称幂的单项式基与维数</a><span class="lay">layer 26</span></li><li><a href="prop.symplectic-group.html">辛矩阵与辛基的变换</a><span class="lay">layer 26</span></li><li><a href="thm.det-as-exterior.html">行列式 = 最高外幂上的作用</a><span class="lay">layer 26</span></li><li><a href="thm.lagrange-identity.html">Lagrange 恒等式</a><span class="lay">layer 26</span></li><li><a href="lem.witt-extension.html">Witt 延拓引理</a><span class="lay">layer 27</span></li><li><a href="prop.adjoint-gram.html">一般基下的伴随矩阵公式</a><span class="lay">layer 27</span></li><li><a href="prop.symplectic-determinant.html">辛矩阵的行列式为一</a><span class="lay">layer 27</span></li><li><a href="thm.sylvester-law-inertia.html">惯性定理</a><span class="lay">layer 27</span></li><li><a href="thm.symplectic-normal-form.html">辛标准形定理</a><span class="lay">layer 27</span></li><li><a href="cor.inertia-rank.html">惯性指数与秩、定性</a><span class="lay">layer 28</span></li><li><a href="prop.form-complement-dimension.html">正交补的维数与二重正交补</a><span class="lay">layer 28</span></li><li><a href="prop.gram-determinant.html">Gram 行列式与正交化</a><span class="lay">layer 28</span></li><li><a href="thm.witt-cancellation.html">Witt 消去定理</a><span class="lay">layer 28</span></li><li><a href="prop.lagrangian-criteria.html">Lagrange 子空间判据</a><span class="lay">layer 29</span></li><li><a href="thm.witt-decomposition.html">Witt 分解定理</a><span class="lay">layer 29</span></li><li><a href="cor.witt-index.html">Witt 指标与双曲平面的个数</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.symplectic-basis">在星图里打开「辛基」</a>　·　
+      <a href="../browse/algebra.multilinear.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.symplectic-basis.md">Markdown 原文</a>　·　
+      <a href="def.symplectic-basis.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.symplectic-basis</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

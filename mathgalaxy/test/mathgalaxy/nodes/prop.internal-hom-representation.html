@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内 Hom 的等化子构造与自由源公式（Equalizer construction of internal Hom and the formula for a free source） · 数学星图 MathGalaxy</title>
+<meta name="description" content="拓扑斯 mathcal T 中阿贝尔群对象 M,N 的内 Hom 存在。它是 N^Mrightarrows N^M× M 的等化子，其中 M× M 是积，两箭头在参数化映射上分别取 f(u+v) 与 f(u)+f(v) 。其底集合的整体截面带有诱导的阿贝尔群结构，恰为 Hommathbb Z(M,N) 。对任意对… · English: Equalizer construction of internal Hom and the formula for a free source">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.internal-hom-representation.html">
+<link rel="alternate" type="text/markdown" href="prop.internal-hom-representation.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.internal-hom-representation.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.internal-hom-representation.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.internal-hom-representation.html">
+<link rel="alternate" hreflang="x-default" href="prop.internal-hom-representation.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="内 Hom 的等化子构造与自由源公式（Equalizer construction of internal Hom and the formula for a free source） · 数学星图 MathGalaxy">
+<meta property="og:description" content="拓扑斯 mathcal T 中阿贝尔群对象 M,N 的内 Hom 存在。它是 N^Mrightarrows N^M× M 的等化子，其中 M× M 是积，两箭头在参数化映射上分别取 f(u+v) 与 f(u)+f(v) 。其底集合的整体截面带有诱导的阿贝尔群结构，恰为 Hommathbb Z(M,N) 。对任意对… · English: Equalizer construction of internal Hom and the formula for a free source">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.internal-hom-representation.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.internal-hom-representation.html#concept","name":"内 Hom 的等化子构造与自由源公式","alternateName":"Equalizer construction of internal Hom and the formula for a free source","description":"拓扑斯 mathcal T 中阿贝尔群对象 M,N 的内 Hom 存在。它是 N^Mrightarrows N^M× M 的等化子，其中 M× M 是积，两箭头在参数化映射上分别取 f(u+v) 与 f(u)+f(v) 。其底集合的整体截面带有诱导的阿贝尔群结构，恰为 Hommathbb Z(M,N) 。对任意对…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.internal-hom-representation.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"阿贝尔层","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheaf.html"},{"@type":"ListItem","position":4,"name":"内 Hom 的等化子构造与自由源公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.internal-hom-representation.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheaf.html">阿贝尔层</a><span class="sep">›</span><span aria-current="page">内 Hom 的等化子构造与自由源公式</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.internal-hom-representation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>内 Hom 的等化子构造与自由源公式<span class="en" lang="en">Equalizer construction of internal Hom and the formula for a free source</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.internal-hom-representation">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.internal-hom-representation.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 25</li><li>同调代数</li><li>阿贝尔层</li></ul>
+    <p class="idline"><code>prop.internal-hom-representation</code></p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">拓扑斯</a> <a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯"><span class="mx">$\mathcal T$</span></a> 中<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a> <span class="mx">$M,N$</span> 的<a class="pn-xlink" data-xlink="def.internal-hom" href="def.internal-hom.html" title="内 Hom">内 Hom</a> 存在。它是 <span class="mx" data-mg-linked-tex="\href{def.power-object.html}{N^M}\rightrightarrows \href{def.power-object.html}{N^{M\times M}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.power-object.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;},{&quot;href&quot;:&quot;def.power-object.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;}]">$N^M\rightrightarrows N^{M\times M}$</span> 的<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>，其中 <a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积"><span class="mx">$M\times M$</span></a> 是积，两箭头在参数化映射上分别取 <span class="mx">$f(u+v)$</span> 与 <span class="mx">$f(u)+f(v)$</span>。其<a class="pn-xlink" data-xlink="def.section-functor" href="def.section-functor.html" title="截面函子">底集合的整体截面</a>带有诱导的<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>结构，恰为 <a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层"><span class="mx">$\operatorname{Hom}_{\mathbb Z}(M,N)$</span></a>。对任意对象 <span class="mx">$A$</span>，有</p><div class="mx mx-d" data-mg-linked-tex="\underline{\operatorname{Hom}}_{\mathbb Z}(\href{def.free-abelian-sheaf.html}{\mathbb Z\cdot A},N)\cong \href{def.power-object.html}{N^A}." data-mg-part-links="[{&quot;href&quot;:&quot;def.free-abelian-sheaf.html&quot;,&quot;target&quot;:&quot;def.free-abelian-sheaf&quot;},{&quot;href&quot;:&quot;def.power-object.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;}]">$$\underline{\operatorname{Hom}}_{\mathbb Z}(\mathbb Z\cdot A,N)\cong N^A.$$</div>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.internal-hom.html">内 Hom</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>In a topos <a class="pn-xlink" data-xlink="def.topos" href="def.topos.en.html" title="topos"><span class="mx">$\mathcal T$</span></a>, <a class="pn-xlink" data-xlink="def.internal-hom" href="def.internal-hom.en.html" title="internal hom">internal Hom</a> of <a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.en.html" title="Abelian group object">abelian group objects</a> <span class="mx">$M,N$</span> exists. It is the <a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.en.html" title="equalizer">equalizer</a> of <span class="mx" data-mg-linked-tex="\href{def.power-object.en.html}{N^M}\rightrightarrows \href{def.power-object.en.html}{N^{M\times M}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.power-object.en.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;},{&quot;href&quot;:&quot;def.power-object.en.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;}]">$N^M\rightrightarrows N^{M\times M}$</span>, where <a class="pn-xlink" data-xlink="def.product" href="def.product.en.html" title="product and coproduct"><span class="mx">$M\times M$</span></a> is the product and the two arrows send a parametrized map respectively to <span class="mx">$f(u+v)$</span> and <span class="mx">$f(u)+f(v)$</span>. <a class="pn-xlink" data-xlink="def.section-functor" href="def.section-functor.en.html" title="sections functor">Global sections</a> of its underlying set object have the induced <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a> structure and are exactly <a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.en.html" title="abelian sheaf"><span class="mx">$\operatorname{Hom}_{\mathbb Z}(M,N)$</span></a>. For any object <span class="mx">$A$</span>, there is an isomorphism</p><div class="mx mx-d" data-mg-linked-tex="\underline{\operatorname{Hom}}_{\mathbb Z}(\href{def.free-abelian-sheaf.en.html}{\mathbb Z\cdot A},N)\cong \href{def.power-object.en.html}{N^A}." data-mg-part-links="[{&quot;href&quot;:&quot;def.free-abelian-sheaf.en.html&quot;,&quot;target&quot;:&quot;def.free-abelian-sheaf&quot;},{&quot;href&quot;:&quot;def.power-object.en.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;}]">$$\underline{\operatorname{Hom}}_{\mathbb Z}(\mathbb Z\cdot A,N)\cong N^A.$$</div></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.abelian-sheaf-tensor-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="plus">+</span> <a href="prop.abelian-sheafification-exact.html">阿贝尔层化的正合性</a> <span class="plus">+</span> <a href="prop.free-abelian-sheaf-adjunction.html">自由阿贝尔层的构造与投射性</a> <span class="plus">+</span> <a href="prop.balanced-tensor-universal.html">平衡映射的万有性质</a> <span class="arrow">⟹</span> <a href="prop.abelian-sheaf-tensor-construction.html">阿贝尔层张量积的构造</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.abelian-sheaf-tensor-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">同一族双加性映射给出两侧的泛性质</div>
+<div data-conclusion="prop.abelian-sheaf-tensor-construction"><strong>结论</strong><div lang="zh-CN"><p>在<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">小景</a>上，给定<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a> <span class="mx">$M,N$</span>，<a class="pn-xlink" data-xlink="def.abelian-presheaf" href="def.abelian-presheaf.html" title="阿贝尔群预层">阿贝尔群预层</a> <span class="mx" data-mg-linked-tex="U\mapsto \href{def.tensor-module.html}{M(U)\otimes_{\mathbb Z}N(U)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-module.html&quot;,&quot;target&quot;:&quot;def.tensor-module&quot;}]">$U\mapsto M(U)\otimes_{\mathbb Z}N(U)$</span> 的<a class="pn-xlink" data-xlink="prop.abelian-sheafification-exact" href="prop.abelian-sheafification-exact.html" title="阿贝尔层化的正合性">阿贝尔层化</a>给出<a class="pn-xlink" data-xlink="def.tensor-abelian-sheaf" href="def.tensor-abelian-sheaf.html" title="阿贝尔层的张量积">阿贝尔层的张量积</a>。它与<a class="pn-xlink" data-xlink="def.internal-hom" href="def.internal-hom.html" title="内 Hom">内 Hom</a> 构成封闭对称幺半结构，单位为 <a class="pn-xlink" data-xlink="def.free-abelian-sheaf" href="def.free-abelian-sheaf.html" title="自由阿贝尔群层"><span class="mx">$\mathbb Z\cdot\mathbf1$</span></a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.abelian-sheafification-exact" href="prop.abelian-sheafification-exact.html" title="阿贝尔层化的正合性">阿贝尔层化</a>的伴随，从所得层到<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a> <span class="mx">$P$</span> 的同态，恰对应从逐对象张量所得<a class="pn-xlink" data-xlink="def.abelian-presheaf" href="def.abelian-presheaf.html" title="阿贝尔群预层">阿贝尔群预层</a>到 <span class="mx">$P$</span> 的<a class="pn-xlink" data-xlink="def.abelian-presheaf" href="def.abelian-presheaf.html" title="阿贝尔群预层">预层</a>同态。由<a class="pn-xlink" data-xlink="prop.balanced-tensor-universal" href="prop.balanced-tensor-universal.html" title="平衡映射的万有性质">平衡张量积的泛性质</a>，逐对象的同态对应于<a class="pn-xlink" data-xlink="prop.balanced-tensor-universal" href="prop.balanced-tensor-universal.html" title="平衡映射的万有性质">双加性映射</a>，因为加性已保证<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>倍相容。限制映射的相容性可在纯张量上检验，因而得到的正是与限制相容的<a class="pn-xlink" data-xlink="prop.balanced-tensor-universal" href="prop.balanced-tensor-universal.html" title="平衡映射的万有性质">双加性映射族</a> <span class="mx">$M(U)\times N(U)\to P(U)$</span>。这族映射等价于对两个变量分别可加的层映射 <span class="mx">$M\times N\to P$</span>。按<a class="pn-xlink" data-xlink="prop.internal-hom-representation" href="prop.internal-hom-representation.html" title="内 Hom 的等化子构造与自由源公式">内 Hom 的等化子构造</a>将第二变量转置，第二变量的可加性使像落在内 Hom 的<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>中，第一变量的可加性使所得箭头为<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，得到定义中的自然双射。</p><p>更一般地，向层的多变量分别可加的映射可以逐因子从预层延拓到<a class="pn-xlink" data-xlink="prop.abelian-sheafification-exact" href="prop.abelian-sheafification-exact.html" title="阿贝尔层化的正合性">层化</a>，因为层化保有限积，特别是<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">二元积</a>，所有加法等式也随之延拓。所以迭代张量的两种括号都表示三变量分别可加的映射，交换变量给出对称性。从常值<a class="pn-xlink" data-xlink="def.abelian-presheaf" href="def.abelian-presheaf.html" title="阿贝尔群预层">整数预层</a>到阿贝尔层的同态由各处 <span class="mx">$1$</span> 的像决定，这些像相容，恰构成一个<a class="pn-xlink" data-xlink="def.section-functor" href="def.section-functor.html" title="截面函子">整体截面</a>。由<a class="pn-xlink" data-xlink="prop.free-abelian-sheaf-adjunction" href="prop.free-abelian-sheaf-adjunction.html" title="自由阿贝尔层的构造与投射性">自由阿贝尔层的伴随</a>，其层化就是 <span class="mx">$\mathbb Z\cdot\mathbf1$</span>。双加性映射在整数变量取 <span class="mx">$1$</span> 后恰给出另一变量的同态，故它是张量单位。结合、对称与单位的相容图在层化前的纯张量上给出相同的重排与整数乘法，故由唯一性交换。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.free-sheaf-tensor">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.abelian-sheaf-tensor-construction.html">阿贝尔层张量积的构造</a> <span class="plus">+</span> <a href="prop.free-abelian-sheaf-adjunction.html">自由阿贝尔层的构造与投射性</a> <span class="plus">+</span> <a href="prop.topos-cartesian-closed.html">Grothendieck 拓扑斯是笛卡尔闭范畴</a> <span class="plus">+</span> <a href="lem.yoneda.html">米田引理</a> <span class="plus">+</span> <a href="thm.giraud.html">Giraud 定理</a> <span class="arrow">⟹</span> <a href="prop.free-sheaf-tensor.html">自由对象的张量积</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.free-sheaf-tensor.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由 Yoneda 引理与张量–Hom 伴随</div>
+<div data-conclusion="prop.free-sheaf-tensor"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal{T}$</span> 是 <a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">Grothendieck 拓扑斯</a>，<span class="mx">$X, Y \in \mathcal{T}$</span>。则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.free-abelian-sheaf.html}{\mathbb{Z}\cdot X} \;\href{def.tensor-abelian-sheaf.html}{\otimes_{\mathbb{Z}}}\; \href{def.free-abelian-sheaf.html}{\mathbb{Z}\cdot Y} \;\cong\; \mathbb{Z}\cdot (\href{def.product.html}{X \times Y})." data-mg-part-links="[{&quot;href&quot;:&quot;def.free-abelian-sheaf.html&quot;,&quot;target&quot;:&quot;def.free-abelian-sheaf&quot;},{&quot;href&quot;:&quot;def.tensor-abelian-sheaf.html&quot;,&quot;target&quot;:&quot;def.tensor-abelian-sheaf&quot;},{&quot;href&quot;:&quot;def.free-abelian-sheaf.html&quot;,&quot;target&quot;:&quot;def.free-abelian-sheaf&quot;},{&quot;href&quot;:&quot;def.product.html&quot;,&quot;target&quot;:&quot;def.product&quot;}]">$$\mathbb{Z}\cdot X \;\otimes_{\mathbb{Z}}\; \mathbb{Z}\cdot Y \;\cong\; \mathbb{Z}\cdot (X \times Y).$$</div></div></div>
+  <div class="proof"><p>由 Giraud 定理取拓扑斯的小景表示。由 <a class="pn-xlink" data-xlink="prop.abelian-sheaf-tensor-construction" href="prop.abelian-sheaf-tensor-construction.html" title="阿贝尔层张量积的构造">阿贝尔层张量积的构造</a> 和 <a class="pn-xlink" data-xlink="prop.free-abelian-sheaf-adjunction" href="prop.free-abelian-sheaf-adjunction.html" title="自由阿贝尔层的构造与投射性">自由阿贝尔层的构造与投射性</a> 可构造张量积与自由<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a>。对任意阿贝尔群对象 <span class="mx">$N$</span>，先用<a class="pn-xlink" data-xlink="def.tensor-abelian-sheaf" href="def.tensor-abelian-sheaf.html" title="阿贝尔层的张量积">张量与内 Hom 伴随</a>，再用自由阿贝尔层的泛性质，</p><div class="mx mx-d">$$\begin{aligned}
+\operatorname{Hom}_{\mathbb Z}(\mathbb Z[X]\otimes\mathbb Z[Y],N)
+&amp;\cong\operatorname{Hom}_{\mathcal T}(X,\underline{\operatorname{Hom}}_{\mathbb Z}(\mathbb Z[Y],N))\\
+&amp;\cong\operatorname{Hom}_{\mathcal T}(X,N^Y)\\
+&amp;\cong\operatorname{Hom}_{\mathcal T}(X\times Y,N)\\
+&amp;\cong\operatorname{Hom}_{\mathbb Z}(\mathbb Z[X\times Y],N).
+\end{aligned}$$</div><p>第二步由 <a class="pn-xlink" data-xlink="prop.internal-hom-representation" href="prop.internal-hom-representation.html" title="内 Hom 的等化子构造与自由源公式">内 Hom 的等化子构造与自由源公式</a> 的自由源公式，第三步用 <a class="pn-xlink" data-xlink="prop.topos-cartesian-closed" href="prop.topos-cartesian-closed.html" title="Grothendieck 拓扑斯是笛卡尔闭范畴">Grothendieck 拓扑斯是笛卡尔闭范畴</a> 给出的<a class="pn-xlink" data-xlink="prop.exponential-adjunction" href="prop.exponential-adjunction.html" title="指数函子的伴随性">指数伴随</a>，最后一步再用<a class="pn-xlink" data-xlink="prop.free-abelian-sheaf-adjunction" href="prop.free-abelian-sheaf-adjunction.html" title="自由阿贝尔层的构造与投射性">自由对象的泛性质</a>。所有对应对 <span class="mx">$X,Y,N$</span> 自然，故由 <a class="pn-xlink" data-xlink="lem.yoneda" href="lem.yoneda.html" title="米田引理">米田引理</a>得到所求同构。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.internal-hom-representation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.topos-cartesian-closed.html">Grothendieck 拓扑斯是笛卡尔闭范畴</a>、<a href="def.equalizer.html">等化子</a>、<a href="def.internal-hom.html">内 Hom</a>、<a href="prop.free-abelian-sheaf-adjunction.html">自由阿贝尔层的构造与投射性</a>、<a href="thm.giraud.html">Giraud 定理</a>、<a href="lem.yoneda.html">米田引理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.internal-hom-representation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把加法等式写成两箭头相等</div>
+<div data-conclusion="prop.internal-hom-representation"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">拓扑斯</a> <a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯"><span class="mx">$\mathcal T$</span></a> 中<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a> <span class="mx">$M,N$</span> 的<a class="pn-xlink" data-xlink="def.internal-hom" href="def.internal-hom.html" title="内 Hom">内 Hom</a> 存在。它是 <span class="mx" data-mg-linked-tex="\href{def.power-object.html}{N^M}\rightrightarrows \href{def.power-object.html}{N^{M\times M}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.power-object.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;},{&quot;href&quot;:&quot;def.power-object.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;}]">$N^M\rightrightarrows N^{M\times M}$</span> 的<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>，其中 <a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积"><span class="mx">$M\times M$</span></a> 是积，两箭头在参数化映射上分别取 <span class="mx">$f(u+v)$</span> 与 <span class="mx">$f(u)+f(v)$</span>。其<a class="pn-xlink" data-xlink="def.section-functor" href="def.section-functor.html" title="截面函子">底集合的整体截面</a>带有诱导的<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>结构，恰为 <a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层"><span class="mx">$\operatorname{Hom}_{\mathbb Z}(M,N)$</span></a>。对任意对象 <span class="mx">$A$</span>，有</p><div class="mx mx-d" data-mg-linked-tex="\underline{\operatorname{Hom}}_{\mathbb Z}(\href{def.free-abelian-sheaf.html}{\mathbb Z\cdot A},N)\cong \href{def.power-object.html}{N^A}." data-mg-part-links="[{&quot;href&quot;:&quot;def.free-abelian-sheaf.html&quot;,&quot;target&quot;:&quot;def.free-abelian-sheaf&quot;},{&quot;href&quot;:&quot;def.power-object.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;}]">$$\underline{\operatorname{Hom}}_{\mathbb Z}(\mathbb Z\cdot A,N)\cong N^A.$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.topos-cartesian-closed" href="prop.topos-cartesian-closed.html" title="Grothendieck 拓扑斯是笛卡尔闭范畴">Grothendieck 拓扑斯是笛卡尔闭范畴</a>，两<a class="pn-xlink" data-xlink="def.power-object" href="def.power-object.html" title="指数对象">指数对象</a>存在。把<a class="pn-xlink" data-xlink="def.power-object" href="def.power-object.html" title="指数对象">求值映射</a>分别与 <span class="mx">$M$</span> 的加法以及 <span class="mx">$N$</span> 的加法复合，再作<a class="pn-xlink" data-xlink="def.power-object" href="def.power-object.html" title="指数对象">指数转置</a>，得到题中两箭头。由 <a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>，从 <span class="mx">$X$</span> 到<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>的箭头就是在第二变量上可加的映射 <span class="mx">$X\times M\to N$</span>。这里的变量表示从同一个测试对象出发的箭头，无须假设<a class="pn-xlink" data-xlink="def.section-functor" href="def.section-functor.html" title="截面函子">整体截面</a>能区分态射。</p><p>这种参数化映射在逐点加法与取负下封闭，因为 <span class="mx">$N$</span> 交换，零映射也满足条件。因而等化子继承<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群</a>结构。交换变量并转置，得到从 <span class="mx">$M$</span> 到 <a class="pn-xlink" data-xlink="def.cartesian-closed-category" href="def.cartesian-closed-category.html" title="笛卡尔闭范畴"><span class="mx">$N^X$</span></a> 的同态；反向转置恢复原映射。这个对应对 <span class="mx">$X$</span> 自然，正是 <a class="pn-xlink" data-xlink="def.internal-hom" href="def.internal-hom.html" title="内 Hom">内 Hom</a> 的要求。令 <span class="mx">$X=\mathbf1$</span> 得<a class="pn-xlink" data-xlink="def.section-functor" href="def.section-functor.html" title="截面函子">底集合的整体截面</a>及其诱导阿贝尔群结构的公式。</p><p>由 <a class="pn-xlink" data-xlink="thm.giraud" href="thm.giraud.html" title="Giraud 定理">Giraud 定理</a>取小景表示，便可在此构造自由<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a>。若 <span class="mx">$M=\mathbb Z\cdot A$</span>，则由<a class="pn-xlink" data-xlink="prop.free-abelian-sheaf-adjunction" href="prop.free-abelian-sheaf-adjunction.html" title="自由阿贝尔层的构造与投射性">自由阿贝尔层的伴随</a>和<a class="pn-xlink" data-xlink="prop.exponential-adjunction" href="prop.exponential-adjunction.html" title="指数函子的伴随性">指数伴随</a>得</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathbb Z}(M,N^X)\cong\operatorname{Hom}_{\mathcal T}(A,N^X)\cong\operatorname{Hom}_{\mathcal T}(X,N^A).$$</div><p>这些双射保持加法，故由 <a class="pn-xlink" data-xlink="lem.yoneda" href="lem.yoneda.html" title="米田引理">米田引理</a> 得<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a>的同构。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.sheaf66-repr-exp">
+  <div class="edge-line"><span class="edge-head"><a href="def.power-object.html">指数对象</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>两端是<a class="pn-xlink" data-xlink="def.power-object" href="def.power-object.html" title="指数对象">指数对象</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sheaf66-repr-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group-object.html">阿贝尔群对象</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两输入为<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.internal-hom-representation-internal-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.internal-hom.html">内 Hom</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>验证参数化的同态泛性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.internal-hom-representation-free-abelian-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-abelian-sheaf.html">自由阿贝尔群层</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在第一变量取自由对象。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.internal-hom-representation-equalizer">
+  <div class="edge-line"><span class="edge-head"><a href="def.equalizer.html">等化子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在<a class="pn-xlink" data-xlink="def.power-object" href="def.power-object.html" title="指数对象">指数对象</a>中施加加法等式。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>B. Le Stum, An introduction to condensed mathematics (2025), Exercises 5.21, 5.23 and 5.24, pp. 107–108</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">24 个</span></h2><ul class="sibs"><li><a href="def.presheaf-valued.html">取值一般的预层与层</a><span class="lay">layer 14</span></li><li><a href="def.abelian-presheaf.html">阿贝尔群预层</a><span class="lay">layer 15</span></li><li><a href="def.abelian-sheaf.html">阿贝尔层</a><span class="lay">layer 16</span></li><li><a href="prop.abelian-sheaf-section-test.html">阿贝尔层的底集合判据</a><span class="lay">layer 17</span></li><li><a href="def.free-abelian-sheaf.html">自由阿贝尔群层</a><span class="lay">layer 19</span></li><li><a href="def.internal-hom.html">内 Hom</a><span class="lay">layer 19</span></li><li><a href="thm.abelian-sheaf-equiv.html">阿贝尔层即拓扑斯里的阿贝尔群</a><span class="lay">layer 19</span></li><li><a href="def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a><span class="lay">layer 20</span></li><li><a href="prop.abelian-sheafification-exact.html">阿贝尔层化的正合性</a><span class="lay">layer 20</span></li><li><a href="def.flat-abelian-sheaf.html">平坦阿贝尔层</a><span class="lay">layer 21</span></li><li><a href="prop.free-abelian-sheaf-adjunction.html">自由阿贝尔层的构造与投射性</a><span class="lay">layer 21</span></li><li><a href="prop.presheaf-free-projective.html">可表自由阿贝尔预层投射</a><span class="lay">layer 22</span></li><li><a href="prop.generators-abelian-sheaves.html">生成元给出阿贝尔层的生成元</a><span class="lay">layer 23</span></li><li><a href="thm.topos-abelian-grothendieck.html">拓扑斯上的阿贝尔群是 Grothendieck 范畴</a><span class="lay">layer 23</span></li><li><a href="def.derived-sheaf-tensor.html">阿贝尔层的导出张量积</a><span class="lay">layer 24</span></li><li><a href="prop.flat-tensor-acyclic.html">平坦张量保持零调</a><span class="lay">layer 24</span></li><li><a href="def.derived-internal-hom.html">内部导出 Hom</a><span class="lay">layer 25</span></li><li><a href="def.internal-ext.html">内部 Ext</a><span class="lay">layer 25</span></li><li><a href="prop.abelian-sheaf-tensor-construction.html">阿贝尔层张量积的构造</a><span class="lay">layer 26</span></li><li><a href="prop.derived-abelian-sheaf-tensor-hom-adjunction.html">阿贝尔层的导出张量与内 Hom 伴随</a><span class="lay">layer 27</span></li><li><a href="prop.free-sheaf-tensor.html">自由对象的张量积</a><span class="lay">layer 27</span></li><li><a href="prop.free-abelian-sheaf-flat.html">自由阿贝尔层平坦</a><span class="lay">layer 28</span></li><li><a href="prop.tensor-rhom-natural-map.html">张量与导出 Hom 的配对</a><span class="lay">layer 28</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.internal-hom-representation">在星图里打开「内 Hom 的等化子构造与自由源公式」</a>　·　
+      <a href="../browse/hom.sheaf.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.internal-hom-representation.md">Markdown 原文</a>　·　
+      <a href="prop.internal-hom-representation.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.internal-hom-representation</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

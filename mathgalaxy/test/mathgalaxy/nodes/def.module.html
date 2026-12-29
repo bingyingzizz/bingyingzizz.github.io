@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>左模与右模（module） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A 是含幺环、 M 是阿贝尔群。称 M 是一个左 A -模，如果给定了一个映射 A × M ⟶ M, (a, m) ⟼ a · m, 满足 a(bm) = (ab)m 、 (a + b)m = am + bm 、 a(m + n) = am + an 、 1 · m = m 。 右 A -模把作用写在右边，要… · English: module">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module.html">
+<link rel="alternate" type="text/markdown" href="def.module.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.module.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.module.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.module.html">
+<link rel="alternate" hreflang="x-default" href="def.module.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="左模与右模（module） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A 是含幺环、 M 是阿贝尔群。称 M 是一个左 A -模，如果给定了一个映射 A × M ⟶ M, (a, m) ⟼ a · m, 满足 a(bm) = (ab)m 、 (a + b)m = am + bm 、 a(m + n) = am + an 、 1 · m = m 。 右 A -模把作用写在右边，要… · English: module">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module.html#concept","name":"模","alternateName":"module","description":"设 A 是含幺环、 M 是阿贝尔群。称 M 是一个左 A -模，如果给定了一个映射 A × M ⟶ M, (a, m) ⟼ a · m, 满足 a(bm) = (ab)m 、 (a + b)m = am + bm 、 a(m + n) = am + an 、 1 · m = m 。 右 A -模把作用写在右边，要…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.module","keywords":"代数, 模, 环, 同态","abstract":"Let $A$ be a unital ring and $M$ an **abelian group**. We say that $M$ is a **left $A$-module** if we are given a map\n\n$$A \\times M \\longrightarrow M, \\qquad (a, m) \\longmapsto a \\cdot m,$$\n\nsatisfying $a(bm) = (ab)m$, $(a + b)m = am + bm$, $a(m + n) = am + an$, $1 \\cdot m = m$.\n\nA **right $A$-module** writes the action on the right and requires $(ma)b=m(ab)$, $m(a+b)=ma+mb$, $(m+n)a=ma+na$, $m1=m$. When left or right is not specified, a module means a left module.\nWhen the coefficient ring is a field, these axioms are exactly the axioms of `def.vector-space`. For the ring of integers, the scalar multiplication is already uniquely determined by the addition; see `prop.zmod-is-ab`. Maps preserving addition and the scalar action are treated in `def.module-hom`. For the notation of right modules as left modules over the opposite ring, see `def.module-category`; for the relation between right multiplication and endomorphisms of the left regular module, see `prop.end-regular-left`."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"模、子模与商模","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.module-structure.html"},{"@type":"ListItem","position":4,"name":"模","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.module-structure.html">模、子模与商模</a><span class="sep">›</span><span aria-current="page">模</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.module.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>模<span class="en" lang="en">module</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.module">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.module.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">左模与右模</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 8</li><li>抽象代数</li><li>模、子模与商模</li></ul>
+    <p class="idline"><code>def.module</code> · 代数 · 模 · 环 · 同态</p>
+    <p class="aka"><span class="aka-k">又称</span>模<span class="aka-s">·</span>module<span class="aka-s">·</span>模同态<span class="aka-s">·</span>A-Mod</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>、<span class="mx">$M$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>。称 <span class="mx">$M$</span> 是一个<strong>左 <span class="mx">$A$</span>-模</strong>，如果给定了一个映射</p><div class="mx mx-d">$$A \times M \longrightarrow M, \qquad (a, m) \longmapsto a \cdot m,$$</div><p>满足 <span class="mx">$a(bm) = (ab)m$</span>、<span class="mx">$(a + b)m = am + bm$</span>、<span class="mx">$a(m + n) = am + an$</span>、<span class="mx">$1 \cdot m = m$</span>。</p><p><strong>右 <span class="mx">$A$</span>-模</strong>把作用写在右边，要求 <span class="mx">$(ma)b=m(ab)$</span>、<span class="mx">$m(a+b)=ma+mb$</span>、<span class="mx">$(m+n)a=ma+na$</span>、<span class="mx">$m1=m$</span>。未指明左右时，模指左模。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.vector-space.html">向量空间</a> · <a href="def.free-module.html">自由模</a></section><section class="sec"><h2>进一步的特例</h2><a href="def.free-abelian-group.html">自由阿贝尔群</a> · <a href="def.free-module-standard.html">标准自由模</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.zmod-is-ab.html">Z-模就是阿贝尔群</a></section>
+<section class="sec notes"><h2>说明</h2><p>当系数环为<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>时，这些公理正是 <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> 的公理。取<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数环</a>时，标量乘法已经被加法唯一确定，见 <a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">Z-模就是阿贝尔群</a>。保持加法与标量作用的映射见 <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>。右模与<a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.html" title="反环">反环</a>上左模的记法见 <a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">模范畴</a>，右乘与<a class="pn-xlink" data-xlink="prop.end-regular-left" href="prop.end-regular-left.html" title="左正则模的自同态环">左正则模</a>自同态的关系见 <a class="pn-xlink" data-xlink="prop.end-regular-left" href="prop.end-regular-left.html" title="左正则模的自同态环">左正则模的自同态环</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">unital ring</a> and <span class="mx">$M$</span> an <strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a></strong>. We say that <span class="mx">$M$</span> is a <strong>left <span class="mx">$A$</span>-module</strong> if we are given a map</p><div class="mx mx-d">$$A \times M \longrightarrow M, \qquad (a, m) \longmapsto a \cdot m,$$</div><p>satisfying <span class="mx">$a(bm) = (ab)m$</span>, <span class="mx">$(a + b)m = am + bm$</span>, <span class="mx">$a(m + n) = am + an$</span>, <span class="mx">$1 \cdot m = m$</span>.</p><p>A <strong>right <span class="mx">$A$</span>-module</strong> writes the action on the right and requires <span class="mx">$(ma)b=m(ab)$</span>, <span class="mx">$m(a+b)=ma+mb$</span>, <span class="mx">$(m+n)a=ma+na$</span>, <span class="mx">$m1=m$</span>. When left or right is not specified, a module means a left module. When the coefficient ring is a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a>, these axioms are exactly the axioms of <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a>. For the <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">ring of integers</a>, the scalar multiplication is already uniquely determined by the addition; see <a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.en.html" title="Z-Mod and Ab">Z-Mod and Ab</a>. Maps preserving addition and the scalar action are treated in <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom">module hom</a>. For the notation of right modules as left modules over the <a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.en.html" title="Opposite ring">opposite ring</a>, see <a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.en.html" title="category of modules">category of modules</a>; for the relation between right multiplication and endomorphisms of the left regular module, see <a class="pn-xlink" data-xlink="prop.end-regular-left" href="prop.end-regular-left.en.html" title="Endomorphisms of the left regular module">Endomorphisms of the left regular module</a>.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">unital ring</a> and <span class="mx">$M$</span> an <strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a></strong>. We say that <span class="mx">$M$</span> is a <strong>left <span class="mx">$A$</span>-module</strong> if we are given a map</p><div class="mx mx-d">$$A \times M \longrightarrow M, \qquad (a, m) \longmapsto a \cdot m,$$</div><p>satisfying <span class="mx">$a(bm) = (ab)m$</span>, <span class="mx">$(a + b)m = am + bm$</span>, <span class="mx">$a(m + n) = am + an$</span>, <span class="mx">$1 \cdot m = m$</span>.</p><p>A <strong>right <span class="mx">$A$</span>-module</strong> writes the action on the right and requires <span class="mx">$(ma)b=m(ab)$</span>, <span class="mx">$m(a+b)=ma+mb$</span>, <span class="mx">$(m+n)a=ma+na$</span>, <span class="mx">$m1=m$</span>. When left or right is not specified, a module means a left module.</p><h3>Notes <span class="abs-state">draft</span></h3><p>When the coefficient ring is a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a>, these axioms are exactly the axioms of <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a>. For the <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">ring of integers</a>, the scalar multiplication is already uniquely determined by the addition; see <a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.en.html" title="Z-Mod and Ab">Z-Mod and Ab</a>. Maps preserving addition and the scalar action are treated in <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom">module hom</a>. For the notation of right modules as left modules over the <a class="pn-xlink" data-xlink="def.opposite-ring" href="def.opposite-ring.en.html" title="Opposite ring">opposite ring</a>, see <a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.en.html" title="category of modules">category of modules</a>; for the relation between right multiplication and endomorphisms of the left regular module, see <a class="pn-xlink" data-xlink="prop.end-regular-left" href="prop.end-regular-left.en.html" title="Endomorphisms of the left regular module">Endomorphisms of the left regular module</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">14</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.module-unital-decomposition">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ring.html">环</a> <span class="plus">+</span> <a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a> <span class="arrow">⟹</span> <a href="lem.module-unital-decomposition.html">模的幺部分分解</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.module-unital-decomposition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">单位元的作用是幂等投影</div>
+<div data-conclusion="lem.module-unital-decomposition"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，带双加性且满足 <span class="mx">$r(sm)=(rs)m$</span> 的作用 <span class="mx">$R\times M\to M$</span>（<strong>不</strong>要求 <span class="mx">$1m=m$</span>）。令</p><div class="mx mx-d">$$M_1=\{m\in M:1m=m\},\qquad M_0=\{m\in M:rm=0\ \text{for all }r\in R\}.$$</div><p>则 <span class="mx">$M_1,M_0$</span> 是对作用封闭的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，加法群（即<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">整数模</a>）有<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a>分解 <span class="mx" data-mg-linked-tex="M=\href{def.module-internal-direct-sum.html}{M_1\oplus M_0}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-internal-direct-sum.html&quot;,&quot;target&quot;:&quot;def.module-internal-direct-sum&quot;}]">$M=M_1\oplus M_0$</span>，且 <span class="mx">$M_1$</span> 是含幺左 <span class="mx">$R$</span>-模。</p></div></div>
+  <div class="proof"><p><span class="mx">$m\mapsto 1m$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">加法同态</a>，且 <span class="mx">$1(1m)=(1\cdot1)m=1m$</span>。记该同态为 <span class="mx">$P$</span>。由定义 <span class="mx">$M_1$</span> 是 <span class="mx">$P$</span> 的不动点集，即 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker(P-\operatorname{id}_M)$</span></a>。又 <span class="mx">$M_0$</span> 就是加法同态的核 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker P$</span></a>，因为 <span class="mx">$1m=0$</span> 时对每个 <span class="mx">$r$</span> 有 <span class="mx">$rm=r(1m)=0$</span>，反向只需取 <span class="mx">$r=1$</span>。由于 <span class="mx">$M$</span> 交换，<span class="mx">$P-\operatorname{id}_M$</span> 也是加法同态。由<a class="pn-xlink" data-xlink="lem.group-hom-kernel-normal" href="lem.group-hom-kernel-normal.html" title="群同态的核是正规子群">群同态的核是子群</a>可知，<span class="mx">$M_1$</span> 和 <span class="mx">$M_0$</span> 都是 <span class="mx">$M$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。故对任意 <span class="mx">$m$</span>，分解</p><div class="mx mx-d">$$m=1m+(m-1m)$$</div><p>中第一项在 <span class="mx">$M_1$</span>；第二项对任意 <span class="mx">$r$</span> 满足 <span class="mx">$r(m-1m)=rm-(r\cdot1)m=0$</span>，在 <span class="mx">$M_0$</span>。若 <span class="mx">$m\in M_1\cap M_0$</span>，则 <span class="mx">$m=1m=0$</span>。故每个元素的分解唯一，作为加法群（即<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">整数模</a>）有<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a> <span class="mx" data-mg-linked-tex="M=\href{def.module-internal-direct-sum.html}{M_1\oplus M_0}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-internal-direct-sum.html&quot;,&quot;target&quot;:&quot;def.module-internal-direct-sum&quot;}]">$M=M_1\oplus M_0$</span>。</p><p>对 <span class="mx">$m\in M_1$</span> 有 <span class="mx">$1(rm)=(1r)m=rm$</span>，故 <span class="mx">$M_1$</span> 对作用封闭，且 <span class="mx">$1$</span> 在其上作用为恒等；若 <span class="mx">$m\in M_0$</span>，则 <span class="mx">$rm=0$</span>，故 <span class="mx">$M_0$</span> 对作用也封闭。<span class="mx">$\blacksquare$</span></p></div>
+  <div class="edge-note"><p>所证结论：在双加性且满足结合律的作用下，加法群是含幺部分与零作用部分的<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a>。前者为含幺左模，后者非零时不是含幺左模。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.quotient-module-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quotient-module.html">商模</a> <span class="plus">+</span> <a href="def.submodule.html">子模</a> <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="plus">+</span> <a href="prop.quotient-group-construction.html">商群乘法与自然投影</a> <span class="arrow">⟹</span> <a href="prop.quotient-module-construction.html">商模的运算与自然投影</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.quotient-module-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">利用子模对数乘的封闭性</div>
+<div data-conclusion="prop.quotient-module-construction"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$N$</span> 是 <span class="mx">$A$</span>-模 <span class="mx">$M$</span> 的<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>，则<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">商模</a> <span class="mx">$M/N$</span> 的运算良定义，<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">自然投影</a> <span class="mx">$\pi$</span> 是满<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>，且 <a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核"><span class="mx">$\ker\pi=N$</span></a>。</p></div></div>
+  <div class="proof"><p>加法群交换，故 <span class="mx">$N$</span> <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规</a>。由<a class="pn-xlink" data-xlink="prop.quotient-group-construction" href="prop.quotient-group-construction.html" title="商群乘法与自然投影">商群乘法与自然投影的性质</a>，陪集的加法良定义并使 <span class="mx">$M/N$</span> 成为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，加法投影满且<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>为 <span class="mx">$N$</span>。加法由代表元给出，故这个群仍交换。若 <span class="mx">$m-m'\in N$</span>，则 <span class="mx">$am-am'=a(m-m')\in N$</span>，故<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">数乘</a>良定义。数乘的结合律、两个<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">分配律</a>和单位元作用均由代表元上的等式传下。由定义 <span class="mx">$\pi(am)=a\pi(m)$</span>。</p></div>
+  <div class="edge-note"><p>所证结论：<span class="mx">$M/N$</span> 的加法与<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">数乘</a>不依赖代表元，<span class="mx">$M/N$</span> 是 <span class="mx">$A$</span>-模，自然投影是满射，该<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核">模同态的核</a>是 <span class="mx">$N$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.zmod-is-ab">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.algebra-over-ring.html">环上的代数</a> <span class="plus">+</span> <a href="def.comma-category.html">逗号范畴</a> <span class="plus">+</span> <a href="def.module-category.html">模范畴</a> <span class="plus">+</span> <a href="def.category-of-algebras.html">R-代数范畴</a> <span class="plus">+</span> <a href="def.object-coslice-category.html">余切片范畴</a> <span class="arrow">⟹</span> <a href="prop.zmod-is-ab.html">Z-模就是阿贝尔群</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.zmod-is-ab.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由重复加法和标量作用恢复结构</div>
+<div data-conclusion="prop.zmod-is-ab"><strong>结论</strong><div lang="zh-CN"><p><span class="mx" data-mg-linked-tex="\href{def.module-category.html}{\mathbb Z\text{-}\mathbf{Mod}}\cong\href{def.category-of-abelian-groups.html}{\mathbf{Ab}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-category.html&quot;,&quot;target&quot;:&quot;def.module-category&quot;},{&quot;href&quot;:&quot;def.category-of-abelian-groups.html&quot;,&quot;target&quot;:&quot;def.category-of-abelian-groups&quot;}]">$\mathbb Z\text{-}\mathbf{Mod}\cong\mathbf{Ab}$</span>。含幺结合的 <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a>-<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">代数</a>对应有乘法单位元的结合环和保幺同态，这里允许零环。一般地，对交换含幺环 <span class="mx">$k$</span>，含幺结合 <span class="mx">$k$</span>-<a class="pn-xlink" data-xlink="def.category-of-algebras" href="def.category-of-algebras.html" title="R-代数范畴">代数范畴</a>同构于上述环范畴中以 <span class="mx">$k$</span> 为源的<a class="pn-xlink" data-xlink="def.object-coslice-category" href="def.object-coslice-category.html" title="余切片范畴">余切片</a>的<a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.html" title="子范畴">满子范畴</a>，其对象是像落在<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心">靶环中心</a>的保幺同态。</p></div></div>
+  <div class="proof"><p>在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>上令 <span class="mx">$n\cdot a$</span> 为重复加法，负数用加法逆元定义。分配律和结合律给出<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">模公理</a>。反过来，单位公理与分配律迫使任何<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>作用都取此值。<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>自动保持整数倍，故这两种构造在对象和态射上互逆。</p><p>给定结构映射 <span class="mx">$u:k\to A$</span>，令 <span class="mx">$r\cdot a=u(r)a$</span>。像在<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心">中心</a>保证乘法在两个变量中都线性。反过来，取 <span class="mx">$u(r)=r\cdot1_A$</span>，由乘法的双线性得 <span class="mx">$u(r)a=r\cdot a=au(r)$</span>，并得 <span class="mx">$u(rs)=u(r)u(s)$</span>。这两个构造互逆。<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">保幺环同态</a>为 <span class="mx">$k$</span>-线性恰好等价于与结构映射交换。这正是以 <span class="mx">$k$</span> 为源的<a class="pn-xlink" data-xlink="def.object-coslice-category" href="def.object-coslice-category.html" title="余切片范畴">余切片</a>（<a class="pn-xlink" data-xlink="def.comma-category" href="def.comma-category.html" title="逗号范畴">逗号范畴</a> <span class="mx" data-mg-linked-tex="k\href{def.comma-category.html}{\downarrow}\mathrm{Id}" data-mg-part-links="[{&quot;href&quot;:&quot;def.comma-category.html&quot;,&quot;target&quot;:&quot;def.comma-category&quot;}]">$k\downarrow\mathrm{Id}$</span>）中态射的条件，故限制对象的中心条件后得到<a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.html" title="子范畴">满子范畴</a>。</p><p>取 <span class="mx">$k=\mathbb Z$</span> 时，保幺条件迫使结构映射为 <span class="mx">$n\mapsto n1_A$</span>，故结构映射唯一。由分配律，这个公式确实给出保幺环同态，且 <span class="mx">$(n1_A)a=na=a(n1_A)$</span>，所以像自动落在中心。任一保幺环同态都把 <span class="mx">$n1_A$</span> 送到 <span class="mx">$n1_B$</span>，因而与结构映射交换。∎</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.module-category" href="def.module-category.html" title="模范畴">整数模范畴</a>与<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>同构。取有乘法单位元的结合环及<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">保幺环同态</a>组成的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>，允许零环。对<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a> <span class="mx">$k$</span>，<a class="pn-xlink" data-xlink="def.category-of-algebras" href="def.category-of-algebras.html" title="R-代数范畴">含幺结合代数范畴</a> <span class="mx">$k\text{-}\mathbf{Alg}$</span> 同构于这个范畴中以 <span class="mx">$k$</span> 为源的<a class="pn-xlink" data-xlink="def.object-coslice-category" href="def.object-coslice-category.html" title="余切片范畴">余切片</a>的一个<a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.html" title="子范畴">满子范畴</a>，对象是像落在<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心">靶环中心</a>的保幺环同态。取 <span class="mx">$k=\mathbb Z$</span> 时，<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>代数对应上述所有环，态射正是<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">保幺同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.op-category-is-modules">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.polynomial-ring-over-ring.html">交换环上的多项式环</a> <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="arrow">⟹</span> <a href="prop.op-category-is-modules.html">带算子的对象就是模</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.op-category-is-modules.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">让多项式变量作用为给定算子</div>
+<div data-conclusion="prop.op-category-is-modules"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$k$</span> 为交换含幺环。对象为左 <span class="mx">$k$</span>-模与<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性自同态</a>的对 <span class="mx">$(M,T)$</span>，态射 <span class="mx">$u:(M,T)\to(N,S)$</span> 为满足 <a class="pn-xlink" data-xlink="def.mor-domain-codomain" href="def.mor-domain-codomain.html" title="态射范畴上的域与余域函子"><span class="mx">$uT=Su$</span></a> 的 <span class="mx">$k$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a>。这个<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>与 <span class="mx">$k[t]\text{-}\mathbf{Mod}$</span> 同构。</p></div></div>
+  <div class="proof"><p>令<a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="def.polynomial-ring-over-ring.html" title="交换环上的多项式环">多项式</a> <span class="mx">$\sum_i a_it^i$</span> 作用为 <span class="mx">$\sum_i a_iT^i$</span>。由于 <span class="mx">$T$</span> 与标量作用交换且 <span class="mx">$T^iT^j=T^{i+j}$</span>，多项式乘法对应于复合，常数 <span class="mx">$1$</span> 作用为恒等。反过来将<a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制">标量限制</a>到 <span class="mx">$k$</span>，取 <span class="mx">$t$</span> 的乘法为 <span class="mx">$T$</span>，便还原原来的数据。<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a>与 <span class="mx">$T$</span>、<span class="mx">$S$</span> 交织当且仅当它与全部多项式作用交织，故态射也一一对应，且复合不变。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.unital-representation-module">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.algebra-representation.html">代数的线性表示</a> <span class="arrow">⟹</span> <a href="prop.unital-representation-module.html">含幺表示与左模的对应</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.unital-representation-module.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把作用写成算子，再取值</div>
+<div data-conclusion="prop.unital-representation-module"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">含幺结合</a> <span class="mx">$F$</span>-代数 <span class="mx">$A$</span> 在 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 上的<a class="pn-xlink" data-xlink="def.algebra-representation" href="def.algebra-representation.html" title="代数的线性表示">含幺表示</a>，等价于延拓原数乘的含幺左 <span class="mx">$A$</span>-模结构。<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>对应<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>，<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">表示同态</a>对应<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>。</p></div></div>
+  <div class="proof"><p>给定<a class="pn-xlink" data-xlink="def.algebra-representation" href="def.algebra-representation.html" title="代数的线性表示">含幺表示</a> <span class="mx">$\theta$</span>，置 <span class="mx">$av=\theta(a)v$</span>。对两个变量的加法分别由 <span class="mx">$\theta$</span> 和 <span class="mx">$\theta(a)$</span> 的线性保证。乘法与单位条件给出 <span class="mx">$(ab)v=a(bv)$</span> 和 <span class="mx">$1_Av=v$</span>，且 <span class="mx">$(\lambda1_A)v=\lambda v$</span>。</p><p>反过来，在含幺左模上定义 <span class="mx">$\theta(a)v=av$</span>。因为 <span class="mx">$\lambda1_A$</span> 居中，<span class="mx">$\theta(a)$</span> 保持数乘，故为线性算子。模公理又保证 <span class="mx">$a\mapsto\theta(a)$</span> 线性、保乘法且保单位。两次改写显然恢复同一作用。</p><p>每个<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>都对 <span class="mx">$\lambda1_A$</span> 稳定，所以是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">线性子空间</a>。子模与<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>的其余条件同为对每个 <span class="mx">$a$</span> 稳定。对映射同理，保持作用就保持原数乘，<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织条件</a>恰为<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>的条件。由于映射本身没有改变，这个对应也保持复合和恒等态射。</p></div>
+  <div class="edge-note"><p>结论：<span class="mx">$av=\theta(a)v$</span> 给出 <span class="mx">$V$</span> 上<a class="pn-xlink" data-xlink="def.algebra-representation" href="def.algebra-representation.html" title="代数的线性表示">含幺表示</a>与延拓原数乘的含幺左 <span class="mx">$A$</span>-模结构之间的一一对应，<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>对应<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>，交织映射对应<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.schanuel">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.projective-object.html">投射 / 内射对象</a> <span class="plus">+</span> <a href="def.fibered-product.html">纤维积 / 纤维余积</a> <span class="plus">+</span> <a href="prop.split-exact-biproduct.html">分裂引理</a> <span class="arrow">⟹</span> <a href="lem.schanuel.html">合冲比较引理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.schanuel.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">两个投射满射的纤维积</div>
+<div data-conclusion="lem.schanuel"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模，另有两条<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a></p><div class="mx mx-d">$$0 \to K \to P \xrightarrow{\ \pi\ } M \to 0, \qquad 0 \to K_{1} \to P_{1} \xrightarrow{\ \pi_{1}\ } M \to 0,$$</div><p>其中 <span class="mx">$P, P_{1}$</span> 都<strong><a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射</a></strong>。则</p><div class="mx mx-d">$$P_{1} \oplus K \;\cong\; P \oplus K_{1} .$$</div><p>也就是说：两条<a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射满射</a>到 <span class="mx">$M$</span> 的核，各自添上另一条的投射模后<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>。</p></div></div>
+  <div class="proof"><p><strong>构造 <a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">纤维积 / 纤维余积</a>。</strong> 令 <span class="mx">$X$</span> 是 <span class="mx">$\pi$</span> 与 <span class="mx">$\pi_{1}$</span> 的<strong>纤维积</strong>（拉回）</p><div class="mx mx-d">$$X := \{\, (x, x_{1}) \in P \oplus P_{1} : \pi(x) = \pi_{1}(x_{1}) \,\}.$$</div><p>由 <a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">模</a> 的逐坐标运算和两映射的线性，这个集合是<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。两个投影给出交换图，而 <span class="mx">$\pi_{1}$</span> 满、<span class="mx">$\pi$</span> 满分别是「<span class="mx">$X \to P$</span> 满」与「<span class="mx">$X \to P_{1}$</span> 满」的原因。逐条读<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核">核</a>：</p><ul><li><span class="mx">$\ker(X \to P_{1}) = \{\, (x, 0) : \pi(x) = 0 \,\} \cong K$</span>；</li><li><span class="mx">$\ker(X \to P) = \{\, (0, x_{1}) : \pi_{1}(x_{1}) = 0 \,\} \cong K_{1}$</span>。</li></ul><p>于是得到两条<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a> <span class="mx">$0 \to K \to X \to P_{1} \to 0$</span> 与 <span class="mx">$0 \to K_{1} \to X \to P \to 0$</span>。</p><p><strong>第一条<a class="pn-xlink" data-xlink="def.split-exact" href="def.split-exact.html" title="分裂短正合列">分裂</a></strong>：按 <a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射 / 内射对象</a>，<span class="mx">$P_{1}$</span> 投射意味着可沿任一满态射提升从它出发的态射，将 <span class="mx">$P_1$</span> 的恒等映射沿满射 <span class="mx">$X \to P_{1}$</span> 提升便得到截面，由 <a class="pn-xlink" data-xlink="prop.split-exact-biproduct" href="prop.split-exact-biproduct.html" title="分裂引理">分裂引理</a> 得 <span class="mx">$X \cong P_{1}\oplus K$</span>。</p><p><strong>第二条也分裂</strong>（<span class="mx">$P$</span> 投射），于是 <span class="mx">$X \cong P\oplus K_{1}$</span>。</p><p>两者一比即得 <span class="mx">$P_{1}\oplus K \cong P\oplus K_{1}$</span>。</p><p>∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.mg4h1-annihilator-element-ideal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="arrow">⟹</span> <a href="prop.annihilator-element-ideal.html">元素的零化子是左理想</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.mg4h1-annihilator-element-ideal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">元素的零化子是左理想</div>
+<div data-conclusion="prop.annihilator-element-ideal"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为含幺环，<span class="mx">$M$</span> 为左 <span class="mx">$R$</span>-模，<span class="mx">$m\in M$</span>。则 <a class="pn-xlink" data-xlink="def.annihilator-element" href="def.annihilator-element.html" title="模元素的零化子"><span class="mx">$\operatorname{Ann}_R(m)$</span></a> 是 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">左理想</a>。</p></div></div>
+  <div class="proof"><p><span class="mx">$0m=0$</span>。若 <span class="mx">$r,s\in\operatorname{Ann}_R(m)$</span>，则 <span class="mx">$(r-s)m=rm-sm=0$</span>；若 <span class="mx">$t\in R$</span>，则 <span class="mx">$(tr)m=t(rm)=0$</span>。因此零化子是加法<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>且对左乘封闭。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.scalar-restriction-fg">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.finitely-generated-module.html">有限生成模</a> <span class="plus">+</span> <a href="def.scalar-restriction.html">标量限制</a> <span class="arrow">⟹</span> <a href="prop.scalar-restriction-fg.html">标量限制保持有限生成</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.scalar-restriction-fg.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐元展开生成元</div>
+<div data-conclusion="prop.scalar-restriction-fg"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:R\to S$</span> 是含幺环同态（<span class="mx">$f(1_R)=1_S$</span>），<span class="mx">$S$</span> 通过 <span class="mx">$r\cdot s:=f(r)s$</span> 成为左 <span class="mx">$R$</span>-模。若 <span class="mx">$S$</span> 作为左 <span class="mx">$R$</span>-模<strong>有限生成</strong>，且 <span class="mx">$N$</span> 是有限生成的左 <span class="mx">$S$</span>-模，则<a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制">标量限制</a> <span class="mx">$f_*N$</span>（加法群不变，<span class="mx">$r\cdot n:=f(r)n$</span>）是有限生成的左 <span class="mx">$R$</span>-模。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$S=\sum_{i=1}^kf(R)s_i$</span>（<span class="mx">$s_i\in S$</span>）、<span class="mx">$N=\sum_{j=1}^lSn_j$</span>（<span class="mx">$n_j\in N$</span>）。取 <span class="mx">$n\in N$</span>，写 <span class="mx">$n=\sum_jt_jn_j$</span>，<span class="mx">$t_j\in S$</span>；再写 <span class="mx">$t_j=\sum_if(r_{ij})s_i$</span>，<span class="mx">$r_{ij}\in R$</span>。由 <span class="mx">$N$</span> 是 <span class="mx">$S$</span>-模，</p><div class="mx mx-d">$$n=\sum_{i,j}\bigl(f(r_{ij})s_i\bigr)n_j=\sum_{i,j}f(r_{ij})\,(s_in_j)=\sum_{i,j}r_{ij}\cdot(s_in_j),$$</div><p>最后一个等号的作用是 <span class="mx">$f_*N$</span> 的 <span class="mx">$R$</span>-作用。所以 <span class="mx">$kl$</span> 个元素 <span class="mx">$s_in_j$</span> 生成 <span class="mx">$f_*N$</span> 作为 <span class="mx">$R$</span>-模。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.hom-tensor-adjunction-ring-hom">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.balanced-tensor-universal.html">平衡映射的万有性质</a> <span class="plus">+</span> <a href="def.scalar-restriction.html">标量限制</a> <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="plus">+</span> <a href="def.adjoint.html">伴随函子</a> <span class="arrow">⟹</span> <a href="thm.hom-tensor-adjunction-ring-hom.html">沿环同态的 Hom–张量伴随</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.hom-tensor-adjunction-ring-hom.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用平衡双加性映射的万有性质构造互逆映射</div>
+<div data-conclusion="thm.hom-tensor-adjunction-ring-hom"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\varphi:R\to S$</span> 是含幺交换环同态，<span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模，<span class="mx">$N,P$</span> 是 <span class="mx">$S$</span>-模（所有模含幺）。令 <span class="mx">$N$</span> 经 <span class="mx">$\varphi$</span> 视为 <span class="mx">$R$</span>-模，则 <span class="mx">$M\otimes_RN$</span> 是 <span class="mx">$S$</span>-模：<span class="mx">$s\cdot(m\otimes n):=m\otimes sn$</span>；<span class="mx">$\operatorname{Hom}_S(N,P)$</span> 是 <span class="mx">$S$</span>-模：<span class="mx">$(s\cdot h)(n):=s\,h(n)$</span>，其<a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制">标量限制</a>记 <span class="mx">$\operatorname{Res}\operatorname{Hom}_S(N,P)$</span>；<span class="mx">$S$</span> 在两个 Hom <a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>上都<strong>逐点</strong>作用，即 <span class="mx">$(s\cdot\psi)(m)=s\cdot\psi(m)$</span>。则</p><div class="mx mx-d">$$\Phi:\operatorname{Hom}_S(M\otimes_RN,\,P)\longrightarrow\operatorname{Hom}_R\bigl(M,\operatorname{Res}\operatorname{Hom}_S(N,P)\bigr),\qquad \Phi(\theta)(m)(n)=\theta(m\otimes n)$$</div><p>是 <span class="mx">$S$</span>-模同构，并且对 <span class="mx">$M$</span>（<span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>）与 <span class="mx">$P$</span>（<span class="mx">$S$</span>-模同态）都自然。因此<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$(-)\otimes_RN:R\text{-Mod}\to S\text{-Mod}$</span> 是函子 <span class="mx">$\operatorname{Res}\operatorname{Hom}_S(N,-):S\text{-Mod}\to R\text{-Mod}$</span> 的<strong>左伴随</strong>（<span class="mx">$\operatorname{Hom}$</span> 是右伴随）。</p></div></div>
+  <div class="proof"><p><strong>S-结构良定。</strong> 固定 <span class="mx">$s\in S$</span>：<span class="mx">$(m,n)\mapsto m\otimes sn$</span> 是双加性的，且 <span class="mx">$R$</span>-平衡（<span class="mx">$mr\otimes sn=m\otimes\varphi(r)sn=m\otimes s(\varphi(r)n)$</span>，其中用 <span class="mx">$S$</span> 交换），由 <a class="pn-xlink" data-xlink="prop.balanced-tensor-universal" href="prop.balanced-tensor-universal.html" title="平衡映射的万有性质">平衡映射的万有性质</a> 诱导出加法群自同态，记为 <span class="mx">$s\cdot$</span>；模公理在纯张量上直接验证。</p><p><strong><span class="mx">$\Phi$</span> 良定且是 <span class="mx">$S$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>。</strong> 对 <span class="mx">$\theta\in\operatorname{Hom}_S(M\otimes_RN,P)$</span> 与 <span class="mx">$m\in M$</span>：<span class="mx">$\Phi(\theta)(m)=\theta(m\otimes-)$</span> 是 <span class="mx">$S$</span>-线性的，因 <span class="mx">$\theta(m\otimes sn)=\theta(s(m\otimes n))=s\theta(m\otimes n)$</span>。<span class="mx">$\Phi(\theta)$</span> 对 <span class="mx">$m$</span> 是 <span class="mx">$R$</span>-线性的：<span class="mx">$\theta((rm)\otimes n)=\theta(r\cdot(m\otimes n))=\varphi(r)\theta(m\otimes n)$</span>，而 <span class="mx">$R$</span> 在 <span class="mx">$\operatorname{Hom}_S(N,P)$</span> 上经 <span class="mx">$\varphi$</span> 作用。<span class="mx">$\Phi$</span> 保加法，且 <span class="mx">$\Phi(s\theta)(m)(n)=s\theta(m\otimes n)=(s\cdot\Phi(\theta)(m))(n)$</span>，所以 <span class="mx">$\Phi$</span> 是 <span class="mx">$S$</span>-线性的。</p><p><strong>逆映射 <span class="mx">$\Psi$</span>。</strong> 给定 <span class="mx">$\psi\in\operatorname{Hom}_R(M,\operatorname{Res}\operatorname{Hom}_S(N,P))$</span>，映射 <span class="mx">$(m,n)\mapsto\psi(m)(n)$</span> 双加性，且平衡：<span class="mx">$\psi(rm)(n)=\varphi(r)\psi(m)(n)=\psi(m)(\varphi(r)n)$</span>（<span class="mx">$\psi(m)$</span> 是 <span class="mx">$S$</span>-线性的）。由万有性质得唯一加法<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$\Psi(\psi):M\otimes_RN\to P$</span>，<span class="mx">$m\otimes n\mapsto\psi(m)(n)$</span>；它是 <span class="mx">$S$</span>-线性的：<span class="mx">$\Psi(\psi)(s(m\otimes n))=\psi(m)(sn)=s\psi(m)(n)$</span>。</p><p><strong>互逆。</strong> 对任意 <span class="mx">$m,n$</span>：<span class="mx">$\Phi(\Psi(\psi))(m)(n)=\Psi(\psi)(m\otimes n)=\psi(m)(n)$</span>，故 <span class="mx">$\Phi\Psi=\mathrm{id}$</span>。<span class="mx">$\Psi(\Phi(\theta))$</span> 与 <span class="mx">$\theta$</span> 在纯张量 <span class="mx">$m\otimes n$</span> 上都取 <span class="mx">$\theta(m\otimes n)$</span>，纯张量生成 <span class="mx">$M\otimes_RN$</span>，两者都是加法的，故 <span class="mx">$\Psi\Phi=\mathrm{id}$</span>。</p><p><strong>自然性。</strong> 对 <span class="mx">$R$</span>-模同态 <span class="mx">$\alpha:M_1\to M_2$</span>：<span class="mx">$\Phi(\theta\circ(\alpha\otimes1))(m)(n)=\theta(\alpha(m)\otimes n)=(\Phi(\theta)\circ\alpha)(m)(n)$</span>。对 <span class="mx">$S$</span>-模同态 <span class="mx">$\beta:P_1\to P_2$</span>：<span class="mx">$\Phi(\beta\circ\theta)(m)(n)=\beta(\theta(m\otimes n))=\bigl(\beta\circ\Phi(\theta)(m)\bigr)(n)$</span>。这是 <span class="mx">$(-)\otimes_RN\dashv\operatorname{Res}\operatorname{Hom}_S(N,-)$</span> 的自然双射，即 Hom 是右伴随、张量是左伴随。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.hom-fg-direct-sum">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.module-constructions.html">模的直积、直和与标量限制</a> <span class="plus">+</span> <a href="def.finitely-generated-module.html">有限生成模</a> <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="arrow">⟹</span> <a href="prop.hom-fg-direct-sum.html">有限生成模的 Hom 与直和交换</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.hom-fg-direct-sum.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">生成元支撑的有限性</div>
+<div data-conclusion="prop.hom-fg-direct-sum"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$N$</span> 为<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成</a><a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>，<span class="mx">$(M_i)_{i\in I}$</span> 为任意<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模族</a>，标量环均为 <span class="mx">$R$</span>（不要求含于同一个模）。这里 <span class="mx">$\bigoplus_{i\in I}M_i$</span> 指有限支撑族 <span class="mx">$(m_i)_{i\in I}$</span>（<span class="mx">$m_i\in M_i$</span>）全体，运算逐分量进行。自然映射</p><div class="mx mx-d">$$\bigoplus_{i\in I}\operatorname{Hom}_R(N,M_i)\longrightarrow\operatorname{Hom}_R(N,\bigoplus_{i\in I}M_i)$$</div><p>是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>同构。若 <span class="mx">$R$</span> 交换，则也是 <span class="mx">$R$</span>-模同构。</p></div></div>
+  <div class="proof"><p>该映射将有限支撑的同态族 <span class="mx">$(f_i)$</span> 送到 <span class="mx">$x\mapsto(f_i(x))_i$</span>。逐分量投影立即给出<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射性</a>。</p><p>对任意 <span class="mx">$f:N\to\bigoplus_i M_i$</span>，取<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">生成元</a> <span class="mx">$x_1,\ldots,x_s$</span>，令 <span class="mx">$J$</span> 为所有 <span class="mx">$f(x_j)$</span> 支撑的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>。<span class="mx">$J$</span> 有限；每个 <span class="mx">$x$</span> 是生成元的有限线性组合，故 <span class="mx">$f(x)$</span> 的支撑包含于 <span class="mx">$J$</span>。所以分量同态族 <span class="mx">$(\pi_i f)_i$</span> 有限支撑，给出逆映射。</p><p>定义域同态的复合（<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成模</a>范围内）和目标族的逐分量同态均与这两个公式交换，故自然。<span class="mx">$R$</span> 交换时逐点标量乘法与公式相容。</p><p><a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单模</a>为循环模：取非零 <span class="mx">$x$</span>，<span class="mx">$Rx$</span> 非零，故等于全模。因此本命题包含单模的特殊情形；对一般有限生成模的陈述是推广。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.hom-bimodule-source-action">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="plus">+</span> <a href="def.bimodule.html">双模</a> <span class="arrow">⟹</span> <a href="prop.hom-bimodule-source-action.html">源双模在 Hom 上的作用</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.hom-bimodule-source-action.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐项验证模公理</div>
+<div data-conclusion="prop.hom-bimodule-source-action"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R,S$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$M$</span> 为 <span class="mx">$(R,S)$</span>-<a class="pn-xlink" data-xlink="def.bimodule" href="def.bimodule.html" title="双模">双模</a>，<span class="mx">$N$</span> 为左 <span class="mx">$R$</span>-模，则 <span class="mx">$\operatorname{Hom}_R(M,N)$</span> 成为左 <span class="mx">$S$</span>-模，作用为 <span class="mx">$(s\cdot f)(m)=f(ms)$</span>。特别地，在 <span class="mx">$1$</span> 处取值给出 <span class="mx">$\operatorname{Hom}_R(R,N)\cong N$</span> 为左 <span class="mx">$R$</span>-模同构。</p></div></div>
+  <div class="proof"><p><span class="mx">$f((rm)s)=f(r(ms))=r f(ms)$</span>，且加性由 <span class="mx">$f$</span> 的加性与右作用给出，故 <span class="mx">$s\cdot f$</span> 为左 <span class="mx">$R$</span>-线性。逐点有 <span class="mx">$(s\cdot(t\cdot f))(m)=f((ms)t)=f(m(st))=((st)\cdot f)(m)$</span>，单位与两项分配律由<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">模公理</a>直接得出。取 <span class="mx">$M=R,S=R$</span>，求值映射 <span class="mx">$f\mapsto f(1)$</span> 的逆为 <span class="mx">$n\mapsto[r\mapsto rn]$</span>。且 <span class="mx">$(s\cdot f)(1)=f(s)=s f(1)$</span>，故为左模同构，不要求 <span class="mx">$R$</span> 交换。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.hom-bimodule-target-action">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="plus">+</span> <a href="def.bimodule.html">双模</a> <span class="arrow">⟹</span> <a href="prop.hom-bimodule-target-action.html">目标双模在 Hom 上的作用</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.hom-bimodule-target-action.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐项验证模公理</div>
+<div data-conclusion="prop.hom-bimodule-target-action"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R,S$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$M$</span> 为左 <span class="mx">$R$</span>-模，<span class="mx">$N$</span> 为 <span class="mx">$(R,S)$</span>-<a class="pn-xlink" data-xlink="def.bimodule" href="def.bimodule.html" title="双模">双模</a>，则 <span class="mx">$\operatorname{Hom}_R(M,N)$</span> 成为右 <span class="mx">$S$</span>-模，作用为 <span class="mx">$(f\cdot s)(m)=f(m)s$</span>。特别地，<span class="mx">$M^\vee=\operatorname{Hom}_R(M,R)$</span> 为右 <span class="mx">$R$</span>-模；<span class="mx">$R$</span> 交换时亦可视为左 <span class="mx">$R$</span>-模。</p></div></div>
+  <div class="proof"><p><span class="mx">$(f\cdot s)(rm)=f(rm)s=(rf(m))s=r(f(m)s)$</span>，加性亦成立，故 <span class="mx">$f\cdot s$</span> 仍是左 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a>。</p><p><span class="mx">$((f\cdot s)\cdot t)(m)=(f(m)s)t=f(m)(st)$</span>，故为右作用；单位律及分配律逐点成立。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.module-dual-tensor-hom">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="plus">+</span> <a href="def.tensor-module.html">张量积</a> <span class="plus">+</span> <a href="def.free-module.html">自由模</a> <span class="plus">+</span> <a href="prop.free-module-standard-universal.html">标准自由模的坐标与泛性质</a> <span class="plus">+</span> <a href="prop.balanced-tensor-universal.html">平衡映射的万有性质</a> <span class="plus">+</span> <a href="prop.tensor-preserves-direct-sums.html">张量积保持直和</a> <span class="plus">+</span> <a href="def.finitely-generated-module.html">有限生成模</a> <span class="plus">+</span> <a href="def.projective-object.html">投射 / 内射对象</a> <span class="arrow">⟹</span> <a href="prop.module-dual-tensor-hom.html">对偶张量到 Hom 的自然映射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.module-dual-tensor-hom.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由张量积泛性质构造</div>
+<div data-conclusion="prop.module-dual-tensor-hom"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为交换含幺环，<span class="mx">$M,N$</span> 为 <span class="mx">$R$</span>-模，<a class="pn-xlink" data-xlink="def.module-dual" href="def.module-dual.html" title="模的代数对偶"><span class="mx">$M^*=\operatorname{Hom}_R(M,R)$</span></a>。自然映射</p><div class="mx mx-d">$$\Phi_{M,N}:M^*\otimes_RN\longrightarrow\operatorname{Hom}_R(M,N),\qquad f\otimes n\mapsto(m\mapsto f(m)n)$$</div><p>是 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>。若 <span class="mx">$M$</span> 或 <span class="mx">$N$</span> 是<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成</a><a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射模</a>，则 <span class="mx">$\Phi_{M,N}$</span> 是同构。 <span class="mx">$M^*$</span> 与 <span class="mx">$\operatorname{Hom}_R(M,N)$</span> 取逐点模结构。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$\beta(f,n)=(m\mapsto f(m)n)$</span>。取右模结构 <span class="mx">$mr=rm$</span>。<span class="mx">$\beta$</span> 对两个变元可加，且</p><div class="mx mx-d">$$\beta(rf,n)=\beta(f,rn)=r\beta(f,n),$$</div><p>故它是<a class="pn-xlink" data-xlink="def.balanced-map" href="def.balanced-map.html" title="平衡双加性映射">平衡映射</a>。<a class="pn-xlink" data-xlink="prop.balanced-tensor-universal" href="prop.balanced-tensor-universal.html" title="平衡映射的万有性质">张量积泛性质</a>先给出加法<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$\Phi$</span>；在纯张量上由上式知 <span class="mx">$\Phi$</span> 是 <span class="mx">$R$</span>-线性的。对 <span class="mx">$M$</span> 反变（预复合）、对 <span class="mx">$N$</span> 共变（后复合），代入纯张量即验证自然性。下面给出的坐标逆映射都是 <span class="mx">$R$</span>-线性的有限和。</p><p><strong><span class="mx">$M$</span> 有<a class="pn-xlink" data-xlink="def.free-module" href="def.free-module.html" title="自由模">有限基</a> <span class="mx">$e_i$</span>。</strong> 坐标同态 <span class="mx">$e_i^*$</span> 满足 <span class="mx">$f=\sum_if(e_i)e_i^*$</span>。令 <span class="mx">$\Psi(T)=\sum_ie_i^*\otimes T(e_i)$</span>。由 <span class="mx">$m=\sum_ie_i^*(m)e_i$</span> 得 <span class="mx">$\Phi\Psi(T)(m)=T(m)$</span>；对纯张量，<span class="mx">$\Psi\Phi(f\otimes n)=\sum_ie_i^*\otimes f(e_i)n=f\otimes n$</span>。故二者互逆。</p><p><strong><span class="mx">$N$</span> 有有限基 <span class="mx">$v_j$</span>。</strong> 记坐标同态 <span class="mx">$v_j^*$</span>，令 <span class="mx">$\Theta(T)=\sum_j(v_j^*\circ T)\otimes v_j$</span>。则 <span class="mx">$\Phi\Theta(T)(m)=\sum_jv_j^*(T(m))v_j=T(m)$</span>；对纯张量，<span class="mx">$\Theta\Phi(f\otimes n)=\sum_jv_j^*(n)f\otimes v_j=f\otimes n$</span>。</p><p>空基（零模）情形两边都是零模。</p><p><strong><a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成</a>投射情形。</strong> 对有限生成投射模 <span class="mx">$P$</span>，由<a class="pn-xlink" data-xlink="prop.free-module-standard-universal" href="prop.free-module-standard-universal.html" title="标准自由模的坐标与泛性质">标准自由模的泛性质</a>，将标准基送到选定的有限生成族，得到满射 <span class="mx">$R^d\to P$</span>，<a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射性</a>给出<a class="pn-xlink" data-xlink="def.split-exact" href="def.split-exact.html" title="分裂短正合列">截面</a>，故 <span class="mx">$R^d\cong P\oplus Q$</span>，其中 <span class="mx">$Q$</span> 是满射的核。若 <span class="mx">$P=M$</span>，利用 Hom 对<a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">有限直和</a>的分解及张量积保持直和，将 <span class="mx">$\Phi_{M\oplus Q,N}$</span> 写成 <span class="mx">$\Phi_{M,N}\oplus\Phi_{Q,N}$</span>。分块等式可由定义在纯张量上检验；Hom 的分解是取两限制，逆为两映射相加。整个分块映射属有限自由情形，故为同构，每个对角分块也为同构。若 <span class="mx">$P=N$</span>，改用 <span class="mx">$\Phi_{M,N\oplus Q}=\Phi_{M,N}\oplus\Phi_{M,Q}$</span>；Hom 分解由两投影给出。这个论证不要求给投射模本身选基。 ∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ring-unitization">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ring.html">环</a> <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="arrow">⟹</span> <a href="prop.ring-unitization.html">非含幺环的单位化</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.ring-unitization.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">直接验证环公理与嵌入</div>
+<div data-conclusion="prop.ring-unitization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">结合环</a>（不要求有单位）。在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的<a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">直和</a> <span class="mx" data-mg-linked-tex="R\href{def.module-constructions.html}{\oplus}\href{def.int.html}{\mathbb Z}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-constructions.html&quot;,&quot;target&quot;:&quot;def.module-constructions&quot;},{&quot;href&quot;:&quot;def.int.html&quot;,&quot;target&quot;:&quot;def.int&quot;}]">$R\oplus\mathbb Z$</span> 上按分量相加，并规定 <span class="mx">$(r,n)(s,m)=(rs+ns+mr,nm)$</span>，得到以 <span class="mx">$(0,1)$</span> 为单位的环，<span class="mx">$r\mapsto(r,0)$</span> 把 <span class="mx">$R$</span> 嵌为<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。若阿贝尔群 <span class="mx">$M$</span> 带结合且双加的 <span class="mx">$R$</span>-作用，则 <span class="mx">$(r,n)v=rv+nv$</span> 使 <span class="mx">$M$</span> 成为<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">含幺模</a>。</p></div></div>
+  <div class="proof"><p>分配律由公式直接得到。对第三个元素 <span class="mx">$(t,k)$</span>，两种结合方式的第一分量都等于 <span class="mx">$rst+nst+mrt+krs+nmt+nks+mkr$</span>；第二分量都是 <span class="mx">$nmk$</span>。</p><p>乘以 <span class="mx">$(0,1)$</span> 保持任意元素。<span class="mx">$(s,m)(r,0)$</span> 与 <span class="mx">$(r,0)(s,m)$</span> 的第二分量为零，故像是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>，嵌入显然单且保乘法。</p><p>对模中元素 <span class="mx">$x$</span>，两次作用与乘积作用展开后都等于 <span class="mx">$r(sx)+n(sx)+m(rx)+nm x$</span>，这里用了原作用的结合性和双加性，<span class="mx">$(0,1)$</span> 作用为恒等。 ∎</p></div>
+  <div class="edge-note"><p>结合环 <span class="mx">$R$</span> 的单位化是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a> <span class="mx" data-mg-linked-tex="R\href{def.module-constructions.html}{\oplus}\href{def.int.html}{\mathbb Z}" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-constructions.html&quot;,&quot;target&quot;:&quot;def.module-constructions&quot;},{&quot;href&quot;:&quot;def.int.html&quot;,&quot;target&quot;:&quot;def.int&quot;}]">$R\oplus\mathbb Z$</span>，乘法为 <span class="mx">$(r,n)(s,m)=(rs+ns+mr,nm)$</span>，单位元为 <span class="mx">$(0,1)$</span>。映射 <span class="mx">$r\mapsto(r,0)$</span> 把 <span class="mx">$R$</span> 嵌为双边<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$M$</span> 上结合且双加的 <span class="mx">$R$</span>-作用按 <span class="mx">$(r,n)v=rv+nv$</span> 延拓为<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">含幺模</a>作用。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">70</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g10-prop-abelian-rationalization-module">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abelian-rationalization.html">阿贝尔群的有理化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>倍给出的数乘将群视作整数模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-module-unital-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="lem.module-unital-decomposition.html">模的幺部分分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在分量 <span class="mx">$M_1$</span> 上，环的单位元作用为恒等映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-module-category">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-category.html">模范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左模范畴的对象是左 <span class="mx">$A$</span>-模，右模范畴的对象是右 <span class="mx">$A$</span>-模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.submodule-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.submodule.html">子模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子模是模的加法<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>并封闭于环作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-hom.html">模同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模同态保持模的加法与环作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-module.html">商模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商上的数乘 <span class="mx">$a(m+N)=am+N$</span> 由原模的数乘给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fp-mod">
+  <div class="edge-line"><span class="edge-head"><a href="def.finitely-presented-module.html">有限可表示模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定对象是含幺<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>，标量从左侧作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fp-module-crit">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finitely-presented-module-criterion.html">有限可表示模的有限自由表示判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定模和两个<a class="pn-xlink" data-xlink="def.free-module-standard" href="def.free-module-standard.html" title="标准自由模">标准自由模</a>都取含幺左模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.72-module-to-condensed-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.condensed-module.html">凝聚态环上的模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个截面满足左模或右模公理，限制与作用相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-to-ext-zmod-four">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ext-zmod-four.html">模四剩余类环上各次 Ext 均可非零</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数取商模 <span class="mx">$R/2R$</span>，二在此模上作用为零，故取 Hom 后各微分消失。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.tensoruniv-bilinear">
+  <div class="edge-line"><span class="edge-head"><a href="prop.module-tensor-universal.html">张量积对双线性映射万有</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$M,N,P$</span> 都是同一交换环 <span class="mx">$k$</span> 上的模，双线性要求与三者的数乘相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-to-op-category-is-modules">
+  <div class="edge-line"><span class="edge-head"><a href="prop.op-category-is-modules.html">带算子的对象就是模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>规定 <span class="mx">$t$</span> 作用为 <span class="mx">$T$</span>，多项式 <span class="mx">$p(t)$</span> 就通过 <span class="mx">$p(T)$</span> 作用在 <span class="mx">$M$</span> 上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zmod-is-ab-module">
+  <div class="edge-line"><span class="edge-head"><a href="prop.zmod-is-ab.html">Z-模就是阿贝尔群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>作用由重复加法给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.5f3-module-scalar-restriction">
+  <div class="edge-line"><span class="edge-head"><a href="def.scalar-restriction.html">标量限制</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制标量保留模的加法群，通过<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>定义源环的作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-for-operator-presentation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.operator-presentation.html">算子模的表示矩阵与不变因子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用矩阵作用规定不定元的作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pidfg-module">
+  <div class="edge-line"><span class="edge-head"><a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结构定理的对象是<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成模</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ml14-module-to-symmetric-algebra-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.symmetric-algebra-module.html">交换环上模的对称代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对称代数从给定的交换环上模构造，该模也是张量代数的输入。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ml14-module-to-symmetric-power-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.symmetric-power-module.html">交换环上模的对称幂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象及其各次对称幂都是同环上的模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q06.multilinear-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.multilinear-map.html">多线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各自变量及值域均为同一交换环上的模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dual-core-2">
+  <div class="edge-line"><span class="edge-head"><a href="def.regular-sequence.html">正则序列</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则性针对给定模及其逐次商。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dual-core-10">
+  <div class="edge-line"><span class="edge-head"><a href="def.kahler-differentials.html">Kähler 微分模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>万有导子取值于相对代数上的模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.m77-rework-module-exterior-algebra-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.exterior-algebra-module.html">交换环上模的外代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一次分量为给定模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.m77-module-bimodule">
+  <div class="edge-line"><span class="edge-head"><a href="def.bimodule.html">双模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同时具备含幺左模和右模结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.m77-module-balanced-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.balanced-map.html">平衡双加性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>输入分别是右模和左模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.m77-module-module-dual">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-dual.html">模的代数对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左右模及正则模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.divmod-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.divisible-module.html">可除模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件比较环元素在模上的乘法映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.scalar-extension-coproduct-module">
+  <div class="edge-line"><span class="edge-head"><a href="prop.scalar-extension-coproduct.html">纤维余积与基变换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对两个代数上的模构造作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.torsion-submodule-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.torsion-submodule.html">挠子模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在模上考察哪些元素被非零标量消去。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.torsion-free-module-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.torsion-free-module.html">无挠模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>无挠性是标量作用的性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.tensormod-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-module.html">张量积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>张量积的原料正是模：<span class="mx">$M$</span> 取右模、<span class="mx">$N$</span> 取左模，商掉的第三条关系就是两条模作用的对接。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-to-balanced-tensor-universal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.balanced-tensor-universal.html">平衡映射的万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平衡条件比较右模与左模上的标量作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.modenough-injmodule">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mod-enough-injectives.html">足够多内射对象</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理说的是 <span class="mx">$R\text{-}\mathbf{Mod}$</span> 这个<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的全局性质（每个对象都嵌得进内射对象），而「模」正是这个范畴的对象。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q20-module-tensor-unit">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-unit.html">张量积的左右单位同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则模及左右模作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q20-module-character-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.character-module.html">特征模（代数特征对偶）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模的左右作用通过预复合定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh80-idvan-module">
+  <div class="edge-line"><span class="edge-head"><a href="prop.id-vanishing.html">内射维数与消失</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定左模 M，遍历同一含幺环上的所有左模 N，计算 Ext 的第二变量消失判据。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh80-pdvan-module">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pd-vanishing.html">投射维数与消失</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定左模 M，遍历同一含幺环上的所有左模 N，计算 Ext 的第一变量消失判据。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.syzygy-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.syzygy.html">合冲</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从给定的模出发，每一步都取一个投射模满射到上一步得到的模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.schanuel-module">
+  <div class="edge-line"><span class="edge-head"><a href="lem.schanuel.html">合冲比较引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论是 <span class="mx">$R$</span>-模的直和同构，两条<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a>都在 <span class="mx">$R$</span>-模范畴里。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.flat-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.flat-module.html">平坦模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平坦性说的是 <span class="mx">$R$</span>-模范畴里张量<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的正合性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.035">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-ring-inversion.html">群环取逆与反环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左右<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">群环模</a>的作用转换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.090">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-homology-bar.html">标准消解计算群同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>张量左侧使用由左模转换而来的右模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-gmodule">
+  <div class="edge-line"><span class="edge-head"><a href="def.g-module.html">群模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作用必须保持给定的标量乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.gring-gmodule">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-ring-action.html">群模与群环模的对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定标量作用后，<span class="mx">$G$</span>-模结构等价于延拓这一作用的左 <a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环"><span class="mx">$R[G]$</span></a>-模结构。<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>线性延拓便给出<a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环">群环</a>作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-section-module">
+  <div class="edge-line"><span class="edge-head"><a href="prop.bundle-section-frame.html">整体标架判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以光滑函数环为标量环，逐点数乘使全体光滑截面成为模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-3-form-on-manifold-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.form-on-manifold.html">微分形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>形式空间是光滑函数环上的模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-for-representation-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="def.representation-annihilator.html">模与表示的零化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用模作用检验某个元素是否处处作用为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-for-unital-representation-module">
+  <div class="edge-line"><span class="edge-head"><a href="prop.unital-representation-module.html">含幺表示与左模的对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>通过代数元素作用于向量定义左模结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.alg-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebra-over-ring.html">环上的代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>代数首先是基环上的模</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-d54237657d4ffc28d493">
+  <div class="edge-line"><span class="edge-head"><a href="def.simple-module.html">单模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单性是在非零含幺左模上考察的性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-4c7c160a09daad9dfdfd">
+  <div class="edge-line"><span class="edge-head"><a href="def.semisimple-module.html">半单模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>半单性要求这些单<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>的和等于给定的整个左模，零模也允许在内。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-174a52e747cf5a035b99">
+  <div class="edge-line"><span class="edge-head"><a href="def.annihilator-element.html">模元素的零化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>零化子由通过左模作用把指定元素送到零的标量组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-bb8f5c886dd353723b3b">
+  <div class="edge-line"><span class="edge-head"><a href="def.torsion-element.html">挠元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>挠元的判据要求某个非零标量作用在该模元素上得到零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-b0f465dbcc57e84d988d">
+  <div class="edge-line"><span class="edge-head"><a href="cor.tensor-quotient.html">商环与模的张量积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模的标量作用给出构造映射所需的乘法，并决定同构应保持的线性结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-finitely-generated-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.finitely-generated-module.html">有限生成模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限生成模用到模的概念</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-for-free-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-module.html">自由模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基展开使用左模的加法和左标量作用，系数写在向量左侧。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-free-module-standard">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-module-standard.html">标准自由模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$R^{(I)}$</span> 带逐坐标的加法与左数乘，每个坐标都是左正则模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-hom-fg-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="prop.hom-fg-direct-sum.html">有限生成模的 Hom 与直和交换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各直和项只需有同一环的左作用，直和中的加法和标量作用都逐分量进行。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-hom-bimodule-source-action">
+  <div class="edge-line"><span class="edge-head"><a href="prop.hom-bimodule-source-action.html">源双模在 Hom 上的作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>源模的右作用与左作用交换，故可借预复合在同态群上定义左作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-hom-bimodule-target-action">
+  <div class="edge-line"><span class="edge-head"><a href="prop.hom-bimodule-target-action.html">目标双模在 Hom 上的作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标<a class="pn-xlink" data-xlink="def.bimodule" href="def.bimodule.html" title="双模">双模</a>的右作用逐点施加在函数值上，赋予同态群右模结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-exterior-power-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.exterior-power-module.html">交换环上模的外幂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>外幂从给定模构造，结果仍带原环的标量作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-module-dual-tensor-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.module-dual-tensor-hom.html">对偶张量到 Hom 的自然映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个模都以同一交换环为标量环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-finite-free-tensor-dual">
+  <div class="edge-line"><span class="edge-head"><a href="cor.finite-free-tensor-dual.html">有限投射模张量积的对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个因子都是同一交换环上的模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-noetherian-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.noetherian-module.html">Noether 模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>升链条件考察的是固定含幺环上的左模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-endomorphisms-finite-power-matrix">
+  <div class="edge-line"><span class="edge-head"><a href="prop.endomorphisms-finite-power-matrix.html">有限直和的自同态环是矩阵环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>直和的各坐标取自同一个左模，系数环在各分量上分别作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-module-localization">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-localization.html">模的局部化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分子的加法和环元素对分子的作用来自原模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-tensor-algebra-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-algebra-module.html">模的张量代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一次分量是原模，零次分量取其标量环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-end-regular-left">
+  <div class="edge-line"><span class="edge-head"><a href="prop.end-regular-left.html">左正则模的自同态环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左正则模的标量作用是环中的左乘。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-module-constructions">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-constructions.html">模的直积、直和与标量限制</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各分量上的左模运算给出直积的逐坐标运算，有限支撑元素组成直和子模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-ring-unitization">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ring-unitization.html">非含幺环的单位化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>新添的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>分量按重复加法作用，使新环的单位元在模上作用为恒等。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-for-abelian-rank">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group-rank.html">阿贝尔群的秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把重复加法看作<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>数乘，再对这个整数模作局部化。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-dep.module-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group.html">阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模的底是一个<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.module-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring.html">环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模是<strong>环</strong>在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>上的作用。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Dummit &amp; Foote, Abstract Algebra, 3rd ed., §10.1, Basic Definitions and Examples</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">2 条</span></h2><ul class="hooks"><li><span class="q">什么是模</span><span class="also">也看 <a href="def.ring.html">环</a>、<a href="def.abelian-category.html">阿贝尔范畴</a></span></li><li><span class="q">Freyd-Mitchell 是什么</span><span class="also">也看 <a href="thm.freyd-mitchell.html">Freyd–Mitchell 嵌入定理</a>、<a href="def.abelian-category.html">阿贝尔范畴</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">33 个</span></h2><ul class="sibs"><li><a href="def.free-module.html">自由模</a><span class="lay">layer 9</span></li><li><a href="def.module-hom.html">模同态</a><span class="lay">layer 9</span></li><li><a href="def.submodule.html">子模</a><span class="lay">layer 9</span></li><li><a href="def.module-category.html">模范畴</a><span class="lay">layer 10</span></li><li><a href="def.module-image.html">模同态的像</a><span class="lay">layer 10</span></li><li><a href="def.module-kernel.html">模同态的核</a><span class="lay">layer 10</span></li><li><a href="def.torsion-free-module.html">无挠模</a><span class="lay">layer 10</span></li><li><a href="def.torsion-submodule.html">挠子模</a><span class="lay">layer 10</span></li><li><a href="def.module-constructions.html">模的直积、直和与标量限制</a><span class="lay">layer 11</span></li><li><a href="prop.module-category-center.html">模范畴的中心</a><span class="lay">layer 11</span></li><li><a href="prop.module-kernel-image.html">核与像的子模性质</a><span class="lay">layer 11</span></li><li><a href="def.free-module-standard.html">标准自由模</a><span class="lay">layer 12</span></li><li><a href="prop.endomorphisms-finite-power-matrix.html">有限直和的自同态环是矩阵环</a><span class="lay">layer 12</span></li><li><a href="prop.zmod-is-ab.html">Z-模就是阿贝尔群</a><span class="lay">layer 12</span></li><li><a href="thm.pid-free-submodule.html">主理想整环上自由模的子模自由</a><span class="lay">layer 12</span></li><li><a href="prop.free-module-standard-universal.html">标准自由模的坐标与泛性质</a><span class="lay">layer 13</span></li><li><a href="prop.matrix-division-ring-column-module.html">除环上矩阵环的列模</a><span class="lay">layer 14</span></li><li><a href="def.free-abelian-group.html">自由阿贝尔群</a><span class="lay">layer 16</span></li><li><a href="def.module-localization.html">模的局部化</a><span class="lay">layer 16</span></li><li><a href="def.quotient-module.html">商模</a><span class="lay">layer 16</span></li><li><a href="prop.module-localization-universal.html">模局部化的良定义与泛性质</a><span class="lay">layer 17</span></li><li><a href="thm.first-iso-module.html">模的第一同构定理</a><span class="lay">layer 18</span></li><li><a href="thm.module-localization-exact.html">局部化是正合的</a><span class="lay">layer 19</span></li><li><a href="lem.module-unital-decomposition.html">模的幺部分分解</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-module-construction.html">商模的运算与自然投影</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-module-universal.html">商模的泛性质</a><span class="lay">layer 21</span></li><li><a href="prop.module-tensor-universal.html">张量积对双线性映射万有</a><span class="lay">layer 22</span></li><li><a href="prop.torsion-submodule-quotient.html">模去挠子模</a><span class="lay">layer 22</span></li><li><a href="prop.module-localization-tensor.html">模局部化与标量扩张</a><span class="lay">layer 23</span></li><li><a href="cor.pid-fg-torsionfree-free.html">主理想整环上有限生成无挠模自由</a><span class="lay">layer 24</span></li><li><a href="prop.module-zero-is-local.html">零模是局部性质</a><span class="lay">layer 24</span></li><li><a href="prop.module-map-injective-surjective-local.html">单射与满射是局部性质</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.module">在星图里打开「模」</a>　·　
+      <a href="../browse/algebra.module-structure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.module.md">Markdown 原文</a>　·　
+      <a href="def.module.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.module</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

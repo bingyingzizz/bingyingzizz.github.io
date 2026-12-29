@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>列满秩矩阵的伪逆与最小二乘解（Pseudoinverse of a full-column-rank matrix and least-squares solutions） · 数学星图 MathGalaxy</title>
+<meta name="description" content="若实或复矩阵 A 列满秩，则 A^+=(A^†A)^-1A^† 。对每个匹配的向量 b ，唯一最小二乘解为 A^+b 。 · English: Pseudoinverse of a full-column-rank matrix and least-squares solutions">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.least-squares-pseudoinverse.html">
+<link rel="alternate" type="text/markdown" href="prop.least-squares-pseudoinverse.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.least-squares-pseudoinverse.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.least-squares-pseudoinverse.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.least-squares-pseudoinverse.html">
+<link rel="alternate" hreflang="x-default" href="prop.least-squares-pseudoinverse.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="列满秩矩阵的伪逆与最小二乘解（Pseudoinverse of a full-column-rank matrix and least-squares solutions） · 数学星图 MathGalaxy">
+<meta property="og:description" content="若实或复矩阵 A 列满秩，则 A^+=(A^†A)^-1A^† 。对每个匹配的向量 b ，唯一最小二乘解为 A^+b 。 · English: Pseudoinverse of a full-column-rank matrix and least-squares solutions">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.least-squares-pseudoinverse.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.least-squares-pseudoinverse.html#concept","name":"列满秩矩阵的伪逆与最小二乘解","alternateName":"Pseudoinverse of a full-column-rank matrix and least-squares solutions","description":"若实或复矩阵 A 列满秩，则 A^+=(A^†A)^-1A^† 。对每个匹配的向量 b ，唯一最小二乘解为 A^+b 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.least-squares-pseudoinverse.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"矩阵分解与最小二乘","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.numeric.html"},{"@type":"ListItem","position":4,"name":"列满秩矩阵的伪逆与最小二乘解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.least-squares-pseudoinverse.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.numeric.html">矩阵分解与最小二乘</a><span class="sep">›</span><span aria-current="page">列满秩矩阵的伪逆与最小二乘解</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.least-squares-pseudoinverse.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>列满秩矩阵的伪逆与最小二乘解<span class="en" lang="en">Pseudoinverse of a full-column-rank matrix and least-squares solutions</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.least-squares-pseudoinverse">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.least-squares-pseudoinverse.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 44</li><li>抽象代数</li><li>矩阵分解与最小二乘</li></ul>
+    <p class="idline"><code>prop.least-squares-pseudoinverse</code> · 命题</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>若实或复矩阵 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.rank" href="def.rank.html" title="秩">列满秩</a>，则 <span class="mx" data-mg-linked-tex="\href{def.pseudoinverse.html}{A^+}=(\href{def.gram-matrix.html}{A^{\dagger}A})^{-1}\href{def.conjugate-transpose.html}{A^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.pseudoinverse.html&quot;,&quot;target&quot;:&quot;def.pseudoinverse&quot;},{&quot;href&quot;:&quot;def.gram-matrix.html&quot;,&quot;target&quot;:&quot;def.gram-matrix&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A^+=(A^{\dagger}A)^{-1}A^{\dagger}$</span>。对每个匹配的向量 <span class="mx">$b$</span>，唯一<a class="pn-xlink" data-xlink="prop.least-squares-general" href="prop.least-squares-general.html" title="最小二乘">最小二乘解</a>为 <span class="mx" data-mg-linked-tex="\href{def.pseudoinverse.html}{A^+}b" data-mg-part-links="[{&quot;href&quot;:&quot;def.pseudoinverse.html&quot;,&quot;target&quot;:&quot;def.pseudoinverse&quot;}]">$A^+b$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.pseudoinverse.html">伪逆</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>If a real or complex matrix <span class="mx">$A$</span> has <a class="pn-xlink" data-xlink="def.rank" href="def.rank.en.html" title="rank">full column rank</a>, then <span class="mx" data-mg-linked-tex="\href{def.pseudoinverse.en.html}{A^+}=(\href{def.gram-matrix.en.html}{A^{\dagger}A})^{-1}\href{def.conjugate-transpose.en.html}{A^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.pseudoinverse.en.html&quot;,&quot;target&quot;:&quot;def.pseudoinverse&quot;},{&quot;href&quot;:&quot;def.gram-matrix.en.html&quot;,&quot;target&quot;:&quot;def.gram-matrix&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.en.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A^+=(A^{\dagger}A)^{-1}A^{\dagger}$</span>. For every compatible vector <span class="mx">$b$</span>, the unique <a class="pn-xlink" data-xlink="prop.least-squares-general" href="prop.least-squares-general.en.html" title="Least squares for matrices of arbitrary rank">least-squares solution</a> is <span class="mx" data-mg-linked-tex="\href{def.pseudoinverse.en.html}{A^+}b" data-mg-part-links="[{&quot;href&quot;:&quot;def.pseudoinverse.en.html&quot;,&quot;target&quot;:&quot;def.pseudoinverse&quot;}]">$A^+b$</span>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.least-squares-pseudoinverse">
+  <div class="edge-line"><span class="edge-head"><a href="thm.least-squares.html">列满秩最小二乘</a>、<a href="prop.pseudoinverse-svd.html">伪逆的存在唯一性</a>、<a href="prop.orthogonal-projection-criterion.html">正交投影的幂等与自伴判据</a>、<a href="def.pseudoinverse.html">伪逆</a>、<a href="def.inner-product.html">内积</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.least-squares-pseudoinverse.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用法方程检验四个 Penrose 条件</div>
+<div data-conclusion="prop.least-squares-pseudoinverse"><strong>结论</strong><div lang="zh-CN"><p>若实或复矩阵 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.rank" href="def.rank.html" title="秩">列满秩</a>，则 <span class="mx" data-mg-linked-tex="\href{def.pseudoinverse.html}{A^+}=(\href{def.gram-matrix.html}{A^{\dagger}A})^{-1}\href{def.conjugate-transpose.html}{A^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.pseudoinverse.html&quot;,&quot;target&quot;:&quot;def.pseudoinverse&quot;},{&quot;href&quot;:&quot;def.gram-matrix.html&quot;,&quot;target&quot;:&quot;def.gram-matrix&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A^+=(A^{\dagger}A)^{-1}A^{\dagger}$</span>。对每个匹配的向量 <span class="mx">$b$</span>，唯一<a class="pn-xlink" data-xlink="prop.least-squares-general" href="prop.least-squares-general.html" title="最小二乘">最小二乘解</a>为 <span class="mx" data-mg-linked-tex="\href{def.pseudoinverse.html}{A^+}b" data-mg-part-links="[{&quot;href&quot;:&quot;def.pseudoinverse.html&quot;,&quot;target&quot;:&quot;def.pseudoinverse&quot;}]">$A^+b$</span>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.rank" href="def.rank.html" title="秩">列满秩</a>。令 <span class="mx" data-mg-linked-tex="B=(\href{def.gram-matrix.html}{A^{\dagger}A})^{-1}\href{def.conjugate-transpose.html}{A^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.gram-matrix.html&quot;,&quot;target&quot;:&quot;def.gram-matrix&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$B=(A^{\dagger}A)^{-1}A^{\dagger}$</span>，则 <span class="mx">$BA=I$</span>。由<a class="pn-xlink" data-xlink="thm.least-squares" href="thm.least-squares.html" title="列满秩最小二乘">最小二乘公式</a>，对每个 <span class="mx">$b$</span>，<span class="mx">$ABb$</span> 是 <span class="mx">$b$</span> 到<a class="pn-xlink" data-xlink="def.column-space" href="def.column-space.html" title="列空间">列空间</a>的<a class="pn-xlink" data-xlink="def.orthogonal-projection" href="def.orthogonal-projection.html" title="正交投影">正交投影</a>。由<a class="pn-xlink" data-xlink="prop.orthogonal-projection-criterion" href="prop.orthogonal-projection-criterion.html" title="正交投影的幂等与自伴判据">正交投影的自伴判据</a>，<span class="mx" data-mg-linked-tex="\href{def.inner-product.html}{\langle ABx,y\rangle}=\href{def.inner-product.html}{\langle x,ABy\rangle}" data-mg-part-links="[{&quot;href&quot;:&quot;def.inner-product.html&quot;,&quot;target&quot;:&quot;def.inner-product&quot;},{&quot;href&quot;:&quot;def.inner-product.html&quot;,&quot;target&quot;:&quot;def.inner-product&quot;}]">$\langle ABx,y\rangle=\langle x,ABy\rangle$</span>。取 <span class="mx">$x,y$</span> 为各坐标向量，逐项得到 <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.html}{(AB)^{\dagger}}=AB" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$(AB)^{\dagger}=AB$</span>。再由 <span class="mx">$BA=I$</span> 得 <span class="mx">$ABA=A$</span>、<span class="mx">$BAB=B$</span> 和 <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.html}{(BA)^{\dagger}}=BA" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$(BA)^{\dagger}=BA$</span>。由<a class="pn-xlink" data-xlink="prop.pseudoinverse-svd" href="prop.pseudoinverse-svd.html" title="伪逆的存在唯一性">伪逆的唯一性</a>知 <span class="mx" data-mg-linked-tex="\href{def.pseudoinverse.html}{A^+}=B" data-mg-part-links="[{&quot;href&quot;:&quot;def.pseudoinverse.html&quot;,&quot;target&quot;:&quot;def.pseudoinverse&quot;}]">$A^+=B$</span>，代入解的公式即得 <span class="mx" data-mg-linked-tex="x=\href{def.pseudoinverse.html}{A^+}b" data-mg-part-links="[{&quot;href&quot;:&quot;def.pseudoinverse.html&quot;,&quot;target&quot;:&quot;def.pseudoinverse&quot;}]">$x=A^+b$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.numeric20-33-least-squares-pseudoinverse-induced-norm">
+  <div class="edge-line"><span class="edge-head"><a href="def.induced-norm.html">诱导范数与距离</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="prop.least-squares-general" href="prop.least-squares-general.html" title="最小二乘">最小二乘</a>以标准<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>诱导的范数衡量残差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complex-for-least-squares-pseudoinverse">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>情形允许非实矩阵元，<a class="pn-xlink" data-xlink="prop.least-squares-general" href="prop.least-squares-general.html" title="最小二乘">法方程</a>中的转置须同时对元素取共轭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.conjugate-transpose-for-least-squares-pseudoinverse">
+  <div class="edge-line"><span class="edge-head"><a href="def.conjugate-transpose.html">共轭转置</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.pseudoinverse" href="def.pseudoinverse.html" title="伪逆">伪逆</a>公式先用原矩阵的<a class="pn-xlink" data-xlink="def.conjugate-transpose" href="def.conjugate-transpose.html" title="共轭转置">共轭转置</a>构造列向量的 <a class="pn-xlink" data-xlink="def.gram-matrix" href="def.gram-matrix.html" title="Gram 矩阵">Gram 矩阵</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.least-squares-pseudoinverse-pseudoinverse">
+  <div class="edge-line"><span class="edge-head"><a href="def.pseudoinverse.html">伪逆</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给出<a class="pn-xlink" data-xlink="def.pseudoinverse" href="def.pseudoinverse.html" title="伪逆">伪逆</a>的显式公式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.least-squares-pseudoinverse-rank">
+  <div class="edge-line"><span class="edge-head"><a href="def.rank.html">秩</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设秩等于列数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.least-squares-pseudoinverse-real">
+  <div class="edge-line"><span class="edge-head"><a href="def.real.html">实数系 ℝ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>情形的<a class="pn-xlink" data-xlink="def.conjugate-transpose" href="def.conjugate-transpose.html" title="共轭转置">共轭转置</a>就是转置。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>T. A. Driscoll and R. J. Braun, Fundamentals of Numerical Computation, §3.2, (3.2.4) (real overdetermined case)</li><li>L. N. Trefethen and D. Bau, Numerical Linear Algebra, Lecture 11, (11.11), p. 82（复矩阵列满秩情形）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">18 个</span></h2><ul class="sibs"><li><a href="def.pseudoinverse.html">伪逆</a><span class="lay">layer 21</span></li><li><a href="def.frobenius-norm.html">Frobenius 范数</a><span class="lay">layer 23</span></li><li><a href="def.matrix-norm.html">从属矩阵范数</a><span class="lay">layer 24</span></li><li><a href="def.spectral-norm.html">谱范数</a><span class="lay">layer 25</span></li><li><a href="def.matrix-condition-number.html">矩阵条件数</a><span class="lay">layer 26</span></li><li><a href="thm.qr-decomposition.html">QR 分解</a><span class="lay">layer 27</span></li><li><a href="prop.least-squares-general.html">最小二乘</a><span class="lay">layer 28</span></li><li><a href="thm.lu-decomposition.html">LU 分解</a><span class="lay">layer 28</span></li><li><a href="thm.least-squares.html">列满秩最小二乘</a><span class="lay">layer 29</span></li><li><a href="prop.matrix-norm-basic.html">矩阵范数的次乘性</a><span class="lay">layer 30</span></li><li><a href="prop.matrix-residual-bound.html">线性方程组的相对误差界</a><span class="lay">layer 31</span></li><li><a href="prop.matrix-norm-singular-values.html">矩阵范数与奇异值</a><span class="lay">layer 43</span></li><li><a href="prop.pseudoinverse-svd.html">伪逆的存在唯一性</a><span class="lay">layer 43</span></li><li><a href="prop.normal-equation-condition.html">法方程的谱条件数</a><span class="lay">layer 44</span></li><li><a href="prop.normal-spectral-norm.html">正规矩阵的谱范数与谱半径</a><span class="lay">layer 44</span></li><li><a href="prop.pseudoinverse-minimal-solution.html">最小范数的最小二乘解</a><span class="lay">layer 44</span></li><li><a href="prop.positive-ldl.html">正定矩阵的单位下三角分解</a><span class="lay">layer 46</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.least-squares-pseudoinverse">在星图里打开「列满秩矩阵的伪逆与最小二乘解」</a>　·　
+      <a href="../browse/algebra.numeric.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.least-squares-pseudoinverse.md">Markdown 原文</a>　·　
+      <a href="prop.least-squares-pseudoinverse.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.least-squares-pseudoinverse</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

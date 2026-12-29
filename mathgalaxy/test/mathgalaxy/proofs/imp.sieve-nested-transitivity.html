@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用两筛的交归约到包含情形 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Grothendieck 拓扑 ⟹ 拓扑公理的替代形式。原传递公理当然蕴含限制在嵌套筛上的版本。若 R⊆ R' 且 R 覆盖，则对每个 f∈ R(Y) ， f^R' 是最大筛，故覆盖。由传递性 R' 覆盖。 反之，设 S 覆盖且对每个 f∈ S(Y) 有 f^R 覆盖。此时 f^(…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.sieve-nested-transitivity.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.sheaf.html#proofs">层与拓扑</a><span class="sep">›</span><span aria-current="page">imp.sieve-nested-transitivity</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sieve-nested-transitivity</code></p>
+  <h1>用两筛的交归约到包含情形</h1>
+  <p class="pf-rel big"><a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.topology-alternative-axiom.html">拓扑公理的替代形式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="an-en" lang="en">Grothendieck Topology</span> <code>def.grothendieck-topology</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">范畴</a> <span class="mx">$\mathcal{C}$</span> 上的 <strong>Grothendieck 拓扑</strong>是对每个 <span class="mx">$X$</span> 指定一族<strong><a class="pn-xlink" data-xlink="def.sieve" href="../nodes/def.sieve.html" title="筛">覆盖筛</a></strong> <span class="mx">$J(X)$</span>，满足：</p><ol><li value="1"><span class="mx">$h_{X} \in J(X)$</span>；</li><li value="2"><strong><a class="pn-xlink" data-xlink="def.fibered-product" href="../nodes/def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>稳定</strong>：<span class="mx">$R \in J(X)$</span>、<span class="mx">$f : Y \to X$</span> <span class="mx">$\implies$</span> <span class="mx">$f^{*}(R) := R \times_{h_{X}} h_{Y} \in J(Y)$</span>；</li><li value="3"><strong>传递</strong>：<span class="mx">$R, R' \subseteq h_{X}$</span>，若 <span class="mx">$R' \in J(X)$</span> 且对每个 <span class="mx">$f \in R'(Y)$</span> 有 <span class="mx">$f^{*}(R) \in J(Y)$</span>，则 <span class="mx">$R \in J(X)$</span>。</li></ol><p>带 Grothendieck 拓扑的范畴叫 <strong>景</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.topology-alternative-axiom.html">拓扑公理的替代形式</a> <span class="an-en" lang="en">Alternative Axiom for a Grothendieck Topology</span> <code>prop.topology-alternative-axiom</code>
+  <div class="an-stm"><div data-conclusion="prop.topology-alternative-axiom"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.grothendieck-topology" href="../nodes/def.grothendieck-topology.html" title="Grothendieck 拓扑">Grothendieck 拓扑</a>定义里<strong>最后一条<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="../nodes/def.grothendieck-topology.html" title="Grothendieck 拓扑">公理</a></strong>可以换成：对一切 <span class="mx">$R \subseteq R' \subseteq h_{X}$</span>，</p><div class="mx mx-d">$$R \in J(X) \implies R' \in J(X), \qquad \bigl(R' \in J(X) \ \wedge \ \forall f \in R'(Y),\ f^{-1}(R) \in J(Y)\bigr) \implies R \in J(X).$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.topology-alternative-axiom"><strong>Conclusion</strong><div lang="en"><p>The <strong>last axiom</strong> in the definition of a Grothendieck topology may be replaced by: for all <span class="mx">$R \subseteq R' \subseteq h_{X}$</span>,</p><div class="mx mx-d">$$R \in J(X) \implies R' \in J(X), \qquad \bigl(R' \in J(X) \ \wedge \ \forall f \in R'(Y),\ f^{-1}(R) \in J(Y)\bigr) \implies R \in J(X).$$</div></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Intersecting the two sieves to reduce to the case of an inclusion</h3><div class="proof" lang="en"><p>The usual transitivity axiom immediately implies its restriction to nested sieves. If <span class="mx">$R\subseteq R'$</span> and <span class="mx">$R$</span> covers, then for every <span class="mx">$f\in R(Y)$</span> the sieve <span class="mx">$f^*R'$</span> is maximal and hence covering. By transitivity <span class="mx">$R'$</span> covers.</p><p>Conversely, suppose <span class="mx">$S$</span> covers and <span class="mx">$f^*R$</span> covers for every <span class="mx">$f\in S(Y)$</span>. Then <span class="mx">$f^*(R\cap S)=f^*R$</span> since <span class="mx">$f^*S=h_Y$</span>. Applying the nested version to <span class="mx">$R\cap S\subseteq S$</span> shows that <span class="mx">$R\cap S$</span> covers. Upward closure now shows that <span class="mx">$R$</span> covers.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>原<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="../nodes/def.grothendieck-topology.html" title="Grothendieck 拓扑">传递公理</a>当然蕴含限制在嵌套<a class="pn-xlink" data-xlink="def.sieve" href="../nodes/def.sieve.html" title="筛">筛</a>上的版本。若 <span class="mx">$R\subseteq R'$</span> 且 <span class="mx">$R$</span> 覆盖，则对每个 <span class="mx">$f\in R(Y)$</span>，<span class="mx">$f^*R'$</span> 是<a class="pn-xlink" data-xlink="def.sieve" href="../nodes/def.sieve.html" title="筛">最大筛</a>，故覆盖。由传递性 <span class="mx">$R'$</span> 覆盖。 反之，设 <span class="mx">$S$</span> 覆盖且对每个 <span class="mx">$f\in S(Y)$</span> 有 <span class="mx">$f^*R$</span> 覆盖。此时 <span class="mx">$f^*(R\cap S)=f^*R$</span>，因为 <span class="mx">$f^*S=h_Y$</span>。对 <span class="mx">$R\cap S\subseteq S$</span> 使用嵌套版本，得 <span class="mx">$R\cap S$</span> 覆盖，再由<a class="pn-xlink" data-xlink="prop.covering-sieves-filter" href="../nodes/prop.covering-sieves-filter.html" title="覆盖筛构成滤子">向上封闭</a>性得 <span class="mx">$R$</span> 覆盖。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sieve-nested-transitivity">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.topology-alternative-axiom.html#e-imp.sieve-nested-transitivity">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.sheaf.html#proofs">层与拓扑 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sieve-nested-transitivity.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

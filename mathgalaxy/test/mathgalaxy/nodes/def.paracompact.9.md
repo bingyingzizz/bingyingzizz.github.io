@@ -1,0 +1,6 @@
+# 仿紧空间　`def.paracompact`　·　续页（第 9 页）
+[在星图里打开](../#n=def.paracompact)　·　第 1 页 [nodes/def.paracompact.md](./def.paracompact.md)　·　上一页 [nodes/def.paracompact.8.md](./def.paracompact.8.md)
+
+## 它能推出什么 / 谁在用它（续）
+- ⇒ [`prop.chaus-cech-eq-h`](../nodes/prop.chaus-cech-eq-h.md) 紧 Hausdorff 上 Čech 就是上同调
+- 被 [`def.stiefel-whitney-class`](../nodes/def.stiefel-whitney-class.md) Stiefel–Whitney 类 用

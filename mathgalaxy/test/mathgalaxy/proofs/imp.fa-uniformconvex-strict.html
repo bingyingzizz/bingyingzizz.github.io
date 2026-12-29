@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>取两个不同单位向量的距离为参数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：一致凸 + 严格凸 ⟹ 一致凸蕴含严格凸。若 x,y 是不同的单位向量，则 0&lt;ε=|x-y|≤2 。由一致凸，存在 δ0 使 |(x+y)/2|≤1-δ&lt;1 。这正是严格凸。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.fa-uniformconvex-strict.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.fa-uniformconvex-strict</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-uniformconvex-strict</code></p>
+  <h1>取两个不同单位向量的距离为参数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.uniformly-convex.html">一致凸</a> <span class="op">+</span> <a href="../nodes/def.strictly-convex.html">严格凸</a> <span class="op">⟹</span> <a href="../nodes/prop.uniformly-strict-convex.html">一致凸蕴含严格凸</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.uniformly-convex.html">一致凸</a> <span class="an-en" lang="en">Uniformly convex space</span> <code>def.uniformly-convex</code>
+  <div class="an-stm"><p>称<a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.html" title="赋范空间">赋范空间</a> <a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.html" title="赋范空间"><span class="mx">$(X, \|\cdot\|)$</span></a> <strong>一致凸</strong>（uniformly convex），若对每个 <span class="mx">$\varepsilon \in (0, 2]$</span> 存在 <span class="mx">$\delta &gt; 0$</span>，使得</p><p><span class="mx">$\|x\| = \|y\| = 1,\quad \|x - y\| \ge \varepsilon \implies \left\|\frac{x + y}{2}\right\| \le 1 - \delta .$</span></p><p>即「单位球面上相距不近的两点，中点严格深入球内，且深入量只依赖距离」。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.strictly-convex.html">严格凸</a> <span class="an-en" lang="en">Strictly convex space</span> <code>def.strictly-convex</code>
+  <div class="an-stm"><p>称<a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.html" title="赋范空间">赋范空间</a> <a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.html" title="赋范空间"><span class="mx">$(X, \|\cdot\|)$</span></a> <strong>严格凸</strong>（strictly convex），若单位球面不含线段：</p><p><span class="mx">$\|x\| = \|y\| = 1,\quad x \ne y \implies \left\|\frac{x + y}{2}\right\| &lt; 1 .$</span></p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.uniformly-strict-convex.html">一致凸蕴含严格凸</a> <span class="an-en" lang="en">Uniform convexity implies strict convexity</span> <code>prop.uniformly-strict-convex</code>
+  <div class="an-stm"><div data-conclusion="prop.uniformly-strict-convex"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.uniformly-convex" href="../nodes/def.uniformly-convex.html" title="一致凸">一致凸</a><a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.html" title="赋范空间">赋范空间</a>必<a class="pn-xlink" data-xlink="def.strictly-convex" href="../nodes/def.strictly-convex.html" title="严格凸">严格凸</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.uniformly-strict-convex"><strong>Conclusion</strong><div lang="en"><p>A <a class="pn-xlink" data-xlink="def.uniformly-convex" href="../nodes/def.uniformly-convex.en.html" title="uniformly convex space">uniformly convex</a> <a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.en.html" title="Normed Space">normed space</a> is <a class="pn-xlink" data-xlink="def.strictly-convex" href="../nodes/def.strictly-convex.en.html" title="strictly convex space">strictly convex</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Taking the distance between two distinct unit vectors as the parameter</h3><div class="proof" lang="en"><p>If <span class="mx">$x,y$</span> are distinct unit vectors, then <span class="mx">$0&lt;\varepsilon=\|x-y\|\le2$</span>. <a class="pn-xlink" data-xlink="def.uniformly-convex" href="../nodes/def.uniformly-convex.en.html" title="uniformly convex space">Uniform convexity</a> gives <span class="mx">$\delta&gt;0$</span> such that <span class="mx">$\|(x+y)/2\|\le1-\delta&lt;1$</span>. This is precisely <a class="pn-xlink" data-xlink="def.strictly-convex" href="../nodes/def.strictly-convex.en.html" title="strictly convex space">strict convexity</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$x,y$</span> 是不同的单位向量，则 <span class="mx">$0&lt;\varepsilon=\|x-y\|\le2$</span>。由<a class="pn-xlink" data-xlink="def.uniformly-convex" href="../nodes/def.uniformly-convex.html" title="一致凸">一致凸</a>，存在 <span class="mx">$\delta&gt;0$</span> 使 <span class="mx">$\|(x+y)/2\|\le1-\delta&lt;1$</span>。这正是<a class="pn-xlink" data-xlink="def.strictly-convex" href="../nodes/def.strictly-convex.html" title="严格凸">严格凸</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-uniformconvex-strict">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.uniformly-strict-convex.html#e-imp.fa-uniformconvex-strict">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-uniformconvex-strict.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# 常 Gauss 曲率曲面　`thm.constant-gauss-curvature`　·　续页（第 5 页）
+[在星图里打开](../#n=thm.constant-gauss-curvature)　·　第 1 页 [nodes/thm.constant-gauss-curvature.md](./thm.constant-gauss-curvature.md)　·　上一页 [nodes/thm.constant-gauss-curvature.4.md](./thm.constant-gauss-curvature.4.md)
+
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.gauss-curvature`](../nodes/def.gauss-curvature.md) Gauss 曲率：用到了定义 Gauss 曲率　[proofs/dep-cgc-k.md](../proofs/dep-cgc-k.md)
+- [`def.first-fundamental-form`](../nodes/def.first-fundamental-form.md) 第一基本形式：用到了定义 第一基本形式　[proofs/dep-cgc-form.md](../proofs/dep-cgc-form.md)
+- [`def.exponential-map`](../nodes/def.exponential-map.md) 指数映射：用到了定义 指数映射　[proofs/dep-cgc-exp.md](../proofs/dep-cgc-exp.md)
+- [`def.isometry-surface`](../nodes/def.isometry-surface.md) 等距：用到了定义 等距　[proofs/dep-cgc-iso.md](../proofs/dep-cgc-iso.md)

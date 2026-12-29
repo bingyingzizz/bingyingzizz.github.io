@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>子空间的交与张成（Subspace intersections and spans） · 数学星图 MathGalaxy</title>
+<meta name="description" content="向量空间 V 中任意一族子空间的交仍是子空间，空族的交约定为 V 。对任意 S⊆ V ，记 mathcal U 为所有包含 S 的线性子空间组成的集合。则 spanS=⋂U∈mathcal U U. 右侧用 ⋂ 表示取交。因此张成空间 spanS 是包含 S 的最小子空间。 · English: Subspace intersections and spans">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-intersection-span.html">
+<link rel="alternate" type="text/markdown" href="prop.subspace-intersection-span.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.subspace-intersection-span.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.subspace-intersection-span.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.subspace-intersection-span.html">
+<link rel="alternate" hreflang="x-default" href="prop.subspace-intersection-span.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="子空间的交与张成（Subspace intersections and spans） · 数学星图 MathGalaxy">
+<meta property="og:description" content="向量空间 V 中任意一族子空间的交仍是子空间，空族的交约定为 V 。对任意 S⊆ V ，记 mathcal U 为所有包含 S 的线性子空间组成的集合。则 spanS=⋂U∈mathcal U U. 右侧用 ⋂ 表示取交。因此张成空间 spanS 是包含 S 的最小子空间。 · English: Subspace intersections and spans">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-intersection-span.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-intersection-span.html#concept","name":"子空间的交与张成","alternateName":"Subspace intersections and spans","description":"向量空间 V 中任意一族子空间的交仍是子空间，空族的交约定为 V 。对任意 S⊆ V ，记 mathcal U 为所有包含 S 的线性子空间组成的集合。则 spanS=⋂U∈mathcal U U. 右侧用 ⋂ 表示取交。因此张成空间 spanS 是包含 S 的最小子空间。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-intersection-span.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"线性代数, 子空间的交与张成"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"向量空间与基","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html"},{"@type":"ListItem","position":4,"name":"子空间的交与张成","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-intersection-span.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html">向量空间与基</a><span class="sep">›</span><span aria-current="page">子空间的交与张成</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.subspace-intersection-span.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>子空间的交与张成<span class="en" lang="en">Subspace intersections and spans</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.subspace-intersection-span">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.subspace-intersection-span.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 20</li><li>抽象代数</li><li>向量空间与基</li></ul>
+    <p class="idline"><code>prop.subspace-intersection-span</code> · 线性代数 · 子空间的交与张成</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 中任意一族<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交</a>仍是子空间，空族的交约定为 <span class="mx">$V$</span>。对任意 <span class="mx">$S\subseteq V$</span>，记 <span class="mx">$\mathcal U$</span> 为所有包含 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">线性子空间</a>组成的集合。则</p><div class="mx mx-d">$$\operatorname{span}S=\bigcap_{U\in\mathcal U} U.$$</div><p>右侧用 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$\bigcap$</span></a> 表示取交。因此<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">张成空间</a> <a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基"><span class="mx">$\operatorname{span}S$</span></a> 是包含 <span class="mx">$S$</span> 的最小子空间。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.subspace.html">子空间</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>In a <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> <span class="mx">$V$</span>, the intersection of any family of <a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.en.html" title="subspace">subspaces</a> is a subspace, with the intersection of the empty family taken to be <span class="mx">$V$</span>. For any <span class="mx">$S\subseteq V$</span>, let <span class="mx">$\mathcal U$</span> be the set of all linear subspaces containing <span class="mx">$S$</span>. Then</p><div class="mx mx-d">$$\operatorname{span}S=\bigcap_{U\in\mathcal U} U.$$</div><p>On the right, <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.en.html" title="union and intersection"><span class="mx">$\bigcap$</span></a> denotes intersection. Thus the span <a class="pn-xlink" data-xlink="def.vs" href="def.vs.en.html" title="basis"><span class="mx">$\operatorname{span}S$</span></a> is the smallest subspace containing <span class="mx">$S$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.subspace-complement">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.vsbasis.html">基扩充定理</a> <span class="plus">+</span> <a href="prop.basis-unique-expansion.html">基的唯一表示判据</a> <span class="plus">+</span> <a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a> <span class="plus">+</span> <a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a> <span class="plus">+</span> <a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a> <span class="arrow">⟹</span> <a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.subspace-complement.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">扩充基，再逐个陪集选取唯一代表</div>
+<div data-conclusion="prop.subspace-complement"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的每个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a> <span class="mx">$U$</span> 都有<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a> <span class="mx">$W$</span>，任意维时采用<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。对每个补空间，<a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.html" title="商空间运算与自然投影">自然投影</a>限制为<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a> <span class="mx" data-mg-linked-tex="W\to \href{def.quotient-vs.html}{V/U}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-vs.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$W\to V/U$</span>。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$U$</span> 的基 <span class="mx">$B$</span>，用<a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a>扩成 <span class="mx">$V$</span> 的基 <span class="mx">$B\sqcup C$</span>。这两次取基在一般情形用到<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。令 <span class="mx">$W$</span> 为 <span class="mx">$C$</span> 的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性张成</a>，由 <a class="pn-xlink" data-xlink="prop.subspace-intersection-span" href="prop.subspace-intersection-span.html" title="子空间的交与张成">子空间的交与张成</a>，它是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。将每个向量的有限基展开按 <span class="mx">$B,C$</span> 分组得到 <span class="mx">$u+w$</span>。由<a class="pn-xlink" data-xlink="prop.basis-unique-expansion" href="prop.basis-unique-expansion.html" title="基的唯一表示判据">基展开的唯一性</a>，两部分的系数都唯一确定，因而分解唯一。由<a class="pn-xlink" data-xlink="prop.direct-sum-criterion" href="prop.direct-sum-criterion.html" title="直和的唯一分解判据">直和的唯一分解判据</a>，<span class="mx">$V=U\oplus W$</span>。</p><p>对任一<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a> <span class="mx">$W$</span>，<a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.html" title="商空间运算与自然投影">自然投影</a>在 <span class="mx">$W$</span> 上仍线性。每个<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a> <span class="mx">$(u+w)+U=w+U$</span> 都被取到，而映到零的 <span class="mx">$w$</span> 属于 <span class="mx">$W\cap U=\{0\}$</span>。由<a class="pn-xlink" data-xlink="prop.kernel-image-vs" href="prop.kernel-image-vs.html" title="线性映射的核、像与单满射判据">核判据</a>，限制映射也是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，故为<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。</p></div>
+  <div class="edge-note"><p>每个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>都有<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a>，任意维时用<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。<a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.html" title="商空间运算与自然投影">自然投影</a>把每个补空间<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>地映到<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.evaluation-bidual">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.vsbasis.html">基扩充定理</a> <span class="plus">+</span> <a href="prop.linear-hom-operations.html">线性映射的运算</a> <span class="plus">+</span> <a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a> <span class="plus">+</span> <a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a> <span class="plus">+</span> <a href="prop.dual-basis-expansion.html">对偶基展开与对偶空间的维数</a> <span class="plus">+</span> <a href="cor.linear-full-rank.html">秩与单满射判据</a> <span class="plus">+</span> <a href="prop.basis-unique-expansion.html">基的唯一表示判据</a> <span class="arrow">⟹</span> <a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.evaluation-bidual.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用坐标泛函分离向量，并检验无限维的满射性</div>
+<div data-conclusion="prop.evaluation-bidual"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。求值映射 <span class="mx" data-mg-linked-tex="\eta_V:V\to \href{def.dual-space.html}{V^{\ast\ast}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.dual-space.html&quot;,&quot;target&quot;:&quot;def.dual-space&quot;}]">$\eta_V:V\to V^{\ast\ast}$</span>，<span class="mx">$\eta_V(v)(\varphi)=\varphi(v)$</span> 是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">有限维</a>时它是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。无限维时，在<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>下，它是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>但不是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div></div>
+  <div class="proof"><p>固定 <span class="mx">$v$</span> 时，由<a class="pn-xlink" data-xlink="prop.linear-hom-operations" href="prop.linear-hom-operations.html" title="线性映射的运算">泛函的逐点运算</a>，<span class="mx">$\eta_V(v)$</span> 对泛函线性。固定 <span class="mx">$\varphi$</span> 时，<span class="mx">$\varphi(av+w)=a\varphi(v)+\varphi(w)$</span>，故 <span class="mx">$\eta_V$</span> 本身也线性。由<a class="pn-xlink" data-xlink="prop.linear-extension-basis" href="prop.linear-extension-basis.html" title="由基上的值确定线性映射">线性延拓定理</a>，任意指定各基向量上的值，都能唯一延拓成<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">线性泛函</a>。任给 <span class="mx">$v\ne0$</span>，把它<a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">扩充</a>为一组基，取在 <span class="mx">$v$</span> 上为 <span class="mx">$1$</span>、在其他基向量上为零的<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">坐标泛函</a>，故 <span class="mx">$\eta_V(v)\ne0$</span>。由<a class="pn-xlink" data-xlink="prop.kernel-image-vs" href="prop.kernel-image-vs.html" title="线性映射的核、像与单满射判据">核判据</a>，求值映射是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。有限维时用两次<a class="pn-xlink" data-xlink="prop.dual-basis-expansion" href="prop.dual-basis-expansion.html" title="对偶基展开与对偶空间的维数">对偶基展开</a>得 <span class="mx">$\dim V^{\ast\ast}=\dim V$</span>，由 <a class="pn-xlink" data-xlink="cor.linear-full-rank" href="cor.linear-full-rank.html" title="秩与单满射判据">秩与单满射判据</a>，等维有限维空间间的单射就是同构。</p><p>无限维时取无限基 <span class="mx">$(e_i)_{i\in I}$</span>。对每个 <span class="mx">$i$</span>，把 <span class="mx">$e_i$</span> 送到 <span class="mx">$1$</span>、其他基向量送到 <span class="mx">$0$</span> 并线性延拓，得坐标泛函。令 <span class="mx">$D$</span> 为这些泛函的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">有限线性组合</a>全体，由 <a class="pn-xlink" data-xlink="prop.subspace-intersection-span" href="prop.subspace-intersection-span.html" title="子空间的交与张成">子空间的交与张成</a>，这是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。令 <span class="mx">$\psi(e_i)=1$</span> 对所有 <span class="mx">$i$</span> 成立并线性延拓。<span class="mx">$D$</span> 中每个泛函只在有限多个基向量上非零。因 <span class="mx">$I$</span> 无限，<span class="mx">$\psi\notin D$</span>。因此 <span class="mx">$D\cap K\psi=\{0\}$</span>。在 <span class="mx">$D+K\psi$</span> 上令 <span class="mx">$L(d+c\psi)=c$</span>，分解唯一保证了这个定义无歧义，按分量运算可知它线性。把该子空间的一组基扩充为<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">对偶空间</a>的基，在新增基向量上令值为零。再次用基上的线性延拓，得到 <span class="mx">$V^{\ast}$</span> 上的线性泛函。若 <span class="mx">$L=\eta_V(v)$</span>，则每个坐标泛函在 <span class="mx">$v$</span> 上都为零，由 <a class="pn-xlink" data-xlink="prop.basis-unique-expansion" href="prop.basis-unique-expansion.html" title="基的唯一表示判据">基的唯一表示判据</a>，其展开系数全为零，故 <span class="mx">$v=0$</span>，这与 <span class="mx">$L(\psi)=1$</span> 矛盾。</p></div>
+  <div class="edge-note"><p>到<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">双对偶空间</a>的求值映射线性。有限维时它是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，无限维时在<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>下<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>而不<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.subspace-intersection-span">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-criterion.html">子空间判据</a>、<a href="def.linear-span.html">线性张成</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.subspace-intersection-span.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较有限线性组合与所有包含给定集合的子空间</div>
+<div data-conclusion="prop.subspace-intersection-span"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 中任意一族<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交</a>仍是子空间，空族的交约定为 <span class="mx">$V$</span>。对任意 <span class="mx">$S\subseteq V$</span>，记 <span class="mx">$\mathcal U$</span> 为所有包含 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">线性子空间</a>组成的集合。则</p><div class="mx mx-d">$$\operatorname{span}S=\bigcap_{U\in\mathcal U} U.$$</div><p>右侧用 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$\bigcap$</span></a> 表示取交。因此<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">张成空间</a> <a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基"><span class="mx">$\operatorname{span}S$</span></a> 是包含 <span class="mx">$S$</span> 的最小子空间。</p></div></div>
+  <div class="proof"><p>所有<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>都含零向量。<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交</a>中的 <span class="mx">$u,v$</span> 属于每个成员，故每个成员都含 <span class="mx">$cu+v$</span>，由<a class="pn-xlink" data-xlink="prop.subspace-criterion" href="prop.subspace-criterion.html" title="子空间判据">子空间判据</a>得交仍是子空间。</p><p>记右边的交为 <span class="mx">$I$</span>，候选中至少有 <span class="mx">$V$</span>。每个候选都含 <span class="mx">$S$</span>，因而逐次做数乘与加法就包含 <span class="mx">$S$</span> 中向量的所有<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">有限线性组合</a>，故 <span class="mx">$\operatorname{span}S\subseteq I$</span>。</p><p>反过来，有限线性组合包含空和，也包含每个 <span class="mx">$s=1s$</span>。将一组系数同乘 <span class="mx">$c$</span> 再拼接另一组系数，仍是有限线性组合，所以由子空间判据，<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基"><span class="mx">$\operatorname{span}S$</span></a> 是子空间。故<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">张成空间</a>本身就是一个候选，得到 <span class="mx">$I\subseteq\operatorname{span}S$</span>。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 中任意一族<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交</a>仍是子空间，空族的交约定为 <span class="mx">$V$</span>。对任意 <span class="mx">$S\subseteq V$</span>，记 <span class="mx">$\mathcal U$</span> 为所有包含 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">线性子空间</a>组成的集合。则</p><div class="mx mx-d">$$\operatorname{span}S=\bigcap_{U\in\mathcal U} U.$$</div><p>右侧用 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$\bigcap$</span></a> 表示取交。因此<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">张成空间</a> <a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基"><span class="mx">$\operatorname{span}S$</span></a> 是包含 <span class="mx">$S$</span> 的最小子空间。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.vs-for-subspace-intersection-span">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-span.html">线性张成</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>张成空间由有限线性组合组成，因而包含于每个含原集合的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-subspace-intersection-span">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace.html">子空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>属于<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>的向量在每个成员中都满足对<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>运算的封闭性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-space-for-subspace-intersection-span">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>空族的交约定为整个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，它也是包含给定集合的一个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-for-subspace-intersection-span">
+  <div class="edge-line"><span class="edge-head"><a href="def.union-inter.html">并集与交集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>张成空间写成所有包含给定集合的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的交。</p></div>
+</li></ul>
+<h3 class="kind-h">类比 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-ana.generated-closure">
+  <div class="edge-line"><span class="edge-head"><a href="def.generated-sigma.html">生成的 σ-代数</a></span><span class="kind">类比</span></div>
+  <div class="edge-title">由子集生成的最小子空间与最小 <span class="mx">$\sigma$</span> 代数</div>
+  
+  <div class="edge-note"><p>子空间与 <span class="mx">$\sigma$</span> 代数都有两个共同点：全空间或<a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.html" title="幂集 𝒫(X)">幂集</a>保证至少有一个候选，任意交封闭保证所有候选的交仍是候选。这个交自然包含在每个候选中，故是最小者。</p><p>在线性代数中，还能用有限线性组合直接描述这个交。生成 <span class="mx">$\sigma$</span> 代数时，只做有限次集合运算通常不够，因为还要对可数并封闭。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 1.34, 2.6（原书实、复数域的子空间判据与有限向量表的张成；这里对任意域的任意集合自证）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">22 个</span></h2><ul class="sibs"><li><a href="def.vector-space.html">向量空间</a><span class="lay">layer 8</span></li><li><a href="def.linear-independence.html">线性无关</a><span class="lay">layer 9</span></li><li><a href="def.linear-span.html">线性张成</a><span class="lay">layer 9</span></li><li><a href="def.subspace.html">子空间</a><span class="lay">layer 9</span></li><li><a href="def.vs.html">代数基</a><span class="lay">layer 10</span></li><li><a href="prop.independence-finite-character.html">线性无关集族具有有限特征</a><span class="lay">layer 10</span></li><li><a href="def.coordinate.html">坐标</a><span class="lay">layer 11</span></li><li><a href="def.vector-space-dimension.html">向量空间的维数</a><span class="lay">layer 11</span></li><li><a href="def.vector-space-orientation.html">向量空间的定向</a><span class="lay">layer 11</span></li><li><a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a><span class="lay">layer 18</span></li><li><a href="prop.basis-unique-expansion.html">基的唯一表示判据</a><span class="lay">layer 19</span></li><li><a href="prop.subspace-criterion.html">子空间判据</a><span class="lay">layer 19</span></li><li><a href="thm.steinitz.html">Steinitz 交换引理</a><span class="lay">layer 19</span></li><li><a href="thm.vsbasis.html">基扩充定理</a><span class="lay">layer 19</span></li><li><a href="cor.subspace-chain-union.html">子空间链的并</a><span class="lay">layer 20</span></li><li><a href="def.conjugate-vector-space.html">共轭向量空间</a><span class="lay">layer 20</span></li><li><a href="lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a><span class="lay">layer 20</span></li><li><a href="prop.coordinate-isomorphism.html">坐标同构</a><span class="lay">layer 20</span></li><li><a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a><span class="lay">layer 20</span></li><li><a href="thm.dimension.html">维数良定义</a><span class="lay">layer 20</span></li><li><a href="prop.vector-space-orientation-top-form.html">顶次余向量与定向</a><span class="lay">layer 28</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.subspace-intersection-span">在星图里打开「子空间的交与张成」</a>　·　
+      <a href="../browse/algebra.vectorspace.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.subspace-intersection-span.md">Markdown 原文</a>　·　
+      <a href="prop.subspace-intersection-span.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.subspace-intersection-span</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

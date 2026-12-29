@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>取部分恒等关系 x=y\wedge\varphi(x,p) 的像 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：替换公理模式 ⟹ 分离公理模式。设 φ (x, p) 是公式， A,B,y,z 不在其中出现。取公式 ψ(x, y, p) :≡ ( x = y ∧ φ(x, p) ) 若 ψ(x,y,p) 与 ψ(x,z,p)…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.repl-to-sep.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.zfc.html#proofs">ZFC 公理系统</a><span class="sep">›</span><span aria-current="page">imp.repl-to-sep</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.repl-to-sep</code></p>
+  <h1>取部分恒等关系 <span class="mx">$x=y\wedge\varphi(x,p)$</span> 的像</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.repl.html">替换公理模式</a> <span class="op">⟹</span> <a href="../nodes/ax.sep.html">分离公理模式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.repl.html">替换公理模式</a> <span class="an-en" lang="en">Replacement</span> <code>ax.repl</code>
+  <div class="an-stm"><p>若一个<a class="pn-xlink" data-xlink="def.formula" href="../nodes/def.formula.html" title="公式">公式</a>定义了「函数关系」，则任一集合的像仍是集合。对<a class="pn-xlink" data-xlink="def.first-order-language" href="../nodes/def.first-order-language.html" title="一阶语言">集合论语言</a>的每个公式 <span class="mx">$\varphi (x, y, p)$</span>（其中 <span class="mx">$p$</span> 表示任意有限个参数，<span class="mx">$A,B,z$</span> 取新变元），下面是一条公理：</p><div class="mx mx-d">$$\begin{aligned}
+\forall p\,\bigl[\,&amp;\forall x\forall y\forall z\,( \varphi(x,y,p) \wedge  \varphi(x,z,p) \to y = z )\\
+&amp;\to \forall A \exists B \forall y\,( y \in B \leftrightarrow  \exists x \in A\ \varphi(x,y,p) )\,\bigr]
+\end{aligned}$$</div><p>由<a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.html" title="外延公理">外延公理</a>，这样的 <span class="mx">$B$</span> 唯一。它就是 <span class="mx">$A$</span> 在这个函数关系下的像。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.sep.html">分离公理模式</a> <span class="an-en" lang="en">Separation schema</span> <code>ax.sep</code>
+  <div class="an-stm"><div data-conclusion="ax.sep"><div lang="zh-CN"><p>对<a class="pn-xlink" data-xlink="def.first-order-language" href="../nodes/def.first-order-language.html" title="一阶语言">集合论语言</a>的每个<a class="pn-xlink" data-xlink="def.formula" href="../nodes/def.formula.html" title="公式">公式</a> <span class="mx">$\varphi (x, p)$</span>（其中 <span class="mx">$p$</span> 表示任意有限个参数，<span class="mx">$A,B$</span> 取不出现于公式中的新变元），下面是一条公理：</p><div class="mx mx-d">$$\forall p \forall A \exists B \forall x [ x \in B \leftrightarrow  ( x \in A \wedge  \varphi(x, p) ) ]$$</div><p>这样的 <span class="mx">$B$</span> 是 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。由<a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.html" title="外延公理">外延公理</a>，它是唯一的，记作 <span class="mx">$B = \{ x \in A : \varphi (x, p) \}$</span>。这组公理也称「子集公理」。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="ax.sep"><strong>Conclusion</strong><div lang="en"><p>For every formula <span class="mx">$\varphi (x, p)$</span> of the language of set theory (where <span class="mx">$p$</span> denotes any finite list of parameters and <span class="mx">$A,B$</span> are fresh variables not occurring in the formula), the following is an axiom:</p><div class="mx mx-d">$$\forall p \forall A \exists B \forall x [ x \in B \leftrightarrow  ( x \in A \wedge  \varphi(x, p) ) ]$$</div><p>Such a <span class="mx">$B$</span> is a <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> of <span class="mx">$A$</span>. It is unique by the axiom of extensionality and is denoted by <span class="mx">$B = \{ x \in A : \varphi (x, p) \}$</span>. This schema is also called the subset axiom schema.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Take the image of the partial identity relation <span class="mx">$x=y\wedge\varphi(x,p)$</span></h3><div class="proof" lang="en"><p>Let <span class="mx">$\varphi (x, p)$</span> be a formula in which <span class="mx">$A,B,y,z$</span> do not occur. Take the formula</p><div class="mx mx-d">$$\psi(x, y, p) :\equiv  ( x = y \wedge  \varphi(x, p) )$$</div><p>If both <span class="mx">$\psi(x,y,p)$</span> and <span class="mx">$\psi(x,z,p)$</span> hold, then <span class="mx">$y=x=z$</span>, so the single-valuedness condition holds. For any set <span class="mx">$A$</span> the partial-function form of <a class="pn-xlink" data-xlink="ax.repl" href="../nodes/ax.repl.en.html" title="replacement">replacement</a> yields a set <span class="mx">$B$</span> such that for every <span class="mx">$y$</span>,</p><div class="mx mx-d">$$\begin{aligned}
+y\in B&amp;\iff\exists x\in A\,( x=y\wedge\varphi(x,p) )\\
+&amp;\iff y\in A\wedge\varphi(y,p).
+\end{aligned}$$</div><p>Renaming <span class="mx">$y$</span> as <span class="mx">$x$</span> gives exactly the separation axiom schema for <span class="mx">$\varphi$</span>. If no element of <span class="mx">$A$</span> satisfies <span class="mx">$\varphi$</span>, the <span class="mx">$B$</span> supplied by the same axiom has no elements. Thus existence of the <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set">empty set</a> need not be known beforehand. ∎</p></div><div class="proof" lang="en"><p>The separation axiom schema is itself an axiom schema of ZFC; this shows that it also follows from the replacement axiom schema. The derivation uses only existence. If replacement is stated only for relations defined everywhere on <span class="mx">$A$</span>, existence of the <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set">empty set</a> must be added; see <a class="pn-xlink" data-xlink="prop.replacement-forms" href="../nodes/prop.replacement-forms.en.html" title="Forms of the replacement schema">Forms of the replacement schema</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\varphi (x, p)$</span> 是<a class="pn-xlink" data-xlink="def.formula" href="../nodes/def.formula.html" title="公式">公式</a>，<span class="mx">$A,B,y,z$</span> 不在其中出现。取公式</p><div class="mx mx-d">$$\psi(x, y, p) :\equiv  ( x = y \wedge  \varphi(x, p) )$$</div><p>若 <span class="mx">$\psi(x,y,p)$</span> 与 <span class="mx">$\psi(x,z,p)$</span> 都成立，则 <span class="mx">$y=x=z$</span>，故单值条件满足。对任意集合 <span class="mx">$A$</span>，由 <a class="pn-xlink" data-xlink="ax.repl" href="../nodes/ax.repl.html" title="替换公理模式">替换公理模式</a> 的部分函数形式得到集合 <span class="mx">$B$</span>，使对每个 <span class="mx">$y$</span> 都有</p><div class="mx mx-d">$$\begin{aligned}
+y\in B&amp;\iff\exists x\in A\,( x=y\wedge\varphi(x,p) )\\
+&amp;\iff y\in A\wedge\varphi(y,p).
+\end{aligned}$$</div><p>把 <span class="mx">$y$</span> 改记为 <span class="mx">$x$</span>，这正是分离公理模式对 <span class="mx">$\varphi$</span> 的要求。若 <span class="mx">$A$</span> 中没有元素满足 <span class="mx">$\varphi$</span>，同一条公理给出的 <span class="mx">$B$</span> 就没有元素，所以推导中不必预先知道空集存在。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>分离公理模式本身是 ZFC 的公理，这里说明它也可由<a class="pn-xlink" data-xlink="ax.repl" href="../nodes/ax.repl.html" title="替换公理模式">替换公理模式</a>推出。推导只用到存在性。若替换公理模式只对在 <span class="mx">$A$</span> 上处处有定义的关系陈述，还须另加空集存在，见 <a class="pn-xlink" data-xlink="prop.replacement-forms" href="../nodes/prop.replacement-forms.html" title="替换公理模式的几种形式">替换公理模式的几种形式</a>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.repl-to-sep">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/ax.sep.html#e-imp.repl-to-sep">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.zfc.html#proofs">ZFC 公理系统 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.repl-to-sep.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

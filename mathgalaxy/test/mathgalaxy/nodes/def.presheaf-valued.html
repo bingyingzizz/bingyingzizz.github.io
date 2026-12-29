@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>取值在一般范畴里的层（sheaf with values in a category） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 mathcal C 为小范畴， mathcal D 为局部小范畴。先取反变函子 F:mathcal C^op→mathcal D ，其态射是自然变换。 若 mathcal C 为景，则进一步的粘合条件是：对每个 Y∈mathcal D ，集合值预层 X⟼Hommathcal D(Y,F(X)) 都是集合值层。 · English: sheaf with values in a category">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.presheaf-valued.html">
+<link rel="alternate" type="text/markdown" href="def.presheaf-valued.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.presheaf-valued.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.presheaf-valued.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.presheaf-valued.html">
+<link rel="alternate" hreflang="x-default" href="def.presheaf-valued.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="取值在一般范畴里的层（sheaf with values in a category） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 mathcal C 为小范畴， mathcal D 为局部小范畴。先取反变函子 F:mathcal C^op→mathcal D ，其态射是自然变换。 若 mathcal C 为景，则进一步的粘合条件是：对每个 Y∈mathcal D ，集合值预层 X⟼Hommathcal D(Y,F(X)) 都是集合值层。 · English: sheaf with values in a category">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.presheaf-valued.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.presheaf-valued.html#concept","name":"取值一般的预层与层","alternateName":"sheaf with values in a category","description":"设 mathcal C 为小范畴， mathcal D 为局部小范畴。先取反变函子 F:mathcal C^op→mathcal D ，其态射是自然变换。 若 mathcal C 为景，则进一步的粘合条件是：对每个 Y∈mathcal D ，集合值预层 X⟼Hommathcal D(Y,F(X)) 都是集合值层。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.presheaf-valued.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.presheaf-valued","keywords":"同调代数, 层, 阿贝尔层"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"阿贝尔层","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheaf.html"},{"@type":"ListItem","position":4,"name":"取值一般的预层与层","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.presheaf-valued.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.sheaf.html">阿贝尔层</a><span class="sep">›</span><span aria-current="page">取值一般的预层与层</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.presheaf-valued.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>取值一般的预层与层<span class="en" lang="en">sheaf with values in a category</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.presheaf-valued">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.presheaf-valued.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">取值在一般范畴里的层</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 14</li><li>同调代数</li><li>阿贝尔层</li></ul>
+    <p class="idline"><code>def.presheaf-valued</code> · 同调代数 · 层 · 阿贝尔层</p>
+    <p class="aka"><span class="aka-k">又称</span>取值在范畴里的层<span class="aka-s">·</span>sheaf with values<span class="aka-s">·</span>presheaf with values<span class="aka-s">·</span>一般值的层</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\mathcal C$</span> 为<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">小范畴</a>，<span class="mx">$\mathcal D$</span> 为<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小范畴</a>。先取<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">反变函子</a> <span class="mx">$F:\mathcal C^{\mathrm{op}}\to\mathcal D$</span>，其态射是<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。</p><p>若 <span class="mx">$\mathcal C$</span> 为<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">景</a>，则进一步的粘合条件是：对每个 <span class="mx">$Y\in\mathcal D$</span>，<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">集合值预层</a></p><div class="mx mx-d">$$X\longmapsto\operatorname{Hom}_{\mathcal D}(Y,F(X))$$</div><p>都是<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">集合值层</a>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.functor.html">函子</a></section><section class="sec"><h2>特例</h2><a href="def.presheaf.html">预层</a> · <a href="def.constant-presheaf.html">常预层</a> · <a href="def.abelian-presheaf.html">阿贝尔群预层</a> · <a href="def.abelian-sheaf.html">阿贝尔层</a></section><section class="sec"><h2>进一步的特例</h2><a href="def.constant-sheaf.html">常层</a> · <a href="def.separated-presheaf.html">分离预层</a> · <a href="def.sieve.html">筛</a> · <a href="def.sheaf.html">层</a> · <a href="def.skyscraper-sheaf-set.html">集合值天际线层</a> · <a href="def.closed-sieve.html">闭筛与筛的闭包</a> · <a href="def.condensed-set.html">凝聚态集</a> · <a href="def.condensed-abelian-group.html">凝聚态阿贝尔群</a> · <a href="def.acyclic-sheaf.html">无环层</a> · <a href="def.discrete-condensed-set.html">离散凝聚态集</a> · <a href="def.associated-sheaf.html">关联层</a> · <a href="def.crystalline-sheaf.html">晶体层</a> · <a href="def.skyscraper-sheaf.html">阿贝尔群值天际线层</a> · <a href="def.etale-sheaf.html">平展层</a> · <a href="def.flabby-sheaf.html">松弛层</a> · <a href="def.fine-sheaf.html">细层</a> · <a href="def.soft-sheaf.html">软层</a></section>
+<section class="sec notes"><h2>说明</h2><p>这里用从 <span class="mx">$Y$</span> 射入 <span class="mx">$F(X)$</span> 的态射来检验粘合。给定 <span class="mx">$X$</span> 上覆盖筛 <span class="mx">$R$</span>，若由筛中各箭头 <span class="mx">$V\to X$</span> 构成的反变图 <span class="mx">$F(V)$</span> 在 <span class="mx">$\mathcal D$</span> 中有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">极限</a>，则由 <a class="pn-xlink" data-xlink="lem.yoneda" href="lem.yoneda.html" title="米田引理">米田引理</a>，层条件等价于 <span class="mx">$F(X)$</span> 到该极限的自然映射为同构。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\mathcal C$</span> be a <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">small category</a> and <span class="mx">$\mathcal D$</span> a <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">locally small category</a>. Consider a <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <span class="mx">$F:\mathcal C^{\mathrm{op}}\to\mathcal D$</span>, which is contravariant in the original category. The morphisms are <a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.en.html" title="natural transformation">natural transformations</a>.</p><p>If <span class="mx">$\mathcal C$</span> is a <a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.en.html" title="Grothendieck Topology">site</a>, the additional gluing condition is that for every <span class="mx">$Y\in\mathcal D$</span>, the set-valued <a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.en.html" title="presheaf">presheaf</a></p><div class="mx mx-d">$$X\longmapsto\operatorname{Hom}_{\mathcal D}(Y,F(X))$$</div><p>is a <a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.en.html" title="sheaf">set-valued sheaf</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Here gluing is tested with morphisms from <span class="mx">$Y$</span> into <span class="mx">$F(X)$</span>. Given a covering sieve on <span class="mx">$X$</span>, denoted <span class="mx">$R$</span>, if the contravariant diagram arising from the arrows <span class="mx">$V\to X$</span> in the sieve, with values <span class="mx">$F(V)$</span>, has a limit in <span class="mx">$\mathcal D$</span>, then by <a class="pn-xlink" data-xlink="lem.yoneda" href="lem.yoneda.en.html" title="Yoneda lemma">Yoneda lemma</a> the sheaf condition is equivalent to the natural map from <span class="mx">$F(X)$</span> to that limit being an isomorphism.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.abelian-sheaf-section-test">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.sheaf.html">层</a> <span class="plus">+</span> <a href="def.abelian-sheaf.html">阿贝尔层</a> <span class="arrow">⟹</span> <a href="prop.abelian-sheaf-section-test.html">阿贝尔层的底集合判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.abelian-sheaf-section-test.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用整数群检测元素，再逐元素粘合同态</div>
+<div data-conclusion="prop.abelian-sheaf-section-test"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">小景</a>上的<a class="pn-xlink" data-xlink="def.abelian-presheaf" href="def.abelian-presheaf.html" title="阿贝尔群预层">阿贝尔群预层</a> <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a>，当且仅当遗忘群运算后得到的<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">集合值预层</a>是<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">层</a>。</p></div></div>
+  <div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.presheaf-valued" href="def.presheaf-valued.html" title="取值一般的预层与层">取值一般的预层与层</a>，若 <span class="mx">$M$</span> 为<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a>，则对每个<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$A$</span>，<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a> <span class="mx">$U\mapsto\operatorname{Hom}(A,M(U))$</span> 都是<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">集合值层</a>。令 <span class="mx">$A=\mathbb Z$</span>，在 <span class="mx">$1$</span> 处求值给出与<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">底集合预层</a>的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a>，其逆将 <span class="mx">$x$</span> 送到 <span class="mx">$n\mapsto nx$</span>。</p><p>反过来，设底集合预层是层。固定 <span class="mx">$A$</span>，给定 <span class="mx">$U$</span> 上一个<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">覆盖筛</a>及一族<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">相容同态</a> <span class="mx">$h_f:A\to M(V)$</span>，其中 <span class="mx">$f:V\to U$</span> 属于该<a class="pn-xlink" data-xlink="def.sieve" href="def.sieve.html" title="筛">筛</a>。对每个 <span class="mx">$a\in A$</span>，由 <a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">层</a> 把 <span class="mx">$h_f(a)$</span> 唯一粘合为 <span class="mx">$h(a)\in M(U)$</span>。由于限制映射是同态，<span class="mx">$h(a+b)$</span> 与 <span class="mx">$h(a)+h(b)$</span> 在筛中每条箭头上限制相等，故两者相等。于是 <span class="mx">$h$</span> 是同态，唯一性也由逐元素的唯一性得到。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.cohomology-presheaf-H">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.right-derived-functor.html">左/右导出函子</a> <span class="plus">+</span> <a href="def.sheaf-cohomology.html">层上同调</a> <span class="plus">+</span> <a href="thm.topos-abelian-grothendieck.html">拓扑斯上的阿贝尔群是 Grothendieck 范畴</a> <span class="plus">+</span> <a href="prop.grothendieck-enough-injectives.html">Grothendieck 范畴有足够多内射</a> <span class="plus">+</span> <a href="thm.k-plus-injectives.html">下有界内射复形与导出范畴</a> <span class="arrow">⟹</span> <a href="prop.cohomology-presheaf-H.html">导出含入的逐点截面</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.cohomology-presheaf-H.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取值在预层范畴中正合</div>
+<div data-conclusion="prop.cohomology-presheaf-H"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal C$</span> 为小景，<span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$M^{\bullet}$</span> 是下有界<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a>复形，<span class="mx">$\mathcal{H}$</span> 记「把阿贝尔层当<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>看」的含入<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。则</p><div class="mx mx-d">$$\Gamma\bigl(X,\ R\mathcal{H}(M^{\bullet})\bigr) \;=\; R\Gamma\bigl(X,\ M^{\bullet}\bigr), \qquad \Gamma\bigl(X,\ \mathcal{H}^{n}(M^{\bullet})\bigr) \;=\; H^{n}\bigl(X,\ M^{\bullet}\bigr).$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.topos-abelian-grothendieck" href="thm.topos-abelian-grothendieck.html" title="拓扑斯上的阿贝尔群是 Grothendieck 范畴">拓扑斯上的阿贝尔群是 Grothendieck 范畴</a> 与 <a class="pn-xlink" data-xlink="prop.grothendieck-enough-injectives" href="prop.grothendieck-enough-injectives.html" title="Grothendieck 范畴有足够多内射">Grothendieck 范畴有足够多内射</a>，<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>有<a class="pn-xlink" data-xlink="def.enough-injectives" href="def.enough-injectives.html" title="足够多内射对象">足够多内射对象</a>。由 <a class="pn-xlink" data-xlink="thm.k-plus-injectives" href="thm.k-plus-injectives.html" title="下有界内射复形与导出范畴">下有界内射复形与导出范畴</a> 取下有界内射替代 <span class="mx">$M^\bullet\to I^\bullet$</span>。则 <span class="mx">$R\mathcal H(M^\bullet)$</span> 由 <span class="mx">$\mathcal H(I^\bullet)$</span> 表示。<a class="pn-xlink" data-xlink="def.presheaf-valued" href="def.presheaf-valued.html" title="取值一般的预层与层">阿贝尔预层</a>的核、余核逐对象计算，故在 <span class="mx">$X$</span> 处取值正合，保持拟同构并与取上同调交换。取值所得复形 <span class="mx">$I^\bullet(X)$</span> 正是 <span class="mx">$R\Gamma(X,M^\bullet)$</span> 的代表。取其第 <span class="mx">$n$</span> 个上同调即得第二式。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.adic-structure-sheaf">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.rational-localization.html">有理开集上的局部化</a> <span class="plus">+</span> <a href="prop.huber-subring-recovery.html">由谱恢复整闭子环</a> <span class="plus">+</span> <a href="def.sheaf.html">层</a> <span class="plus">+</span> <a href="def.adic-spectrum.html">离散 Huber 对的谱</a> <span class="plus">+</span> <a href="prop.adic-valuation-points.html">离散 Huber 对的谱点与赋值环</a> <span class="plus">+</span> <a href="prop.adic-spectral.html">离散 Huber 对的谱是谱空间</a> <span class="plus">+</span> <a href="thm.maximal-ideal-existence.html">极大理想存在定理</a> <span class="plus">+</span> <a href="prop.maximal-prime.html">极大理想是素理想</a> <span class="plus">+</span> <a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a> <span class="plus">+</span> <a href="def.ring-valuation.html">交换环上的赋值</a> <span class="plus">+</span> <a href="def.discrete-adic-rational-open.html">离散有理开集</a> <span class="arrow">⟹</span> <a href="thm.adic-structure-sheaf.html">离散 Huber 对的谱与结构层</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">12 前提</span><a class="edge-perma" href="../proofs/imp.adic-structure-sheaf.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用平凡赋值检测单位理想，再清分母粘合</div>
+<div data-conclusion="thm.adic-structure-sheaf"><strong>结论</strong><div lang="zh-CN"><p>对<a class="pn-xlink" data-xlink="def.discrete-huber-pair" href="def.discrete-huber-pair.html" title="离散 Huber 对">离散 Huber 对</a>，设 <span class="mx">$X = \operatorname{Spa}(A,A^+)$</span>。在<a class="pn-xlink" data-xlink="def.discrete-adic-rational-open" href="def.discrete-adic-rational-open.html" title="离散有理开集">有理开集</a>上定义</p><div class="mx mx-d" data-mg-linked-tex="\mathcal{O}_X(U) := \href{def.ring-localization.html}{A\bigl[\tfrac{1}{f}\bigr]}, \qquad \mathcal{O}_X^+(U) := \href{def.integral-closure-in-ring.html}{\widetilde{A^+\bigl[\tfrac{g_1}{f}, \ldots, \tfrac{g_n}{f}\bigr]}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.ring-localization.html&quot;,&quot;target&quot;:&quot;def.ring-localization&quot;},{&quot;href&quot;:&quot;def.integral-closure-in-ring.html&quot;,&quot;target&quot;:&quot;def.integral-closure-in-ring&quot;}]">$$\mathcal{O}_X(U) := A\bigl[\tfrac{1}{f}\bigr], \qquad \mathcal{O}_X^+(U) := \widetilde{A^+\bigl[\tfrac{g_1}{f}, \ldots, \tfrac{g_n}{f}\bigr]}$$</div><p>（<a class="pn-xlink" data-xlink="def.discrete-adic-rational-open" href="def.discrete-adic-rational-open.html" title="离散有理开集"><span class="mx">$U = U\!\left(\frac{g_1,\ldots,g_n}{f}\right)$</span></a>）。则：</p><p><strong>(i)</strong> <span class="mx">$\mathcal{O}_X$</span> 与 <span class="mx">$\mathcal{O}_X^+$</span> 都是<strong><a class="pn-xlink" data-xlink="def.presheaf-valued" href="def.presheaf-valued.html" title="取值一般的预层与层">交换环值层</a></strong>；</p><p><strong>(ii)</strong> 每个点 <span class="mx">$x \in X$</span> 的<a class="pn-xlink" data-xlink="def.ring-valuation" href="def.ring-valuation.html" title="交换环上的赋值">赋值</a> <span class="mx">$f \mapsto |f(x)|$</span> 唯一地延拓到<a class="pn-xlink" data-xlink="def.stalk" href="def.stalk.html" title="茎与芽">茎</a> <span class="mx">$\mathcal{O}_{X,x}$</span>。具体地，令 <span class="mx">$\mathfrak p_x=\{a\in A:|a(x)|=0\}$</span>，则 <span class="mx" data-mg-linked-tex="\href{def.locally-ringed-space.html}{\mathcal{O}_{X,x}}\cong \href{def.ring-localization.html}{A_{\mathfrak p_x}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.locally-ringed-space.html&quot;,&quot;target&quot;:&quot;def.locally-ringed-space&quot;},{&quot;href&quot;:&quot;def.ring-localization.html&quot;,&quot;target&quot;:&quot;def.ring-localization&quot;}]">$\mathcal{O}_{X,x}\cong A_{\mathfrak p_x}$</span>；</p><p><strong>(iii)</strong> 对任意<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U$</span>，<span class="mx">$\mathcal{O}_X^+(U) = \{f \in \mathcal{O}_X(U) : \forall x \in U,\ |f(x)| \le 1\}$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.rational-localization" href="prop.rational-localization.html" title="有理开集上的局部化">有理开集上的局部化</a>，<span class="mx">$\mathcal{O}_X(U) = A[1/f]$</span> 及相应的<a class="pn-xlink" data-xlink="def.integral-closure-in-ring" href="def.integral-closure-in-ring.html" title="环中的整闭包">整子环</a>只依赖 <span class="mx">$U$</span>，且<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>包含诱导唯一的局部化环对映射，故限制相容，给出两个<a class="pn-xlink" data-xlink="def.presheaf-valued" href="def.presheaf-valued.html" title="取值一般的预层与层">交换环值预层</a>。交换环的极限由底层集合创建：匹配族在直积交换环中逐点运算，故是交换环，唯一粘合的双射自动为环同构。因此以下按底层集合的<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">层条件</a>检验粘合即可。</p><p><strong>有理开基上的粘合。</strong> 被覆盖的<a class="pn-xlink" data-xlink="def.discrete-adic-rational-open" href="def.discrete-adic-rational-open.html" title="离散有理开集">有理开集</a>若为空，局部化对就是 <span class="mx">$(0,0)$</span>，两个截面环都只有一个元素，任一覆盖包括空覆盖都满足唯一粘合。以下设被覆盖的开集非空，略去覆盖中的空成员，在被覆盖的有理开集上局部化，记所得底环为 <span class="mx">$B$</span>。由 <a class="pn-xlink" data-xlink="prop.adic-spectral" href="prop.adic-spectral.html" title="离散 Huber 对的谱是谱空间">离散 Huber 对的谱是谱空间</a> 取有限有理子覆盖，将各片沿局部化映射拉回到这个谱，分母在 <span class="mx">$B$</span> 中的像记为 <span class="mx">$t_i$</span>。两片相交时可取 <span class="mx">$t_it_j$</span> 为分母，把各片的分子分别乘以另一片的分母，所得不等式恰与原来的两组条件等价。因此交上的截面环为 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$B[1/(t_it_j)]$</span></a>。若两片不交，这个环是零环，截面的相容条件自动满足。分母 <span class="mx">$t_i$</span> 在 <span class="mx">$B$</span> 中生成单位理想，否则包含它们的<a class="pn-xlink" data-xlink="def.maximal-ideal" href="def.maximal-ideal.html" title="极大理想">极大理想</a>为<a class="pn-xlink" data-xlink="def.prime-ideal" href="def.prime-ideal.html" title="素理想">素理想</a>，取相应剩余域上的<a class="pn-xlink" data-xlink="def.ring-valuation" href="def.ring-valuation.html" title="交换环上的赋值">平凡赋值</a>便得到未被覆盖的点。同理，对每个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$m$</span>，各 <span class="mx">$t_i^m$</span> 也生成单位理想。</p><p>若 <span class="mx">$b\in B$</span> 在每个 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$B[1/t_i]$</span></a> 中为零，则同一个充分大的 <span class="mx">$m$</span> 使所有 <span class="mx">$t_i^m b=0$</span>，从而 <span class="mx">$b=0$</span>，这证明唯一性。设 <span class="mx">$s_i\in B[1/t_i]$</span> 在 <span class="mx">$B[1/(t_it_j)]$</span> 中两两相等。先取共同分母次数 <span class="mx">$m\ge1$</span> 和 <span class="mx">$b_i\in B$</span> 表示 <span class="mx">$s_i=b_i/t_i^m$</span>。在 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$B[1/t_j]$</span></a> 中再反演 <span class="mx">$t_i$</span>，由<a class="pn-xlink" data-xlink="prop.commutative-ring-localization" href="prop.commutative-ring-localization.html" title="环局部化的良定义与泛性质">局部化的泛性质</a>等同于直接反演 <span class="mx">$t_it_j$</span>。因此按<a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化">局部化的分式关系</a>，在 <span class="mx">$B[1/t_j]$</span> 中，<span class="mx">$b_i-t_i^m s_j$</span> 被某个 <span class="mx">$t_i$</span> 的幂消去。对有限多个下标对取共同幂次 <span class="mx">$k$</span>，则 <span class="mx">$t_i^k b_i=t_i^{m+k}s_j$</span>。取 <span class="mx">$\sum_i c_i t_i^{m+k}=1$</span>，便有 <span class="mx">$\sum_i c_i t_i^k b_i$</span> 在第 <span class="mx">$j$</span> 片上限制为 <span class="mx">$s_j$</span>。对原覆盖的其余成员，限制到与有限子覆盖各片的交后再用唯一性即可。任意开集上的截面取为其内所有有理开集上相容的截面族，由开基上的唯一粘合得到层。</p><p><strong><a class="pn-xlink" data-xlink="def.ring-valuation" href="def.ring-valuation.html" title="交换环上的赋值">赋值</a>延拓到<a class="pn-xlink" data-xlink="def.stalk" href="def.stalk.html" title="茎与芽">茎</a>。</strong> 由<a class="pn-xlink" data-xlink="prop.adic-valuation-points" href="prop.adic-valuation-points.html" title="离散 Huber 对的谱点与赋值环">谱点与赋值环的对应</a>，赋值的支撑 <span class="mx">$\mathfrak p_x$</span> 是素理想。对每个含 <span class="mx">$x$</span> 的有理开集，分母不在 <span class="mx">$\mathfrak p_x$</span> 中，故其截面环自然映到 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化"><span class="mx">$A_{\mathfrak p_x}$</span></a>。这些映射与限制相容，给出从茎到该局部化的同态。每个 <span class="mx">$s\notin\mathfrak p_x$</span> 在<a class="pn-xlink" data-xlink="def.discrete-adic-rational-open" href="def.discrete-adic-rational-open.html" title="离散有理开集">有理开邻域</a> <a class="pn-xlink" data-xlink="def.discrete-adic-rational-open" href="def.discrete-adic-rational-open.html" title="离散有理开集"><span class="mx">$U(0/s)$</span></a> 上可逆，故由局部化的泛性质得反向同态。两个复合都固定 <span class="mx">$A$</span> 的像，因而也固定所有已反演元素的逆。每个<a class="pn-xlink" data-xlink="def.stalk" href="def.stalk.html" title="茎与芽">芽</a>都由某个有理开邻域上的<a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化">分式</a>代表，所以两同态互逆。</p><p>于是每个芽的赋值唯一确定为 <span class="mx">$|a/s|=|a(x)|/|s(x)|$</span>。两个分式相等时，它们的交叉乘积乘以同一个支撑外的元素后相等，故此式良定义，通分可验证赋值公理。</p><p><strong>(iii)</strong> 在每个有理开集上，由局部化<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>及 <a class="pn-xlink" data-xlink="prop.huber-subring-recovery" href="prop.huber-subring-recovery.html" title="由谱恢复整闭子环">由谱恢复整闭子环</a>，指定的整子环正是处处赋值至多为一的截面。此条件逐点可检验，故相容的整截面在结构层中粘合后仍满足它，唯一性也由结构层继承。这证明整子环的层性，并将此刻画推广到任意开集。</p><p>∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.presheaf-representable-acyclic">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.yoneda.html">米田引理</a> <span class="plus">+</span> <a href="thm.topos-abelian-grothendieck.html">拓扑斯上的阿贝尔群是 Grothendieck 范畴</a> <span class="plus">+</span> <a href="prop.grothendieck-enough-injectives.html">Grothendieck 范畴有足够多内射</a> <span class="plus">+</span> <a href="def.sheaf-cohomology.html">层上同调</a> <span class="plus">+</span> <a href="prop.cohomology-as-ext.html">上同调就是 Ext</a> <span class="plus">+</span> <a href="prop.presheaf-free-projective.html">可表自由阿贝尔预层投射</a> <span class="plus">+</span> <a href="prop.ext-projective-vanishes.html">投射对象没有高次 Ext</a> <span class="arrow">⟹</span> <a href="prop.presheaf-representable-acyclic.html">预层在可表示对象上没有高次上同调</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.presheaf-representable-acyclic.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用 Yoneda 引理把截面函子化为逐对象求值</div>
+<div data-conclusion="prop.presheaf-representable-acyclic"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal C$</span> 是小范畴，赋予只有极大筛覆盖的 Grothendieck 拓扑。在<a class="pn-xlink" data-xlink="def.presheaf-valued" href="def.presheaf-valued.html" title="取值一般的预层与层">阿贝尔预层</a><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中，任意对象 <span class="mx">$X\in\mathcal C$</span> 和阿贝尔预层 <span class="mx">$M$</span> 满足</p><div class="mx mx-d">$$H^n(h_X,M)=0\qquad(n&gt;0).$$</div></div></div>
+  <div class="proof"><p>极大筛就是整个可表示预层，所以沿唯一覆盖筛的限制是恒等映射，每个<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>都是层。对<a class="pn-xlink" data-xlink="def.presheaf-valued" href="def.presheaf-valued.html" title="取值一般的预层与层">阿贝尔预层</a> <span class="mx">$P$</span>，记 <span class="mx">$UP$</span> 为其底集合预层。由 <a class="pn-xlink" data-xlink="lem.yoneda" href="lem.yoneda.html" title="米田引理">米田引理</a>，在 <span class="mx">$\mathrm{id}_X$</span> 处取值给出自然同构</p><div class="mx mx-d">$$\Gamma(h_X,P)=\operatorname{Hom}_{\widehat{\mathcal C}}(h_X,UP)\cong P(X).$$</div><p>左边的加法由 <span class="mx">$P$</span> 逐点给出，故这是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>同构。对阿贝尔预层间的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>，限制映射保持各对象处的核，也诱导<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>之间的映射。逐对象的核与余核因此构成预层，其泛性质由各对象处的唯一分解保证。故求值于 <span class="mx">$X$</span> 正合。</p><p>由 <a class="pn-xlink" data-xlink="thm.topos-abelian-grothendieck" href="thm.topos-abelian-grothendieck.html" title="拓扑斯上的阿贝尔群是 Grothendieck 范畴">拓扑斯上的阿贝尔群是 Grothendieck 范畴</a> 和 <a class="pn-xlink" data-xlink="prop.grothendieck-enough-injectives" href="prop.grothendieck-enough-injectives.html" title="Grothendieck 范畴有足够多内射">Grothendieck 范畴有足够多内射</a>，可取<a class="pn-xlink" data-xlink="def.resolution" href="def.resolution.html" title="消解">内射消解</a> <span class="mx">$0\to M\to I^0\to I^1\to\cdots$</span>。在 <span class="mx">$X$</span> 处求值后仍正合，故由 <a class="pn-xlink" data-xlink="def.sheaf-cohomology" href="def.sheaf-cohomology.html" title="层上同调">层上同调</a> 得 <span class="mx">$H^n(h_X,M)=H^n(I^\bullet(X))=0$</span>，其中 <span class="mx">$n&gt;0$</span>。</p><p><strong>同一正合性的 Ext 表述。</strong> 由 <a class="pn-xlink" data-xlink="prop.cohomology-as-ext" href="prop.cohomology-as-ext.html" title="上同调就是 Ext">上同调就是 Ext</a>，上式左边是 <span class="mx">$\operatorname{Ext}^n(\mathbb Z[h_X],M)$</span>。因为从 <span class="mx">$\mathbb Z[h_X]$</span> 出发的 Hom 函子正是求值，<a class="pn-xlink" data-xlink="prop.presheaf-free-projective" href="prop.presheaf-free-projective.html" title="可表自由阿贝尔预层投射">可表自由阿贝尔预层投射</a> 将这一正合性表述为源对象投射，正次消失随即是 <a class="pn-xlink" data-xlink="prop.ext-projective-vanishes" href="prop.ext-projective-vanishes.html" title="投射对象没有高次 Ext">投射对象没有高次 Ext</a> 的特例。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">8</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.s59-presheaf-constant-presheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.constant-presheaf.html">常预层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小范畴</a>为值域，常预层在每个对象处取同一对象、每条态射处取恒等。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sheaf66-abp-valued">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-presheaf.html">阿贝尔群预层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取值于<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的反变函子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q17-fixed-presheaf">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cech-fixed-sieve-comparison.html">固定筛的上同调与 Čech 复形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数和<a class="pn-xlink" data-xlink="def.right-derived-functor" href="def.right-derived-functor.html" title="左/右导出函子">右导出函子</a>都在阿贝尔预层范畴中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.locally-ringed-space-uses-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.ringed-space.html">环空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结构层是交换环值层；底层集合的唯一粘合检验等价于环值层条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sheaf-to-discrete-adic-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.discrete-adic-space.html">离散 adic 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>离散 adic 空间的结构层是取值于交换环<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的层。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adic-structure-sheaf-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="thm.adic-structure-sheaf.html">离散 Huber 对的谱与结构层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个有理局部化<a class="pn-xlink" data-xlink="def.presheaf-valued" href="def.presheaf-valued.html" title="取值一般的预层与层">预层</a>取值于交换环；其环值粘合由底层集合唯一粘合检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.paracompact-vanishing-presheaf">
+  <div class="edge-line"><span class="edge-head"><a href="lem.paracompact-cech-vanishing.html">局部零预层的 Čech 消失</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数是阿贝尔<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>，不要求它满足层条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.abelsheaf-valued">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-sheaf.html">阿贝尔层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><strong>阿贝尔层</strong>是取值在 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的层。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.valued-fun">
+  <div class="edge-line"><span class="edge-head"><a href="def.functor.html">函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>反变函子把反范畴送到给定靶<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.valued-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.sheaf.html">层</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐个测试对象要求所得<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">集合值预层</a>满足层条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.valued-site">
+  <div class="edge-line"><span class="edge-head"><a href="def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>景的覆盖筛规定粘合条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.valued-presh-nattrans">
+  <div class="edge-line"><span class="edge-head"><a href="def.natural-transformation.html">自然变换</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取值在一般靶<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的对象由反变函子定义，这些<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的态射就是<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>B. Le Stum, An introduction to condensed mathematics (2025), Definition 5.3.1, p. 105</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">什么是阿贝尔层</span><span class="also">也看 <a href="def.abelian-sheaf.html">阿贝尔层</a>、<a href="def.sheaf.html">层</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">24 个</span></h2><ul class="sibs"><li><a href="def.abelian-presheaf.html">阿贝尔群预层</a><span class="lay">layer 15</span></li><li><a href="def.abelian-sheaf.html">阿贝尔层</a><span class="lay">layer 16</span></li><li><a href="prop.abelian-sheaf-section-test.html">阿贝尔层的底集合判据</a><span class="lay">layer 17</span></li><li><a href="def.free-abelian-sheaf.html">自由阿贝尔群层</a><span class="lay">layer 19</span></li><li><a href="def.internal-hom.html">内 Hom</a><span class="lay">layer 19</span></li><li><a href="thm.abelian-sheaf-equiv.html">阿贝尔层即拓扑斯里的阿贝尔群</a><span class="lay">layer 19</span></li><li><a href="def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a><span class="lay">layer 20</span></li><li><a href="prop.abelian-sheafification-exact.html">阿贝尔层化的正合性</a><span class="lay">layer 20</span></li><li><a href="def.flat-abelian-sheaf.html">平坦阿贝尔层</a><span class="lay">layer 21</span></li><li><a href="prop.free-abelian-sheaf-adjunction.html">自由阿贝尔层的构造与投射性</a><span class="lay">layer 21</span></li><li><a href="prop.presheaf-free-projective.html">可表自由阿贝尔预层投射</a><span class="lay">layer 22</span></li><li><a href="prop.generators-abelian-sheaves.html">生成元给出阿贝尔层的生成元</a><span class="lay">layer 23</span></li><li><a href="thm.topos-abelian-grothendieck.html">拓扑斯上的阿贝尔群是 Grothendieck 范畴</a><span class="lay">layer 23</span></li><li><a href="def.derived-sheaf-tensor.html">阿贝尔层的导出张量积</a><span class="lay">layer 24</span></li><li><a href="prop.flat-tensor-acyclic.html">平坦张量保持零调</a><span class="lay">layer 24</span></li><li><a href="def.derived-internal-hom.html">内部导出 Hom</a><span class="lay">layer 25</span></li><li><a href="def.internal-ext.html">内部 Ext</a><span class="lay">layer 25</span></li><li><a href="prop.internal-hom-representation.html">内 Hom 的等化子构造与自由源公式</a><span class="lay">layer 25</span></li><li><a href="prop.abelian-sheaf-tensor-construction.html">阿贝尔层张量积的构造</a><span class="lay">layer 26</span></li><li><a href="prop.derived-abelian-sheaf-tensor-hom-adjunction.html">阿贝尔层的导出张量与内 Hom 伴随</a><span class="lay">layer 27</span></li><li><a href="prop.free-sheaf-tensor.html">自由对象的张量积</a><span class="lay">layer 27</span></li><li><a href="prop.free-abelian-sheaf-flat.html">自由阿贝尔层平坦</a><span class="lay">layer 28</span></li><li><a href="prop.tensor-rhom-natural-map.html">张量与导出 Hom 的配对</a><span class="lay">layer 28</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.presheaf-valued">在星图里打开「取值一般的预层与层」</a>　·　
+      <a href="../browse/hom.sheaf.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.presheaf-valued.md">Markdown 原文</a>　·　
+      <a href="def.presheaf-valued.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.presheaf-valued</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

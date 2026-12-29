@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自由群的约化正规形（Reduced normal forms of free words） · 数学星图 MathGalaxy</title>
+<meta name="description" content="每个有限字母串经过任意顺序的相邻逆对消去，都得到同一个约化字。约化字在拼接后约化的乘法下构成群。 若两对字分别有相同的约化形，则拼接后也有相同的约化形。反向不成立。例如取生成元 s ， s 与 s^-1 的拼接和两个空字的拼接都约化为空字，但各因子的约化形不同。 · English: Reduced normal forms of free words">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.free-word-reduction.html">
+<link rel="alternate" type="text/markdown" href="prop.free-word-reduction.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.free-word-reduction.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.free-word-reduction.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.free-word-reduction.html">
+<link rel="alternate" hreflang="x-default" href="prop.free-word-reduction.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="自由群的约化正规形（Reduced normal forms of free words） · 数学星图 MathGalaxy">
+<meta property="og:description" content="每个有限字母串经过任意顺序的相邻逆对消去，都得到同一个约化字。约化字在拼接后约化的乘法下构成群。 若两对字分别有相同的约化形，则拼接后也有相同的约化形。反向不成立。例如取生成元 s ， s 与 s^-1 的拼接和两个空字的拼接都约化为空字，但各因子的约化形不同。 · English: Reduced normal forms of free words">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.free-word-reduction.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.free-word-reduction.html#concept","name":"自由群的约化正规形","alternateName":"Reduced normal forms of free words","description":"每个有限字母串经过任意顺序的相邻逆对消去，都得到同一个约化字。约化字在拼接后约化的乘法下构成群。 若两对字分别有相同的约化形，则拼接后也有相同的约化形。反向不成立。例如取生成元 s ， s 与 s^-1 的拼接和两个空字的拼接都约化为空字，但各因子的约化形不同。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.free-word-reduction.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"自由群的约化正规形"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"代数结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.structures.html"},{"@type":"ListItem","position":4,"name":"自由群的约化正规形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.free-word-reduction.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.structures.html">代数结构</a><span class="sep">›</span><span aria-current="page">自由群的约化正规形</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.free-word-reduction.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>自由群的约化正规形<span class="en" lang="en">Reduced normal forms of free words</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.free-word-reduction">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.free-word-reduction.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 7</li><li>抽象代数</li><li>代数结构</li></ul>
+    <p class="idline"><code>prop.free-word-reduction</code> · 自由群的约化正规形</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>每个有限字母串经过任意顺序的相邻逆对消去，都得到同一个<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">约化字</a>。约化字在拼接后约化的乘法下构成群。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.free-group.html">自由群</a></section>
+<section class="sec notes"><h2>说明</h2><p>若两对字分别有相同的<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">约化形</a>，则拼接后也有相同的约化形。反向不成立。例如取生成元 <span class="mx">$s$</span>，<span class="mx">$s$</span> 与 <span class="mx">$s^{-1}$</span> 的拼接和两个<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">空字</a>的拼接都约化为空字，但各因子的约化形不同。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Cancelling adjacent inverse pairs in a finite string of letters, in any order, always yields the same reduced word. Reduced words form a group under concatenation followed by reduction.</p><h3>Notes <span class="abs-state">draft</span></h3><p>If two pairs of words have matching reduced forms component by component, concatenating each pair gives words with the same reduced form. The converse fails. For example, take a generator <span class="mx">$s$</span>. Both the concatenation of <span class="mx">$s$</span> with <span class="mx">$s^{-1}$</span> and the concatenation of two empty words reduce to the empty word, but the corresponding factors have different reduced forms.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.free-group-universal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.group-hom.html">群同态</a> <span class="plus">+</span> <a href="def.functor.html">函子</a> <span class="plus">+</span> <a href="def.adjoint.html">伴随函子</a> <span class="plus">+</span> <a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="arrow">⟹</span> <a href="def.free-group-universal.html">自由群的泛性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.free-group-universal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐字母求值，再用延拓唯一性验证函子律</div>
+<div data-conclusion="def.free-group-universal"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$S$</span> 是集合，<span class="mx">$\iota_S:S\to U(F(S))$</span> 把生成元送到<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">单字母字</a>，<span class="mx">$U:\mathbf{Grp}\to\mathbf{Set}$</span> 为<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>。对任意<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 和<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> <span class="mx">$f:S\to U(G)$</span>，存在唯一的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$\widetilde f:F(S)\to G$</span> 使 <span class="mx">$U(\widetilde f)\circ\iota_S=f$</span>。</p><p>对集合映射 <span class="mx">$a:S\to T$</span>，令 <span class="mx">$F(a)$</span> 为 <span class="mx">$\iota_T\circ a$</span> 的延拓。这样得到的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$F$</span> 是 <span class="mx">$U$</span> 的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。具体地，限制映射</p><div class="mx mx-d" data-mg-linked-tex="\operatorname{Hom}_{\href{def.category-of-groups.html}{\mathbf{Grp}}}(\href{def.free-group.html}{F(S)},G)\longrightarrow\operatorname{Hom}_{\href{def.category-of-sets.html}{\mathbf{Set}}}(S,\href{def.forgetful-functor.html}{U(G)}),\qquad h\longmapsto U(h)\circ\iota_S" data-mg-part-links="[{&quot;href&quot;:&quot;def.category-of-groups.html&quot;,&quot;target&quot;:&quot;def.category-of-groups&quot;},{&quot;href&quot;:&quot;def.free-group.html&quot;,&quot;target&quot;:&quot;def.free-group&quot;},{&quot;href&quot;:&quot;def.category-of-sets.html&quot;,&quot;target&quot;:&quot;def.category-of-sets&quot;},{&quot;href&quot;:&quot;def.forgetful-functor.html&quot;,&quot;target&quot;:&quot;def.forgetful-functor&quot;}]">$$\operatorname{Hom}_{\mathbf{Grp}}(F(S),G)\longrightarrow\operatorname{Hom}_{\mathbf{Set}}(S,U(G)),\qquad h\longmapsto U(h)\circ\iota_S$$</div><p>是对 <span class="mx">$S$</span> 反变、对 <span class="mx">$G$</span> 协变的自然<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。</p></div></div>
+  <div class="proof"><p><strong>延拓。</strong> 将字 <span class="mx">$w=s_1^{\varepsilon_1}\cdots s_n^{\varepsilon_n}$</span>（<span class="mx">$\varepsilon_i\in\{1,-1\}$</span>）送到有序乘积 <span class="mx">$f(s_1)^{\varepsilon_1}\cdots f(s_n)^{\varepsilon_n}$</span>，空字送到<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>。每次删去相邻互逆字母都不改变乘积。由<a class="pn-xlink" data-xlink="prop.free-word-reduction" href="prop.free-word-reduction.html" title="自由群的约化正规形">约化正规形</a>，先拼接再约化所得字的值等于两个值的乘积，所以这给出一个<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。它在每个单字母<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">生成元</a>上取规定的值。</p><p><strong>唯一性。</strong> 由<a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.html" title="群同态保单位元、逆元和整数幂">群同态保单位元与逆元</a>，任何延拓都必须按上述乘积求值。限制与延拓互逆。</p><p><strong><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>性与<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然性</a>。</strong> <span class="mx">$F(\operatorname{id}_S)$</span> 与<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">恒等同态</a>在生成元上一致。若 <span class="mx">$a:S\to T$</span>、<span class="mx">$b:T\to R$</span>，则 <span class="mx">$F(b\circ a)$</span> 与 <span class="mx">$F(b)\circ F(a)$</span> 都把 <span class="mx">$s$</span> 对应的生成元送到 <span class="mx">$b(a(s))$</span> 对应的生成元。由唯一性得两条<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子公理</a>。</p><p>对 <span class="mx">$h:F(T)\to G$</span> 及 <span class="mx">$k:G\to H$</span>，由 <span class="mx">$F(a)$</span> 的定义，</p><div class="mx mx-d">$$U(k\circ h\circ F(a))\circ\iota_S=U(k)\circ(U(h)\circ\iota_T)\circ a.$$</div><p>这说明限制双射同时与源端预合成和目标端后合成相容。按<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">伴随</a>的定义，<span class="mx">$F\dashv U$</span>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.free-word-reduction">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-group.html">自由群</a>、<a href="def.group.html">群</a>、<a href="thm.induction.html">归纳原理与递推定义</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.free-word-reduction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较第一步消去的两对字母</div>
+<div data-conclusion="prop.free-word-reduction"><strong>结论</strong><div lang="zh-CN"><p>每个有限字母串经过任意顺序的相邻逆对消去，都得到同一个<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">约化字</a>。约化字在拼接后约化的乘法下构成群。</p></div></div>
+  <div class="proof"><p>每步长度减少二，故消去必停止。用<a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">数学归纳法</a>对字长归纳。若已约化，则无需选择。否则比较两种第一步。若删去同一对，余字由归纳假设有唯一终态。若两对不相交，先删去任意一对后还能删另一对，所得短字相同，故两条路径按归纳假设终态相同。若两对相交，重叠处必为 <span class="mx">$xx^{-1}x$</span>，其中 <span class="mx">$x$</span> 也可为<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">形式逆字母</a>。删前一对或后一对都只留下 <span class="mx">$x$</span>。</p><p>记唯一终态为 <span class="mx">$\rho(w)$</span>。在拼接串中可先把任意连续子串约化，因此</p><div class="mx mx-d">$$\rho(\rho(uv)w)=\rho(uvw)=\rho(u\rho(vw)).$$</div><p>这就是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">结合律</a>。空字为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>。将字母倒序并逐个取逆，得到的字仍约化，与原字按任一次序拼接都可从交界处一路消成空字，所以给出双侧逆。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.group-for-free-word-reduction">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拼接再约化得到的乘法需要验证结合律、空字的单位性和逆字的逆元性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.free-group-for-free-word-reduction">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-group.html">自由群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把生成元与其形式逆写成字，约化字给出<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">自由群</a>元素的唯一代表。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Group Theory, v4.01, Proposition 2.1 and the forward implication of Proposition 2.2, pp. 32–33</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">66 个</span></h2><ul class="sibs"><li><a href="def.binary-operation.html">二元运算</a><span class="lay">layer 4</span></li><li><a href="def.group.html">群</a><span class="lay">layer 5</span></li><li><a href="def.monoid.html">幺半群</a><span class="lay">layer 5</span></li><li><a href="def.abelian-group.html">阿贝尔群</a><span class="lay">layer 6</span></li><li><a href="def.free-group.html">自由群</a><span class="lay">layer 6</span></li><li><a href="def.free-product.html">群的自由积</a><span class="lay">layer 6</span></li><li><a href="def.group-hom.html">群同态</a><span class="lay">layer 6</span></li><li><a href="def.subgroup.html">子群</a><span class="lay">layer 6</span></li><li><a href="def.dihedral-group.html">二面体群</a><span class="lay">layer 7</span></li><li><a href="def.generated-subgroup.html">子集生成的子群</a><span class="lay">layer 7</span></li><li><a href="def.group-image.html">群同态的像</a><span class="lay">layer 7</span></li><li><a href="def.group-kernel.html">群同态的核</a><span class="lay">layer 7</span></li><li><a href="def.normal-subgroup.html">正规子群</a><span class="lay">layer 7</span></li><li><a href="ex.trivial-group.html">平凡群</a><span class="lay">layer 7</span></li><li><a href="def.automorphism-group.html">自同构群</a><span class="lay">layer 8</span></li><li><a href="def.commutator-subgroup.html">换位子群</a><span class="lay">layer 8</span></li><li><a href="def.group-normal-closure.html">群中子集的正规闭包</a><span class="lay">layer 8</span></li><li><a href="def.inner-automorphism.html">内自同构</a><span class="lay">layer 9</span></li><li><a href="def.subgroup-index.html">子群指数</a><span class="lay">layer 9</span></li><li><a href="def.quotient-group.html">商群</a><span class="lay">layer 15</span></li><li><a href="def.amalgamated-free-product.html">融合自由积</a><span class="lay">layer 16</span></li><li><a href="def.group-power.html">群的整数幂</a><span class="lay">layer 16</span></li><li><a href="def.group-presentation.html">群的生成元与关系展示</a><span class="lay">layer 16</span></li><li><a href="def.nilpotent-group.html">幂零群</a><span class="lay">layer 16</span></li><li><a href="def.abelian-group-rank.html">阿贝尔群的秩</a><span class="lay">layer 17</span></li><li><a href="def.group-order.html">群的阶与元素的阶</a><span class="lay">layer 17</span></li><li><a href="prop.group-basic.html">群的基本性质</a><span class="lay">layer 17</span></li><li><a href="thm.localization-prime-correspondence.html">局部化中的理想与素理想</a><span class="lay">layer 17</span></li><li><a href="def.p-group.html">p-群</a><span class="lay">layer 18</span></li><li><a href="prop.coset-partition.html">左右陪集的划分与对应</a><span class="lay">layer 18</span></li><li><a href="prop.generated-subgroup.html">生成子群的最小性与有限积刻画</a><span class="lay">layer 18</span></li><li><a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a><span class="lay">layer 18</span></li><li><a href="prop.subgroup-test.html">子群判据</a><span class="lay">layer 18</span></li><li><a href="def.free-group-universal.html">自由群的泛性质</a><span class="lay">layer 19</span></li><li><a href="lem.group-hom-kernel-normal.html">群同态的核是正规子群</a><span class="lay">layer 19</span></li><li><a href="lem.index-two-subgroup-normal.html">指数为二的子群正规</a><span class="lay">layer 19</span></li><li><a href="prop.automorphism-group.html">自同构群的复合与取逆</a><span class="lay">layer 19</span></li><li><a href="prop.free-product-universal.html">自由积的约化与泛性质</a><span class="lay">layer 19</span></li><li><a href="prop.group-normal-closure.html">正规闭包的共轭生成刻画</a><span class="lay">layer 19</span></li><li><a href="prop.quotient-group-construction.html">商群乘法与自然投影</a><span class="lay">layer 19</span></li><li><a href="prop.commutator-quotient-criterion.html">交换商与换位子群</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-group-universal.html">商群的泛性质</a><span class="lay">layer 20</span></li><li><a href="prop.abelianization.html">交换化</a><span class="lay">layer 21</span></li><li><a href="prop.central-series-test.html">上下中心列判据</a><span class="lay">layer 21</span></li><li><a href="prop.cyclic-automorphisms.html">有限循环群的自同构群</a><span class="lay">layer 21</span></li><li><a href="prop.cyclic-by-power-count.html">用幂方程的解数判别循环群</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-by-relations.html">按关系取商的同态分解判据</a><span class="lay">layer 21</span></li><li><a href="thm.first-iso.html">群的第一同构定理</a><span class="lay">layer 21</span></li><li><a href="prop.amalgamated-free-product-universal.html">融合自由积的泛性质</a><span class="lay">layer 22</span></li><li><a href="prop.group-presentation.html">群展示的泛性质</a><span class="lay">layer 22</span></li><li><a href="thm.finite-multiplicative-subgroup-cyclic.html">域的乘法群的有限子群是循环群</a><span class="lay">layer 22</span></li><li><a href="cor.p-group-center.html">非平凡有限 p 群的中心非平凡</a><span class="lay">layer 23</span></li><li><a href="prop.cauchy-group-order.html">Cauchy 素数阶元素定理</a><span class="lay">layer 23</span></li><li><a href="prop.dihedral-normal-form.html">二面体群的正规形</a><span class="lay">layer 23</span></li><li><a href="prop.inner-automorphism-quotient.html">内自同构群与中心商</a><span class="lay">layer 23</span></li><li><a href="prop.maximal-prime.html">极大理想是素理想</a><span class="lay">layer 23</span></li><li><a href="ex.normality-not-transitive.html">正规性不具有传递性</a><span class="lay">layer 24</span></li><li><a href="prop.abelian-rationalization.html">阿贝尔群的有理化</a><span class="lay">layer 24</span></li><li><a href="prop.finite-abelian-cyclic-factors.html">有限阿贝尔群的循环分解</a><span class="lay">layer 24</span></li><li><a href="prop.finite-p-group-nilpotent.html">有限 p 群是幂零群</a><span class="lay">layer 24</span></li><li><a href="prop.p-group-order-test.html">有限 p 群的元素阶判据</a><span class="lay">layer 24</span></li><li><a href="prop.abelian-group-rank-additivity.html">秩的可加性</a><span class="lay">layer 25</span></li><li><a href="prop.abelian-group-rank-sum.html">直和与挠群的秩</a><span class="lay">layer 25</span></li><li><a href="ex.upper-triangular-diagonal-quotient.html">上三角群模幺三角群</a><span class="lay">layer 27</span></li><li><a href="prop.finite-abelian-unit-quotient.html">有限阿贝尔群是剩余类环单位群的商</a><span class="lay">layer 42</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.free-word-reduction">在星图里打开「自由群的约化正规形」</a>　·　
+      <a href="../browse/algebra.structures.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.free-word-reduction.md">Markdown 原文</a>　·　
+      <a href="prop.free-word-reduction.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.free-word-reduction</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

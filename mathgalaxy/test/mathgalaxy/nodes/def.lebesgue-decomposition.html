@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="def.lebesgue-decomposition">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>测度的 Lebesgue 分解（Lebesgue decomposition of measures） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 μ 是可测空间 (X,mathcal M) 上的正测度， ν 是同一空间上的符号测度或复测度。若 λ,ρ 与 ν 同为符号测度或同为复测度，其和在每个可测集上有意义，并且 ν=λ+ρ, λ⊥μ, ρ≪μ, 则称这个等式为 ν 关于 μ 的 Lebesgue 分解，称 λ 为奇异部分，称 ρ 为绝对连续部分。 · English: Lebesgue decomposition of measures">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lebesgue-decomposition.html">
+<link rel="alternate" type="text/markdown" href="def.lebesgue-decomposition.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.lebesgue-decomposition.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.lebesgue-decomposition.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.lebesgue-decomposition.html">
+<link rel="alternate" hreflang="x-default" href="def.lebesgue-decomposition.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="测度的 Lebesgue 分解（Lebesgue decomposition of measures） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 μ 是可测空间 (X,mathcal M) 上的正测度， ν 是同一空间上的符号测度或复测度。若 λ,ρ 与 ν 同为符号测度或同为复测度，其和在每个可测集上有意义，并且 ν=λ+ρ, λ⊥μ, ρ≪μ, 则称这个等式为 ν 关于 μ 的 Lebesgue 分解，称 λ 为奇异部分，称 ρ 为绝对连续部分。 · English: Lebesgue decomposition of measures">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lebesgue-decomposition.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lebesgue-decomposition.html#concept","name":"Lebesgue 分解","alternateName":"Lebesgue decomposition of measures","description":"设 μ 是可测空间 (X,mathcal M) 上的正测度， ν 是同一空间上的符号测度或复测度。若 λ,ρ 与 ν 同为符号测度或同为复测度，其和在每个可测集上有意义，并且 ν=λ+ρ, λ⊥μ, ρ≪μ, 则称这个等式为 ν 关于 μ 的 Lebesgue 分解，称 λ 为奇异部分，称 ρ 为绝对连续部分。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lebesgue-decomposition.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.lebesgue-decomposition","keywords":"定义, Lebesgue 分解"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"符号测度与分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.signed.html"},{"@type":"ListItem","position":4,"name":"Lebesgue 分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lebesgue-decomposition.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.signed.html">符号测度与分解</a><span class="sep">›</span><span aria-current="page">Lebesgue 分解</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.lebesgue-decomposition.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Lebesgue 分解<span class="en" lang="en">Lebesgue decomposition of measures</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.lebesgue-decomposition">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.lebesgue-decomposition.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">测度的 Lebesgue 分解</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 27</li><li>实变函数</li><li>数学分析</li><li>符号测度与分解</li></ul>
+    <p class="idline"><code>def.lebesgue-decomposition</code> · 定义 · Lebesgue 分解</p>
+    <p class="aka"><span class="aka-k">又称</span>Lebesgue decomposition<span class="aka-s">·</span>勒贝格分解</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\mu$</span> 是<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测空间</a> <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$(X,\mathcal M)$</span></a> 上的<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">正测度</a>，<span class="mx">$\nu$</span> 是同一空间上的<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>或<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>。若 <span class="mx">$\lambda,\rho$</span> 与 <span class="mx">$\nu$</span> 同为符号测度或同为复测度，其和在每个<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a>上有意义，并且</p><div class="mx mx-d" data-mg-linked-tex="\nu=\lambda+\rho,\qquad \href{def.mutually-singular.html}{\lambda\perp\mu},\qquad \href{def.absolute-continuity.html}{\rho\ll\mu}," data-mg-part-links="[{&quot;href&quot;:&quot;def.mutually-singular.html&quot;,&quot;target&quot;:&quot;def.mutually-singular&quot;},{&quot;href&quot;:&quot;def.absolute-continuity.html&quot;,&quot;target&quot;:&quot;def.absolute-continuity&quot;}]">$$\nu=\lambda+\rho,\qquad \lambda\perp\mu,\qquad \rho\ll\mu,$$</div><p>则称这个等式为 <span class="mx">$\nu$</span> 关于 <span class="mx">$\mu$</span> 的 <strong>Lebesgue 分解</strong>，称 <span class="mx">$\lambda$</span> 为<strong>奇异部分</strong>，称 <span class="mx">$\rho$</span> 为<strong><a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续</a>部分</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.lebesgue-decomposition-restriction.html">Lebesgue 分解的限制公式与唯一性</a></section>
+<section class="sec notes"><h2>说明</h2><p>若 <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续"><span class="mx">$\nu\ll\mu$</span></a>，奇异部分为零。若 <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异"><span class="mx">$\nu\perp\mu$</span></a>，<a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续</a>部分为零。分解至多有一个，见 <a class="pn-xlink" data-xlink="prop.lebesgue-decomposition-restriction" href="prop.lebesgue-decomposition-restriction.html" title="Lebesgue 分解的限制公式与唯一性">Lebesgue 分解的限制公式与唯一性</a>。<span class="mx">$\mu$</span> 为 <span class="mx">$\sigma$</span> 有限时，<span class="mx">$\sigma$</span> 有限<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>的分解由 <a class="pn-xlink" data-xlink="thm.lebesgue-radon-nikodym" href="thm.lebesgue-radon-nikodym.html" title="Lebesgue–Radon–Nikodym 定理">Lebesgue–Radon–Nikodym 定理</a> 给出，<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>的分解由 <a class="pn-xlink" data-xlink="thm.rn-complex" href="thm.rn-complex.html" title="复测度的 Radon–Nikodym">复测度的 Radon–Nikodym</a> 给出。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\mu$</span> be a positive measure on a measurable space <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$(X,\mathcal M)$</span></a> and <span class="mx">$\nu$</span> a signed or complex measure on the same space. Suppose <span class="mx">$\lambda,\rho$</span> and <span class="mx">$\nu$</span> are all signed measures or all complex measures, the sum of the first two is well-defined on every measurable set, and</p><div class="mx mx-d" data-mg-linked-tex="\nu=\lambda+\rho,\qquad \href{def.mutually-singular.en.html}{\lambda\perp\mu},\qquad \href{def.absolute-continuity.en.html}{\rho\ll\mu}," data-mg-part-links="[{&quot;href&quot;:&quot;def.mutually-singular.en.html&quot;,&quot;target&quot;:&quot;def.mutually-singular&quot;},{&quot;href&quot;:&quot;def.absolute-continuity.en.html&quot;,&quot;target&quot;:&quot;def.absolute-continuity&quot;}]">$$\nu=\lambda+\rho,\qquad \lambda\perp\mu,\qquad \rho\ll\mu,$$</div><p>then this equation is called the <strong>Lebesgue decomposition</strong> of <span class="mx">$\nu$</span> with respect to <span class="mx">$\mu$</span>, with <span class="mx">$\lambda$</span> the <strong>singular part</strong> and <span class="mx">$\rho$</span> the <strong>absolutely continuous part</strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>If <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.en.html" title="absolutely continuous"><span class="mx">$\nu\ll\mu$</span></a>, the singular part is zero. If <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.en.html" title="mutually singular"><span class="mx">$\nu\perp\mu$</span></a>, the absolutely continuous part is zero. At most one decomposition exists; see <a class="pn-xlink" data-xlink="prop.lebesgue-decomposition-restriction" href="prop.lebesgue-decomposition-restriction.en.html" title="Restriction formulas and uniqueness of Lebesgue decomposition">Restriction formulas and uniqueness of Lebesgue decomposition</a>. When <span class="mx">$\mu$</span> is <span class="mx">$\sigma$</span>-finite, the decomposition for a <span class="mx">$\sigma$</span>-finite signed measure is given by <a class="pn-xlink" data-xlink="thm.lebesgue-radon-nikodym" href="thm.lebesgue-radon-nikodym.en.html" title="Radon-Nikodym theorem">Radon-Nikodym theorem</a>, and for a complex measure by <a class="pn-xlink" data-xlink="thm.rn-complex" href="thm.rn-complex.en.html" title="Radon–Nikodym for complex measures">Radon–Nikodym for complex measures</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.lebesgue-decomposition-restriction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.mutually-singular.html">相互奇异</a> <span class="plus">+</span> <a href="def.absolute-continuity.html">绝对连续</a> <span class="plus">+</span> <a href="def.positive-negative-null.html">正集 / 负集 / 零集</a> <span class="arrow">⟹</span> <a href="prop.lebesgue-decomposition-restriction.html">Lebesgue 分解的限制公式与唯一性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.lebesgue-decomposition-restriction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把每个可测集沿承载奇异部分的零集切开</div>
+<div data-conclusion="prop.lebesgue-decomposition-restriction"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\nu=\lambda+\rho$</span> 是 <span class="mx">$\nu$</span> 关于<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">正测度</a> <span class="mx">$\mu$</span> 的 <a class="pn-xlink" data-xlink="def.lebesgue-decomposition" href="def.lebesgue-decomposition.html" title="Lebesgue 分解">Lebesgue 分解</a>，其中 <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异"><span class="mx">$\lambda\perp\mu$</span></a>、<a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续"><span class="mx">$\rho\ll\mu$</span></a>。则存在<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <span class="mx">$T$</span>，使 <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集"><span class="mx">$\mu(T)=0$</span></a>，且 <span class="mx">$\lambda$</span> 在 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$X\setminus T$</span></a> 的每个可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上都为零。对任一这样的 <span class="mx">$T$</span> 和每个可测集 <span class="mx">$A$</span>，都有</p><div class="mx mx-d">$$\lambda(A)=\nu(A\cap T),\qquad \rho(A)=\nu(A\setminus T).$$</div><p>因此 <span class="mx">$\nu$</span> 关于 <span class="mx">$\mu$</span> 的 Lebesgue 分解至多有一个。</p></div></div>
+  <div class="proof"><p><strong>取 <span class="mx">$T$</span>。</strong> 由<a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异">相互奇异</a>的定义，有可测划分 <span class="mx">$X=S\sqcup T$</span>，使 <span class="mx">$S$</span> 是 <span class="mx">$\lambda$</span> 的<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">零集</a>，且 <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集"><span class="mx">$\mu(T)=0$</span></a>。这个 <span class="mx">$T$</span> 满足要求。</p><p><strong>限制公式。</strong> 任取满足要求的 <span class="mx">$T$</span> 和<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <span class="mx">$A$</span>。因为 <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集"><span class="mx">$\mu(A\cap T)=0$</span></a>，<a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续性</a>给出 <span class="mx">$\rho(A\cap T)=0$</span>。又 <span class="mx">$\lambda(A\setminus T)=0$</span>。于是</p><div class="mx mx-d">$$\nu(A\cap T)=\lambda(A\cap T)=\lambda(A\cap T)+\lambda(A\setminus T)=\lambda(A),$$</div><div class="mx mx-d">$$\nu(A\setminus T)=\rho(A\setminus T)=\rho(A\cap T)+\rho(A\setminus T)=\rho(A).$$</div><p><strong>唯一性。</strong> 设 <span class="mx">$\nu=\lambda'+\rho'$</span> 是另一个分解，<span class="mx">$T'$</span> 是为它取的集合。令 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$U=T\cup T'$</span></a>，则 <span class="mx">$\mu(U)=0$</span>，且 <span class="mx">$\lambda,\lambda'$</span> 在 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$X\setminus U$</span></a> 的每个可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上都为零。对两个分解都用 <span class="mx">$U$</span> 写限制公式，得 <span class="mx">$\lambda(A)=\nu(A\cap U)=\lambda'(A)$</span> 和 <span class="mx">$\rho(A)=\nu(A\setminus U)=\rho'(A)$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.lebesgue-decomposition-restriction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lebesgue-decomposition-restriction.html">Lebesgue 分解的限制公式与唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题计算一个给定的 <a class="pn-xlink" data-xlink="def.lebesgue-decomposition" href="def.lebesgue-decomposition.html" title="Lebesgue 分解">Lebesgue 分解</a>的两部分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lebesgue-decomposition-lebesgue-radon-nikodym">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理中的 <span class="mx">$\lambda$</span> 与 <span class="mx">$\rho$</span> 就是 <span class="mx">$\nu$</span> 的奇异部分与<a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续</a>部分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lebesgue-decomposition-rn-complex">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rn-complex.html">复测度的 Radon–Nikodym</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\lambda$</span> 与 <span class="mx">$f\,d\mu$</span> 组成<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>的 <a class="pn-xlink" data-xlink="def.lebesgue-decomposition" href="def.lebesgue-decomposition.html" title="Lebesgue 分解">Lebesgue 分解</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lebesgue-decomposition-rn-pointwise">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rn-pointwise.html">Radon–Nikodym 导数的点态公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示 <span class="mx">$d\nu=d\lambda+f\,dm$</span> 是关于 Lebesgue 测度的分解，<span class="mx">$f$</span> 是绝对连续部分的密度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh45-15">
+  <div class="edge-line"><span class="edge-head"><a href="prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述将对应复测度分为奇异部分与<a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续</a>部分。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.ac-lebesgue-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.absolute-continuity.html">绝对连续</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解的第二部分满足 <span class="mx">$\rho\ll\mu$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.signed-measure-lebesgue-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.signed-measure.html">符号测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被分解的 <span class="mx">$\nu$</span> 可以是<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>，此时两部分也是符号测度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complex-measure-lebesgue-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex-measure.html">复测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被分解的 <span class="mx">$\nu$</span> 可以是<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>，此时两部分也是复测度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-lebesgue-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.measure.html">测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基准 <span class="mx">$\mu$</span> 是正<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.mutually-singular-rn-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.mutually-singular.html">相互奇异</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Lebesgue 分解 <span class="mx">$\nu = \lambda + \rho$</span> 里的奇异部分要求 <span class="mx">$\lambda \perp \mu$</span>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>G. B. Folland, Real Analysis, 2nd ed., §3.2, Theorem 3.8, p. 90 and post-theorem definition, p. 91（名称及分解）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.signed-measure.html">符号测度</a><span class="lay">layer 23</span></li><li><a href="def.complex-measure.html">复测度</a><span class="lay">layer 24</span></li><li><a href="prop.measure-difference-signed.html">正测度之差构造符号测度</a><span class="lay">layer 24</span></li><li><a href="def.measure-total-variation.html">测度的全变差</a><span class="lay">layer 25</span></li><li><a href="def.positive-negative-null.html">正集 / 负集 / 零集</a><span class="lay">layer 25</span></li><li><a href="def.absolute-continuity.html">绝对连续</a><span class="lay">layer 26</span></li><li><a href="def.integral-signed-measure.html">对符号测度与复测度的积分</a><span class="lay">layer 26</span></li><li><a href="def.mutually-singular.html">相互奇异</a><span class="lay">layer 26</span></li><li><a href="prop.positive-set-closure.html">正集的封闭性</a><span class="lay">layer 26</span></li><li><a href="def.rn-derivative.html">Radon–Nikodym 导数</a><span class="lay">layer 27</span></li><li><a href="thm.hahn-decomposition.html">Hahn 分解定理</a><span class="lay">layer 27</span></li><li><a href="ex.density-abs-continuous.html">密度型测度绝对连续</a><span class="lay">layer 28</span></li><li><a href="lem.singular-or-lower-bound.html">要么奇异、要么有下界</a><span class="lay">layer 28</span></li><li><a href="prop.lebesgue-decomposition-restriction.html">Lebesgue 分解的限制公式与唯一性</a><span class="lay">layer 28</span></li><li><a href="thm.jordan-decomposition.html">Jordan 分解定理</a><span class="lay">layer 28</span></li><li><a href="prop.integral-gives-ac.html">积分给出绝对连续测度</a><span class="lay">layer 34</span></li><li><a href="prop.total-variation-basics.html">全变差的基本性质</a><span class="lay">layer 35</span></li><li><a href="prop.signed-finiteness.html">符号测度与全变差的有限性</a><span class="lay">layer 36</span></li><li><a href="prop.total-variation-null-sets.html">零集与奇异性的全变差判据</a><span class="lay">layer 36</span></li><li><a href="prop.ac-and-variations.html">绝对连续与变差</a><span class="lay">layer 37</span></li><li><a href="thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a><span class="lay">layer 37</span></li><li><a href="prop.rn-chain-rule.html">Radon–Nikodym 导数的链式法则</a><span class="lay">layer 38</span></li><li><a href="thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a><span class="lay">layer 38</span></li><li><a href="thm.rn-complex.html">复测度的 Radon–Nikodym</a><span class="lay">layer 38</span></li><li><a href="cor.ac-integral-continuity.html">积分的绝对连续性</a><span class="lay">layer 39</span></li><li><a href="cor.rn-inverse.html">互为绝对连续时导数互逆</a><span class="lay">layer 39</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.lebesgue-decomposition">在星图里打开「Lebesgue 分解」</a>　·　
+      <a href="../browse/analysis.signed.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.lebesgue-decomposition.md">Markdown 原文</a>　·　
+      <a href="def.lebesgue-decomposition.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.lebesgue-decomposition</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

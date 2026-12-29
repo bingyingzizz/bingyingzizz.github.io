@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先把两份共同因子逐点对齐 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Witt 延拓引理 + 双线性空间的等距同构 ⟹ Witt 消去定理。记 V1=U⊥ W1 、 V2=U^′⊥ W2 ，其中 W1,W2 是 W 的两份拷贝， j:W1→ W2 是指定的等距同构。给定等距同构 f:V1→ V2 ，映射 f|W1∘ j^-1 的定义域是 V2 中的非…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.witt-cancellation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.multilinear.html#proofs">多重线性与张量</a><span class="sep">›</span><span aria-current="page">imp.witt-cancellation</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.witt-cancellation</code></p>
+  <h1>先把两份共同因子逐点对齐</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.witt-extension.html">Witt 延拓引理</a> <span class="op">+</span> <a href="../nodes/def.form-isometry.html">双线性空间的等距同构</a> <span class="op">⟹</span> <a href="../nodes/thm.witt-cancellation.html">Witt 消去定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.witt-extension.html">Witt 延拓引理</a> <span class="an-en" lang="en">Witt extension lemma</span> <code>lem.witt-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$N$</span> 是有限维<a class="pn-xlink" data-xlink="def.nondegenerate-form" href="../nodes/def.nondegenerate-form.html" title="双线性型的非退化性">非退化</a>对称双线性空间，<span class="mx">$\operatorname{char}K\ne2$</span>，<span class="mx">$A\subseteq N$</span> 是非退化子空间。若 <span class="mx">$\sigma:A\to N$</span> 是到 <span class="mx">$\sigma(A)$</span> 的<a class="pn-xlink" data-xlink="def.form-isometry" href="../nodes/def.form-isometry.html" title="双线性空间的等距同构">等距</a>，则 <span class="mx">$\sigma$</span> 可延拓为 <span class="mx">$N$</span> 的等距。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.form-isometry.html">双线性空间的等距同构</a> <span class="an-en" lang="en">Isometries of bilinear spaces</span> <code>def.form-isometry</code>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\beta)$</span> 与 <span class="mx">$(W,\gamma)$</span> 是同一域上各自带有<a class="pn-xlink" data-xlink="def.bilinear-form" href="../nodes/def.bilinear-form.html" title="双线性型">双线性型</a>的<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a>。<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="../nodes/def.linear-isomorphism.html" title="线性同构">线性同构</a> <span class="mx">$f:V\to W$</span> 若满足 <span class="mx">$\gamma(fx,fy)=\beta(x,y)$</span> 对所有 <span class="mx">$x,y$</span> 成立，就称为<strong>等距同构</strong>。称 <span class="mx">$f$</span> 是到其像的等距，指 <span class="mx">$V\to f(V)$</span> 对像上的限制型是等距同构。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.witt-cancellation.html">Witt 消去定理</a> <span class="an-en" lang="en">Witt Cancellation Theorem</span> <code>thm.witt-cancellation</code>
+  <div class="an-stm"><div data-conclusion="thm.witt-cancellation"><div lang="zh-CN"><p>设 <span class="mx">$U,U^\prime,W$</span> 是同一<a class="pn-xlink" data-xlink="def.characteristic" href="../nodes/def.characteristic.html" title="域的特征">特征</a>不为二的域上的有限维<a class="pn-xlink" data-xlink="def.nondegenerate-form" href="../nodes/def.nondegenerate-form.html" title="双线性型的非退化性">非退化</a>对称双线性空间。若 <span class="mx">$U\perp W$</span> 与 <span class="mx">$U^\prime\perp W$</span> <a class="pn-xlink" data-xlink="def.form-isometry" href="../nodes/def.form-isometry.html" title="双线性空间的等距同构">等距同构</a>，则 <span class="mx">$U$</span> 与 <span class="mx">$U^\prime$</span> 等距同构。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.witt-cancellation"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$U,U^\prime,W$</span> be finite-dimensional nondegenerate symmetric bilinear spaces over the same field of characteristic different from two. If <span class="mx">$U\perp W$</span> and <span class="mx">$U^\prime\perp W$</span> are isometrically isomorphic, then <span class="mx">$U$</span> and <span class="mx">$U^\prime$</span> are isometrically isomorphic.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Aligning both copies of the common summand pointwise first</h3><div class="proof" lang="en"><p>Write <span class="mx">$V_1=U\perp W_1$</span> and <span class="mx">$V_2=U^\prime\perp W_2$</span>, where <span class="mx">$W_1,W_2$</span> are two copies of <span class="mx">$W$</span> and <span class="mx">$j:W_1\to W_2$</span> is the designated isometric isomorphism. Given an isometric isomorphism <span class="mx">$f:V_1\to V_2$</span>, the domain of <span class="mx">$f|_{W_1}\circ j^{-1}$</span> is a nondegenerate subspace of <span class="mx">$V_2$</span>, namely <span class="mx">$W_2$</span>. By Witt&#39;s extension lemma, it extends to an isometric automorphism of <span class="mx">$V_2$</span>, denoted <span class="mx">$F$</span>.</p><p>Let <span class="mx">$g=F^{-1}\circ f$</span>. For <span class="mx">$w\in W_1$</span> we have <span class="mx">$g(w)=j(w)$</span>. Since <span class="mx">$g$</span> is a pairing-preserving bijection, it sends the <a class="pn-xlink" data-xlink="def.form-orthogonal-complement" href="../nodes/def.form-orthogonal-complement.en.html" title="Orthogonal complement for a bilinear form">orthogonal complement</a> of <span class="mx">$W_1$</span> onto the orthogonal complement of <span class="mx">$W_2$</span>. The orthogonal complement on the first side is precisely <span class="mx">$U$</span>, because for a vector orthogonal to <span class="mx">$W_1$</span>, its component in <span class="mx">$W_1$</span> is orthogonal to all of <span class="mx">$W_1$</span> and hence is zero by nondegeneracy. The same holds on the other side. Thus <span class="mx">$g$</span> restricts to an isometric isomorphism from <span class="mx">$U$</span> to <span class="mx">$U^\prime$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$V_1=U\perp W_1$</span>、<span class="mx">$V_2=U^\prime\perp W_2$</span>，其中 <span class="mx">$W_1,W_2$</span> 是 <span class="mx">$W$</span> 的两份拷贝，<span class="mx">$j:W_1\to W_2$</span> 是指定的<a class="pn-xlink" data-xlink="def.form-isometry" href="../nodes/def.form-isometry.html" title="双线性空间的等距同构">等距同构</a>。给定等距同构 <span class="mx">$f:V_1\to V_2$</span>，映射 <span class="mx">$f|_{W_1}\circ j^{-1}$</span> 的定义域是 <span class="mx">$V_2$</span> 中的<a class="pn-xlink" data-xlink="def.nondegenerate-form" href="../nodes/def.nondegenerate-form.html" title="双线性型的非退化性">非退化</a>子空间 <span class="mx">$W_2$</span>。由 <a class="pn-xlink" data-xlink="lem.witt-extension" href="../nodes/lem.witt-extension.html" title="Witt 延拓引理">Witt 延拓引理</a>，它延拓为 <span class="mx">$V_2$</span> 的等距同构 <span class="mx">$F$</span>。</p><p>令 <span class="mx">$g=F^{-1}\circ f$</span>。对 <span class="mx">$w\in W_1$</span> 有 <span class="mx">$g(w)=j(w)$</span>。由于 <span class="mx">$g$</span> 是保配对的<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a>，它将 <span class="mx">$W_1$</span> 的<a class="pn-xlink" data-xlink="def.form-orthogonal-complement" href="../nodes/def.form-orthogonal-complement.html" title="双线性型的正交补">正交补</a>映到 <span class="mx">$W_2$</span> 的正交补。第一边的正交补恰为 <span class="mx">$U$</span>，因为与 <span class="mx">$W_1$</span> 正交的向量在 <span class="mx">$W_1$</span> 中的分量与整个 <span class="mx">$W_1$</span> 正交，由非退化性该分量为零。另一边同理，故 <span class="mx">$g$</span> 限制为 <span class="mx">$U$</span> 到 <span class="mx">$U^\prime$</span> 的等距同构。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.witt-cancellation">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.witt-cancellation.html#e-imp.witt-cancellation">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.multilinear.html#proofs">多重线性与张量 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.witt-cancellation.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

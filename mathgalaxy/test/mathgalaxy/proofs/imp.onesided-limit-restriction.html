@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>去心条件与单侧限制的等价 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：函数极限 + 单侧极限 ⟹ 单侧极限等价于限制定义域后的函数极限。对左侧限制的定义域 D∩(-∞,a) ，条件 0&lt;|t-a|&lt;δ 等价于 a-δ&lt;t&lt;a 。代入函数极限的定义，误差检验和单侧定义逐字等价；若极限值为无穷，使用同一个自变量范围，值域条件仍是相同的阈值判据。右侧用 a…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.onesided-limit-restriction.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real.html#proofs">实数与极限</a><span class="sep">›</span><span aria-current="page">imp.onesided-limit-restriction</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.onesided-limit-restriction</code></p>
+  <h1>去心条件与单侧限制的等价</h1>
+  <p class="pf-rel big"><a href="../nodes/def.function-limit.html">函数极限</a> <span class="op">+</span> <a href="../nodes/def.function-limit-onesided.html">单侧极限</a> <span class="op">⟹</span> <a href="../nodes/prop.onesided-limit-restriction.html">单侧极限等价于限制定义域后的函数极限</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.function-limit.html">函数极限</a> <span class="an-en" lang="en">Limit of a function</span> <code>def.function-limit</code>
+  <div class="an-stm"><p>设 <span class="mx">$f:D\to\mathbb R$</span>，<span class="mx">$x_0$</span> 是 <span class="mx">$D\subseteq\mathbb R$</span> 的<a class="pn-xlink" data-xlink="def.limit-point" href="../nodes/def.limit-point.html" title="聚点">聚点</a>，<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$L\in\mathbb R$</span></a>。称 <span class="mx">$\lim_{x\to x_0} f(x)=L$</span>，若</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.function-limit-onesided.html">单侧极限</a> <span class="an-en" lang="en">One-sided limit</span> <code>def.function-limit-onesided</code>
+  <div class="an-stm"><p>设 <span class="mx">$f:D\to\mathbb R$</span>，<span class="mx">$D\subseteq\mathbb R$</span>，<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$L\in\mathbb R$</span></a>，且 <span class="mx">$x_0$</span> 是 <span class="mx">$D\cap(-\infty,x_0)$</span> 的<a class="pn-xlink" data-xlink="def.limit-point" href="../nodes/def.limit-point.html" title="聚点">聚点</a>。<strong>左极限</strong> <span class="mx">$\lim_{x \to x_0^{-}} f(x) = L$</span> 指</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.onesided-limit-restriction.html">单侧极限等价于限制定义域后的函数极限</a> <span class="an-en" lang="en">Restriction-of-domain criterion for one-sided limits</span> <code>prop.onesided-limit-restriction</code>
+  <div class="an-stm"><div data-conclusion="prop.onesided-limit-restriction"><div lang="zh-CN"><p>设 <span class="mx">$a$</span> 是 <span class="mx">$D\cap(-\infty,a)$</span> 的<a class="pn-xlink" data-xlink="def.limit-point" href="../nodes/def.limit-point.html" title="聚点">聚点</a>。函数 <span class="mx">$f:D\to\mathbb R$</span> 在 <span class="mx">$a$</span> 的<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限">左极限</a>为 <span class="mx">$L$</span>，当且仅当 <span class="mx">$f$</span> 限制到 <span class="mx">$D\cap(-\infty,a)$</span> 后在 <span class="mx">$a$</span> 的<a class="pn-xlink" data-xlink="def.function-limit" href="../nodes/def.function-limit.html" title="函数极限">函数极限</a>为 <span class="mx">$L$</span>。右侧对偶；<span class="mx">$L$</span> 可为<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>或 <span class="mx">$\pm\infty$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.onesided-limit-restriction"><strong>Conclusion</strong><div lang="en"><p>Suppose <span class="mx">$a$</span> is an <a class="pn-xlink" data-xlink="def.limit-point" href="../nodes/def.limit-point.en.html" title="limit point">accumulation point</a> of <span class="mx">$D\cap(-\infty,a)$</span>. The <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.en.html" title="one-sided limit">left-hand limit</a> of <span class="mx">$f:D\to\mathbb R$</span> at <span class="mx">$a$</span> equals <span class="mx">$L$</span> if and only if the function <span class="mx">$f$</span> restricted to <span class="mx">$D\cap(-\infty,a)$</span> has a limit at <span class="mx">$a$</span> equal to <span class="mx">$L$</span>. The right-hand case is analogous; <span class="mx">$L$</span> may be a <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.en.html" title="real numbers">real number</a> or <span class="mx">$\pm\infty$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Equivalence of the punctured-neighborhood condition and the one-sided restriction</h3><div class="proof" lang="en"><p>On the domain restricted to the left, <span class="mx">$D\cap(-\infty,a)$</span>, the condition <span class="mx">$0&lt;|t-a|&lt;\delta$</span> is equivalent to <span class="mx">$a-\delta&lt;t&lt;a$</span>. Substitution into the definition of a <a class="pn-xlink" data-xlink="def.function-limit" href="../nodes/def.function-limit.en.html" title="limit of a function">function limit</a> makes the error test identical to the <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.en.html" title="one-sided limit">one-sided definition</a>. If the limiting value is infinite, the same range of the independent variable is used and the condition on the codomain is still the same threshold criterion. For the right-hand case use <span class="mx">$a&lt;t&lt;a+\delta$</span>; the argument is identical.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对左侧限制的定义域 <span class="mx">$D\cap(-\infty,a)$</span>，条件 <span class="mx">$0&lt;|t-a|&lt;\delta$</span> 等价于 <span class="mx">$a-\delta&lt;t&lt;a$</span>。代入<a class="pn-xlink" data-xlink="def.function-limit" href="../nodes/def.function-limit.html" title="函数极限">函数极限</a>的定义，误差检验和<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限">单侧定义</a>逐字等价；若极限值为无穷，使用同一个自变量范围，值域条件仍是相同的阈值判据。右侧用 <span class="mx">$a&lt;t&lt;a+\delta$</span>，论证完全相同。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.onesided-limit-restriction">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.onesided-limit-restriction.html#e-imp.onesided-limit-restriction">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real.html#proofs">实数与极限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.onesided-limit-restriction.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# dep.integral41-06 · definition · draft translation
+
+def.measure used by thm.termwise-integration
+
+Each term and the sum are integrated with respect to the same measure.
+
+[Chinese original](./dep.integral41-06.md)

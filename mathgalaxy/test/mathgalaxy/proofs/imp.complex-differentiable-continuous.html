@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用差商的局部有界性估计增量 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：全纯函数 + 度量空间的连续 ⟹ 复可微蕴含连续。取 M=|f'(z0)|+1 ，由差商收敛，存在 r0 使 0&lt;|h|&lt;r 时 |f(z0+h)-f(z0)|≤ M|h| 。给定 ε0 ，取 δ=min(r,ε/M) 即得连续性。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.complex-differentiable-continuous.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">imp.complex-differentiable-continuous</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.complex-differentiable-continuous</code></p>
+  <h1>用差商的局部有界性估计增量</h1>
+  <p class="pf-rel big"><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">+</span> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">⟹</span> <a href="../nodes/prop.complex-differentiable-continuous.html">复可微蕴含连续</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="an-en" lang="en">Holomorphic Function</span> <code>def.holomorphic</code>
+  <div class="an-stm"><p>复可微要求差商沿复平面中任意趋近方式都收敛到同一个<a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ">复数</a>。</p><p>设 <span class="mx">$\Omega$</span> 是复平面<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>，<span class="mx">$f: \Omega \to \mathbb{C}$</span>，<span class="mx">$z_0 \in \Omega$</span>。若极限</p><div class="mx mx-d">$$f'(z_0) := \lim_{h \to 0} \frac{f(z_0 + h) - f(z_0)}{h} \qquad (h \in \mathbb{C},\ h \ne 0,\ z_0 + h \in \Omega)$$</div><p>存在，称 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> <strong>复可微</strong>，<span class="mx">$f'(z_0)$</span> 称为 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 处的<strong>复导数</strong>。若 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 的每一点都复可微，称 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上<strong>全纯</strong>（holomorphic）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="an-en" lang="en">Continuity between metric spaces</span> <code>def.metric-continuity</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间"><span class="mx">$(X, d)$</span></a>、<span class="mx">$(Y, \rho)$</span> 是<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$f : X \to Y$</span>，<span class="mx">$x_0 \in X$</span>。</p><p>称 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，若</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0\ \exists \delta &gt; 0:\quad d(x, x_0) &lt; \delta \implies \rho(f(x), f(x_0)) &lt; \varepsilon .$$</div><p>称 <span class="mx">$f$</span> 连续，若它在每点连续。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complex-differentiable-continuous.html">复可微蕴含连续</a> <span class="an-en" lang="en">Complex differentiability implies continuity</span> <code>prop.complex-differentiable-continuous</code>
+  <div class="an-stm"><div data-conclusion="prop.complex-differentiable-continuous"><div lang="zh-CN"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内有定义，在 <span class="mx">$z_0$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">复可微</a>，则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.complex-differentiable-continuous"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$f$</span> be defined in a <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">neighborhood</a> of <span class="mx">$z_0$</span> and <a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.en.html" title="Holomorphic Function">complex differentiable</a> at <span class="mx">$z_0$</span>. Then <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.en.html" title="continuity between metric spaces">continuous</a> at <span class="mx">$z_0$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Bound the increment by local boundedness of difference quotients</h3><div class="proof" lang="en"><p>Take <span class="mx" data-mg-linked-tex="M=|\href{../nodes/def.holomorphic.en.html}{f'(z_0)}|+1" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.holomorphic.en.html&quot;,&quot;target&quot;:&quot;def.holomorphic&quot;}]">$M=|f'(z_0)|+1$</span>. Convergence of the <a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.en.html" title="Holomorphic Function">difference quotient</a> gives <span class="mx">$r&gt;0$</span> such that whenever <span class="mx">$0&lt;|h|&lt;r$</span> we have <span class="mx">$|f(z_0+h)-f(z_0)|\le M|h|$</span>. Given <span class="mx">$\varepsilon&gt;0$</span>, choose <span class="mx">$\delta=\min(r,\varepsilon/M)$</span> to obtain <a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.en.html" title="continuity between metric spaces">continuity</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$M=|f'(z_0)|+1$</span>，由<a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">差商</a>收敛，存在 <span class="mx">$r&gt;0$</span> 使 <span class="mx">$0&lt;|h|&lt;r$</span> 时 <span class="mx">$|f(z_0+h)-f(z_0)|\le M|h|$</span>。给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$\delta=\min(r,\varepsilon/M)$</span> 即得<a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续性</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.complex-differentiable-continuous">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.complex-differentiable-continuous.html#e-imp.complex-differentiable-continuous">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.complex-differentiable-continuous.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

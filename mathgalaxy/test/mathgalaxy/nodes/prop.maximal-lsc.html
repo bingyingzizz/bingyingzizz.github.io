@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>极大函数的下半连续性（Lower semicontinuity of the maximal function） · 数学星图 MathGalaxy</title>
+<meta name="description" content="若 f∈ L^1rm loc(mathbb R^n) ，则极大函数 Hf 下半连续，因而是取值于 [0,∞] 的 Borel 可测函数。 · English: Lower semicontinuity of the maximal function">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.maximal-lsc.html">
+<link rel="alternate" type="text/markdown" href="prop.maximal-lsc.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.maximal-lsc.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.maximal-lsc.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.maximal-lsc.html">
+<link rel="alternate" hreflang="x-default" href="prop.maximal-lsc.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="极大函数的下半连续性（Lower semicontinuity of the maximal function） · 数学星图 MathGalaxy">
+<meta property="og:description" content="若 f∈ L^1rm loc(mathbb R^n) ，则极大函数 Hf 下半连续，因而是取值于 [0,∞] 的 Borel 可测函数。 · English: Lower semicontinuity of the maximal function">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.maximal-lsc.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.maximal-lsc.html#concept","name":"极大函数的下半连续性","alternateName":"Lower semicontinuity of the maximal function","description":"若 f∈ L^1rm loc(mathbb R^n) ，则极大函数 Hf 下半连续，因而是取值于 [0,∞] 的 Borel 可测函数。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.maximal-lsc.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"极大函数的下半连续性"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"微分定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.differentiation.html"},{"@type":"ListItem","position":4,"name":"极大函数的下半连续性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.maximal-lsc.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.differentiation.html">微分定理</a><span class="sep">›</span><span aria-current="page">极大函数的下半连续性</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.maximal-lsc.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>极大函数的下半连续性<span class="en" lang="en">Lower semicontinuity of the maximal function</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.maximal-lsc">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.maximal-lsc.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 35</li><li>实变函数</li><li>数学分析</li><li>微分定理</li></ul>
+    <p class="idline"><code>prop.maximal-lsc</code> · 极大函数的下半连续性</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>若 <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积"><span class="mx">$f\in L^1_{\rm loc}(\mathbb R^n)$</span></a>，则<a class="pn-xlink" data-xlink="def.maximal-function" href="def.maximal-function.html" title="极大函数">极大函数</a> <span class="mx">$Hf$</span> <a class="pn-xlink" data-xlink="def.lower-semicontinuous" href="def.lower-semicontinuous.html" title="下半连续函数">下半连续</a>，因而是取值于 <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]"><span class="mx">$[0,\infty]$</span></a> 的 <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">Borel 可测</a>函数。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.maximal-function.html">极大函数</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>If <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.en.html" title="locally integrable"><span class="mx">$f\in L^1_{\rm loc}(\mathbb R^n)$</span></a>, then the <a class="pn-xlink" data-xlink="def.maximal-function" href="def.maximal-function.en.html" title="maximal function">maximal function</a> <span class="mx">$Hf$</span> is <a class="pn-xlink" data-xlink="def.lower-semicontinuous" href="def.lower-semicontinuous.en.html" title="Lower semicontinuous functions">lower semicontinuous</a>, and hence a <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.en.html" title="measurable function">measurable function</a> for the <a class="pn-xlink" data-xlink="def.borel" href="def.borel.en.html" title="Borel">Borel sigma-algebras</a>, with values in <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.en.html" title="extended real"><span class="mx">$[0,\infty]$</span></a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.maximal-theorem">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.maximal-function.html">极大函数</a> <span class="plus">+</span> <a href="lem.covering.html">覆盖引理</a> <span class="plus">+</span> <a href="thm.termwise-integration.html">逐项积分</a> <span class="plus">+</span> <a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="plus">+</span> <a href="prop.measure-basic.html">测度的基本性质</a> <span class="arrow">⟹</span> <a href="thm.maximal-theorem.html">极大定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.maximal-theorem.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限不交球族的弱型估计</div>
+<div data-conclusion="thm.maximal-theorem"><strong>结论</strong><div lang="zh-CN"><p>存在常数 <span class="mx">$C &gt; 0$</span>（只依赖维数 <span class="mx">$n$</span>），使对一切 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f \in L^1$</span></a> 与一切 <span class="mx">$\alpha &gt; 0$</span>：</p><div class="mx mx-d" data-mg-linked-tex="m(\{x : \href{def.maximal-function.html}{Hf(x)} &gt; \alpha\}) \le (C/\alpha)\cdot\href{def.integrable.html}{\int |f(x)| dx}" data-mg-part-links="[{&quot;href&quot;:&quot;def.maximal-function.html&quot;,&quot;target&quot;:&quot;def.maximal-function&quot;},{&quot;href&quot;:&quot;def.integrable.html&quot;,&quot;target&quot;:&quot;def.integrable&quot;}]">$$m(\{x : Hf(x) &gt; \alpha\}) \le (C/\alpha)\cdot\int |f(x)| dx$$</div></div></div>
+  <div class="proof"><p><strong>上水平集可测。</strong> 固定 <span class="mx">$\alpha&gt;0$</span>。由 <a class="pn-xlink" data-xlink="prop.maximal-lsc" href="prop.maximal-lsc.html" title="极大函数的下半连续性">极大函数的下半连续性</a>，</p><div class="mx mx-d" data-mg-linked-tex="E_\alpha=\{x:\href{def.maximal-function.html}{Hf(x)}&gt;\alpha\}=\bigcup_{r&gt;0}\{x:\href{def.average-operator.html}{A_r|f|(x)}&gt;\alpha\}." data-mg-part-links="[{&quot;href&quot;:&quot;def.maximal-function.html&quot;,&quot;target&quot;:&quot;def.maximal-function&quot;},{&quot;href&quot;:&quot;def.average-operator.html&quot;,&quot;target&quot;:&quot;def.average-operator&quot;}]">$$E_\alpha=\{x:Hf(x)&gt;\alpha\}=\bigcup_{r&gt;0}\{x:A_r|f|(x)&gt;\alpha\}.$$</div><p>这里右边是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>（已由<a class="pn-xlink" data-xlink="def.maximal-function" href="def.maximal-function.html" title="极大函数">极大函数</a><a class="pn-xlink" data-xlink="prop.maximal-lsc" href="prop.maximal-lsc.html" title="极大函数的下半连续性">下半连续性</a>得到），故允许<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">不可数</a>并且上水平集可测。</p><p><strong>用球覆盖。</strong> 若 <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集"><span class="mx">$m(E_\alpha)=0$</span></a>，结论成立。否则任取有限<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$0&lt;c&lt;m(E_\alpha)$</span>。对每个 <span class="mx">$x\in E_\alpha$</span>，至少有一个 <span class="mx">$r_x&gt;0$</span> 满足</p><div class="mx mx-d">$$\int_{B(x,r_x)}|f(y)|\,\mathrm dy&gt;\alpha\,m(B(x,r_x)).$$</div><p>这些球的并包含 <span class="mx">$E_\alpha$</span>，测度也大于 <span class="mx">$c$</span>。<a class="pn-xlink" data-xlink="lem.covering" href="lem.covering.html" title="覆盖引理">覆盖引理</a>给出其中有限多个两两不交的球 <span class="mx">$B_1,\ldots,B_k$</span>，使 <span class="mx">$\sum_{j=1}^k m(B_j)&gt;3^{-n}c$</span>。</p><p><strong>用不交性求和。</strong> 因各球不交，球上<a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">示性函数</a>之和至多为一。对各球上截取的非负函数用 <a class="pn-xlink" data-xlink="thm.termwise-integration" href="thm.termwise-integration.html" title="逐项积分">逐项积分</a>（有限和后补零）和 <a class="pn-xlink" data-xlink="prop.nonnegative-integral-order" href="prop.nonnegative-integral-order.html" title="非负积分的单调性与零集不变性">非负积分的单调性与零集不变性</a>，得</p><div class="mx mx-d">$$c&lt;3^n\sum_j m(B_j)&lt;\frac{3^n}{\alpha}\sum_j\int_{B_j}|f|\,\mathrm dy\le\frac{3^n}{\alpha}\|f\|_1.$$</div><p>右端有限且与 <span class="mx">$c$</span> 无关，所以 <span class="mx">$m(E_\alpha)$</span> 不可能无穷大。对所有这样的 <span class="mx">$c$</span> 取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>，得 <span class="mx">$m(E_\alpha)\le3^n\|f\|_1/\alpha$</span>。</p></div>
+  <div class="edge-note"><p>对每个有限<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$c&lt;m(E_\alpha)$</span>，<a class="pn-xlink" data-xlink="lem.covering" href="lem.covering.html" title="覆盖引理">覆盖引理</a>给出总测度大于 <span class="mx">$3^{-n}c$</span> 的有限不交球族。球族可以随 <span class="mx">$c$</span> 改变，最终的积分上界却与 <span class="mx">$c$</span> 无关。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.maximal-lsc">
+  <div class="edge-line"><span class="edge-head"><a href="lem.average-continuous.html">平均算子联合连续</a>、<a href="def.maximal-function.html">极大函数</a>、<a href="def.lower-semicontinuous.html">下半连续函数</a>、<a href="prop.lsc-borel-measurable.html">下半连续函数 Borel 可测</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.maximal-lsc.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将严格上水平集写为开集的并</div>
+<div data-conclusion="prop.maximal-lsc"><strong>结论</strong><div lang="zh-CN"><p>若 <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积"><span class="mx">$f\in L^1_{\rm loc}(\mathbb R^n)$</span></a>，则<a class="pn-xlink" data-xlink="def.maximal-function" href="def.maximal-function.html" title="极大函数">极大函数</a> <span class="mx">$Hf$</span> <a class="pn-xlink" data-xlink="def.lower-semicontinuous" href="def.lower-semicontinuous.html" title="下半连续函数">下半连续</a>，因而是取值于 <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]"><span class="mx">$[0,\infty]$</span></a> 的 <a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">Borel 可测</a>函数。</p></div></div>
+  <div class="proof"><p>对每个<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$a$</span>，由<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>定义有 <span class="mx" data-mg-linked-tex="\{\href{def.maximal-function.html}{Hf}&gt;a\}=\bigcup_{r&gt;0}\{\href{def.average-operator.html}{A_r|f|}&gt;a\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.maximal-function.html&quot;,&quot;target&quot;:&quot;def.maximal-function&quot;},{&quot;href&quot;:&quot;def.average-operator.html&quot;,&quot;target&quot;:&quot;def.average-operator&quot;}]">$\{Hf&gt;a\}=\bigcup_{r&gt;0}\{A_r|f|&gt;a\}$</span>。各项由固定半径的连续性为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，因此任意并也开，即<a class="pn-xlink" data-xlink="def.lower-semicontinuous" href="def.lower-semicontinuous.html" title="下半连续函数">下半连续</a>。由<a class="pn-xlink" data-xlink="prop.lsc-borel-measurable" href="prop.lsc-borel-measurable.html" title="下半连续函数 Borel 可测">下半连续函数的 Borel 可测性</a>即得结论。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.diff-lsc-measurable-borel">
+  <div class="edge-line"><span class="edge-head"><a href="def.borel.html">Borel σ-代数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论所称 Borel 可测指定定义域的 Borel 结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.diff-max-lsc-maximal">
+  <div class="edge-line"><span class="edge-head"><a href="def.maximal-function.html">极大函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所研究的函数是有心<a class="pn-xlink" data-xlink="def.maximal-function" href="def.maximal-function.html" title="极大函数">极大函数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.diff-max-lsc-lsc">
+  <div class="edge-line"><span class="edge-head"><a href="def.lower-semicontinuous.html">下半连续函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论为下半连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.diff-max-lsc-local">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-integrable.html">局部可积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积">局部可积</a>是<a class="pn-xlink" data-xlink="def.maximal-function" href="def.maximal-function.html" title="极大函数">极大函数</a>的定义域条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.diff-max-lsc-measurable">
+  <div class="edge-line"><span class="edge-head"><a href="def.measurable-function.html">可测函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论包含 Borel 可测性。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>G. B. Folland, Real Analysis, 2nd ed., §3.4, p. 96（引理 3.16 后的严格上水平集公式）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">24 个</span></h2><ul class="sibs"><li><a href="def.lower-semicontinuous.html">下半连续函数</a><span class="lay">layer 20</span></li><li><a href="prop.lsc-borel-measurable.html">下半连续函数 Borel 可测</a><span class="lay">layer 23</span></li><li><a href="def.lebesgue-measure-euclidean.html">欧氏空间的 Lebesgue 测度</a><span class="lay">layer 24</span></li><li><a href="def.shrinks-nicely.html">可缩族</a><span class="lay">layer 25</span></li><li><a href="def.regular-measure.html">正则 Borel 测度</a><span class="lay">layer 26</span></li><li><a href="def.locally-integrable.html">局部可积</a><span class="lay">layer 27</span></li><li><a href="def.average-operator.html">平均算子 Aᵣ</a><span class="lay">layer 28</span></li><li><a href="def.lebesgue-set.html">Lebesgue 集</a><span class="lay">layer 29</span></li><li><a href="def.maximal-function.html">极大函数</a><span class="lay">layer 29</span></li><li><a href="prop.regular-borel-euclidean.html">欧氏空间中紧集上有限的 Borel 测度正则</a><span class="lay">layer 29</span></li><li><a href="prop.lebesgue-euclidean-boxes.html">Lebesgue 测度的方盒刻画与构造</a><span class="lay">layer 32</span></li><li><a href="prop.regular-density.html">密度测度的正则性与局部可积性</a><span class="lay">layer 32</span></li><li><a href="ex.shrinking-without-volume-bound.html">相对体积退化时微分可失效</a><span class="lay">layer 33</span></li><li><a href="prop.ball-volume-scaling.html">欧氏球体积的缩放公式</a><span class="lay">layer 33</span></li><li><a href="lem.average-continuous.html">平均算子联合连续</a><span class="lay">layer 34</span></li><li><a href="lem.covering.html">覆盖引理</a><span class="lay">layer 34</span></li><li><a href="thm.differentiation-general.html">可缩族的微分定理</a><span class="lay">layer 34</span></li><li><a href="thm.maximal-theorem.html">极大定理</a><span class="lay">layer 36</span></li><li><a href="thm.lebesgue-differentiation.html">Lebesgue 微分定理</a><span class="lay">layer 37</span></li><li><a href="cor.maximal-dominates.html">极大函数几乎处处控制原函数</a><span class="lay">layer 38</span></li><li><a href="thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a><span class="lay">layer 38</span></li><li><a href="prop.L1-signed.html">L¹(ν) 与全变差</a><span class="lay">layer 39</span></li><li><a href="thm.rn-pointwise.html">Radon–Nikodym 导数的点态公式</a><span class="lay">layer 39</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.maximal-lsc">在星图里打开「极大函数的下半连续性」</a>　·　
+      <a href="../browse/analysis.differentiation.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.maximal-lsc.md">Markdown 原文</a>　·　
+      <a href="prop.maximal-lsc.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.maximal-lsc</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

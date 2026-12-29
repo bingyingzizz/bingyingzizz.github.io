@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>将和旋转到非负实轴上 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：复数域与模的乘法性 ⟹ 模长的三角不等式。记 S=∑k zk 。若 S=0 ，右边非负，且等号要求每个模都为零，此时可取 u=1 。若 S≠0 ，令 u=S/|S| 。由模的乘法性和共轭公式， |u|=1 ， bar u S=|S| 。于是 |S|=∑kRe(bar u zk)≤∑…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.complex-triangle.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">imp.complex-triangle</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.complex-triangle</code></p>
+  <h1>将和旋转到非负实轴上</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.complex-field.html">复数域与模的乘法性</a> <span class="op">⟹</span> <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complex-field.html">复数域与模的乘法性</a> <span class="an-en" lang="en">The field of complex numbers and multiplicativity of the modulus</span> <code>prop.complex-field</code>
+  <div class="an-stm"><p>按<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>对定义的 <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a> 是<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>，<span class="mx">$i^2=-1$</span>，映射 <span class="mx">$a\mapsto(a,0)$</span> 是 <span class="mx">$\mathbb R\to\mathbb C$</span> 的<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a><a class="pn-xlink" data-xlink="def.ring-hom" href="../nodes/def.ring-hom.html" title="环同态">域同态</a>。对任意 <span class="mx">$z,w\in\mathbb C$</span>，</p><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.complex.html}{\overline{zw}}=\bar z\bar w,\quad z\bar z=|z|^2,\quad \href{../nodes/def.complex.html}{|zw|}=|z|\,|w|." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.complex.html&quot;,&quot;target&quot;:&quot;def.complex&quot;},{&quot;href&quot;:&quot;../nodes/def.complex.html&quot;,&quot;target&quot;:&quot;def.complex&quot;}]">$$\overline{zw}=\bar z\bar w,\quad z\bar z=|z|^2,\quad |zw|=|z|\,|w|.$$</div><p>当 <span class="mx">$z\ne0$</span> 时，<span class="mx">$z^{-1}=\bar z/|z|^2$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <span class="an-en" lang="en">Triangle Inequality for Moduli</span> <code>prop.complex-triangle</code>
+  <div class="an-stm"><div data-conclusion="prop.complex-triangle"><div lang="zh-CN"><p>若 <span class="mx">$z_1,\ldots,z_n\in\mathbb C$</span>，则</p><div class="mx mx-d">$$\left|\sum_{k=1}^n z_k\right|\le\sum_{k=1}^n|z_k|.$$</div><p>等号成立当且仅当存在 <span class="mx">$|u|=1$</span> 和非负<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$t_1,\ldots,t_n$</span>，使每个 <span class="mx">$z_k=t_k u$</span>。特别地，所有项为零时也取等号。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.complex-triangle"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx">$z_1,\ldots,z_n\in\mathbb C$</span>, then</p><div class="mx mx-d">$$\left|\sum_{k=1}^n z_k\right|\le\sum_{k=1}^n|z_k|.$$</div><p>Equality holds if and only if there exist a complex number u satisfying <span class="mx">$|u|=1$</span> and nonnegative <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.en.html" title="real numbers">real numbers</a> <span class="mx">$t_1,\ldots,t_n$</span> such that each <span class="mx">$z_k=t_k u$</span>. In particular, equality also holds if all terms are zero.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Rotate the sum to the nonnegative real axis</h3><div class="proof" lang="en"><p>Write <span class="mx">$S=\sum_k z_k$</span>. If <span class="mx">$S=0$</span> the right side is nonnegative, with equality requiring every modulus to be zero; take <span class="mx">$u=1$</span>. If <span class="mx">$S\ne0$</span> set <span class="mx">$u=S/|S|$</span>. By multiplicativity of modulus and the conjugation formula, <span class="mx">$|u|=1$</span>, <span class="mx">$\bar u S=|S|$</span>. Thus</p><div class="mx mx-d">$$|S|=\sum_k\operatorname{Re}(\bar u z_k)\le\sum_k|\bar u z_k|=\sum_k|z_k|.$$</div><p>For <span class="mx">$w=a+bi$</span>, <span class="mx">$a\le\sqrt{a^2+b^2}$</span>, with equality exactly when <span class="mx">$b=0$</span> and <span class="mx">$a\ge0$</span>. The difference of each term above is nonnegative, so equality of sums holds exactly when every <span class="mx">$\bar u z_k$</span> is a nonnegative real number. Denote them <span class="mx">$t_k$</span> to get <span class="mx">$z_k=t_k u$</span>. Conversely if this representation holds, <span class="mx">$|S|=|\sum_k t_k u|=\sum_k t_k=\sum_k|z_k|$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$S=\sum_k z_k$</span>。若 <span class="mx">$S=0$</span>，右边非负，且等号要求每个模都为零，此时可取 <span class="mx">$u=1$</span>。若 <span class="mx">$S\ne0$</span>，令 <span class="mx">$u=S/|S|$</span>。由<a class="pn-xlink" data-xlink="prop.complex-field" href="../nodes/prop.complex-field.html" title="复数域与模的乘法性">模的乘法性</a>和<a class="pn-xlink" data-xlink="prop.complex-field" href="../nodes/prop.complex-field.html" title="复数域与模的乘法性">共轭公式</a>，<span class="mx">$|u|=1$</span>，<span class="mx">$\bar u S=|S|$</span>。于是</p><div class="mx mx-d">$$|S|=\sum_k\operatorname{Re}(\bar u z_k)\le\sum_k|\bar u z_k|=\sum_k|z_k|.$$</div><p>对 <span class="mx">$w=a+bi$</span>，<span class="mx">$a\le\sqrt{a^2+b^2}$</span>，等号恰在 <span class="mx">$b=0$</span> 且 <span class="mx">$a\ge0$</span> 时成立。上式每项的差非负，故总和取等当且仅当各 <span class="mx">$\bar u z_k$</span> 都是非负<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>。记它们为 <span class="mx">$t_k$</span> 就有 <span class="mx">$z_k=t_k u$</span>。反之若有这种写法，则 <span class="mx">$|S|=|\sum_k t_k u|=\sum_k t_k=\sum_k|z_k|$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.complex-triangle">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.complex-triangle.html#e-imp.complex-triangle">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.complex-triangle.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

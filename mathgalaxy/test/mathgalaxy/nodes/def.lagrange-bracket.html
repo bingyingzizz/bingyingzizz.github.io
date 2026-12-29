@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="def.lagrange-bracket">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lagrange 括号与辛形式的坐标矩阵（Lagrange Bracket） · 数学星图 MathGalaxy</title>
+<meta name="description" content="给定 Darboux 坐标 z=(q1,…,qn,p1,…,pn) 和另一组局部坐标 u=(u1,…,u2n) 。Lagrange 括号是辛形式在 u 坐标下的分量 Lab=[ua,ub]=ω(∂ua,∂ub)=∑i((∂ qi)/(∂ ua)(∂ pi)/(∂ ub)-(∂ pi)/(∂ ua)(∂ qi)/(… · English: Lagrange Bracket">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lagrange-bracket.html">
+<link rel="alternate" type="text/markdown" href="def.lagrange-bracket.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.lagrange-bracket.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.lagrange-bracket.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.lagrange-bracket.html">
+<link rel="alternate" hreflang="x-default" href="def.lagrange-bracket.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Lagrange 括号与辛形式的坐标矩阵（Lagrange Bracket） · 数学星图 MathGalaxy">
+<meta property="og:description" content="给定 Darboux 坐标 z=(q1,…,qn,p1,…,pn) 和另一组局部坐标 u=(u1,…,u2n) 。Lagrange 括号是辛形式在 u 坐标下的分量 Lab=[ua,ub]=ω(∂ua,∂ub)=∑i((∂ qi)/(∂ ua)(∂ pi)/(∂ ub)-(∂ pi)/(∂ ua)(∂ qi)/(… · English: Lagrange Bracket">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lagrange-bracket.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lagrange-bracket.html#concept","name":"Lagrange 括号","alternateName":"Lagrange Bracket","description":"给定 Darboux 坐标 z=(q1,…,qn,p1,…,pn) 和另一组局部坐标 u=(u1,…,u2n) 。Lagrange 括号是辛形式在 u 坐标下的分量 Lab=[ua,ub]=ω(∂ua,∂ub)=∑i((∂ qi)/(∂ ua)(∂ pi)/(∂ ub)-(∂ pi)/(∂ ua)(∂ qi)/(…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lagrange-bracket.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.lagrange-bracket","keywords":"定义, 微分几何, Lagrange 括号, 经典力学, 辛"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"辛流形与 Hamilton 力学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.symplectic.html"},{"@type":"ListItem","position":4,"name":"Lagrange 括号","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lagrange-bracket.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.symplectic.html">辛流形与 Hamilton 力学</a><span class="sep">›</span><span aria-current="page">Lagrange 括号</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.lagrange-bracket.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Lagrange 括号<span class="en" lang="en">Lagrange Bracket</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.lagrange-bracket">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.lagrange-bracket.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Lagrange 括号与辛形式的坐标矩阵</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 34</li><li>微分几何</li><li>辛流形与 Hamilton 力学</li></ul>
+    <p class="idline"><code>def.lagrange-bracket</code> · 定义 · 微分几何 · Lagrange 括号 · 经典力学 · 辛</p>
+    <p class="aka"><span class="aka-k">又称</span>拉格朗日括号</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>给定 <a class="pn-xlink" data-xlink="thm.darboux" href="thm.darboux.html" title="Darboux 定理">Darboux 坐标</a> <span class="mx">$z=(q_1,\ldots,q_n,p_1,\ldots,p_n)$</span> 和另一组<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">局部坐标</a> <span class="mx">$u=(u_1,\ldots,u_{2n})$</span>。<strong>Lagrange 括号</strong>是<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>在 <span class="mx">$u$</span> 坐标下的分量</p><div class="mx mx-d">$$L_{ab}=[u_a,u_b]=\omega(\partial_{u_a},\partial_{u_b})=\sum_i\left(\frac{\partial q_i}{\partial u_a}\frac{\partial p_i}{\partial u_b}-\frac{\partial p_i}{\partial u_a}\frac{\partial q_i}{\partial u_b}\right).$$</div>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.lagrange-poisson-matrices.html">Lagrange 与 Poisson 括号矩阵</a></section>
+<section class="sec notes"><h2>说明</h2><p>坐标方向由整组 <span class="mx">$u$</span> 确定，所以这个分量不能直接当作两个任意函数之间的代数运算。与 <a class="pn-xlink" data-xlink="def.poisson-bracket" href="def.poisson-bracket.html" title="Poisson 括号">Poisson 括号</a>的关系见 <a class="pn-xlink" data-xlink="prop.lagrange-poisson-matrices" href="prop.lagrange-poisson-matrices.html" title="Lagrange 与 Poisson 括号矩阵">Lagrange 与 Poisson 括号矩阵</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Given <a class="pn-xlink" data-xlink="thm.darboux" href="thm.darboux.en.html" title="Darboux’s Theorem">Darboux coordinates</a> <span class="mx">$z=(q_1,\ldots,q_n,p_1,\ldots,p_n)$</span> and another system of <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.en.html" title="Chart">local coordinates</a> <span class="mx">$u=(u_1,\ldots,u_{2n})$</span>, the <strong>Lagrange bracket</strong> is the component of the <a class="pn-xlink" data-xlink="def.symplectic-form" href="def.symplectic-form.en.html" title="Symplectic Form">symplectic form</a> in the coordinates <span class="mx">$u$</span>:</p><div class="mx mx-d">$$L_{ab}=[u_a,u_b]=\omega(\partial_{u_a},\partial_{u_b})=\sum_i\left(\frac{\partial q_i}{\partial u_a}\frac{\partial p_i}{\partial u_b}-\frac{\partial p_i}{\partial u_a}\frac{\partial q_i}{\partial u_b}\right).$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>The coordinate directions are determined by the entire system <span class="mx">$u$</span>, so this component cannot directly be regarded as an algebraic operation on two arbitrary functions. For its relationship with the <a class="pn-xlink" data-xlink="def.poisson-bracket" href="def.poisson-bracket.en.html" title="Poisson Bracket">Poisson bracket</a>, see <a class="pn-xlink" data-xlink="prop.lagrange-poisson-matrices" href="prop.lagrange-poisson-matrices.en.html" title="Lagrange and Poisson bracket matrices as negative inverses">Lagrange and Poisson bracket matrices as negative inverses</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.lagrange-bracket">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.poisson-laws.html">Poisson 括号的运算律</a> <span class="plus">+</span> <a href="thm.darboux.html">Darboux 定理</a> <span class="plus">+</span> <a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="arrow">⟹</span> <a href="prop.lagrange-poisson-matrices.html">Lagrange 与 Poisson 括号矩阵</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.lagrange-bracket.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用坐标变换矩阵计算两种括号的乘积</div>
+<div data-conclusion="prop.lagrange-poisson-matrices"><strong>结论</strong><div lang="zh-CN"><p>给定 <a class="pn-xlink" data-xlink="thm.darboux" href="thm.darboux.html" title="Darboux 定理">Darboux 坐标</a> <span class="mx">$z=(q_1,\ldots,q_n,p_1,\ldots,p_n)$</span> 和另一组<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">局部坐标</a> <span class="mx">$u=(u_1,\ldots,u_{2n})$</span>。令 <a class="pn-xlink" data-xlink="def.lagrange-bracket" href="def.lagrange-bracket.html" title="Lagrange 括号"><span class="mx">$L_{ab}=[u_a,u_b]$</span></a>，<a class="pn-xlink" data-xlink="def.poisson-bracket" href="def.poisson-bracket.html" title="Poisson 括号"><span class="mx">$P_{ab}=\{u_a,u_b\}$</span></a>，则 <span class="mx">$LP=-I$</span>，即 <span class="mx">$L=-P^{-1}$</span>。当且仅当 <span class="mx">$L$</span> 等于<a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基">标准辛矩阵</a> <span class="mx">$J_0=\left(\begin{smallmatrix}0&amp;I_n\\-I_n&amp;0\end{smallmatrix}\right)$</span> 时，<span class="mx">$u$</span> 也是 Darboux 坐标。</p></div></div>
+  <div class="proof"><p>二形式在一组坐标下的矩阵指以 <span class="mx">$\omega(\partial_{z_i},\partial_{z_j})$</span> 为 <span class="mx">$(i,j)$</span> 元的矩阵。在 <a class="pn-xlink" data-xlink="thm.darboux" href="thm.darboux.html" title="Darboux 定理">Darboux 坐标</a> <span class="mx">$z$</span> 下，它就是 <a class="pn-xlink" data-xlink="def.symplectic-basis" href="def.symplectic-basis.html" title="辛基"><span class="mx">$J_0$</span></a>。令 <span class="mx">$A$</span> 的 <span class="mx">$(a,i)$</span> 元为 <span class="mx">$\partial u_a/\partial z_i$</span>。两组都是坐标，故 <span class="mx">$A$</span> 可逆。由<a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">链式法则</a>，<span class="mx">$\partial_{u_a}=\sum_i(A^{-1})_{ia}\,\partial_{z_i}$</span>，故 <span class="mx">$L=(A^{-1})^{\mathsf T}J_0A^{-1}$</span>。<a class="pn-xlink" data-xlink="prop.poisson-laws" href="prop.poisson-laws.html" title="Poisson 括号的运算律">Poisson 括号的坐标公式</a>写成 <span class="mx">$\{f,g\}=\sum_{i,j}\frac{\partial f}{\partial z_i}(J_0)_{ij}\frac{\partial g}{\partial z_j}$</span>，取 <span class="mx">$f=u_a,\ g=u_b$</span> 得 <span class="mx">$P=AJ_0A^{\mathsf T}$</span>。因 <span class="mx">$J_0^2=-I$</span>，两式相乘即得 <span class="mx">$LP=-I$</span>。按 Darboux 坐标的定义，<span class="mx">$u$</span> 是 Darboux 坐标当且仅当<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>在 <span class="mx">$u$</span> 下的矩阵为 <span class="mx">$J_0$</span>，即 <span class="mx">$L=J_0$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.lb-matrices">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lagrange-poisson-matrices.html">Lagrange 与 Poisson 括号矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把各坐标对的 <a class="pn-xlink" data-xlink="def.lagrange-bracket" href="def.lagrange-bracket.html" title="Lagrange 括号">Lagrange 括号</a>排成矩阵，再与 <a class="pn-xlink" data-xlink="def.poisson-bracket" href="def.poisson-bracket.html" title="Poisson 括号">Poisson 括号</a>矩阵比较。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.lb-symplectic">
+  <div class="edge-line"><span class="edge-head"><a href="def.symplectic-manifold.html">辛流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在新坐标的两个坐标向量场上计算<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>，所得分量就是 Lagrange 括号。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>H. Goldstein, C. Poole and J. Safko, Classical Mechanics, 3rd ed., §9.5, p. 393, Eqs. (9.80)–(9.83)（书中用花括号表示 Lagrange 括号，方括号表示 Poisson 括号）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">13 个</span></h2><ul class="sibs"><li><a href="def.symplectic-manifold.html">辛流形</a><span class="lay">layer 33</span></li><li><a href="def.hamiltonian-vector-field.html">Hamilton 向量场</a><span class="lay">layer 34</span></li><li><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a><span class="lay">layer 34</span></li><li><a href="def.poisson-bracket.html">Poisson 括号</a><span class="lay">layer 35</span></li><li><a href="prop.symplectic-volume.html">辛体积形式</a><span class="lay">layer 35</span></li><li><a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a><span class="lay">layer 40</span></li><li><a href="prop.lagrangian-graph.html">Lagrange 图判据</a><span class="lay">layer 41</span></li><li><a href="thm.darboux.html">Darboux 定理</a><span class="lay">layer 43</span></li><li><a href="prop.hamilton-flow.html">Hamilton 方程与 Liouville 定理</a><span class="lay">layer 44</span></li><li><a href="prop.poisson-conservation.html">Poisson 括号与守恒量</a><span class="lay">layer 45</span></li><li><a href="prop.poisson-laws.html">Poisson 括号的运算律</a><span class="lay">layer 45</span></li><li><a href="prop.lagrange-poisson-matrices.html">Lagrange 与 Poisson 括号矩阵</a><span class="lay">layer 46</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.lagrange-bracket">在星图里打开「Lagrange 括号」</a>　·　
+      <a href="../browse/diffgeom.symplectic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.lagrange-bracket.md">Markdown 原文</a>　·　
+      <a href="def.lagrange-bracket.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.lagrange-bracket</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

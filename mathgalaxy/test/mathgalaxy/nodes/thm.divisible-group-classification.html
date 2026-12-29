@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可除阿贝尔群的直和分解与重数（Direct sum decomposition and multiplicities of divisible abelian groups） · 数学星图 MathGalaxy</title>
+<meta name="description" content="以下采用 def.prufer-group 的记号。设 D 是阿贝尔群，记 Cp^∞=mathbb Z[1/p]/mathbb Z 。则 D 可除当且仅当它有直和分解 D≅mathbb Q^(I)⊕⨁p∈ℙCp^∞^(Jp). 其中 ℙ 为全体素数的集合。 各重数唯一确定。 |Jp| 是 D[p]=ker(p:D… · English: Direct sum decomposition and multiplicities of divisible abelian groups">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.divisible-group-classification.html">
+<link rel="alternate" type="text/markdown" href="thm.divisible-group-classification.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.divisible-group-classification.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.divisible-group-classification.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.divisible-group-classification.html">
+<link rel="alternate" hreflang="x-default" href="thm.divisible-group-classification.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="可除阿贝尔群的直和分解与重数（Direct sum decomposition and multiplicities of divisible abelian groups） · 数学星图 MathGalaxy">
+<meta property="og:description" content="以下采用 def.prufer-group 的记号。设 D 是阿贝尔群，记 Cp^∞=mathbb Z[1/p]/mathbb Z 。则 D 可除当且仅当它有直和分解 D≅mathbb Q^(I)⊕⨁p∈ℙCp^∞^(Jp). 其中 ℙ 为全体素数的集合。 各重数唯一确定。 |Jp| 是 D[p]=ker(p:D… · English: Direct sum decomposition and multiplicities of divisible abelian groups">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.divisible-group-classification.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.divisible-group-classification.html#concept","name":"可除群分类","alternateName":"Direct sum decomposition and multiplicities of divisible abelian groups","description":"以下采用 def.prufer-group 的记号。设 D 是阿贝尔群，记 Cp^∞=mathbb Z[1/p]/mathbb Z 。则 D 可除当且仅当它有直和分解 D≅mathbb Q^(I)⊕⨁p∈ℙCp^∞^(Jp). 其中 ℙ 为全体素数的集合。 各重数唯一确定。 |Jp| 是 D[p]=ker(p:D…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.divisible-group-classification.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"可除群, Prüfer 群, 直和"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"内射模与可除群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.injective.html"},{"@type":"ListItem","position":4,"name":"可除群分类","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.divisible-group-classification.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.injective.html">内射模与可除群</a><span class="sep">›</span><span aria-current="page">可除群分类</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.divisible-group-classification.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>可除群分类<span class="en" lang="en">Direct sum decomposition and multiplicities of divisible abelian groups</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.divisible-group-classification">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.divisible-group-classification.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">可除阿贝尔群的直和分解与重数</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 40</li><li>同调代数</li><li>内射模与可除群</li></ul>
+    <p class="idline"><code>thm.divisible-group-classification</code> · 可除群 · Prüfer 群 · 直和</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>以下采用 <a class="pn-xlink" data-xlink="def.prufer-group" href="def.prufer-group.html" title="Prüfer p-群">Prüfer p-群</a> 的记号。设 <span class="mx">$D$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，记 <a class="pn-xlink" data-xlink="ex.divisible-groups" href="ex.divisible-groups.html" title="可除群的例子"><span class="mx">$C_{p^\infty}=\mathbb Z[1/p]/\mathbb Z$</span></a>。则 <span class="mx">$D$</span> <a class="pn-xlink" data-xlink="def.divisible-group" href="def.divisible-group.html" title="可除群">可除</a>当且仅当它有<a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">直和</a>分解</p><div class="mx mx-d">$$D\cong\mathbb Q^{(I)}\oplus\bigoplus_{p\in\mathbb{P}}C_{p^\infty}^{(J_p)}.$$</div><p>其中 <a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数"><span class="mx">$\mathbb{P}$</span></a> 为全体<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>的集合。 各重数唯一确定。<span class="mx">$|J_p|$</span> 是 <span class="mx">$D[p]=\ker(p:D\to D)$</span> 在 <a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.html" title="有限域"><span class="mx">$\mathbb F_p$</span></a> 上的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>，<span class="mx">$|I|$</span> 是 <span class="mx">$D$</span> 模去<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠子群</a>后在 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 上的维数。</p>
+  </section>
+
+  
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Use the notation of <a class="pn-xlink" data-xlink="def.prufer-group" href="def.prufer-group.en.html" title="Prüfer p-group">Prüfer p-group</a>. Let <span class="mx">$D$</span> be an <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a>, and set <a class="pn-xlink" data-xlink="ex.divisible-groups" href="ex.divisible-groups.en.html" title="Divisible Groups"><span class="mx">$C_{p^\infty}=\mathbb Z[1/p]/\mathbb Z$</span></a>. Then <span class="mx">$D$</span> is <a class="pn-xlink" data-xlink="def.divisible-group" href="def.divisible-group.en.html" title="Divisible Group">divisible</a> if and only if it has a direct sum decomposition</p><div class="mx mx-d">$$D\cong\mathbb Q^{(I)}\oplus\bigoplus_{p\in\mathbb{P}}C_{p^\infty}^{(J_p)}.$$</div><p>where <a class="pn-xlink" data-xlink="def.prime" href="def.prime.en.html" title="prime number"><span class="mx">$\mathbb{P}$</span></a> is the set of all <a class="pn-xlink" data-xlink="def.prime" href="def.prime.en.html" title="prime number">primes</a>. The multiplicities are uniquely determined. The cardinal <span class="mx">$|J_p|$</span> is the <a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.en.html" title="Dimension of a vector space">dimension</a> of <span class="mx">$D[p]=\ker(p:D\to D)$</span> over <a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.en.html" title="Finite field"><span class="mx">$\mathbb F_p$</span></a>; <span class="mx">$|I|$</span> is the dimension of <span class="mx">$D$</span> modulo its torsion subgroup over <a class="pn-xlink" data-xlink="def.rat" href="def.rat.en.html" title="rationals"><span class="mx">$\mathbb Q$</span></a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.divisible-group-classification">
+  <div class="edge-line"><span class="edge-head"><a href="def.divisible-group.html">可除群</a>、<a href="thm.vsbasis.html">基扩充定理</a>、<a href="prop.prufer-realizations-divisible.html">Prüfer 群的模型与可除性</a>、<a href="thm.pid-injective-divisible.html">内射等价于可除</a>、<a href="prop.injective-splitting.html">内射的单射可裂</a>、<a href="thm.dimension.html">维数良定义</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.divisible-group-classification.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">延长素数阶基向量，分裂出全部挠元</div>
+<div data-conclusion="thm.divisible-group-classification"><strong>结论</strong><div lang="zh-CN"><p>以下采用 <a class="pn-xlink" data-xlink="def.prufer-group" href="def.prufer-group.html" title="Prüfer p-群">Prüfer p-群</a> 的记号。设 <span class="mx">$D$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，记 <a class="pn-xlink" data-xlink="ex.divisible-groups" href="ex.divisible-groups.html" title="可除群的例子"><span class="mx">$C_{p^\infty}=\mathbb Z[1/p]/\mathbb Z$</span></a>。则 <span class="mx">$D$</span> <a class="pn-xlink" data-xlink="def.divisible-group" href="def.divisible-group.html" title="可除群">可除</a>当且仅当它有<a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">直和</a>分解</p><div class="mx mx-d">$$D\cong\mathbb Q^{(I)}\oplus\bigoplus_{p\in\mathbb{P}}C_{p^\infty}^{(J_p)}.$$</div><p>其中 <a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数"><span class="mx">$\mathbb{P}$</span></a> 为全体<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>的集合。 各重数唯一确定。<span class="mx">$|J_p|$</span> 是 <span class="mx">$D[p]=\ker(p:D\to D)$</span> 在 <a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.html" title="有限域"><span class="mx">$\mathbb F_p$</span></a> 上的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>，<span class="mx">$|I|$</span> 是 <span class="mx">$D$</span> 模去<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠子群</a>后在 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 上的维数。</p></div></div>
+  <div class="proof"><p><strong>从<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>阶元素出发。</strong> 设 <span class="mx">$D$</span> <a class="pn-xlink" data-xlink="def.divisible-group" href="def.divisible-group.html" title="可除群">可除</a>。对每个素数 <span class="mx">$p$</span>，<span class="mx">$D[p]$</span> 上的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>乘法经模 <span class="mx">$p$</span> 下降为域作用。按 <a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a> 取基 <span class="mx">$(x_{pj,1})_{j\in J_p}$</span>，由<a class="pn-xlink" data-xlink="def.divisible-group" href="def.divisible-group.html" title="可除群">可除性</a>递取 <span class="mx">$px_{pj,k+1}=x_{pj,k}$</span>。于是 <span class="mx">$x_{pj,k}$</span> 的阶为 <span class="mx">$p^k$</span>。把 <span class="mx">$a/p^k+\mathbb Z$</span> 送到 <span class="mx">$a x_{pj,k}$</span>，同一层改代表或把分母升高一层都不改变像。各层映射单，故每条链给出一个 <a class="pn-xlink" data-xlink="def.prufer-group" href="def.prufer-group.html" title="Prüfer p-群">Prüfer</a> <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p><p>将这些映射相加，得到外直和 <span class="mx">$S=\bigoplus_p C_{p^\infty}^{(J_p)}$</span> 到 <span class="mx">$D$</span> 的同态。若核有非零元，其阶为某个有限整数 <span class="mx">$n&gt;1$</span>，取素因子 <span class="mx">$p\mid n$</span> 并乘以 <span class="mx">$n/p$</span>，便得到核中阶为 <span class="mx">$p$</span> 的元素。但 <span class="mx">$S[p]$</span> 仅由各个 <span class="mx">$p$</span> 分量中的 <span class="mx">$1/p+\mathbb Z$</span> 生成，它们的像恰好是 <span class="mx">$D[p]$</span> 的一组基，矛盾。故可将 <span class="mx">$S$</span> 看作 <span class="mx">$D$</span> 的子群。</p><p><strong>分裂与<a class="pn-xlink" data-xlink="def.torsion-free-module" href="def.torsion-free-module.html" title="无挠模">无挠</a>部分。</strong> 由 <a class="pn-xlink" data-xlink="prop.prufer-realizations-divisible" href="prop.prufer-realizations-divisible.html" title="Prüfer 群的模型与可除性">Prüfer 群的模型与可除性</a>，每个直和项可除。直和中的元素只有有限个非零分量，逐分量取原像并在其余位置填零，故 <span class="mx">$S$</span> 可除。由 <a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="thm.pid-injective-divisible.html" title="内射等价于可除">内射等价于可除</a> 与 <a class="pn-xlink" data-xlink="prop.injective-splitting" href="prop.injective-splitting.html" title="内射的单射可裂">内射的单射可裂</a>，<span class="mx">$D=S\oplus V$</span>。投影把 <span class="mx">$D$</span> 中的除法传到 <span class="mx">$V$</span>，故 <span class="mx">$V$</span> 可除。各 <span class="mx">$D[p]$</span> 都在 <span class="mx">$S$</span> 中，故 <span class="mx">$V$</span> 没有素数阶元素，由前面的降阶论证也没有非零<a class="pn-xlink" data-xlink="def.torsion-element" href="def.torsion-element.html" title="挠元">挠元</a>。因此 <span class="mx">$S$</span> 恰为 <span class="mx">$D$</span> 的<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠子群</a>。</p><p>在 <span class="mx">$V$</span> 上每个非零整数乘法都可逆。定义 <span class="mx">$(a/b)v$</span> 为 <span class="mx">$bw=av$</span> 的唯一解 <span class="mx">$w$</span>。换分数表示时同乘两个分母即可验证解相同。加法与乘法公理同样在清除分母后归结为整数模公理。于是 <span class="mx">$V$</span> 是有理<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，取基便得 <span class="mx">$V\cong\mathbb Q^{(I)}$</span>。</p><p>反向时 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 的非零整数乘法可逆，Prüfer 群可除已证；由同一有限支撑论证，每个这样的直和都可除。群<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>保持 <span class="mx">$D[p]$</span> 和挠子群，在对应的向量空间上也保持标量乘法。由 <a class="pn-xlink" data-xlink="thm.dimension" href="thm.dimension.html" title="维数良定义">维数良定义</a>，这些维数与基的选择无关，所以重数由群本身确定。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.vector-space-dimension-for-divisible-group-classification">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space-dimension.html">向量空间的维数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各类直和项的重数由有理<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>与 <span class="mx">$\mathbb F_p$</span>-<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">向量空间的维数</a>给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.divclass-div">
+  <div class="edge-line"><span class="edge-head"><a href="def.divisible-group.html">可除群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分类的对象是每个非零<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>乘法均满的<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.divclass-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-constructions.html">模的直积、直和与标量限制</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解取<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模的外直和，允许任意集合重数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.divclass-torsion">
+  <div class="edge-line"><span class="edge-head"><a href="def.torsion-submodule.html">挠子模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>重数 <span class="mx">$|I|$</span> 在模去全体挠元组成的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>之后计算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.divclass-ab">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group.html">阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分类的对象和分解都在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>中取。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q20-prufer-group-divisible-group-classification">
+  <div class="edge-line"><span class="edge-head"><a href="def.prufer-group.html">Prüfer p-群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>直和中的每个 p-分量都是 Prüfer <a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Ali Nesin, Basic Algebra (draft, January 24, 2004), §24.2, Theorem 24.2.3, p. 134（分类陈述，证明由本站给出）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.divisible-module.html">可除模</a><span class="lay">layer 9</span></li><li><a href="def.divisible-group.html">可除群</a><span class="lay">layer 10</span></li><li><a href="def.injective-module.html">内射模</a><span class="lay">layer 10</span></li><li><a href="def.coinduced-module.html">余诱导模</a><span class="lay">layer 11</span></li><li><a href="ex.fg-ideal-test-not-injective.html">有限生成理想检验不足以判定内射</a><span class="lay">layer 11</span></li><li><a href="prop.injective-divisible.html">内射模可除</a><span class="lay">layer 11</span></li><li><a href="thm.baer-criterion.html">内射的理想判据</a><span class="lay">layer 11</span></li><li><a href="cor.baer-noetherian.html">左诺特环上的 Baer 判据</a><span class="lay">layer 12</span></li><li><a href="thm.pid-injective-divisible.html">内射等价于可除</a><span class="lay">layer 13</span></li><li><a href="def.rational-mod-integer-group.html">有理数模整数群</a><span class="lay">layer 16</span></li><li><a href="def.character-module.html">特征模（代数特征对偶）</a><span class="lay">layer 17</span></li><li><a href="ex.divisible-not-injective.html">可除但不内射的模</a><span class="lay">layer 17</span></li><li><a href="prop.divisible-quotient.html">可除群的商</a><span class="lay">layer 17</span></li><li><a href="def.prufer-group.html">Prüfer p-群</a><span class="lay">layer 18</span></li><li><a href="prop.qz-divisible-injective.html">有理数模整数群可除且内射</a><span class="lay">layer 18</span></li><li><a href="prop.character-cogenerator.html">特征标分离点</a><span class="lay">layer 19</span></li><li><a href="prop.coinduction-adjunction.html">标量限制与余诱导的伴随</a><span class="lay">layer 19</span></li><li><a href="prop.prufer-decomposition.html">Prüfer 群分解</a><span class="lay">layer 21</span></li><li><a href="prop.injective-splitting.html">内射的单射可裂</a><span class="lay">layer 22</span></li><li><a href="thm.mod-enough-injectives.html">足够多内射对象</a><span class="lay">layer 22</span></li><li><a href="thm.mod-enough-projectives.html">足够多投射对象</a><span class="lay">layer 22</span></li><li><a href="prop.projective-module-summand.html">投射模的直和项判据</a><span class="lay">layer 23</span></li><li><a href="thm.pid-projective-free.html">PID 上投射即自由</a><span class="lay">layer 24</span></li><li><a href="thm.pid-fg-module-equivalences.html">PID 上有限生成模的自由性判据</a><span class="lay">layer 28</span></li><li><a href="prop.prufer-realizations-divisible.html">Prüfer 群的模型与可除性</a><span class="lay">layer 39</span></li><li><a href="ex.divisible-groups.html">可除群的例子</a><span class="lay">layer 40</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.divisible-group-classification">在星图里打开「可除群分类」</a>　·　
+      <a href="../browse/hom.injective.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.divisible-group-classification.md">Markdown 原文</a>　·　
+      <a href="thm.divisible-group-classification.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.divisible-group-classification</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

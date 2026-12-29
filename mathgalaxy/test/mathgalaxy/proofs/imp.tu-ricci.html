@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在单位正交基中利用曲率张量的反对称性缩并 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Ricci 曲率 + 曲率张量的对称性 + Gauss 曲率 ⟹ 二维 Ricci 曲率。二维的计算。 取 g -单位正交基 e1,e2 ，于是 det(gij) = 1 、 K = R1221 。由定义 Rij = ∑k⟨ R(ek,ei)ej,ek⟩ ，逐项算： R11 = ⟨…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.tu-ricci.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.tu-ricci</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-ricci</code></p>
+  <h1>在单位正交基中利用曲率张量的反对称性缩并</h1>
+  <p class="pf-rel big"><a href="../nodes/def.ricci-curvature.html">Ricci 曲率</a> <span class="op">+</span> <a href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a> <span class="op">+</span> <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="op">⟹</span> <a href="../nodes/prop.ricci-surface.html">二维 Ricci 曲率</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ricci-curvature.html">Ricci 曲率</a> <span class="an-en" lang="en">Ricci Curvature and Scalar Curvature</span> <code>def.ricci-curvature</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把曲率张量<a class="pn-xlink" data-xlink="def.tensor-contraction" href="../nodes/def.tensor-contraction.html" title="缩并">缩并</a>一次得到 Ricci 曲率、再缩并一次得到数量曲率 —— 这两个更粗的量才是 Einstein 方程里出现的对象。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a> <span class="an-en" lang="en">Symmetries of the Curvature Tensor</span> <code>prop.curvature-tensor-symmetries</code>
+  <div class="an-stm"><p>设 <span class="mx">$(M,g)$</span> 是<a class="pn-xlink" data-xlink="def.riemannian-manifold" href="../nodes/def.riemannian-manifold.html" title="黎曼流形">黎曼流形</a>，令 <span class="mx">$\nabla$</span> 为 <span class="mx">$g$</span> 的 <a class="pn-xlink" data-xlink="def.levi-civita-connection" href="../nodes/def.levi-civita-connection.html" title="Levi-Civita 联络">Levi-Civita 联络</a>，曲率算子 <span class="mx">$R(X,Y)Z = \nabla_{X}\nabla_{Y}Z-\nabla_{Y}\nabla_{X}Z-\nabla_{[X,Y]}Z$</span>，分量 <span class="mx">$R_{ijk\ell} = \langle R(\partial_{i},\partial_{j})\partial_{k},\partial_{\ell}\rangle$</span>（约定与 <a class="pn-xlink" data-xlink="def.curvature-tensor" href="../nodes/def.curvature-tensor.html" title="Riemann 曲率张量">Riemann 曲率张量</a>、<a class="pn-xlink" data-xlink="def.gauss-curvature" href="../nodes/def.gauss-curvature.html" title="Gauss 曲率">Gauss 曲率</a> 相同）。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="an-en" lang="en">Gaussian Curvature</span> <code>def.gauss-curvature</code>
+  <div class="an-stm"><p>设曲面度量至少为 <span class="mx">$C^2$</span>。曲面 <span class="mx">$S$</span> 在点 <span class="mx">$p$</span> 的<strong>高斯曲率</strong>由<a class="pn-xlink" data-xlink="def.curvature-tensor" href="../nodes/def.curvature-tensor.html" title="Riemann 曲率张量">曲率张量</a>定义为</p><div class="mx mx-d" data-mg-linked-tex="K(p) = \frac{\langle \href{../nodes/def.curvature-tensor.html}{R(\partial_{1},\partial_{2})\partial_{2}},\partial_{1}\rangle}{\href{../nodes/def.determinant.html}{\det(g_{ij})}} = \frac{\href{../nodes/def.curvature-tensor.html}{R_{1221}}}{g_{11}g_{22}-g_{12}^{2}}," data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.curvature-tensor.html&quot;,&quot;target&quot;:&quot;def.curvature-tensor&quot;},{&quot;href&quot;:&quot;../nodes/def.determinant.html&quot;,&quot;target&quot;:&quot;def.determinant&quot;},{&quot;href&quot;:&quot;../nodes/def.curvature-tensor.html&quot;,&quot;target&quot;:&quot;def.curvature-tensor&quot;}]">$$K(p) = \frac{\langle R(\partial_{1},\partial_{2})\partial_{2},\partial_{1}\rangle}{\det(g_{ij})} = \frac{R_{1221}}{g_{11}g_{22}-g_{12}^{2}},$$</div><p>（<span class="mx">$1,2$</span> 是局部坐标指标）。在<a class="pn-xlink" data-xlink="def.orthonormal-basis-algebraic" href="../nodes/def.orthonormal-basis-algebraic.html" title="代数标准正交基">单位正交标架</a> <span class="mx">$e_{1},e_{2}$</span> 下它退化为</p><div class="mx mx-d" data-mg-linked-tex="K = \langle \href{../nodes/def.curvature-tensor.html}{R(e_{1},e_{2})e_{2}},e_{1}\rangle ." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.curvature-tensor.html&quot;,&quot;target&quot;:&quot;def.curvature-tensor&quot;}]">$$K = \langle R(e_{1},e_{2})e_{2},e_{1}\rangle .$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ricci-surface.html">二维 Ricci 曲率</a> <span class="an-en" lang="en">Ricci curvature and scalar curvature of surfaces</span> <code>prop.ricci-surface</code>
+  <div class="an-stm"><div data-conclusion="prop.ricci-surface"><div lang="zh-CN"><p>在二维 <a class="pn-xlink" data-xlink="def.riemannian-manifold" href="../nodes/def.riemannian-manifold.html" title="黎曼流形">Riemann 流形</a>上，设 <span class="mx">$K$</span> 为 <a class="pn-xlink" data-xlink="def.gauss-curvature" href="../nodes/def.gauss-curvature.html" title="Gauss 曲率">Gauss 曲率</a>，<span class="mx">$S$</span> 为<a class="pn-xlink" data-xlink="def.ricci-curvature" href="../nodes/def.ricci-curvature.html" title="Ricci 曲率">数量曲率</a>，则 <span class="mx">$\operatorname{Ric}=K g$</span> 且 <span class="mx">$S=2K$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.ricci-surface"><strong>Conclusion</strong><div lang="en"><p>On a two-dimensional Riemannian manifold, let <span class="mx">$K$</span> denote Gauss curvature and <span class="mx">$S$</span> scalar curvature. Then <span class="mx">$\operatorname{Ric}=K g$</span> and <span class="mx">$S=2K$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Contracting the curvature tensor in an orthonormal basis using its antisymmetries</h3><div class="proof" lang="en"><p><strong>Computation in dimension two.</strong> Choose a <span class="mx">$g$</span>-orthonormal basis <span class="mx">$e_{1},e_{2}$</span>, so <span class="mx">$\det(g_{ij}) = 1$</span> and <span class="mx">$K = R_{1221}$</span>. By definition <span class="mx">$R_{ij} = \sum_{k}\langle R(e_{k},e_{i})e_{j},e_{k}\rangle$</span>, calculate term by term:</p><div class="mx mx-d">$$R_{11} = \langle R(e_{2},e_{1})e_{1},e_{2}\rangle = R_{2112} = R_{1221} = K ,$$</div><p>(the intermediate steps use the two antisymmetries: <span class="mx">$R_{2112} = -R_{1212} = R_{1221}$</span>).</p><p>Similarly <span class="mx">$R_{22} = K$</span>; also <span class="mx">$R_{12} = \sum_{k}\langle R(e_{k},e_{1})e_{2},e_{k}\rangle = 0$</span>, since for <span class="mx">$k = 1$</span> the first pair of indices coincide and for <span class="mx">$k = 2$</span> the second pair coincide. Exchanging the basis vectors gives zero for the other off-diagonal entry.</p><p>Hence</p><div class="mx mx-d">$$R_{ij} = K\,g_{ij},\qquad S = g^{ij}R_{ij} = 2K .$$</div></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>二维的计算。</strong> 取 <span class="mx">$g$</span>-单位正交基 <span class="mx">$e_{1},e_{2}$</span>，于是 <span class="mx">$\det(g_{ij}) = 1$</span>、<span class="mx">$K = R_{1221}$</span>。由定义 <span class="mx">$R_{ij} = \sum_{k}\langle R(e_{k},e_{i})e_{j},e_{k}\rangle$</span>，逐项算：</p><div class="mx mx-d">$$R_{11} = \langle R(e_{2},e_{1})e_{1},e_{2}\rangle = R_{2112} = R_{1221} = K ,$$</div><p>（中间两步用两次反称性：<span class="mx">$R_{2112} = -R_{1212} = R_{1221}$</span>）。</p><p>同理 <span class="mx">$R_{22} = K$</span>；而 <span class="mx">$R_{12} = \sum_{k}\langle R(e_{k},e_{1})e_{2},e_{k}\rangle = 0$</span>，因为 <span class="mx">$k = 1$</span> 时第一对指标相同、<span class="mx">$k = 2$</span> 时后一对指标相同。交换两个基向量，另一非对角项同样为零。</p><p>于是</p><div class="mx mx-d">$$R_{ij} = K\,g_{ij},\qquad S = g^{ij}R_{ij} = 2K .$$</div></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-ricci">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ricci-surface.html#e-imp.tu-ricci">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-ricci.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

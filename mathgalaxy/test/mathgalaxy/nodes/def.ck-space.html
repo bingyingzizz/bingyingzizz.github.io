@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C(K,E) 与一致度量（the space of continuous functions with the uniform metric） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K 为拓扑空间， (E,d) 为度量空间，记 C(K, E) 为从 K 到 E 的所有连续映射构成的集合。当 K 紧时，在这个集合上定义一致度量 Δ(f, g) := supx ∈ K d(f(x), g(x)) . 仍设 K 紧。若 E 赋范且 d 由该范数诱导，则 Δ(f,g)=|f-g|∞ ，其中 |f… · English: the space of continuous functions with the uniform metric">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ck-space.html">
+<link rel="alternate" type="text/markdown" href="def.ck-space.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.ck-space.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.ck-space.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.ck-space.html">
+<link rel="alternate" hreflang="x-default" href="def.ck-space.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="C(K,E) 与一致度量（the space of continuous functions with the uniform metric） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K 为拓扑空间， (E,d) 为度量空间，记 C(K, E) 为从 K 到 E 的所有连续映射构成的集合。当 K 紧时，在这个集合上定义一致度量 Δ(f, g) := supx ∈ K d(f(x), g(x)) . 仍设 K 紧。若 E 赋范且 d 由该范数诱导，则 Δ(f,g)=|f-g|∞ ，其中 |f… · English: the space of continuous functions with the uniform metric">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ck-space.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ck-space.html#concept","name":"C(K,E)","alternateName":"the space of continuous functions with the uniform metric","description":"设 K 为拓扑空间， (E,d) 为度量空间，记 C(K, E) 为从 K 到 E 的所有连续映射构成的集合。当 K 紧时，在这个集合上定义一致度量 Δ(f, g) := supx ∈ K d(f(x), g(x)) . 仍设 K 紧。若 E 赋范且 d 由该范数诱导，则 Δ(f,g)=|f-g|∞ ，其中 |f…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ck-space.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.ck-space","keywords":"泛函分析, 连续函数空间"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"C(K) 与 Stone–Weierstrass","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.ck.html"},{"@type":"ListItem","position":4,"name":"C(K,E)","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.ck-space.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.ck.html">C(K) 与 Stone–Weierstrass</a><span class="sep">›</span><span aria-current="page">C(K,E)</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.ck-space.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>C(K,E)<span class="en" lang="en">the space of continuous functions with the uniform metric</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.ck-space">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.ck-space.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full"><span class="mx">$C(K,E)$</span> 与一致度量</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 22</li><li>泛函分析</li><li>C(K) 与 Stone–Weierstrass</li></ul>
+    <p class="idline"><code>def.ck-space</code> · 泛函分析 · 连续函数空间</p>
+    <p class="aka"><span class="aka-k">又称</span>连续函数空间<span class="aka-s">·</span>C(K)<span class="aka-s">·</span>一致度量</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$K$</span> 为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$(E,d)$</span> 为<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，记 <span class="mx">$C(K, E)$</span> 为从 <span class="mx">$K$</span> 到 <span class="mx">$E$</span> 的所有<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>构成的集合。当 <span class="mx">$K$</span> 紧时，在这个集合上定义一致度量</p><div class="mx mx-d">$$\Delta(f, g) := \sup_{x \in K} d\bigl(f(x), g(x)\bigr) .$$</div><p>仍设 <span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>。若 <span class="mx">$E$</span> <a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范</a>且 <span class="mx">$d$</span> 由该<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>诱导，则 <span class="mx">$\Delta(f,g)=\|f-g\|_\infty$</span>，其中 <span class="mx">$\|f\|_\infty=\sup_{x\in K}\|f(x)\|$</span>。当 <span class="mx">$K=\emptyset$</span> 时，非负数中的空上确界取 <span class="mx">$0$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a> · <a href="thm.ck-complete.html">C(K,E) 完备</a></section>
+<section class="sec notes"><h2>说明</h2><p>当 <span class="mx">$K$</span> 为空时，函数空间只有一个元素。若定义域不紧，上确界可能为无穷大。例如在实轴上取恒等函数和零函数，它们的逐点<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离</a>没有统一上界。紧定义域上距离的有限性及其与<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>的关系见 <a class="pn-xlink" data-xlink="prop.ck-uniform-metric" href="prop.ck-uniform-metric.html" title="连续映射空间的一致度量">连续映射空间的一致度量</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$K$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and <span class="mx">$(E,d)$</span> a <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">metric space</a>. Write <span class="mx">$C(K, E)$</span> for the set of all <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous maps</a> from <span class="mx">$K$</span> to <span class="mx">$E$</span>. When <span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">is compact</a>, define the uniform metric on this set by</p><div class="mx mx-d">$$\Delta(f, g) := \sup_{x \in K} d\bigl(f(x), g(x)\bigr) .$$</div><p>Still assume <span class="mx">$K$</span> compact. If <span class="mx">$E$</span> is <a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.en.html" title="Normed Space">normed</a> and <span class="mx">$d$</span> is induced by the <a class="pn-xlink" data-xlink="def.norm" href="def.norm.en.html" title="norm and normed space">norm</a>, then <span class="mx">$\Delta(f,g)=\|f-g\|_\infty$</span>, where <span class="mx">$\|f\|_\infty=\sup_{x\in K}\|f(x)\|$</span>. When <span class="mx">$K=\emptyset$</span>, take <span class="mx">$0$</span> as the supremum of the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> of nonnegative numbers.</p><h3>Notes <span class="abs-state">draft</span></h3><p>When <span class="mx">$K$</span> is empty, the function space has exactly one element. If the domain is not compact, the supremum may be infinite. For instance, the identity and the zero function on the real line have no uniform upper bound on their pointwise distances. For finiteness of the distance on compact domains and its relation to <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">uniform convergence</a>, see <a class="pn-xlink" data-xlink="prop.ck-uniform-metric" href="prop.ck-uniform-metric.en.html" title="uniform metric on a space of continuous maps">uniform metric on a space of continuous maps</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ck-uniform-metric">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.metric-space.html">距离空间</a> <span class="plus">+</span> <a href="def.compact.html">紧</a> <span class="plus">+</span> <a href="def.continuous-map.html">连续映射</a> <span class="plus">+</span> <a href="def.uniform-convergence.html">一致收敛</a> <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="arrow">⟹</span> <a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.ck-uniform-metric.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">连续映射空间的一致度量</div>
+<div data-conclusion="prop.ck-uniform-metric"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>，<span class="mx">$(E,d)$</span> 为<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，则 <span class="mx">$\Delta(f,g)=\sup_{x\in K}d(f(x),g(x))$</span> 在 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$C(K,E)$</span></a> 上是有限值度量，其中 <span class="mx">$f_n$</span> 收敛到 <span class="mx">$f$</span> 当且仅当<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a> <span class="mx">$x\mapsto d(f_n(x),f(x))$</span> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到零。若 <span class="mx">$E$</span> 是赋范空间且距离来自该<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>，则 <span class="mx">$\|f\|_\infty=\sup_{x\in K}\|f(x)\|$</span> 是诱导该度量的范数。</p></div></div>
+  <div class="proof"><p>空定义域时按约定<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离</a>为零，结论成立。否则由三角不等式，</p><div class="mx mx-d">$$|d(f(x),g(x))-d(f(y),g(y))|\le d(f(x),f(y))+d(g(x),g(y)),$$</div><p>故左边所比较的距离函数连续。其值小于正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>递增并覆盖 <span class="mx">$K$</span>，<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>给出统一上界。逐点三角不等式取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>即得度量三角不等式，对称性显然，距离为零等价于逐点相等。 若 <span class="mx">$\Delta(f_n,f)&lt;\varepsilon$</span>，则每一点的距离都小于 <span class="mx">$\varepsilon$</span>。反之，若各点距离均小于 <span class="mx">$\varepsilon/2$</span>，则上确界至多 <span class="mx">$\varepsilon/2&lt;\varepsilon$</span>，故两种收敛等价。<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范</a>情形下 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$\|f\|_\infty=\Delta(f,0)$</span></a>，齐次性由逐点齐次性得到，三角不等式由逐点估计后取上确界得到。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fa-ck-banach">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.complete.html">完备</a> <span class="plus">+</span> <a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a> <span class="plus">+</span> <a href="def.banach-space.html">Banach 空间</a> <span class="plus">+</span> <a href="def.continuous-map.html">连续映射</a> <span class="arrow">⟹</span> <a href="thm.ck-complete.html">C(K,E) 完备</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.fa-ck-banach.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">一致度量的完备性来自 <span class="mx">$E$</span> 的完备性</div>
+<div data-conclusion="thm.ck-complete"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 是紧<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$(E,d)$</span> 是完备度量空间。则 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$(C(K,E),\Delta)$</span></a> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>。特别地，若 <span class="mx">$E$</span> 是 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>且 <span class="mx">$d$</span> 由范数诱导，则 <span class="mx">$C(K,E)$</span> 配<a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)">一致范数</a>是 Banach 空间。</p></div></div>
+  <div class="proof"><p>空定义域上只有一个函数，结论成立。设 <span class="mx">$K$</span> 非空，<span class="mx">$(f_n)$</span> 是 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$(C(K,E), \Delta)$</span></a> 中的 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>。对每个 <span class="mx">$x\in K$</span>，有 <span class="mx">$d(f_n(x),f_m(x))\le\Delta(f_n,f_m)$</span>。因 <span class="mx">$E$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>，可定义 <span class="mx">$f(x)=\lim_n f_n(x)$</span>。</p><p>给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$N$</span> 使 <span class="mx">$m,n\ge N$</span> 时 <span class="mx">$\Delta(f_n,f_m)&lt;\varepsilon/2$</span>。固定 <span class="mx">$n\ge N$</span> 和 <span class="mx">$x$</span>，在 <span class="mx">$d(f_n(x),f_m(x))&lt;\varepsilon/2$</span> 中令 <span class="mx">$m\to\infty$</span>，得 <span class="mx">$d(f_n(x),f(x))\le\varepsilon/2$</span>。同一个 <span class="mx">$N$</span> 对所有 <span class="mx">$x$</span> 有效，因此距离函数 <span class="mx">$x\mapsto d(f_n(x),f(x))$</span> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到零。</p><p>固定 <span class="mx">$x\in K$</span>。先选 <span class="mx">$n$</span> 使每点的误差都小于 <span class="mx">$\varepsilon/3$</span>，再由 <span class="mx">$f_n$</span> 连续取 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，使其中每个 <span class="mx">$y$</span> 都满足 <span class="mx">$d(f_n(x),f_n(y))&lt;\varepsilon/3$</span>。由<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">三角不等式</a>，<span class="mx">$d(f(x),f(y))&lt;\varepsilon$</span>。于是 <span class="mx">$f\in C(K,E)$</span>，对前面的统一估计取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>，得到 <span class="mx">$\Delta(f_n,f)\to0$</span>。若 <span class="mx">$E$</span> 是 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，一致度量由一致范数诱导，故所得赋范空间也完备。</p></div>
+  <div class="edge-note"><p>先逐点取极限，再利用与点无关的误差界证明连续性。确认极限函数仍在<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>空间中后，就得到该空间内的收敛。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">15</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.chaus-banach-rhom-uses-ck-space">
+  <div class="edge-line"><span class="edge-head"><a href="ex.chaus-banach-rhom.html">紧空间对实 Banach 空间的导出 Hom</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>右端连续函数空间用上确界距离，其范数拓扑决定凝聚态化后的测试截面。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ck-space-uniform-limit-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>当定义域紧时，实值连续函数的一致距离就是差的上确界<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-integral-norm-ck">
+  <div class="edge-line"><span class="edge-head"><a href="ex.continuous-integral-norm.html">连续函数的积分范数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>的定义域都是闭区间上的实值连续函数空间，第一种范数给出一致距离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ck-equi-functions">
+  <div class="edge-line"><span class="edge-head"><a href="def.equicontinuous.html">等度连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数族由同一<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>上的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>组成，逐点条件不要求定义域紧。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ck-uequi-functions">
+  <div class="edge-line"><span class="edge-head"><a href="def.uniformly-equicontinuous.html">一致等度连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对同一对度量空间之间的连续映射族，一致等度连续要求对每个给定的正误差，族中所有映射在定义域各点共用一个控制半径，不要求定义域紧。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ck-equi-compact-functions">
+  <div class="edge-line"><span class="edge-head"><a href="thm.equicontinuous-uniform.html">等度连续与一致等度连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数族中的所有映射都从同一个紧<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>取值于同一个度量空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa-ck-space-to-subalgebra-separating">
+  <div class="edge-line"><span class="edge-head"><a href="def.subalgebra-separating.html">子代数与分离点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在同一紧空间上逐点相加、数乘和相乘，结果仍是连续函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa-ck-space-to-closed-subalgebra-lattice">
+  <div class="edge-line"><span class="edge-head"><a href="lem.closed-subalgebra-lattice.html">闭子代数是格</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在连续实函数空间的一致范数下取极限，并逐点比较函数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa-ck-space-to-stone-weierstrass">
+  <div class="edge-line"><span class="edge-head"><a href="thm.stone-weierstrass.html">Stone–Weierstrass 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标空间是全体连续实函数，误差按差函数的绝对值取上确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa-ck-space-to-stone-weierstrass-complex">
+  <div class="edge-line"><span class="edge-head"><a href="thm.stone-weierstrass-complex.html">Stone–Weierstrass（复情形）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标空间是全体连续复函数，误差按差函数的模取上确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ck-space-to-ck-uniform-metric">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取同一紧空间上所有到 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>作为一致距离的定义域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-ck-complete">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ck-complete.html">C(K,E) 完备</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>完备性是对 <span class="mx">$\Delta$</span> 这个一致度量说的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-ck-bernstein">
+  <div class="edge-line"><span class="edge-head"><a href="thm.bernstein-approximation.html">Bernstein 多项式逼近</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「<span class="mx">$\|B_n f - f\|_\infty \to 0$</span>」里的 <span class="mx">$\|\cdot\|_\infty$</span> 就是 <span class="mx">$C[0,1]$</span> 上的一致范数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.arzela-ascoli-general-uses-ck-space">
+  <div class="edge-line"><span class="edge-head"><a href="thm.arzela-ascoli-general.html">广义 Arzelà–Ascoli</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里用一致距离衡量<a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.html" title="全有界">全有界</a>性。定义域只需紧，因为两个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>的逐点距离是连续实函数，在紧空间上有界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ck-weierstrass-space">
+  <div class="edge-line"><span class="edge-head"><a href="thm.weierstrass-polynomial-approximation.html">Weierstrass 多项式逼近定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逼近误差由连续函数空间的上确界范数度量。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.compact-ck-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact.html">紧</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数的公共定义域取紧空间 <span class="mx">$K$</span>，为<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>的有界性提供条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-ck-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-space.html">距离空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在值域 <span class="mx">$E$</span> 中测量同一点处两个函数值的距离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-ck-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-map.html">连续映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只收录把值域<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>拉回为 <span class="mx">$K$</span> 中开集的映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.norm-ck-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.norm.html">范数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>值域带<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>时，取各点函数值的范数的上确界，得到一致范数。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. R. Munkres, Topology, 2nd ed., §43, pp. 267–268（取紧定义域上连续函数的上确界距离）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">14 个</span></h2><ul class="sibs"><li><a href="def.equicontinuous.html">等度连续</a><span class="lay">layer 23</span></li><li><a href="def.subalgebra-separating.html">子代数与分离点</a><span class="lay">layer 23</span></li><li><a href="def.uniformly-equicontinuous.html">一致等度连续</a><span class="lay">layer 23</span></li><li><a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a><span class="lay">layer 23</span></li><li><a href="prop.uniform-equicontinuity-pointwise.html">一致等度连续蕴含等度连续</a><span class="lay">layer 24</span></li><li><a href="thm.arzela-ascoli-general.html">广义 Arzelà–Ascoli</a><span class="lay">layer 24</span></li><li><a href="thm.ck-complete.html">C(K,E) 完备</a><span class="lay">layer 24</span></li><li><a href="thm.equicontinuous-uniform.html">等度连续与一致等度连续</a><span class="lay">layer 24</span></li><li><a href="thm.bernstein-approximation.html">Bernstein 多项式逼近</a><span class="lay">layer 30</span></li><li><a href="lem.closed-subalgebra-lattice.html">闭子代数是格</a><span class="lay">layer 31</span></li><li><a href="thm.weierstrass-polynomial-approximation.html">Weierstrass 多项式逼近定理</a><span class="lay">layer 31</span></li><li><a href="thm.stone-weierstrass.html">Stone–Weierstrass 定理</a><span class="lay">layer 32</span></li><li><a href="thm.stone-weierstrass-complex.html">Stone–Weierstrass（复情形）</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.ck-space">在星图里打开「C(K,E)」</a>　·　
+      <a href="../browse/fa.ck.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.ck-space.md">Markdown 原文</a>　·　
+      <a href="def.ck-space.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.ck-space</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分离给出空集，外延保证唯一性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：分离公理模式 + 外延公理 ⟹ 空集存在。取任意集合 a （一阶逻辑的论域非空，故这样的 a 存在；在 ZF 中也可由无穷公理提供）。 取公式 φ (x) :≡ ( x ≠ x ) ，它是矛盾式。分离公理模式给出集合 B = { x ∈ a : x ≠ x } 对任意 x ， x…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.sep-to-empty.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.construct.html#proofs">集合的构造</a><span class="sep">›</span><span aria-current="page">imp.sep-to-empty</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sep-to-empty</code></p>
+  <h1>分离给出空集，外延保证唯一性</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">+</span> <a href="../nodes/ax.ext.html">外延公理</a> <span class="op">⟹</span> <a href="../nodes/thm.empty.html">空集存在</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.sep.html">分离公理模式</a> <span class="an-en" lang="en">Separation schema</span> <code>ax.sep</code>
+  <div class="an-stm"><p>对<a class="pn-xlink" data-xlink="def.first-order-language" href="../nodes/def.first-order-language.html" title="一阶语言">集合论语言</a>的每个<a class="pn-xlink" data-xlink="def.formula" href="../nodes/def.formula.html" title="公式">公式</a> <span class="mx">$\varphi (x, p)$</span>（其中 <span class="mx">$p$</span> 表示任意有限个参数，<span class="mx">$A,B$</span> 取不出现于公式中的新变元），下面是一条公理：</p><div class="mx mx-d">$$\forall p \forall A \exists B \forall x [ x \in B \leftrightarrow  ( x \in A \wedge  \varphi(x, p) ) ]$$</div><p>这样的 <span class="mx">$B$</span> 是 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。由<a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.html" title="外延公理">外延公理</a>，它是唯一的，记作 <span class="mx">$B = \{ x \in A : \varphi (x, p) \}$</span>。这组公理也称「子集公理」。</p></div></li><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.ext.html">外延公理</a> <span class="an-en" lang="en">Extensionality</span> <code>ax.ext</code>
+  <div class="an-stm"><p>集合由它的元素唯一决定：</p><div class="mx mx-d">$$\forall A \forall B [ \forall x ( x \in A \leftrightarrow  x \in B ) \to A = B ]$$</div><p>反方向（<span class="mx">$A = B \to$</span> 元素完全相同）由等词逻辑自动成立，所以常写成 <span class="mx">$\leftrightarrow$</span>。 这条公理保证了「用条件刻画集合」时结果是唯一的，因此 <span class="mx">$\{ x \in A : \varphi (x) \}$</span> 这种写法不会产生歧义。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.empty.html">空集存在</a> <span class="an-en" lang="en">The empty set exists</span> <code>thm.empty</code>
+  <div class="an-stm"><div data-conclusion="thm.empty"><div lang="zh-CN"><p>存在一个不含任何元素的集合：</p><div class="mx mx-d">$$\exists B \forall x ( x \notin B )$$</div><p>由<a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.html" title="外延公理">外延公理</a>，这样的 <span class="mx">$B$</span> 唯一，记作 <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅"><span class="mx">$\emptyset$</span></a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.empty"><strong>Conclusion</strong><div lang="en"><p>There exists a set with no elements:</p><div class="mx mx-d">$$\exists B \forall x ( x \notin B )$$</div><p>By the Axiom of Extensionality such a <span class="mx">$B$</span> is unique; it is written <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set"><span class="mx">$\emptyset$</span></a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Separation gives the empty set and Extensionality gives uniqueness</h3><div class="proof" lang="en"><p>Take any set <span class="mx">$a$</span> (the domain of first-order logic is nonempty, so such an <span class="mx">$a$</span> exists; in ZF the axiom of infinity can also supply one).</p><p>Take the <a class="pn-xlink" data-xlink="def.formula" href="../nodes/def.formula.en.html" title="well-formed formula">formula</a> <span class="mx">$\varphi (x) :\equiv ( x \ne x )$</span>, which is contradictory. The <a class="pn-xlink" data-xlink="ax.sep" href="../nodes/ax.sep.en.html" title="separation schema">separation axiom schema</a> gives the set</p><div class="mx mx-d">$$B = \{ x \in a : x \ne x \}$$</div><p>For every <span class="mx">$x$</span>, the right-hand side of <span class="mx">$x \in B \leftrightarrow ( x \in a \wedge x \ne x )$</span> is always false, so <span class="mx">$B$</span> has no elements.</p><p>Suppose <span class="mx">$B'$</span> likewise has no elements. For every <span class="mx">$x$</span>, both <span class="mx">$x\in B$</span> and <span class="mx">$x\in B'$</span> are false, so <span class="mx">$x\in B\leftrightarrow x\in B'$</span>. By <a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.en.html" title="extensionality">extensionality</a>, <span class="mx">$B=B'$</span>. Denote this unique set by <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set"><span class="mx">$\emptyset$</span></a>. ∎</p></div><div class="proof" lang="en"><p>Nonemptiness of the domain is a convention of first-order logic for <a class="pn-xlink" data-xlink="def.satisfaction" href="../nodes/def.satisfaction.en.html" title="satisfaction">structures</a>, not an axiom of ZF. Without that convention, one may first obtain a set using <a class="pn-xlink" data-xlink="ax.inf" href="../nodes/ax.inf.en.html" title="infinity">infinity</a> and then apply separation. The <span class="mx">$\emptyset\in I$</span> in the axiom of infinity expands to <span class="mx">$\exists e\in I\ \forall z\,(z\notin e)$</span>, and this theorem is not required to state it, so there is no circularity.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取任意集合 <span class="mx">$a$</span>（一阶逻辑的<a class="pn-xlink" data-xlink="def.satisfaction" href="../nodes/def.satisfaction.html" title="满足关系">论域非空</a>，故这样的 <span class="mx">$a$</span> 存在；在 ZF 中也可由<a class="pn-xlink" data-xlink="ax.inf" href="../nodes/ax.inf.html" title="无穷公理">无穷公理</a>提供）。</p><p>取<a class="pn-xlink" data-xlink="def.formula" href="../nodes/def.formula.html" title="公式">公式</a> <span class="mx">$\varphi (x) :\equiv ( x \ne x )$</span>，它是矛盾式。<a class="pn-xlink" data-xlink="ax.sep" href="../nodes/ax.sep.html" title="分离公理模式">分离公理模式</a>给出集合</p><div class="mx mx-d">$$B = \{ x \in a : x \ne x \}$$</div><p>对任意 <span class="mx">$x$</span>，<span class="mx">$x \in B \leftrightarrow ( x \in a \wedge x \ne x )$</span> 的右侧恒为假，故 <span class="mx">$B$</span> 不含任何元素。</p><p>设 <span class="mx">$B'$</span> 也不含任何元素。则对每个 <span class="mx">$x$</span>，<span class="mx">$x\in B$</span> 与 <span class="mx">$x\in B'$</span> 都为假，所以 <span class="mx">$x\in B\leftrightarrow x\in B'$</span>。由<a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.html" title="外延公理">外延公理</a> <span class="mx">$B=B'$</span>。这个唯一的集合记作 <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅"><span class="mx">$\emptyset$</span></a>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「<a class="pn-xlink" data-xlink="def.satisfaction" href="../nodes/def.satisfaction.html" title="满足关系">论域非空</a>」是一阶逻辑对结构的约定，不属于 ZF 公理。若不用这个约定，可先由 <a class="pn-xlink" data-xlink="ax.inf" href="../nodes/ax.inf.html" title="无穷公理">无穷公理</a> 取出一个集合再分离。<a class="pn-xlink" data-xlink="ax.inf" href="../nodes/ax.inf.html" title="无穷公理">无穷公理</a>中的 <span class="mx">$\emptyset\in I$</span> 展开为 <span class="mx">$\exists e\in I\ \forall z\,(z\notin e)$</span>，写下它不需要本定理，所以没有循环论证。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sep-to-empty">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.empty.html#e-imp.sep-to-empty">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.construct.html#proofs">集合的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sep-to-empty.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

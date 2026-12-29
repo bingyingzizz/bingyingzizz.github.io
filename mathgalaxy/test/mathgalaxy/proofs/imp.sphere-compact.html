@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>将单位球面写成平方和的水平集 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单位球面 + 限制度量与子空间拓扑 + 有界闭 ⟺ 紧（ℝⁿ） ⟹ 单位球面的闭性与紧性。按 def.unit-sphere，坐标平方和为一。平方和是连续多项式，故其值不为一的点有开邻域仍满足此不等式，球面闭。球面上各点到原点距离都是一，故有界。由 cor.heine-borel…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.sphere-compact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">imp.sphere-compact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sphere-compact</code></p>
+  <h1>将单位球面写成平方和的水平集</h1>
+  <p class="pf-rel big"><a href="../nodes/def.unit-sphere.html">单位球面</a> <span class="op">+</span> <a href="../nodes/prop.metric-subspace-topology.html">限制度量与子空间拓扑</a> <span class="op">+</span> <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="op">⟹</span> <a href="../nodes/prop.sphere-compact.html">单位球面的闭性与紧性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.unit-sphere.html">单位球面</a> <span class="an-en" lang="en">Unit n-sphere</span> <code>def.unit-sphere</code>
+  <div class="an-stm"><p>设 <span class="mx">$n$</span> 为非负<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>。在带<a class="pn-xlink" data-xlink="def.induced-norm" href="../nodes/def.induced-norm.html" title="诱导范数与距离">欧氏距离</a>的 <span class="mx">$\mathbb R^{n+1}$</span> 中，<strong><span class="mx">$n$</span> 维单位球面</strong>是</p><div class="mx mx-d">$$S^n=\{x=(x_1,\ldots,x_{n+1}):\|x\|^2=x_1^2+\cdots+x_{n+1}^2=1\},$$</div><p>赋予<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.metric-subspace-topology.html">限制度量与子空间拓扑</a> <span class="an-en" lang="en">The restricted metric induces the subspace topology</span> <code>prop.metric-subspace-topology</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间"><span class="mx">$(X,d)$</span></a> 是<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$A\subseteq X$</span>。把 <span class="mx">$d$</span> 限制到 <span class="mx">$A\times A$</span>，得到 <span class="mx">$A$</span> 上的距离 <span class="mx">$d|_A$</span>。它诱导的拓扑等于 <span class="mx">$A$</span> 作为 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>所得的<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。特别地，<span class="mx">$A$</span> 是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧集</a>，当且仅当度量空间 <span class="mx">$(A,d|_A)$</span> <a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧</a>。</p></div></li><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="an-en" lang="en">Closed and bounded iff compact in Rn</span> <code>cor.heine-borel</code>
+  <div class="an-stm"><p>设 <span class="mx">$K \subseteq \mathbb{R}^{n}$</span>，按 Euclidean 距离看成一个<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>。则 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧空间</a>，当且仅当 <span class="mx">$K$</span> 有界且闭。</p><p>（「紧」取「每个<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>都有<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>」，或等价的「每个数列都有收敛到 <span class="mx">$K$</span> 内一点的子列」。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sphere-compact.html">单位球面的闭性与紧性</a> <span class="an-en" lang="en">Compactness of the unit sphere</span> <code>prop.sphere-compact</code>
+  <div class="an-stm"><div data-conclusion="prop.sphere-compact"><div lang="zh-CN"><p>对每个<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n\ge0$</span>，<a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面"><span class="mx">$S^n$</span></a> 是 <span class="mx">$\mathbb R^{n+1}$</span> 的<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭子集</a>，且为<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧空间</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.sphere-compact"><strong>Conclusion</strong><div lang="en"><p>For every integer <span class="mx">$n\ge0$</span>, <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.en.html" title="unit n-sphere"><span class="mx">$S^n$</span></a> is a closed <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> of <span class="mx">$\mathbb R^{n+1}$</span> and a compact space.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Writing the unit sphere as a level set of the sum of squares</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.en.html" title="unit n-sphere">unit n-sphere</a> the sum of squares of the coordinates is one. The sum of squares is a continuous polynomial, so any point where its value differs from one has an <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhood</a> where it still differs from one; the sphere is therefore closed. Every point on the sphere has distance one from the origin, so the sphere is bounded. By <a class="pn-xlink" data-xlink="cor.heine-borel" href="../nodes/cor.heine-borel.en.html" title="closed and bounded iff compact in Rn">closed and bounded iff compact in Rn</a> it is compact in the restricted metric, and <a class="pn-xlink" data-xlink="prop.metric-subspace-topology" href="../nodes/prop.metric-subspace-topology.en.html" title="restricted metric and subspace topology">restricted metric and subspace topology</a> states that this is precisely the given topology.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面">单位球面</a>，坐标平方和为一。平方和是连续多项式，故其值不为一的点有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>仍满足此不等式，球面闭。球面上各点到原点距离都是一，故有界。由 <a class="pn-xlink" data-xlink="cor.heine-borel" href="../nodes/cor.heine-borel.html" title="有界闭 ⟺ 紧（ℝⁿ）">有界闭 ⟺ 紧（ℝⁿ）</a> 它在限制度量下紧，<a class="pn-xlink" data-xlink="prop.metric-subspace-topology" href="../nodes/prop.metric-subspace-topology.html" title="限制度量与子空间拓扑">限制度量与子空间拓扑</a> 说明这正是所给拓扑。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sphere-compact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.sphere-compact.html#e-imp.sphere-compact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sphere-compact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

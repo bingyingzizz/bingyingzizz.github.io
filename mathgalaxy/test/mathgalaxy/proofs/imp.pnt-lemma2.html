@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>只剩 k\ge2 的尾巴：O(\sqrt{x}\log x) · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：ψ 与 θ 的分组恒等式 + 素数乘积的上界 ⟹ ψ 与 θ 的差是 o(x)。由 lem.psi-theta-sum， ψ(x)-θ(x)=∑k≥2θ(x^1/k) 。各项非负，非零项满足 x^1/k≥2 ，即 k≤log2x ，故至多有 log2x 项。又 θ 单调不减， x^…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.pnt-lemma2.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.pnt-lemma2</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pnt-lemma2</code></p>
+  <h1>只剩 <span class="mx">$k\ge2$</span> 的尾巴：<span class="mx">$O(\sqrt{x}\log x)$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a> <span class="op">+</span> <a href="../nodes/lem.primorial-bound.html">素数乘积的上界</a> <span class="op">⟹</span> <a href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a> <span class="an-en" lang="en">Chebyshev psi–theta relation</span> <code>lem.psi-theta-sum</code>
+  <div class="an-stm"><p>对 <span class="mx">$x\ge1$</span>，<a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\psi(x)=\sum_{k\ge1}\theta\bigl(x^{1/k}\bigr)$</span></a>。和式有限：<span class="mx">$p^{k}\le x$</span> 迫使 <span class="mx">$k\le\log_{2}x$</span>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.primorial-bound.html">素数乘积的上界</a> <span class="an-en" lang="en">Primorial bound</span> <code>lem.primorial-bound</code>
+  <div class="an-stm"><p>对每个<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$x\ge1$</span> 有</p><div class="mx mx-d">$$\prod_{p\le x}p&lt;4^x,$$</div><p>其中 <span class="mx">$p$</span> 遍历<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a>，没有这样的素数时取空积。<a class="pn-xlink" data-xlink="def.log-function" href="../nodes/def.log-function.html" title="对数函数与 e">取对数</a>，等价地有 <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\theta(x)&lt;x\log4$</span></a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a> <span class="an-en" lang="en">Psi minus theta is little-o of x</span> <code>lem.psi-theta-asymptotic</code>
+  <div class="an-stm"><div data-conclusion="lem.psi-theta-asymptotic"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\psi(x)-\theta(x)=O(\sqrt{x}\log x)=o(x)$</span></a>。因此 <span class="mx">$\psi(x)\sim x\iff\theta(x)\sim x$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.psi-theta-asymptotic"><strong>Conclusion</strong><div lang="en"><p><a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\psi(x)-\theta(x)=O(\sqrt{x}\log x)=o(x)$</span></a>. Hence <span class="mx">$\psi(x)\sim x\iff\theta(x)\sim x$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Bounding the remaining tail for <span class="mx">$k\ge2$</span> by <span class="mx">$O(\sqrt{x}\log x)$</span></h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="lem.psi-theta-sum" href="../nodes/lem.psi-theta-sum.en.html" title="psi-theta relation">psi-theta relation</a>, <a class="pn-xlink" data-xlink="lem.psi-theta-sum" href="../nodes/lem.psi-theta-sum.en.html" title="psi-theta relation"><span class="mx">$\psi(x)-\theta(x)=\sum_{k\ge2}\theta(x^{1/k})$</span></a>. All terms are nonnegative, and a nonzero term requires <span class="mx">$x^{1/k}\ge2$</span>, or equivalently <span class="mx">$k\le\log_2x$</span>. Thus there are at most <span class="mx">$\log_2x$</span> nonzero terms. Moreover, <span class="mx">$\theta$</span> is nondecreasing, and <span class="mx">$x^{1/k}\le\sqrt x$</span>. By <a class="pn-xlink" data-xlink="lem.primorial-bound" href="../nodes/lem.primorial-bound.en.html" title="primorial bound">primorial bound</a> we have <a class="pn-xlink" data-xlink="lem.primorial-bound" href="../nodes/lem.primorial-bound.en.html" title="primorial bound"><span class="mx">$\theta(\sqrt x)\le\sqrt x\log4$</span></a>, so for <span class="mx">$x\ge1$</span>,</p><div class="mx mx-d">$$0\le\psi(x)-\theta(x)\le(\log_2x)\,\theta(\sqrt x)\le2\sqrt x\log x=o(x).$$</div><p>Dividing the difference by <span class="mx">$x$</span> gives a quantity tending to zero. Hence <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\psi(x)/x$</span></a> and <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.en.html" title="prime counting functions"><span class="mx">$\theta(x)/x$</span></a> have the property that one tends to <span class="mx">$1$</span> if and only if the other tends to <span class="mx">$1$</span>. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="lem.psi-theta-sum" href="../nodes/lem.psi-theta-sum.html" title="ψ 与 θ 的分组恒等式">ψ 与 θ 的分组恒等式</a>，<a class="pn-xlink" data-xlink="lem.psi-theta-sum" href="../nodes/lem.psi-theta-sum.html" title="ψ 与 θ 的分组恒等式"><span class="mx">$\psi(x)-\theta(x)=\sum_{k\ge2}\theta(x^{1/k})$</span></a>。各项非负，非零项满足 <span class="mx">$x^{1/k}\ge2$</span>，即 <span class="mx">$k\le\log_2x$</span>，故至多有 <span class="mx">$\log_2x$</span> 项。又 <span class="mx">$\theta$</span> 单调不减，<span class="mx">$x^{1/k}\le\sqrt x$</span>。由 <a class="pn-xlink" data-xlink="lem.primorial-bound" href="../nodes/lem.primorial-bound.html" title="素数乘积的上界">素数乘积的上界</a> 得 <a class="pn-xlink" data-xlink="lem.primorial-bound" href="../nodes/lem.primorial-bound.html" title="素数乘积的上界"><span class="mx">$\theta(\sqrt x)\le\sqrt x\log4$</span></a>，因此对 <span class="mx">$x\ge1$</span> 有</p><div class="mx mx-d">$$0\le\psi(x)-\theta(x)\le(\log_2x)\,\theta(\sqrt x)\le2\sqrt x\log x=o(x).$$</div><p>将差除以 <span class="mx">$x$</span> 后趋于零，所以 <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\psi(x)/x$</span></a> 与 <a class="pn-xlink" data-xlink="def.prime-counting" href="../nodes/def.prime-counting.html" title="素数计数函数"><span class="mx">$\theta(x)/x$</span></a> 之一趋于 <span class="mx">$1$</span> 当且仅当另一个也趋于 <span class="mx">$1$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pnt-lemma2">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.psi-theta-asymptotic.html#e-imp.pnt-lemma2">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pnt-lemma2.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

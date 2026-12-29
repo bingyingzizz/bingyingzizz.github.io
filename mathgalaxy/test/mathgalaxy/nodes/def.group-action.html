@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>群作用（group action） · 数学星图 MathGalaxy</title>
+<meta name="description" content="群 G 在集合 X 上的左作用是映射 G× X→ X ，记作 (g,x)↦ g· x ，使得对每个 x∈ X 和所有 g,h∈ G 有 e· x=x, (gh)· x=g·(h· x). 右作用写作 X× G→ X, (x,g)↦ x· g ，满足 x· e=x, (x· g)· h=x·(gh). 例如，群在自… · English: group action">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-action.html">
+<link rel="alternate" type="text/markdown" href="def.group-action.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.group-action.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.group-action.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.group-action.html">
+<link rel="alternate" hreflang="x-default" href="def.group-action.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="群作用（group action） · 数学星图 MathGalaxy">
+<meta property="og:description" content="群 G 在集合 X 上的左作用是映射 G× X→ X ，记作 (g,x)↦ g· x ，使得对每个 x∈ X 和所有 g,h∈ G 有 e· x=x, (gh)· x=g·(h· x). 右作用写作 X× G→ X, (x,g)↦ x· g ，满足 x· e=x, (x· g)· h=x·(gh). 例如，群在自… · English: group action">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-action.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-action.html#concept","name":"群作用","alternateName":"group action","description":"群 G 在集合 X 上的左作用是映射 G× X→ X ，记作 (g,x)↦ g· x ，使得对每个 x∈ X 和所有 g,h∈ G 有 e· x=x, (gh)· x=g·(h· x). 右作用写作 X× G→ X, (x,g)↦ x· g ，满足 x· e=x, (x· g)· h=x·(gh). 例如，群在自…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-action.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.group-action","keywords":"定义, 代数, 群, 群作用","abstract":"A left action of a group $G$ on a set $X$ is a map $G\\times X\\to X$, written $(g,x)\\mapsto g\\cdot x$, such that for each $x\\in X$ and all $g,h\\in G$ we have\n$$e\\cdot x=x,\\qquad (gh)\\cdot x=g\\cdot(h\\cdot x).$$\n\nA right action is written $X\\times G\\to X,\\ (x,g)\\mapsto x\\cdot g$ and satisfies\n$$x\\cdot e=x,\\qquad (x\\cdot g)\\cdot h=x\\cdot(gh).$$\nFor example, right multiplication of a group on itself is a right action.\nFor example, the symmetry group of a square acts both on its four vertices and on the set of its two diagonals. A half-turn fixes each diagonal in the latter action but fixes no vertex.\n\nUnless otherwise specified, a group action means a left action. A right action can be converted into a left action by setting $g\\cdot x=x\\cdot g^{-1}$, since inversion reverses the order of multiplication."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"群作用与置换","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.group-action.html"},{"@type":"ListItem","position":4,"name":"群作用","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.group-action.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.group-action.html">群作用与置换</a><span class="sep">›</span><span aria-current="page">群作用</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.group-action.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>群作用<span class="en" lang="en">group action</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.group-action">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.group-action.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 6</li><li>抽象代数</li><li>群作用与置换</li></ul>
+    <p class="idline"><code>def.group-action</code> · 定义 · 代数 · 群 · 群作用</p>
+    <p class="aka"><span class="aka-k">又称</span>群作用</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 在集合 <span class="mx">$X$</span> 上的<strong>左作用</strong>是<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> <span class="mx">$G\times X\to X$</span>，记作 <span class="mx">$(g,x)\mapsto g\cdot x$</span>，使得对每个 <span class="mx">$x\in X$</span> 和所有 <span class="mx">$g,h\in G$</span> 有</p><div class="mx mx-d">$$e\cdot x=x,\qquad (gh)\cdot x=g\cdot(h\cdot x).$$</div><p><strong>右作用</strong>写作 <span class="mx">$X\times G\to X,\ (x,g)\mapsto x\cdot g$</span>，满足</p><div class="mx mx-d">$$x\cdot e=x,\qquad (x\cdot g)\cdot h=x\cdot(gh).$$</div><p>例如，群在自身上的右乘就是右作用。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.torsor.html">群挠集</a></section><section class="sec"><h2>相关性质与结果</h2><a href="lem.left-coset-action.html">左陪集上的作用与稳定子</a> · <a href="lem.p-group-fixed-count.html">有限 p 群作用的不动点同余</a> · <a href="prop.action-permutations.html">群作用与置换表示</a> · <a href="def.orbit.html">轨道</a> · <a href="def.stabilizer.html">稳定子</a></section>
+<section class="sec notes"><h2>说明</h2><p>例如<a class="pn-xlink" data-xlink="def.dihedral-group" href="def.dihedral-group.html" title="二面体群">正方形的对称群</a>既可以作用在四个顶点上，也可以作用在两条对角线组成的集合上。后一种作用中，半周旋转固定每条对角线，却不固定任何顶点。</p><p>未特别说明时，群作用指左作用。右作用也可转成左作用，只需令 <span class="mx">$g\cdot x=x\cdot g^{-1}$</span>，取逆正好反转乘法次序。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>A left action of a <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">group</a> <span class="mx">$G$</span> on a set <span class="mx">$X$</span> is a <a class="pn-xlink" data-xlink="def.function" href="def.function.en.html" title="mapping">map</a> <span class="mx">$G\times X\to X$</span>, written <span class="mx">$(g,x)\mapsto g\cdot x$</span>, such that for each <span class="mx">$x\in X$</span> and all <span class="mx">$g,h\in G$</span> we have</p><div class="mx mx-d">$$e\cdot x=x,\qquad (gh)\cdot x=g\cdot(h\cdot x).$$</div><p>A right action is written <span class="mx">$X\times G\to X,\ (x,g)\mapsto x\cdot g$</span> and satisfies</p><div class="mx mx-d">$$x\cdot e=x,\qquad (x\cdot g)\cdot h=x\cdot(gh).$$</div><p>For example, right multiplication of a group on itself is a right action. For example, the <a class="pn-xlink" data-xlink="def.dihedral-group" href="def.dihedral-group.en.html" title="dihedral group">symmetry group of a square</a> acts both on its four vertices and on the set of its two diagonals. A half-turn fixes each diagonal in the latter action but fixes no vertex.</p><p>Unless otherwise specified, a group action means a left action. A right action can be converted into a left action by setting <span class="mx">$g\cdot x=x\cdot g^{-1}$</span>, since inversion reverses the order of multiplication.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <strong>left action</strong> of a <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">group</a> <span class="mx">$G$</span> on a set <span class="mx">$X$</span> is a <a class="pn-xlink" data-xlink="def.function" href="def.function.en.html" title="mapping">map</a> <span class="mx">$G\times X\to X$</span>, written <span class="mx">$(g,x)\mapsto g\cdot x$</span>, such that for each <span class="mx">$x\in X$</span> and all <span class="mx">$g,h\in G$</span> we have</p><div class="mx mx-d">$$e\cdot x=x,\qquad (gh)\cdot x=g\cdot(h\cdot x).$$</div><p>A <strong>right action</strong> is written <span class="mx">$X\times G\to X,\ (x,g)\mapsto x\cdot g$</span> and satisfies</p><div class="mx mx-d">$$x\cdot e=x,\qquad (x\cdot g)\cdot h=x\cdot(gh).$$</div><p>For example, right multiplication of a group on itself is a right action.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For example, the <a class="pn-xlink" data-xlink="def.dihedral-group" href="def.dihedral-group.en.html" title="dihedral group">symmetry group of a square</a> acts both on its four vertices and on the set of its two diagonals. A half-turn fixes each diagonal in the latter action but fixes no vertex.</p><p>Unless otherwise specified, a group action means a left action. A right action can be converted into a left action by setting <span class="mx">$g\cdot x=x\cdot g^{-1}$</span>, since inversion reverses the order of multiplication.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">9</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.left-coset-action">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.normal-subgroup.html">正规子群</a> <span class="plus">+</span> <a href="def.orbit.html">轨道</a> <span class="plus">+</span> <a href="def.stabilizer.html">稳定子</a> <span class="plus">+</span> <a href="lem.stabilizers-in-orbit-conjugate.html">同一轨道上的稳定子共轭</a> <span class="arrow">⟹</span> <a href="lem.left-coset-action.html">左陪集上的作用与稳定子</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.left-coset-action.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先求基点的稳定子，再沿轨道共轭</div>
+<div data-conclusion="lem.left-coset-action"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$H$</span> 是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。左乘 <span class="mx">$g\cdot(aH)=(ga)H$</span> 在<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集集合</a> <span class="mx" data-mg-linked-tex="\href{def.normal-subgroup.html}{G/H}" data-mg-part-links="[{&quot;href&quot;:&quot;def.normal-subgroup.html&quot;,&quot;target&quot;:&quot;def.normal-subgroup&quot;}]">$G/H$</span> 上给出<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">传递的</a><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>。陪集 <span class="mx">$aH$</span> 的<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>为 <span class="mx">$aHa^{-1}$</span>。</p><p>因此，对任意子群 <span class="mx">$K\le G$</span>，<span class="mx">$K$</span> 的每个元素都固定 <span class="mx">$aH$</span> 当且仅当 <span class="mx">$K\le aHa^{-1}$</span>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集</a> <span class="mx">$aH$</span> 是所有 <span class="mx">$ah$</span>（<span class="mx">$h\in H$</span>）组成的集合。将它逐点左乘 <span class="mx">$g$</span> 就得到 <span class="mx">$(ga)H$</span>，故结果与代表元无关。<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>保持每个陪集，先乘 <span class="mx">$g_2$</span> 再乘 <span class="mx">$g_1$</span> 与乘 <span class="mx">$g_1g_2$</span> 相同，满足<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用公理</a>。任意两个陪集 <span class="mx">$aH,bH$</span> 之间可用 <span class="mx">$ba^{-1}$</span> 把前者送到后者，故只有一个<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>。</p><p>由<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>的定义，<span class="mx">$g$</span> 固定 <span class="mx">$H$</span> 当且仅当 <span class="mx">$gH=H$</span>。这等价于 <span class="mx">$g\in H$</span>，因为 <span class="mx">$g=ge\in gH$</span>，而 <span class="mx">$H$</span> 内元素的左乘把 <span class="mx">$H$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>到自身。由<a class="pn-xlink" data-xlink="lem.stabilizers-in-orbit-conjugate" href="lem.stabilizers-in-orbit-conjugate.html" title="同一轨道上的稳定子共轭">同一轨道上稳定子的共轭公式</a>，<span class="mx">$a\cdot H$</span> 的稳定子是 <span class="mx">$aHa^{-1}$</span>。要求 <span class="mx">$K$</span> 的每个元素都在这个稳定子里，正是所述包含关系。</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$H$</span> 是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。左乘 <span class="mx">$g\cdot(aH)=(ga)H$</span> 在<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集集合</a> <span class="mx" data-mg-linked-tex="\href{def.normal-subgroup.html}{G/H}" data-mg-part-links="[{&quot;href&quot;:&quot;def.normal-subgroup.html&quot;,&quot;target&quot;:&quot;def.normal-subgroup&quot;}]">$G/H$</span> 上给出<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">传递的</a><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>。陪集 <span class="mx">$aH$</span> 的<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>为 <span class="mx">$aHa^{-1}$</span>。</p><p>因此，对任意子群 <span class="mx">$K\le G$</span>，<span class="mx">$K$</span> 的每个元素都固定 <span class="mx">$aH$</span> 当且仅当 <span class="mx">$K\le aHa^{-1}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.action-permutations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.permutation-group.html">置换群与对称群</a> <span class="plus">+</span> <a href="def.group-hom.html">群同态</a> <span class="plus">+</span> <a href="def.stabilizer.html">稳定子</a> <span class="plus">+</span> <a href="lem.group-hom-injective.html">群同态的单射判据</a> <span class="arrow">⟹</span> <a href="prop.action-permutations.html">群作用与置换表示</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.action-permutations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用逆元构造逆置换，再比较两种核</div>
+<div data-conclusion="prop.action-permutations"><strong>结论</strong><div lang="zh-CN"><p>给定 <span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>等价于给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx" data-mg-linked-tex="\rho:G\to\href{def.permutation-group.html}{\operatorname{Sym}(X)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;}]">$\rho:G\to\operatorname{Sym}(X)$</span>，对应关系是 <span class="mx">$\rho(g)(x)=g\cdot x$</span>。在此对应下，<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用的核</a>就是 <span class="mx" data-mg-linked-tex="\href{def.group-kernel.html}{\ker\rho}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\rho$</span>，故<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用忠实</a>当且仅当 <span class="mx">$\rho$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用公理</a>给出 <span class="mx">$\rho(e)=\operatorname{id}_X$</span> 和 <span class="mx">$\rho(gh)=\rho(g)\circ\rho(h)$</span>。取 <span class="mx">$h=g^{-1}$</span> 并交换两者可知 <span class="mx">$\rho(g^{-1})$</span> 是 <span class="mx">$\rho(g)$</span> 的双侧逆，故每个 <span class="mx">$\rho(g)$</span> 的确是<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>。反过来，给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，令 <span class="mx">$g\cdot x=\rho(g)(x)$</span>。同态保<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>和乘法恰好给出两条作用公理。两次构造逐点互逆。又 <span class="mx">$\rho(g)$</span> 为恒等置换当且仅当 <span class="mx">$g$</span> 固定每一点，即属于所有<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>的交。由<a class="pn-xlink" data-xlink="lem.group-hom-injective" href="lem.group-hom-injective.html" title="群同态的单射判据">群同态的单射判据</a>即得最后的等价关系。</p></div>
+  <div class="edge-note"><p>给定 <span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>等价于给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx" data-mg-linked-tex="\rho:G\to\href{def.permutation-group.html}{\operatorname{Sym}(X)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;}]">$\rho:G\to\operatorname{Sym}(X)$</span>，对应关系是 <span class="mx">$\rho(g)(x)=g\cdot x$</span>。在此对应下，<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用的核</a>就是 <span class="mx" data-mg-linked-tex="\href{def.group-kernel.html}{\ker\rho}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\rho$</span>，故<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用忠实</a>当且仅当 <span class="mx">$\rho$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.action-partition">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-partition.html">等价类与划分</a> <span class="plus">+</span> <a href="def.orbit.html">轨道</a> <span class="arrow">⟹</span> <a href="prop.action-partition.html">轨道构成划分</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.action-partition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用单位元、逆元和乘积验证等价关系</div>
+<div data-conclusion="prop.action-partition"><strong>结论</strong><div lang="zh-CN"><p>对群 <span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的作用，关系 <span class="mx">$x\sim y\iff y\in Gx$</span> 是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>。它的<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>是<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>，故不同轨道构成 <span class="mx">$X$</span> 的划分。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用公理</a>，<span class="mx">$e\cdot x=x$</span> 得<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">自反性</a>。若 <span class="mx">$y=g\cdot x$</span>，则 <span class="mx">$x=g^{-1}\cdot y$</span>，得<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">对称性</a>。若再有 <span class="mx">$z=h\cdot y$</span>，则 <span class="mx">$z=(hg)\cdot x$</span>，得关系的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">传递性</a>。按<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>的定义，<span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>就是 <span class="mx">$Gx$</span>，故由<a class="pn-xlink" data-xlink="prop.quotient-partition" href="prop.quotient-partition.html" title="等价类与划分">等价类的划分性质</a>得到结论。</p></div>
+  <div class="edge-note"><p>对群 <span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的作用，关系 <span class="mx">$x\sim y\iff y\in Gx$</span> 是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>。它的<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>是<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>，故不同轨道构成 <span class="mx">$X$</span> 的划分。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.stabilizer-subgroup">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.subgroup-test.html">子群判据</a> <span class="plus">+</span> <a href="def.stabilizer.html">稳定子</a> <span class="arrow">⟹</span> <a href="prop.stabilizer-subgroup.html">稳定子是子群</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.stabilizer-subgroup.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">验证固定一点的元素对乘逆元封闭</div>
+<div data-conclusion="prop.stabilizer-subgroup"><strong>结论</strong><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用于</a>集合 <span class="mx">$X$</span>。对任意 <span class="mx">$x\in X$</span>，都有 <span class="mx" data-mg-linked-tex="\href{def.stabilizer.html}{G_x}\le G" data-mg-part-links="[{&quot;href&quot;:&quot;def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$G_x\le G$</span>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用公理</a>和<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>的定义，<span class="mx">$e\cdot x=x$</span> 知 <span class="mx">$G_x$</span> 非空。若 <span class="mx">$g,h\in G_x$</span>，则 <span class="mx">$h^{-1}\cdot x=h^{-1}\cdot(h\cdot x)=x$</span>，故 <span class="mx">$(gh^{-1})\cdot x=g\cdot x=x$</span>。由<a class="pn-xlink" data-xlink="prop.subgroup-test" href="prop.subgroup-test.html" title="子群判据">子群判据</a>即得结论。</p></div>
+  <div class="edge-note"><p>设<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用于</a>集合 <span class="mx">$X$</span>。对任意 <span class="mx">$x\in X$</span>，都有 <span class="mx" data-mg-linked-tex="\href{def.stabilizer.html}{G_x}\le G" data-mg-part-links="[{&quot;href&quot;:&quot;def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$G_x\le G$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-dep.centralizer-stab">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.stabilizer.html">稳定子</a> <span class="plus">+</span> <a href="def.centralizer.html">中心化子</a> <span class="plus">+</span> <a href="def.orbit.html">轨道</a> <span class="arrow">⟹</span> <a href="prop.centralizer-stabilizer.html">共轭作用的稳定子</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/dep.centralizer-stab.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把共轭不动条件改写为交换关系</div>
+<div data-conclusion="prop.centralizer-stabilizer"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 在自身上按<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>时，元素 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>为 <span class="mx">$C_G(x)$</span>。</p></div></div>
+  <div class="proof"><p>在<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>中令 <span class="mx">$g\cdot x=gxg^{-1}$</span>。<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>固定每个元素，且 <span class="mx">$(gh)x(gh)^{-1}=g(hxh^{-1})g^{-1}$</span>，故这是<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>。于是 <span class="mx" data-mg-linked-tex="g\in \href{def.stabilizer.html}{G_x}" data-mg-part-links="[{&quot;href&quot;:&quot;def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$g\in G_x$</span> 当且仅当 <span class="mx">$gxg^{-1}=x$</span>，即 <span class="mx">$gx=xg$</span>，按<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>的定义，这正是 <span class="mx">$g\in C_G(x)$</span>。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 在自身上按<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>时，元素 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>为 <span class="mx">$C_G(x)$</span>。</p><p><a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心化子</a>可用交换关系独立定义，也可理解为共轭作用的稳定子。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.group-extension-action">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.group-extension.html">阿贝尔核群扩张</a> <span class="plus">+</span> <a href="def.normal-subgroup.html">正规子群</a> <span class="plus">+</span> <a href="def.inner-automorphism.html">内自同构</a> <span class="plus">+</span> <a href="def.group-hom.html">群同态</a> <span class="plus">+</span> <a href="def.abelian-group.html">阿贝尔群</a> <span class="plus">+</span> <a href="def.centralizer.html">中心化子</a> <span class="plus">+</span> <a href="def.central-extension.html">中心扩张</a> <span class="arrow">⟹</span> <a href="prop.group-extension-action.html">阿贝尔核的共轭作用</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.group-extension-action.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">核交换保证共轭作用下降到商群</div>
+<div data-conclusion="prop.group-extension-action"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.group-extension" href="def.group-extension.html" title="阿贝尔核群扩张"><span class="mx">$1\to A\xrightarrow{i}E\xrightarrow{\pi}G\to1$</span></a> 是<a class="pn-xlink" data-xlink="def.group-extension" href="def.group-extension.html" title="阿贝尔核群扩张">阿贝尔核群扩张</a>。定义</p><div class="mx mx-d">$$i(g\cdot a)=\tilde g\,i(a)\,\tilde g^{-1},\qquad \pi(\tilde g)=g.$$</div><p>这与提升 <span class="mx">$\tilde g$</span> 的选择无关，给出 <span class="mx">$G$</span> 在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>。它平凡当且仅当 <span class="mx">$i(A)$</span> 包含于 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心</a>。<a class="pn-xlink" data-xlink="def.group-extension-general" href="def.group-extension-general.html" title="群扩张">扩张等价</a>保留此作用。</p></div></div>
+  <div class="proof"><p>由正合性，<span class="mx" data-mg-linked-tex="i(A)=\href{def.group-kernel.html}{\ker}\pi" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$i(A)=\ker\pi$</span> 正规，因此由任一提升 <span class="mx">$\tilde g$</span> 作<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">共轭</a>给出 <span class="mx">$i(A)$</span> 的自同构。任意另一提升是 <span class="mx">$\tilde g i(a_0)$</span>；因 <span class="mx">$A$</span> 交换，<span class="mx">$i(a_0)$</span> 在 <span class="mx">$i(A)$</span> 上的共轭为恒等，所以两个提升的共轭在<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>上相同。单位元可用 <span class="mx">$E$</span> 的单位元提升；<span class="mx">$gh$</span> 可用 <span class="mx">$\tilde g\tilde h$</span> 提升，共轭的复合等于乘积的共轭。借 <span class="mx">$i$</span> 传回 <span class="mx">$A$</span>，即得由群自同构给出的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>。平凡性等价于所有 <span class="mx">$e\in E$</span> 对核中的所有元素共轭不变，亦即核在<a class="pn-xlink" data-xlink="def.centralizer" href="def.centralizer.html" title="中心化子">中心</a>。若<a class="pn-xlink" data-xlink="def.group-extension-general" href="def.group-extension-general.html" title="群扩张">扩张等价</a> <span class="mx">$F:E\to E'$</span>，则 <span class="mx">$F$</span> 固定核上的标识且 <span class="mx">$F(\tilde g)$</span> 仍提升 <span class="mx">$g$</span>，所以诱导的作用不变。</p><p>按 <a class="pn-xlink" data-xlink="def.central-extension" href="def.central-extension.html" title="中心扩张">中心扩张</a> 的定义，刚才证明的平凡性条件正等价于这是<a class="pn-xlink" data-xlink="def.central-extension" href="def.central-extension.html" title="中心扩张">中心扩张</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.free-proper-quotient-manifold">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.smooth-manifold.html">光滑流形</a> <span class="plus">+</span> <a href="def.topological-manifold.html">拓扑流形</a> <span class="plus">+</span> <a href="def.manifold-chart.html">图卡</a> <span class="arrow">⟹</span> <a href="lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.free-proper-quotient-manifold.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取不交邻域构造商图卡</div>
+<div data-conclusion="lem.free-proper-quotient-manifold"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$\Gamma$</span> 光滑地作用在 <span class="mx">$M$</span> 上，且作用<strong>自由</strong>（<span class="mx">$g\ne e$</span> 时 <span class="mx">$gx\ne x$</span>）。则作用<strong>真不连续</strong>，即每个 <span class="mx">$x$</span> 有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$U$</span> 使 <span class="mx">$gU\cap U=\emptyset$</span> 对所有 <span class="mx">$g\ne e$</span> 成立。此外，<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">轨道空间</a> <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑"><span class="mx">$M/\Gamma$</span></a> 有唯一的<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑结构</a>使<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a> <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑"><span class="mx">$\pi:M\to M/\Gamma$</span></a> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">局部微分同胚</a>；特别地 <span class="mx">$M/\Gamma$</span> 是 <span class="mx">$n$</span> 维光滑流形。</p></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a></strong>：对每个 <span class="mx">$x\in M$</span>，按 <a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>，因 <span class="mx">$\Gamma$</span> 有限且作用自由，对每个 <span class="mx">$g\ne e$</span> 有 <span class="mx">$gx\ne x$</span>。由 <a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a> 知 <span class="mx">$M$</span> 为 Hausdorff 空间，取 <span class="mx">$x$</span> 与 <span class="mx">$gx$</span> 的不交开邻域 <span class="mx">$P_g,Q_g$</span>。令 <span class="mx">$U$</span> 为有限个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$P_g\cap g^{-1}Q_g$</span>（<span class="mx">$g\ne e$</span>）之交，群平凡时取 <span class="mx">$U=M$</span>。则 <span class="mx">$x\in U$</span>，且 <span class="mx">$gU\subseteq Q_g$</span> 与 <span class="mx">$U\subseteq P_g$</span> 不交，故 <span class="mx">$gU\cap U=\emptyset$</span>（<span class="mx">$g\ne e$</span>）。这就是真不连续性。</p><p><strong>局部单射与<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a></strong>：若 <span class="mx">$u,v\in U$</span> 且 <span class="mx">$\pi(u)=\pi(v)$</span>，则 <span class="mx">$v=gu$</span>，故 <span class="mx">$u\in U\cap g^{-1}U$</span>；由 <span class="mx">$gU\cap U=\emptyset$</span>（<span class="mx">$g\ne e$</span>）得 <span class="mx">$g=e$</span>，<span class="mx">$u=v$</span>。所以 <span class="mx">$\pi|_{U}$</span> 是单射；每个群元的作用都有连续的逆，因而开集的饱和是它在各群元下的开像之并，仍然开。由<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>定义，商映射是开映射，故 <span class="mx">$\pi|_{U}:U\to\pi(U)$</span> 是同胚。</p><p><strong>图册</strong>：按 <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a> 取 <span class="mx">$M$</span> 的图卡 <span class="mx">$(U,\varphi)$</span> 且 <span class="mx">$U$</span> 满足上条；定义 <span class="mx">$M/\Gamma$</span> 上的卡 <span class="mx">$(\pi(U),\varphi\circ(\pi|_{U})^{-1})$</span>。这些 <span class="mx">$\pi(U)$</span> 覆盖 <span class="mx">$M/\Gamma$</span>。若 <span class="mx">$z\in U$</span> 且 <span class="mx">$\pi(z)\in\pi(U)\cap\pi(V)$</span>，取 <span class="mx">$h\in\Gamma$</span> 使 <span class="mx">$hz\in V$</span>；在 <span class="mx">$z$</span> 附近 <span class="mx">$\pi|_{V}^{-1}\circ\pi=h$</span>（因为 <span class="mx">$\pi\circ h=\pi$</span>，且 <span class="mx">$hu\in V$</span> 对 <span class="mx">$u$</span> 靠近 <span class="mx">$z$</span> 成立），故转移映射局部等于 <span class="mx">$\psi\circ h\circ\varphi^{-1}$</span>，是光滑的。由 <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，这些图卡相容。商映射在相应图卡下为恒等映射，因而是局部微分同胚。</p><p><strong>拓扑条件</strong>：<span class="mx">$M/\Gamma$</span> 由第二可数空间 <span class="mx">$M$</span> 经连续开满射得到，故可数基的像给出可数基；对不同轨道的代表元 <span class="mx">$x,y$</span>，为每个 <span class="mx">$g$</span> 取 <span class="mx">$gx,y$</span> 的不交开邻域 <span class="mx">$U_g,V_g$</span>。置 <span class="mx">$U=\bigcap_g g^{-1}U_g$</span>，<span class="mx">$V=\bigcap_g V_g$</span>。群有限，故二者开，且所有 <span class="mx">$gU$</span> 都与 <span class="mx">$V$</span> 不交。于是 <span class="mx">$\pi(U),\pi(V)$</span> 是不交开邻域，故 <span class="mx">$M/\Gamma$</span> Hausdorff。</p><p><strong>唯一性</strong>：若两种光滑结构都使 <span class="mx">$\pi$</span> 为局部微分同胚，则恒等映射在这两种结构下都是局部微分同胚，从而是微分同胚，两种结构相同。</p><p>∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.cauchy-group-order">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.p-group-fixed-count.html">有限 p 群作用的不动点同余</a> <span class="plus">+</span> <a href="prop.cyclic-model.html">循环子群与元素的阶</a> <span class="arrow">⟹</span> <a href="prop.cauchy-group-order.html">Cauchy 素数阶元素定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.cauchy-group-order.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">循环移位保持乘积为单位元的条件</div>
+<div data-conclusion="prop.cauchy-group-order"><strong>结论</strong><div lang="zh-CN"><p>若<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span> <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a>有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">阶</a>，则 <span class="mx">$G$</span> 中存在阶为 <span class="mx">$p$</span> 的元素。</p></div></div>
+  <div class="proof"><p>令 <span class="mx">$X$</span> 为满足 <span class="mx">$x_1\cdots x_p=e$</span> 的有序 <span class="mx">$p$</span> 元组全体。前 <span class="mx">$p-1$</span> 项任取，最后一项唯一确定，故 <span class="mx">$|X|=|G|^{p-1}$</span> 被 <span class="mx">$p$</span> <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a>。</p><p>把首项移到末尾后，乘积变成 <span class="mx">$x_1^{-1}(x_1\cdots x_p)x_1=e$</span>。做 <span class="mx">$p$</span> 次移位回到原位，移位次数相加对应操作复合，零次移位为恒等，故得到 <a class="pn-xlink" data-xlink="def.zmodn" href="def.zmodn.html" title="剩余类环"><span class="mx">$\mathbb Z/p\mathbb Z$</span></a> 在 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用</a>。由 <a class="pn-xlink" data-xlink="lem.p-group-fixed-count" href="lem.p-group-fixed-count.html" title="有限 p 群作用的不动点同余">有限 p 群作用的不动点同余</a>，不动元组数与 <span class="mx">$|X|$</span> 模 <span class="mx">$p$</span> 同余。因此不动元组数是 <span class="mx">$p$</span> 的倍数。全为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>的元组已给出一个，因而还有其他不动元组。</p><p>移位不变意味着每项相同，记为 <span class="mx">$x\ne e$</span>。于是 <span class="mx">$x^p=e$</span>，由<a class="pn-xlink" data-xlink="prop.cyclic-model" href="prop.cyclic-model.html" title="循环子群与元素的阶">循环子群的阶判据</a>，<span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">阶</a>整除 <span class="mx">$p$</span> 且不等于一，只能是 <span class="mx">$p$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.stabilizers-in-orbit-conjugate">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.orbit.html">轨道</a> <span class="plus">+</span> <a href="def.stabilizer.html">稳定子</a> <span class="arrow">⟹</span> <a href="lem.stabilizers-in-orbit-conjugate.html">同一轨道上的稳定子共轭</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.stabilizers-in-orbit-conjugate.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由群作用公理直接推出</div>
+<div data-conclusion="lem.stabilizers-in-orbit-conjugate"><strong>结论</strong><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用于</a>集合 <span class="mx">$X$</span>，<span class="mx">$s,t$</span> 在<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">同一轨道</a>上，取 <span class="mx">$g\in G$</span> 使 <span class="mx">$t=g\cdot s$</span>，<span class="mx" data-mg-linked-tex="\href{def.stabilizer.html}{\operatorname{Stab}(x)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$\operatorname{Stab}(x)$</span> 表示固定 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>之集。则 <span class="mx" data-mg-linked-tex="\href{def.stabilizer.html}{\operatorname{Stab}(t)}=g\operatorname{Stab}(s)g^{-1}" data-mg-part-links="[{&quot;href&quot;:&quot;def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$\operatorname{Stab}(t)=g\operatorname{Stab}(s)g^{-1}$</span>。</p></div></div>
+  <div class="proof"><p>因两点在<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">同一轨道</a>上，取 <span class="mx">$g$</span> 使 <span class="mx">$t=g\cdot s$</span>。按<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>的定义，对 <span class="mx">$h\in G$</span>，由<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用公理</a>，<span class="mx">$h\cdot t=t$</span> 当且仅当 <span class="mx">$(g^{-1}hg)\cdot s=s$</span>，即 <span class="mx">$g^{-1}hg\in\operatorname{Stab}(s)$</span>，即 <span class="mx">$h\in g\operatorname{Stab}(s)g^{-1}$</span>。 ∎</p></div>
+  <div class="edge-note"><p>设<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用于</a>集合 <span class="mx">$X$</span>，<span class="mx">$s,t$</span> 在<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">同一轨道</a>上，取 <span class="mx">$g\in G$</span> 使 <span class="mx">$t=g\cdot s$</span>，<span class="mx" data-mg-linked-tex="\href{def.stabilizer.html}{\operatorname{Stab}(x)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$\operatorname{Stab}(x)$</span> 表示固定 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>之集。则 <span class="mx" data-mg-linked-tex="\href{def.stabilizer.html}{\operatorname{Stab}(t)}=g\operatorname{Stab}(s)g^{-1}" data-mg-part-links="[{&quot;href&quot;:&quot;def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$\operatorname{Stab}(t)=g\operatorname{Stab}(s)g^{-1}$</span>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">32</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.dihedral-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.dihedral-group.html">二面体群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$D_n$</span> 作用在正 <span class="mx">$n$</span> 边形的顶点集上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.inner-conjugation">
+  <div class="edge-line"><span class="edge-head"><a href="def.inner-automorphism.html">内自同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>共轭作用把每个群元素对应到一个作用在群自身上的置换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.action-partition-uses-group-action">
+  <div class="edge-line"><span class="edge-head"><a href="prop.action-partition.html">轨道构成划分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>给出点之间的可达关系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.stabilizer-subgroup-uses-group-action">
+  <div class="edge-line"><span class="edge-head"><a href="prop.stabilizer-subgroup.html">稳定子是子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定条件以给定作用为准。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.left-coset-action-uses-group-action">
+  <div class="edge-line"><span class="edge-head"><a href="lem.left-coset-action.html">左陪集上的作用与稳定子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左乘给出群在<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集集合</a>上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.torsor-uses-group-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.torsor.html">群挠集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>挠集要求<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>自由且传递。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-action-for-p-group-fixed-count">
+  <div class="edge-line"><span class="edge-head"><a href="lem.p-group-fixed-count.html">有限 p 群作用的不动点同余</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>计算同时被所有<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>固定的点数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-action-for-action-permutations">
+  <div class="edge-line"><span class="edge-head"><a href="prop.action-permutations.html">群作用与置换表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用公理</a>保证群乘法对应<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>复合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.centralizer-stabilizer-group-action">
+  <div class="edge-line"><span class="edge-head"><a href="prop.centralizer-stabilizer.html">共轭作用的稳定子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>使用<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.groupaction-orbit">
+  <div class="edge-line"><span class="edge-head"><a href="thm.orbit-stabilizer.html">轨道–稳定子定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定一点，把每个<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>对应到它将该点移到的位置。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.groupaction-class-equation">
+  <div class="edge-line"><span class="edge-head"><a href="thm.class-equation.html">类方程</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对群在自身上的<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>按<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>计数，得到类方程。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.groupaction-cayley">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cayley.html">Cayley 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群在自身上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左乘作用</a>给出忠实的置换表示。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.orbit-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.orbit.html">轨道</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>让所有<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用于</a>同一点，所得的像组成轨道。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.stabilizer-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.stabilizer.html">稳定子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>稳定子由作用后保持指定点不变的<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.normalizer-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.normalizer.html">正规化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>看作<a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.html" title="幂集 𝒫(X)">幂集</a>中的一点，正规化子就是它在<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭作用</a>下的<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.059">
+  <div class="edge-line"><span class="edge-head"><a href="thm.h2-group-extensions.html">二维上同调分类群扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定的是扩张诱导在<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>上的左<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.064">
+  <div class="edge-line"><span class="edge-head"><a href="thm.h1-semidirect.html">一维上同调与分裂扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>扩张<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>上给定左<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.108">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-extension-action.html">阿贝尔核的共轭作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>得到对<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>的左<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.action-gmodule">
+  <div class="edge-line"><span class="edge-head"><a href="def.g-module.html">群模</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>决定群元素相乘时算子的复合次序。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.semidirect-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.semidirect-product.html">半直积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx" data-mg-linked-tex="\varphi:G\to\href{def.automorphism-group.html}{\operatorname{Aut}}(H)" data-mg-part-links="[{&quot;href&quot;:&quot;def.automorphism-group.html&quot;,&quot;target&quot;:&quot;def.automorphism-group&quot;}]">$\varphi:G\to\operatorname{Aut}(H)$</span> 给出<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a> <span class="mx">$g\cdot h=\varphi(g)(h)$</span>。作用平凡时，乘法就是直积的乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lens-groupaction">
+  <div class="edge-line"><span class="edge-head"><a href="def.lens-space.html">透镜空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>透镜空间是 <span class="mx">$\mathbb Z/p$</span> 在 <span class="mx">$S^3$</span> 上自由作用的轨道空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-manifold-group-action">
+  <div class="edge-line"><span class="edge-head"><a href="lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$\Gamma$</span> 作用在 <span class="mx">$M$</span> 上，每个群元素给出<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-prin-act">
+  <div class="edge-line"><span class="edge-head"><a href="def.principal-bundle.html">主丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>主丛的光滑右作用在每个纤维上都自由且可迁，<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>还须与右作用相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ab-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.associated-bundle.html">配丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$F$</span> 上的左作用经 <span class="mx">$g^{-1}$</span> 与<a class="pn-xlink" data-xlink="def.principal-bundle" href="def.principal-bundle.html" title="主丛">主丛</a>的右作用合成 <span class="mx">$P\times F$</span> 上的右作用，配丛由这个作用给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-sg-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.structure-group.html">结构群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群元素 <span class="mx">$g_{ij}(b)$</span> 通过左作用成为典型纤维 <span class="mx">$F$</span> 的坐标变换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cf-action">
+  <div class="edge-line"><span class="edge-head"><a href="def.class-function.html">类函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>类函数在共轭作用的每条<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>上取常值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-atlas.dep.action-gset">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-g-sets.html">G-集范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象是带有左 <span class="mx">$G$</span>-作用的集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-c5f7b699f7a9977cdaf1">
+  <div class="edge-line"><span class="edge-head"><a href="thm.burnside.html">Burnside 计数引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>同时确定各<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>的不动点集和各点的<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.group-action-equivariant-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.equivariant-map.html">等变映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求先作用再<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>与先映射再作用结果相同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-action-for-polynomial-galois-group-action">
+  <div class="edge-line"><span class="edge-head"><a href="prop.polynomial-galois-group-action.html">多项式 Galois 群对根的作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>域自同构置换互异根，作用的核检验忠实性，<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>描述哪些根可以互换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.group-action-stabilizers-in-orbit-conjugate">
+  <div class="edge-line"><span class="edge-head"><a href="lem.stabilizers-in-orbit-conjugate.html">同一轨道上的稳定子共轭</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>若 <span class="mx">$g$</span> 把点 <span class="mx">$s$</span> 送到 <span class="mx">$t$</span>，则由作用的复合律，<span class="mx">$ghg^{-1}$</span> 在 <span class="mx">$h$</span> 固定 <span class="mx">$s$</span> 时固定 <span class="mx">$t$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.group-action-orbit-coset-bijection">
+  <div class="edge-line"><span class="edge-head"><a href="prop.orbit-coset-bijection.html">轨道与稳定子陪集的双射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>作用在给定点上的结果相同，恰好说明它们属于同一个<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a><a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">左陪集</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.group-action-uses-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.function.html">映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作用同时依赖<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>和集合中的点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-action-uses-cartesian-product">
+  <div class="edge-line"><span class="edge-head"><a href="def.cartesian-product.html">笛卡尔积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左右作用的定义域中的两个因子次序不同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-groupaction">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作用公理规定了群的<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>和乘法怎样作用在集合上。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Group Theory, v4.01, Ch. 4, Example 4.2(c)–(d), p. 57</li><li>Lang, Algebra, Ch. I §5</li><li>Dummit–Foote, Abstract Algebra, §4.1</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">56 个</span></h2><ul class="sibs"><li><a href="def.centralizer.html">中心化子</a><span class="lay">layer 6</span></li><li><a href="def.equivariant-map.html">等变映射</a><span class="lay">layer 7</span></li><li><a href="def.normalizer.html">正规化子</a><span class="lay">layer 7</span></li><li><a href="def.orbit.html">轨道</a><span class="lay">layer 7</span></li><li><a href="def.permutation-group.html">置换群与对称群</a><span class="lay">layer 7</span></li><li><a href="def.stabilizer.html">稳定子</a><span class="lay">layer 7</span></li><li><a href="def.alternating-group.html">符号与交错群</a><span class="lay">layer 8</span></li><li><a href="def.torsor.html">群挠集</a><span class="lay">layer 8</span></li><li><a href="lem.stabilizers-in-orbit-conjugate.html">同一轨道上的稳定子共轭</a><span class="lay">layer 8</span></li><li><a href="prop.centralizer-stabilizer.html">共轭作用的稳定子</a><span class="lay">layer 8</span></li><li><a href="lem.left-coset-action.html">左陪集上的作用与稳定子</a><span class="lay">layer 9</span></li><li><a href="prop.action-partition.html">轨道构成划分</a><span class="lay">layer 16</span></li><li><a href="def.cyclic-group.html">循环群</a><span class="lay">layer 17</span></li><li><a href="lem.cyclic-central-quotient.html">中心商循环则交换</a><span class="lay">layer 18</span></li><li><a href="prop.permutation-cycles.html">循环分解、阶与共轭</a><span class="lay">layer 18</span></li><li><a href="prop.symmetric-group-order.html">对称群的阶</a><span class="lay">layer 18</span></li><li><a href="thm.lagrange.html">Lagrange 定理</a><span class="lay">layer 18</span></li><li><a href="def.sylow-subgroup.html">Sylow 子群</a><span class="lay">layer 19</span></li><li><a href="lem.group-hom-injective.html">群同态的单射判据</a><span class="lay">layer 19</span></li><li><a href="lem.prime-transposition.html">素数个点上的传递群与换位</a><span class="lay">layer 19</span></li><li><a href="prop.centralizer-subgroup.html">中心化子是子群</a><span class="lay">layer 19</span></li><li><a href="prop.cyclic-model.html">循环子群与元素的阶</a><span class="lay">layer 19</span></li><li><a href="prop.finite-subgroup-product-cardinality.html">两个有限子群乘积的元素个数</a><span class="lay">layer 19</span></li><li><a href="prop.permutation-sign.html">置换符号的乘法性与换位奇偶性</a><span class="lay">layer 19</span></li><li><a href="prop.stabilizer-subgroup.html">稳定子是子群</a><span class="lay">layer 19</span></li><li><a href="cor.prime-order-cyclic.html">素数阶群的非单位元都是生成元</a><span class="lay">layer 20</span></li><li><a href="prop.action-permutations.html">群作用与置换表示</a><span class="lay">layer 20</span></li><li><a href="prop.cyclic-subgroups.html">循环群的子群</a><span class="lay">layer 20</span></li><li><a href="prop.normalizer-maximal.html">正规化子的最大性</a><span class="lay">layer 20</span></li><li><a href="prop.orbit-coset-bijection.html">轨道与稳定子陪集的双射</a><span class="lay">layer 20</span></li><li><a href="prop.order-of-power.html">幂的阶与循环群的生成元</a><span class="lay">layer 20</span></li><li><a href="prop.three-cycles.html">三循环生成交错群</a><span class="lay">layer 20</span></li><li><a href="thm.subgroup-correspondence.html">子群对应定理</a><span class="lay">layer 20</span></li><li><a href="thm.cayley.html">Cayley 定理</a><span class="lay">layer 21</span></li><li><a href="thm.orbit-stabilizer.html">轨道–稳定子定理</a><span class="lay">layer 21</span></li><li><a href="lem.binomial-prime-power-valuation.html">素数幂二项式系数的赋值</a><span class="lay">layer 22</span></li><li><a href="lem.p-group-fixed-count.html">有限 p 群作用的不动点同余</a><span class="lay">layer 22</span></li><li><a href="prop.alternating-index.html">交错群的正规性与指数</a><span class="lay">layer 22</span></li><li><a href="prop.normalizer-action.html">正规化子对其子群的共轭作用</a><span class="lay">layer 22</span></li><li><a href="thm.burnside.html">Burnside 计数引理</a><span class="lay">layer 22</span></li><li><a href="thm.class-equation.html">类方程</a><span class="lay">layer 22</span></li><li><a href="thm.second-group-iso.html">群的第二同构定理</a><span class="lay">layer 22</span></li><li><a href="thm.third-group-iso.html">群的第三同构定理</a><span class="lay">layer 22</span></li><li><a href="lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a><span class="lay">layer 23</span></li><li><a href="prop.sylow-existence.html">Sylow 子群的存在性</a><span class="lay">layer 23</span></li><li><a href="cor.group-order-prime-square-abelian.html">素数平方阶群是阿贝尔群</a><span class="lay">layer 24</span></li><li><a href="ex.dihedral-class-equation.html">二面体群的类方程</a><span class="lay">layer 24</span></li><li><a href="prop.a5-simple.html">五次交错群的单性</a><span class="lay">layer 24</span></li><li><a href="prop.sylow-containment.html">Sylow 子群的包含性与共轭性</a><span class="lay">layer 24</span></li><li><a href="thm.sylow.html">Sylow 定理</a><span class="lay">layer 25</span></li><li><a href="prop.group-order-132-not-simple.html">132 阶群不是单群</a><span class="lay">layer 26</span></li><li><a href="prop.group-order-pq-normal-sylow.html">pq 阶群的正规 Sylow 子群</a><span class="lay">layer 26</span></li><li><a href="cor.pq-cyclic.html">两素数乘积阶群的循环性判据</a><span class="lay">layer 27</span></li><li><a href="ex.group-order-105-normal-sylow-three-abelian.html">105 阶群与正规的 3 阶子群</a><span class="lay">layer 28</span></li><li><a href="ex.gl3f2-conjugacy-classes.html">GL(3,2) 的六个共轭类</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.group-action">在星图里打开「群作用」</a>　·　
+      <a href="../browse/algebra.group-action.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.group-action.md">Markdown 原文</a>　·　
+      <a href="def.group-action.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.group-action</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>直和的外幂分解（Exterior powers of a direct sum） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 M,N 是含幺交换环 R 上的模， n≥0 。则有自然同构 ⋀^n(M⊕ N)≅⨁k=0^n⋀^kM⊗R⋀^n-kN 。 来源把它称为 Künneth 公式；这里按外幂的直和分解记录。 · English: Exterior powers of a direct sum">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.exterior-power-direct-sum.html">
+<link rel="alternate" type="text/markdown" href="thm.exterior-power-direct-sum.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.exterior-power-direct-sum.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.exterior-power-direct-sum.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.exterior-power-direct-sum.html">
+<link rel="alternate" hreflang="x-default" href="thm.exterior-power-direct-sum.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="直和的外幂分解（Exterior powers of a direct sum） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 M,N 是含幺交换环 R 上的模， n≥0 。则有自然同构 ⋀^n(M⊕ N)≅⨁k=0^n⋀^kM⊗R⋀^n-kN 。 来源把它称为 Künneth 公式；这里按外幂的直和分解记录。 · English: Exterior powers of a direct sum">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.exterior-power-direct-sum.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.exterior-power-direct-sum.html#concept","name":"直和的外幂分解","alternateName":"Exterior powers of a direct sum","description":"设 M,N 是含幺交换环 R 上的模， n≥0 。则有自然同构 ⋀^n(M⊕ N)≅⨁k=0^n⋀^kM⊗R⋀^n-kN 。 来源把它称为 Künneth 公式；这里按外幂的直和分解记录。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.exterior-power-direct-sum.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"多重线性与张量","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html"},{"@type":"ListItem","position":4,"name":"直和的外幂分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.exterior-power-direct-sum.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html">多重线性与张量</a><span class="sep">›</span><span aria-current="page">直和的外幂分解</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.exterior-power-direct-sum.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>直和的外幂分解<span class="en" lang="en">Exterior powers of a direct sum</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.exterior-power-direct-sum">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.exterior-power-direct-sum.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 24</li><li>抽象代数</li><li>多重线性与张量</li></ul>
+    <p class="idline"><code>thm.exterior-power-direct-sum</code> · 定理</p>
+    <p class="aka"><span class="aka-k">又称</span>Exterior powers of a direct sum</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$M,N$</span> 是含幺交换环 <span class="mx">$R$</span> 上的模，<span class="mx">$n\ge0$</span>。则有<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a> <span class="mx" data-mg-linked-tex="\href{def.exterior-power-module.html}{\bigwedge^n(M\oplus N)}\cong\href{def.module-constructions.html}{\bigoplus_{k=0}^{n}}\href{def.exterior-power-module.html}{\bigwedge^kM}\href{def.tensor-module.html}{\otimes_R}\href{def.exterior-power-module.html}{\bigwedge^{n-k}N}" data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-power-module.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;},{&quot;href&quot;:&quot;def.module-constructions.html&quot;,&quot;target&quot;:&quot;def.module-constructions&quot;},{&quot;href&quot;:&quot;def.exterior-power-module.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;},{&quot;href&quot;:&quot;def.tensor-module.html&quot;,&quot;target&quot;:&quot;def.tensor-module&quot;},{&quot;href&quot;:&quot;def.exterior-power-module.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;}]">$\bigwedge^n(M\oplus N)\cong\bigoplus_{k=0}^{n}\bigwedge^kM\otimes_R\bigwedge^{n-k}N$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.exterior-power-module.html">交换环上模的外幂</a></section>
+<section class="sec notes"><h2>说明</h2><p>来源把它称为 Künneth 公式；这里按<a class="pn-xlink" data-xlink="def.exterior-power-module" href="def.exterior-power-module.html" title="交换环上模的外幂">外幂</a>的<a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">直和</a>分解记录。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$M,N$</span> be modules over a commutative unital ring <span class="mx">$R$</span>, and let <span class="mx">$n\ge0$</span>. There is a natural isomorphism <span class="mx" data-mg-linked-tex="\href{def.exterior-power-module.en.html}{\bigwedge^n(M\oplus N)}\cong\href{def.module-constructions.en.html}{\bigoplus_{k=0}^{n}}\href{def.exterior-power-module.en.html}{\bigwedge^kM}\href{def.tensor-module.en.html}{\otimes_R}\href{def.exterior-power-module.en.html}{\bigwedge^{n-k}N}" data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-power-module.en.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;},{&quot;href&quot;:&quot;def.module-constructions.en.html&quot;,&quot;target&quot;:&quot;def.module-constructions&quot;},{&quot;href&quot;:&quot;def.exterior-power-module.en.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;},{&quot;href&quot;:&quot;def.tensor-module.en.html&quot;,&quot;target&quot;:&quot;def.tensor-module&quot;},{&quot;href&quot;:&quot;def.exterior-power-module.en.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;}]">$\bigwedge^n(M\oplus N)\cong\bigoplus_{k=0}^{n}\bigwedge^kM\otimes_R\bigwedge^{n-k}N$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The source calls this direct sum decomposition of exterior powers the Künneth formula.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.exterior-power-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="prop.exterior-module-universal-and-operations.html">模外幂的泛性质与运算</a>、<a href="def.exterior-power-module.html">交换环上模的外幂</a>、<a href="def.tensor-module.html">张量积</a>、<a href="prop.module-tensor-universal.html">张量积对双线性映射万有</a>、<a href="prop.permutation-sign.html">置换符号的乘法性与换位奇偶性</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.exterior-power-direct-sum.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">构造互逆映射</div>
+<div data-conclusion="thm.exterior-power-direct-sum"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M,N$</span> 是含幺交换环 <span class="mx">$R$</span> 上的模，<span class="mx">$n\ge0$</span>。则有<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a> <span class="mx" data-mg-linked-tex="\href{def.exterior-power-module.html}{\bigwedge^n(M\oplus N)}\cong\href{def.module-constructions.html}{\bigoplus_{k=0}^{n}}\href{def.exterior-power-module.html}{\bigwedge^kM}\href{def.tensor-module.html}{\otimes_R}\href{def.exterior-power-module.html}{\bigwedge^{n-k}N}" data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-power-module.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;},{&quot;href&quot;:&quot;def.module-constructions.html&quot;,&quot;target&quot;:&quot;def.module-constructions&quot;},{&quot;href&quot;:&quot;def.exterior-power-module.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;},{&quot;href&quot;:&quot;def.tensor-module.html&quot;,&quot;target&quot;:&quot;def.tensor-module&quot;},{&quot;href&quot;:&quot;def.exterior-power-module.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;}]">$\bigwedge^n(M\oplus N)\cong\bigoplus_{k=0}^{n}\bigwedge^kM\otimes_R\bigwedge^{n-k}N$</span>。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$z_i=(x_i,y_i)\in M\oplus N$</span>。从右到左的映射 <span class="mx">$\alpha$</span> 在第 <span class="mx">$k$</span> 项上把 <span class="mx">$a\otimes b$</span> 送到 <span class="mx">$a$</span> 与 <span class="mx">$b$</span> 经嵌入后的外积。</p><p>反向地，对<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$T\subseteq\{1,\ldots,n\}$</span>，按递增顺序记 <span class="mx">$x_T$</span> 为 <span class="mx">$x_i$</span>（<span class="mx">$i\in T$</span>）的外积，<span class="mx">$y_{T'}$</span> 为其余下标的 <span class="mx">$y_i$</span> 的外积，<span class="mx">$\varepsilon_T$</span> 为把 <span class="mx">$T$</span> 排到前面的<a class="pn-xlink" data-xlink="prop.permutation-sign" href="prop.permutation-sign.html" title="置换符号的乘法性与换位奇偶性">置换的符号</a>。定义</p><div class="mx mx-d">$$\beta(z_1,\ldots,z_n)=\sum_T\varepsilon_T\,x_T\otimes y_{T'}.$$</div><p>它是<a class="pn-xlink" data-xlink="def.exterior-power-module" href="def.exterior-power-module.html" title="交换环上模的外幂">多线性的</a>。它也是交错的：若相邻的 <span class="mx">$z_p=z_{p+1}$</span>，则同时含或同时不含这两个下标的项为零；恰含其一的项按交换 <span class="mx">$p,p+1$</span> 配对，两项张量相同而符号相反。在相邻两处同时代入两个向量之和，展开可知交换相邻变元变号。故任意两个变元相等时，都可移到相邻位置得到零。</p><p>由<a class="pn-xlink" data-xlink="prop.exterior-module-universal-and-operations" href="prop.exterior-module-universal-and-operations.html" title="模外幂的泛性质与运算">外幂的泛性质</a>得 <span class="mx" data-mg-linked-tex="\beta:\href{def.exterior-power-module.html}{\bigwedge^n(M\oplus N)}\to\href{def.module-constructions.html}{\bigoplus_{k=0}^n}(\href{def.exterior-power-module.html}{\bigwedge^k M}\href{def.tensor-module.html}{\otimes_R}\href{def.exterior-power-module.html}{\bigwedge^{n-k}N})" data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-power-module.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;},{&quot;href&quot;:&quot;def.module-constructions.html&quot;,&quot;target&quot;:&quot;def.module-constructions&quot;},{&quot;href&quot;:&quot;def.exterior-power-module.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;},{&quot;href&quot;:&quot;def.tensor-module.html&quot;,&quot;target&quot;:&quot;def.tensor-module&quot;},{&quot;href&quot;:&quot;def.exterior-power-module.html&quot;,&quot;target&quot;:&quot;def.exterior-power-module&quot;}]">$\beta:\bigwedge^n(M\oplus N)\to\bigoplus_{k=0}^n(\bigwedge^k M\otimes_R\bigwedge^{n-k}N)$</span>。在生成元上 <span class="mx">$\beta\alpha(a\otimes b)=a\otimes b$</span>（只有把来自第一模的所有位置排在前面的那个 <span class="mx">$T$</span> 可能给出非零项）。把每个 <span class="mx">$z_i=(x_i,0)+(0,y_i)$</span> 展开外积并重排即得 <span class="mx">$\alpha\beta=\mathrm{id}$</span>。</p><p>补充：<span class="mx">$n=0$</span> 时两端都是 <span class="mx">$R$</span>。<span class="mx">$\alpha$</span> 在第 <span class="mx">$k$</span> 项上的定义式对两个<a class="pn-xlink" data-xlink="def.exterior-power-module" href="def.exterior-power-module.html" title="交换环上模的外幂">外幂</a>分别是线性的，故经<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">张量积</a>分解；<span class="mx">$\beta$</span> 的<a class="pn-xlink" data-xlink="def.exterior-power-module" href="def.exterior-power-module.html" title="交换环上模的外幂">交错性</a>论证只用到两项互为相反元，在特征 <span class="mx">$2$</span> 下同样成立。</p><p>自然性：对<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a> <span class="mx">$f:M\to M_1$</span> 与 <span class="mx">$g:N\to N_1$</span>，两种复合都把 <span class="mx">$a\otimes b$</span> 送到 <span class="mx">$a$</span> 在 <span class="mx">$f$</span> 诱导下的像与 <span class="mx">$b$</span> 在 <span class="mx">$g$</span> 诱导下的像的外积。生成元上相等，故 <span class="mx">$\alpha$</span> 自然，从而其逆 <span class="mx">$\beta$</span> 也自然。 ∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.ml14-module-hom-to-exterior-power-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-hom.html">模同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然性对两个因子的<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>陈述。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-constructions-to-exterior-power-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-constructions.html">模的直积、直和与标量限制</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先把两个模直和后作外幂，右边再按来自第一分量的因子数取直和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.exterior-power-module-exterior-power-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.exterior-power-module.html">交换环上模的外幂</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>总外积次数固定，两个分量各自的外幂次数之和等于总次数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.tensor-module-exterior-power-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-module.html">张量积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定两个分量各占的次数后，用<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">张量积</a>把对应的两个外幂配成一个直和项。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>K. Conrad, Exterior Powers, Theorem 9.1</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">61 个</span></h2><ul class="sibs"><li><a href="def.bilinear-form.html">双线性型</a><span class="lay">layer 10</span></li><li><a href="def.bilinear-map.html">双线性映射</a><span class="lay">layer 10</span></li><li><a href="def.multilinear-map.html">多线性映射</a><span class="lay">layer 10</span></li><li><a href="def.algebraic-perfect-pairing.html">代数完美配对</a><span class="lay">layer 11</span></li><li><a href="def.alternating-map.html">交错多线性映射</a><span class="lay">layer 11</span></li><li><a href="def.form-orthogonal-complement.html">双线性型的正交补</a><span class="lay">layer 11</span></li><li><a href="def.isotropic-vector.html">迷向向量</a><span class="lay">layer 11</span></li><li><a href="def.nondegenerate-form.html">双线性型的非退化性</a><span class="lay">layer 11</span></li><li><a href="def.tensor-product-vs.html">张量积（向量空间）</a><span class="lay">layer 11</span></li><li><a href="def.form-isometry.html">双线性空间的等距同构</a><span class="lay">layer 12</span></li><li><a href="def.isotropic-subspace.html">迷向子空间</a><span class="lay">layer 12</span></li><li><a href="def.matrix-of-bilinear-form.html">双线性型的矩阵</a><span class="lay">layer 12</span></li><li><a href="def.symplectic-form.html">辛形式</a><span class="lay">layer 12</span></li><li><a href="def.hyperbolic-plane.html">双曲平面</a><span class="lay">layer 13</span></li><li><a href="def.lagrangian-subspace.html">Lagrange 子空间</a><span class="lay">layer 13</span></li><li><a href="def.symplectic-basis.html">辛基</a><span class="lay">layer 13</span></li><li><a href="lem.equal-norm-isometry.html">等二次型值向量的等距变换</a><span class="lay">layer 13</span></li><li><a href="def.symplectic-matrix.html">辛矩阵与辛群</a><span class="lay">layer 14</span></li><li><a href="def.exterior-power.html">外幂</a><span class="lay">layer 16</span></li><li><a href="def.symmetric-power.html">对称幂</a><span class="lay">layer 16</span></li><li><a href="def.exterior-algebra.html">外代数</a><span class="lay">layer 17</span></li><li><a href="def.symmetric-algebra.html">对称代数</a><span class="lay">layer 17</span></li><li><a href="def.exterior-power-module.html">交换环上模的外幂</a><span class="lay">layer 18</span></li><li><a href="def.symmetric-algebra-module.html">交换环上模的对称代数</a><span class="lay">layer 18</span></li><li><a href="def.symmetric-power-module.html">交换环上模的对称幂</a><span class="lay">layer 18</span></li><li><a href="prop.tensor-vs-basis.html">纯张量映射的双线性与张量积维数</a><span class="lay">layer 20</span></li><li><a href="def.congruent-matrices.html">合同矩阵</a><span class="lay">layer 21</span></li><li><a href="def.gram-matrix.html">Gram 矩阵</a><span class="lay">layer 21</span></li><li><a href="prop.form-coordinates.html">双线性型的坐标与合同换基</a><span class="lay">layer 22</span></li><li><a href="def.inertia-index.html">惯性指数</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-module-universal-and-operations.html">模外幂的泛性质与运算</a><span class="lay">layer 23</span></li><li><a href="prop.gram-positive.html">Gram 矩阵的正定性与线性无关</a><span class="lay">layer 23</span></li><li><a href="thm.tensor-universal-property.html">张量积的万有性质</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-universal-vs.html">外幂的万有性质与诱导映射</a><span class="lay">layer 24</span></li><li><a href="prop.symmetric-algebra-components-universal.html">对称代数的齐次分量与万有性质</a><span class="lay">layer 24</span></li><li><a href="prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a><span class="lay">layer 24</span></li><li><a href="thm.exterior-power-finite-free-basis.html">有限自由模外幂的基</a><span class="lay">layer 24</span></li><li><a href="prop.determinant-finite-free-top-exterior.html">顶外幂给出的行列式</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-basis-vs.html">外幂的基与维数</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-complementary-perfect-pairing.html">互补次数外幂的完美配对</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-graded-product.html">外积的良定义与分次交换律</a><span class="lay">layer 25</span></li><li><a href="prop.gram-coordinates.html">内积的坐标与 Gram 矩阵换基</a><span class="lay">layer 25</span></li><li><a href="prop.symmetric-power-finite-free-basis.html">有限自由模对称幂的单项式基</a><span class="lay">layer 25</span></li><li><a href="prop.form-splitting.html">非退化子空间的正交分解</a><span class="lay">layer 26</span></li><li><a href="prop.symmetric-monomials.html">对称幂的单项式基与维数</a><span class="lay">layer 26</span></li><li><a href="prop.symplectic-group.html">辛矩阵与辛基的变换</a><span class="lay">layer 26</span></li><li><a href="thm.det-as-exterior.html">行列式 = 最高外幂上的作用</a><span class="lay">layer 26</span></li><li><a href="thm.lagrange-identity.html">Lagrange 恒等式</a><span class="lay">layer 26</span></li><li><a href="lem.witt-extension.html">Witt 延拓引理</a><span class="lay">layer 27</span></li><li><a href="prop.adjoint-gram.html">一般基下的伴随矩阵公式</a><span class="lay">layer 27</span></li><li><a href="prop.symplectic-determinant.html">辛矩阵的行列式为一</a><span class="lay">layer 27</span></li><li><a href="thm.sylvester-law-inertia.html">惯性定理</a><span class="lay">layer 27</span></li><li><a href="thm.symplectic-normal-form.html">辛标准形定理</a><span class="lay">layer 27</span></li><li><a href="cor.inertia-rank.html">惯性指数与秩、定性</a><span class="lay">layer 28</span></li><li><a href="prop.form-complement-dimension.html">正交补的维数与二重正交补</a><span class="lay">layer 28</span></li><li><a href="prop.gram-determinant.html">Gram 行列式与正交化</a><span class="lay">layer 28</span></li><li><a href="thm.witt-cancellation.html">Witt 消去定理</a><span class="lay">layer 28</span></li><li><a href="prop.lagrangian-criteria.html">Lagrange 子空间判据</a><span class="lay">layer 29</span></li><li><a href="thm.witt-decomposition.html">Witt 分解定理</a><span class="lay">layer 29</span></li><li><a href="cor.witt-index.html">Witt 指标与双曲平面的个数</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.exterior-power-direct-sum">在星图里打开「直和的外幂分解」</a>　·　
+      <a href="../browse/algebra.multilinear.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.exterior-power-direct-sum.md">Markdown 原文</a>　·　
+      <a href="thm.exterior-power-direct-sum.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.exterior-power-direct-sum</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正定矩阵的单位下三角分解（Unit lower-triangular decomposition of positive definite matrices） · 数学星图 MathGalaxy</title>
+<meta name="description" content="实对称或复 Hermite 正定矩阵 A 唯一写成 A=LDL^† ，其中 L 为单位下三角阵， D 为正实对角阵。其 LU 分解的上三角因子为 DL^† 。 · English: Unit lower-triangular decomposition of positive definite matrices">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-ldl.html">
+<link rel="alternate" type="text/markdown" href="prop.positive-ldl.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.positive-ldl.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.positive-ldl.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.positive-ldl.html">
+<link rel="alternate" hreflang="x-default" href="prop.positive-ldl.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="正定矩阵的单位下三角分解（Unit lower-triangular decomposition of positive definite matrices） · 数学星图 MathGalaxy">
+<meta property="og:description" content="实对称或复 Hermite 正定矩阵 A 唯一写成 A=LDL^† ，其中 L 为单位下三角阵， D 为正实对角阵。其 LU 分解的上三角因子为 DL^† 。 · English: Unit lower-triangular decomposition of positive definite matrices">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-ldl.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-ldl.html#concept","name":"正定矩阵的单位下三角分解","alternateName":"Unit lower-triangular decomposition of positive definite matrices","description":"实对称或复 Hermite 正定矩阵 A 唯一写成 A=LDL^† ，其中 L 为单位下三角阵， D 为正实对角阵。其 LU 分解的上三角因子为 DL^† 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-ldl.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"正定矩阵的单位下三角分解, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"矩阵分解与最小二乘","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.numeric.html"},{"@type":"ListItem","position":4,"name":"正定矩阵的单位下三角分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.positive-ldl.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.numeric.html">矩阵分解与最小二乘</a><span class="sep">›</span><span aria-current="page">正定矩阵的单位下三角分解</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.positive-ldl.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>正定矩阵的单位下三角分解<span class="en" lang="en">Unit lower-triangular decomposition of positive definite matrices</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.positive-ldl">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.positive-ldl.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 46</li><li>抽象代数</li><li>矩阵分解与最小二乘</li></ul>
+    <p class="idline"><code>prop.positive-ldl</code> · 正定矩阵的单位下三角分解 · 线性代数</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>实对称或复 <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">Hermite</a> <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">正定矩阵</a> <span class="mx">$A$</span> 唯一写成 <span class="mx" data-mg-linked-tex="A=LD\href{def.conjugate-transpose.html}{L^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A=LDL^{\dagger}$</span>，其中 <span class="mx">$L$</span> 为<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">单位下三角阵</a>，<span class="mx">$D$</span> 为正实<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">对角阵</a>。其 <a class="pn-xlink" data-xlink="thm.lu-decomposition" href="thm.lu-decomposition.html" title="LU 分解">LU 分解</a>的<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角</a>因子为 <span class="mx" data-mg-linked-tex="D\href{def.conjugate-transpose.html}{L^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$DL^{\dagger}$</span>。</p>
+  </section>
+
+  
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A real symmetric or complex <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.en.html" title="Hermitian / Symmetric Matrix">Hermitian</a> <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.en.html" title="Positive Definite Matrix">positive definite matrix</a> <span class="mx">$A$</span> can be written uniquely as <span class="mx" data-mg-linked-tex="A=LD\href{def.conjugate-transpose.en.html}{L^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.en.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A=LDL^{\dagger}$</span>, where <span class="mx">$L$</span> is <a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.en.html" title="Triangular matrices">unit lower triangular</a> and <span class="mx">$D$</span> is a positive real <a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.en.html" title="Triangular matrices">diagonal matrix</a>. The <a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.en.html" title="Triangular matrices">upper triangular</a> factor in its <a class="pn-xlink" data-xlink="thm.lu-decomposition" href="thm.lu-decomposition.en.html" title="LU Decomposition">LU decomposition</a> is <span class="mx" data-mg-linked-tex="D\href{def.conjugate-transpose.en.html}{L^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.en.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$DL^{\dagger}$</span>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.positive-ldl">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cholesky-positive.html">Cholesky 分解</a>、<a href="thm.lu-decomposition.html">LU 分解</a>、<a href="thm.sylvester-criterion.html">Sylvester 判据</a>、<a href="def.triangular-matrix.html">三角矩阵</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.positive-ldl.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把 Cholesky 因子的对角元单独提出</div>
+<div data-conclusion="prop.positive-ldl"><strong>结论</strong><div lang="zh-CN"><p>实对称或复 <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">Hermite</a> <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">正定矩阵</a> <span class="mx">$A$</span> 唯一写成 <span class="mx" data-mg-linked-tex="A=LD\href{def.conjugate-transpose.html}{L^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A=LDL^{\dagger}$</span>，其中 <span class="mx">$L$</span> 为<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">单位下三角阵</a>，<span class="mx">$D$</span> 为正实<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">对角阵</a>。其 <a class="pn-xlink" data-xlink="thm.lu-decomposition" href="thm.lu-decomposition.html" title="LU 分解">LU 分解</a>的<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角</a>因子为 <span class="mx" data-mg-linked-tex="D\href{def.conjugate-transpose.html}{L^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$DL^{\dagger}$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.cholesky-positive" href="prop.cholesky-positive.html" title="Cholesky 分解">Cholesky 分解</a>写 <span class="mx" data-mg-linked-tex="\href{prop.cholesky-positive.html}{A=CC^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;prop.cholesky-positive.html&quot;,&quot;target&quot;:&quot;prop.cholesky-positive&quot;}]">$A=CC^{\dagger}$</span>。取 <span class="mx">$E$</span> 为由 <span class="mx">$C$</span> 的对角元组成的正<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">对角阵</a>。令 <span class="mx">$L=CE^{-1}$</span>、<span class="mx">$D=E^2$</span>，即有 <span class="mx">$A=LDL^{\dagger}$</span>。由 <a class="pn-xlink" data-xlink="thm.sylvester-criterion" href="thm.sylvester-criterion.html" title="Sylvester 判据">Sylvester 判据</a>，<a class="pn-xlink" data-xlink="def.principal-minor" href="def.principal-minor.html" title="主子式">顺序主子式</a>全正，故不换行的 <a class="pn-xlink" data-xlink="thm.lu-decomposition" href="thm.lu-decomposition.html" title="LU 分解">LU 分解</a>唯一。由于 <span class="mx" data-mg-linked-tex="D\href{def.conjugate-transpose.html}{L^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$DL^{\dagger}$</span> <a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角</a>，每个这样的分解都给出同一对 LU 因子，而上三角因子的对角元就是 <span class="mx">$D$</span> 的对角元，故 <span class="mx">$D$</span> 也唯一。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.numeric20-23-positive-ldl-hermitian-matrix">
+  <div class="edge-line"><span class="edge-head"><a href="def.hermitian-matrix.html">Hermite 矩阵与对称矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>允许实对称或复 <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">Hermite</a> 的矩阵。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.numeric20-24-positive-ldl-real">
+  <div class="edge-line"><span class="edge-head"><a href="def.real.html">实数系 ℝ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对角因子 D 为正实<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">对角阵</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.numeric20-25-positive-ldl-complex">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>允许复 <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">Hermite</a> 矩阵。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.numeric20-53-positive-ldl-triangular-matrix">
+  <div class="edge-line"><span class="edge-head"><a href="def.triangular-matrix.html">三角矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>L 是<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">单位下三角</a>，D 是正实对角。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.positive-definite-matrix-for-positive-ldl">
+  <div class="edge-line"><span class="edge-head"><a href="def.positive-definite-matrix.html">正定矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>二次型在所有非零向量上为正，使对角因子可以取正<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.conjugate-transpose-for-positive-ldl">
+  <div class="edge-line"><span class="edge-head"><a href="def.conjugate-transpose.html">共轭转置</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>右侧的<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">单位上三角</a>因子由左侧的<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">单位下三角阵</a>取<a class="pn-xlink" data-xlink="def.conjugate-transpose" href="def.conjugate-transpose.html" title="共轭转置">共轭转置</a>得到。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>L. N. Trefethen and D. Bau, Numerical Linear Algebra, Lecture 23, Theorem 23.1, p. 174（原书取上三角 Cholesky 因子。取共轭转置后提出正对角元即得所述分解）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">18 个</span></h2><ul class="sibs"><li><a href="def.pseudoinverse.html">伪逆</a><span class="lay">layer 21</span></li><li><a href="def.frobenius-norm.html">Frobenius 范数</a><span class="lay">layer 23</span></li><li><a href="def.matrix-norm.html">从属矩阵范数</a><span class="lay">layer 24</span></li><li><a href="def.spectral-norm.html">谱范数</a><span class="lay">layer 25</span></li><li><a href="def.matrix-condition-number.html">矩阵条件数</a><span class="lay">layer 26</span></li><li><a href="thm.qr-decomposition.html">QR 分解</a><span class="lay">layer 27</span></li><li><a href="prop.least-squares-general.html">最小二乘</a><span class="lay">layer 28</span></li><li><a href="thm.lu-decomposition.html">LU 分解</a><span class="lay">layer 28</span></li><li><a href="thm.least-squares.html">列满秩最小二乘</a><span class="lay">layer 29</span></li><li><a href="prop.matrix-norm-basic.html">矩阵范数的次乘性</a><span class="lay">layer 30</span></li><li><a href="prop.matrix-residual-bound.html">线性方程组的相对误差界</a><span class="lay">layer 31</span></li><li><a href="prop.matrix-norm-singular-values.html">矩阵范数与奇异值</a><span class="lay">layer 43</span></li><li><a href="prop.pseudoinverse-svd.html">伪逆的存在唯一性</a><span class="lay">layer 43</span></li><li><a href="prop.least-squares-pseudoinverse.html">列满秩矩阵的伪逆与最小二乘解</a><span class="lay">layer 44</span></li><li><a href="prop.normal-equation-condition.html">法方程的谱条件数</a><span class="lay">layer 44</span></li><li><a href="prop.normal-spectral-norm.html">正规矩阵的谱范数与谱半径</a><span class="lay">layer 44</span></li><li><a href="prop.pseudoinverse-minimal-solution.html">最小范数的最小二乘解</a><span class="lay">layer 44</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.positive-ldl">在星图里打开「正定矩阵的单位下三角分解」</a>　·　
+      <a href="../browse/algebra.numeric.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.positive-ldl.md">Markdown 原文</a>　·　
+      <a href="prop.positive-ldl.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.positive-ldl</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

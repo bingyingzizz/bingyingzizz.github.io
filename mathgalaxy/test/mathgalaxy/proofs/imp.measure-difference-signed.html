@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对不交并分别求和并控制绝对值 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：测度 + 符号测度 ⟹ 正测度之差构造符号测度。不妨设 μ2(X)&lt;∞ ，另一情形交换两项后取负。于是差在空集上为零，且不会取负无穷。对两两不交的 Ej ，若 μ1(⋃j Ej)&lt;∞ ，则各项差的绝对值之和至多为两个测度在并集上的值之和，故级数绝对收敛，逐项相减得到可数可加性。若前…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.measure-difference-signed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.signed.html#proofs">符号测度与分解</a><span class="sep">›</span><span aria-current="page">imp.measure-difference-signed</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.measure-difference-signed</code></p>
+  <h1>对不交并分别求和并控制绝对值</h1>
+  <p class="pf-rel big"><a href="../nodes/def.measure.html">测度</a> <span class="op">+</span> <a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">⟹</span> <a href="../nodes/prop.measure-difference-signed.html">正测度之差构造符号测度</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.measure.html">测度</a> <span class="an-en" lang="en">Measure</span> <code>def.measure</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数"><span class="mx">$\mathcal{M}$</span></a> 是 <span class="mx">$X$</span> 上的 <span class="mx">$\sigma$</span>代数。函数 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> 是一个<strong>测度</strong>，当且仅当</p><ul><li><strong>(i)</strong>　<span class="mx">$\mu(\emptyset) = 0$</span></li><li><strong>(ii) 可数可加</strong>：若 <span class="mx">$\{E_{j}\}$</span> 是 <span class="mx">$\mathcal{M}$</span> 中两两不交的集合列，则</li></ul><div class="mx mx-d">$$\mu( \bigcup_{j=1}^{\infty} E_j ) = \sum_{j=1}^{\infty} \mu(E_j)$$</div><p><span class="mx">$(X, \mathcal{M}, \mu )$</span> 称为<strong>测度空间</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.signed-measure.html">符号测度</a> <span class="an-en" lang="en">Signed measure</span> <code>def.signed-measure</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数"><span class="mx">$(X, \mathcal{M})$</span></a> 是<a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">可测空间</a>。<span class="mx">$\nu : \mathcal{M} \to [-\infty, +\infty]$</span> 是<strong>符号测度</strong>，当且仅当</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.measure-difference-signed.html">正测度之差构造符号测度</a> <span class="an-en" lang="en">Constructing a signed measure as a difference of positive measures</span> <code>prop.measure-difference-signed</code>
+  <div class="an-stm"><div data-conclusion="prop.measure-difference-signed"><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$\mu_1,\mu_2$</span></a> 为同一<a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">可测空间</a>上的正<a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度">测度</a>，至少一个有限。则 <span class="mx">$\nu(E)=\mu_1(E)-\mu_2(E)$</span> 是<a class="pn-xlink" data-xlink="def.signed-measure" href="../nodes/def.signed-measure.html" title="符号测度">符号测度</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.measure-difference-signed"><strong>Conclusion</strong><div lang="en"><p>Let <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.en.html" title="measure"><span class="mx">$\mu_1,\mu_2$</span></a> be <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.en.html" title="measure">positive measures</a> on the same <a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.en.html" title="sigma-algebra">measurable space</a>, at least one finite. Then <span class="mx">$\nu(E)=\mu_1(E)-\mu_2(E)$</span> is a <a class="pn-xlink" data-xlink="def.signed-measure" href="../nodes/def.signed-measure.en.html" title="signed measure">signed measure</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Sum over disjoint unions separately and control absolute values</h3><div class="proof" lang="en"><p>Without loss suppose <a class="pn-xlink" data-xlink="def.finite-measure" href="../nodes/def.finite-measure.en.html" title="Finite measure"><span class="mx">$\mu_2(X)&lt;\infty$</span></a>; in the other case interchange the two terms and negate. The difference is zero on the <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set">empty set</a> and cannot take negative infinity. For pairwise disjoint <span class="mx">$E_j$</span>, if <span class="mx">$\mu_1(\bigcup_j E_j)&lt;\infty$</span>, the sum of absolute values of differences is bounded by the sum of values of the two <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.en.html" title="measure">measures</a> on the <a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.en.html" title="union and intersection">union</a>. Hence the series <a class="pn-xlink" data-xlink="def.absolute-convergence" href="../nodes/def.absolute-convergence.en.html" title="absolute convergence">converges absolutely</a> and subtraction term by term gives <a class="pn-xlink" data-xlink="def.signed-measure" href="../nodes/def.signed-measure.en.html" title="signed measure">countable additivity</a>. If the former is infinite, the partial sums of the first series tend to positive infinity and those of the second to a finite value; their difference tends to positive infinity and still equals the difference on the union.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>不妨设 <a class="pn-xlink" data-xlink="def.finite-measure" href="../nodes/def.finite-measure.html" title="有限测度"><span class="mx">$\mu_2(X)&lt;\infty$</span></a>，另一情形交换两项后取负。于是差在<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>上为零，且不会取负无穷。对两两不交的 <span class="mx">$E_j$</span>，若 <span class="mx">$\mu_1(\bigcup_j E_j)&lt;\infty$</span>，则各项差的绝对值之和至多为两个<a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度">测度</a>在<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">并集</a>上的值之和，故级数<a class="pn-xlink" data-xlink="def.absolute-convergence" href="../nodes/def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，逐项相减得到<a class="pn-xlink" data-xlink="def.signed-measure" href="../nodes/def.signed-measure.html" title="符号测度">可数可加性</a>。若前者无穷，第一列的部分和趋于正无穷，第二列的部分和趋于有限值，故差的部分和趋于正无穷，仍等于并集上的差。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.measure-difference-signed">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.measure-difference-signed.html#e-imp.measure-difference-signed">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.signed.html#proofs">符号测度与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.measure-difference-signed.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

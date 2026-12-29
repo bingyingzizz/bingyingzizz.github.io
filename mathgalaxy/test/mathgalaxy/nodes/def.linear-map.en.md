@@ -1,0 +1,18 @@
+# linear map　`def.linear-map`
+English entry · root `../`
+[in graph](../#n=def.linear-map)　·　[Chinese page (authoritative)](./def.linear-map.md)
+
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+
+layer 9 · definition · cluster Linear Maps and Rank (`algebra.linmap`) · Abstract Algebra
+
+## Statement · **draft**
+Let $V, W$ be vector spaces over a field $K$. A `def.function` $T : V \to W$ is **$K$-linear** (or a linear map) if and only if
+
+$$T(u + v) = T(u) + T(v), \qquad T(cu) = c\,T(u)$$
+
+for all $u, v \in V$ and $c \in K$. Equivalently, $T(cu + v) = c\,T(u) + T(v)$.
+
+The set of all linear maps from $V$ to $W$ is denoted by $\operatorname{Hom}_K(V,W)$.
+
+> continued in nodes/def.linear-map.en.2.md

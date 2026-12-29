@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把分裂条件交给代数闭包 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：用极小多项式判定可对角化 + 扩域保持矩阵的极小多项式 ⟹ 代数闭包上的可对角化判据。选基写出算子的矩阵。扩域保持矩阵的极小多项式，而在代数闭包中这个多项式必分裂。因此极小多项式的对角化判据只需再检验各一次因子是否互异。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.diagonalizable-over-closure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.diagonalizable-over-closure</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.diagonalizable-over-closure</code></p>
+  <h1>把分裂条件交给代数闭包</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a> <span class="op">+</span> <a href="../nodes/prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a> <span class="op">⟹</span> <a href="../nodes/cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a> <span class="an-en" lang="en">Minimal polynomial criterion for diagonalizability</span> <code>prop.diagonalizable-minimal</code>
+  <div class="an-stm"><p>域 <span class="mx">$K$</span> 上有限维算子 <span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.diagonalizable" href="../nodes/def.diagonalizable.html" title="可对角化">可对角化</a>，即有一组<a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.html" title="特征值与特征向量">特征向量</a>基，当且仅当<a class="pn-xlink" data-xlink="def.minimal-poly" href="../nodes/def.minimal-poly.html" title="极小多项式">极小多项式</a> <span class="mx">$\mu_T$</span> 在 <span class="mx">$K[x]$</span> 中分解为互异首一一次因子的乘积。零维时取空积 <span class="mx">$1$</span>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a> <span class="an-en" lang="en">Scalar extension preserves the minimal polynomial of a matrix</span> <code>prop.minimal-scalar-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$L/K$</span> 是<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">域扩张</a>。将 <span class="mx">$A\in M_n(K)$</span> 看作 <span class="mx">$L$</span> 上的矩阵，其<a class="pn-xlink" data-xlink="def.minimal-poly" href="../nodes/def.minimal-poly.html" title="极小多项式">极小多项式</a>仍是原来的 <span class="mx">$\mu_A$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a> <span class="an-en" lang="en">Criterion for diagonalizability over an algebraic closure</span> <code>cor.diagonalizable-over-closure</code>
+  <div class="an-stm"><div data-conclusion="cor.diagonalizable-over-closure"><div lang="zh-CN"><p>有限维算子在<a class="pn-xlink" data-xlink="def.algebraic-closure" href="../nodes/def.algebraic-closure.html" title="代数闭包">代数闭包</a>上<a class="pn-xlink" data-xlink="def.diagonalizable" href="../nodes/def.diagonalizable.html" title="可对角化">可对角化</a>，当且仅当它的<a class="pn-xlink" data-xlink="def.minimal-poly" href="../nodes/def.minimal-poly.html" title="极小多项式">极小多项式</a>在代数闭包中没有重根。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="cor.diagonalizable-over-closure"><strong>Conclusion</strong><div lang="en"><p>A finite-dimensional operator is <a class="pn-xlink" data-xlink="def.diagonalizable" href="../nodes/def.diagonalizable.en.html" title="Diagonalizability">diagonalizable</a> over the <a class="pn-xlink" data-xlink="def.algebraic-closure" href="../nodes/def.algebraic-closure.en.html" title="algebraic closure">algebraic closure</a> if and only if its <a class="pn-xlink" data-xlink="def.minimal-poly" href="../nodes/def.minimal-poly.en.html" title="minimal polynomial">minimal polynomial</a> has no repeated roots in the algebraic closure.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Leave the splitting condition to the algebraic closure</h3><div class="proof" lang="en"><p>Choose a basis of the space and write down the matrix of the operator in that basis. <a class="pn-xlink" data-xlink="prop.minimal-scalar-extension" href="../nodes/prop.minimal-scalar-extension.en.html" title="Scalar extension preserves the minimal polynomial of a matrix">Scalar extension preserves its minimal polynomial</a>, and in the <a class="pn-xlink" data-xlink="def.algebraic-closure" href="../nodes/def.algebraic-closure.en.html" title="algebraic closure">algebraic closure</a> this polynomial necessarily splits. Thus the <a class="pn-xlink" data-xlink="prop.diagonalizable-minimal" href="../nodes/prop.diagonalizable-minimal.en.html" title="Minimal polynomial criterion for diagonalizability">minimal-polynomial criterion for diagonalizability</a> only requires checking that the linear factors are distinct.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>选基写出算子的矩阵。<a class="pn-xlink" data-xlink="prop.minimal-scalar-extension" href="../nodes/prop.minimal-scalar-extension.html" title="扩域保持矩阵的极小多项式">扩域保持矩阵的极小多项式</a>，而在<a class="pn-xlink" data-xlink="def.algebraic-closure" href="../nodes/def.algebraic-closure.html" title="代数闭包">代数闭包</a>中这个多项式必分裂。因此<a class="pn-xlink" data-xlink="prop.diagonalizable-minimal" href="../nodes/prop.diagonalizable-minimal.html" title="用极小多项式判定可对角化">极小多项式的对角化判据</a>只需再检验各一次因子是否互异。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.diagonalizable-over-closure">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.diagonalizable-over-closure.html#e-imp.diagonalizable-over-closure">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.diagonalizable-over-closure.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

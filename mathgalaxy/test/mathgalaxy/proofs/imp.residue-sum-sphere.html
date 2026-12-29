@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限点与无穷远点的留数和 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：留数定理 + 留数与积分圆周的半径无关 ⟹ 有限点与无穷远点的留数和。取足够大的圆盘使所有 aj 严格在内部。对该圆盘用留数定理，正向圆周积分除以 2π i 等于有限点的留数和。由 prop.residue-radius-independent，取这个大圆即可计算无穷远点的留数。按…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.residue-sum-sphere.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.residue.html#proofs">留数与辐角原理</a><span class="sep">›</span><span aria-current="page">imp.residue-sum-sphere</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.residue-sum-sphere</code></p>
+  <h1>有限点与无穷远点的留数和</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.residue.html">留数定理</a> <span class="op">+</span> <a href="../nodes/prop.residue-radius-independent.html">留数与积分圆周的半径无关</a> <span class="op">⟹</span> <a href="../nodes/prop.residue-sum-sphere.html">有限点与无穷远点的留数和</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.residue.html">留数定理</a> <span class="an-en" lang="en">Residue Theorem</span> <code>thm.residue</code>
+  <div class="an-stm"><p>沿区域正向边界的积分等于 <span class="mx">$2\pi i$</span> 乘上区域内部所有奇点的<a class="pn-xlink" data-xlink="def.residue" href="../nodes/def.residue.html" title="留数">留数</a>之和。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.residue-radius-independent.html">留数与积分圆周的半径无关</a> <span class="an-en" lang="en">Residue is independent of the radius of the integration circle</span> <code>prop.residue-radius-independent</code>
+  <div class="an-stm"><p>若 <span class="mx">$f$</span> 在 <span class="mx">$0&lt;|z-a|&lt;\varepsilon$</span> 内<a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">全纯</a>，则所有 <span class="mx">$0&lt;r&lt;\varepsilon$</span> 给出同一个<a class="pn-xlink" data-xlink="def.residue" href="../nodes/def.residue.html" title="留数">留数</a> <a class="pn-xlink" data-xlink="def.residue" href="../nodes/def.residue.html" title="留数"><span class="mx">$\operatorname{Res}(f,a)$</span></a>。若 <span class="mx">$f$</span> 在 <span class="mx">$|z|&gt;R$</span> 上全纯，则所有 <span class="mx">$\rho&gt;R&gt;0$</span> 给出同一个 <a class="pn-xlink" data-xlink="def.residue" href="../nodes/def.residue.html" title="留数"><span class="mx">$\operatorname{Res}(f,\infty)$</span></a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.residue-sum-sphere.html">有限点与无穷远点的留数和</a> <span class="an-en" lang="en">Sum of residues at finite points and at infinity</span> <code>prop.residue-sum-sphere</code>
+  <div class="an-stm"><div data-conclusion="prop.residue-sum-sphere"><div lang="zh-CN"><p>若 <span class="mx">$f$</span> 在 <span class="mx">$\mathbb C\setminus\{a_1,\ldots,a_n\}$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">全纯</a>，所列点互异，则 <a class="pn-xlink" data-xlink="def.residue" href="../nodes/def.residue.html" title="留数"><span class="mx">$\sum_{j=1}^n\operatorname{Res}(f,a_j)+\operatorname{Res}(f,\infty)=0$</span></a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.residue-sum-sphere"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.en.html" title="Holomorphic Function">holomorphic</a> on <span class="mx">$\mathbb C\setminus\{a_1,\ldots,a_n\}$</span> and the listed points are distinct, then <a class="pn-xlink" data-xlink="def.residue" href="../nodes/def.residue.en.html" title="Residue"><span class="mx">$\sum_{j=1}^n\operatorname{Res}(f,a_j)+\operatorname{Res}(f,\infty)=0$</span></a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>The sum of the residues at the finite points and at infinity</h3><div class="proof" lang="en"><p>Take a disk large enough that all <span class="mx">$a_j$</span> lie strictly inside it. Apply the residue theorem to this disk: the positively oriented circle integral divided by <span class="mx">$2\pi i$</span> equals the sum of finite-point residues. By <a class="pn-xlink" data-xlink="prop.residue-radius-independent" href="../nodes/prop.residue-radius-independent.en.html" title="Residue is independent of the radius of the integration circle">Residue is independent of the radius of the integration circle</a>, this large circle can also be used to compute the residue at infinity. By the negative sign in the definition, the same quotient equals <a class="pn-xlink" data-xlink="def.residue" href="../nodes/def.residue.en.html" title="Residue"><span class="mx">$-\operatorname{Res}(f,\infty)$</span></a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取足够大的圆盘使所有 <span class="mx">$a_j$</span> 严格在内部。对该圆盘用<a class="pn-xlink" data-xlink="thm.residue" href="../nodes/thm.residue.html" title="留数定理">留数定理</a>，正向<a class="pn-xlink" data-xlink="def.contour-integral" href="../nodes/def.contour-integral.html" title="复围道积分">圆周积分</a>除以 <span class="mx">$2\pi i$</span> 等于有限点的<a class="pn-xlink" data-xlink="def.residue" href="../nodes/def.residue.html" title="留数">留数</a>和。由 <a class="pn-xlink" data-xlink="prop.residue-radius-independent" href="../nodes/prop.residue-radius-independent.html" title="留数与积分圆周的半径无关">留数与积分圆周的半径无关</a>，取这个大圆即可计算<a class="pn-xlink" data-xlink="def.riemann-sphere" href="../nodes/def.riemann-sphere.html" title="扩充复平面与球极投影">无穷远点</a>的留数。按定义中的负号，同一商等于 <a class="pn-xlink" data-xlink="def.residue" href="../nodes/def.residue.html" title="留数"><span class="mx">$-\operatorname{Res}(f,\infty)$</span></a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.residue-sum-sphere">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.residue-sum-sphere.html#e-imp.residue-sum-sphere">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.residue.html#proofs">留数与辐角原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.residue-sum-sphere.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

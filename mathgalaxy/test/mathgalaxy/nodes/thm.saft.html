@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小且完备的范畴上的伴随函子定理（special adjoint functor theorem） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 D 是小且完备的范畴， C 是局部小范畴。则函子 G : D → C 有左伴随 ⟺ G 保持所有极限。 左伴随由一个极限的构造给出： F(X) = varprojlim(Y, f) ∈ (X downarrow G) Y · English: special adjoint functor theorem">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.saft.html">
+<link rel="alternate" type="text/markdown" href="thm.saft.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.saft.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.saft.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.saft.html">
+<link rel="alternate" hreflang="x-default" href="thm.saft.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="小且完备的范畴上的伴随函子定理（special adjoint functor theorem） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 D 是小且完备的范畴， C 是局部小范畴。则函子 G : D → C 有左伴随 ⟺ G 保持所有极限。 左伴随由一个极限的构造给出： F(X) = varprojlim(Y, f) ∈ (X downarrow G) Y · English: special adjoint functor theorem">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.saft.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.saft.html#concept","name":"伴随函子定理","alternateName":"special adjoint functor theorem","description":"设 D 是小且完备的范畴， C 是局部小范畴。则函子 G : D → C 有左伴随 ⟺ G 保持所有极限。 左伴随由一个极限的构造给出： F(X) = varprojlim(Y, f) ∈ (X downarrow G) Y","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.saft.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"范畴论, 伴随, 完备","abstract":"Let $\\mathcal{D}$ be a **small complete** category and $\\mathcal{C}$ a locally small category. Then the functor $G : \\mathcal{D} \\to \\mathcal{C}$ has a left adjoint $\\iff$ $G$ preserves all limits.\n\nThe left adjoint is constructed as a limit:\n\n$$F(X) \\;=\\; \\varprojlim_{(Y,\\, f) \\in (X \\downarrow G)} Y$$\nHere $\\mathcal D$ itself must be small. For each $X$, all arrows $X\\to G(Y)$ form a set, so the entire comma category can index a small limit. If $\\mathcal D$ is merely locally small and has all small limits, this does not imply that the indexing category is small.\n\nBy `prop.small-complete-preorder`, $\\mathcal D$ under these hypotheses must be a preorder, so the theorem has a narrow scope. For example, if $\\mathcal C,\\mathcal D$ are complete lattices, the theorem says that an order-preserving map $G$ preserving arbitrary infima has a left adjoint, and $F(x)=\\inf\\{y\\in\\mathcal D:x\\le G(y)\\}$."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"伴随与反射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.adjoint.html"},{"@type":"ListItem","position":4,"name":"伴随函子定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.saft.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.adjoint.html">伴随与反射</a><span class="sep">›</span><span aria-current="page">伴随函子定理</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.saft.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>伴随函子定理<span class="en" lang="en">special adjoint functor theorem</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.saft">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.saft.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">小且完备的范畴上的伴随函子定理</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 16</li><li>范畴论</li><li>伴随与反射</li></ul>
+    <p class="idline"><code>thm.saft</code> · 范畴论 · 伴随 · 完备</p>
+    <p class="aka"><span class="aka-k">又称</span>伴随函子定理<span class="aka-s">·</span>小范畴的伴随函子定理<span class="aka-s">·</span>Theorem 1.5.6<span class="aka-s">·</span>Thm 1.5.6</p>
+    <p class="xref"><span class="xref-k">图外条目</span><a href="https://en.wikipedia.org/wiki/Adjoint_functor_theorem" target="_blank" rel="noopener nofollow">Wikipedia ↗</a><span class="aka-s">·</span><a href="https://ncatlab.org/nlab/show/adjoint+functor+theorem" target="_blank" rel="noopener nofollow">nLab ↗</a></p>
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\mathcal{D}$</span> 是<strong>小</strong>且<strong><a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">完备</a></strong>的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>，<span class="mx">$\mathcal{C}$</span> 是<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小范畴</a>。则<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 有<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a> <span class="mx">$\iff$</span> <span class="mx">$G$</span> 保持所有极限。</p><p>左伴随由一个极限的构造给出：</p><div class="mx mx-d">$$F(X) \;=\; \varprojlim_{(Y,\, f) \in (X \downarrow G)} Y$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>这里要求 <span class="mx">$\mathcal D$</span> 本身是<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">小范畴</a>。对每个 <span class="mx">$X$</span>，所有箭头 <span class="mx">$X\to G(Y)$</span> 构成一个集合，因此可用整个<a class="pn-xlink" data-xlink="def.comma-category" href="def.comma-category.html" title="逗号范畴">逗号范畴</a>作小极限的指标。若只知道 <span class="mx">$\mathcal D$</span> 局部小且有所有小极限，就不能由此断定该指标<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>小。</p><p>由 <a class="pn-xlink" data-xlink="prop.small-complete-preorder" href="prop.small-complete-preorder.html" title="小完备范畴是预序">小完备范畴是预序</a>，满足假设的 <span class="mx">$\mathcal D$</span> 必是<a class="pn-xlink" data-xlink="def.preorder" href="def.preorder.html" title="预序">预序</a>，所以定理的适用范围很窄。例如 <span class="mx">$\mathcal C,\mathcal D$</span> 都是<a class="pn-xlink" data-xlink="prop.poset-limit-join" href="prop.poset-limit-join.html" title="偏序集中的极限是确界">完备格</a>时，定理说保任意<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">下确界</a>的保序映射 <span class="mx">$G$</span> 有<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>，且 <span class="mx">$F(x)=\inf\{y\in\mathcal D:x\le G(y)\}$</span>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\mathcal{D}$</span> be a <strong>small complete</strong> category and <span class="mx">$\mathcal{C}$</span> a locally small category. Then the <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> has a left adjoint <span class="mx">$\iff$</span> <span class="mx">$G$</span> preserves all limits.</p><p>The left adjoint is constructed as a limit:</p><div class="mx mx-d">$$F(X) \;=\; \varprojlim_{(Y,\, f) \in (X \downarrow G)} Y$$</div><p>Here <span class="mx">$\mathcal D$</span> itself must be small. For each <span class="mx">$X$</span>, all arrows <span class="mx">$X\to G(Y)$</span> form a set, so the entire <a class="pn-xlink" data-xlink="def.comma-category" href="def.comma-category.en.html" title="comma category">comma category</a> can index a small limit. If <span class="mx">$\mathcal D$</span> is merely locally small and has all small limits, this does not imply that the indexing category is small.</p><p>By <a class="pn-xlink" data-xlink="prop.small-complete-preorder" href="prop.small-complete-preorder.en.html" title="Small complete categories are preorders">Small complete categories are preorders</a>, <span class="mx">$\mathcal D$</span> under these hypotheses must be a <a class="pn-xlink" data-xlink="def.preorder" href="def.preorder.en.html" title="Preorder">preorder</a>, so the theorem has a narrow scope. For example, if <span class="mx">$\mathcal C,\mathcal D$</span> are complete lattices, the theorem says that an order-preserving map <span class="mx">$G$</span> preserving arbitrary infima has a left adjoint, and <span class="mx">$F(x)=\inf\{y\in\mathcal D:x\le G(y)\}$</span>.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$\mathcal{D}$</span> be a <strong>small</strong> and <strong>complete</strong> category and let <span class="mx">$\mathcal{C}$</span> be a locally small category. Then a <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> has a left adjoint <span class="mx">$\iff$</span> <span class="mx">$G$</span> preserves all limits.</p><p>The left adjoint is given by the following limit.</p><div class="mx mx-d">$$F(X) \;=\; \varprojlim_{(Y,\, f) \in (X \downarrow G)} Y$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>Here <span class="mx">$\mathcal D$</span> itself must be a small category. For each <span class="mx">$X$</span>, the collection of all arrows <span class="mx">$X\to G(Y)$</span> is a set; the entire <a class="pn-xlink" data-xlink="def.comma-category" href="def.comma-category.en.html" title="comma category">comma category</a> can therefore index a small limit. If <span class="mx">$\mathcal D$</span> is only known to be locally small and to have all small limits, that indexing category need not be small.</p><p>By <a class="pn-xlink" data-xlink="prop.small-complete-preorder" href="prop.small-complete-preorder.en.html" title="Small complete categories are preorders">Small complete categories are preorders</a>, under the hypotheses <span class="mx">$\mathcal D$</span> must be a <a class="pn-xlink" data-xlink="def.preorder" href="def.preorder.en.html" title="Preorder">preorder</a>, so the theorem has a narrow scope. For example, if <span class="mx">$\mathcal C,\mathcal D$</span> are complete lattices, the theorem says exactly that an order-preserving map <span class="mx">$G$</span> preserving arbitrary infima has a left adjoint, and <span class="mx">$F(x)=\inf\{y\in\mathcal D:x\le G(y)\}$</span>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.saft">
+  <div class="edge-line"><span class="edge-head"><a href="ax.choice.html">选择公理</a>、<a href="thm.right-adjoint-preserves-limits.html">伴随保极限与余极限</a>、<a href="prop.adjunction-universal-arrows.html">泛箭头与伴随</a>、<a href="def.universal-arrow.html">泛箭头</a>、<a href="def.preserves-limit.html">保极限的函子</a>、<a href="def.final-initial.html">终对象 / 始对象</a>、<a href="def.limit.html">极限/余极限</a>、<a href="def.comma-category.html">逗号范畴</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.saft.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在逗号范畴上取极限，造出泛箭头</div>
+<div data-conclusion="thm.saft"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal{D}$</span> 是<strong>小</strong>且<strong><a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">完备</a></strong>的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>，<span class="mx">$\mathcal{C}$</span> 是<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小范畴</a>。则<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 有<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a> <span class="mx">$\iff$</span> <span class="mx">$G$</span> 保持所有极限。</p><p>左伴随由一个极限的构造给出：</p><div class="mx mx-d">$$F(X) \;=\; \varprojlim_{(Y,\, f) \in (X \downarrow G)} Y$$</div></div></div>
+  <div class="proof"><p>设 <span class="mx">$\mathcal{D}$</span> 小且完备，<span class="mx">$\mathcal{C}$</span> <a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小</a>，<span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> <a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保极限</a>。要造 <a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子"><span class="mx">$F \dashv G$</span></a>。</p><p><strong>构造。</strong> 固定 <span class="mx">$X \in \mathcal{C}$</span>，考虑<a class="pn-xlink" data-xlink="def.comma-category" href="def.comma-category.html" title="逗号范畴">逗号范畴</a> <span class="mx">$X \downarrow G$</span>（对象是 <span class="mx">$(Y, f)$</span>，<span class="mx">$f : X \to G(Y)$</span>；态射 <span class="mx">$(Y,f)\to(Y',f')$</span> 是 <span class="mx">$v : Y\to Y'$</span> 使 <span class="mx">$G(v)f=f'$</span>）。它的对象集是 <span class="mx">$\coprod_{Y}\operatorname{Hom}_{\mathcal{C}}(X, G(Y))$</span>，是小集（<span class="mx">$\mathcal{D}$</span> 小、<span class="mx">$\mathcal{C}$</span> 局部小），任意两对象间的态射也是 <span class="mx">$\mathcal D$</span> 中相应态射集的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，所以 <span class="mx">$X \downarrow G$</span> 是<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">小范畴</a>。令 <span class="mx">$\Pi : X \downarrow G \to \mathcal{D}$</span>，<span class="mx">$(Y,f) \mapsto Y$</span>。<span class="mx">$\mathcal{D}$</span> 完备，故极限存在。在容纳源、目标<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的较大<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">宇宙</a>中由<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>为各 <span class="mx">$X$</span> 选取极限<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">锥</a>，记</p><div class="mx mx-d">$$F(X):=\varprojlim_{(Y,f)\in(X\downarrow G)}Y,\qquad \pi_{(Y,f)}:F(X)\to Y.$$</div><p>投影满足：对 <span class="mx">$(X\downarrow G)$</span> 的态射 <span class="mx">$v : (Y,f)\to(Y',f')$</span> 有 <span class="mx">$v\circ\pi_{(Y,f)}=\pi_{(Y',f')}$</span>。</p><p><strong><a class="pn-xlink" data-xlink="def.adjunction-unit" href="def.adjunction-unit.html" title="单位与余单位">单位</a>。</strong> <span class="mx">$G$</span> 保极限，所以 <span class="mx">$\bigl(G(F(X)),\ G(\pi_{(Y,f)})\bigr)$</span> 是图 <span class="mx">$G\circ\Pi$</span> 的极限。而 <span class="mx">$\{f : X \to G(Y)\}_{(Y,f)}$</span> 是 <span class="mx">$G\circ\Pi$</span> 的锥（相容性正是逗号范畴态射的定义 <span class="mx">$G(v)f=f'$</span>），顶点为 <span class="mx">$X$</span>。泛性质给唯一的</p><div class="mx mx-d">$$\eta_X:X\longrightarrow G(F(X)),\qquad G(\pi_{(Y,f)})\circ\eta_X=f\quad(\forall (Y,f)\in X\downarrow G).$$</div><p><strong>断言：<span class="mx">$(F(X), \eta_{X})$</span> 是 <span class="mx">$X \downarrow G$</span> 的<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">始对象</a>。</strong> 存在性：对任意 <span class="mx">$(Y_{0}, f)$</span>，<span class="mx">$\pi := \pi_{(Y_{0},f)} : F(X)\to Y_{0}$</span> 满足 <span class="mx">$G(\pi)\eta_{X}=f$</span>，即是 <span class="mx">$(F(X),\eta_{X}) \to (Y_{0}, f)$</span> 的态射。</p><p>唯一性。令 <span class="mx">$A=(F(X),\eta_X)$</span>。每个投影 <span class="mx">$\pi_B:A\to B$</span> 都是逗号范畴中的态射。对该态射应用极限锥相容性，得 <span class="mx">$\pi_B\pi_A=\pi_B$</span>。由极限泛性质的唯一性，<span class="mx">$\pi_A=1_{F(X)}$</span>。对任意逗号范畴中的态射 <span class="mx">$u:A\to B$</span> 再用相容性，便有 <span class="mx">$u=u\pi_A=\pi_B$</span>。</p><p><strong>组成<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。</strong> 断言说明 <span class="mx">$(F(X),\eta_X)$</span> 对每个 <span class="mx">$X$</span> 都是从 <span class="mx">$X$</span> 到 <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.universal-arrow" href="def.universal-arrow.html" title="泛箭头">泛箭头</a>。由 <a class="pn-xlink" data-xlink="prop.adjunction-universal-arrows" href="prop.adjunction-universal-arrows.html" title="泛箭头与伴随">泛箭头与伴随</a>，<span class="mx">$F$</span> 在态射上有唯一的作用，使它成为<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>且 <span class="mx">$\eta$</span> 自然，这时 <span class="mx">$F$</span> 是 <span class="mx">$G$</span> 的左伴随，单位为 <span class="mx">$\eta$</span>。</p><p><strong>反方向。</strong> 由 <a class="pn-xlink" data-xlink="thm.right-adjoint-preserves-limits" href="thm.right-adjoint-preserves-limits.html" title="伴随保极限与余极限">伴随保极限与余极限</a>，<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">右伴随</a>保持一切已有的极限。∎</p></div>
+  <div class="edge-note"><p>当 <span class="mx">$\mathcal D$</span> 小且完备、目标<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小</a>时，可以从 <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保极限</a>构造<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。关键是使 <span class="mx">$F(X)$</span> 和 <span class="mx">$\eta_X$</span> 构成<a class="pn-xlink" data-xlink="def.comma-category" href="def.comma-category.html" title="逗号范畴">逗号范畴</a>的<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">始对象</a>。保极限给出所需的态射，投影对逗号范畴态射的相容性保证唯一性。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-saft">
+  <div class="edge-line"><span class="edge-head"><a href="def.preserves-limit.html">保极限的函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保持所有小极限是判定给定<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>能否作为右伴随的条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.final-initial-to-saft">
+  <div class="edge-line"><span class="edge-head"><a href="def.final-initial.html">终对象 / 始对象</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定源对象后，逗号范畴的始对象给出左伴随的取值与<a class="pn-xlink" data-xlink="def.universal-arrow" href="def.universal-arrow.html" title="泛箭头">万有箭头</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.limit-saft">
+  <div class="edge-line"><span class="edge-head"><a href="def.limit.html">极限/余极限</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>前提的「完备」与「<strong>保极限</strong>」，以及构造 <span class="mx">$F(X)$</span> 用的那个极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.comma-saft">
+  <div class="edge-line"><span class="edge-head"><a href="def.comma-category.html">逗号范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>构造 <span class="mx">$F(X)$</span> 时指标跑在<strong><a class="pn-xlink" data-xlink="def.comma-category" href="def.comma-category.html" title="逗号范畴">逗号范畴</a></strong> <span class="mx">$X \downarrow G$</span> 上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.adjoint-saft">
+  <div class="edge-line"><span class="edge-head"><a href="def.adjoint.html">伴随函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>SAFT 的结论是「<span class="mx">$G$</span> 有<strong>左伴随</strong>」。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Le Stum, An introduction to condensed mathematics, Theorem 1.5.6</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">什么时候一个函子有伴随</span><span class="also">也看 <a href="thm.right-adjoint-criterion.html">右伴随存在的判据</a>、<a href="def.representable.html">表示函子</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">34 个</span></h2><ul class="sibs"><li><a href="def.comma-category.html">逗号范畴</a><span class="lay">layer 8</span></li><li><a href="def.adjoint.html">伴随函子</a><span class="lay">layer 9</span></li><li><a href="def.adjunction-unit.html">单位与余单位</a><span class="lay">layer 10</span></li><li><a href="def.kan-extension.html">Kan 延拓</a><span class="lay">layer 10</span></li><li><a href="def.reflective-subcategory.html">反射子范畴</a><span class="lay">layer 10</span></li><li><a href="prop.adjunction-composition.html">伴随的复合</a><span class="lay">layer 10</span></li><li><a href="prop.adjunction-naturality.html">伴随双射的自然性</a><span class="lay">layer 10</span></li><li><a href="prop.adjunction-extends-to-diagrams.html">伴随延拓到图范畴</a><span class="lay">layer 11</span></li><li><a href="prop.adjunction-opposite.html">伴随的对偶</a><span class="lay">layer 11</span></li><li><a href="prop.adjunction-triangles.html">单位、余单位与三角等式</a><span class="lay">layer 11</span></li><li><a href="prop.adjoint-full-faithful.html">全忠实与单位</a><span class="lay">layer 12</span></li><li><a href="prop.counit-epi-iff-faithful.html">余单位与忠实性</a><span class="lay">layer 12</span></li><li><a href="ex.kan-extension.html">Kan 延拓的两个例子</a><span class="lay">layer 13</span></li><li><a href="prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a><span class="lay">layer 13</span></li><li><a href="prop.reflection-criterion.html">反射的判据</a><span class="lay">layer 13</span></li><li><a href="def.universal-arrow.html">泛箭头</a><span class="lay">layer 14</span></li><li><a href="ex.finset-inclusion-no-left-adjoint.html">保极限却没有左伴随</a><span class="lay">layer 14</span></li><li><a href="prop.kan-extension-fully-faithful.html">沿全忠实函子的 Kan 延拓</a><span class="lay">layer 14</span></li><li><a href="prop.limit-adjoint.html">极限即伴随</a><span class="lay">layer 14</span></li><li><a href="thm.right-adjoint-preserves-limits.html">伴随保极限与余极限</a><span class="lay">layer 14</span></li><li><a href="prop.adjunction-universal-arrows.html">泛箭头与伴随</a><span class="lay">layer 15</span></li><li><a href="prop.filtered-exact.html">滤过余极限正合</a><span class="lay">layer 15</span></li><li><a href="prop.copowers-give-adjoint.html">有余幂则可表示函子有伴随</a><span class="lay">layer 16</span></li><li><a href="prop.kan-extension-adjoint.html">Kan 延拓与伴随的存在性</a><span class="lay">layer 16</span></li><li><a href="prop.reflective-limits.html">反射子范畴里的极限</a><span class="lay">layer 16</span></li><li><a href="prop.small-complete-preorder.html">小完备范畴是预序</a><span class="lay">layer 16</span></li><li><a href="prop.forgetful-adjoints-examples.html">遗忘与含入的伴随</a><span class="lay">layer 17</span></li><li><a href="prop.left-adjoint-unique.html">左伴随唯一</a><span class="lay">layer 17</span></li><li><a href="thm.right-adjoint-criterion.html">右伴随存在的判据</a><span class="lay">layer 17</span></li><li><a href="prop.coreflective-monoids-full.html">幺半群对象的满含入</a><span class="lay">layer 18</span></li><li><a href="prop.currying.html">函数的柯里化</a><span class="lay">layer 18</span></li><li><a href="prop.unit-counit-examples.html">常见伴随的单位与余单位</a><span class="lay">layer 19</span></li><li><a href="ex.abelianization-equalizer.html">交换化不保等化子</a><span class="lay">layer 22</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.saft">在星图里打开「伴随函子定理」</a>　·　
+      <a href="../browse/cat.adjoint.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.saft.md">Markdown 原文</a>　·　
+      <a href="thm.saft.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.saft</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

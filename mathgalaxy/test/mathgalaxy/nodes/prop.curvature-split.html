@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>法曲率与测地曲率的分解（Splitting of the Curvature of a Curve） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 γ 是 S 上按弧长参数化的曲线， n 是 S 的单位法向， κ 、 κn 、 kg 分别是它在 ℝ^3 中的曲率、关于 n 的法曲率和测地曲率。 则 {n, n×dotγ} 是 dotγ 的正交补的一组单位正交基，且 ddotγ = κnn+kg (n×dotγ), κ^2 = kg^2+κn^2, 其中… · English: Splitting of the Curvature of a Curve">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.curvature-split.html">
+<link rel="alternate" type="text/markdown" href="prop.curvature-split.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.curvature-split.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.curvature-split.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.curvature-split.html">
+<link rel="alternate" hreflang="x-default" href="prop.curvature-split.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="法曲率与测地曲率的分解（Splitting of the Curvature of a Curve） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 γ 是 S 上按弧长参数化的曲线， n 是 S 的单位法向， κ 、 κn 、 kg 分别是它在 ℝ^3 中的曲率、关于 n 的法曲率和测地曲率。 则 {n, n×dotγ} 是 dotγ 的正交补的一组单位正交基，且 ddotγ = κnn+kg (n×dotγ), κ^2 = kg^2+κn^2, 其中… · English: Splitting of the Curvature of a Curve">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.curvature-split.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.curvature-split.html#concept","name":"曲率分解","alternateName":"Splitting of the Curvature of a Curve","description":"设 γ 是 S 上按弧长参数化的曲线， n 是 S 的单位法向， κ 、 κn 、 kg 分别是它在 ℝ^3 中的曲率、关于 n 的法曲率和测地曲率。 则 {n, n×dotγ} 是 dotγ 的正交补的一组单位正交基，且 ddotγ = κnn+kg (n×dotγ), κ^2 = kg^2+κn^2, 其中…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.curvature-split.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 微分几何, 内蕴几何, 测地曲率, 法曲率"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"内蕴几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html"},{"@type":"ListItem","position":4,"name":"曲率分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.curvature-split.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html">内蕴几何</a><span class="sep">›</span><span aria-current="page">曲率分解</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.curvature-split.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>曲率分解<span class="en" lang="en">Splitting of the Curvature of a Curve</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.curvature-split">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.curvature-split.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">法曲率与测地曲率的分解</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 34</li><li>微分几何</li><li>内蕴几何</li></ul>
+    <p class="idline"><code>prop.curvature-split</code> · 命题 · 微分几何 · 内蕴几何 · 测地曲率 · 法曲率</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\gamma$</span> 是 <span class="mx">$S$</span> 上按<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长参数化</a>的曲线，<span class="mx">$n$</span> 是 <span class="mx">$S$</span> 的单位法向，<span class="mx">$\kappa$</span>、<span class="mx">$\kappa_{n}$</span>、<span class="mx">$k_{g}$</span> 分别是它在 <span class="mx">$\mathbb{R}^{3}$</span> 中的曲率、关于 <span class="mx">$n$</span> 的<a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">法曲率</a>和<a class="pn-xlink" data-xlink="def.geodesic-curvature" href="def.geodesic-curvature.html" title="测地曲率">测地曲率</a>。</p><p>则 <span class="mx">$\{n,\,n\times\dot\gamma\}$</span> 是 <span class="mx">$\dot\gamma$</span> 的<a class="pn-xlink" data-xlink="def.orthogonal-complement" href="def.orthogonal-complement.html" title="正交补">正交补</a>的一组<a class="pn-xlink" data-xlink="def.orthonormal-basis-algebraic" href="def.orthonormal-basis-algebraic.html" title="代数标准正交基">单位正交基</a>，且</p><div class="mx mx-d">$$\ddot\gamma = \kappa_{n}n+k_{g}\,(n\times\dot\gamma),\qquad \kappa^{2} = k_{g}^{2}+\kappa_{n}^{2},$$</div><p>其中 <span class="mx">$\kappa_{n} = \mathrm{II}(\dot\gamma,\dot\gamma) = -\langle \dot\gamma,\mathrm{d}n(\dot\gamma)\rangle$</span>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p><strong>这是「<a class="pn-xlink" data-xlink="def.intrinsic-quantity" href="def.intrinsic-quantity.html" title="内蕴量">内蕴</a> vs 外在」的定量版</strong>：<span class="mx">$\kappa$</span> 是空间量，<span class="mx">$\kappa_{n}$</span> 纯外在（必须用 <span class="mx">$n$</span>），<span class="mx">$k_{g}$</span> 在给定定向后由度量和联络 <span class="mx">$\nabla$</span> 决定。勾股关系由其中两个量确定第三个量的绝对值。</p><p><strong>两个特例</strong>：<span class="mx">$k_{g}\equiv0$</span>（<a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.html" title="测地线">测地线</a>）时 <span class="mx">$|\kappa| = |\kappa_{n}|$</span>，此时曲线的曲率整个来自曲面的弯曲；<span class="mx">$\kappa_{n}\equiv0$</span>（曲线落在一条<a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">渐近线</a>上）时 <span class="mx">$|\kappa| = |k_{g}|$</span>，曲率整个来自曲面内部的转动。</p><p>⚠️ <span class="mx">$H = \frac{1}{2}(k_{1}+k_{2})$</span> 与 <span class="mx">$\kappa_{n}$</span> 都是外在量，一般不能只用 <span class="mx">$I$</span> 算出来。<a class="pn-xlink" data-xlink="def.frenet-frame" href="def.frenet-frame.html" title="曲率与挠率">空间曲率</a> <span class="mx">$\kappa$</span> 依赖嵌入，而<a class="pn-xlink" data-xlink="def.geodesic-curvature" href="def.geodesic-curvature.html" title="测地曲率">测地曲率</a>的绝对值 <span class="mx">$|k_g|$</span> 和<a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">高斯曲率</a> <span class="mx">$K$</span> 都是内蕴量。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$\gamma$</span> be an arc-length parametrized curve on <span class="mx">$S$</span> and let <span class="mx">$n$</span> be a unit normal of <span class="mx">$S$</span>. Write <span class="mx">$\kappa$</span>, <span class="mx">$\kappa_{n}$</span> and <span class="mx">$k_{g}$</span> for its curvature in <span class="mx">$\mathbb{R}^{3}$</span>, its <a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.en.html" title="Normal Curvature">normal curvature</a> relative to <span class="mx">$n$</span> and its geodesic curvature, respectively.</p><p>Then <span class="mx">$\{n,\,n\times\dot\gamma\}$</span> is an orthonormal basis for the <a class="pn-xlink" data-xlink="def.orthogonal-complement" href="def.orthogonal-complement.en.html" title="orthogonal complement">orthogonal complement</a> of <span class="mx">$\dot\gamma$</span>, and</p><div class="mx mx-d">$$\ddot\gamma = \kappa_{n}n+k_{g}\,(n\times\dot\gamma),\qquad \kappa^{2} = k_{g}^{2}+\kappa_{n}^{2},$$</div><p>where <span class="mx">$\kappa_{n} = \mathrm{II}(\dot\gamma,\dot\gamma) = -\langle \dot\gamma,\mathrm{d}n(\dot\gamma)\rangle$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p><strong>Intrinsic and extrinsic quantities</strong>: <span class="mx">$\kappa$</span> is the space curve’s curvature, <span class="mx">$\kappa_{n}$</span> is extrinsic (requiring <span class="mx">$n$</span>), and <span class="mx">$k_{g}$</span> is determined by the metric and connection <span class="mx">$\nabla$</span> once an orientation is fixed. The Pythagorean relation determines the absolute value of any one quantity from the other two.</p><p><strong>Two special cases</strong>: when <span class="mx">$k_{g}\equiv0$</span> (a geodesic), <span class="mx">$|\kappa| = |\kappa_{n}|$</span> and all the curvature comes from bending of the surface. When <span class="mx">$\kappa_{n}\equiv0$</span> (an asymptotic curve), <span class="mx">$|\kappa| = |k_{g}|$</span> and the curvature comes entirely from turning within the surface.</p><p>⚠ Both <span class="mx">$H = \frac{1}{2}(k_{1}+k_{2})$</span> and <span class="mx">$\kappa_{n}$</span> are extrinsic and generally cannot be computed from <span class="mx">$I$</span> alone. Space curvature <span class="mx">$\kappa$</span> depends on the embedding, while the absolute geodesic curvature <span class="mx">$|k_g|$</span> and Gaussian curvature <span class="mx">$K$</span> are intrinsic.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.curvature-split">
+  <div class="edge-line"><span class="edge-head"><a href="def.geodesic-curvature.html">测地曲率</a>、<a href="def.normal-curvature.html">法曲率</a>、<a href="def.second-fundamental-form.html">第二基本形式</a>、<a href="def.frenet-frame.html">曲率与挠率</a>、<a href="def.cross-product.html">叉积</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.curvature-split.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在正交基上分解加速度</div>
+<div data-conclusion="prop.curvature-split"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\gamma$</span> 是 <span class="mx">$S$</span> 上按<a class="pn-xlink" data-xlink="def.arc-length" href="def.arc-length.html" title="弧长">弧长参数化</a>的曲线，<span class="mx">$n$</span> 是 <span class="mx">$S$</span> 的单位法向，<span class="mx">$\kappa$</span>、<span class="mx">$\kappa_{n}$</span>、<span class="mx">$k_{g}$</span> 分别是它在 <span class="mx">$\mathbb{R}^{3}$</span> 中的曲率、关于 <span class="mx">$n$</span> 的<a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">法曲率</a>和<a class="pn-xlink" data-xlink="def.geodesic-curvature" href="def.geodesic-curvature.html" title="测地曲率">测地曲率</a>。</p><p>则 <span class="mx">$\{n,\,n\times\dot\gamma\}$</span> 是 <span class="mx">$\dot\gamma$</span> 的<a class="pn-xlink" data-xlink="def.orthogonal-complement" href="def.orthogonal-complement.html" title="正交补">正交补</a>的一组<a class="pn-xlink" data-xlink="def.orthonormal-basis-algebraic" href="def.orthonormal-basis-algebraic.html" title="代数标准正交基">单位正交基</a>，且</p><div class="mx mx-d">$$\ddot\gamma = \kappa_{n}n+k_{g}\,(n\times\dot\gamma),\qquad \kappa^{2} = k_{g}^{2}+\kappa_{n}^{2},$$</div><p>其中 <span class="mx">$\kappa_{n} = \mathrm{II}(\dot\gamma,\dot\gamma) = -\langle \dot\gamma,\mathrm{d}n(\dot\gamma)\rangle$</span>。</p></div></div>
+  <div class="proof"><p><strong>正交基。</strong> <span class="mx">$|\dot\gamma| = 1$</span> 给出 <span class="mx">$\langle \ddot\gamma,\dot\gamma\rangle = \frac{1}{2}\frac{\mathrm{d}}{\mathrm{d}s}|\dot\gamma|^{2} = 0$</span>，所以 <span class="mx">$\ddot\gamma$</span> 落在 <span class="mx">$\dot\gamma$</span> 的<a class="pn-xlink" data-xlink="def.orthogonal-complement" href="def.orthogonal-complement.html" title="正交补">正交补</a>里。</p><p><span class="mx">$n$</span> 是 <span class="mx">$S$</span> 的单位法向因而 <span class="mx">$n\perp\dot\gamma$</span>；</p><p><span class="mx">$n\times\dot\gamma$</span> 与两者都正交且是单位向量。</p><p>于是 <span class="mx">$\{n,\,n\times\dot\gamma\}$</span> 是 <span class="mx">$\dot\gamma^{\perp}$</span> 的一组单位正交基（这里 <span class="mx">$\dot\gamma^{\perp}$</span> 指 <span class="mx">$\mathbb{R}^{3}$</span> 中与 <span class="mx">$\dot\gamma$</span> 正交的二维空间）。 <strong>分解。</strong> 因此</p><div class="mx mx-d">$$\ddot\gamma = \langle \ddot\gamma,n\rangle n+\langle \ddot\gamma,n\times\dot\gamma\rangle\,(n\times\dot\gamma) = \kappa_{n}n+k_{g}\,(n\times\dot\gamma).$$</div><p>两个系数：第一个就是<a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">法曲率</a> <span class="mx">$\kappa_{n} = \langle \ddot\gamma,n\rangle$</span>，而 <span class="mx">$\langle \ddot\gamma,n\rangle = -\langle \dot\gamma,\mathrm{d}n(\dot\gamma)\rangle = \mathrm{II}(\dot\gamma,\dot\gamma)$</span> 由 <span class="mx">$\langle \dot\gamma,n\rangle\equiv0$</span> 求导得到；</p><p>第二个正是测地曲率的定义。 <strong>取模长。</strong> 两项正交，故</p><div class="mx mx-d">$$\kappa^{2} = |\ddot\gamma|^{2} = \kappa_{n}^{2}+k_{g}^{2}.$$</div><p>∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.secondff-split">
+  <div class="edge-line"><span class="edge-head"><a href="def.second-fundamental-form.html">第二基本形式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>曲率分解里的法向分量就是<a class="pn-xlink" data-xlink="def.second-fundamental-form" href="def.second-fundamental-form.html" title="第二基本形式">第二基本形式</a>：<span class="mx">$\kappa_{n} = \mathrm{II}(\dot\gamma,\dot\gamma)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.normal-curv-split">
+  <div class="edge-line"><span class="edge-head"><a href="def.normal-curvature.html">法曲率</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解的另一半是<a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">法曲率</a>；勾股关系 <span class="mx">$\kappa^{2} = k_{g}^{2}+\kappa_{n}^{2}$</span> 讲的就是这两个曲率怎么拼成空间曲率。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.weingarten-split">
+  <div class="edge-line"><span class="edge-head"><a href="def.weingarten-map.html">Weingarten 变换</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">法曲率</a>的第二种算法 <span class="mx">$\kappa_{n} = -\langle \dot\gamma,\mathrm{d}n(\dot\gamma)\rangle$</span> 用的就是 <a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换">Weingarten 变换</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.frenet-curvature-split">
+  <div class="edge-line"><span class="edge-head"><a href="def.frenet-frame.html">曲率与挠率</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被分解的空间曲率是曲线在三维空间中的曲率。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>do Carmo, Differential Geometry of Curves and Surfaces, 第 3 章「高斯映射的几何」· 法曲率</li><li>do Carmo, Differential Geometry of Curves and Surfaces, 第 4 章「曲面的内蕴几何」· 测地曲率</li><li>P. Petersen, Classical Differential Geometry, §5.1, p. 110 and Exercises, Problem 17, p. 114（分解及平方恒等式为练习）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.smooth-manifold.html">光滑流形</a><span class="lay">layer 20</span></li><li><a href="def.tangent-space-manifold.html">切空间</a><span class="lay">layer 25</span></li><li><a href="def.affine-connection.html">仿射联络</a><span class="lay">layer 26</span></li><li><a href="def.christoffel-symbol.html">Christoffel 符号</a><span class="lay">layer 27</span></li><li><a href="def.riemannian-metric.html">Riemann 度量</a><span class="lay">layer 28</span></li><li><a href="def.curvature-tensor.html">Riemann 曲率张量</a><span class="lay">layer 29</span></li><li><a href="def.isometry-surface.html">等距</a><span class="lay">layer 29</span></li><li><a href="def.riemannian-manifold.html">黎曼流形</a><span class="lay">layer 29</span></li><li><a href="def.torsion-free-connection.html">无挠联络</a><span class="lay">layer 29</span></li><li><a href="prop.surface-induced-metric.html">浸入曲面的诱导度量</a><span class="lay">layer 29</span></li><li><a href="def.gauss-curvature.html">Gauss 曲率</a><span class="lay">layer 30</span></li><li><a href="def.intrinsic-quantity.html">内蕴量</a><span class="lay">layer 30</span></li><li><a href="def.metric-compatible-connection.html">保度量联络</a><span class="lay">layer 30</span></li><li><a href="def.ricci-curvature.html">Ricci 曲率</a><span class="lay">layer 30</span></li><li><a href="def.sectional-curvature.html">截面曲率</a><span class="lay">layer 30</span></li><li><a href="prop.curvature-tensor-symmetries.html">曲率张量的对称性</a><span class="lay">layer 30</span></li><li><a href="prop.surface-induced-connection.html">曲面的切向投影联络</a><span class="lay">layer 30</span></li><li><a href="def.integral-form.html">形式的积分</a><span class="lay">layer 31</span></li><li><a href="def.levi-civita-connection.html">Levi-Civita 联络</a><span class="lay">layer 31</span></li><li><a href="prop.ricci-surface.html">二维 Ricci 曲率</a><span class="lay">layer 31</span></li><li><a href="prop.sectional-curvature-invariance.html">截面曲率的良定义性与逐点常曲率公式</a><span class="lay">layer 31</span></li><li><a href="thm.bianchi-identity.html">Bianchi 恒等式</a><span class="lay">layer 31</span></li><li><a href="def.geodesic.html">测地线</a><span class="lay">layer 32</span></li><li><a href="prop.levi-civita-connection.html">Levi-Civita 联络存在唯一性</a><span class="lay">layer 32</span></li><li><a href="thm.schur-sectional-curvature.html">Schur 曲率引理</a><span class="lay">layer 32</span></li><li><a href="def.exponential-map.html">指数映射</a><span class="lay">layer 33</span></li><li><a href="def.geodesic-curvature.html">测地曲率</a><span class="lay">layer 33</span></li><li><a href="prop.christoffel-frame.html">标架下的联络系数</a><span class="lay">layer 33</span></li><li><a href="prop.levi-civita-christoffel-formula.html">Levi-Civita 联络的 Christoffel 公式</a><span class="lay">layer 33</span></li><li><a href="ex.polar-christoffel.html">极坐标的 Christoffel 符号</a><span class="lay">layer 34</span></li><li><a href="prop.geodesic-existence.html">测地线的局部存在唯一性</a><span class="lay">layer 34</span></li><li><a href="thm.liouville-formula.html">Liouville 公式</a><span class="lay">layer 34</span></li><li><a href="lem.normal-coord-euclidean.html">法坐标的欧氏性</a><span class="lay">layer 35</span></li><li><a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a><span class="lay">layer 35</span></li><li><a href="ex.sphere-curvature.html">球面的曲率</a><span class="lay">layer 36</span></li><li><a href="lem.gauss-lemma.html">Gauss 引理</a><span class="lay">layer 36</span></li><li><a href="thm.regular-level-set.html">正则水平集定理</a><span class="lay">layer 36</span></li><li><a href="thm.theorema-egregium.html">绝妙定理</a><span class="lay">layer 36</span></li><li><a href="prop.geodesic-circle-length.html">小测地圆周长与曲率</a><span class="lay">layer 37</span></li><li><a href="thm.constant-gauss-curvature.html">常 Gauss 曲率曲面</a><span class="lay">layer 37</span></li><li><a href="thm.stokes.html">Stokes 定理</a><span class="lay">layer 37</span></li><li><a href="thm.gauss-bonnet.html">Gauss–Bonnet 定理</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.curvature-split">在星图里打开「曲率分解」</a>　·　
+      <a href="../browse/diffgeom.intrinsic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.curvature-split.md">Markdown 原文</a>　·　
+      <a href="prop.curvature-split.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.curvature-split</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对终范畴到小范畴的函子写出左右伴随 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：任意函子诱导拓扑斯态射 + 米田引理 ⟹ 对象给出拓扑斯态射。沿 mathbf1→mathcal C 预复合就是取值 T(X) ，它有左右伴随。由 lem.yoneda，从 E× hX 到 T 的映射等价于给每个 e∈ E 选一个 T(X) 中的元素，得到左伴随。令 R(Y)=E^…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp-link.indtop-topmorobj.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.topos.html#proofs">拓扑斯</a><span class="sep">›</span><span aria-current="page">imp-link.indtop-topmorobj</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.indtop-topmorobj</code></p>
+  <h1>对终范畴到小范畴的函子写出左右伴随</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.induced-topos-morphism.html">任意函子诱导拓扑斯态射</a> <span class="op">+</span> <a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-morphism-from-object.html">对象给出拓扑斯态射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.induced-topos-morphism.html">任意函子诱导拓扑斯态射</a> <span class="an-en" lang="en">Every Functor Induces a Topos Morphism</span> <code>thm.induced-topos-morphism</code>
+  <div class="an-stm"><p>设 <span class="mx">$g : \mathcal{C} \to \mathcal{C}'$</span> 是小范畴之间的<a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">函子</a>。则预复合</p><p class="more">…</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="an-en" lang="en">Yoneda lemma</span> <code>lem.yoneda</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal C$</span> <a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">局部小</a>，<span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 是<a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">函子</a>，<span class="mx">$X \in \mathcal{C}$</span>，并记</p><div class="mx mx-d">$$h^{X} = \operatorname{Hom}_{\mathcal{C}}(X, -) : \mathcal{C} \to \mathbf{Set}$$</div><p>则存在自然<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a></p><div class="mx mx-d">$$\operatorname{Nat}(h^{X}, F) \;\cong\; F(X), \qquad \alpha \mapsto \alpha_{X}(1_{X})$$</div><p>左边是从 <span class="mx">$h^X$</span> 到 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.html" title="自然变换">自然变换</a>全体。两边对 <span class="mx">$X$</span> 与 <span class="mx">$F$</span> 都<a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">协变</a>，双射对两个变量都自然。对偶地，<a class="pn-xlink" data-xlink="def.presheaf" href="../nodes/def.presheaf.html" title="预层">预层</a> <span class="mx">$T$</span> 满足 <a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.html" title="自然变换"><span class="mx">$\operatorname{Nat}(h_X,T)\cong T(X)$</span></a>，其中 <a class="pn-xlink" data-xlink="def.hom-functor" href="../nodes/def.hom-functor.html" title="Hom 函子"><span class="mx">$h_X=\operatorname{Hom}(-,X)$</span></a>，此式对 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">反变</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.topos-morphism-from-object.html">对象给出拓扑斯态射</a> <span class="an-en" lang="en">An Object Induces a Topos Morphism</span> <code>prop.topos-morphism-from-object</code>
+  <div class="an-stm"><div data-conclusion="prop.topos-morphism-from-object"><div lang="zh-CN"><p>设 <span class="mx">$\mathcal C$</span> 是小范畴。对象 <span class="mx">$X$</span> 确定<a class="pn-xlink" data-xlink="def.topos-morphism" href="../nodes/def.topos-morphism.html" title="拓扑斯的态射">拓扑斯态射</a> <a class="pn-xlink" data-xlink="def.presheaf-cat" href="../nodes/def.presheaf-cat.html" title="预层范畴"><span class="mx">$\widehat X:\mathbf{Set}\to\widehat{\mathcal C}$</span></a>。对<a class="pn-xlink" data-xlink="def.presheaf" href="../nodes/def.presheaf.html" title="预层">预层</a> <span class="mx">$T$</span>、集合 <span class="mx">$E$</span> 及对象 <span class="mx">$Y$</span>，有</p><div class="mx mx-d">$$\begin{aligned}
+\widehat X^{-1}T&amp;=T(X),\\
+(\widehat X_! E)(Y)&amp;=E\times\mathrm{Hom}_{\mathcal C}(Y,X),\\
+(\widehat X_* E)(Y)&amp;=E^{\mathrm{Hom}_{\mathcal C}(X,Y)}.
+\end{aligned}$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.topos-morphism-from-object"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$\mathcal C$</span> be a small category. An object <span class="mx">$X$</span> determines a morphism of topoi <a class="pn-xlink" data-xlink="def.presheaf-cat" href="../nodes/def.presheaf-cat.en.html" title="presheaf category"><span class="mx">$\widehat X:\mathbf{Set}\to\widehat{\mathcal C}$</span></a>. For a <a class="pn-xlink" data-xlink="def.presheaf" href="../nodes/def.presheaf.en.html" title="presheaf">presheaf</a> <span class="mx">$T$</span>, a set <span class="mx">$E$</span> and an object <span class="mx">$Y$</span> we have</p><div class="mx mx-d">$$\begin{aligned}
+\widehat X^{-1}T&amp;=T(X),\\
+(\widehat X_! E)(Y)&amp;=E\times\mathrm{Hom}_{\mathcal C}(Y,X),\\
+(\widehat X_* E)(Y)&amp;=E^{\mathrm{Hom}_{\mathcal C}(X,Y)}.
+\end{aligned}$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Writing the left and right adjoints for a functor from the terminal category to a small category</h3><div class="proof" lang="en"><p>Precomposition along <span class="mx">$\mathbf1\to\mathcal C$</span> is evaluation <span class="mx">$T(X)$</span> and has both adjoints. By <a class="pn-xlink" data-xlink="lem.yoneda" href="../nodes/lem.yoneda.en.html" title="Yoneda lemma">Yoneda lemma</a>, a map from <span class="mx">$E\times h_X$</span> to <span class="mx">$T$</span> amounts to choosing for each <span class="mx">$e\in E$</span> an element of <span class="mx">$T(X)$</span>, giving the <a class="pn-xlink" data-xlink="def.adjoint" href="../nodes/def.adjoint.en.html" title="Adjunction">left adjoint</a>. Put <span class="mx">$R(Y)=E^{\mathrm{Hom}(X,Y)}$</span>, with restrictions induced by postcomposition with arrows. Given <span class="mx">$a:T(X)\to E$</span>, send <span class="mx">$t\in T(Y)$</span> to the function <span class="mx">$u\mapsto a(T(u)t)$</span> to obtain a <a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.en.html" title="natural transformation">natural transformation</a> <span class="mx">$T\to R$</span>. Conversely evaluate at <span class="mx">$X$</span> and then at the identity arrow. Naturality shows these constructions are inverse, so <span class="mx">$R$</span> is the right adjoint.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>沿 <span class="mx">$\mathbf1\to\mathcal C$</span> 预复合就是取值 <span class="mx">$T(X)$</span>，它有左<a class="pn-xlink" data-xlink="def.adjoint" href="../nodes/def.adjoint.html" title="伴随函子">右伴随</a>。由 <a class="pn-xlink" data-xlink="lem.yoneda" href="../nodes/lem.yoneda.html" title="米田引理">米田引理</a>，从 <span class="mx">$E\times h_X$</span> 到 <span class="mx">$T$</span> 的映射等价于给每个 <span class="mx">$e\in E$</span> 选一个 <span class="mx">$T(X)$</span> 中的元素，得到<a class="pn-xlink" data-xlink="def.adjoint" href="../nodes/def.adjoint.html" title="伴随函子">左伴随</a>。令 <span class="mx">$R(Y)=E^{\mathrm{Hom}(X,Y)}$</span>，限制由箭头后复合诱导。给定 <span class="mx">$a:T(X)\to E$</span>，将 <span class="mx">$t\in T(Y)$</span> 送到函数 <span class="mx">$u\mapsto a(T(u)t)$</span>，得到<a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.html" title="自然变换">自然变换</a> <span class="mx">$T\to R$</span>。反向在 <span class="mx">$X$</span> 处取值再代入恒等箭头。自然性保证两构造互逆，故 <span class="mx">$R$</span> 是右伴随。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.indtop-topmorobj">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.topos-morphism-from-object.html#e-imp-link.indtop-topmorobj">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.topos.html#proofs">拓扑斯 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.indtop-topmorobj.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用素性选出可消去的因子 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：不可约元 + 整环的消去律 + 素元 ⟹ 整环中的素元不可约。若素元 p=ab ，则 pmid a 或 pmid b 。不妨 a=pc ；于是 p=pcb ，由 p≠0 消去得 1=cb ，故 b 为单位。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.prime-irreducible-domain.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.prime-irreducible-domain</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.prime-irreducible-domain</code></p>
+  <h1>用素性选出可消去的因子</h1>
+  <p class="pf-rel big"><a href="../nodes/def.irreducible-element.html">不可约元</a> <span class="op">+</span> <a href="../nodes/prop.domain-cancellation.html">整环的消去律</a> <span class="op">+</span> <a href="../nodes/def.prime-element.html">素元</a> <span class="op">⟹</span> <a href="../nodes/prop.prime-irreducible-domain.html">整环中的素元不可约</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.irreducible-element.html">不可约元</a> <span class="an-en" lang="en">Associate irreducible and prime elements</span> <code>def.irreducible-element</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>。非零<a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.html" title="环的可逆元">非单位</a>的 <span class="mx">$p\in R$</span> 称为不可约元，若每当 <span class="mx">$p=ab$</span>（<span class="mx">$a,b\in R$</span>）时，<span class="mx">$a$</span> 或 <span class="mx">$b$</span> 至少有一个为<a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.html" title="环的可逆元">单位</a>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.domain-cancellation.html">整环的消去律</a> <span class="an-en" lang="en">Cancellation law in integral domains</span> <code>prop.domain-cancellation</code>
+  <div class="an-stm"><p>非零<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a> <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>，当且仅当对一切 <span class="mx">$a\ne0$</span> 和 <span class="mx">$b,c\in R$</span>，<span class="mx">$ab=ac$</span> 都推出 <span class="mx">$b=c$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.prime-element.html">素元</a> <span class="an-en" lang="en">Prime element</span> <code>def.prime-element</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>。非零<a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.html" title="环的可逆元">非单位</a>的 <span class="mx">$p\in R$</span> 称为素元，若对任意 <span class="mx">$a,b\in R$</span>，<span class="mx" data-mg-linked-tex="p\href{../nodes/def.domain-divisibility.html}{\mid} ab" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid ab$</span> 蕴含 <span class="mx" data-mg-linked-tex="p\href{../nodes/def.domain-divisibility.html}{\mid} a" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid a$</span> 或 <span class="mx" data-mg-linked-tex="p\href{../nodes/def.domain-divisibility.html}{\mid} b" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid b$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.prime-irreducible-domain.html">整环中的素元不可约</a> <span class="an-en" lang="en">Prime and irreducible elements</span> <code>prop.prime-irreducible-domain</code>
+  <div class="an-stm"><div data-conclusion="prop.prime-irreducible-domain"><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>。<span class="mx">$R$</span> 中的每个<a class="pn-xlink" data-xlink="def.prime-element" href="../nodes/def.prime-element.html" title="素元">素元</a>都是<a class="pn-xlink" data-xlink="def.irreducible-element" href="../nodes/def.irreducible-element.html" title="不可约元">不可约元</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.prime-irreducible-domain"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$R$</span> be an <a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.en.html" title="integral domain">integral domain</a>. Every <a class="pn-xlink" data-xlink="def.prime-element" href="../nodes/def.prime-element.en.html" title="Prime element">prime element</a> of <span class="mx">$R$</span> is <a class="pn-xlink" data-xlink="def.irreducible-element" href="../nodes/def.irreducible-element.en.html" title="associate irreducible and prime elements">irreducible</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Using primality to select a cancellable factor</h3><div class="proof" lang="en"><p>If a <a class="pn-xlink" data-xlink="def.prime-element" href="../nodes/def.prime-element.en.html" title="Prime element">prime element</a> satisfies <span class="mx">$p=ab$</span>, then <span class="mx" data-mg-linked-tex="p\href{../nodes/def.domain-divisibility.en.html}{\mid} a" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.domain-divisibility.en.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid a$</span> or <span class="mx" data-mg-linked-tex="p\href{../nodes/def.domain-divisibility.en.html}{\mid} b" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.domain-divisibility.en.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid b$</span>. Without loss of generality, <span class="mx">$a=pc$</span>. Then <span class="mx">$p=pcb$</span>, and cancellation using <span class="mx">$p\ne0$</span> gives <span class="mx">$1=cb$</span>, so <span class="mx">$b$</span> is a <a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.en.html" title="Ring unit">unit</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若<a class="pn-xlink" data-xlink="def.prime-element" href="../nodes/def.prime-element.html" title="素元">素元</a> <span class="mx">$p=ab$</span>，则 <span class="mx" data-mg-linked-tex="p\href{../nodes/def.domain-divisibility.html}{\mid} a" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid a$</span> 或 <span class="mx" data-mg-linked-tex="p\href{../nodes/def.domain-divisibility.html}{\mid} b" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid b$</span>。不妨 <span class="mx">$a=pc$</span>；于是 <span class="mx">$p=pcb$</span>，由 <span class="mx">$p\ne0$</span> 消去得 <span class="mx">$1=cb$</span>，故 <span class="mx">$b$</span> 为<a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.html" title="环的可逆元">单位</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.prime-irreducible-domain">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.prime-irreducible-domain.html#e-imp.prime-irreducible-domain">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.prime-irreducible-domain.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

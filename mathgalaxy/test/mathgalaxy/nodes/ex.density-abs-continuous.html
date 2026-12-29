@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>绝对连续：\nu = f\,\mathrm{d}\mu 则 \nu \ll \mu，\mathrm{d}\nu/\mathrm{d}\mu = f；而 \delta_{0} \perp \mu（absolutely continuous measures from densities） · 数学星图 MathGalaxy</title>
+<meta name="description" content="取 μ = [0,1] 上的 Lebesgue 测度。 设 f ∈ L^1(μ) 、 f ≥ 0 ，令 ν(E) := ∫E f dμ 。则 ν ≪ μ （ μ(E) = 0 ⟹ ν(E) = 0 ），且 (dν)/(dμ) = f 几乎处处成立。 相比之下， δ0 （ δ0(E) := 1 当 0 ∈ E ，否… · English: absolutely continuous measures from densities">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.density-abs-continuous.html">
+<link rel="alternate" type="text/markdown" href="ex.density-abs-continuous.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="ex.density-abs-continuous.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="ex.density-abs-continuous.en.html">
+<link rel="alternate" hreflang="zh-CN" href="ex.density-abs-continuous.html">
+<link rel="alternate" hreflang="x-default" href="ex.density-abs-continuous.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="绝对连续：\nu = f\,\mathrm{d}\mu 则 \nu \ll \mu，\mathrm{d}\nu/\mathrm{d}\mu = f；而 \delta_{0} \perp \mu（absolutely continuous measures from densities） · 数学星图 MathGalaxy">
+<meta property="og:description" content="取 μ = [0,1] 上的 Lebesgue 测度。 设 f ∈ L^1(μ) 、 f ≥ 0 ，令 ν(E) := ∫E f dμ 。则 ν ≪ μ （ μ(E) = 0 ⟹ ν(E) = 0 ），且 (dν)/(dμ) = f 几乎处处成立。 相比之下， δ0 （ δ0(E) := 1 当 0 ∈ E ，否… · English: absolutely continuous measures from densities">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.density-abs-continuous.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.density-abs-continuous.html#concept","name":"密度型测度绝对连续","alternateName":"absolutely continuous measures from densities","description":"取 μ = [0,1] 上的 Lebesgue 测度。 设 f ∈ L^1(μ) 、 f ≥ 0 ，令 ν(E) := ∫E f dμ 。则 ν ≪ μ （ μ(E) = 0 ⟹ ν(E) = 0 ），且 (dν)/(dμ) = f 几乎处处成立。 相比之下， δ0 （ δ0(E) := 1 当 0 ∈ E ，否…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.density-abs-continuous.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"例, 测度, 绝对连续, Radon–Nikodym"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"符号测度与分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.signed.html"},{"@type":"ListItem","position":4,"name":"密度型测度绝对连续","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.density-abs-continuous.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.signed.html">符号测度与分解</a><span class="sep">›</span><span aria-current="page">密度型测度绝对连续</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="ex.density-abs-continuous.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>密度型测度绝对连续<span class="en" lang="en">absolutely continuous measures from densities</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=ex.density-abs-continuous">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="ex.density-abs-continuous.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">绝对连续：<span class="mx">$\nu = f\,\mathrm{d}\mu$</span> 则 <span class="mx">$\nu \ll \mu$</span>，<span class="mx">$\mathrm{d}\nu/\mathrm{d}\mu = f$</span>；而 <span class="mx">$\delta_{0} \perp \mu$</span></p>
+    <ul class="facts"><li>例</li><li>依赖深度 layer 28</li><li>实变函数</li><li>符号测度与分解</li></ul>
+    <p class="idline"><code>ex.density-abs-continuous</code> · 例 · 测度 · 绝对连续 · Radon–Nikodym</p>
+    <p class="aka"><span class="aka-k">又称</span>密度型测度绝对连续</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>取 <span class="mx">$\mu$</span> = <a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间"><span class="mx">$[0,1]$</span></a> 上的 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>。</p><ol><li value="1">设 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f \in L^{1}(\mu)$</span></a>、<span class="mx">$f \ge 0$</span>，令 <span class="mx">$\nu(E) := \int_{E} f\,\mathrm{d}\mu$</span>。则 <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续"><span class="mx">$\nu \ll \mu$</span></a>（<span class="mx">$\mu(E) = 0 \implies \nu(E) = 0$</span>），且 <a class="pn-xlink" data-xlink="def.rn-derivative" href="def.rn-derivative.html" title="Radon–Nikodym 导数"><span class="mx">$\dfrac{\mathrm{d}\nu}{\mathrm{d}\mu} = f$</span></a> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>成立。</li><li value="2">相比之下，<span class="mx">$\delta_{0}$</span>（<span class="mx">$\delta_{0}(E) := 1$</span> 当 <span class="mx">$0 \in E$</span>，否则 <span class="mx">$0$</span>）满足 <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异"><span class="mx">$\delta_{0} \perp \mu$</span></a> —— 它把全部质量放在一个 <span class="mx">$\mu$</span>-零集上。</li></ol>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.absolute-continuity.html">绝对连续</a></section>
+<section class="sec notes"><h2>说明</h2><p>由 <a class="pn-xlink" data-xlink="prop.integral-gives-ac" href="prop.integral-gives-ac.html" title="积分给出绝对连续测度">积分给出绝对连续测度</a>，积分给出<a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度">有限正测度</a>且 <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续"><span class="mx">$\nu\ll\mu$</span></a>。定义式对每个<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a>成立，所以 <a class="pn-xlink" data-xlink="def.rn-derivative" href="def.rn-derivative.html" title="Radon–Nikodym 导数">Radon–Nikodym 导数</a> 给出导数的<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等类。反过来，从<a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续性</a>得到密度要用 <a class="pn-xlink" data-xlink="thm.lebesgue-radon-nikodym" href="thm.lebesgue-radon-nikodym.html" title="Lebesgue–Radon–Nikodym 定理">Lebesgue–Radon–Nikodym 定理</a>，密度的链式法则见 <a class="pn-xlink" data-xlink="prop.rn-chain-rule" href="prop.rn-chain-rule.html" title="Radon–Nikodym 导数的链式法则">Radon–Nikodym 导数的链式法则</a>。</p><p>取 <span class="mx">$A=\{0\}$</span>，有 <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集"><span class="mx">$\mu(A)=0$</span></a> 且 <span class="mx">$\delta_0([0,1]\setminus A)=0$</span>，满足 <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异">相互奇异</a>。因此 <span class="mx">$\nu+\delta_0$</span> 的 <a class="pn-xlink" data-xlink="def.lebesgue-decomposition" href="def.lebesgue-decomposition.html" title="Lebesgue 分解">Lebesgue 分解</a>中，<a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续部分</a>为 <span class="mx">$\nu$</span>，<a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异">奇异部分</a>为 <span class="mx">$\delta_0$</span>。对<a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数">规范有界变差函数</a>与其增量测度的关系，见 <a class="pn-xlink" data-xlink="prop.ac-iff-measure-ac" href="prop.ac-iff-measure-ac.html" title="函数绝对连续 ⟺ 测度绝对连续">函数绝对连续 ⟺ 测度绝对连续</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$\mu$</span> be Lebesgue measure on <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval"><span class="mx">$[0,1]$</span></a>.</p><ol><li value="1">For <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable"><span class="mx">$f \in L^{1}(\mu)$</span></a> with <span class="mx">$f \ge 0$</span> set <span class="mx">$\nu(E) := \int_{E} f\,\mathrm{d}\mu$</span>. Then <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.en.html" title="absolutely continuous"><span class="mx">$\nu \ll \mu$</span></a>, meaning <span class="mx">$\mu(E) = 0 \implies \nu(E) = 0$</span>, and <a class="pn-xlink" data-xlink="def.rn-derivative" href="def.rn-derivative.en.html" title="Radon-Nikodym derivative"><span class="mx">$\dfrac{\mathrm{d}\nu}{\mathrm{d}\mu} = f$</span></a> almost everywhere.</li></ol><ol><li value="2">In contrast, the point mass <span class="mx">$\delta_{0}$</span>, defined by <span class="mx">$\delta_{0}(E) := 1$</span> if <span class="mx">$0 \in E$</span> and <span class="mx">$0$</span> otherwise, satisfies <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.en.html" title="mutually singular"><span class="mx">$\delta_{0} \perp \mu$</span></a>. It places its entire mass on a <span class="mx">$\mu$</span>-null set.</li></ol><h3>Notes <span class="abs-state">draft</span></h3><p>By <a class="pn-xlink" data-xlink="prop.integral-gives-ac" href="prop.integral-gives-ac.en.html" title="the integral gives an absolutely continuous measure">the integral gives an absolutely continuous measure</a> the integral gives a <a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.en.html" title="Finite measure">finite positive measure</a> and <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.en.html" title="absolutely continuous"><span class="mx">$\nu\ll\mu$</span></a>. The defining equality holds for every <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra">measurable set</a>, so <a class="pn-xlink" data-xlink="def.rn-derivative" href="def.rn-derivative.en.html" title="Radon-Nikodym derivative">Radon-Nikodym derivative</a> gives the derivative&#39;s <a class="pn-xlink" data-xlink="def.ae" href="def.ae.en.html" title="almost everywhere">almost-everywhere</a> equivalence class. Conversely obtaining the density from absolute continuity requires <a class="pn-xlink" data-xlink="thm.lebesgue-radon-nikodym" href="thm.lebesgue-radon-nikodym.en.html" title="Radon-Nikodym theorem">Radon-Nikodym theorem</a>; see <a class="pn-xlink" data-xlink="prop.rn-chain-rule" href="prop.rn-chain-rule.en.html" title="chain rule for Radon–Nikodym derivatives">chain rule for Radon–Nikodym derivatives</a> for the density chain rule.</p><p>Take <span class="mx">$A=\{0\}$</span>, with <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.en.html" title="null set"><span class="mx">$\mu(A)=0$</span></a> and <span class="mx">$\delta_0([0,1]\setminus A)=0$</span>, satisfying <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.en.html" title="mutually singular">mutually singular</a>. Thus in the <a class="pn-xlink" data-xlink="def.lebesgue-decomposition" href="def.lebesgue-decomposition.en.html" title="Lebesgue decomposition">Lebesgue decomposition</a> of <span class="mx">$\nu+\delta_0$</span> the absolutely continuous part is <span class="mx">$\nu$</span>, and the singular part <span class="mx">$\delta_0$</span>. For the relation between <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.en.html" title="normalised function of bounded variation">normalized functions of bounded variation</a> and their increment measures see <a class="pn-xlink" data-xlink="prop.ac-iff-measure-ac" href="prop.ac-iff-measure-ac.en.html" title="absolute continuity of functions and of measures">absolute continuity of functions and of measures</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mutually-singular-density-abs-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.mutually-singular.html">相互奇异</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单点集与其补集给出两个互不相交的集中集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dens-ac">
+  <div class="edge-line"><span class="edge-head"><a href="def.absolute-continuity.html">绝对连续</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>例子的第一条就是「<span class="mx">$\nu = f\,\mathrm{d}\mu \implies \nu \ll \mu$</span>」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dens-rn">
+  <div class="edge-line"><span class="edge-head"><a href="def.rn-derivative.html">Radon–Nikodym 导数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「<span class="mx">$\mathrm{d}\nu/\mathrm{d}\mu = f$</span>」用的正是 <a class="pn-xlink" data-xlink="def.rn-derivative" href="def.rn-derivative.html" title="Radon–Nikodym 导数">Radon–Nikodym 导数</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudin, Real and Complex Analysis, Ch. 6（Lebesgue 分解）</li><li>R. Weikard, Real Analysis: Lecture notes for MA 645/646 (2024-03-25), §2.6, p. 18 and Theorem 4.1.1, pp. 27–28（绝对连续/奇异及 Radon–Nikodym；本条密度与 Dirac 测度是直接例子）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.signed-measure.html">符号测度</a><span class="lay">layer 23</span></li><li><a href="def.complex-measure.html">复测度</a><span class="lay">layer 24</span></li><li><a href="prop.measure-difference-signed.html">正测度之差构造符号测度</a><span class="lay">layer 24</span></li><li><a href="def.measure-total-variation.html">测度的全变差</a><span class="lay">layer 25</span></li><li><a href="def.positive-negative-null.html">正集 / 负集 / 零集</a><span class="lay">layer 25</span></li><li><a href="def.absolute-continuity.html">绝对连续</a><span class="lay">layer 26</span></li><li><a href="def.integral-signed-measure.html">对符号测度与复测度的积分</a><span class="lay">layer 26</span></li><li><a href="def.mutually-singular.html">相互奇异</a><span class="lay">layer 26</span></li><li><a href="prop.positive-set-closure.html">正集的封闭性</a><span class="lay">layer 26</span></li><li><a href="def.lebesgue-decomposition.html">Lebesgue 分解</a><span class="lay">layer 27</span></li><li><a href="def.rn-derivative.html">Radon–Nikodym 导数</a><span class="lay">layer 27</span></li><li><a href="thm.hahn-decomposition.html">Hahn 分解定理</a><span class="lay">layer 27</span></li><li><a href="lem.singular-or-lower-bound.html">要么奇异、要么有下界</a><span class="lay">layer 28</span></li><li><a href="prop.lebesgue-decomposition-restriction.html">Lebesgue 分解的限制公式与唯一性</a><span class="lay">layer 28</span></li><li><a href="thm.jordan-decomposition.html">Jordan 分解定理</a><span class="lay">layer 28</span></li><li><a href="prop.integral-gives-ac.html">积分给出绝对连续测度</a><span class="lay">layer 34</span></li><li><a href="prop.total-variation-basics.html">全变差的基本性质</a><span class="lay">layer 35</span></li><li><a href="prop.signed-finiteness.html">符号测度与全变差的有限性</a><span class="lay">layer 36</span></li><li><a href="prop.total-variation-null-sets.html">零集与奇异性的全变差判据</a><span class="lay">layer 36</span></li><li><a href="prop.ac-and-variations.html">绝对连续与变差</a><span class="lay">layer 37</span></li><li><a href="thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a><span class="lay">layer 37</span></li><li><a href="prop.rn-chain-rule.html">Radon–Nikodym 导数的链式法则</a><span class="lay">layer 38</span></li><li><a href="thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a><span class="lay">layer 38</span></li><li><a href="thm.rn-complex.html">复测度的 Radon–Nikodym</a><span class="lay">layer 38</span></li><li><a href="cor.ac-integral-continuity.html">积分的绝对连续性</a><span class="lay">layer 39</span></li><li><a href="cor.rn-inverse.html">互为绝对连续时导数互逆</a><span class="lay">layer 39</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=ex.density-abs-continuous">在星图里打开「密度型测度绝对连续」</a>　·　
+      <a href="../browse/analysis.signed.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="ex.density-abs-continuous.md">Markdown 原文</a>　·　
+      <a href="ex.density-abs-continuous.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>ex.density-abs-continuous</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

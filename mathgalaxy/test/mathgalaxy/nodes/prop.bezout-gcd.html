@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bézout 整环的二元判据（Two-element criterion for Bézout domains） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 是整环。对 a,b∈ R ，理想 (a,b) 是主理想，当且仅当 a,b 有一个最大公因子可写成 ua+vb ，其中 u,v∈ R 。因此 R 是 Bézout 整环，当且仅当每对元素都有这样的最大公因子。 若主理想 (a) 与 (b) 互素，则 1 是 a,b 的一个最大公因子。若 (a,b) 是主理想… · English: Two-element criterion for Bézout domains">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bezout-gcd.html">
+<link rel="alternate" type="text/markdown" href="prop.bezout-gcd.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.bezout-gcd.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.bezout-gcd.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.bezout-gcd.html">
+<link rel="alternate" hreflang="x-default" href="prop.bezout-gcd.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Bézout 整环的二元判据（Two-element criterion for Bézout domains） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 是整环。对 a,b∈ R ，理想 (a,b) 是主理想，当且仅当 a,b 有一个最大公因子可写成 ua+vb ，其中 u,v∈ R 。因此 R 是 Bézout 整环，当且仅当每对元素都有这样的最大公因子。 若主理想 (a) 与 (b) 互素，则 1 是 a,b 的一个最大公因子。若 (a,b) 是主理想… · English: Two-element criterion for Bézout domains">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bezout-gcd.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bezout-gcd.html#concept","name":"Bézout 整环的二元判据","alternateName":"Two-element criterion for Bézout domains","description":"设 R 是整环。对 a,b∈ R ，理想 (a,b) 是主理想，当且仅当 a,b 有一个最大公因子可写成 ua+vb ，其中 u,v∈ R 。因此 R 是 Bézout 整环，当且仅当每对元素都有这样的最大公因子。 若主理想 (a) 与 (b) 互素，则 1 是 a,b 的一个最大公因子。若 (a,b) 是主理想…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bezout-gcd.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"整环与分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.rings.html"},{"@type":"ListItem","position":4,"name":"Bézout 整环的二元判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bezout-gcd.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.rings.html">整环与分解</a><span class="sep">›</span><span aria-current="page">Bézout 整环的二元判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.bezout-gcd.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Bézout 整环的二元判据<span class="en" lang="en">Two-element criterion for Bézout domains</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.bezout-gcd">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.bezout-gcd.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 12</li><li>抽象代数</li><li>整环与分解</li></ul>
+    <p class="idline"><code>prop.bezout-gcd</code> · 命题</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 是整环。对 <span class="mx">$a,b\in R$</span>，理想 <span class="mx">$(a,b)$</span> 是<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a>，当且仅当 <span class="mx">$a,b$</span> 有一个<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因子</a>可写成 <span class="mx">$ua+vb$</span>，其中 <span class="mx">$u,v\in R$</span>。因此 <span class="mx">$R$</span> 是 <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.html" title="Bézout 整环">Bézout 整环</a>，当且仅当每对元素都有这样的最大公因子。</p><p>若主理想 <span class="mx">$(a)$</span> 与 <span class="mx">$(b)$</span> <a class="pn-xlink" data-xlink="def.comaximal" href="def.comaximal.html" title="互素理想">互素</a>，则 <span class="mx">$1$</span> 是 <span class="mx">$a,b$</span> 的一个最大公因子。若 <span class="mx">$(a,b)$</span> 是主理想，逆命题也成立。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.bezout-domain.html">Bézout 整环</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$R$</span> be an integral domain. For <span class="mx">$a,b\in R$</span>, the ideal <span class="mx">$(a,b)$</span> is <a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.en.html" title="principal ideal">principal</a> if and only if <span class="mx">$a,b$</span> have a <a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.en.html" title="Greatest common divisor in an integral domain">greatest common divisor</a> expressible as <span class="mx">$ua+vb$</span>, with <span class="mx">$u,v\in R$</span>. Thus <span class="mx">$R$</span> is a <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.en.html" title="Bézout domain">Bézout domain</a> if and only if every pair of elements has such a greatest common divisor. If the principal ideals <span class="mx">$(a)$</span> and <span class="mx">$(b)$</span> are <a class="pn-xlink" data-xlink="def.comaximal" href="def.comaximal.en.html" title="comaximal ideals">comaximal</a>, then <span class="mx">$1$</span> is a greatest common divisor of <span class="mx">$a,b$</span>. If <span class="mx">$(a,b)$</span> is principal, the converse holds as well.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.gcd-without-bezout">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.polynomial-over-domain.html">整环上多项式的次数与单位</a> <span class="plus">+</span> <a href="def.bezout-domain.html">Bézout 整环</a> <span class="plus">+</span> <a href="def.domain-gcd.html">整环的最大公因子</a> <span class="plus">+</span> <a href="def.comaximal.html">互素理想</a> <span class="arrow">⟹</span> <a href="ex.gcd-without-bezout.html">有最大公因子却没有 Bézout 表示</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.gcd-without-bezout.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较公因子与理想的常数项</div>
+<div data-conclusion="ex.gcd-without-bezout"><strong>结论</strong><div lang="zh-CN"><p>在 <a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="def.polynomial-ring-over-ring.html" title="交换环上的多项式环"><span class="mx">$\mathbb Z[X]$</span></a> 中，<span class="mx">$1$</span> 是 <span class="mx">$2$</span> 与 <span class="mx">$X$</span> 的一个<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因子</a>，但<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a> <span class="mx">$(2)$</span> 与 <span class="mx">$(X)$</span> 不<a class="pn-xlink" data-xlink="def.comaximal" href="def.comaximal.html" title="互素理想">互素</a>。它们的和 <span class="mx">$(2,X)$</span> 是非主理想，因而 <span class="mx">$\mathbb Z[X]$</span> 不是 <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.html" title="Bézout 整环">Bézout 整环</a>。</p></div></div>
+  <div class="proof"><p>由整环上多项式的乘积次数公式，非零整系数多项式相乘时次数相加。因此 <span class="mx">$2$</span> 的因子只能是常数。若这个常数还<a class="pn-xlink" data-xlink="def.domain-divisibility" href="def.domain-divisibility.html" title="整环中的整除">整除</a> <span class="mx">$X$</span>，比较一次项系数可知它整除 <span class="mx">$1$</span>。又 <span class="mx">$1$</span> 整除 <span class="mx">$2$</span> 和 <span class="mx">$X$</span>，故 <span class="mx">$1$</span> 是一个<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因子</a>。</p><p>理想 <span class="mx">$(2)+(X)=(2,X)$</span> 恰由常数项为偶数的多项式组成。事实上，<span class="mx">$2f+Xg$</span> 的常数项为 <span class="mx">$2f(0)$</span>。反过来，若 <span class="mx">$h(0)=2m$</span>，则 <span class="mx">$h-2m$</span> 的常数项为零，故 <span class="mx">$h=2m+Xg$</span>，其中 <span class="mx">$g\in\mathbb Z[X]$</span>。</p><p>于是 <span class="mx">$1\notin(2)+(X)$</span>，即 <span class="mx">$(2)$</span> 与 <span class="mx">$(X)$</span> 不<a class="pn-xlink" data-xlink="def.comaximal" href="def.comaximal.html" title="互素理想">互素</a>。若 <span class="mx">$(2,X)$</span> 是<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a>，由 <a class="pn-xlink" data-xlink="prop.bezout-gcd" href="prop.bezout-gcd.html" title="Bézout 整环的二元判据">Bézout 整环的二元判据</a>，最大公因子为 <span class="mx">$1$</span> 就足以推出这两个理想互素，矛盾。这个有限生成理想不是主理想，故 <a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="def.polynomial-ring-over-ring.html" title="交换环上的多项式环"><span class="mx">$\mathbb Z[X]$</span></a> 不是 <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.html" title="Bézout 整环">Bézout 整环</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.bezout-irreducible-prime">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.irreducible-element.html">不可约元</a> <span class="plus">+</span> <a href="def.prime-element.html">素元</a> <span class="plus">+</span> <a href="def.associate-elements.html">相伴元</a> <span class="plus">+</span> <a href="def.ring-unit.html">环的可逆元</a> <span class="arrow">⟹</span> <a href="prop.bezout-irreducible-prime.html">Bézout 整环中的不可约元是素元</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.bezout-irreducible-prime.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将互素关系乘以另一个因子</div>
+<div data-conclusion="prop.bezout-irreducible-prime"><strong>结论</strong><div lang="zh-CN"><p>在 <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.html" title="Bézout 整环">Bézout 整环</a>中，<a class="pn-xlink" data-xlink="def.irreducible-element" href="def.irreducible-element.html" title="不可约元">不可约元</a>都是<a class="pn-xlink" data-xlink="def.prime-element" href="def.prime-element.html" title="素元">素元</a>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$p$</span> <a class="pn-xlink" data-xlink="def.irreducible-element" href="def.irreducible-element.html" title="不可约元">不可约</a>且 <span class="mx" data-mg-linked-tex="p\href{def.domain-divisibility.html}{\mid} ab" data-mg-part-links="[{&quot;href&quot;:&quot;def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid ab$</span>。若 <span class="mx" data-mg-linked-tex="p\href{def.domain-divisibility.html}{\mid} a" data-mg-part-links="[{&quot;href&quot;:&quot;def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid a$</span> 已有结论，否则由 <a class="pn-xlink" data-xlink="prop.bezout-gcd" href="prop.bezout-gcd.html" title="Bézout 整环的二元判据">Bézout 整环的二元判据</a>，取 <span class="mx">$d=up+va$</span> 为 <span class="mx">$p,a$</span> 的<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因子</a>。写 <span class="mx">$p=dr$</span>。若 <span class="mx">$r$</span> 是<a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元">单位</a>，则 <span class="mx">$p$</span> 与 <span class="mx">$d$</span> <a class="pn-xlink" data-xlink="def.associate-elements" href="def.associate-elements.html" title="相伴元">相伴</a>，由 <span class="mx" data-mg-linked-tex="d\href{def.domain-divisibility.html}{\mid} a" data-mg-part-links="[{&quot;href&quot;:&quot;def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$d\mid a$</span> 得 <span class="mx" data-mg-linked-tex="p\href{def.domain-divisibility.html}{\mid} a" data-mg-part-links="[{&quot;href&quot;:&quot;def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid a$</span>，矛盾。故 <span class="mx">$d$</span> 为单位。等式 <span class="mx">$db=upb+vab$</span> 右边被 <span class="mx">$p$</span> 整除，乘以 <span class="mx">$d^{-1}$</span> 得 <span class="mx" data-mg-linked-tex="p\href{def.domain-divisibility.html}{\mid} b" data-mg-part-links="[{&quot;href&quot;:&quot;def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$p\mid b$</span>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ring-bezout-gcd">
+  <div class="edge-line"><span class="edge-head"><a href="def.bezout-domain.html">Bézout 整环</a>、<a href="def.gcd-domain.html">gcd 整环</a>、<a href="def.principal-ideal.html">主理想</a>、<a href="prop.comaximal-unit.html">互素理想的单位分解</a>、<a href="def.domain-gcd.html">整环的最大公因子</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.ring-bezout-gcd.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较理想的生成元与最大公因子</div>
+<div data-conclusion="prop.bezout-gcd"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是整环。对 <span class="mx">$a,b\in R$</span>，理想 <span class="mx">$(a,b)$</span> 是<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a>，当且仅当 <span class="mx">$a,b$</span> 有一个<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因子</a>可写成 <span class="mx">$ua+vb$</span>，其中 <span class="mx">$u,v\in R$</span>。因此 <span class="mx">$R$</span> 是 <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.html" title="Bézout 整环">Bézout 整环</a>，当且仅当每对元素都有这样的最大公因子。</p><p>若主理想 <span class="mx">$(a)$</span> 与 <span class="mx">$(b)$</span> <a class="pn-xlink" data-xlink="def.comaximal" href="def.comaximal.html" title="互素理想">互素</a>，则 <span class="mx">$1$</span> 是 <span class="mx">$a,b$</span> 的一个最大公因子。若 <span class="mx">$(a,b)$</span> 是主理想，逆命题也成立。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$(a,b)=(d)$</span>，则 <span class="mx">$a,b\in(d)$</span>，所以 <span class="mx">$d$</span> 同时整除二者。又 <span class="mx">$d\in(a,b)$</span>，可写成 <span class="mx">$d=ua+vb$</span>，故任一公因子都整除 <span class="mx">$d$</span>。反过来，若<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因子</a> <span class="mx">$d$</span> 有这样的表示，则 <span class="mx">$d\in(a,b)$</span> 且 <span class="mx">$a,b\in(d)$</span>，故 <span class="mx">$(a,b)=(d)$</span>。</p><p>在 <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.html" title="Bézout 整环">Bézout 整环</a>中，每个 <span class="mx">$(a,b)$</span> 都是<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a>。反之，若每对元素都有上述表示，就可在任一<a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想">有限生成理想</a>中把两个生成元换成一个这样的最大公因子，理想不变。反复归并直到只剩一个生成元即可。空生成集给出零理想 <span class="mx">$(0)$</span>。</p><p>由 <a class="pn-xlink" data-xlink="prop.comaximal-unit" href="prop.comaximal-unit.html" title="互素理想的单位分解">互素理想的单位分解</a>，<span class="mx">$(a)$</span> 与 <span class="mx">$(b)$</span> <a class="pn-xlink" data-xlink="def.comaximal" href="def.comaximal.html" title="互素理想">互素</a>当且仅当存在 <span class="mx">$u,v\in R$</span> 使 <span class="mx">$ua+vb=1$</span>。此时每个公因子都整除 <span class="mx">$1$</span>，故 <span class="mx">$1$</span> 是最大公因子。反过来，设 <span class="mx">$1$</span> 是最大公因子且 <span class="mx">$(a,b)=(d)$</span>。因 <span class="mx">$d$</span> 是公因子，必有 <span class="mx" data-mg-linked-tex="d\href{def.domain-divisibility.html}{\mid} 1" data-mg-part-links="[{&quot;href&quot;:&quot;def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$d\mid 1$</span>，所以 <span class="mx">$(a)+(b)=(d)=R$</span>，即两理想互素。</p></div>
+  <div class="edge-note"><p>在 <a class="pn-xlink" data-xlink="def.bezout-domain" href="def.bezout-domain.html" title="Bézout 整环">Bézout 整环</a>中，两个元素生成的理想的生成元就是它们的<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因子</a>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.bezout-gcd-bezout-domain">
+  <div class="edge-line"><span class="edge-head"><a href="def.bezout-domain.html">Bézout 整环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只需检验每两个元素生成的理想，即可判定所有有限生成理想是否都是<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bezout-gcd-gcd-domain">
+  <div class="edge-line"><span class="edge-head"><a href="def.domain-gcd.html">整环的最大公因子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据要求每对元素都有一个能写成这两个元素的线性组合的<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因子</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bezout-gcd-comaximal">
+  <div class="edge-line"><span class="edge-head"><a href="def.comaximal.html">互素理想</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a> <span class="mx">$(a)$</span> 与 <span class="mx">$(b)$</span> 互素，恰指 <span class="mx">$(a,b)$</span> 是全环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bezout-gcd-principal">
+  <div class="edge-line"><span class="edge-head"><a href="def.principal-ideal.html">主理想</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据先考察固定的 <span class="mx">$(a,b)$</span> 能否由单个元素生成。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>T. Judson, Abstract Algebra: Theory and Applications, §18.2, Principal Ideal Domains (two-generator ideal argument)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">55 个</span></h2><ul class="sibs"><li><a href="def.int-domain.html">整环</a><span class="lay">layer 8</span></li><li><a href="def.polynomial-ring-over-ring.html">交换环上的多项式环</a><span class="lay">layer 8</span></li><li><a href="def.ring-unit.html">环的可逆元</a><span class="lay">layer 8</span></li><li><a href="def.associate-elements.html">相伴元</a><span class="lay">layer 9</span></li><li><a href="def.domain-divisibility.html">整环中的整除</a><span class="lay">layer 9</span></li><li><a href="def.euclidean-domain.html">Euclid 整环</a><span class="lay">layer 9</span></li><li><a href="def.irreducible-element.html">不可约元</a><span class="lay">layer 9</span></li><li><a href="lem.finite-domain-field.html">有限整环是域</a><span class="lay">layer 9</span></li><li><a href="prop.domain-cancellation.html">整环的消去律</a><span class="lay">layer 9</span></li><li><a href="prop.polynomial-over-domain.html">整环上多项式的次数与单位</a><span class="lay">layer 9</span></li><li><a href="def.accp-domain.html">主理想升链条件（ACCP）</a><span class="lay">layer 10</span></li><li><a href="def.bezout-domain.html">Bézout 整环</a><span class="lay">layer 10</span></li><li><a href="def.comaximal.html">互素理想</a><span class="lay">layer 10</span></li><li><a href="def.domain-gcd.html">整环的最大公因子</a><span class="lay">layer 10</span></li><li><a href="def.noetherian-module.html">Noether 模</a><span class="lay">layer 10</span></li><li><a href="def.noetherian-ring.html">Noether 环</a><span class="lay">layer 10</span></li><li><a href="def.pid.html">主理想整环</a><span class="lay">layer 10</span></li><li><a href="def.prime-element.html">素元</a><span class="lay">layer 10</span></li><li><a href="def.ufd.html">唯一分解整环</a><span class="lay">layer 10</span></li><li><a href="prop.associates-principal-ideals.html">相伴元的主理想判据</a><span class="lay">layer 10</span></li><li><a href="prop.field-iff-trivial-ideals.html">域的理想判据</a><span class="lay">layer 10</span></li><li><a href="prop.prime-preimage.html">素理想的逆像</a><span class="lay">layer 10</span></li><li><a href="def.gcd-domain.html">gcd 整环</a><span class="lay">layer 11</span></li><li><a href="def.polynomial-content.html">多项式的容度与本原多项式</a><span class="lay">layer 11</span></li><li><a href="prop.accp-factorization.html">主理想升链条件保证不可约分解</a><span class="lay">layer 11</span></li><li><a href="prop.comaximal-unit.html">互素理想的单位分解</a><span class="lay">layer 11</span></li><li><a href="prop.noetherian-module-equivalences.html">Noether 模的等价刻画</a><span class="lay">layer 11</span></li><li><a href="prop.pid-iff-bezout-accp.html">PID 的 Bézout 与主理想升链刻画</a><span class="lay">layer 11</span></li><li><a href="prop.pid-prime-maximal.html">PID 的非零素理想是极大理想</a><span class="lay">layer 11</span></li><li><a href="prop.prime-irreducible-domain.html">整环中的素元不可约</a><span class="lay">layer 11</span></li><li><a href="prop.ufd-prime-criterion.html">唯一分解的素元判据</a><span class="lay">layer 11</span></li><li><a href="ex.irreducible-not-prime.html">不可约元未必是素元</a><span class="lay">layer 12</span></li><li><a href="prop.euclidean-pid.html">Euclid 整环是主理想整环</a><span class="lay">layer 12</span></li><li><a href="prop.noetherian-acc.html">Noether 环的升链判据</a><span class="lay">layer 12</span></li><li><a href="prop.ufd-gcd.html">唯一分解整环是最大公因子整环</a><span class="lay">layer 12</span></li><li><a href="ex.gcd-without-bezout.html">有最大公因子却没有 Bézout 表示</a><span class="lay">layer 13</span></li><li><a href="prop.bezout-irreducible-prime.html">Bézout 整环中的不可约元是素元</a><span class="lay">layer 13</span></li><li><a href="thm.pid-is-ufd.html">主理想整环是唯一分解整环</a><span class="lay">layer 14</span></li><li><a href="prop.primitive-normalization.html">多项式的本原化与数乘唯一性</a><span class="lay">layer 17</span></li><li><a href="lem.gauss-content.html">Gauss 容度引理</a><span class="lay">layer 18</span></li><li><a href="prop.ideal-isomorphism-scalar.html">非零理想的同构判据</a><span class="lay">layer 19</span></li><li><a href="prop.noetherian-module-short-exact.html">Noether 性与短正合列</a><span class="lay">layer 19</span></li><li><a href="prop.primitive-poly-fraction-field.html">本原多项式在分式域上的不可约性</a><span class="lay">layer 19</span></li><li><a href="cor.noetherian-finite-sum.html">Noether 模的有限直和</a><span class="lay">layer 20</span></li><li><a href="def.gaussian-integer-norm.html">Gauss 整数及其范数</a><span class="lay">layer 20</span></li><li><a href="lem.domain-vector-dependence.html">整环上的向量线性相关</a><span class="lay">layer 20</span></li><li><a href="thm.ufd-polynomial-ring.html">UFD 上的多项式环仍是 UFD</a><span class="lay">layer 20</span></li><li><a href="cor.noetherian-finitely-generated-module.html">Noether 环上的有限生成模</a><span class="lay">layer 21</span></li><li><a href="cor.noetherian-quotient-ring.html">Noether 环的商环</a><span class="lay">layer 21</span></li><li><a href="cor.ufd-polynomial-several-variables.html">多元多项式环的唯一分解性</a><span class="lay">layer 21</span></li><li><a href="thm.crt-rings.html">中国剩余定理（环论形式）</a><span class="lay">layer 21</span></li><li><a href="prop.comaximal-product-equals-intersection.html">两两互素理想的积等于交</a><span class="lay">layer 22</span></li><li><a href="prop.eisenstein-integers-euclidean.html">Eisenstein 整数环是 Euclid 整环</a><span class="lay">layer 25</span></li><li><a href="prop.gaussian-integers-euclidean.html">Gauss 整数环是 Euclid 整环</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.bezout-gcd">在星图里打开「Bézout 整环的二元判据」</a>　·　
+      <a href="../browse/algebra.rings.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.bezout-gcd.md">Markdown 原文</a>　·　
+      <a href="prop.bezout-gcd.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.bezout-gcd</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

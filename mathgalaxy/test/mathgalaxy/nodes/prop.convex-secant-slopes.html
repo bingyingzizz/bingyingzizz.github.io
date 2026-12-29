@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>凸性等价于割线斜率的单调性（Secant-slope criterion for convex functions） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 I 是区间， f:I→mathbb R 。对 I 中的 u&lt;v ，记割线斜率 R(u,v)=(f(v)-f(u))/(v-u) 。以下三条等价。 f 是凸函数。 对 I 中任意 x&lt;w&lt;z ，有 R(x,w)≤ R(w,z) 。 对 I 中任意 x&lt;w&lt;z ，有 R(x,w)≤ R(x,z)≤… · English: Secant-slope criterion for convex functions">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convex-secant-slopes.html">
+<link rel="alternate" type="text/markdown" href="prop.convex-secant-slopes.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.convex-secant-slopes.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.convex-secant-slopes.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.convex-secant-slopes.html">
+<link rel="alternate" hreflang="x-default" href="prop.convex-secant-slopes.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="凸性等价于割线斜率的单调性（Secant-slope criterion for convex functions） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 I 是区间， f:I→mathbb R 。对 I 中的 u&lt;v ，记割线斜率 R(u,v)=(f(v)-f(u))/(v-u) 。以下三条等价。 f 是凸函数。 对 I 中任意 x&lt;w&lt;z ，有 R(x,w)≤ R(w,z) 。 对 I 中任意 x&lt;w&lt;z ，有 R(x,w)≤ R(x,z)≤… · English: Secant-slope criterion for convex functions">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convex-secant-slopes.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convex-secant-slopes.html#concept","name":"凸函数的割线斜率判据","alternateName":"Secant-slope criterion for convex functions","description":"设 I 是区间， f:I→mathbb R 。对 I 中的 u<v ，记割线斜率 R(u,v)=(f(v)-f(u))/(v-u) 。以下三条等价。 f 是凸函数。 对 I 中任意 x<w<z ，有 R(x,w)≤ R(w,z) 。 对 I 中任意 x<w<z ，有 R(x,w)≤ R(x,z)≤…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convex-secant-slopes.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 凸性, 割线"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"微分中值定理与 Taylor","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.mvt.html"},{"@type":"ListItem","position":4,"name":"凸函数的割线斜率判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.convex-secant-slopes.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.mvt.html">微分中值定理与 Taylor</a><span class="sep">›</span><span aria-current="page">凸函数的割线斜率判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.convex-secant-slopes.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>凸函数的割线斜率判据<span class="en" lang="en">Secant-slope criterion for convex functions</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.convex-secant-slopes">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.convex-secant-slopes.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">凸性等价于割线斜率的单调性</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 22</li><li>数学分析</li><li>微分中值定理与 Taylor</li></ul>
+    <p class="idline"><code>prop.convex-secant-slopes</code> · 命题 · 凸性 · 割线</p>
+    <p class="aka"><span class="aka-k">又称</span>三弦引理<span class="aka-s">·</span>割线斜率单调<span class="aka-s">·</span>三斜率不等式<span class="aka-s">·</span>three chord lemma</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$I$</span> 是<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>，<span class="mx">$f:I\to\mathbb R$</span>。对 <span class="mx">$I$</span> 中的 <span class="mx">$u&lt;v$</span>，记割线斜率 <span class="mx">$R(u,v)=\dfrac{f(v)-f(u)}{v-u}$</span>。以下三条等价。</p><ol><li value="1"><span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">凸函数</a>。</li><li value="2">对 <span class="mx">$I$</span> 中任意 <span class="mx">$x&lt;w&lt;z$</span>，有 <span class="mx">$R(x,w)\le R(w,z)$</span>。</li><li value="3">对 <span class="mx">$I$</span> 中任意 <span class="mx">$x&lt;w&lt;z$</span>，有 <span class="mx">$R(x,w)\le R(x,z)\le R(w,z)$</span>。</li></ol><p>把凸换成<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">严格凸</a>，并把各处的 <span class="mx">$\le$</span> 都换成 <span class="mx">$&lt;$</span>，三条仍然等价。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.convex-function.html">凸函数</a></section>
+<section class="sec notes"><h2>说明</h2><p>这一刻画不要求 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>。第三条说明固定一个端点时，割线斜率随另一个端点增大而不减。若 <span class="mx">$f$</span> 可导，让割线的两端靠拢，就得到 <a class="pn-xlink" data-xlink="thm.convex-criterion" href="thm.convex-criterion.html" title="凸性的导数判据">凸性的导数判据</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$I$</span> be an <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">interval</a> and let <span class="mx">$f:I\to\mathbb R$</span>. For points of <span class="mx">$I$</span> with <span class="mx">$u&lt;v$</span>, write the secant slope as <span class="mx">$R(u,v)=\dfrac{f(v)-f(u)}{v-u}$</span>. The following are equivalent.</p><ol><li value="1"><span class="mx">$f$</span> is convex.</li><li value="2">For all triples in <span class="mx">$I$</span> with <span class="mx">$x&lt;w&lt;z$</span>, we have <span class="mx">$R(x,w)\le R(w,z)$</span>.</li><li value="3">For all triples in <span class="mx">$I$</span> with <span class="mx">$x&lt;w&lt;z$</span>, we have <span class="mx">$R(x,w)\le R(x,z)\le R(w,z)$</span>.</li></ol><p>The equivalence still holds if we replace convexity by strict convexity and every <span class="mx">$\le$</span> by <span class="mx">$&lt;$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>This characterization does not require <span class="mx">$f$</span> to be <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.en.html" title="derivative">differentiable</a>. The third condition says that with one endpoint fixed, the secant slope is nondecreasing as the other endpoint increases. If <span class="mx">$f$</span> is differentiable, letting the endpoints approach each other gives <a class="pn-xlink" data-xlink="thm.convex-criterion" href="thm.convex-criterion.en.html" title="derivative criterion for convexity">derivative criterion for convexity</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.convex-criterion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.mvt.html">Lagrange 中值定理</a> <span class="plus">+</span> <a href="prop.derivative-monotone.html">导数符号 ⟹ 单调性</a> <span class="plus">+</span> <a href="prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> <span class="plus">+</span> <a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="plus">+</span> <a href="def.derivative.html">导数</a> <span class="plus">+</span> <a href="def.function-limit-onesided.html">单侧极限</a> <span class="plus">+</span> <a href="def.higher-derivative.html">高阶导数与 C^k</a> <span class="arrow">⟹</span> <a href="thm.convex-criterion.html">凸性的导数判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.convex-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">中值定理 <span class="mx">$\implies$</span> 凸性的导数判据</div>
+<div data-conclusion="thm.convex-criterion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:I\to\mathbb R$</span> 在非退化<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a> <span class="mx">$I$</span> 上可导。若端点属于 <span class="mx">$I$</span>，各阶<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>均从区间内单侧理解。则 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">凸函数</a>，当且仅当 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$f'$</span></a> 在 <span class="mx">$I$</span> 上<a class="pn-xlink" data-xlink="prop.derivative-monotone" href="prop.derivative-monotone.html" title="导数符号 ⟹ 单调性">非减</a>；<span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">严格凸</a>，当且仅当 <span class="mx">$f'$</span> 在 <span class="mx">$I$</span> 上<a class="pn-xlink" data-xlink="prop.derivative-monotone" href="prop.derivative-monotone.html" title="导数符号 ⟹ 单调性">严格递增</a>。</p><p>若 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k">二阶可导</a>，则 <span class="mx">$f$</span> 凸，当且仅当 <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k"><span class="mx">$f''(x) \ge 0$</span></a> 对一切 <span class="mx">$x \in I$</span> 成立。若 <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k"><span class="mx">$f''(x)&gt;0$</span></a> 对一切 <span class="mx">$x\in I$</span> 成立，则 <span class="mx">$f$</span> 严格凸。</p></div></div>
+  <div class="proof"><p>对 <span class="mx">$I$</span> 中的 <span class="mx">$u&lt;v$</span>，记 <span class="mx">$R(u,v)=(f(v)-f(u))/(v-u)$</span>。</p><p><strong>由<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">凸性</a>到<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>。</strong> 设 <span class="mx">$f$</span> 凸，<span class="mx">$x&lt;z$</span> 属于 <span class="mx">$I$</span>。由<a class="pn-xlink" data-xlink="prop.convex-secant-slopes" href="prop.convex-secant-slopes.html" title="凸函数的割线斜率判据">割线斜率判据</a>，对 <span class="mx">$x&lt;w&lt;z$</span> 有 <span class="mx">$R(x,w)\le R(x,z)\le R(w,z)$</span>。由<a class="pn-xlink" data-xlink="prop.limit-arithmetic" href="prop.limit-arithmetic.html" title="极限的四则运算与保序性">极限的保序性</a>，分别令 <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限"><span class="mx">$w\to x^+$</span></a> 和 <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限"><span class="mx">$w\to z^-$</span></a>，得到 <span class="mx">$f'(x)\le R(x,z)\le f'(z)$</span>。故 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$f'$</span></a> <a class="pn-xlink" data-xlink="prop.derivative-monotone" href="prop.derivative-monotone.html" title="导数符号 ⟹ 单调性">非减</a>。</p><p>若 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">严格凸</a>，再取 <span class="mx">$x&lt;w&lt;z$</span>。对 <span class="mx">$x&lt;w$</span> 和 <span class="mx">$w&lt;z$</span> 分别用刚证的不等式，并用割线斜率判据的严格形式，得 <span class="mx">$f'(x)\le R(x,w)&lt;R(w,z)\le f'(z)$</span>。故 <span class="mx">$f'$</span> <a class="pn-xlink" data-xlink="prop.derivative-monotone" href="prop.derivative-monotone.html" title="导数符号 ⟹ 单调性">严格递增</a>。</p><p><strong>由导数到凸性。</strong> <a class="pn-xlink" data-xlink="prop.differentiable-implies-continuous" href="prop.differentiable-implies-continuous.html" title="可导 ⟹ 连续">由可导性知</a> <span class="mx">$f$</span> 在每个闭子<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>上<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>。设 <span class="mx">$x&lt;w&lt;z$</span>，对 <span class="mx">$[x,w]$</span> 和 <span class="mx">$[w,z]$</span> 分别用<a class="pn-xlink" data-xlink="thm.mvt" href="thm.mvt.html" title="Lagrange 中值定理">中值定理</a>，得 <a class="pn-xlink" data-xlink="thm.mvt" href="thm.mvt.html" title="Lagrange 中值定理"><span class="mx">$R(x,w)=f'(\xi_1)$</span></a> 与 <span class="mx">$R(w,z)=f'(\xi_2)$</span>，其中 <span class="mx">$x&lt;\xi_1&lt;w&lt;\xi_2&lt;z$</span>。若 <span class="mx">$f'$</span> 非减，则 <span class="mx">$R(x,w)\le R(w,z)$</span>。若 <span class="mx">$f'$</span> 严格递增，则不等号严格。由割线斜率判据，<span class="mx">$f$</span> 相应地凸或严格凸。</p><p><strong><a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k">二阶导数</a>。</strong> 若 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k">二阶可导</a>，对可导函数 <span class="mx">$f'$</span> 应用<a class="pn-xlink" data-xlink="prop.derivative-monotone" href="prop.derivative-monotone.html" title="导数符号 ⟹ 单调性">导数符号与单调性的关系</a>：<span class="mx">$f'$</span> 非减当且仅当 <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k"><span class="mx">$f''\ge0$</span></a>，而 <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k"><span class="mx">$f''&gt;0$</span></a> 处处成立时 <span class="mx">$f'$</span> 严格递增。代入前两段即得结论。∎</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p>设 <span class="mx">$f:I\to\mathbb R$</span> 在非退化<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a> <span class="mx">$I$</span> 上可导。若端点属于 <span class="mx">$I$</span>，各阶<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>均从区间内单侧理解。则 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">凸函数</a>，当且仅当 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$f'$</span></a> 在 <span class="mx">$I$</span> 上<a class="pn-xlink" data-xlink="prop.derivative-monotone" href="prop.derivative-monotone.html" title="导数符号 ⟹ 单调性">非减</a>；<span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">严格凸</a>，当且仅当 <span class="mx">$f'$</span> 在 <span class="mx">$I$</span> 上<a class="pn-xlink" data-xlink="prop.derivative-monotone" href="prop.derivative-monotone.html" title="导数符号 ⟹ 单调性">严格递增</a>。</p><p>若 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k">二阶可导</a>，则 <span class="mx">$f$</span> 凸，当且仅当 <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k"><span class="mx">$f''(x) \ge 0$</span></a> 对一切 <span class="mx">$x \in I$</span> 成立。若 <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k"><span class="mx">$f''(x)&gt;0$</span></a> 对一切 <span class="mx">$x\in I$</span> 成立，则 <span class="mx">$f$</span> 严格凸。</p><p><a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">凸性</a>先化为割线斜率的比较，再用单侧极限和<a class="pn-xlink" data-xlink="thm.mvt" href="thm.mvt.html" title="Lagrange 中值定理">中值定理</a>与导数联系起来。<a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k">二阶导数</a>只用来判断 <span class="mx">$f'$</span> 的增减。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.convex-secant-slopes">
+  <div class="edge-line"><span class="edge-head"><a href="def.convex-function.html">凸函数</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><a class="edge-perma" href="../proofs/imp.convex-secant-slopes.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">改写凸性不等式并比较加权平均</div>
+<div data-conclusion="prop.convex-secant-slopes"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$I$</span> 是<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>，<span class="mx">$f:I\to\mathbb R$</span>。对 <span class="mx">$I$</span> 中的 <span class="mx">$u&lt;v$</span>，记割线斜率 <span class="mx">$R(u,v)=\dfrac{f(v)-f(u)}{v-u}$</span>。以下三条等价。</p><ol><li value="1"><span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">凸函数</a>。</li><li value="2">对 <span class="mx">$I$</span> 中任意 <span class="mx">$x&lt;w&lt;z$</span>，有 <span class="mx">$R(x,w)\le R(w,z)$</span>。</li><li value="3">对 <span class="mx">$I$</span> 中任意 <span class="mx">$x&lt;w&lt;z$</span>，有 <span class="mx">$R(x,w)\le R(x,z)\le R(w,z)$</span>。</li></ol><p>把凸换成<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">严格凸</a>，并把各处的 <span class="mx">$\le$</span> 都换成 <span class="mx">$&lt;$</span>，三条仍然等价。</p></div></div>
+  <div class="proof"><p><strong>第一条与第二条。</strong> 设 <span class="mx">$x&lt;w&lt;z$</span>，令 <span class="mx">$t=(w-x)/(z-x)$</span>，则 <span class="mx">$0&lt;t&lt;1$</span> 且 <span class="mx">$w=(1-t)x+tz$</span>。<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">凸性不等式</a> <span class="mx">$f(w)\le(1-t)f(x)+tf(z)$</span> 两边乘以 <span class="mx">$z-x$</span>，得</p><div class="mx mx-d">$$(z-x)f(w)\le(z-w)f(x)+(w-x)f(z).$$</div><p>因 <span class="mx">$z-x=(z-w)+(w-x)$</span>，移项后等价于 <span class="mx">$(z-w)(f(w)-f(x))\le(w-x)(f(z)-f(w))$</span>，再除以正数 <span class="mx">$(z-w)(w-x)$</span>，等价于 <span class="mx">$R(x,w)\le R(w,z)$</span>。</p><p>各步均可逆。当 <span class="mx">$x&lt;z$</span> 且 <span class="mx">$0&lt;t&lt;1$</span> 时，<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">凸性条件</a>恰对应全部这样的三点。若 <span class="mx">$x&gt;z$</span>，交换两点并把 <span class="mx">$t$</span> 换成 <span class="mx">$1-t$</span>。若两点相同或 <span class="mx">$t$</span> 为 <span class="mx">$0,1$</span>，不等式自动取等。故前两条等价。</p><p><strong>第二条与第三条。</strong> 由</p><div class="mx mx-d">$$R(x,z)=\frac{w-x}{z-x}R(x,w)+\frac{z-w}{z-x}R(w,z),$$</div><p><span class="mx">$R(x,z)$</span> 是另两个斜率的加权平均，两个权重为正且和为一。因此第二条推出第三条，反向显然。</p><p>以上等价变形和加权平均的论证对严格不等式同样成立，<a class="pn-xlink" data-xlink="def.convex-function" href="def.convex-function.html" title="凸函数">严格凸</a>的定义又只涉及不同的两点与 <span class="mx">$0&lt;t&lt;1$</span>，故得严格情形。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.convex-function-to-secant-slopes">
+  <div class="edge-line"><span class="edge-head"><a href="def.convex-function.html">凸函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一条是函数的凸性，后两条用三点的割线斜率刻画它。严格情形使用同一定义中的严格凸。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.interval-to-convex-secant-slopes">
+  <div class="edge-line"><span class="edge-head"><a href="def.interval.html">区间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两点之间的中间点仍在<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>内，三条割线斜率才都有定义。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>W. Rudin, Principles of Mathematical Analysis, 3rd ed., Ch. 4, Exercise 23（开区间上凸函数的三斜率不等式，原书留作习题。反向与严格情形由本条证明）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">23 个</span></h2><ul class="sibs"><li><a href="def.convex-function.html">凸函数</a><span class="lay">layer 21</span></li><li><a href="def.local-extremum.html">局部极值</a><span class="lay">layer 21</span></li><li><a href="thm.finite-jensen.html">有限 Jensen 不等式</a><span class="lay">layer 22</span></li><li><a href="def.higher-derivative.html">高阶导数与 C^k</a><span class="lay">layer 24</span></li><li><a href="thm.fermat.html">Fermat 引理</a><span class="lay">layer 24</span></li><li><a href="def.taylor-series-remainder.html">Taylor 级数与余项</a><span class="lay">layer 25</span></li><li><a href="prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a><span class="lay">layer 26</span></li><li><a href="thm.derivative-rules.html">求导法则</a><span class="lay">layer 27</span></li><li><a href="thm.rolle.html">Rolle 中值定理</a><span class="lay">layer 29</span></li><li><a href="thm.cauchy-mvt.html">Cauchy 中值定理</a><span class="lay">layer 30</span></li><li><a href="thm.mvt.html">Lagrange 中值定理</a><span class="lay">layer 30</span></li><li><a href="thm.taylor.html">Taylor 公式</a><span class="lay">layer 30</span></li><li><a href="cor.constant-iff-zero-derivative.html">导数为零 ⟺ 常函数</a><span class="lay">layer 31</span></li><li><a href="prop.derivative-monotone.html">导数符号 ⟹ 单调性</a><span class="lay">layer 31</span></li><li><a href="thm.lhopital.html">L'Hôpital 法则</a><span class="lay">layer 31</span></li><li><a href="thm.taylor-series-bounded-derivatives.html">导数一致有界时的 Taylor 展开</a><span class="lay">layer 31</span></li><li><a href="prop.taylor-peano.html">Taylor 公式（Peano 余项）</a><span class="lay">layer 32</span></li><li><a href="thm.convex-criterion.html">凸性的导数判据</a><span class="lay">layer 32</span></li><li><a href="thm.taylor-integral-remainder.html">Taylor 公式（积分余项）</a><span class="lay">layer 33</span></li><li><a href="thm.elementary-derivatives.html">初等函数的导数</a><span class="lay">layer 35</span></li><li><a href="thm.wallis-product.html">Wallis 乘积公式</a><span class="lay">layer 37</span></li><li><a href="thm.stirling-with-remainder.html">带余项的 Stirling 公式</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.convex-secant-slopes">在星图里打开「凸函数的割线斜率判据」</a>　·　
+      <a href="../browse/analysis.mvt.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.convex-secant-slopes.md">Markdown 原文</a>　·　
+      <a href="prop.convex-secant-slopes.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.convex-secant-slopes</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

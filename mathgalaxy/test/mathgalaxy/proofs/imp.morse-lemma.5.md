@@ -1,0 +1,8 @@
+# 积分形式的 Taylor 余项 + 对称矩阵的光滑配方 $\implies$ Morse 引理
+`imp.morse-lemma` · 推出 · strong 边 · 根 `../`
+
+`thm.taylor-integral-remainder` Taylor 公式（积分余项） + `thm.chain-rule-multi` 多元链式法则 + `thm.mvt` Lagrange 中值定理 + `thm.uniform-continuity-compact` 紧集上连续 ⟹ 一致连续 + `thm.mixed-partials` 混合偏导相等 + `thm.inverse-function` 逆映射定理 + `thm.sylvester-law-inertia` 惯性定理 → `thm.morse-lemma` Morse 引理
+
+**第二步：$h_{ij}$ 的性质。** $\partial_i\partial_j f \in C^{m}$，被积函数关于 $(t, x) \in [0,1] \times B$ 是 $C^{m}$，在更小的闭球与参数区间的积上，各阶连续偏导
+
+> 续见 proofs/imp.morse-lemma.6.md

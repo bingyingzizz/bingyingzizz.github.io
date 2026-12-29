@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="def.lie-algebra">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lie 代数（Lie Algebra） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在说什么：Lie 代数用双线性括号描述无穷小对称。一个重要例子是 Lie 群在单位元处的切空间，括号由左不变向量场给出。 Lie 代数是实向量空间 g 连同一个双线性映射 [·,·] : g × g ⟶ g, 满足两条： 反称： [X,Y] = -[Y,X] （等价于 [X,X] = 0 ）； Jacobi 恒等… · English: Lie Algebra">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lie-algebra.html">
+<link rel="alternate" type="text/markdown" href="def.lie-algebra.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.lie-algebra.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.lie-algebra.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.lie-algebra.html">
+<link rel="alternate" hreflang="x-default" href="def.lie-algebra.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Lie 代数（Lie Algebra） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在说什么：Lie 代数用双线性括号描述无穷小对称。一个重要例子是 Lie 群在单位元处的切空间，括号由左不变向量场给出。 Lie 代数是实向量空间 g 连同一个双线性映射 [·,·] : g × g ⟶ g, 满足两条： 反称： [X,Y] = -[Y,X] （等价于 [X,X] = 0 ）； Jacobi 恒等… · English: Lie Algebra">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lie-algebra.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lie-algebra.html#concept","name":"Lie 代数","alternateName":"Lie Algebra","description":"在说什么：Lie 代数用双线性括号描述无穷小对称。一个重要例子是 Lie 群在单位元处的切空间，括号由左不变向量场给出。 Lie 代数是实向量空间 g 连同一个双线性映射 [·,·] : g × g ⟶ g, 满足两条： 反称： [X,Y] = -[Y,X] （等价于 [X,X] = 0 ）； Jacobi 恒等…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lie-algebra.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.lie-algebra","keywords":"定义, 微分流形, Lie 代数, Jacobi 恒等式, 交换子"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"向量场与 Lie 结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html"},{"@type":"ListItem","position":4,"name":"Lie 代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lie-algebra.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">Lie 代数</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.lie-algebra.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Lie 代数<span class="en" lang="en">Lie Algebra</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.lie-algebra">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.lie-algebra.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 10</li><li>微分几何</li><li>向量场与 Lie 结构</li></ul>
+    <p class="idline"><code>def.lie-algebra</code> · 定义 · 微分流形 · Lie 代数 · Jacobi 恒等式 · 交换子</p>
+    <p class="aka"><span class="aka-k">又称</span>李代数</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><strong>在说什么</strong>：Lie 代数用双线性括号描述无穷小对称。一个重要例子是 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a>在单位元处的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>，括号由<a class="pn-xlink" data-xlink="def.left-invariant-field" href="def.left-invariant-field.html" title="左不变向量场">左不变向量场</a>给出。</p><p><strong>Lie 代数</strong>是实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$\mathfrak{g}$</span> 连同一个<a class="pn-xlink" data-xlink="def.bilinear-map" href="def.bilinear-map.html" title="双线性映射">双线性映射</a></p><div class="mx mx-d">$$[\cdot,\cdot] : \mathfrak{g} \times \mathfrak{g} \longrightarrow \mathfrak{g},$$</div><p>满足两条：</p><ol><li value="1"><strong>反称</strong>：<span class="mx">$[X,Y] = -[Y,X]$</span>（等价于 <span class="mx">$[X,X] = 0$</span>）；</li><li value="2"><strong>Jacobi 恒等式</strong>：<span class="mx">$[X,[Y,Z]] + [Y,[Z,X]] + [Z,[X,Y]] = 0$</span>。</li></ol><p><span class="mx">$\dim\mathfrak{g}$</span> 叫 Lie 代数的维数。对括号封闭的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>叫 <strong>Lie 子代数</strong>；若还满足 <span class="mx">$[\mathfrak{g},\mathfrak{h}] \subseteq \mathfrak{h}$</span> 叫 <strong>Lie 理想</strong>。保括号的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>叫 <strong>Lie 代数同态</strong>。</p><p><strong>例</strong>：<span class="mx">$\mathfrak{gl}(n,\mathbb{R}) = M_{n}(\mathbb{R})$</span> 配 <span class="mx">$[A,B] = AB - BA$</span>；<span class="mx">$\mathbb{R}^{3}$</span> 配<a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积">叉积</a> <a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积"><span class="mx">$[u,v] = u \times v$</span></a>，Jacobi 恒等式的验证见备注；</p><p>任意<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">实结合代数</a>配<a class="pn-xlink" data-xlink="prop.commutator-lie-algebra" href="prop.commutator-lie-algebra.html" title="交换子 Lie 代数">交换子</a> <span class="mx">$[a,b] = ab - ba$</span>，验证见 <a class="pn-xlink" data-xlink="prop.commutator-lie-algebra" href="prop.commutator-lie-algebra.html" title="交换子 Lie 代数">交换子 Lie 代数</a>；</p><p>任意向量空间配零括号（<strong>阿贝尔</strong> Lie 代数）。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="ex-sl2-commutator.html">sl₂ 的交换子</a> · <a href="prop.commutator-lie-algebra.html">交换子 Lie 代数</a></section>
+<section class="sec notes"><h2>说明</h2><p><strong>Jacobi 是「括号来自求导」的痕迹</strong>：把 Jacobi 改写成 <span class="mx">$[X,[Y,Z]] = [[X,Y],Z] + [Y,[X,Z]]$</span>，读法是「<span class="mx">$[X,\cdot]$</span> 是导子」。向量场给出一个具体实例，见 <a class="pn-xlink" data-xlink="prop.vector-fields-lie-algebra" href="prop.vector-fields-lie-algebra.html" title="光滑向量场的 Lie 代数">光滑向量场的 Lie 代数</a>。</p><p><strong>反称与 Jacobi 不能互相替换</strong>：反称说的是「括号看两个变元的次序」，Jacobi 说的是「括号与自己的相容性」。两者合起来才让通用包络代数一类构造有意义。</p><p><strong><span class="mx">$\mathbb{R}^{3}$</span> 的<a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积">叉积</a>。</strong> 叉积 <a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积"><span class="mx">$u \times v$</span></a> 双线性且反称，见 <a class="pn-xlink" data-xlink="prop.cross-product-laws" href="prop.cross-product-laws.html" title="叉积的运算律">叉积的运算律</a>。Jacobi 恒等式还须另行验证，它来自三重向量积的展开式</p><div class="mx mx-d">$$u\times(v\times w)=\langle u,w\rangle v-\langle u,v\rangle w.$$</div><p>按<a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积">叉积</a> 的坐标公式，左边的第一分量是</p><div class="mx mx-d">$$u_2(v_1w_2-v_2w_1)-u_3(v_3w_1-v_1w_3)=v_1(u_2w_2+u_3w_3)-w_1(u_2v_2+u_3v_3).$$</div><p>右端加减 <span class="mx">$u_1v_1w_1$</span>，得 <span class="mx">$v_1\langle u,w\rangle-w_1\langle u,v\rangle$</span>，另两个分量由轮换下标得到。把展开式对 <span class="mx">$u,v,w$</span> 轮换后相加，六项两两相消，即得 Jacobi 恒等式。</p><p>对 <span class="mx">$u\in\mathbb R^3$</span>，令 <span class="mx">$\hat u$</span> 为<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$w\mapsto u\times w$</span> 的矩阵。它是反对称矩阵，并且 <span class="mx">$u\mapsto\hat u$</span> 是 <span class="mx">$\mathbb R^3$</span> 到三阶实反对称矩阵空间 <span class="mx">$\mathfrak{so}(3)$</span> 的<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。由 Jacobi 恒等式与反称性，<span class="mx">$u\times(v\times w)-v\times(u\times w)=(u\times v)\times w$</span>，即 <span class="mx">$[\hat u,\hat v]=\widehat{u\times v}$</span>。因此这个 Lie 代数同构于配以<a class="pn-xlink" data-xlink="prop.commutator-lie-algebra" href="prop.commutator-lie-algebra.html" title="交换子 Lie 代数">交换子</a>的 <span class="mx">$\mathfrak{so}(3)$</span>。</p><p><strong>阿贝尔情形。</strong> 零括号满足 Lie 代数公理。实直线加法群与圆周群的 Lie 代数同为一维零括号代数，但前者不紧，后者紧。仅凭 Lie 代数无法区分这两个群。</p><p><strong>术语撞车</strong>：「<span class="mx">$\mathfrak{g}$</span> 是 Lie 代数」与「<span class="mx">$A$</span> 是（结合）代数」是两件事。Lie 代数一般不结合，<span class="mx">$[X,[Y,Z]]$</span> 与 <span class="mx">$[[X,Y],Z]$</span> 之差恰是 Jacobi 里那一项。</p><p><strong>各方向用到的假设</strong>（反称与交替的等价有<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>限制）：</p><ul><li>实 Lie 代数 <span class="mx">$\implies$</span> 双线性、反称和 Jacobi：定义展开；Jacobi 与 <span class="mx">$\operatorname{ad}_X$</span> 为导子互相改写只用双线性及反称。</li><li>交替 <span class="mx">$[X,X]=0$</span> <span class="mx">$\implies$</span> 反称：展开 <span class="mx">$[X+Y,X+Y]$</span>，任意特征均成立。</li><li>反称 <span class="mx">$\implies$</span> 交替：在<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>域上可由 <span class="mx">$2[X,X]=0$</span> 得出；特征二中一维括号 <span class="mx">$[e,e]=e$</span> 反称却不交替，因此单凭反称不能替代交替条件。</li><li>结合代数 <span class="mx">$\implies$</span> 交换子 Lie 代数：Jacobi 恒等式用到原乘法的结合律，见 <a class="pn-xlink" data-xlink="prop.commutator-lie-algebra" href="prop.commutator-lie-algebra.html" title="交换子 Lie 代数">交换子 Lie 代数</a>。反称本身不推出 Jacobi 恒等式。</li></ul></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p><strong>Idea:</strong> Lie algebras describe infinitesimal symmetries through a bilinear bracket. An important example is the <a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.en.html" title="Tangent Space">tangent space</a> of a <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.en.html" title="Lie Group">Lie group</a> at its identity, with bracket induced by left-invariant vector fields.</p><p>A <strong>Lie algebra</strong> is a real <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> <span class="mx">$\mathfrak{g}$</span> equipped with a <a class="pn-xlink" data-xlink="def.bilinear-map" href="def.bilinear-map.en.html" title="Bilinear map">bilinear map</a></p><div class="mx mx-d">$$[\cdot,\cdot] : \mathfrak{g} \times \mathfrak{g} \longrightarrow \mathfrak{g},$$</div><p>satisfying two conditions:</p><ol><li value="1"><strong>Skew-symmetry:</strong> <span class="mx">$[X,Y] = -[Y,X]$</span> (equivalently, <span class="mx">$[X,X] = 0$</span>).</li><li value="2"><strong>Jacobi identity:</strong> <span class="mx">$[X,[Y,Z]] + [Y,[Z,X]] + [Z,[X,Y]] = 0$</span>.</li></ol><p>The dimension of the Lie algebra is <span class="mx">$\dim\mathfrak{g}$</span>. A <a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.en.html" title="subspace">subspace</a> closed under the bracket is a <strong>Lie subalgebra</strong>; if it also satisfies <span class="mx">$[\mathfrak{g},\mathfrak{h}] \subseteq \mathfrak{h}$</span>, it is a <strong>Lie ideal</strong>. A bracket-preserving <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> is a <strong>Lie algebra homomorphism</strong>.</p><p><strong>Examples:</strong> <span class="mx">$\mathfrak{gl}(n,\mathbb{R}) = M_{n}(\mathbb{R})$</span> with <span class="mx">$[A,B] = AB - BA$</span>; <span class="mx">$\mathbb{R}^{3}$</span> with the cross product <a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.en.html" title="Cross product"><span class="mx">$[u,v] = u \times v$</span></a> (the Jacobi identity is verified in the notes);</p><p>any real <a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.en.html" title="Algebra over ring">associative algebra</a> with commutator <span class="mx">$[a,b] = ab - ba$</span>, as verified in <a class="pn-xlink" data-xlink="prop.commutator-lie-algebra" href="prop.commutator-lie-algebra.en.html" title="Commutator Lie algebra">Commutator Lie algebra</a>;</p><p>any vector space with the zero bracket (an <strong>abelian</strong> Lie algebra).</p><h3>Notes <span class="abs-state">draft</span></h3><p><strong>Jacobi reflects the derivation nature of the bracket.</strong> Rewrite Jacobi as <span class="mx">$[X,[Y,Z]] = [[X,Y],Z] + [Y,[X,Z]]$</span>, which says that <span class="mx">$[X,\cdot]$</span> is a derivation. Vector fields provide a concrete example; see <a class="pn-xlink" data-xlink="prop.vector-fields-lie-algebra" href="prop.vector-fields-lie-algebra.en.html" title="Lie algebra of vector fields">Lie algebra of vector fields</a>.</p><p><strong>Skew-symmetry and Jacobi are distinct.</strong> Skew-symmetry concerns the order of the two arguments; Jacobi concerns compatibility of the bracket with itself. Both together make constructions such as the universal enveloping algebra meaningful.</p><p><strong>The cross product in <span class="mx">$\mathbb{R}^{3}$</span>.</strong> The cross product <a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.en.html" title="Cross product"><span class="mx">$u \times v$</span></a> is bilinear and skew-symmetric; see <a class="pn-xlink" data-xlink="prop.cross-product-laws" href="prop.cross-product-laws.en.html" title="Properties of the cross product">Properties of the cross product</a>. The Jacobi identity requires a separate verification, using the vector triple product expansion</p><div class="mx mx-d">$$u\times(v\times w)=\langle u,w\rangle v-\langle u,v\rangle w.$$</div><p>By the coordinate formula in <a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.en.html" title="Cross product">Cross product</a> the first component of the left-hand side is</p><div class="mx mx-d">$$u_2(v_1w_2-v_2w_1)-u_3(v_3w_1-v_1w_3)=v_1(u_2w_2+u_3w_3)-w_1(u_2v_2+u_3v_3).$$</div><p>Adding and subtracting <span class="mx">$u_1v_1w_1$</span> on the right gives <span class="mx">$v_1\langle u,w\rangle-w_1\langle u,v\rangle$</span>, and cyclically permuting the indices gives the other components. Sum this identity over cyclic permutations of <span class="mx">$u,v,w$</span>; the six terms cancel in pairs, giving Jacobi.</p><p>For <span class="mx">$u\in\mathbb R^3$</span> let <span class="mx">$\hat u$</span> be the matrix of the <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> <span class="mx">$w\mapsto u\times w$</span>. It is skew-symmetric, and <span class="mx">$u\mapsto\hat u$</span> is a <a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.en.html" title="linear isomorphism">linear isomorphism</a> from <span class="mx">$\mathbb R^3$</span> to the space of real skew-symmetric three-by-three matrices <span class="mx">$\mathfrak{so}(3)$</span>. By Jacobi and skew-symmetry, <span class="mx">$u\times(v\times w)-v\times(u\times w)=(u\times v)\times w$</span>, or equivalently <span class="mx">$[\hat u,\hat v]=\widehat{u\times v}$</span>. Thus this Lie algebra is isomorphic to <span class="mx">$\mathfrak{so}(3)$</span> equipped with the commutator.</p><p><strong>Abelian case.</strong> The zero bracket satisfies the Lie algebra axioms. The additive <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real line</a> and the circle group both have the one-dimensional zero-bracket Lie algebra, but the former is noncompact and the latter compact. The Lie algebra alone cannot distinguish the groups.</p><p><strong>Terminology.</strong> “<span class="mx">$\mathfrak{g}$</span> is a Lie algebra” and “<span class="mx">$A$</span> is an (associative) algebra” are different assertions. Lie algebras are generally nonassociative; the difference between <span class="mx">$[X,[Y,Z]]$</span> and <span class="mx">$[[X,Y],Z]$</span> is the remaining term in Jacobi.</p><p><strong>Hypotheses in each direction</strong> (equivalence between skew-symmetry and alternation requires a <a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.en.html" title="Characteristic of a Field">characteristic</a> restriction):</p><ul><li>Real Lie algebra <span class="mx">$\implies$</span> bilinearity, skew-symmetry, and Jacobi: expand the definition. Rewriting Jacobi as the derivation property of <span class="mx">$\operatorname{ad}_X$</span> uses only bilinearity and skew-symmetry.</li><li>Alternation <span class="mx">$[X,X]=0$</span> <span class="mx">$\implies$</span> skew-symmetry: expand <span class="mx">$[X+Y,X+Y]$</span>; valid in every characteristic.</li><li>Skew-symmetry <span class="mx">$\implies$</span> alternation: over the <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">reals</a> this follows from <span class="mx">$2[X,X]=0$</span>. In characteristic two the one-dimensional bracket <span class="mx">$[e,e]=e$</span> is skew-symmetric but not alternating. Thus skew-symmetry alone does not replace alternation.</li><li>Associative algebra <span class="mx">$\implies$</span> commutator Lie algebra: Jacobi uses associativity of the original multiplication; see <a class="pn-xlink" data-xlink="prop.commutator-lie-algebra" href="prop.commutator-lie-algebra.en.html" title="Commutator Lie algebra">Commutator Lie algebra</a>. Skew-symmetry alone does not imply Jacobi.</li></ul></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.commutator-lie-algebra">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.algebra-over-ring.html">环上的代数</a> <span class="arrow">⟹</span> <a href="prop.commutator-lie-algebra.html">交换子 Lie 代数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.commutator-lie-algebra.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">展开双重交换子，按三重乘积配对相消</div>
+<div data-conclusion="prop.commutator-lie-algebra"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">实结合代数</a>，不要求有单位元。对 <span class="mx">$a,b\in A$</span> 令</p><div class="mx mx-d">$$[a,b]:=ab-ba.$$</div><p>这个<strong>交换子</strong>使 <span class="mx">$A$</span> 成为实 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>。若<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">线性子空间</a> <span class="mx">$W\subseteq A$</span> 对交换子封闭，则 <span class="mx">$W$</span> 配以同一括号也是实 Lie 代数，它是 <span class="mx">$A$</span> 的 Lie 子代数。</p></div></div>
+  <div class="proof"><p><span class="mx">$A$</span> 的乘法<a class="pn-xlink" data-xlink="def.bilinear-map" href="def.bilinear-map.html" title="双线性映射">双线性</a>，故 <span class="mx">$[\cdot,\cdot]$</span> 实双线性。又 <span class="mx">$[b,a]=ba-ab=-[a,b]$</span>，所以<a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">反称</a>。</p><p>由<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">结合律</a>，三重乘积不必加括号。于是</p><div class="mx mx-d">$$\begin{aligned}[a,[b,c]]&amp;=abc-acb-bca+cba,\\ [b,[c,a]]&amp;=bca-bac-cab+acb,\\ [c,[a,b]]&amp;=cab-cba-abc+bac.\end{aligned}$$</div><p>右边共十二项，六种排列的乘积各出现两次且符号相反，故三式之和为零。这就是 Jacobi 恒等式。</p><p>若子空间 <span class="mx">$W$</span> 对交换子封闭，则括号限制为 <span class="mx">$W\times W\to W$</span>，上述恒等式对 <span class="mx">$W$</span> 中的元素仍然成立。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">10</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mf-liealgebra-fields">
+  <div class="edge-line"><span class="edge-head"><a href="prop.vector-fields-lie-algebra.html">光滑向量场的 Lie 代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>的实双线性括号与 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>公理对照。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-liealgebra-leftinv">
+  <div class="edge-line"><span class="edge-head"><a href="prop.left-invariant-fields.html">左不变场的求值与括号</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在单位元处的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>上定义 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf2-liealgebra-maurercartan">
+  <div class="edge-line"><span class="edge-head"><a href="thm.maurer-cartan.html">Maurer–Cartan 方程</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结构常数 <span class="mx">$c^{i}_{\ jk}$</span> 是 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a> <span class="mx">$\mathfrak g$</span> 的括号在基 <span class="mx">$e_1,\ldots,e_n$</span> 下的坐标。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf2-liealgebra-liethird">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lie-third.html">Lie 第三定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理的输入 <span class="mx">$\mathfrak g$</span> 是有限维实 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>，即带有反称且满足 Jacobi 恒等式的双线性括号的有限维实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-homdiff-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lie-group-hom-differential.html">Lie 群同态的微分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论断言<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$\mathrm d\varphi_e$</span> 保持括号，即为 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-subalgebra-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lie-subgroup-subalgebra.html">子代数对应的连通 Lie 子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>输入 <span class="mx">$\mathfrak h$</span> 是 <span class="mx">$\operatorname{Lie}(G)$</span> 中对括号封闭的线性子空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-integration-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lie-hom-integration.html">Lie 代数同态的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>输入 <span class="mx">$u$</span> 是两个 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>之间保括号的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.poisson-laws-lie-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="prop.poisson-laws.html">Poisson 括号的运算律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>实双线性、反对称性和 Jacobi 恒等式使这项运算成为 Lie 括号。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sl2-liealg">
+  <div class="edge-line"><span class="edge-head"><a href="ex-sl2-commutator.html">sl₂ 的交换子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>矩阵交换子还须满足双线性、反对称性和 Jacobi 恒等式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.commutator-lie-algebra-lie">
+  <div class="edge-line"><span class="edge-head"><a href="prop.commutator-lie-algebra.html">交换子 Lie 代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论断言交换子满足 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>的双线性、反称性和 Jacobi 恒等式。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.cross-lie-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="def.cross-product.html">叉积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>三维实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>配<a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积">叉积</a>是 Lie 代数的一个例子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-space-liealgebra">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Lie 代数以实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>为载体。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Tu, An Introduction to Manifolds, 2nd ed., Ch. 4 §16</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">42 个</span></h2><ul class="sibs"><li><a href="prop.commutator-lie-algebra.html">交换子 Lie 代数</a><span class="lay">layer 11</span></li><li><a href="ex-sl2-commutator.html">sl₂ 的交换子</a><span class="lay">layer 12</span></li><li><a href="def.differential-map.html">切映射</a><span class="lay">layer 27</span></li><li><a href="def.vector-field.html">向量场</a><span class="lay">layer 27</span></li><li><a href="def.integral-curve.html">积分曲线</a><span class="lay">layer 28</span></li><li><a href="def.lie-bracket.html">Lie 括号</a><span class="lay">layer 28</span></li><li><a href="def.related-vector-fields.html">相关向量场</a><span class="lay">layer 28</span></li><li><a href="def.tangent-distribution.html">切分布</a><span class="lay">layer 28</span></li><li><a href="def.flow.html">流</a><span class="lay">layer 29</span></li><li><a href="def.involutive-distribution.html">对合分布</a><span class="lay">layer 29</span></li><li><a href="def.tensor-field.html">张量场</a><span class="lay">layer 29</span></li><li><a href="def.integral-manifold.html">积分流形</a><span class="lay">layer 30</span></li><li><a href="def.interior-product.html">内乘</a><span class="lay">layer 30</span></li><li><a href="def.maximal-flow.html">极大流</a><span class="lay">layer 30</span></li><li><a href="def.tensor-contraction.html">缩并</a><span class="lay">layer 30</span></li><li><a href="def.tensor-pullback.html">张量场的拉回</a><span class="lay">layer 30</span></li><li><a href="thm.flow-local.html">局部流</a><span class="lay">layer 30</span></li><li><a href="def.lie-derivative.html">Lie 导数</a><span class="lay">layer 31</span></li><li><a href="prop.interior-product-laws.html">内乘的反导子律与坐标公式</a><span class="lay">layer 31</span></li><li><a href="thm.maximal-flow.html">极大流定理</a><span class="lay">layer 31</span></li><li><a href="thm.flow-complete.html">流完备性</a><span class="lay">layer 32</span></li><li><a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a><span class="lay">layer 33</span></li><li><a href="prop.differential-chain-rule.html">切映射的链式法则</a><span class="lay">layer 36</span></li><li><a href="prop.distribution-local-frame.html">切分布的局部标架判据</a><span class="lay">layer 38</span></li><li><a href="prop.tensor-bundle-smooth.html">张量丛的换卡公式</a><span class="lay">layer 38</span></li><li><a href="prop.vector-field-derivation.html">光滑向量场与导子</a><span class="lay">layer 38</span></li><li><a href="prop.distribution-one-form-kernel.html">余维一分布与一形式的核</a><span class="lay">layer 39</span></li><li><a href="prop.lie-bracket-coordinate.html">Lie 括号的坐标公式</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-contraction-laws.html">缩并的良定义性与运算律</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-pullback-laws.html">张量拉回的运算律</a><span class="lay">layer 39</span></li><li><a href="prop.exterior-derivative-one-form.html">一形式外微分的括号公式</a><span class="lay">layer 40</span></li><li><a href="prop.flow-lie-derivative.html">沿流拉回的时间导数</a><span class="lay">layer 40</span></li><li><a href="prop.involutive-frame.html">对合性的局部标架判据</a><span class="lay">layer 40</span></li><li><a href="prop.related-vector-fields.html">相关向量场的括号</a><span class="lay">layer 40</span></li><li><a href="prop.vector-fields-lie-algebra.html">光滑向量场的 Lie 代数</a><span class="lay">layer 40</span></li><li><a href="lem.integral-manifold-involutive.html">积分流形上的括号</a><span class="lay">layer 41</span></li><li><a href="prop.codimension-one-involutive.html">余维一分布的对合判据</a><span class="lay">layer 41</span></li><li><a href="prop.lie-derivative-laws.html">Lie 导数的张量运算律与交换子公式</a><span class="lay">layer 41</span></li><li><a href="prop.commuting-flows.html">交换向量场与流</a><span class="lay">layer 42</span></li><li><a href="thm.cartan-formula.html">Cartan 公式</a><span class="lay">layer 42</span></li><li><a href="thm.frobenius.html">Frobenius 定理</a><span class="lay">layer 42</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.lie-algebra">在星图里打开「Lie 代数」</a>　·　
+      <a href="../browse/diffgeom.vector.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.lie-algebra.md">Markdown 原文</a>　·　
+      <a href="def.lie-algebra.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.lie-algebra</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

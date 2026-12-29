@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>形式幂级数的可逆判据、复合与求导（Invertibility, composition and differentiation of formal power series） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 为交换含幺环， F=∑n≥0anx^n 、 G=∑n≥0bnx^n 属于 R[[x]] 。 F 可逆当且仅当 a0 是 R 中的单位。 若 b0=0 ，则 F(G)=∑n≥0anG^n 可逐系数定义。 令 DF=∑n≥1nanx^n-1 。则 D(FG)=(DF)G+F(DG) ，且当 b0=0 时， D… · English: Invertibility, composition and differentiation of formal power series">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.formal-series-laws.html">
+<link rel="alternate" type="text/markdown" href="prop.formal-series-laws.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.formal-series-laws.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.formal-series-laws.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.formal-series-laws.html">
+<link rel="alternate" hreflang="x-default" href="prop.formal-series-laws.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="形式幂级数的可逆判据、复合与求导（Invertibility, composition and differentiation of formal power series） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 为交换含幺环， F=∑n≥0anx^n 、 G=∑n≥0bnx^n 属于 R[[x]] 。 F 可逆当且仅当 a0 是 R 中的单位。 若 b0=0 ，则 F(G)=∑n≥0anG^n 可逐系数定义。 令 DF=∑n≥1nanx^n-1 。则 D(FG)=(DF)G+F(DG) ，且当 b0=0 时， D… · English: Invertibility, composition and differentiation of formal power series">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.formal-series-laws.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.formal-series-laws.html#concept","name":"形式幂级数的运算","alternateName":"Invertibility, composition and differentiation of formal power series","description":"设 R 为交换含幺环， F=∑n≥0anx^n 、 G=∑n≥0bnx^n 属于 R[[x]] 。 F 可逆当且仅当 a0 是 R 中的单位。 若 b0=0 ，则 F(G)=∑n≥0anG^n 可逐系数定义。 令 DF=∑n≥1nanx^n-1 。则 D(FG)=(DF)G+F(DG) ，且当 b0=0 时， D…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.formal-series-laws.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 形式幂级数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"函数列、幂级数与初等函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html"},{"@type":"ListItem","position":4,"name":"形式幂级数的运算","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.formal-series-laws.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">形式幂级数的运算</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.formal-series-laws.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>形式幂级数的运算<span class="en" lang="en">Invertibility, composition and differentiation of formal power series</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.formal-series-laws">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.formal-series-laws.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">形式幂级数的可逆判据、复合与求导</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 9</li><li>数学分析</li><li>抽象代数</li><li>函数列、幂级数与初等函数</li></ul>
+    <p class="idline"><code>prop.formal-series-laws</code> · 命题 · 形式幂级数</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>，<a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$F=\sum_{n\ge0}a_nx^n$</span></a>、<a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$G=\sum_{n\ge0}b_nx^n$</span></a> 属于 <a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$R[[x]]$</span></a>。</p><ul><li><span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元">可逆</a>当且仅当 <span class="mx">$a_0$</span> 是 <span class="mx">$R$</span> 中的<a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元">单位</a>。</li><li>若 <span class="mx">$b_0=0$</span>，则 <span class="mx">$F(G)=\sum_{n\ge0}a_nG^n$</span> 可逐系数定义。</li><li>令 <span class="mx">$DF=\sum_{n\ge1}na_nx^{n-1}$</span>。则 <span class="mx">$D(FG)=(DF)G+F(DG)$</span>，且当 <span class="mx">$b_0=0$</span> 时，<span class="mx">$D(F(G))=(DF)(G)\,DG$</span>。</li></ul>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.formal-power-series.html">形式幂级数</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$R$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">commutative unital ring</a> and let <a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.en.html" title="formal power series"><span class="mx">$F=\sum_{n\ge0}a_nx^n$</span></a> and <a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.en.html" title="formal power series"><span class="mx">$G=\sum_{n\ge0}b_nx^n$</span></a> belong to <a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.en.html" title="formal power series"><span class="mx">$R[[x]]$</span></a>.</p><ul><li><span class="mx">$F$</span> is invertible if and only if <span class="mx">$a_0$</span> is a <a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.en.html" title="Ring unit">unit</a> in <span class="mx">$R$</span>.</li><li>If <span class="mx">$b_0=0$</span>, then <span class="mx">$F(G)=\sum_{n\ge0}a_nG^n$</span> is defined coefficientwise.</li><li>Let <span class="mx">$DF=\sum_{n\ge1}na_nx^{n-1}$</span>. Then <span class="mx">$D(FG)=(DF)G+F(DG)$</span>, and when <span class="mx">$b_0=0$</span>, <span class="mx">$D(F(G))=(DF)(G)\,DG$</span>.</li></ul></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.lagrange-inversion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a> <span class="plus">+</span> <a href="prop.polynomial-over-domain.html">整环上多项式的次数与单位</a> <span class="plus">+</span> <a href="prop.ring-unitization.html">非含幺环的单位化</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="arrow">⟹</span> <a href="thm.lagrange-inversion.html">Lagrange 反演公式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.lagrange-inversion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Lagrange 反演的证明（形式 Laurent 级数与万有系数）</div>
+<div data-conclusion="thm.lagrange-inversion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换环</a>，<a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$\varphi(t) = \sum_{n \ge 0} \varphi_n t^n\in R[[t]]$</span></a>。则方程</p><div class="mx mx-d">$$w = x\,\varphi(w)$$</div><p>有唯一解 <a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$w(x) = \sum_{n \ge 1} w_n x^n\in xR[[x]]$</span></a>，且对任意 <span class="mx">$H\in R[[t]]$</span> 与 <span class="mx">$n \ge 1$</span>，</p><div class="mx mx-d" data-mg-linked-tex="n\,[x^n]\,\href{prop.formal-series-laws.html}{H(w(x))} = [t^{n-1}]\,\href{prop.formal-series-laws.html}{H'(t)}\,\varphi(t)^n ." data-mg-part-links="[{&quot;href&quot;:&quot;prop.formal-series-laws.html&quot;,&quot;target&quot;:&quot;prop.formal-series-laws&quot;},{&quot;href&quot;:&quot;prop.formal-series-laws.html&quot;,&quot;target&quot;:&quot;prop.formal-series-laws&quot;}]">$$n\,[x^n]\,H(w(x)) = [t^{n-1}]\,H'(t)\,\varphi(t)^n .$$</div><p>若 <span class="mx">$n$</span> 在 <span class="mx">$R$</span> 中<a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元">可逆</a>（例如 <span class="mx">$R$</span> 是 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb{Q}$</span></a>-代数），便得反演公式</p><div class="mx mx-d">$$[x^n]\,H(w(x)) = \frac{1}{n}\,[t^{n-1}]\,H'(t)\,\varphi(t)^n ,\qquad [x^n]\,w(x) = \frac{1}{n}\,[t^{n-1}]\,\varphi(t)^n .$$</div></div></div>
+  <div class="proof"><p><strong>存在与唯一。</strong> 要求 <span class="mx">$w_0=0$</span>。比较 <span class="mx">$x^n$</span> 系数：<span class="mx">$w_n=[x^{n-1}]\varphi(w)$</span>，右端只含 <span class="mx">$\varphi_0,\ldots,\varphi_{n-1}$</span> 与 <span class="mx">$w_1,\ldots,w_{n-1}$</span>，且是整系数多项式。故解递归地存在且唯一。</p><p><strong>归约到特征零的域。</strong> 由递归式，<span class="mx">$w_n$</span> 以及 <span class="mx">$[x^n]H(w)$</span> 都是 <span class="mx">$\varphi_i$</span>、<span class="mx">$H$</span> 的系数的整系数多项式，右端 <span class="mx">$[t^{n-1}]H'\varphi^n$</span> 也是。所以只需在<a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="def.polynomial-ring-over-ring.html" title="交换环上的多项式环">多项式环</a> <span class="mx">$\mathbb{Z}[\varphi_0,\varphi_1,\ldots,h_0,h_1,\ldots]$</span>（<span class="mx">$\varphi_i,h_i$</span> 为不定元）中证明恒等式，再将不定元替换为给定系数。若 <span class="mx">$R$</span> 无幺，先按 <a class="pn-xlink" data-xlink="prop.ring-unitization" href="prop.ring-unitization.html" title="非含幺环的单位化">非含幺环的单位化</a> 把它作为<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>嵌入含幺环 <a class="pn-xlink" data-xlink="prop.ring-unitization" href="prop.ring-unitization.html" title="非含幺环的单位化"><span class="mx">$R\oplus\mathbb Z$</span></a>，乘法为 <span class="mx">$(r,a)(s,b)=(rs+as+br,ab)$</span>。因 <span class="mx">$R$</span> 交换，扩大的环也交换。这样可以在<a class="pn-xlink" data-xlink="prop.ring-unitization" href="prop.ring-unitization.html" title="非含幺环的单位化">加幺环</a>中使用代入同态。递推式中的每一项都含有原环系数，故解的系数仍在 <span class="mx">$R$</span> 中。恒等式两端的每一项也都含有原环系数，因此等式在原环中成立。这里乘以形式变量只表示将系数向高次移动一位。上述<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>系数多项式环是<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>，因为任意两个非零多项式合计只含有限个变量，逐个添加变量时两个非零多项式的首项系数之积始终非零。由 <a class="pn-xlink" data-xlink="prop.fraction-field-universal" href="prop.fraction-field-universal.html" title="分式域的构造与泛性质">分式域的构造与泛性质</a>，该环嵌入它的分式域 <span class="mx">$K$</span>，在 <span class="mx">$K$</span> 中 <span class="mx">$\varphi_0\ne0$</span> 且 <span class="mx">$\operatorname{char}K=0$</span>。</p><p><strong>在 <span class="mx">$K$</span> 上证明。</strong> 因 <span class="mx">$\varphi_0$</span> 在 <span class="mx">$K$</span> 中可逆，由 <a class="pn-xlink" data-xlink="prop.formal-series-laws" href="prop.formal-series-laws.html" title="形式幂级数的运算">形式幂级数的运算</a> 知 <span class="mx">$\varphi$</span> 是单位。令 <span class="mx">$f(t):=t/\varphi(t)=\varphi_0^{-1}t+\cdots$</span>。解 <span class="mx">$w$</span> 满足 <span class="mx">$f(w(x))=x$</span>。<span class="mx">$w$</span> 的一次系数 <span class="mx">$\varphi_0\ne0$</span>，可以逐项解出 <a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$g(x)=\sum_{j\ge1}g_jx^j$</span></a> 使 <span class="mx">$w(g(x))=x$</span>。事实上，<span class="mx">$[x^j]w(g(x))$</span> 中含 <span class="mx">$g_j$</span> 的项只有 <span class="mx">$\varphi_0g_j$</span>，其余只含先前求出的系数，因此每一步都能唯一解出 <span class="mx">$g_j$</span>。由于所有内层级数的常数项都是零，计算至任意固定次数只需截断到该次数，对多项式代入使用结合律即可。于是 <span class="mx">$f=f\circ(w\circ g)=(f\circ w)\circ g=g$</span>，即 <span class="mx">$w(f(t))=t$</span>。</p><p>记 <a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$H(w(x))=\sum_{m\ge0}c_mx^m$</span></a>，代入 <span class="mx">$x=f(t)$</span> 得 <span class="mx">$H(t)=\sum_mc_mf(t)^m$</span>。因 <span class="mx">$f(0)=0$</span>，用<a class="pn-xlink" data-xlink="prop.formal-series-laws" href="prop.formal-series-laws.html" title="形式幂级数的运算">形式幂级数的链式法则</a>逐项求导并乘以 <span class="mx">$\varphi(t)^n=t^nf(t)^{-n}$</span>：</p><div class="mx mx-d">$$H'(t)\varphi(t)^n=\sum_{m\ge1}m\,c_m\,t^n f^{m-n-1}f'\quad\in K((t)).$$</div><p>这里 <span class="mx">$K((t))$</span> 允许有限多个负幂。对 Laurent 单项式仍令 <span class="mx">$D(t^j)=jt^{j-1}$</span>，比较系数的乘积法则仍成立，因为每个系数只有有限项贡献。对 <span class="mx">$ff^{-1}=1$</span> 求导得 <span class="mx">$D(f^{-1})=-f^{-2}Df$</span>，再对 <span class="mx">$f^{-1}$</span> 的正整数次幂用乘积法则，就得到负整数次幂的求导公式。右边第 <span class="mx">$m$</span> 项的最低可能次数为 <span class="mx">$m-1$</span>，故仍可逐项提取系数。取 <span class="mx">$t^{n-1}$</span> 的系数，即 <span class="mx">$f^{m-n-1}f'$</span> 的 <span class="mx">$t^{-1}$</span> 系数（留数）。当 <span class="mx">$m\ne n$</span> 时 <span class="mx">$f^{m-n-1}f'=\bigl(f^{m-n}/(m-n)\bigr)'$</span> 是形式级数的导数，只有常数项求导可能产生 <span class="mx">$t^{-1}$</span> 项，但其系数乘以零，故导数没有这一项，留数为 <span class="mx">$0$</span>。当 <span class="mx">$m=n$</span> 时，写 <span class="mx">$f=t\,u(t)$</span>（<span class="mx">$u(0)\ne0$</span>），则 <span class="mx">$f'/f=1/t+u'/u$</span>，<span class="mx">$u'/u$</span> 是幂级数，留数为 <span class="mx">$1$</span>。所以</p><div class="mx mx-d">$$[t^{n-1}]\,H'\varphi^n=n\,c_n=n\,[x^n]H(w).$$</div><p>当 <span class="mx">$R$</span> 有单位元且 <span class="mx">$n$</span> 在其中可逆时，两端同乘 <span class="mx">$n^{-1}$</span>，再取 <span class="mx">$H(t)=t$</span> 便得到 <span class="mx">$w$</span> 的系数公式。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.formal-series-laws">
+  <div class="edge-line"><span class="edge-head"><a href="def.formal-power-series.html">形式幂级数</a>、<a href="thm.induction.html">归纳原理与递推定义</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.formal-series-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较各次系数</div>
+<div data-conclusion="prop.formal-series-laws"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>，<a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$F=\sum_{n\ge0}a_nx^n$</span></a>、<a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$G=\sum_{n\ge0}b_nx^n$</span></a> 属于 <a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数"><span class="mx">$R[[x]]$</span></a>。</p><ul><li><span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元">可逆</a>当且仅当 <span class="mx">$a_0$</span> 是 <span class="mx">$R$</span> 中的<a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元">单位</a>。</li><li>若 <span class="mx">$b_0=0$</span>，则 <span class="mx">$F(G)=\sum_{n\ge0}a_nG^n$</span> 可逐系数定义。</li><li>令 <span class="mx">$DF=\sum_{n\ge1}na_nx^{n-1}$</span>。则 <span class="mx">$D(FG)=(DF)G+F(DG)$</span>，且当 <span class="mx">$b_0=0$</span> 时，<span class="mx">$D(F(G))=(DF)(G)\,DG$</span>。</li></ul></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元">乘法逆元</a>。</strong> 比较 <span class="mx">$FG=1$</span> 的常数项得 <span class="mx">$a_0b_0=1$</span>。反之，若 <span class="mx">$a_0$</span> <a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元">可逆</a>，取 <span class="mx">$b_0=a_0^{-1}$</span>，依次令</p><div class="mx mx-d">$$b_n=-a_0^{-1}\sum_{j=1}^na_jb_{n-j}\qquad(n\ge1).$$</div><p>右边只用到已知的系数。卷积中第 <span class="mx">$n$</span> 次项的系数便是 <span class="mx">$a_0b_n+\sum_{j=1}^na_jb_{n-j}=0$</span>，故 <span class="mx">$FG=1$</span>。</p><p><strong>复合。</strong> 若 <span class="mx">$b_0=0$</span>，<span class="mx">$G^n$</span> 中每个非零单项式的次数至少为 <span class="mx">$n$</span>。所以求 <span class="mx">$F(G)$</span> 的 <span class="mx">$d$</span> 次项只需相加 <span class="mx">$n\le d$</span> 的项，无须假定级数收敛。</p><p><strong>求导。</strong> 对 <span class="mx">$m\ge1$</span>，乘积求导等式左端 <span class="mx">$x^{m-1}$</span> 的系数为 <span class="mx">$\sum_{i+j=m}m a_i b_j$</span>。右端相应系数为 <span class="mx">$\sum_{i+j=m}(i+j)a_i b_j$</span>，两者相等。由乘积法则<a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳</a>得 <span class="mx">$D(G^n)=nG^{n-1}DG$</span>。求 <span class="mx">$D(F(G))$</span> 的 <span class="mx">$d$</span> 次项只需对 <span class="mx">$n\le d+1$</span> 的项运用这个等式，合并即得链式法则。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.u36-ring-unit-formal-series-laws">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-unit.html">环的可逆元</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>常数项在系数环中的可逆性决定级数能否相乘得到一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.formal-series-to-laws">
+  <div class="edge-line"><span class="edge-head"><a href="def.formal-power-series.html">形式幂级数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据使用<a class="pn-xlink" data-xlink="def.formal-power-series" href="def.formal-power-series.html" title="形式幂级数">形式幂级数</a>的系数与卷积乘法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-formal-series-laws">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring.html">环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判断可逆性时要求系数环有单位元。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>P. J. Cameron, Notes on counting, §1.2, pp. 5–7, Proposition 1.1</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">46 个</span></h2><ul class="sibs"><li><a href="def.formal-power-series.html">形式幂级数</a><span class="lay">layer 8</span></li><li><a href="thm.lagrange-inversion.html">Lagrange 反演公式</a><span class="lay">layer 18</span></li><li><a href="def.pointwise-convergence.html">逐点收敛</a><span class="lay">layer 21</span></li><li><a href="def.power-series.html">幂级数</a><span class="lay">layer 22</span></li><li><a href="def.uniform-convergence.html">一致收敛</a><span class="lay">layer 22</span></li><li><a href="def.absolute-uniform-convergence.html">绝对一致收敛</a><span class="lay">layer 23</span></li><li><a href="def.compact-interval-uniform-convergence.html">内闭一致收敛</a><span class="lay">layer 23</span></li><li><a href="def.exp-function.html">指数函数</a><span class="lay">layer 23</span></li><li><a href="def.trig-function.html">正弦与余弦</a><span class="lay">layer 23</span></li><li><a href="def.uniform-cauchy.html">一致 Cauchy 列</a><span class="lay">layer 23</span></li><li><a href="thm.dini.html">Dini 定理</a><span class="lay">layer 23</span></li><li><a href="thm.uniform-limit-continuous.html">一致收敛保连续</a><span class="lay">layer 23</span></li><li><a href="def.log-function.html">对数函数与 e</a><span class="lay">layer 24</span></li><li><a href="def.pi.html">圆周率 π</a><span class="lay">layer 24</span></li><li><a href="prop.uniform-sup-criterion.html">一致收敛与一致 Cauchy 的上确界判据</a><span class="lay">layer 24</span></li><li><a href="thm.uniform-limit-integral.html">积分与极限交换</a><span class="lay">layer 27</span></li><li><a href="thm.convergence-radius.html">收敛半径</a><span class="lay">layer 28</span></li><li><a href="lem.power-series-calculus-radius.html">幂级数逐项微分与积分的半径不变性</a><span class="lay">layer 29</span></li><li><a href="prop.trig-series-radius.html">正弦与余弦的收敛半径</a><span class="lay">layer 29</span></li><li><a href="prop.uniform-cauchy-criterion.html">实值函数列的一致 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.uniform-cauchy-series.html">函数项级数一致收敛的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a><span class="lay">layer 30</span></li><li><a href="prop.exp-convergence.html">指数级数在全平面绝对收敛</a><span class="lay">layer 30</span></li><li><a href="prop.weierstrass-m-test.html">Weierstrass 判别法</a><span class="lay">layer 30</span></li><li><a href="ex.continuous-nowhere-differentiable-base4.html">处处不可导的连续函数</a><span class="lay">layer 31</span></li><li><a href="lem.abel-means-bounded-partial-sums.html">Abel 平均有界时的部分和有界性</a><span class="lay">layer 31</span></li><li><a href="thm.abel-endpoint.html">Abel 第二定理</a><span class="lay">layer 31</span></li><li><a href="thm.complex-power-series-derivative.html">复幂级数的逐项求导</a><span class="lay">layer 31</span></li><li><a href="thm.euler-formula.html">Euler 公式</a><span class="lay">layer 31</span></li><li><a href="thm.radius-ratio-bounds.html">收敛半径的比值上下界</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-abel-dirichlet.html">一致收敛的 Abel 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-dirichlet-test.html">一致收敛的 Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-limit-derivative.html">导数与极限交换</a><span class="lay">layer 31</span></li><li><a href="prop.exp-properties.html">指数函数的加法公式与复导数</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-analytic.html">幂级数的逐项运算</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a><span class="lay">layer 32</span></li><li><a href="cor.power-series-integral-at-convergent-endpoints.html">含收敛端点的幂级数逐项积分</a><span class="lay">layer 33</span></li><li><a href="prop.exp-real-range.html">实指数函数的单调性与值域</a><span class="lay">layer 33</span></li><li><a href="prop.power-series-endpoint-derivative.html">导数级数在端点收敛时的单侧导数</a><span class="lay">layer 33</span></li><li><a href="prop.trig-derivatives.html">正弦与余弦的复导数</a><span class="lay">layer 33</span></li><li><a href="prop.log-properties.html">实对数的乘积公式与导数</a><span class="lay">layer 34</span></li><li><a href="prop.pi-exists.html">余弦的首个正零点</a><span class="lay">layer 34</span></li><li><a href="cor.abel-alternating-harmonic.html">交错调和级数的和</a><span class="lay">layer 35</span></li><li><a href="prop.trig-period.html">正弦、余弦的周期与 Euler 恒等式</a><span class="lay">layer 35</span></li><li><a href="prop.sine-harmonic-series-local-uniform.html">正弦调和级数的内闭一致收敛</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.formal-series-laws">在星图里打开「形式幂级数的运算」</a>　·　
+      <a href="../browse/analysis.uniform.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.formal-series-laws.md">Markdown 原文</a>　·　
+      <a href="prop.formal-series-laws.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.formal-series-laws</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

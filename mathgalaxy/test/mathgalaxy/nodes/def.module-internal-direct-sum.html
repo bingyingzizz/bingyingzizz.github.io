@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>子模族的内直和（Internal direct sum of modules） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A 为含幺环， M 为左 A -模， {Ni}i∈ I 是 M 的带指标子模族（ I 是集合，允许 I=∅ ；允许 Ni=Nj 但 i≠ j ）。 外直和 ⨁i∈ INi 是满足「只有有限多个 xi≠0 」的族 (xi)i∈ I （ xi∈ Ni ）全体，加法与 A 的作用逐分量进行。和映射 σ:⨁i∈ IN… · English: Internal direct sum of modules">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module-internal-direct-sum.html">
+<link rel="alternate" type="text/markdown" href="def.module-internal-direct-sum.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.module-internal-direct-sum.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.module-internal-direct-sum.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.module-internal-direct-sum.html">
+<link rel="alternate" hreflang="x-default" href="def.module-internal-direct-sum.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="子模族的内直和（Internal direct sum of modules） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A 为含幺环， M 为左 A -模， {Ni}i∈ I 是 M 的带指标子模族（ I 是集合，允许 I=∅ ；允许 Ni=Nj 但 i≠ j ）。 外直和 ⨁i∈ INi 是满足「只有有限多个 xi≠0 」的族 (xi)i∈ I （ xi∈ Ni ）全体，加法与 A 的作用逐分量进行。和映射 σ:⨁i∈ IN… · English: Internal direct sum of modules">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module-internal-direct-sum.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module-internal-direct-sum.html#concept","name":"模的内直和","alternateName":"Internal direct sum of modules","description":"设 A 为含幺环， M 为左 A -模， {Ni}i∈ I 是 M 的带指标子模族（ I 是集合，允许 I=∅ ；允许 Ni=Nj 但 i≠ j ）。 外直和 ⨁i∈ INi 是满足「只有有限多个 xi≠0 」的族 (xi)i∈ I （ xi∈ Ni ）全体，加法与 A 的作用逐分量进行。和映射 σ:⨁i∈ IN…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module-internal-direct-sum.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.module-internal-direct-sum","keywords":"定义, 模, 直和, 子模"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"模的张量积与标量限制","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html"},{"@type":"ListItem","position":4,"name":"模的内直和","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.module-internal-direct-sum.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">模的内直和</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.module-internal-direct-sum.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>模的内直和<span class="en" lang="en">Internal direct sum of modules</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.module-internal-direct-sum">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.module-internal-direct-sum.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">子模族的内直和</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 11</li><li>同调代数</li><li>模的张量积与标量限制</li></ul>
+    <p class="idline"><code>def.module-internal-direct-sum</code> · 定义 · 模 · 直和 · 子模</p>
+    <p class="aka"><span class="aka-k">又称</span>Internal direct sum of modules</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A$</span> 为含幺环，<span class="mx">$M$</span> 为左 <span class="mx">$A$</span>-模，<span class="mx">$\{N_i\}_{i\in I}$</span> 是 <span class="mx">$M$</span> 的<strong>带指标</strong><a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>族（<span class="mx">$I$</span> 是集合，允许 <span class="mx">$I=\emptyset$</span>；允许 <span class="mx">$N_i=N_j$</span> 但 <span class="mx">$i\ne j$</span>）。</p><p><strong><a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.html" title="模的直积、直和与标量限制">外直和</a></strong> <span class="mx">$\bigoplus_{i\in I}N_i$</span> 是满足「只有有限多个 <span class="mx">$x_i\ne0$</span>」的族 <span class="mx">$(x_i)_{i\in I}$</span>（<span class="mx">$x_i\in N_i$</span>）全体，加法与 <span class="mx">$A$</span> 的作用逐分量进行。<strong>和映射</strong> <span class="mx">$\sigma:\bigoplus_{i\in I}N_i\to M$</span>，<span class="mx">$\sigma((x_i))=\sum_ix_i$</span> 是<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>，其像为 <span class="mx">$\sum_iN_i$</span>。</p><p>族 <span class="mx">$\{N_i\}$</span> 称为<strong>独立</strong>，若 <span class="mx">$\sigma$</span> 是单射；用元素写出来就是：对互不相同的 <span class="mx">$i_1,\cdots,i_r\in I$</span> 与 <span class="mx">$x_{i_s}\in N_{i_s}$</span>，<span class="mx">$x_{i_1}+\cdots+x_{i_r}=0$</span> 蕴含 <span class="mx">$x_{i_1}=\cdots=x_{i_r}=0$</span>。若 <span class="mx">$\{N_i\}$</span> 独立且 <span class="mx">$\sum_iN_i=M$</span>，则 <span class="mx">$\sigma$</span> 既单又满，是同构，称 <span class="mx">$M$</span> 是这族子模的<strong>内直和</strong>，记 <span class="mx">$M=\bigoplus_{i\in I}N_i$</span>；此时每个 <span class="mx">$x\in M$</span> 唯一地写成有限支撑的和 <span class="mx">$x=\sum_ix_i$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.direct-sum.html">直和与补空间</a></section>
+<section class="sec notes"><h2>说明</h2><p>独立性只涉及<strong>有限个</strong>下标的关系（<span class="mx">$\sigma$</span> 的<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核">核里的元素</a>有有限支撑），这是 <a class="pn-xlink" data-xlink="lem.zorn" href="lem.zorn.html" title="Zorn 引理">Zorn 引理</a>论证里「链的并仍独立」的依据。因为族是带指标的，<span class="mx">$N_i=N_j$</span>（<span class="mx">$i\ne j$</span>）的两个分量只有在 <span class="mx">$N_i=0$</span> 时才独立。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> be a unital ring, <span class="mx">$M$</span> a left <span class="mx">$A$</span>-module, and <span class="mx">$\{N_i\}_{i\in I}$</span> an <strong>indexed</strong> family of <a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.en.html" title="submodule">submodules</a> of <span class="mx">$M$</span> (<span class="mx">$I$</span> is a set, allowing <span class="mx">$I=\emptyset$</span>; it is also possible that <span class="mx">$N_i=N_j$</span> with <span class="mx">$i\ne j$</span>).</p><p>The <strong><a class="pn-xlink" data-xlink="def.module-constructions" href="def.module-constructions.en.html" title="Products, direct sums, and restriction of scalars">external direct sum</a></strong> <span class="mx">$\bigoplus_{i\in I}N_i$</span> is the set of all families with only finitely many <span class="mx">$x_i\ne0$</span>, written <span class="mx">$(x_i)_{i\in I}$</span> (<span class="mx">$x_i\in N_i$</span>); addition and the action of <span class="mx">$A$</span> are componentwise. The <strong>summation map</strong> <span class="mx">$\sigma:\bigoplus_{i\in I}N_i\to M$</span>, given by <span class="mx">$\sigma((x_i))=\sum_ix_i$</span>, is a <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom">module homomorphism</a> with image <span class="mx">$\sum_iN_i$</span>.</p><p>The family <span class="mx">$\{N_i\}$</span> is called <strong>independent</strong> if <span class="mx">$\sigma$</span> is injective; in terms of elements, for distinct <span class="mx">$i_1,\cdots,i_r\in I$</span> and <span class="mx">$x_{i_s}\in N_{i_s}$</span>, <span class="mx">$x_{i_1}+\cdots+x_{i_r}=0$</span> implies <span class="mx">$x_{i_1}=\cdots=x_{i_r}=0$</span>. If <span class="mx">$\{N_i\}$</span> is independent and <span class="mx">$\sum_iN_i=M$</span>, then <span class="mx">$\sigma$</span> is both injective and surjective, hence an isomorphism. We say that <span class="mx">$M$</span> is the <strong>internal direct sum</strong> of this family of submodules, written <span class="mx">$M=\bigoplus_{i\in I}N_i$</span>; each <span class="mx">$x\in M$</span> then has a unique finitely supported sum representation <span class="mx">$x=\sum_ix_i$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Independence involves relations among only <strong>finitely many</strong> indices, since elements of the kernel of <span class="mx">$\sigma$</span> have finite support. This explains why a union along a chain remains independent in the <a class="pn-xlink" data-xlink="lem.zorn" href="lem.zorn.en.html" title="Zorn's lemma">Zorn’s lemma</a> argument. Because the family is indexed, if <span class="mx">$N_i=N_j$</span> for <span class="mx">$i\ne j$</span> the two components are independent only when <span class="mx">$N_i=0$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.semisimple-middle-exact-sequence-splits">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.semisimple-module.html">半单模</a> <span class="plus">+</span> <a href="def.simple-module.html">单模</a> <span class="plus">+</span> <a href="def.submodule.html">子模</a> <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="plus">+</span> <a href="def.exact-sequence.html">一般正合列</a> <span class="plus">+</span> <a href="def.split-exact.html">分裂短正合列</a> <span class="plus">+</span> <a href="lem.zorn.html">Zorn 引理</a> <span class="arrow">⟹</span> <a href="prop.semisimple-middle-exact-sequence-splits.html">中间项半单的短正合列分裂</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.semisimple-middle-exact-sequence-splits.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">补模引理（Zorn，和映射单射）与像引理</div>
+<div data-conclusion="prop.semisimple-middle-exact-sequence-splits"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为含幺环，<span class="mx">$0\to M'\xrightarrow{f}M\xrightarrow{g}M''\to 0$</span> 是左 <span class="mx">$R$</span>-模的<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a>，且<strong>中间项 <span class="mx">$M$</span> 半单</strong>。则</p><ol><li value="1"><span class="mx">$M$</span> 的每个子模都有一个由<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单子模</a><a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a>组成的补模，因而都是 <span class="mx">$M$</span> 的内直和因子；</li><li value="2">该短正合列<a class="pn-xlink" data-xlink="def.split-exact" href="def.split-exact.html" title="分裂短正合列">分裂</a>，特别地 <span class="mx">$M\cong M'\oplus M''$</span>；</li><li value="3"><span class="mx">$M'$</span> 与 <span class="mx">$M''$</span> 都是<a class="pn-xlink" data-xlink="def.semisimple-module" href="def.semisimple-module.html" title="半单模">半单模</a>。</li></ol></div></div>
+  <div class="proof"><p><strong>引理 A（补）。</strong> 设 <span class="mx">$M=\sum_{i\in I}S_i$</span>，<span class="mx">$S_i$</span> 为单子模，<span class="mx">$N\le M$</span> 为子模。则存在 <span class="mx">$C\le M$</span> 使 <span class="mx">$M=N\oplus C$</span>（内直和）。</p><p>证明。对 <span class="mx">$J\subseteq I$</span> 记 <span class="mx">$\tau_J:N\oplus\bigoplus_{j\in J}S_j\to M$</span>，<span class="mx">$(n,(x_j))\mapsto n+\sum_jx_j$</span>（外直和到 <span class="mx">$M$</span> 的和映射；<span class="mx">$N$</span> 是一个<strong>单独的分量</strong>，即使 <span class="mx">$N$</span> 恰好等于某个 <span class="mx">$S_j$</span> 也不与之混同）。称 <span class="mx">$J$</span> <strong>可采</strong>，若 <span class="mx">$\tau_J$</span> 单射；令 <span class="mx">$\mathcal J$</span> 为全体可采 <span class="mx">$J$</span>，按包含排序。</p><ul><li><span class="mx">$\emptyset\in\mathcal J$</span>：<span class="mx">$\tau_\emptyset$</span> 是 <span class="mx">$N\hookrightarrow M$</span> 的包含，单射。</li><li>非空链 <span class="mx">$\{J_\alpha\}$</span> 的并 <span class="mx">$J^*$</span> 可采：<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核"><span class="mx">$\ker\tau_{J^*}$</span></a> 的元素 <span class="mx">$(n,(x_j))$</span> 只有有限多个非零 <span class="mx">$x_j$</span>，其支撑含于某个 <span class="mx">$J_\alpha$</span>，故属于 <span class="mx">$\ker\tau_{J_\alpha}=0$</span>。</li><li>由 <a class="pn-xlink" data-xlink="lem.zorn" href="lem.zorn.html" title="Zorn 引理">Zorn 引理</a> 有极大元 <span class="mx">$J$</span>。令 <span class="mx">$C=\sum_{j\in J}S_j$</span>。<span class="mx">$\tau_J$</span> 单射给出：<span class="mx">$N\cap C=0$</span>（若 <span class="mx">$n=\sum x_j\in N\cap C$</span>，则 <span class="mx">$(n,(-x_j))\in\ker\tau_J$</span>，故 <span class="mx">$n=0$</span>），且 <span class="mx">$C=\bigoplus_{j\in J}S_j$</span>。</li><li>对 <span class="mx">$i\in I$</span>，<span class="mx">$S_i\cap(N+C)$</span> 是单模 <span class="mx">$S_i$</span> 的子模，故为 <span class="mx">$0$</span> 或 <span class="mx">$S_i$</span>。若为 <span class="mx">$0$</span>，则 <span class="mx">$i\notin J$</span>，且 <span class="mx">$J\cup\{i\}$</span> 可采：若 <span class="mx">$n+\sum_{j\in J}x_j+x_i=0$</span>，则 <span class="mx">$x_i\in S_i\cap(N+C)=0$</span>，再由 <span class="mx">$J$</span> 可采得 <span class="mx">$n=0$</span>、<span class="mx">$x_j=0$</span>。这与极大性矛盾。故每个 <span class="mx">$S_i\subseteq N+C$</span>，<span class="mx">$M=\sum S_i\subseteq N+C$</span>，加上 <span class="mx">$N\cap C=0$</span>，得 <span class="mx">$M=N\oplus C$</span>。</li></ul><p><strong>引理 B（像）。</strong> 若 <span class="mx">$\pi:M\to Q$</span> 是满同态且 <span class="mx">$M=\sum S_i$</span> 半单，则 <span class="mx">$Q$</span> 半单：<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核"><span class="mx">$\ker(\pi|_{S_i})$</span></a> 是单模 <span class="mx">$S_i$</span> 的子模，故 <span class="mx">$\pi(S_i)=0$</span> 或  <span class="mx">$\pi|_{S_i}$</span> 到其像是同构、<a class="pn-xlink" data-xlink="def.module-image" href="def.module-image.html" title="模同态的像"><span class="mx">$\pi(S_i)$</span></a> 为单模；<span class="mx">$Q=\sum_i\pi(S_i)$</span> 是其中非零者之和。</p><p><strong>(1)</strong> 即引理 A。<strong>(2)</strong> 取 <a class="pn-xlink" data-xlink="def.module-image" href="def.module-image.html" title="模同态的像"><span class="mx">$N=f(M')$</span></a>：<span class="mx">$M=f(M')\oplus C$</span>。<span class="mx">$g|_C$</span> 是单射（<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核"><span class="mx">$C\cap\ker g=C\cap f(M')=0$</span></a>）也是满射（<span class="mx">$g(M)=g(f(M')+C)=g(C)$</span>），记 <span class="mx">$s=(g|_C)^{-1}:M''\to C\subseteq M$</span>（模同态），<span class="mx">$g\circ s=\mathrm{id}$</span>。映射 <span class="mx">$M'\oplus M''\to M$</span>，<span class="mx">$(a,b)\mapsto f(a)+s(b)$</span> 是同构：若 <span class="mx">$f(a)+s(b)=0$</span>，作用 <span class="mx">$g$</span> 得 <span class="mx">$b=0$</span>，再由 <span class="mx">$f$</span> 单得 <span class="mx">$a=0$</span>；满性由 <span class="mx">$M=f(M')\oplus C$</span>。它与包含/投影交换，故<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a>同构于直和列，即分裂。<strong>(3)</strong> <span class="mx">$g$</span> 是 <span class="mx">$M\to M''$</span> 的满射，由引理 B，<span class="mx">$M''$</span> 半单；投影 <span class="mx">$M=f(M')\oplus C\to f(M')$</span> 是满射，<span class="mx">$M'\cong f(M')$</span> 半单。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.semisimple-iff-direct-sum-of-simples">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.semisimple-middle-exact-sequence-splits.html">中间项半单的短正合列分裂</a> <span class="plus">+</span> <a href="def.semisimple-module.html">半单模</a> <span class="arrow">⟹</span> <a href="thm.semisimple-iff-direct-sum-of-simples.html">半单模等价于单子模的直和</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.semisimple-iff-direct-sum-of-simples.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">利用半单模的补模性质</div>
+<div data-conclusion="thm.semisimple-iff-direct-sum-of-simples"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为含幺环，<span class="mx">$M$</span> 为左 <span class="mx">$R$</span>-模。则下列等价：</p><ol><li value="1"><span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.semisimple-module" href="def.semisimple-module.html" title="半单模">半单模</a>（即 <span class="mx">$M$</span> 是它的<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单子模</a>之和，允许 <span class="mx">$M=0$</span>）；</li><li value="2">存在 <span class="mx">$M$</span> 的一族单子模 <span class="mx">$\{S_j\}_{j\in J}$</span>（<span class="mx">$J$</span> 是集合，允许 <span class="mx">$J=\emptyset$</span>），使 <span class="mx">$M=\bigoplus_{j\in J}S_j$</span>（<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和</a>）。</li></ol></div></div>
+  <div class="proof"><p>(2)<span class="mx">$\implies$</span>(1)：内直和是和，直和因子是单子模。</p><p>(1)<span class="mx">$\implies$</span>(2)：对<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a> <span class="mx">$0\to0\to M\xrightarrow{1_M}M\to0$</span> 应用 <a class="pn-xlink" data-xlink="prop.semisimple-middle-exact-sequence-splits" href="prop.semisimple-middle-exact-sequence-splits.html" title="中间项半单的短正合列分裂">中间项半单的短正合列分裂</a> 第 (1) 条，取零子模的补模。该补模是 <span class="mx">$M$</span> 自身且由单子模内直和组成。零模取空族。 ∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.semisimple-ring-finite-left-ideals">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.simple-module.html">单模</a> <span class="plus">+</span> <a href="def.submodule.html">子模</a> <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="plus">+</span> <a href="def.ring.html">环</a> <span class="arrow">⟹</span> <a href="lem.semisimple-ring-finite-left-ideals.html">半单环分解为有限个极小左理想</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.semisimple-ring-finite-left-ideals.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由单位元的有限支撑</div>
+<div data-conclusion="lem.semisimple-ring-finite-left-ideals"><strong>结论</strong><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a> <span class="mx">$R$</span> 作为左自模是<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单子模</a>的<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">直和</a>。则 <span class="mx">$R$</span> 是有限多个极小<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">左理想</a>的直和。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$R=\bigoplus_{\alpha}I_\alpha$</span>，各 <span class="mx">$I_\alpha$</span> 是<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单子模</a>。左自模的<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>就是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">左理想</a>，所以单子模正是极小左理想，即不真包含其他非零左理想的非零左理想。由<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">内直和的定义</a>，元素 <span class="mx">$1$</span> 只在有限多个直和项中有非零分量，设这些项的指标为有限集 <span class="mx">$S$</span>。</p><p>对任意 <span class="mx">$r\in R$</span> 有 <span class="mx">$r=r\cdot1\in\sum_{\alpha\in S}I_\alpha$</span>。独立子模族的子族仍独立，故 <span class="mx">$R=\bigoplus_{\alpha\in S}I_\alpha$</span>。 ∎</p></div>
+  <div class="edge-note"><p>若含幺环 <span class="mx">$R$</span> 的左正则模是<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单子模</a>的内直和，则 <span class="mx">$R$</span> 是有限多个极小<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">左理想</a>的内直和。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.r109-internal-direct-sum-unital-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="lem.module-unital-decomposition.html">模的幺部分分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$M$</span> 看作<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模，<span class="mx">$M_1$</span> 与 <span class="mx">$M_0$</span> 给出它的内直和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-for-thm-diagonalizable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.diagonalizable.html">可对角化判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二条把空间写成全部<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">特征子空间</a>的内直和。子空间的个数不限于两个，没有<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>时取空直和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-for-primary-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="thm.primary-decomposition.html">根子空间分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全空间是有限多个根子空间的内直和，项数等于不同特征值的个数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-internal-direct-sum-semisimple-middle-exact-sequence-s">
+  <div class="edge-line"><span class="edge-head"><a href="prop.semisimple-middle-exact-sequence-splits.html">中间项半单的短正合列分裂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个子模都须有一个与它交为零、同它相加得到整个中间模的补模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-internal-direct-sum-semisimple-iff-direct-sum-of-simpl">
+  <div class="edge-line"><span class="edge-head"><a href="thm.semisimple-iff-direct-sum-of-simples.html">半单模等价于单子模的直和</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>另一端要求选出一族单子模，使每个元素都唯一地分解为有限支撑的分量之和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-internal-direct-sum-to-pid-submodule-adapted-basis">
+  <div class="edge-line"><span class="edge-head"><a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>适配基把<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>写成若干坐标方向上循环子模的内直和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.internal-direct-sum-for-semisimple-ring-left-ideals">
+  <div class="edge-line"><span class="edge-head"><a href="lem.semisimple-ring-finite-left-ideals.html">半单环分解为有限个极小左理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设与结论都是把左自模写成子模的内直和，结论只用有限个直和项。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.module-image-module-internal-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-image.html">模同态的像</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>和映射的像是所有有限和组成的<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。这个像等于整个模时，和映射满射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.submodule-module-internal-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.submodule.html">子模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内直和分解要求给定一族<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>，使每个元素都能唯一地写成来自这些子模的有限支撑分量之和。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Lang, Algebra, Ch. III §3</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">46 个</span></h2><ul class="sibs"><li><a href="def.annihilator-element.html">模元素的零化子</a><span class="lay">layer 9</span></li><li><a href="def.balanced-map.html">平衡双加性映射</a><span class="lay">layer 9</span></li><li><a href="def.finitely-generated-module.html">有限生成模</a><span class="lay">layer 9</span></li><li><a href="def.torsion-element.html">挠元</a><span class="lay">layer 9</span></li><li><a href="def.bimodule.html">双模</a><span class="lay">layer 10</span></li><li><a href="def.module-dual.html">模的代数对偶</a><span class="lay">layer 10</span></li><li><a href="def.scalar-restriction.html">标量限制</a><span class="lay">layer 10</span></li><li><a href="def.simple-module.html">单模</a><span class="lay">layer 10</span></li><li><a href="prop.annihilator-element-ideal.html">元素的零化子是左理想</a><span class="lay">layer 10</span></li><li><a href="def.semisimple-module.html">半单模</a><span class="lay">layer 11</span></li><li><a href="prop.hom-bimodule-source-action.html">源双模在 Hom 上的作用</a><span class="lay">layer 11</span></li><li><a href="prop.hom-bimodule-target-action.html">目标双模在 Hom 上的作用</a><span class="lay">layer 11</span></li><li><a href="prop.scalar-restriction-fg.html">标量限制保持有限生成</a><span class="lay">layer 11</span></li><li><a href="prop.hom-fg-direct-sum.html">有限生成模的 Hom 与直和交换</a><span class="lay">layer 12</span></li><li><a href="thm.schur-lemma-simple-modules.html">单模的 Schur 引理</a><span class="lay">layer 12</span></li><li><a href="def.finitely-presented-module.html">有限可表示模</a><span class="lay">layer 13</span></li><li><a href="prop.scalar-restriction-exact.html">标量限制的正合性</a><span class="lay">layer 15</span></li><li><a href="def.tensor-module.html">张量积</a><span class="lay">layer 16</span></li><li><a href="def.scalar-extension.html">标量扩张</a><span class="lay">layer 17</span></li><li><a href="def.tensor-algebra-module.html">模的张量代数</a><span class="lay">layer 17</span></li><li><a href="ex.rational-tensor-torsion-zero.html">有理数与 Q/Z 的张量积为零</a><span class="lay">layer 17</span></li><li><a href="def.exterior-algebra-module.html">交换环上模的外代数</a><span class="lay">layer 18</span></li><li><a href="prop.fg-module-base-change.html">有限生成模的标量扩张仍有限生成</a><span class="lay">layer 18</span></li><li><a href="prop.fraction-field-submodule-dual.html">分式域子模的对偶</a><span class="lay">layer 18</span></li><li><a href="prop.semisimple-middle-exact-sequence-splits.html">中间项半单的短正合列分裂</a><span class="lay">layer 20</span></li><li><a href="prop.balanced-tensor-universal.html">平衡映射的万有性质</a><span class="lay">layer 21</span></li><li><a href="thm.semisimple-iff-direct-sum-of-simples.html">半单模等价于单子模的直和</a><span class="lay">layer 21</span></li><li><a href="cor.tensor-quotient.html">商环与模的张量积</a><span class="lay">layer 22</span></li><li><a href="prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-associativity.html">双模张量积的结合律</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-bifunctor.html">张量积的双函子性与逐变量加法性</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-symmetry.html">交换环上张量积的对称律</a><span class="lay">layer 22</span></li><li><a href="thm.hom-tensor-adjunction-ring-hom.html">沿环同态的 Hom–张量伴随</a><span class="lay">layer 22</span></li><li><a href="cor.tensor-two-quotient-rings.html">两个商环的张量积</a><span class="lay">layer 23</span></li><li><a href="prop.finitely-presented-module-criterion.html">有限可表示模的有限自由表示判据</a><span class="lay">layer 23</span></li><li><a href="prop.scalar-extension-coproduct.html">纤维余积与基变换</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-algebra-universal.html">张量代数的万有性质</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-preserves-direct-sums.html">张量积保持直和</a><span class="lay">layer 23</span></li><li><a href="thm.balanced-hom-tensor-adjunction.html">双模的张量与 Hom 伴随</a><span class="lay">layer 23</span></li><li><a href="thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-algebra-components.html">外代数的齐次分量与万有性质</a><span class="lay">layer 24</span></li><li><a href="prop.module-dual-tensor-hom.html">对偶张量到 Hom 的自然映射</a><span class="lay">layer 24</span></li><li><a href="prop.tensor-unit.html">张量积的左右单位同构</a><span class="lay">layer 24</span></li><li><a href="cor.finite-free-tensor-dual.html">有限投射模张量积的对偶</a><span class="lay">layer 25</span></li><li><a href="prop.tensor-functor-properties.html">张量积的函子性质</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.module-internal-direct-sum">在星图里打开「模的内直和」</a>　·　
+      <a href="../browse/hom.module.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.module-internal-direct-sum.md">Markdown 原文</a>　·　
+      <a href="def.module-internal-direct-sum.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.module-internal-direct-sum</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

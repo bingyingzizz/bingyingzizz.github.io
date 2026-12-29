@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>线性映射的核（kernel and image） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 T:V→ W 是域 K 上的线性映射。它的核是零向量单点集的原像。 ker T={v∈ V:T(v)=0}⊆ V. 把向量空间看成域上的模，就得到模同态的核。核的维数称为零化度。线性映射的像是陪域的子空间，两者的子空间性质见 prop.kernel-image-vs。 · English: kernel and image">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.kernel-image-vs.html">
+<link rel="alternate" type="text/markdown" href="def.kernel-image-vs.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.kernel-image-vs.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.kernel-image-vs.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.kernel-image-vs.html">
+<link rel="alternate" hreflang="x-default" href="def.kernel-image-vs.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="线性映射的核（kernel and image） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 T:V→ W 是域 K 上的线性映射。它的核是零向量单点集的原像。 ker T={v∈ V:T(v)=0}⊆ V. 把向量空间看成域上的模，就得到模同态的核。核的维数称为零化度。线性映射的像是陪域的子空间，两者的子空间性质见 prop.kernel-image-vs。 · English: kernel and image">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.kernel-image-vs.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.kernel-image-vs.html#concept","name":"线性映射的核","alternateName":"kernel and image","description":"设 T:V→ W 是域 K 上的线性映射。它的核是零向量单点集的原像。 ker T={v∈ V:T(v)=0}⊆ V. 把向量空间看成域上的模，就得到模同态的核。核的维数称为零化度。线性映射的像是陪域的子空间，两者的子空间性质见 prop.kernel-image-vs。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.kernel-image-vs.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.kernel-image-vs","keywords":"定义, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"线性映射与秩","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html"},{"@type":"ListItem","position":4,"name":"线性映射的核","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.kernel-image-vs.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html">线性映射与秩</a><span class="sep">›</span><span aria-current="page">线性映射的核</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.kernel-image-vs.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>线性映射的核<span class="en" lang="en">kernel and image</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.kernel-image-vs">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.kernel-image-vs.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 10</li><li>抽象代数</li><li>线性映射与秩</li></ul>
+    <p class="idline"><code>def.kernel-image-vs</code> · 定义 · 线性代数</p>
+    <p class="aka"><span class="aka-k">又称</span>核与像<span class="aka-s">·</span>线性映射的核与像<span class="aka-s">·</span>核空间<span class="aka-s">·</span>kernel and image<span class="aka-s">·</span>null space</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$T:V\to W$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。它的<strong>核</strong>是零向量单点集的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>。</p><div class="mx mx-d" data-mg-linked-tex="\ker T=\{v\in V:T(v)=0\}\href{def.subset.html}{\subseteq} V." data-mg-part-links="[{&quot;href&quot;:&quot;def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$$\ker T=\{v\in V:T(v)=0\}\subseteq V.$$</div>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.module-kernel.html">模同态的核</a></section>
+<section class="sec notes"><h2>说明</h2><p>把<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>看成<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>上的模，就得到<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核">模同态的核</a>。核的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>称为<a class="pn-xlink" data-xlink="def.nullity" href="def.nullity.html" title="零化度">零化度</a>。<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">线性映射的像</a>是陪域的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，两者的子空间性质见 <a class="pn-xlink" data-xlink="prop.kernel-image-vs" href="prop.kernel-image-vs.html" title="线性映射的核、像与单满射判据">线性映射的核、像与单满射判据</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$T:V\to W$</span> be a <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> over a field <span class="mx">$K$</span>. Its <strong>kernel</strong> is the preimage of the singleton consisting of the zero vector.</p><div class="mx mx-d" data-mg-linked-tex="\ker T=\{v\in V:T(v)=0\}\href{def.subset.en.html}{\subseteq} V." data-mg-part-links="[{&quot;href&quot;:&quot;def.subset.en.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$$\ker T=\{v\in V:T(v)=0\}\subseteq V.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>Viewing <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector spaces</a> as modules over a field gives the <a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.en.html" title="Kernel of a module homomorphism">kernel of a module homomorphism</a>. The <a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.en.html" title="Dimension of a vector space">dimension</a> of the kernel is the <a class="pn-xlink" data-xlink="def.nullity" href="def.nullity.en.html" title="nullity">nullity</a>. The <a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.en.html" title="Image of a linear map">image</a> of a <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> is a <a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.en.html" title="subspace">subspace</a> of the codomain. For the subspace properties of both the kernel and the image, see <a class="pn-xlink" data-xlink="prop.kernel-image-vs" href="prop.kernel-image-vs.en.html" title="kernel, image and criteria for injectivity and surjectivity">kernel, image and criteria for injectivity and surjectivity</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.kernel-image-vs">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.image-vs.html">线性映射的像</a> <span class="plus">+</span> <a href="def.linear-map.html">线性映射</a> <span class="plus">+</span> <a href="prop.subspace-criterion.html">子空间判据</a> <span class="arrow">⟹</span> <a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.kernel-image-vs.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">检验线性组合并比较两点的差</div>
+<div data-conclusion="prop.kernel-image-vs"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T:V\to W$</span> 是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。则<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a> <a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核"><span class="mx">$\ker T$</span></a> 与<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">像</a> <a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像"><span class="mx">$\operatorname{im} T$</span></a> 分别是 <span class="mx">$V$</span> 与 <span class="mx">$W$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。<span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>当且仅当 <span class="mx">$\ker T=\{0\}$</span>，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>当且仅当 <span class="mx">$\operatorname{im}T=W$</span>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的可加性，<span class="mx">$T(0)=T(0)+T(0)$</span>，所以 <span class="mx">$T(0)=0$</span>，核与像都含零。由 <span class="mx">$T(au+bv)=aT(u)+bT(v)$</span>，<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>中两向量的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性组合</a>仍在核中，<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">像</a>中两向量的线性组合仍在像中。由<a class="pn-xlink" data-xlink="prop.subspace-criterion" href="prop.subspace-criterion.html" title="子空间判据">子空间判据</a>，二者都是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。由 <span class="mx">$T(u)=T(v)\iff u-v\in\ker T$</span> 即得<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>判据，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>判据由像的定义得到。</p></div>
+  <div class="edge-note"><p>线性映射的核与像都是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>等价于<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>为零空间，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>等价于<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">像</a>为整个陪域。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.linear-system-solutions">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.rank-nullity.html">秩-零化度定理</a> <span class="plus">+</span> <a href="def.column-space.html">列空间</a> <span class="plus">+</span> <a href="def.image-vs.html">线性映射的像</a> <span class="arrow">⟹</span> <a href="thm.linear-system-solutions.html">线性方程组的解结构</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.linear-system-solutions.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">秩-零化度 <span class="mx">$\implies$</span> 线性方程组的解结构</div>
+<div data-conclusion="thm.linear-system-solutions"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 为<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>， <span class="mx" data-mg-linked-tex="A \in \href{def.matrix.html}{M_{m \times n}(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$A \in M_{m \times n}(K)$</span>、<span class="mx">$b \in K^{m}$</span>，考虑方程组 <span class="mx">$Ax = b$</span>。</p><ul><li><strong>有解</strong> <span class="mx">$\iff$</span> <span class="mx" data-mg-linked-tex="b\in\href{def.column-space.html}{\operatorname{Col}}(A)" data-mg-part-links="[{&quot;href&quot;:&quot;def.column-space.html&quot;,&quot;target&quot;:&quot;def.column-space&quot;}]">$b\in\operatorname{Col}(A)$</span>（即 <span class="mx">$b$</span> 属于矩阵乘法所定义的<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">线性映射的像</a>）<span class="mx">$\iff$</span> <span class="mx" data-mg-linked-tex="\href{def.rank.html}{\operatorname{rank}} A = \href{def.rank.html}{\operatorname{rank}}(A \mid b)" data-mg-part-links="[{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;},{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;}]">$\operatorname{rank} A = \operatorname{rank}(A \mid b)$</span>（把 <span class="mx">$b$</span> 添成第 <span class="mx">$n+1$</span> 列）；</li><li>有解时，解集是<strong>仿射子空间</strong></li></ul><div class="mx mx-d" data-mg-linked-tex="x_0 + \href{def.kernel-image-vs.html}{\ker} A = \{\, x_0 + u : u \in \href{def.kernel-image-vs.html}{\ker} A \,\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;},{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$$x_0 + \ker A = \{\, x_0 + u : u \in \ker A \,\}$$</div><p>其中 <span class="mx">$x_0$</span> 是任一特解；解集是<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>的一次平移，其仿射<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>是 <span class="mx" data-mg-linked-tex="n - \href{def.rank.html}{\operatorname{rank}} A" data-mg-part-links="[{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;}]">$n - \operatorname{rank} A$</span>；</p><ul><li>齐次方程组 <span class="mx">$Ax = 0$</span> 的解空间就是 <a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核"><span class="mx">$\ker A$</span></a>，维数 <span class="mx" data-mg-linked-tex="= n - \href{def.rank.html}{\operatorname{rank}} A" data-mg-part-links="[{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;}]">$= n - \operatorname{rank} A$</span>。</li></ul></div></div>
+  <div class="proof"><p>记 <span class="mx">$T:K^n\to K^m$</span>，<span class="mx">$T(x)=Ax$</span>。</p><p><strong>有解判据。</strong> <span class="mx">$Ax=b$</span> 有解当且仅当 <span class="mx">$b$</span> 在 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">像</a>中。因为 <span class="mx">$Ax$</span> 是以 <span class="mx">$x$</span> 的各分量为系数的列向量线性组合，<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像"><span class="mx">$\operatorname{im}T$</span></a> 恰为 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.column-space" href="def.column-space.html" title="列空间">列空间</a>，其<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>是列秩。</p><p>若 <span class="mx">$b$</span> 已在列空间内，添加这一列不改变列空间。否则把 <span class="mx">$b$</span> 添到原列空间的一组基后得到新列空间的一组基，维数增加一。因此有解当且仅当 <span class="mx" data-mg-linked-tex="\href{def.rank.html}{\operatorname{rank}} A = \href{def.rank.html}{\operatorname{rank}}(A \mid b)" data-mg-part-links="[{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;},{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;}]">$\operatorname{rank} A = \operatorname{rank}(A \mid b)$</span>。</p><p><strong>解的结构</strong>：若 <span class="mx">$x_0$</span> 是一个解，则对任意 <span class="mx" data-mg-linked-tex="u \in \href{def.kernel-image-vs.html}{\ker} T" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$u \in \ker T$</span>，<span class="mx">$A(x_0 + u) = b$</span>，所以 <span class="mx" data-mg-linked-tex="x_0 + \href{def.kernel-image-vs.html}{\ker} T \subseteq" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$x_0 + \ker T \subseteq$</span> 解集。</p><p>反之若 <span class="mx">$x$</span> 也是解，则 <span class="mx">$A(x - x_0) = 0$</span>，即 <span class="mx" data-mg-linked-tex="x - x_0 \in \href{def.kernel-image-vs.html}{\ker} T" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$x - x_0 \in \ker T$</span>，故 <span class="mx" data-mg-linked-tex="x \in x_0 + \href{def.kernel-image-vs.html}{\ker} T" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$x \in x_0 + \ker T$</span>。</p><p>两边相等。</p><p><strong>维数</strong>：由<a class="pn-xlink" data-xlink="thm.rank-nullity" href="thm.rank-nullity.html" title="秩-零化度定理">秩与零化度公式</a>，<span class="mx" data-mg-linked-tex="\href{def.vector-space-dimension.html}{\dim} \href{def.kernel-image-vs.html}{\ker} T = n - \href{def.rank.html}{\operatorname{rank}} A" data-mg-part-links="[{&quot;href&quot;:&quot;def.vector-space-dimension.html&quot;,&quot;target&quot;:&quot;def.vector-space-dimension&quot;},{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;},{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;}]">$\dim \ker T = n - \operatorname{rank} A$</span>；仿射维数是解集的方向空间的维数。两个解之差都在<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>里，且每个核中的向量 <span class="mx">$u$</span> 都是解 <span class="mx">$x_0+u$</span> 与 <span class="mx">$x_0$</span> 的差，所以方向空间恰为 <a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核"><span class="mx">$\ker T$</span></a>。</p></div>
+  <div class="edge-note"><p>一个非空纤维是<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>的平移，这一步只用到了加法<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>的性质。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">21</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.19-kernel-image-vs-rank-nullity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rank-nullity.html">秩-零化度定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>的维数给出<a class="pn-xlink" data-xlink="def.nullity" href="def.nullity.html" title="零化度">零化度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-for-universal-vs">
+  <div class="edge-line"><span class="edge-head"><a href="thm.quotient-universal-vs.html">商空间的万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的每个向量都必须在原映射的<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>中，才能经商投影分解。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-for-first-iso-vs">
+  <div class="edge-line"><span class="edge-head"><a href="thm.first-iso-vs.html">向量空间的第一同构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>将定义域对<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>取商。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-dual-rank">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-rank.html">对偶映射的像与秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原映射的<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>给出泛函必须为零的范围。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-kernel-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>收集所有映到零的向量，单射判据要求其中只有零向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-vs-construction-kernel-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然投影的<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>由零陪集中的所有向量组成，正好是给定<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernelimage-nullity">
+  <div class="edge-line"><span class="edge-head"><a href="def.nullity.html">零化度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>的维数记录被映到零的独立方向的个数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-linear-system-solutions">
+  <div class="edge-line"><span class="edge-head"><a href="thm.linear-system-solutions.html">线性方程组的解结构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个解的差落在核中，故全部解由一个特解平移核得到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-matrix-invertibility">
+  <div class="edge-line"><span class="edge-head"><a href="prop.matrix-invertibility.html">方阵可逆的秩与核判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把矩阵看作线性算子，检验映到零向量的是否只有零向量本身。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-prop-generalized-multiplicity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>广义特征子空间在代数重数所给出的次幂处已等于相应的核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-thm-primary-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="thm.primary-decomposition.html">根子空间分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各个广义特征子空间由相应算子幂的核给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-jordan-uniqueness">
+  <div class="edge-line"><span class="edge-head"><a href="cor.jordan-uniqueness.html">Jordan 型的唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐次幂的核维数之差确定达到相应长度的链数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-orthogonal-projection-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.orthogonal-projection-criterion.html">正交投影的幂等与自伴判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.orthogonal-projection" href="def.orthogonal-projection.html" title="正交投影">正交投影</a>的核恰为所投子空间的<a class="pn-xlink" data-xlink="def.orthogonal-complement" href="def.orthogonal-complement.html" title="正交补">正交补</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-kernel-linear">
+  <div class="edge-line"><span class="edge-head"><a href="prop.distribution-one-form-kernel.html">余维一分布与一形式的核</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每点取余向量作为实<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">线性映射的核</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-polar-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="thm.polar-decomposition.html">极分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>部分等距因子在原矩阵的核上取零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-generalized-eigenvector">
+  <div class="edge-line"><span class="edge-head"><a href="def.generalized-eigenvector.html">广义特征向量</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>广义特征向量是某个移位算子幂的核中的非零向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-idempotent-splitting">
+  <div class="edge-line"><span class="edge-head"><a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有序分解的第一项取投影的像，第二项取投影的<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigsp-ker">
+  <div class="edge-line"><span class="edge-head"><a href="def.eigenspace.html">特征子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征子空间 <span class="mx">$E_\lambda$</span> 就是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$T-\lambda I$</span> 的核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.numeric20-14-least-squares-general-kernel-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.least-squares-general.html">最小二乘</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全部解由任一极小点平移核得到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-invariant-subspace-kernel-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.invariant-subspace.html">不变子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核中的向量被送到零向量，而零向量仍属于核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-fitting-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="prop.fitting-decomposition.html">Fitting 分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$f^n$</span> 的<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>，再对这些核取并，得到稳定核。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.19-preimage-kernel-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.preimage.html">像与原像</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>对零向量单点集的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-kernel-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.field.html">域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>数乘的标量取自给定的<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，用来刻画映射的线性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-subset-kernel-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.subset.html">子集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核是定义域的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，零映射时允许取整个定义域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linearmap-kernelimage">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-map.html">线性映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>在零向量处的原像。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., §3B, Definition 3.11, p. 59（原书取实数域或复数域，定义适用于任意域）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">34 个</span></h2><ul class="sibs"><li><a href="def.linear-map.html">线性映射</a><span class="lay">layer 9</span></li><li><a href="def.direct-sum.html">直和与补空间</a><span class="lay">layer 10</span></li><li><a href="def.dual-space.html">对偶空间</a><span class="lay">layer 10</span></li><li><a href="def.idempotent.html">幂等</a><span class="lay">layer 10</span></li><li><a href="def.image-vs.html">线性映射的像</a><span class="lay">layer 10</span></li><li><a href="def.linear-isomorphism.html">线性同构</a><span class="lay">layer 10</span></li><li><a href="def.annihilator.html">零化子</a><span class="lay">layer 11</span></li><li><a href="def.dual-map.html">对偶映射</a><span class="lay">layer 11</span></li><li><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a><span class="lay">layer 11</span></li><li><a href="prop.linear-hom-operations.html">线性映射的运算</a><span class="lay">layer 11</span></li><li><a href="prop.linear-inverse.html">线性同构的逆</a><span class="lay">layer 11</span></li><li><a href="def.dual-basis.html">对偶基</a><span class="lay">layer 12</span></li><li><a href="def.nullity.html">零化度</a><span class="lay">layer 12</span></li><li><a href="def.rank.html">秩</a><span class="lay">layer 12</span></li><li><a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a><span class="lay">layer 12</span></li><li><a href="def.quotient-vs.html">商空间</a><span class="lay">layer 15</span></li><li><a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a><span class="lay">layer 20</span></li><li><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a><span class="lay">layer 20</span></li><li><a href="prop.dual-basis-expansion.html">对偶基展开与对偶空间的维数</a><span class="lay">layer 21</span></li><li><a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a><span class="lay">layer 21</span></li><li><a href="prop.isomorphism-dimension.html">同构的维数判据</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a><span class="lay">layer 21</span></li><li><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a><span class="lay">layer 22</span></li><li><a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a><span class="lay">layer 22</span></li><li><a href="thm.quotient-universal-vs.html">商空间的万有性质</a><span class="lay">layer 22</span></li><li><a href="prop.quotient-dimension-vs.html">商空间的维数</a><span class="lay">layer 23</span></li><li><a href="thm.first-iso-vs.html">向量空间的第一同构定理</a><span class="lay">layer 23</span></li><li><a href="thm.rank-nullity.html">秩-零化度定理</a><span class="lay">layer 24</span></li><li><a href="cor.linear-full-rank.html">秩与单满射判据</a><span class="lay">layer 25</span></li><li><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a><span class="lay">layer 26</span></li><li><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a><span class="lay">layer 27</span></li><li><a href="prop.dual-rank.html">对偶映射的像与秩</a><span class="lay">layer 28</span></li><li><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.kernel-image-vs">在星图里打开「线性映射的核」</a>　·　
+      <a href="../browse/algebra.linmap.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.kernel-image-vs.md">Markdown 原文</a>　·　
+      <a href="def.kernel-image-vs.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.kernel-image-vs</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

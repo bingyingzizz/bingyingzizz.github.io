@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正集不交化后检验任意可测子集 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正集 / 负集 / 零集 + 符号测度 ⟹ 正集的封闭性。正集的可测子集仍满足正集定义。设 Pj 为正集，令 Qj=Pj∖⋃i&lt;jPi 。各 Qj 是正集且两两不交。对任意可测 A⊆⋃jPj ，由可数可加性， ν(A)=∑jν(A∩ Qj)≥0 ，故并为正集。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.signed-positive-union.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.signed.html#proofs">符号测度与分解</a><span class="sep">›</span><span aria-current="page">imp.signed-positive-union</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.signed-positive-union</code></p>
+  <h1>正集不交化后检验任意可测子集</h1>
+  <p class="pf-rel big"><a href="../nodes/def.positive-negative-null.html">正集 / 负集 / 零集</a> <span class="op">+</span> <a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">⟹</span> <a href="../nodes/prop.positive-set-closure.html">正集的封闭性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.positive-negative-null.html">正集 / 负集 / 零集</a> <span class="an-en" lang="en">Positive, negative and null sets</span> <code>def.positive-negative-null</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是<a class="pn-xlink" data-xlink="def.signed-measure" href="../nodes/def.signed-measure.html" title="符号测度">符号测度</a>，<a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数"><span class="mx">$E \in \mathcal{M}$</span></a>。</p><p><span class="mx">$E$</span> 是<strong>正的</strong>：<span class="mx">$\nu(F) \ge 0$</span> 对一切可测 <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集"><span class="mx">$F \subseteq E$</span></a> 成立； <span class="mx">$E$</span> 是<strong>负的</strong>：<span class="mx">$\nu(F) \le 0$</span> 对一切可测 <span class="mx">$F \subseteq E$</span> 成立； <span class="mx">$E$</span> 是<strong>零的</strong>：<span class="mx">$\nu(F) = 0$</span> 对一切可测 <span class="mx">$F \subseteq E$</span> 成立。 对<a class="pn-xlink" data-xlink="def.complex-measure" href="../nodes/def.complex-measure.html" title="复测度">复测度</a>，仍按第三条定义零集。正集和负集只对实的符号测度使用。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.signed-measure.html">符号测度</a> <span class="an-en" lang="en">Signed measure</span> <code>def.signed-measure</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数"><span class="mx">$(X, \mathcal{M})$</span></a> 是<a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">可测空间</a>。<span class="mx">$\nu : \mathcal{M} \to [-\infty, +\infty]$</span> 是<strong>符号测度</strong>，当且仅当</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.positive-set-closure.html">正集的封闭性</a> <span class="an-en" lang="en">Closure properties of positive sets</span> <code>prop.positive-set-closure</code>
+  <div class="an-stm"><div data-conclusion="prop.positive-set-closure"><div lang="zh-CN"><p>设 <span class="mx">$\nu$</span> 是<a class="pn-xlink" data-xlink="def.signed-measure" href="../nodes/def.signed-measure.html" title="符号测度">符号测度</a>。</p><ul><li><a class="pn-xlink" data-xlink="def.positive-negative-null" href="../nodes/def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>的每个可测<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>都是正集；</li><li><strong>可数多个正集之并仍是正集</strong>。</li></ul></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.positive-set-closure"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$\nu$</span> be a signed measure.</p><ul><li>Every measurable <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> of a positive set is positive;</li><li><strong>A countable union of positive sets is again positive.</strong></li></ul></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Disjointifying positive sets and testing arbitrary measurable subsets</h3><div class="proof" lang="en"><p>Every measurable <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> of a positive set still satisfies the definition of positivity. Let <span class="mx">$P_j$</span> be positive sets and put <span class="mx">$Q_j=P_j\setminus\bigcup_{i&lt;j}P_i$</span>. The sets <span class="mx">$Q_j$</span> are positive and pairwise disjoint. For every measurable <span class="mx">$A\subseteq\bigcup_jP_j$</span>, countable additivity gives <span class="mx">$\nu(A)=\sum_j\nu(A\cap Q_j)\ge0$</span>, proving positivity of the union.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="def.positive-negative-null" href="../nodes/def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>的可测<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>仍满足正集定义。设 <span class="mx">$P_j$</span> 为正集，令 <span class="mx">$Q_j=P_j\setminus\bigcup_{i&lt;j}P_i$</span>。各 <span class="mx">$Q_j$</span> 是正集且两两不交。对任意可测 <span class="mx">$A\subseteq\bigcup_jP_j$</span>，由<a class="pn-xlink" data-xlink="def.signed-measure" href="../nodes/def.signed-measure.html" title="符号测度">可数可加性</a>，<span class="mx">$\nu(A)=\sum_j\nu(A\cap Q_j)\ge0$</span>，故并为正集。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.signed-positive-union">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.positive-set-closure.html#e-imp.signed-positive-union">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.signed.html#proofs">符号测度与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.signed-positive-union.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

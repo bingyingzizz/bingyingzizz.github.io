@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="def.galois-group">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galois 群 \operatorname{Gal}(K/F)（Galois group） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K/F 是域扩张。 K 的 F -自同构指域同构 σ : K → K 且 σ|F = idF 。它们全体在复合下构成一个群，记 Gal(K/F) := AutF(K). 对非零多项式 f ∈ F[x] ，常记 Gal(f) := Gal(K/F) ，其中 K 是 f 的分裂域。 · English: Galois group">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.galois-group.html">
+<link rel="alternate" type="text/markdown" href="def.galois-group.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.galois-group.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.galois-group.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.galois-group.html">
+<link rel="alternate" hreflang="x-default" href="def.galois-group.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Galois 群 \operatorname{Gal}(K/F)（Galois group） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K/F 是域扩张。 K 的 F -自同构指域同构 σ : K → K 且 σ|F = idF 。它们全体在复合下构成一个群，记 Gal(K/F) := AutF(K). 对非零多项式 f ∈ F[x] ，常记 Gal(f) := Gal(K/F) ，其中 K 是 f 的分裂域。 · English: Galois group">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.galois-group.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.galois-group.html#concept","name":"Galois 群","alternateName":"Galois group","description":"设 K/F 是域扩张。 K 的 F -自同构指域同构 σ : K → K 且 σ|F = idF 。它们全体在复合下构成一个群，记 Gal(K/F) := AutF(K). 对非零多项式 f ∈ F[x] ，常记 Gal(f) := Gal(K/F) ，其中 K 是 f 的分裂域。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.galois-group.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.galois-group","keywords":"定义, 代数, 域论"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"Galois 理论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.galois.html"},{"@type":"ListItem","position":4,"name":"Galois 群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.galois-group.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.galois.html">Galois 理论</a><span class="sep">›</span><span aria-current="page">Galois 群</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.galois-group.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Galois 群<span class="en" lang="en">Galois group</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.galois-group">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.galois-group.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Galois 群 <span class="mx">$\operatorname{Gal}(K/F)$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 15</li><li>抽象代数</li><li>Galois 理论</li></ul>
+    <p class="idline"><code>def.galois-group</code> · 定义 · 代数 · 域论</p>
+    <p class="aka"><span class="aka-k">又称</span>伽罗瓦群<span class="aka-s">·</span>Galois 群<span class="aka-s">·</span>F-自同构</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 是<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">域扩张</a>。<span class="mx">$K$</span> 的<strong><span class="mx">$F$</span>-自同构</strong>指<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a> <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$\sigma : K \to K$</span></a> 且 <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$\sigma|_{F} = \mathrm{id}_{F}$</span></a>。它们全体在复合下构成一个<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，记</p><div class="mx mx-d">$$\operatorname{Gal}(K/F) := \operatorname{Aut}_{F}(K).$$</div><p>对非零<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">多项式</a> <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$f \in F[x]$</span></a>，常记 <span class="mx">$\operatorname{Gal}(f) := \operatorname{Gal}(K/F)$</span>，其中 <span class="mx">$K$</span> 是 <span class="mx">$f$</span> 的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.polynomial-galois-group-choice.html">多项式的 Galois 群与分裂域的选择</a> · <a href="prop.polynomial-galois-group-action.html">多项式 Galois 群对根的作用</a></section>
+<section class="sec notes"><h2>说明</h2><p>这里对任意<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">域扩张</a>都用这个记号，不预设它是 <a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">Galois 扩张</a>。自同构与其逆都固定基域，复合仍固定基域，单位元为恒等映射。<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">多项式</a>情形下的同构选择和根的编号见 <a class="pn-xlink" data-xlink="prop.polynomial-galois-group-choice" href="prop.polynomial-galois-group-choice.html" title="多项式的 Galois 群与分裂域的选择">多项式的 Galois 群与分裂域的选择</a>，根的轨道与不可约性见 <a class="pn-xlink" data-xlink="prop.polynomial-galois-group-action" href="prop.polynomial-galois-group-action.html" title="多项式 Galois 群对根的作用">多项式 Galois 群对根的作用</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.en.html" title="field extension"><span class="mx">$K/F$</span></a> be a <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.en.html" title="field extension">field extension</a>. An <strong>automorphism of <span class="mx">$K$</span> over <span class="mx">$F$</span></strong> is a field isomorphism <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom"><span class="mx">$\sigma : K \to K$</span></a> with <a class="pn-xlink" data-xlink="def.function" href="def.function.en.html" title="mapping"><span class="mx">$\sigma|_{F} = \mathrm{id}_{F}$</span></a>. Together they form a <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">group</a> under composition, denoted</p><div class="mx mx-d">$$\operatorname{Gal}(K/F) := \operatorname{Aut}_{F}(K).$$</div><p>For a nonzero polynomial <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.en.html" title="polynomial ring"><span class="mx">$f \in F[x]$</span></a>, one often writes <span class="mx">$\operatorname{Gal}(f) := \operatorname{Gal}(K/F)$</span>, where <span class="mx">$K$</span> is the <a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.en.html" title="splitting field">splitting field</a> of <span class="mx">$f$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Here this notation is used for an arbitrary <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.en.html" title="field extension">field extension</a>, without presupposing that it is a <a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.en.html" title="Galois extension">Galois extension</a>. An automorphism and its inverse both fix the base field, a composite still fixes the base field, and the identity element is the identity map. For the choice of isomorphism and the numbering of the roots in the polynomial case, see <a class="pn-xlink" data-xlink="prop.polynomial-galois-group-choice" href="prop.polynomial-galois-group-choice.en.html" title="Galois group of a polynomial and choice of splitting field">Galois group of a polynomial and choice of splitting field</a>; for orbits of roots and irreducibility, see <a class="pn-xlink" data-xlink="prop.polynomial-galois-group-action" href="prop.polynomial-galois-group-action.en.html" title="The Galois group of a polynomial acting on its roots">The Galois group of a polynomial acting on its roots</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.splitting-field-exists.html">分裂域的存在性</a> <span class="plus">+</span> <a href="thm.splitting-field-unique.html">分裂域的唯一性</a> <span class="plus">+</span> <a href="def.inner-automorphism.html">内自同构</a> <span class="plus">+</span> <a href="def.group-hom.html">群同态</a> <span class="arrow">⟹</span> <a href="prop.polynomial-galois-group-choice.html">多项式的 Galois 群与分裂域的选择</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.polynomial-galois-group-choice.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由分裂域同构诱导群同构并比较根的编号</div>
+<div data-conclusion="prop.polynomial-galois-group-choice"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$f\in F[x]$</span></a> 非零。它的分裂域存在。若 <span class="mx">$K,K'$</span> 是两个<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，则存在固定 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a> <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$u:K\to K'$</span></a>。每个这样的 <span class="mx">$u$</span> 都给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a></p><div class="mx mx-d" data-mg-linked-tex="\href{def.galois-group.html}{\operatorname{Gal}(K/F)}\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto \href{def.galois-group.html}{u\sigma u^{-1}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;},{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$$\operatorname{Gal}(K/F)\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto u\sigma u^{-1}.$$</div><p>换一个 <span class="mx">$u$</span>，所给群同构至多相差目标群的一个<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">内自同构</a>。给互异根编号后，不同选择所得的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换子群</a>在<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>中共轭。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="thm.splitting-field-exists" href="thm.splitting-field-exists.html" title="分裂域的存在性">分裂域的存在性</a>和<a class="pn-xlink" data-xlink="thm.splitting-field-unique" href="thm.splitting-field-unique.html" title="分裂域的唯一性">分裂域的唯一性</a>，分裂域存在，且恒等映射 <span class="mx">$\mathrm{id}_F$</span> 可延拓为<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a> <span class="mx">$u:K\to K'$</span>。对每个固定 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a> <span class="mx">$\sigma$</span>，复合 <span class="mx">$u\sigma u^{-1}$</span> 也固定 <span class="mx">$F$</span>。因为</p><div class="mx mx-d" data-mg-linked-tex="\href{def.group-hom.html}{u(\sigma\tau)u^{-1}}=(\href{def.galois-group.html}{u\sigma u^{-1}})(u\tau u^{-1})," data-mg-part-links="[{&quot;href&quot;:&quot;def.group-hom.html&quot;,&quot;target&quot;:&quot;def.group-hom&quot;},{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$$u(\sigma\tau)u^{-1}=(u\sigma u^{-1})(u\tau u^{-1}),$$</div><p>这给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。把 <span class="mx">$u$</span> 换成 <span class="mx">$u^{-1}$</span> 得到<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">逆映射</a>。若另取 <span class="mx">$v$</span>，则 <span class="mx">$v u^{-1}$</span> 是 <span class="mx">$K'$</span> 的固定 <span class="mx">$F$</span> 的自同构，由 <span class="mx">$v$</span> 得到的映射就是在原映射后复合由 <span class="mx">$v u^{-1}$</span> 定义的<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">内自同构</a>。</p><p>由于 <span class="mx">$u$</span> 固定多项式的每个系数，它把<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">根集</a><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>到另一根集。设编号的对应为<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a> <span class="mx">$p$</span>，即 <span class="mx">$u(\alpha_i)=\alpha'_{p(i)}$</span>。若 <span class="mx">$\sigma$</span> 对编号的置换为 <span class="mx">$s$</span>，则 <span class="mx">$u\sigma u^{-1}$</span> 把 <span class="mx">$\alpha'_{p(i)}$</span> 送到 <span class="mx">$\alpha'_{p(s(i))}$</span>，所以新置换为 <span class="mx">$psp^{-1}$</span>。<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，故两个置换<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>互相共轭。非零常数的根集为空，两边的置换群均平凡。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.splitting-field-stable-under-automorphisms">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.splitting-field.html">分裂域</a> <span class="arrow">⟹</span> <a href="lem.splitting-field-stable-under-automorphisms.html">分裂域在基域上的自同构下不变</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.splitting-field-stable-under-automorphisms.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">自同构置换根集</div>
+<div data-conclusion="lem.splitting-field-stable-under-automorphisms"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 是<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">域扩张</a>，<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$f\in F[x]$</span></a> 非零，<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">中间域</a> <span class="mx">$E$</span> 是 <span class="mx">$f$</span> 在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，<span class="mx">$\sigma$</span> 是 <span class="mx">$K$</span> 的 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>。则 <span class="mx">$\sigma(E)=E$</span>。</p></div></div>
+  <div class="proof"><p>在 <span class="mx">$E$</span> 中写 <span class="mx">$f=c\prod_i(x-\alpha_i)$</span>。因 <span class="mx">$\sigma$</span> 固定 <span class="mx">$f$</span> 的系数，<span class="mx">$f(\sigma(\alpha_i))=\sigma(f(\alpha_i))=0$</span>。把 <span class="mx">$\sigma(\alpha_i)$</span> 代入上述分解，可知它等于某个 <span class="mx">$\alpha_j$</span>，故 <span class="mx">$\sigma(\alpha_i)\in E$</span>。于是 <span class="mx">$\sigma^{-1}(E)$</span> 包含 <span class="mx">$F$</span> 和所有 <span class="mx">$\alpha_i$</span>，由<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>的生成条件得 <span class="mx">$E\subseteq\sigma^{-1}(E)$</span>，即 <span class="mx">$\sigma(E)\subseteq E$</span>。对逆<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>重复此论证即得等号。</p></div>
+  <div class="edge-note"><p>结论：若 <span class="mx">$E\subseteq K$</span> 是非零多项式 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$f\in F[x]$</span></a> 在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，则 <span class="mx">$K$</span> 的每个 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a> <span class="mx">$\sigma$</span> 都满足 <span class="mx">$\sigma(E)=E$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.finite-galois-embedding-count">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.embedding-count-separable.html">嵌入个数与可分性</a> <span class="plus">+</span> <a href="cor.linear-full-rank.html">秩与单满射判据</a> <span class="plus">+</span> <a href="def.normal-extension.html">正规扩张</a> <span class="plus">+</span> <a href="def.base-field-embedding.html">固定基域的域嵌入</a> <span class="arrow">⟹</span> <a href="cor.finite-galois-embedding-count.html">有限 Galois 扩张的嵌入即自同构</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.finite-galois-embedding-count.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">嵌入计数与有限维性</div>
+<div data-conclusion="cor.finite-galois-embedding-count"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 是有限<a class="pn-xlink" data-xlink="def.normal-extension" href="def.normal-extension.html" title="正规扩张">正规</a><a class="pn-xlink" data-xlink="def.separable-extension" href="def.separable-extension.html" title="可分扩张">可分扩张</a>。则固定 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.base-field-embedding" href="def.base-field-embedding.html" title="固定基域的域嵌入">域嵌入</a> <span class="mx">$K\to K$</span> 恰为 <a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群"><span class="mx">$\operatorname{Gal}(K/F)$</span></a> 的元素，且个数为 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$[K:F]$</span></a>。</p></div></div>
+  <div class="proof"><p>在<a class="pn-xlink" data-xlink="thm.embedding-count-separable" href="thm.embedding-count-separable.html" title="嵌入个数与可分性">嵌入计数定理</a>中取目标域 <span class="mx">$M=K$</span>。<a class="pn-xlink" data-xlink="def.normal-extension" href="def.normal-extension.html" title="正规扩张">正规性</a>保证每个元素在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.html" title="代数元的极小多项式">极小多项式</a>都在 <span class="mx">$K$</span> 中分裂。因此由<a class="pn-xlink" data-xlink="def.separable-extension" href="def.separable-extension.html" title="可分扩张">可分性</a>，<a class="pn-xlink" data-xlink="def.base-field-embedding" href="def.base-field-embedding.html" title="固定基域的域嵌入">固定基域的嵌入</a>共有 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$[K:F]$</span></a> 个。</p><p>每个这样的映射 <span class="mx">$\sigma$</span> 都是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。它保持加法，并对 <span class="mx">$c\in F$</span>、<span class="mx">$x\in K$</span> 满足 <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射"><span class="mx">$\sigma(cx)=c\sigma(x)$</span></a>，所以是 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。由于定义域与值域是同一个有限维空间，由<a class="pn-xlink" data-xlink="cor.linear-full-rank" href="cor.linear-full-rank.html" title="秩与单满射判据">秩与单满射判据</a>，<span class="mx">$\sigma$</span> 也是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，故为固定 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>。反过来，每个这样的自同构显然都是所数的嵌入。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">30</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g103-galois-group-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="prop.polynomial-galois-group-choice.html">多项式的 Galois 群与分裂域的选择</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较两个<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>上分别固定系数域的<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-galois-group-galois-open-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.galois-open-subgroup.html">Krull 拓扑下的开子群与有限中间域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从扩域的基域<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构群</a>取逐点固定<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">中间域</a>的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-galois-group-krull-neighborhoods">
+  <div class="edge-line"><span class="edge-head"><a href="prop.krull-neighborhoods.html">Krull 拓扑的邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>在<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">有限中间域</a>上的取值指定<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.galois-group-for-prime-degree-galois-symmetric">
+  <div class="edge-line"><span class="edge-head"><a href="prop.prime-degree-galois-symmetric.html">素数次多项式的两个非实根判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分裂域由根生成，故每个固定<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>的自同构由它对各根的置换唯一确定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.galois-group-for-krull-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.krull-topology.html">Krull 拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制映射把固定 <span class="mx">$F$</span> 的自同构送到有限中间域上固定 <span class="mx">$F$</span> 的自同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.galois-group-for-fixed-field-order">
+  <div class="edge-line"><span class="edge-head"><a href="prop.fixed-field-order.html">不动域与子群包含反向</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>中的每个自同构都逐点固定 <span class="mx">$K$</span>，因此公共不动元包含整个基域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.galoisgroup-galoisext">
+  <div class="edge-line"><span class="edge-head"><a href="prop.galois-extension-criteria.html">有限 Galois 扩张的等价条件</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对有限扩张，记固定基域的自同构群为 <span class="mx">$G$</span>。<span class="mx">$|G| = [K:F]$</span> 与 <span class="mx">$K^{G} = F$</span> 都是 Galois 性的等价判据。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.galoisgroup-correspondence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.galois-correspondence.html">Galois 基本定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对应的另一端就是 <span class="mx">$G = \operatorname{Gal}(K/F)$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>格。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.galoisgroup-radical">
+  <div class="edge-line"><span class="edge-head"><a href="thm.radical-solvable.html">根式可解与 Galois 群可解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>上逐点固定基域的自同构群判定多项式能否用根式求解。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fixedfield-galois">
+  <div class="edge-line"><span class="edge-head"><a href="def.fixed-field.html">不动域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>不动域由给定自同构<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>中每个元素都固定的域元素组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.galois-group-quintic">
+  <div class="edge-line"><span class="edge-head"><a href="thm.quintic-unsolvable.html">五次方程无通用根式公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>例子使用分裂域的自同构群在五个根上的作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.galois-group-for-cyclotomic-embedding">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclotomic-embedding.html">添入单位根的 Galois 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定 <span class="mx">$F$</span> 的自同构由<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">本原单位根</a>的像确定，故记录像的指数即可区分群元素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-4c5005d23acdfb71185a">
+  <div class="edge-line"><span class="edge-head"><a href="def.cyclic-extension.html">循环扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判定循环性所用的群由逐点固定基域的扩域自同构组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-1bb62d1fedd0398805c3">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-extension.html">阿贝尔扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所考察的群运算是固定基域的自同构之间的复合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-462fbc448a52a343bbc0">
+  <div class="edge-line"><span class="edge-head"><a href="thm.finite-field-galois.html">有限域扩张的 Galois 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里的自同构必须逐点固定所给的有限基域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.galois-group-to-galois-quotient-realization">
+  <div class="edge-line"><span class="edge-head"><a href="prop.galois-quotient-realization.html">有限 Galois 群的商与核的不动域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>满射从固定基域的自同构群出发，<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>对应于限制到中间域的自同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-cyclotomic-galois-group">
+  <div class="edge-line"><span class="edge-head"><a href="cor.cyclotomic-galois-group.html">分圆域的 Galois 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>域的自同构由<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">本原单位根</a>的像决定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-finite-abelian-galois-over-q">
+  <div class="edge-line"><span class="edge-head"><a href="cor.finite-abelian-galois-over-q.html">有限阿贝尔群都是有理数域上的 Galois 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所求扩张的自同构群应与指定的群同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-splitting-field-stable-under-automorphisms">
+  <div class="edge-line"><span class="edge-head"><a href="lem.splitting-field-stable-under-automorphisms.html">分裂域在基域上的自同构下不变</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\sigma$</span> 是整个 <span class="mx">$K$</span> 上逐点固定 <span class="mx">$F$</span> 的自同构，因而它固定 <span class="mx">$f$</span> 的系数并置换其根。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-artin-fixed-field-degree">
+  <div class="edge-line"><span class="edge-head"><a href="thm.artin-fixed-field-degree.html">Artin 不动域定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定有限自同构群恰为固定该<a class="pn-xlink" data-xlink="def.fixed-field" href="def.fixed-field.html" title="不动域">不动域</a>的全部自同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-kummer-cyclic-extension">
+  <div class="edge-line"><span class="edge-head"><a href="thm.kummer-cyclic-extension.html">Kummer 循环扩张定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用自同构在生成元上的作用识别扩张的群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-infinite-galois-fixed-field">
+  <div class="edge-line"><span class="edge-head"><a href="thm.infinite-galois-fixed-field.html">任意 Galois 扩张的不动域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取逐点固定基域的全部域自同构，不要求扩张次数有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-infinite-galois-restriction">
+  <div class="edge-line"><span class="edge-head"><a href="cor.infinite-galois-restriction.html">限制同态的满性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">限制同态</a>的两端都是固定基域的<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构群</a>，<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>还逐点固定<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">中间域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-infinite-galois-normal-intermediate">
+  <div class="edge-line"><span class="edge-head"><a href="prop.infinite-galois-normal-intermediate.html">正规中间域与正规子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>共轭运算在环境扩张的自同构群中进行。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="thm.galois-group-inverse-limit.html">Galois 群是有限 Galois 群的逆极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每层由该中间域上逐点固定基域的自同构组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-krull-galois-correspondence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.krull-galois-correspondence.html">一般 Galois 扩张的闭子群对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在全体固定基域的自同构中选出逐点固定给定中间域的那些元素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-radical-tower-solvability">
+  <div class="edge-line"><span class="edge-head"><a href="thm.radical-tower-solvability.html">根式塔中的 Galois 扩张与可解性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群一侧考察给定扩域上所有逐点固定基域的自同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-polynomial-galois-group-action">
+  <div class="edge-line"><span class="edge-head"><a href="prop.polynomial-galois-group-action.html">多项式 Galois 群对根的作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作用在根集上的置换来自<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>中逐点固定系数域的自同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-finite-galois-embedding-count">
+  <div class="edge-line"><span class="edge-head"><a href="cor.finite-galois-embedding-count.html">有限 Galois 扩张的嵌入即自同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把固定基域的自嵌入识别为扩域自同构，就得到所计数的群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-galois-correspondence-lattice">
+  <div class="edge-line"><span class="edge-head"><a href="prop.galois-correspondence-lattice.html">Galois 对应下的合成与交</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>与<a class="pn-xlink" data-xlink="def.generated-subgroup" href="def.generated-subgroup.html" title="子集生成的子群">生成子群</a>的运算都在同一个扩张自同构群中进行。</p></div>
+</li></ul>
+<h3 class="kind-h">类比 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-e183.analogy">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a></span><span class="kind">类比</span></div>
+  <div class="edge-title">「固定基域的自同构」与「保持结构的映射」是同一个套路</div>
+  
+  <div class="edge-note"><p>域扩张 <span class="mx">$K/F$</span> 的 <span class="mx">$F$</span>-自同构与<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的线性自同构都保持给定结构，在复合下各自成群。</p><p>向量空间的全体线性自映射还可相加，组成自同态环 <span class="mx">$\operatorname{End}$</span>。域自同构通常不能相加。有限 Galois 对应借助群在扩域上的作用，从<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>取不动域；单凭抽象群不能恢复扩域。</p></div>
+</li>
+<li class="edge weak" data-kind="analogy" id="e-e185.analogy">
+  <div class="edge-line"><span class="edge-head"><a href="def.fundamental-group.html">基本群</a></span><span class="kind">类比</span></div>
+  <div class="edge-title">Galois 群与基本群：覆盖空间版的 Galois 理论</div>
+  
+  <div class="edge-note"><p><strong>域扩张。</strong> 对有限 Galois 扩张 <span class="mx">$K/F$</span>，中间域 <span class="mx">$L$</span> 对应于<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <span class="mx">$\operatorname{Gal}(K/L)$</span>。中间域越大，固定它的子群越小。<span class="mx">$L/F$</span> 为 Galois 扩张当且仅当对应子群正规。</p><p><strong>覆盖空间。</strong> 设 <span class="mx">$X$</span> 道路连通、局部道路连通且半局部单连通，选定 <span class="mx">$x\in X$</span>。带基点的连通覆盖 <span class="mx">$p:(Y,y)\to(X,x)$</span> 的同构类对应于子群 <span class="mx">$p_*\pi_1(Y,y)\le\pi_1(X,x)$</span>。一个覆盖经另一个覆盖作保基点分解时，前者对应的子群包含于后者对应的子群。忘掉基点后，子群只确定到共轭。正规覆盖对应<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规子群</a>。</p><p>Grothendieck 的 Galois 理论把这两种对应联系起来。例如，域 <span class="mx">$F$</span> 的有限平展代数与其绝对 Galois 群连续作用的有限集构成反等价的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g103r2-polynomial-ring-galois-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial-ring.html">多项式环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>多项式的 Galois 群采用给定系数域，由该域上的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-ring-hom-galois-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-hom.html">环同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>域同构是双射的保幺<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>，另须在基域上逐点为恒等。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fieldext-galoisgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.field-extension.html">域扩张</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Galois 群是「固定 <span class="mx">$F$</span> 的 <span class="mx">$K$</span> 的自同构」，先要有扩张 <span class="mx">$K/F$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-galoisgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自同构在复合下成群 —— 群论由此进入域论。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-galois-group-splitting-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.splitting-field.html">分裂域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义多项式的 Galois 群时，取其<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>的基域自同构群。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Fields and Galois Theory (v5.10), Groups of automorphisms of fields, p. 35（一般自同构群），pp. 44–45（多项式可分情形；此处用分裂域的自同构群推广至任意非零多项式）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">21 个</span></h2><ul class="sibs"><li><a href="def.fixed-field.html">不动域</a><span class="lay">layer 16</span></li><li><a href="prop.fixed-field-order.html">不动域与子群包含反向</a><span class="lay">layer 17</span></li><li><a href="def.galois-extension.html">Galois 扩张</a><span class="lay">layer 19</span></li><li><a href="def.krull-topology.html">Krull 拓扑</a><span class="lay">layer 20</span></li><li><a href="thm.artin-fixed-field-degree.html">Artin 不动域定理</a><span class="lay">layer 22</span></li><li><a href="prop.polynomial-galois-group-action.html">多项式 Galois 群对根的作用</a><span class="lay">layer 27</span></li><li><a href="prop.polynomial-galois-group-choice.html">多项式的 Galois 群与分裂域的选择</a><span class="lay">layer 27</span></li><li><a href="cor.infinite-galois-restriction.html">限制同态的满性</a><span class="lay">layer 28</span></li><li><a href="thm.infinite-galois-fixed-field.html">任意 Galois 扩张的不动域</a><span class="lay">layer 28</span></li><li><a href="cor.finite-galois-embedding-count.html">有限 Galois 扩张的嵌入即自同构</a><span class="lay">layer 29</span></li><li><a href="prop.infinite-galois-normal-intermediate.html">正规中间域与正规子群</a><span class="lay">layer 29</span></li><li><a href="lem.finite-galois-subextensions.html">Galois 扩张是有限 Galois 子扩张的有向并</a><span class="lay">layer 30</span></li><li><a href="prop.galois-extension-criteria.html">有限 Galois 扩张的等价条件</a><span class="lay">layer 30</span></li><li><a href="thm.galois-correspondence.html">Galois 基本定理</a><span class="lay">layer 31</span></li><li><a href="thm.galois-group-inverse-limit.html">Galois 群是有限 Galois 群的逆极限</a><span class="lay">layer 31</span></li><li><a href="prop.galois-correspondence-lattice.html">Galois 对应下的合成与交</a><span class="lay">layer 32</span></li><li><a href="prop.galois-quotient-realization.html">有限 Galois 群的商与核的不动域</a><span class="lay">layer 32</span></li><li><a href="prop.krull-neighborhoods.html">Krull 拓扑的邻域基</a><span class="lay">layer 32</span></li><li><a href="prop.galois-open-subgroup.html">Krull 拓扑下的开子群与有限中间域</a><span class="lay">layer 33</span></li><li><a href="thm.krull-galois-correspondence.html">一般 Galois 扩张的闭子群对应</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.galois-group">在星图里打开「Galois 群」</a>　·　
+      <a href="../browse/algebra.galois.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.galois-group.md">Markdown 原文</a>　·　
+      <a href="def.galois-group.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.galois-group</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

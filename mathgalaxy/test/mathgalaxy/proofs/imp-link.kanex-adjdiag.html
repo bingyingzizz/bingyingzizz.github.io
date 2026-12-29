@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐对象转置保留自然性方块 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：伴随双射的自然性 + 自然变换 ⟹ 伴随延拓到图范畴。逐对象把 ai:FDi→ Ei 沿伴随双射转置为 bi:Di→ GEi 。对 u:i→ j ，prop.adjunction-naturality 的转置公式把 E(u)ai=ajF(D(u)) 恰好变为 G(E(u))bi=b…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp-link.kanex-adjdiag.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp-link.kanex-adjdiag</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.kanex-adjdiag</code></p>
+  <h1>逐对象转置保留自然性方块</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.adjunction-naturality.html">伴随双射的自然性</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">⟹</span> <a href="../nodes/prop.adjunction-extends-to-diagrams.html">伴随延拓到图范畴</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.adjunction-naturality.html">伴随双射的自然性</a> <span class="an-en" lang="en">Naturality of the Adjunction Bijection</span> <code>prop.adjunction-naturality</code>
+  <div class="an-stm"><p>设 <span class="mx">$F\dashv G$</span>，<a class="pn-xlink" data-xlink="def.adjoint" href="../nodes/def.adjoint.html" title="伴随函子">伴随双射</a>为 <span class="mx">$\Phi$</span>。给定 <span class="mx">$a:X'\to X$</span>、<span class="mx">$b:Y\to Y'$</span>、<span class="mx">$f:F(X)\to Y$</span> 和 <span class="mx">$h:X\to G(Y)$</span>，则</p><div class="mx mx-d">$$\Phi_{X',Y'}(bfF(a))=G(b)\Phi_{X,Y}(f)a,$$</div><div class="mx mx-d">$$\Phi^{-1}_{X',Y'}(G(b)ha)=b\Phi^{-1}_{X,Y}(h)F(a).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="an-en" lang="en">Natural transformation</span> <code>def.natural-transformation</code>
+  <div class="an-stm"><p>设 <span class="mx">$F, G : \mathcal{C} \to \mathcal{D}$</span> 是两个<a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">函子</a>。从 <span class="mx">$F$</span> 到 <span class="mx">$G$</span> 的<strong>自然变换</strong> <span class="mx">$\alpha : F \implies G$</span> 是一族<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">态射</a></p><div class="mx mx-d">$$\alpha_X : F(X) \to G(X) \qquad (X \in \mathcal{C})$$</div><p>使得对每条 <span class="mx">$f : X \to Y$</span>，<a class="pn-xlink" data-xlink="def.path-commutative-diagram" href="../nodes/def.path-commutative-diagram.html" title="路径交换图">方块交换</a>：</p><div class="mx mx-d">$$G(f) \circ \alpha_X = \alpha_Y \circ F(f)$$</div><p>每个 <span class="mx">$\alpha_X$</span> 都是<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a>时，<span class="mx">$\alpha$</span> 叫<strong>自然同构</strong>，记 <span class="mx">$F \cong G$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.adjunction-extends-to-diagrams.html">伴随延拓到图范畴</a> <span class="an-en" lang="en">Adjunctions Extend to Diagram Categories</span> <code>prop.adjunction-extends-to-diagrams</code>
+  <div class="an-stm"><div data-conclusion="prop.adjunction-extends-to-diagrams"><div lang="zh-CN"><p>若 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 与 <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 满足 <span class="mx">$F\dashv G$</span>，则对任意小指标<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">范畴</a> <span class="mx">$I$</span>，<strong>逐点作用</strong>给出<a class="pn-xlink" data-xlink="def.functor-category" href="../nodes/def.functor-category.html" title="函子范畴">图范畴</a>之间的<a class="pn-xlink" data-xlink="def.adjoint" href="../nodes/def.adjoint.html" title="伴随函子">伴随</a></p><div class="mx mx-d">$$F_{I} \dashv G_{I}, \qquad F_{I}(D) = F \circ D,\quad G_{I}(E) = G \circ E,$$</div><p>即 <span class="mx">$\operatorname{Hom}_{\mathcal{D}^{I}}\bigl(F \circ D,\ E\bigr) \cong \operatorname{Hom}_{\mathcal{C}^{I}}\bigl(D,\ G \circ E\bigr)$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.adjunction-extends-to-diagrams"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> and <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> satisfy <span class="mx">$F\dashv G$</span>, then for any small indexing category <span class="mx">$I$</span>, <strong>pointwise application</strong> gives an adjunction between diagram categories</p><div class="mx mx-d">$$F_{I} \dashv G_{I}, \qquad F_{I}(D) = F \circ D,\quad G_{I}(E) = G \circ E,$$</div><p>that is, <span class="mx">$\operatorname{Hom}_{\mathcal{D}^{I}}\bigl(F \circ D,\ E\bigr) \cong \operatorname{Hom}_{\mathcal{C}^{I}}\bigl(D,\ G \circ E\bigr)$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Transposing objectwise preserves naturality squares</h3><div class="proof" lang="en"><p>Transpose <span class="mx">$a_i:FD_i\to E_i$</span> objectwise along the <a class="pn-xlink" data-xlink="def.adjoint" href="../nodes/def.adjoint.en.html" title="Adjunction">adjunction bijection</a> to obtain <span class="mx">$b_i:D_i\to GE_i$</span>. For <span class="mx">$u:i\to j$</span>, the transposition formula of <a class="pn-xlink" data-xlink="prop.adjunction-naturality" href="../nodes/prop.adjunction-naturality.en.html" title="Adjunction Naturality">Adjunction Naturality</a> turns <span class="mx">$E(u)a_i=a_jF(D(u))$</span> exactly into <span class="mx">$G(E(u))b_i=b_jD(u)$</span>. Thus the pointwise <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">bijections</a> restrict to a <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">bijection</a> of sets of <a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.en.html" title="natural transformation">natural transformations</a>. This is also natural objectwise in the morphisms of the two diagrams, so <span class="mx">$F_I\dashv G_I$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>逐对象把 <span class="mx">$a_i:FD_i\to E_i$</span> 沿<a class="pn-xlink" data-xlink="def.adjoint" href="../nodes/def.adjoint.html" title="伴随函子">伴随双射</a>转置为 <span class="mx">$b_i:D_i\to GE_i$</span>。对 <span class="mx">$u:i\to j$</span>，<a class="pn-xlink" data-xlink="prop.adjunction-naturality" href="../nodes/prop.adjunction-naturality.html" title="伴随双射的自然性">伴随双射的自然性</a> 的转置公式把 <span class="mx">$E(u)a_i=a_jF(D(u))$</span> 恰好变为 <span class="mx">$G(E(u))b_i=b_jD(u)$</span>。故逐对象<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a>限制为<a class="pn-xlink" data-xlink="def.natural-transformation" href="../nodes/def.natural-transformation.html" title="自然变换">自然变换</a>集之间的双射。它对两图的态射也逐对象自然，所以 <span class="mx">$F_I\dashv G_I$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.kanex-adjdiag">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.adjunction-extends-to-diagrams.html#e-imp-link.kanex-adjdiag">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.kanex-adjdiag.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

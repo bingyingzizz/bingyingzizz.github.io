@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可积函数与 L^{1} 空间（integrable） · 数学星图 MathGalaxy</title>
+<meta name="description" content="固定测度空间 (X,mathcal M,μ) 。设 f:X→mathbb K 可测， mathbb K=mathbb R 或 mathbb C 。若 ∫ |f| dμ&lt;∞ ，称 f 可积。将几乎处处相等的此类函数视为同一元素，所得空间记为 L^1(μ;mathbb K) ，通常简写 L^1(μ) 。讨论点值时取可… · English: integrable">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integrable.html">
+<link rel="alternate" type="text/markdown" href="def.integrable.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.integrable.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.integrable.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.integrable.html">
+<link rel="alternate" hreflang="x-default" href="def.integrable.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="可积函数与 L^{1} 空间（integrable） · 数学星图 MathGalaxy">
+<meta property="og:description" content="固定测度空间 (X,mathcal M,μ) 。设 f:X→mathbb K 可测， mathbb K=mathbb R 或 mathbb C 。若 ∫ |f| dμ&lt;∞ ，称 f 可积。将几乎处处相等的此类函数视为同一元素，所得空间记为 L^1(μ;mathbb K) ，通常简写 L^1(μ) 。讨论点值时取可… · English: integrable">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integrable.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integrable.html#concept","name":"可积 / L¹","alternateName":"integrable","description":"固定测度空间 (X,mathcal M,μ) 。设 f:X→mathbb K 可测， mathbb K=mathbb R 或 mathbb C 。若 ∫ |f| dμ<∞ ，称 f 可积。将几乎处处相等的此类函数视为同一元素，所得空间记为 L^1(μ;mathbb K) ，通常简写 L^1(μ) 。讨论点值时取可…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integrable.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.integrable","keywords":"定义, L¹, 可积","abstract":"Fix a measure space $(X,\\mathcal M,\\mu)$. Let $f:X\\to\\mathbb K$ be measurable, with $\\mathbb K=\\mathbb R$ or $\\mathbb C$. If $\\int |f|\\,d\\mu<\\infty$, call $f$ **integrable**. Identifying such functions agreeing almost everywhere gives the space $L^1(\\mu;\\mathbb K)$, usually abbreviated $L^1(\\mu)$. When discussing point values, choose a measurable representative.\n\nFor extended-real-valued measurable functions the same absolute-integral criterion defines integrability. By `prop.finite-integral-consequences`, an integrable function is finite almost everywhere; setting it to zero on the measurable null set where it takes infinite values gives a real-valued measurable representative. For the tests via positive and negative parts or via real and imaginary parts see `prop.integrability-criteria`. This is also the space in the general definition `def.lp-norm` with exponent one."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"积分","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.integral.html"},{"@type":"ListItem","position":4,"name":"可积 / L¹","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.integrable.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.integral.html">积分</a><span class="sep">›</span><span aria-current="page">可积 / L¹</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.integrable.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>可积 / L¹<span class="en" lang="en">integrable</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.integrable">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.integrable.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">可积函数与 <span class="mx">$L^{1}$</span> 空间</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 24</li><li>实变函数</li><li>数学分析</li><li>积分</li></ul>
+    <p class="idline"><code>def.integrable</code> · 定义 · L¹ · 可积</p>
+    <p class="aka"><span class="aka-k">又称</span>可积<span class="aka-s">·</span>L1<span class="aka-s">·</span>L¹<span class="aka-s">·</span>integrable<span class="aka-s">·</span>Lebesgue 可积<span class="aka-s">·</span>勒贝格可积</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。设 <span class="mx">$f:X\to\mathbb K$</span> 可测，<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb K=\mathbb R$</span></a> 或 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a>。若 <a class="pn-xlink" data-xlink="def.integral-nonneg" href="def.integral-nonneg.html" title="非负函数的积分"><span class="mx">$\int |f|\,d\mu&lt;\infty$</span></a>，称 <span class="mx">$f$</span> <strong>可积</strong>。将<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处相等</a>的此类函数视为同一元素，所得空间记为 <span class="mx">$L^1(\mu;\mathbb K)$</span>，通常简写 <span class="mx">$L^1(\mu)$</span>。讨论点值时取可测代表。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.lp-norm.html">L^p 空间与（拟）范数</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.integrability-criteria.html">正负部与实虚部的可积性判据</a> · <a href="prop.L1-vector-space.html">L¹ 是向量空间</a> · <a href="prop.integral-abs-ineq.html">积分绝对值不等式</a> · <a href="prop.L1-support-sigma-finite.html">L¹ 函数的支撑 σ-有限</a></section>
+<section class="sec notes"><h2>说明</h2><p>对于<a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]">扩充实值</a><a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>，也用同一模积分判据定义可积性。由 <a class="pn-xlink" data-xlink="prop.finite-integral-consequences" href="prop.finite-integral-consequences.html" title="积分有限的后果">积分有限的后果</a>，可积函数<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>有限；在其取无穷的<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">可测零集</a>上改为零即可获得<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">实值可测代表</a>。用<a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分">正负部</a>、实部和虚部检验可积性，见 <a class="pn-xlink" data-xlink="prop.integrability-criteria" href="prop.integrability-criteria.html" title="正负部与实虚部的可积性判据">正负部与实虚部的可积性判据</a>。 这也就是一般 <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.html" title="L^p 空间与（拟）范数">L^p 空间与（拟）范数</a> 在指数取一时的空间。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Fix a measure space <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure"><span class="mx">$(X,\mathcal M,\mu)$</span></a>. Let <span class="mx">$f:X\to\mathbb K$</span> be measurable, with <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers"><span class="mx">$\mathbb K=\mathbb R$</span></a> or <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers"><span class="mx">$\mathbb C$</span></a>. If <a class="pn-xlink" data-xlink="def.integral-nonneg" href="def.integral-nonneg.en.html" title="integral of a non-negative function"><span class="mx">$\int |f|\,d\mu&lt;\infty$</span></a>, call <span class="mx">$f$</span> <strong>integrable</strong>. Identifying such functions agreeing almost everywhere gives the space <span class="mx">$L^1(\mu;\mathbb K)$</span>, usually abbreviated <span class="mx">$L^1(\mu)$</span>. When discussing point values, choose a measurable representative.</p><p>For extended-real-valued measurable functions the same absolute-integral criterion defines integrability. By <a class="pn-xlink" data-xlink="prop.finite-integral-consequences" href="prop.finite-integral-consequences.en.html" title="consequences of a finite integral">consequences of a finite integral</a>, an integrable function is finite almost everywhere; setting it to zero on the measurable null set where it takes infinite values gives a real-valued measurable representative. For the tests via positive and negative parts or via real and imaginary parts see <a class="pn-xlink" data-xlink="prop.integrability-criteria" href="prop.integrability-criteria.en.html" title="Integrability criteria using positive and negative parts and real and imaginary parts">Integrability criteria using positive and negative parts and real and imaginary parts</a>. This is also the space in the general definition <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.en.html" title="Lp norm">Lp norm</a> with exponent one.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Fix a measure space <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure"><span class="mx">$(X,\mathcal M,\mu)$</span></a>. Let <span class="mx">$f:X\to\mathbb K$</span> be measurable, with <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers"><span class="mx">$\mathbb K=\mathbb R$</span></a> or <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers"><span class="mx">$\mathbb C$</span></a>. If <a class="pn-xlink" data-xlink="def.integral-nonneg" href="def.integral-nonneg.en.html" title="integral of a non-negative function"><span class="mx">$\int |f|\,d\mu&lt;\infty$</span></a>, call <span class="mx">$f$</span> <strong>integrable</strong>. Identifying such functions that agree almost everywhere gives the space <span class="mx">$L^1(\mu;\mathbb K)$</span>, usually abbreviated <span class="mx">$L^1(\mu)$</span>. When discussing point values, choose a measurable representative.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For an extended-real-valued measurable function the same absolute-integral criterion defines integrability. By <a class="pn-xlink" data-xlink="prop.finite-integral-consequences" href="prop.finite-integral-consequences.en.html" title="consequences of a finite integral">consequences of a finite integral</a>, an integrable function is finite almost everywhere; replacing its infinite values by zero on the measurable null set where it is infinite gives a real-valued measurable representative. To test integrability using positive and negative parts, or real and imaginary parts, see <a class="pn-xlink" data-xlink="prop.integrability-criteria" href="prop.integrability-criteria.en.html" title="Integrability criteria using positive and negative parts and real and imaginary parts">Integrability criteria using positive and negative parts and real and imaginary parts</a>. This is also the space in the general definition <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.en.html" title="Lp norm">Lp norm</a> with exponent one.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.integrability-criteria">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.integral-real.html">扩充实值函数的积分</a> <span class="plus">+</span> <a href="prop.nonnegative-integral-linearity.html">非负积分的可加性与齐次性</a> <span class="plus">+</span> <a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="arrow">⟹</span> <a href="prop.integrability-criteria.html">正负部与实虚部的可积性判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.integrability-criteria.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">以非负函数的和比较积分</div>
+<div data-conclusion="prop.integrability-criteria"><strong>结论</strong><div lang="zh-CN"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。<a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]">扩充实值</a><a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a> <span class="mx">$f$</span> 可积当且仅当其<a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分">正、负部</a>积分均有限。复值可测函数可积当且仅当其<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">实部</a>、<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">虚部</a>均可积。若可测函数 <span class="mx">$f$</span> 的模满足 <span class="mx">$|f|\le |g|$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>成立，且 <span class="mx">$g$</span> 为<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">可积函数</a>，则 <span class="mx">$f$</span> 也可积。</p></div></div>
+  <div class="proof"><p>实值时由 <a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分"><span class="mx">$|f|=f^++f^-$</span></a> 和<a class="pn-xlink" data-xlink="prop.nonnegative-integral-linearity" href="prop.nonnegative-integral-linearity.html" title="非负积分的可加性与齐次性">非负积分的可加性</a>得第一条。复值时有</p><div class="mx mx-d">$$\max(|\operatorname{Re}f|,|\operatorname{Im}f|)\le |f|\le|\operatorname{Re}f|+|\operatorname{Im}f|.$$</div><p>两边分别用积分的单调性与可加性即得两向蕴含。最后若 <span class="mx">$|f|\le |g|$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>且 <span class="mx">$g$</span> 可积，则 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$\int|f|\le\int|g|&lt;\infty$</span></a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.L1-support-absolute">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.finite-integral-consequences.html">积分有限的后果</a> <span class="arrow">⟹</span> <a href="prop.L1-support-sigma-finite.html">L¹ 函数的支撑 σ-有限</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.L1-support-absolute.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对绝对值应用有限积分的支集结论</div>
+<div data-conclusion="prop.L1-support-sigma-finite"><strong>结论</strong><div lang="zh-CN"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。若 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f\in L^1(\mu)$</span></a>，则其任一可测代表的非零集 <span class="mx">$\{x:f(x)\ne0\}$</span> 是 <a class="pn-xlink" data-xlink="def.sigma-finite-measure" href="def.sigma-finite-measure.html" title="σ-有限测度">σ-有限集</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">可积性</a>，<span class="mx">$g=|f|$</span> 非负可测且 <a class="pn-xlink" data-xlink="def.integral-nonneg" href="def.integral-nonneg.html" title="非负函数的积分"><span class="mx">$\int g\,d\mu&lt;\infty$</span></a>。因此 <span class="mx">$\{g&gt;0\}$</span> 是可数个有限测度集的并，而 <span class="mx">$\{g&gt;0\}=\{f\ne0\}$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.signed-density-ac">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.measure-difference-signed.html">正测度之差构造符号测度</a> <span class="plus">+</span> <a href="thm.mct.html">单调收敛定理</a> <span class="plus">+</span> <a href="def.integral-over-set.html">集合上的积分</a> <span class="plus">+</span> <a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="plus">+</span> <a href="prop.finite-integral-consequences.html">积分有限的后果</a> <span class="plus">+</span> <a href="def.absolute-continuity.html">绝对连续</a> <span class="plus">+</span> <a href="def.complex-measure.html">复测度</a> <span class="plus">+</span> <a href="prop.integral-abs-ineq.html">积分绝对值不等式</a> <span class="arrow">⟹</span> <a href="prop.integral-gives-ac.html">积分给出绝对连续测度</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.signed-density-ac.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">正负部积分分别给出测度</div>
+<div data-conclusion="prop.integral-gives-ac"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mu$</span> 是正测度，<span class="mx">$f$</span> 为<a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]">扩展实值</a><a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>，<a class="pn-xlink" data-xlink="def.integral-nonneg" href="def.integral-nonneg.html" title="非负函数的积分"><span class="mx">$\int f^+\,d\mu$</span></a> 和 <a class="pn-xlink" data-xlink="def.integral-nonneg" href="def.integral-nonneg.html" title="非负函数的积分"><span class="mx">$\int f^-\,d\mu$</span></a> 至少一个有限。定义</p><div class="mx mx-d">$$\nu(E) := \int_E f d\mu$$</div><p>则 <span class="mx">$\nu$</span> 是<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>，且 <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续"><span class="mx">$\nu \ll  \mu$</span></a>。并且</p><p><span class="mx">$\nu$</span> 有限当且仅当 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$\int |f|\,d\mu&lt;\infty$</span></a>，即 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>等于一个实值 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$L^1(\mu)$</span></a> 函数。</p><p>若 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f\in L^1(\mu)$</span></a> 取复值，则同一公式定义一个<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>，它也关于 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续</a>。</p></div></div>
+  <div class="proof"><p>对任一<a class="pn-xlink" data-xlink="def.lplus" href="def.lplus.html" title="非负可测函数类">非负可测函数</a> <span class="mx">$h$</span>，不交并<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">示性函数</a>是有限部分和的递增极限。乘以 <span class="mx">$h$</span> 后应用<a class="pn-xlink" data-xlink="thm.mct" href="thm.mct.html" title="单调收敛定理">单调收敛定理</a>，得到 <a class="pn-xlink" data-xlink="def.integral-over-set" href="def.integral-over-set.html" title="集合上的积分"><span class="mx">$E\mapsto\int_E h\,d\mu$</span></a> 是正测度。由 <a class="pn-xlink" data-xlink="prop.nonnegative-integral-order" href="prop.nonnegative-integral-order.html" title="非负积分的单调性与零集不变性">非负积分的单调性与零集不变性</a>，它在 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a>上取零。对 <span class="mx">$f^+$</span> 和 <span class="mx">$f^-$</span> 分别应用，两测度至少一个有限，故相减给出<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>且关于 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续</a>。差测度有限当且仅当两个总质量都有限，即绝对值积分有限。此时 <span class="mx">$|f|=\infty$</span> 的集合为<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零测集</a>，在该集合上改取零即为实值可积代表元。反之，<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等不改变非负积分。</p><p>设 <span class="mx">$f\in L^1(\mu)$</span> 取复值，对实部和虚部分别应用已证结论，得到两个有限符号测度，它们都关于 <span class="mx">$\mu$</span> 绝对连续。按实部、虚部合并，<span class="mx">$\nu$</span> 可数可加，且在 <span class="mx">$\mu$</span> 零集上取零。对两两不交的 <span class="mx">$E_j$</span>，由 <a class="pn-xlink" data-xlink="prop.integral-abs-ineq" href="prop.integral-abs-ineq.html" title="积分绝对值不等式">积分绝对值不等式</a> 得</p><div class="mx mx-d">$$\sum_j|\nu(E_j)|\le\sum_j\int_{E_j}|f|\,d\mu\le\int|f|\,d\mu&lt;\infty,$$</div><p>所以级数<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，<span class="mx">$\nu$</span> 是<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.riemann-implies-lebesgue">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a> <span class="plus">+</span> <a href="thm.darboux-criterion.html">Darboux 判据</a> <span class="plus">+</span> <a href="thm.completion.html">测度完备化定理</a> <span class="plus">+</span> <a href="def.integral-simple.html">简单函数的积分</a> <span class="plus">+</span> <a href="def.integral-nonneg.html">非负函数的积分</a> <span class="plus">+</span> <a href="cor.integer-rational-countable.html">ℤ 与 ℚ 可数</a> <span class="arrow">⟹</span> <a href="prop.riemann-implies-lebesgue.html">Riemann 可积蕴含 Lebesgue 可积</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.riemann-implies-lebesgue.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Lebesgue 判据 <span class="mx">$\implies$</span> Riemann 积分是 Lebesgue 积分的特例</div>
+<div data-conclusion="prop.riemann-implies-lebesgue"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f : [a, b] \to \mathbb{R}$</span> 有界且 <a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.html" title="Riemann 可积">Riemann 可积</a>。则 <span class="mx">$f$</span> 关于 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>可测，且 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">Lebesgue 可积</a>，并且两个积分相等：</p><div class="mx mx-d">$$\int_{[a, b]} f\,\mathrm{d}m = \int_a^b f$$</div><p>反过来不成立：存在 Lebesgue 可积而 Riemann 不可积的函数（例如 Dirichlet 函数）。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a,b]$</span> 上有界且 <a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.html" title="Riemann 可积">Riemann 可积</a>。由 Lebesgue 判据，不连续点集 <span class="mx">$D$</span> 是<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零测集</a>。对任意<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U\subseteq\mathbb R$</span>，令 <span class="mx">$O$</span> 为 <span class="mx">$f^{-1}(U)$</span> 在区间内的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">相对内部</a>。属于<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>的每个连续点都属于 <span class="mx">$O$</span>，所以 <span class="mx">$f^{-1}(U)\setminus O\subseteq D$</span>。<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">相对开集</a>是 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel 集</a>，零测集的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>由 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>的完备性可测，故 <span class="mx">$f$</span> 可测。它的正负部都被有限区间上的常数控制，所以都可积。</p><p>设 <span class="mx">$a&lt;b$</span>，任取<a class="pn-xlink" data-xlink="def.partition" href="def.partition.html" title="分割">分割</a> <span class="mx">$P$</span>。在各闭子区间上取 <span class="mx">$f$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">下确界</a>与<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>，用这两组常数分别定义阶梯函数 <span class="mx">$\varphi,\psi$</span>。相邻两段的公共端点只分配给其中一段，这样处处有 <span class="mx">$\varphi\le f\le\psi$</span>。按各段的长度求和，两阶梯函数的 Lebesgue 积分分别为<a class="pn-xlink" data-xlink="def.darboux-sum" href="def.darboux-sum.html" title="上和与下和">下和</a>与<a class="pn-xlink" data-xlink="def.darboux-sum" href="def.darboux-sum.html" title="上和与下和">上和</a>。由积分的保序性，</p><div class="mx mx-d">$$L(f,P)\le\int_{[a,b]} f\,\mathrm dm\le U(f,P).$$</div><p>对左端取上确界、右端取下确界，<a class="pn-xlink" data-xlink="thm.darboux-criterion" href="thm.darboux-criterion.html" title="Darboux 判据">Darboux 判据</a>说明两者同为 <a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.html" title="Riemann 可积">Riemann 积分</a>，故两种积分相等。若 <span class="mx">$a=b$</span>，两者均为零。</p><p>反之，在 <span class="mx">$[0,1]$</span> 上<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>集的<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">示性函数</a> Lebesgue 积分为零，因为<a class="pn-xlink" data-xlink="cor.integer-rational-countable" href="cor.integer-rational-countable.html" title="ℤ 与 ℚ 可数">有理数集可数</a>。每段都含有理数与无理数，所以下和恒为零、上和恒为一，该函数不 Riemann 可积。</p></div>
+  <div class="edge-note"><p>这里用的是区间阶梯函数。写成各段互不相交的形式后，积分为 <a class="pn-xlink" data-xlink="def.integral-simple" href="def.integral-simple.html" title="简单函数的积分"><span class="mx">$\sum c_j m(E_j)$</span></a>，其中 <span class="mx">$m(E_j)$</span> 是第 <span class="mx">$j$</span> 段的长度。一般可测<a class="pn-xlink" data-xlink="def.integral-simple" href="def.integral-simple.html" title="简单函数的积分">简单函数</a>未必 <a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.html" title="Riemann 可积">Riemann 可积</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.integral-abs-ineq">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.integral-complex.html">复函数的积分</a> <span class="plus">+</span> <a href="prop.L1-vector-space.html">L¹ 是向量空间</a> <span class="arrow">⟹</span> <a href="prop.integral-abs-ineq.html">积分绝对值不等式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.integral-abs-ineq.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">旋转相位后比较实部</div>
+<div data-conclusion="prop.integral-abs-ineq"><strong>结论</strong><div lang="zh-CN"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。设 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f \in L^1(\mu)$</span></a>，则</p><div class="mx mx-d" data-mg-linked-tex="| \href{def.integral-complex.html}{\int f d\mu} | \le \href{def.integral-nonneg.html}{\int |f| d\mu}" data-mg-part-links="[{&quot;href&quot;:&quot;def.integral-complex.html&quot;,&quot;target&quot;:&quot;def.integral-complex&quot;},{&quot;href&quot;:&quot;def.integral-nonneg.html&quot;,&quot;target&quot;:&quot;def.integral-nonneg&quot;}]">$$| \int f d\mu | \le \int |f| d\mu$$</div></div></div>
+  <div class="proof"><p>若 <span class="mx">$\int f\,\mathrm{d}\mu = 0$</span> 则<strong>左边是 <span class="mx">$0$</span>、右边非负</strong>（<a class="pn-xlink" data-xlink="def.integral-nonneg" href="def.integral-nonneg.html" title="非负函数的积分"><span class="mx">$\int |f|$</span></a> 未必为 <span class="mx">$0$</span>：例如在单位区间上取 Lebesgue <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>，<span class="mx">$f = \chi_{[0,1/2]} - \chi_{(1/2,1]}$</span> 给 <span class="mx">$\int f = 0$</span>、<span class="mx">$\int |f| = 1$</span>）。否则——</p><ul><li><strong>实值</strong>：取 <span class="mx">$\alpha := \operatorname{sgn}\bigl(\int f\,\mathrm{d}\mu\bigr) \in \{\pm1\}$</span>，则 <span class="mx">$\alpha\int f = \bigl|\int f\bigr|$</span>，于是</li></ul><div class="mx mx-d">$$\Bigl|\int f\,\mathrm{d}\mu\Bigr| = \alpha\int f\,\mathrm{d}\mu = \int \alpha f\,\mathrm{d}\mu \le \int |f|\,\mathrm{d}\mu;$$</div><ul><li><strong>复值</strong>：取 <span class="mx">$\alpha := e^{-i\theta}$</span>，<span class="mx">$\theta := \arg\int f\,\mathrm{d}\mu$</span>。则 <span class="mx">$\alpha\int f = \bigl|\int f\bigr|$</span> 是<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>，由<a class="pn-xlink" data-xlink="def.integral-complex" href="def.integral-complex.html" title="复函数的积分">复积分的定义</a>及<a class="pn-xlink" data-xlink="prop.L1-vector-space" href="prop.L1-vector-space.html" title="L¹ 是向量空间">复积分的线性性</a>，</li></ul><div class="mx mx-d">$$\Bigl|\int f\,\mathrm{d}\mu\Bigr| = \int \alpha f\,\mathrm{d}\mu = \int \operatorname{Re}(\alpha f)\,\mathrm{d}\mu \le \int |\alpha f|\,\mathrm{d}\mu = \int|f|\,\mathrm{d}\mu,$$</div><p>中间那步用的是「<span class="mx">$u \le v$</span> 逐点 <span class="mx">$\implies \int u \le \int v$</span>」（实值情形）以及 <span class="mx">$\operatorname{Re}(z) \le |z|$</span>。<a class="pn-xlink" data-xlink="prop.L1-vector-space" href="prop.L1-vector-space.html" title="L¹ 是向量空间">实积分的保序性</a>来自线性性和非负函数的积分非负，对复积分的线性性则只需分别计算<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">实部</a>和虚部。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.L1-vector-space">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.nonnegative-integral-linearity.html">非负积分的可加性与齐次性</a> <span class="plus">+</span> <a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="plus">+</span> <a href="def.integral-real.html">扩充实值函数的积分</a> <span class="plus">+</span> <a href="def.integral-complex.html">复函数的积分</a> <span class="plus">+</span> <a href="prop.measurable-closure.html">可测函数的封闭性</a> <span class="plus">+</span> <a href="prop.integrability-criteria.html">正负部与实虚部的可积性判据</a> <span class="arrow">⟹</span> <a href="prop.L1-vector-space.html">L¹ 是向量空间</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.L1-vector-space.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由非负函数积分的可加性</div>
+<div data-conclusion="prop.L1-vector-space"><strong>结论</strong><div lang="zh-CN"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。设 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb K=\mathbb R$</span></a> 或 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a>。取同一标量域的<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">可积函数</a>的<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等类 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$L^1(\mu;\mathbb K)$</span></a>。逐点加法和数乘在<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">商</a>上良定义，使它成为 <span class="mx">$\mathbb K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>；积分是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性泛函</a>，即对 <span class="mx">$f,g\in L^1(\mu;\mathbb K)$</span> 及 <span class="mx">$a,b\in\mathbb K$</span>，</p><div class="mx mx-d">$$\int(af+bg)=a\int f+b\int g.$$</div><p>对于实值 <span class="mx">$f\le g$</span> 几乎处处，由 <a class="pn-xlink" data-xlink="prop.nonnegative-integral-order" href="prop.nonnegative-integral-order.html" title="非负积分的单调性与零集不变性"><span class="mx">$\int(g-f)\ge0$</span></a> 得 <span class="mx">$\int f\le\int g$</span>。</p></div></div>
+  <div class="proof"><p>取有限值可测代表。逐点三角不等式及<a class="pn-xlink" data-xlink="prop.nonnegative-integral-order" href="prop.nonnegative-integral-order.html" title="非负积分的单调性与零集不变性">非负积分的单调性</a>、<a class="pn-xlink" data-xlink="prop.nonnegative-integral-linearity" href="prop.nonnegative-integral-linearity.html" title="非负积分的可加性与齐次性">可加性与齐次性</a>给出</p><div class="mx mx-d">$$\int|af+bg|\le |a|\int|f|+|b|\int|g|&lt;\infty.$$</div><p>故<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">可积函数</a>对逐点<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性组合</a>封闭。先对实值函数证明积分线性。由正<a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分">负部</a>的定义，若 <span class="mx">$h=u-v$</span> 且 <span class="mx">$u,v$</span> 非负可积，则 <span class="mx">$u+h^-=v+h^+$</span>，对两边用<a class="pn-xlink" data-xlink="prop.nonnegative-integral-linearity" href="prop.nonnegative-integral-linearity.html" title="非负积分的可加性与齐次性">非负积分可加性</a>、消去有限量，得 <span class="mx">$\int h=\int u-\int v$</span>。写 <a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分"><span class="mx">$f=f^+-f^-$</span></a>、<a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分"><span class="mx">$g=g^+-g^-$</span></a>，通过交换<a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分">正负部分</a>吸收负系数，可将任意实线性组合表示成两个非负可积函数之差；利用上式及<a class="pn-xlink" data-xlink="prop.nonnegative-integral-linearity" href="prop.nonnegative-integral-linearity.html" title="非负积分的可加性与齐次性">非负积分齐次性</a>、可加性，得 <span class="mx">$\int(af+bg)=a\int f+b\int g$</span>。</p><p>复值时由实部、虚部的<a class="pn-xlink" data-xlink="prop.integrability-criteria" href="prop.integrability-criteria.html" title="正负部与实虚部的可积性判据">可积性判据</a>，分别应用实积分线性性得到加法和<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>倍的线性性；若 <a class="pn-xlink" data-xlink="def.integral-complex" href="def.integral-complex.html" title="复函数的积分"><span class="mx">$f=u+iv$</span></a>，则 <span class="mx">$if=-v+iu$</span>，由<a class="pn-xlink" data-xlink="def.integral-complex" href="def.integral-complex.html" title="复函数的积分">复积分定义</a> <a class="pn-xlink" data-xlink="def.integral-complex" href="def.integral-complex.html" title="复函数的积分"><span class="mx">$\int(if)=-\int v+i\int u=i\int f$</span></a>，因而对任意复标量均线性。若两代表<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等，正负部或实虚部的正负部也如此，由非负积分的<a class="pn-xlink" data-xlink="prop.nonnegative-integral-order" href="prop.nonnegative-integral-order.html" title="非负积分的单调性与零集不变性">零集不变性</a>，积分不变；逐点代数运算同样保持几乎处处相等，故均可下降到商。对实值 <span class="mx">$f\le g$</span> 几乎处处，<span class="mx">$g-f$</span> 几乎处处非负，积分非负，由线性性得实积分保序。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">32</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.integral41-49">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-complex.html">复函数的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义要求实部和虚部均可积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integrable-to-integrability-criteria">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integrability-criteria.html">正负部与实虚部的可积性判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用模的积分是否有限检验可积性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.thm.termwise-L1-integrable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.termwise-L1.html">L¹ 的逐项积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各项均可积，绝对值积分的级数收敛。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.thm.differentiate-under-integral-integrable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.differentiate-under-integral.html">交换极限/导数与积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设每个参数截面可积，控制函数也可积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-dct">
+  <div class="edge-line"><span class="edge-head"><a href="thm.dct.html">控制收敛定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>控制收敛定理假设函数列的各项与控制函数都属于 <span class="mx">$L^{1}$</span>，并推出几乎处处极限也属于 <span class="mx">$L^{1}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-L1-vectorspace">
+  <div class="edge-line"><span class="edge-head"><a href="prop.L1-vector-space.html">L¹ 是向量空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这条命题说 <span class="mx">$L^{1}$</span> 在代数上是个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-approx">
+  <div class="edge-line"><span class="edge-head"><a href="thm.approximation-L1.html">L¹ 里的逼近</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逼近定理是在 <span class="mx">$L^{1}$</span> 里说的（用的是 <span class="mx">$\int |f - \varphi |$</span> 这个量）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integrable-dominated-L1-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="cor.dominated-L1-convergence.html">可积控制下的几乎处处收敛蕴含 L¹ 收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>共同控制函数的绝对值积分有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-measure">
+  <div class="edge-line"><span class="edge-head"><a href="prop.L1-implies-measure.html">L¹ 收敛 ⟹ 依测度收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^{1}$</span> 收敛的定义里用到 <span class="mx">$\int |f_{n} - f|$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integrable-fubini-complete">
+  <div class="edge-line"><span class="edge-head"><a href="thm.fubini-complete.html">完备化上的 Fubini–Tonelli 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可积分支同时断言<a class="pn-xlink" data-xlink="def.section" href="def.section.html" title="截口">截口</a>几乎处处可积、两种内积分函数可积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-fubini">
+  <div class="edge-line"><span class="edge-head"><a href="thm.fubini-tonelli.html">Fubini 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Fubini 定理用的是 <span class="mx">$L^{1}(\mu \times \nu )$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integrable-rn-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.rn-derivative.html">Radon–Nikodym 导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>的密度要求属于 <span class="mx">$L^1(\mu)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integrable-integral-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-signed-measure.html">对符号测度与复测度的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>空间 <span class="mx">$L^1(|\nu|)$</span> 按正测度的可积函数定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integral-ac">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integral-gives-ac.html">积分给出绝对连续测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>当绝对值积分有限时，在 <span class="mx">$|f|=\infty$</span> 的零集上改取零即得实值可积代表元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-complex-rn">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rn-complex.html">复测度的 Radon–Nikodym</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复情形下密度必须是 <span class="mx">$L^{1}$</span> 的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integrable-maximal-theorem">
+  <div class="edge-line"><span class="edge-head"><a href="thm.maximal-theorem.html">极大定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>弱型估计要求函数在整个空间可积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-l1signed">
+  <div class="edge-line"><span class="edge-head"><a href="prop.L1-signed.html">L¹(ν) 与全变差</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以正测度 <span class="mx">$|\nu|$</span> 的通常可积性判定 <span class="mx">$L^1(|\nu|)$</span>；符号/<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>积分另有定义边。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-ftc">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ftc-lebesgue.html">微积分基本定理（Lebesgue 版）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>(b)(c) 里的 <span class="mx">$f$</span>、<span class="mx">$F'$</span> 都要求在 <span class="mx">$L^{1}$</span> 里。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-16">
+  <div class="edge-line"><span class="edge-head"><a href="ex.l1-dual-semifinite.html">半有限测度下 L∞ 不一定穷尽 L¹ 的对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被表示泛函定义在可积函数空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-31">
+  <div class="edge-line"><span class="edge-head"><a href="prop.bounded-functional-gives-lq.html">积分泛函的有界性判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求每个测试函数与 g 的乘积可积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integrable-to-linf-dual-strict">
+  <div class="edge-line"><span class="edge-head"><a href="ex.linf-dual-strict.html">单位区间上 L¹ 不能穷尽 L∞ 的对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示密度须属于按几乎处处相等取商的可积函数空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integrable-to-riemann-implies-lebesgue">
+  <div class="edge-line"><span class="edge-head"><a href="prop.riemann-implies-lebesgue.html">Riemann 可积蕴含 Lebesgue 可积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有界性和区间的有限测度保证绝对值的 Lebesgue 积分有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-integral-abs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integral-abs-ineq.html">积分绝对值不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>前提 <span class="mx">$f \in L^1(\mu)$</span> 就是<strong>可积</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-L1-support">
+  <div class="edge-line"><span class="edge-head"><a href="prop.L1-support-sigma-finite.html">L¹ 函数的支撑 σ-有限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>前提就是 <span class="mx">$f \in L^1(\mu)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-ac-integral">
+  <div class="edge-line"><span class="edge-head"><a href="cor.ac-integral-continuity.html">积分的绝对连续性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>前提 <span class="mx">$f \in L^1(\mu)$</span>；积分 <span class="mx">$\int_E f$</span> 要可积才有意义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-integrals-equal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integrals-equal-iff.html">何时两个函数积分处处相同</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>前提 <span class="mx">$f, g \in L^1(\mu)$</span> 说的是两个函数都<strong>可积</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-linf">
+  <div class="edge-line"><span class="edge-head"><a href="thm.linf-properties.html">L^∞ 的性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><strong>(a)</strong> 里出现的 <span class="mx">$f \in L^1$</span> 就是<strong>可积</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-nbv-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论 <span class="mx">$F' \in L^1(m)$</span> 说的是<strong>可积</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-integral-is-ac-nbv">
+  <div class="edge-line"><span class="edge-head"><a href="cor.integral-is-ac-nbv.html">积分得到的函数绝对连续且规范有界变差</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><strong>(1)</strong> 的前提 <span class="mx">$f \in L^1(m)$</span> 是<strong>可积</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.integrable-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.convergence-modes.html">五种收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^1$</span> 收敛是 <span class="mx">$\int |f_n - f| \to 0$</span>，用到<strong>可积</strong>这个概念。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.integrable-locally-integrable">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-integrable.html">局部可积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据 <span class="mx">$\int_K |f| &lt; \infty$</span> 与 <span class="mx">$L^1$</span> 的可积判据同源，只是把整个空间换成有界可测集 <span class="mx">$K$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-schwartz-integrable-bounded">
+  <div class="edge-line"><span class="edge-head"><a href="lem.schwartz-integrable-bounded.html">Schwartz 函数有界且可积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个加权导数的绝对值都有有限的 Lebesgue 积分。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">9</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.integral41-14">
+  <div class="edge-line"><span class="edge-head"><a href="def.measure.html">测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以模关于该<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>的积分是否有限判定可积性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-37">
+  <div class="edge-line"><span class="edge-head"><a href="def.measurable-function.html">可测函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可积性量化可测实值或复值函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-38">
+  <div class="edge-line"><span class="edge-head"><a href="def.extended-real.html">扩充实数 [−∞,+∞]</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>备注允许扩充实函数并按有限的可测代表处理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-39">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-real.html">扩充实值函数的积分</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正负部判据与扩充实函数的可积语境。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ae-integrable">
+  <div class="edge-line"><span class="edge-head"><a href="def.ae.html">几乎处处</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数按<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等取商。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lplus-integrable">
+  <div class="edge-line"><span class="edge-head"><a href="def.lplus.html">非负可测函数类</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可积 <span class="mx">$\iff \int |f| &lt; \infty$</span>，而 <span class="mx">$|f| \in L^{+}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-integrable">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-set.html">商集与等价类</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^1$</span> 的元素不是函数本身，而是<strong>函数在 a.e. 相等下的等价类</strong> —— 后面 <span class="mx">$L^p$</span>、RN 导数用的是同一个手法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nonneg-integral-integrable">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-nonneg.html">非负函数的积分</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可积性判据 <span class="mx">$\int |f| &lt; \infty$</span> 用到模函数的非负积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.integral-complex-integrable">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>此处的可积函数允许取<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>值，以模的非负积分检验可积性。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudi Weikard, Real Analysis, MA 645/646 (2024), §§1.2.3, 1.4.6, pp. 5, 8</li><li>Folland, Real Analysis, §2.3</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">控制收敛要什么条件</span><span class="also">也看 <a href="thm.dct.html">控制收敛定理</a>、<a href="def.lplus.html">非负可测函数类</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.lplus.html">非负可测函数类</a><span class="lay">layer 20</span></li><li><a href="def.integral-simple.html">简单函数的积分</a><span class="lay">layer 21</span></li><li><a href="def.integral-nonneg.html">非负函数的积分</a><span class="lay">layer 22</span></li><li><a href="def.integral-real.html">扩充实值函数的积分</a><span class="lay">layer 23</span></li><li><a href="def.integral-complex.html">复函数的积分</a><span class="lay">layer 25</span></li><li><a href="def.integral-over-set.html">集合上的积分</a><span class="lay">layer 26</span></li><li><a href="prop.simple-integral-props.html">简单函数积分的性质</a><span class="lay">layer 27</span></li><li><a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a><span class="lay">layer 28</span></li><li><a href="prop.finite-integral-consequences.html">积分有限的后果</a><span class="lay">layer 29</span></li><li><a href="prop.integral-zero-iff.html">积分为零 ⟺ 几乎处处为零</a><span class="lay">layer 29</span></li><li><a href="thm.mct.html">单调收敛定理</a><span class="lay">layer 29</span></li><li><a href="cor.mct-ae.html">单调收敛定理（几乎处处版本）</a><span class="lay">layer 30</span></li><li><a href="lem.fatou.html">Fatou 引理</a><span class="lay">layer 30</span></li><li><a href="prop.L1-support-sigma-finite.html">L¹ 函数的支撑 σ-有限</a><span class="lay">layer 30</span></li><li><a href="prop.nonnegative-integral-linearity.html">非负积分的可加性与齐次性</a><span class="lay">layer 30</span></li><li><a href="cor.fatou.html">Fatou 的推论</a><span class="lay">layer 31</span></li><li><a href="prop.integrability-criteria.html">正负部与实虚部的可积性判据</a><span class="lay">layer 31</span></li><li><a href="thm.termwise-integration.html">逐项积分</a><span class="lay">layer 31</span></li><li><a href="prop.L1-vector-space.html">L¹ 是向量空间</a><span class="lay">layer 32</span></li><li><a href="prop.integral-abs-ineq.html">积分绝对值不等式</a><span class="lay">layer 33</span></li><li><a href="prop.integrals-equal-iff.html">何时两个函数积分处处相同</a><span class="lay">layer 33</span></li><li><a href="thm.approximation-L1.html">L¹ 里的逼近</a><span class="lay">layer 33</span></li><li><a href="thm.dct.html">控制收敛定理</a><span class="lay">layer 33</span></li><li><a href="thm.differentiate-under-integral.html">交换极限/导数与积分</a><span class="lay">layer 34</span></li><li><a href="thm.termwise-L1.html">L¹ 的逐项积分</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.integrable">在星图里打开「可积 / L¹」</a>　·　
+      <a href="../browse/analysis.integral.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.integrable.md">Markdown 原文</a>　·　
+      <a href="def.integrable.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.integrable</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>帧丛：把向量丛变成主 \mathrm{GL}(k)-丛（Frame Bundle） · 数学星图 MathGalaxy</title>
+<meta name="description" content="向量丛的纤维有指定的零向量，却通常没有指定的有序基。帧丛收集每个点上所有可能的有序基，使每条纤维成为一个右挠集。 设 π : E → M 是秩 k 的光滑实向量丛。帧丛 Fr(E) → M 在 p 处的纤维由 Ep 的所有有序基组成。以标准基的像标识线性同构，可写成 Fr(E)p=Isomathbb R(math… · English: Frame Bundle">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.frame-bundle.html">
+<link rel="alternate" type="text/markdown" href="def.frame-bundle.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.frame-bundle.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.frame-bundle.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.frame-bundle.html">
+<link rel="alternate" hreflang="x-default" href="def.frame-bundle.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="帧丛：把向量丛变成主 \mathrm{GL}(k)-丛（Frame Bundle） · 数学星图 MathGalaxy">
+<meta property="og:description" content="向量丛的纤维有指定的零向量，却通常没有指定的有序基。帧丛收集每个点上所有可能的有序基，使每条纤维成为一个右挠集。 设 π : E → M 是秩 k 的光滑实向量丛。帧丛 Fr(E) → M 在 p 处的纤维由 Ep 的所有有序基组成。以标准基的像标识线性同构，可写成 Fr(E)p=Isomathbb R(math… · English: Frame Bundle">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.frame-bundle.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.frame-bundle.html#concept","name":"帧丛","alternateName":"Frame Bundle","description":"向量丛的纤维有指定的零向量，却通常没有指定的有序基。帧丛收集每个点上所有可能的有序基，使每条纤维成为一个右挠集。 设 π : E → M 是秩 k 的光滑实向量丛。帧丛 Fr(E) → M 在 p 处的纤维由 Ep 的所有有序基组成。以标准基的像标识线性同构，可写成 Fr(E)p=Isomathbb R(math…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.frame-bundle.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.frame-bundle","keywords":"定义, 微分几何, 帧丛, 主丛, 向量丛"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"丛的示性类","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.characteristic.html"},{"@type":"ListItem","position":4,"name":"帧丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.frame-bundle.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.characteristic.html">丛的示性类</a><span class="sep">›</span><span aria-current="page">帧丛</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.frame-bundle.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>帧丛<span class="en" lang="en">Frame Bundle</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.frame-bundle">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.frame-bundle.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">帧丛：把向量丛变成主 <span class="mx">$\mathrm{GL}(k)$</span>-丛</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 28</li><li>微分几何</li><li>丛的示性类</li></ul>
+    <p class="idline"><code>def.frame-bundle</code> · 定义 · 微分几何 · 帧丛 · 主丛 · 向量丛</p>
+    <p class="aka"><span class="aka-k">又称</span>帧丛</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>的纤维有指定的零向量，却通常没有指定的<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">有序基</a>。帧丛收集每个点上所有可能的有序基，使每条纤维成为一个<a class="pn-xlink" data-xlink="def.torsor" href="def.torsor.html" title="群挠集">右挠集</a>。</p><p>设 <span class="mx">$\pi : E \to M$</span> 是秩 <span class="mx">$k$</span> 的光滑实向量丛。<strong>帧丛</strong> <span class="mx">$\mathrm{Fr}(E) \to M$</span> 在 <span class="mx">$p$</span> 处的纤维由 <span class="mx">$E_p$</span> 的所有有序基组成。以标准基的像标识<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，可写成</p><a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构"><div class="mx mx-d">$$\mathrm{Fr}(E)_p=\operatorname{Iso}_{\mathbb R}(\mathbb R^k,E_p).$$</div></a><p>各纤维的不交并给出 <span class="mx">$\mathrm{Fr}(E) := \bigsqcup_{p} \mathrm{Fr}(E)_{p}$</span>，投影取「忘记基、只留 <span class="mx">$p$</span>」。</p><p><strong>结构</strong>：<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵"><span class="mx">$\mathrm{GL}(k,\mathbb{R})$</span></a> 在右侧自由作用（换一组基就是右乘一个<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a> <span class="mx">$A$</span>），</p><div class="mx mx-d">$$(e_{1}, \ldots, e_{k})\cdot A := \Bigl(\sum_{i} e_{i}A_{i1}, \ldots, \sum_{i} e_{i}A_{ik}\Bigr) ,$$</div><p>用向量丛<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">平凡化</a>诱导的帧坐标赋予光滑结构，具体换图及<a class="pn-xlink" data-xlink="def.principal-bundle" href="def.principal-bundle.html" title="主丛">主丛</a>性质见 <a class="pn-xlink" data-xlink="prop.frame-associated-equivalence" href="prop.frame-associated-equivalence.html" title="帧丛与标准表示配丛互逆">帧丛与标准表示配丛互逆</a>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.frame-associated-equivalence.html">帧丛与标准表示配丛互逆</a></section>
+<section class="sec notes"><h2>说明</h2><p>选定局部帧就能写出主丛的转移函数，见 <a class="pn-xlink" data-xlink="prop.principal-bundle-transitions" href="prop.principal-bundle-transitions.html" title="主丛的转移函数">主丛的转移函数</a>。取单位正交帧的构造见 <a class="pn-xlink" data-xlink="prop.structure-group-associated" href="prop.structure-group-associated.html" title="由转移函数粘合主丛">由转移函数粘合主丛</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.en.html" title="Vector Bundle">vector bundle</a> fiber has a distinguished zero vector but generally no distinguished <a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.en.html" title="coordinates">ordered basis</a>. The frame bundle collects all <a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.en.html" title="coordinates">ordered bases</a> at each point, making every fiber a right torsor.</p><p>Let <span class="mx">$\pi : E \to M$</span> be a <a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.en.html" title="Vector Bundle">smooth real vector bundle</a> of rank <span class="mx">$k$</span>. The fiber of its <strong>frame bundle</strong> <span class="mx">$\mathrm{Fr}(E) \to M$</span> at <span class="mx">$p$</span> consists of all ordered bases of <span class="mx">$E_p$</span>. Identifying a linear isomorphism by the images of the <a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.en.html" title="coordinates">standard basis</a>, write</p><a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.en.html" title="linear isomorphism"><div class="mx mx-d">$$\mathrm{Fr}(E)_p=\operatorname{Iso}_{\mathbb R}(\mathbb R^k,E_p).$$</div></a><p>The disjoint union of the fibers gives <span class="mx">$\mathrm{Fr}(E) := \bigsqcup_{p} \mathrm{Fr}(E)_{p}$</span>, whose projection forgets the basis and retains only <span class="mx">$p$</span>.</p><p><strong>Structure:</strong> <a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.en.html" title="invertible matrix"><span class="mx">$\mathrm{GL}(k,\mathbb{R})$</span></a> acts freely on the right (changing basis amounts to right multiplication by an invertible matrix <span class="mx">$A$</span>):</p><div class="mx mx-d">$$(e_{1}, \ldots, e_{k})\cdot A := \Bigl(\sum_{i} e_{i}A_{i1}, \ldots, \sum_{i} e_{i}A_{ik}\Bigr) ,$$</div><p>Equip the bundle with a smooth structure using frame coordinates induced by vector bundle trivializations. For transition functions and the principal bundle property, see <a class="pn-xlink" data-xlink="prop.frame-associated-equivalence" href="prop.frame-associated-equivalence.en.html" title="Frame bundles and associated vector bundles are inverse constructions">Frame bundles and associated vector bundles are inverse constructions</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Choosing local frames determines the transition functions of the principal bundle; see <a class="pn-xlink" data-xlink="prop.principal-bundle-transitions" href="prop.principal-bundle-transitions.en.html" title="Transition functions of principal bundles">Transition functions of principal bundles</a>. For the construction using orthonormal frames, see <a class="pn-xlink" data-xlink="prop.structure-group-associated" href="prop.structure-group-associated.en.html" title="Gluing principal bundles from transition functions">Gluing principal bundles from transition functions</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.frame-associated-equivalence">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.associated-bundle-sections.html">配丛的局部平凡化与截面</a> <span class="plus">+</span> <a href="prop.structure-group-associated.html">由转移函数粘合主丛</a> <span class="plus">+</span> <a href="def.principal-bundle.html">主丛</a> <span class="arrow">⟹</span> <a href="prop.frame-associated-equivalence.html">帧丛与标准表示配丛互逆</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.frame-associated-equivalence.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用帧的求值映射还原原丛</div>
+<div data-conclusion="prop.frame-associated-equivalence"><strong>结论</strong><div lang="zh-CN"><p>固定底流形和 <span class="mx">$G=\mathrm{GL}(k,\mathbb R)$</span>。秩 <span class="mx">$k$</span> 实<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a> <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.frame-bundle" href="def.frame-bundle.html" title="帧丛">帧丛</a>为主 <span class="mx">$G$</span>-丛，维数为 <span class="mx">$\dim M+k^2$</span>。对主 <span class="mx">$G$</span>-丛 <span class="mx">$P$</span> 及标准表示有<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a></p><div class="mx mx-d">$$\mathrm{Fr}(E)\times_G\mathbb R^k\simeq E,\qquad P\simeq\mathrm{Fr}(P\times_G\mathbb R^k).$$</div><p>这里两类丛的映射均取覆盖底空间恒等映射的丛同构。</p></div></div>
+  <div class="proof"><p>把同一点上的<a class="pn-xlink" data-xlink="def.frame-bundle" href="def.frame-bundle.html" title="帧丛">帧</a>看成<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a> <span class="mx">$u,v$</span>，则 <span class="mx">$uA=v$</span> 的唯一解为 <span class="mx">$A=u^{-1}v$</span>，所以每条纤维确实是<a class="pn-xlink" data-xlink="def.torsor" href="def.torsor.html" title="群挠集">右挠集</a>。在<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>坐标中帧是<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a> <span class="mx">$A$</span>，换图为 <span class="mx">$A_i=g_{ij}A_j$</span>，与右乘交换。这正是 <a class="pn-xlink" data-xlink="prop.structure-group-associated" href="prop.structure-group-associated.html" title="由转移函数粘合主丛">由转移函数粘合主丛</a> 中以左乘粘合所得<a class="pn-xlink" data-xlink="def.principal-bundle" href="def.principal-bundle.html" title="主丛">主丛</a>的坐标，故帧坐标给出光滑结构和主丛<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">平凡化</a>，维数由可逆矩阵集为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>得到。第一同构取 <span class="mx">$[u,v]\mapsto u(v)$</span>，因 <span class="mx">$(ug)(g^{-1}v)=u(v)$</span> 而良定义，局部逆为 <span class="mx">$w\mapsto[s_i(b),w_i]$</span>。第二同构取 <span class="mx">$u\mapsto(v\mapsto[u,v])$</span>，在 <span class="mx">$u=s_i(b)g$</span> 的坐标中就是矩阵 <span class="mx">$g$</span>，故为光滑右等变同构。向量丛同构将帧送到复合帧，主丛同构作用于<a class="pn-xlink" data-xlink="def.associated-bundle" href="def.associated-bundle.html" title="配丛">配丛</a>的第一分量，代入两公式即验证自然性。一般线性丛映射可能将帧送到线性相关组。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.prop-frame-associated-equivalence-frame-bundle">
+  <div class="edge-line"><span class="edge-head"><a href="prop.frame-associated-equivalence.html">帧丛与标准表示配丛互逆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个标架把标准坐标向量送到相应纤维，给出恢复原<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>的同构。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.frame-bundle-uses-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.vs.html">代数基</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>帧是纤维的有序基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.frame-bundle-uses-invertible-matrix">
+  <div class="edge-line"><span class="edge-head"><a href="def.invertible-matrix.html">可逆矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>换基给出一般线性群的右作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.frame-bundle-uses-torsor">
+  <div class="edge-line"><span class="edge-head"><a href="def.torsor.html">群挠集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>帧丛的每条纤维带有换基矩阵的自由传递右作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.frame-bundle-uses-linear-isomorphism">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-isomorphism.html">线性同构</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一组有序基指定从标准<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>到该纤维的<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fr-vector">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle.html">向量丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>的帧丛在每点的纤维由该点<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的所有有序基组成，无需预先选取全局标架。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fr-principal">
+  <div class="edge-line"><span class="edge-head"><a href="def.principal-bundle.html">主丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>换基矩阵的右作用与帧坐标给出的平凡化，使帧丛成为主 <span class="mx">$\mathrm{GL}(k,\mathbb R)$</span>-丛。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fr-localt">
+  <div class="edge-line"><span class="edge-head"><a href="def.local-trivialization.html">局部平凡化</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>帧丛的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>来自<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>的局部平凡化（<span class="mx">$U \times \mathrm{GL}(k)$</span>）。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Tu, Differential Geometry</li><li>Kobayashi–Nomizu, Foundations of Differential Geometry</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">17 个</span></h2><ul class="sibs"><li><a href="def.principal-bundle.html">主丛</a><span class="lay">layer 27</span></li><li><a href="def.associated-bundle.html">配丛</a><span class="lay">layer 28</span></li><li><a href="prop.principal-bundle-transitions.html">主丛的转移函数</a><span class="lay">layer 28</span></li><li><a href="def.characteristic-class.html">示性类</a><span class="lay">layer 29</span></li><li><a href="prop.associated-bundle-sections.html">配丛的局部平凡化与截面</a><span class="lay">layer 29</span></li><li><a href="def.chern-class.html">陈类</a><span class="lay">layer 30</span></li><li><a href="def.structure-group.html">结构群</a><span class="lay">layer 30</span></li><li><a href="def.vector-bundle-connection.html">向量丛上的联络与曲率</a><span class="lay">layer 31</span></li><li><a href="thm.bundle-classification.html">丛的分类</a><span class="lay">layer 31</span></li><li><a href="thm.splitting-principle.html">分裂原理</a><span class="lay">layer 34</span></li><li><a href="prop.euler-top-chern.html">复定向下的顶陈类</a><span class="lay">layer 35</span></li><li><a href="prop.structure-group-associated.html">由转移函数粘合主丛</a><span class="lay">layer 35</span></li><li><a href="prop.frame-associated-equivalence.html">帧丛与标准表示配丛互逆</a><span class="lay">layer 36</span></li><li><a href="thm.chern-weil.html">陈–Weil 同态</a><span class="lay">layer 38</span></li><li><a href="thm.chern-curvature-comparison.html">陈类的曲率代表</a><span class="lay">layer 42</span></li><li><a href="prop.chern-class-line-bundle.html">线丛的陈类计算</a><span class="lay">layer 43</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.frame-bundle">在星图里打开「帧丛」</a>　·　
+      <a href="../browse/diffgeom.characteristic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.frame-bundle.md">Markdown 原文</a>　·　
+      <a href="def.frame-bundle.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.frame-bundle</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

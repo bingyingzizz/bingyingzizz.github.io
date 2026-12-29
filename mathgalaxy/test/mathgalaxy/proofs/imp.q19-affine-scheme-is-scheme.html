@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>直接验证较一般定义的全部条件 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：仿射概形 + 概形 ⟹ 仿射概形是概形。按 def.affine-scheme，仿射概形是某个交换环仿射谱的局部环空间同构像。取整个空间为自己的仿射开邻域，它覆盖所有点；所以每点都有仿射开邻域，满足 def.scheme 的定义。空空间没有点，条件仍成立。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.q19-affine-scheme-is-scheme.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analytic.adic.html#proofs">adic 空间</a><span class="sep">›</span><span aria-current="page">imp.q19-affine-scheme-is-scheme</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.q19-affine-scheme-is-scheme</code></p>
+  <h1>直接验证较一般定义的全部条件</h1>
+  <p class="pf-rel big"><a href="../nodes/def.affine-scheme.html">仿射概形</a> <span class="op">+</span> <a href="../nodes/def.scheme.html">概形</a> <span class="op">⟹</span> <a href="../nodes/prop.q19-affine-scheme-is-scheme.html">仿射概形是概形</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.affine-scheme.html">仿射概形</a> <span class="an-en" lang="en">Affine schemes</span> <code>def.affine-scheme</code>
+  <div class="an-stm"><p>若<a class="pn-xlink" data-xlink="def.locally-ringed-space" href="../nodes/def.locally-ringed-space.html" title="局部环空间">局部环空间</a> <span class="mx">$(X,\mathcal O_X)$</span> 与某个含幺交换环 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.affine-spectrum" href="../nodes/def.affine-spectrum.html" title="仿射谱">仿射谱</a> <span class="mx">$\operatorname{Spec}R$</span> 作为局部环空间同构，称 <span class="mx">$(X,\mathcal O_X)$</span> 为<strong>仿射概形</strong>。允许 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">零环</a>，此时谱为空概形。仿射概形之间的态射是局部环空间的态射。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.scheme.html">概形</a> <span class="an-en" lang="en">Schemes</span> <code>def.scheme</code>
+  <div class="an-stm"><p>若<a class="pn-xlink" data-xlink="def.locally-ringed-space" href="../nodes/def.locally-ringed-space.html" title="局部环空间">局部环空间</a> <span class="mx">$X$</span> 中每个点都有一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$U$</span>，使 <span class="mx">$U$</span> 连同限制到其上的<a class="pn-xlink" data-xlink="def.ringed-space" href="../nodes/def.ringed-space.html" title="环空间">结构层</a>是<a class="pn-xlink" data-xlink="def.affine-scheme" href="../nodes/def.affine-scheme.html" title="仿射概形">仿射概形</a>，就称 <span class="mx">$X$</span> 为<strong>概形</strong>，称这样的 <span class="mx">$U$</span> 为<a class="pn-xlink" data-xlink="def.affine-scheme" href="../nodes/def.affine-scheme.html" title="仿射概形">仿射开集</a>。概形之间的态射就是局部环空间的态射。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.q19-affine-scheme-is-scheme.html">仿射概形是概形</a> <span class="an-en" lang="en">Affine schemes are schemes</span> <code>prop.q19-affine-scheme-is-scheme</code>
+  <div class="an-stm"><div data-conclusion="prop.q19-affine-scheme-is-scheme"><div lang="zh-CN"><p>每个仿射概形都是概形，包括零环对应的空概形。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.q19-affine-scheme-is-scheme"><strong>Conclusion</strong><div lang="en"><p>Every affine scheme is a scheme, including the empty scheme corresponding to the zero ring.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Directly verify all conditions of the more general definition</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.affine-scheme" href="../nodes/def.affine-scheme.en.html" title="Affine scheme">Affine scheme</a>, an affine scheme is the image of the affine spectrum of a commutative ring under an isomorphism of locally ringed spaces. The whole space is an affine open neighborhood of itself, covering all points; thus every point has an affine open neighborhood, satisfying the definition of <a class="pn-xlink" data-xlink="def.scheme" href="../nodes/def.scheme.en.html" title="Scheme">Scheme</a>. The empty space has no points, so the condition still holds.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.affine-scheme" href="../nodes/def.affine-scheme.html" title="仿射概形">仿射概形</a>，仿射概形是某个交换环仿射谱的局部环空间同构像。取整个空间为自己的仿射开邻域，它覆盖所有点；所以每点都有仿射开邻域，满足 <a class="pn-xlink" data-xlink="def.scheme" href="../nodes/def.scheme.html" title="概形">概形</a> 的定义。空空间没有点，条件仍成立。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.q19-affine-scheme-is-scheme">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.q19-affine-scheme-is-scheme.html#e-imp.q19-affine-scheme-is-scheme">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analytic.adic.html#proofs">adic 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.q19-affine-scheme-is-scheme.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

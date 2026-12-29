@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>验证固定一点的元素对乘逆元封闭 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：群作用 + 子群判据 + 稳定子 ⟹ 稳定子是子群。由群作用公理和稳定子的定义， e· x=x 知 Gx 非空。若 g,h∈ Gx ，则 h^-1· x=h^-1·(h· x)=x ，故 (gh^-1)· x=g· x=x 。由子群判据即得结论。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.stabilizer-subgroup.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.group-action.html#proofs">群作用与置换</a><span class="sep">›</span><span aria-current="page">imp.stabilizer-subgroup</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.stabilizer-subgroup</code></p>
+  <h1>验证固定一点的元素对乘逆元封闭</h1>
+  <p class="pf-rel big"><a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/prop.subgroup-test.html">子群判据</a> <span class="op">+</span> <a href="../nodes/def.stabilizer.html">稳定子</a> <span class="op">⟹</span> <a href="../nodes/prop.stabilizer-subgroup.html">稳定子是子群</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-action.html">群作用</a> <span class="an-en" lang="en">Group action</span> <code>def.group-action</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a> <span class="mx">$G$</span> 在集合 <span class="mx">$X$</span> 上的<strong>左作用</strong>是<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a> <span class="mx">$G\times X\to X$</span>，记作 <span class="mx">$(g,x)\mapsto g\cdot x$</span>，使得对每个 <span class="mx">$x\in X$</span> 和所有 <span class="mx">$g,h\in G$</span> 有</p><div class="mx mx-d">$$e\cdot x=x,\qquad (gh)\cdot x=g\cdot(h\cdot x).$$</div><p><strong>右作用</strong>写作 <span class="mx">$X\times G\to X,\ (x,g)\mapsto x\cdot g$</span>，满足</p><div class="mx mx-d">$$x\cdot e=x,\qquad (x\cdot g)\cdot h=x\cdot(gh).$$</div><p>例如，群在自身上的右乘就是右作用。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.subgroup-test.html">子群判据</a> <span class="an-en" lang="en">Subgroup criterion</span> <code>prop.subgroup-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a>，<span class="mx">$H\subseteq G$</span>。则 <a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群"><span class="mx">$H\le G$</span></a> 当且仅当 <span class="mx">$H\ne\emptyset$</span> 且对所有 <span class="mx">$a,b\in H$</span> 有 <span class="mx">$ab^{-1}\in H$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.stabilizer.html">稳定子</a> <span class="an-en" lang="en">Stabilizer</span> <code>def.stabilizer</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a> <span class="mx">$G$</span> 作用在集合 <span class="mx">$X$</span> 上时，点 <span class="mx">$x$</span> 的<strong>稳定子</strong>是 <span class="mx">$G_x=\operatorname{Stab}(x)=\{g\in G:g\cdot x=x\}$</span>。作用的<strong>核</strong>是 <span class="mx">$\bigcap_{x\in X}G_x$</span>。当 <span class="mx">$X$</span> 为<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>时，这个空<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">交集</a>取为 <span class="mx">$G$</span>。所有稳定子都平凡时，称作用<strong>自由</strong>。核平凡时，称作用<strong>忠实</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.stabilizer-subgroup.html">稳定子是子群</a> <span class="an-en" lang="en">Stabilizers are subgroups</span> <code>prop.stabilizer-subgroup</code>
+  <div class="an-stm"><div data-conclusion="prop.stabilizer-subgroup"><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a> <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.group-action" href="../nodes/def.group-action.html" title="群作用">作用于</a>集合 <span class="mx">$X$</span>。对任意 <span class="mx">$x\in X$</span>，都有 <span class="mx" data-mg-linked-tex="\href{../nodes/def.stabilizer.html}{G_x}\le G" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$G_x\le G$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.stabilizer-subgroup"><strong>Conclusion</strong><div lang="en"><p>Let a <a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.en.html" title="group">group</a> <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.group-action" href="../nodes/def.group-action.en.html" title="group action">act on</a> a set <span class="mx">$X$</span>. For every <span class="mx">$x\in X$</span> we have <span class="mx" data-mg-linked-tex="\href{../nodes/def.stabilizer.en.html}{G_x}\le G" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.stabilizer.en.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$G_x\le G$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Verify closure of the elements fixing a point under multiplication by an inverse</h3><div class="proof" lang="en"><p>By the <a class="pn-xlink" data-xlink="def.group-action" href="../nodes/def.group-action.en.html" title="group action">group action</a> axioms and the definition of the <a class="pn-xlink" data-xlink="def.stabilizer" href="../nodes/def.stabilizer.en.html" title="stabilizer">stabilizer</a>, <span class="mx">$e\cdot x=x$</span> shows that <span class="mx">$G_x$</span> is nonempty. If <span class="mx">$g,h\in G_x$</span>, then <span class="mx">$h^{-1}\cdot x=h^{-1}\cdot(h\cdot x)=x$</span>, so <span class="mx">$(gh^{-1})\cdot x=g\cdot x=x$</span>. The <a class="pn-xlink" data-xlink="prop.subgroup-test" href="../nodes/prop.subgroup-test.en.html" title="Subgroup criterion">subgroup criterion</a> gives the result.</p></div><div class="proof" lang="en"><p>Let a <a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.en.html" title="group">group</a> <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.group-action" href="../nodes/def.group-action.en.html" title="group action">act on</a> a set <span class="mx">$X$</span>. For every <span class="mx">$x\in X$</span> we have <span class="mx" data-mg-linked-tex="\href{../nodes/def.stabilizer.en.html}{G_x}\le G" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.stabilizer.en.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$G_x\le G$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由<a class="pn-xlink" data-xlink="def.group-action" href="../nodes/def.group-action.html" title="群作用">群作用公理</a>和<a class="pn-xlink" data-xlink="def.stabilizer" href="../nodes/def.stabilizer.html" title="稳定子">稳定子</a>的定义，<span class="mx">$e\cdot x=x$</span> 知 <span class="mx">$G_x$</span> 非空。若 <span class="mx">$g,h\in G_x$</span>，则 <span class="mx">$h^{-1}\cdot x=h^{-1}\cdot(h\cdot x)=x$</span>，故 <span class="mx">$(gh^{-1})\cdot x=g\cdot x=x$</span>。由<a class="pn-xlink" data-xlink="prop.subgroup-test" href="../nodes/prop.subgroup-test.html" title="子群判据">子群判据</a>即得结论。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>设<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a> <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.group-action" href="../nodes/def.group-action.html" title="群作用">作用于</a>集合 <span class="mx">$X$</span>。对任意 <span class="mx">$x\in X$</span>，都有 <span class="mx" data-mg-linked-tex="\href{../nodes/def.stabilizer.html}{G_x}\le G" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.stabilizer.html&quot;,&quot;target&quot;:&quot;def.stabilizer&quot;}]">$G_x\le G$</span>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.stabilizer-subgroup">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.stabilizer-subgroup.html#e-imp.stabilizer-subgroup">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.group-action.html#proofs">群作用与置换 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.stabilizer-subgroup.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

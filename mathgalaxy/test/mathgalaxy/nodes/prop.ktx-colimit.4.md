@@ -1,0 +1,5 @@
+# kX 是紧空间的余极限　`prop.ktx-colimit`　·　续页（第 4 页）
+[在星图里打开](../#n=prop.ktx-colimit)　·　第 1 页 [nodes/prop.ktx-colimit.md](./prop.ktx-colimit.md)　·　上一页 [nodes/prop.ktx-colimit.3.md](./prop.ktx-colimit.3.md)
+
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.k-topology`](../nodes/def.k-topology.md) k-开、k-闭与 k-拓扑：用到了定义 k-开、k-闭与 k-拓扑　[proofs/def-dep.ktx-colimit-ktopo.md](../proofs/def-dep.ktx-colimit-ktopo.md)

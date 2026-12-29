@@ -1,0 +1,6 @@
+# dep.measure-space-fubini-tonelli
+`dep.measure-space-fubini-tonelli` · 定义引用 · strong 边 · 根 `../`
+
+`def.sigma-finite-measure` σ-有限测度 → `thm.fubini-tonelli` Fubini 定理
+
+两因子均假定为 $\sigma$-有限测度空间。

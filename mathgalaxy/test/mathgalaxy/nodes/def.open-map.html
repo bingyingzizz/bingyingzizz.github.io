@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开映射（Open maps） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X,Y 是拓扑空间， f:X→ Y 是映射。若 X 中每个开集的像都是 Y 中的开集，就称 f 是开映射。 定义不预设 f 连续。连续性考察原像，这里考察像。把开集换成闭集，得到另一个条件，见 def.closed-map。 开映射未必把闭集送到闭集。投影 mathbb R^2→mathbb R ， (x,y… · English: Open maps">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-map.html">
+<link rel="alternate" type="text/markdown" href="def.open-map.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.open-map.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.open-map.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.open-map.html">
+<link rel="alternate" hreflang="x-default" href="def.open-map.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="开映射（Open maps） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X,Y 是拓扑空间， f:X→ Y 是映射。若 X 中每个开集的像都是 Y 中的开集，就称 f 是开映射。 定义不预设 f 连续。连续性考察原像，这里考察像。把开集换成闭集，得到另一个条件，见 def.closed-map。 开映射未必把闭集送到闭集。投影 mathbb R^2→mathbb R ， (x,y… · English: Open maps">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-map.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-map.html#concept","name":"开映射","alternateName":"Open maps","description":"设 X,Y 是拓扑空间， f:X→ Y 是映射。若 X 中每个开集的像都是 Y 中的开集，就称 f 是开映射。 定义不预设 f 连续。连续性考察原像，这里考察像。把开集换成闭集，得到另一个条件，见 def.closed-map。 开映射未必把闭集送到闭集。投影 mathbb R^2→mathbb R ， (x,y…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-map.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.open-map","keywords":"定义, 拓扑, 开映射"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"拓扑空间的基本语汇","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html"},{"@type":"ListItem","position":4,"name":"开映射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-map.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">开映射</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.open-map.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>开映射<span class="en" lang="en">Open maps</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.open-map">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.open-map.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 5</li><li>拓扑学</li><li>拓扑空间的基本语汇</li></ul>
+    <p class="idline"><code>def.open-map</code> · 定义 · 拓扑 · 开映射</p>
+    <p class="aka"><span class="aka-k">又称</span>开映射的定义<span class="aka-s">·</span>开映射与闭映射</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X,Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$f:X\to Y$</span> 是映射。若 <span class="mx">$X$</span> 中每个开集的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">像</a>都是 <span class="mx">$Y$</span> 中的开集，就称 <span class="mx">$f$</span> 是<strong>开映射</strong>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>定义不预设 <span class="mx">$f$</span> 连续。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续性</a>考察<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>，这里考察<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">像</a>。把<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>换成<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>，得到另一个条件，见 <a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>。</p><p>开映射未必把闭集送到闭集。投影 <span class="mx">$\mathbb R^2\to\mathbb R$</span>，<span class="mx">$(x,y)\mapsto x$</span> 是开映射，但闭集 <span class="mx">$\{(x,y):xy=1\}$</span> 的像 <span class="mx">$\mathbb R\setminus\{0\}$</span> 不闭。</p><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续双射</a>的情形见 <a class="pn-xlink" data-xlink="prop.homeomorphism-criteria" href="prop.homeomorphism-criteria.html" title="连续双射的同胚判据">连续双射的同胚判据</a>。<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>与 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>上有界线性算子的情形分别见 <a class="pn-xlink" data-xlink="thm.open-mapping" href="thm.open-mapping.html" title="开映射定理">开映射定理</a> 与 <a class="pn-xlink" data-xlink="thm.open-mapping-banach" href="thm.open-mapping-banach.html" title="开映射定理（Banach 版）">开映射定理（Banach 版）</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X,Y$</span> be <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological spaces</a> and <span class="mx">$f:X\to Y$</span> a map. If the <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.en.html" title="image and preimage">image</a> of every <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> in <span class="mx">$X$</span> is open in <span class="mx">$Y$</span>, then <span class="mx">$f$</span> is an <strong>open map</strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The definition does not assume that <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous</a>. Continuity concerns <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.en.html" title="image and preimage">preimages</a>; here we consider <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.en.html" title="image and preimage">images</a>. Replacing <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open sets</a> by closed sets yields a different condition, see <a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.en.html" title="Closed maps">Closed maps</a>.</p><p>An open map need not send closed sets to closed sets. The projection <span class="mx">$\mathbb R^2\to\mathbb R$</span>, <span class="mx">$(x,y)\mapsto x$</span> is open, but the <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed set</a> <span class="mx">$\{(x,y):xy=1\}$</span> has <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.en.html" title="image and preimage">image</a> <span class="mx">$\mathbb R\setminus\{0\}$</span>, which is not closed.</p><p>For <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">bijections</a> that are continuous, see <a class="pn-xlink" data-xlink="prop.homeomorphism-criteria" href="prop.homeomorphism-criteria.en.html" title="Criteria for a continuous bijection to be a homeomorphism">Criteria for a continuous bijection to be a homeomorphism</a>. For <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.en.html" title="Holomorphic Function">holomorphic functions</a> and bounded linear operators on <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.en.html" title="Banach Space">Banach spaces</a>, see <a class="pn-xlink" data-xlink="thm.open-mapping" href="thm.open-mapping.en.html" title="open mapping theorem">open mapping theorem</a> and <a class="pn-xlink" data-xlink="thm.open-mapping-banach" href="thm.open-mapping-banach.en.html" title="open mapping theorem for Banach spaces">open mapping theorem for Banach spaces</a>, respectively.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.open-or-closed-surjection-quotient">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quotient-topology.html">商拓扑</a> <span class="plus">+</span> <a href="def.continuous-map.html">连续映射</a> <span class="plus">+</span> <a href="def.closed-map.html">闭映射</a> <span class="plus">+</span> <a href="prop.image-preimage-laws.html">像与原像的包含判据</a> <span class="arrow">⟹</span> <a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.open-or-closed-surjection-quotient.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由满射的像原像等式检验商拓扑</div>
+<div data-conclusion="prop.open-or-closed-surjection-quotient"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X,Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$f:X\to Y$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。若 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>或<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>，则 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续性</a>，任意<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像开，任意<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>的原像闭。由 <a class="pn-xlink" data-xlink="prop.image-preimage-laws" href="prop.image-preimage-laws.html" title="像与原像的包含判据">像与原像的包含判据</a>，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>满足 <span class="mx">$f(f^{-1}(A))=A$</span>（<span class="mx">$A\subseteq Y$</span>）。若 <span class="mx">$f$</span> 开，取任意 <span class="mx">$V\subseteq Y$</span> 且 <span class="mx">$f^{-1}(V)$</span> 开，则 <span class="mx">$V=f(f^{-1}(V))$</span> 开。若 <span class="mx">$f$</span> 闭，取任意 <span class="mx">$F\subseteq Y$</span> 且 <span class="mx">$f^{-1}(F)$</span> 闭，则 <span class="mx">$F=f(f^{-1}(F))$</span> 闭；取补即得原像开则原集开。两种情形均由 <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a> 得<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.homeomorphism-criteria">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.homeomorphism.html">同胚</a> <span class="plus">+</span> <a href="def.continuous-map.html">连续映射</a> <span class="plus">+</span> <a href="def.closed-map.html">闭映射</a> <span class="plus">+</span> <a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a> <span class="arrow">⟹</span> <a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.homeomorphism-criteria.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用逆映射的原像检验连续性</div>
+<div data-conclusion="prop.homeomorphism-criteria"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续双射</a> <span class="mx">$f:X\to Y$</span> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>当且仅当它是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>，也当且仅当它是<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>。若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>且 <span class="mx">$Y$</span> 为 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>，则 <span class="mx">$f$</span> 必为同胚。</p></div></div>
+  <div class="proof"><p>逆映射下 <span class="mx">$A\subseteq X$</span> 的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>就是 <span class="mx">$f(A)$</span>。故逆映射连续恰好要求<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的像开，即 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>。<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>满足 <span class="mx">$f(X\setminus A)=Y\setminus f(A)$</span>，故这又等价于<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>的像闭，即 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>。若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>且 <span class="mx">$Y$</span> 为 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>，则由 <a class="pn-xlink" data-xlink="prop.compact-hausdorff-closed-map" href="prop.compact-hausdorff-closed-map.html" title="紧空间到 Hausdorff 空间的闭映射">紧空间到 Hausdorff 空间的闭映射</a>，<span class="mx">$f$</span> 是闭映射，因而是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">9</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.open-closed-quotient-open">
+  <div class="edge-line"><span class="edge-head"><a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一种充分条件是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的像开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.homeomorphism-criteria-uses-open-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一个判据检验<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的像是否开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-open-map-to-abhaus-strict-exact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>余核要求<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-open-map-to-circle-group-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="prop.circle-group-quotient.html">圆群的指数商表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指数映射开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-open-map-to-pontryagin-strict-exact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pontryagin-strict-exact.html">Pontryagin 对偶反转严格正合列</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>严格满箭头必须开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-map-holomorphic-open-mapping">
+  <div class="edge-line"><span class="edge-head"><a href="thm.open-mapping.html">开映射定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论说 <span class="mx">$\Omega$</span> 中每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的像都是平面的开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-open-mapping-f-space-open-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.open-mapping-f-space.html">F 空间开映射定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标是把每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>映到靶中的开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-map-banach-open-mapping">
+  <div class="edge-line"><span class="edge-head"><a href="thm.open-mapping-banach.html">开映射定理（Banach 版）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两种情形的结论都是 <span class="mx">$u$</span> 把 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>送到 <span class="mx">$F$</span> 的开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.immersion-local-form-open-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.immersion-local-form.html">浸入与淹没的局部标准形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第三条断言淹没把<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>送到开集。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.topology-open-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>开映射把定义域的每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>送到陪域的开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.image-open-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.preimage.html">像与原像</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件检验<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U$</span> 的像 <span class="mx">$f(U)$</span>，不是原像。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>R. Sharifi, Point-Set Topology, Definition 2.1.18, p. 28</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">64 个</span></h2><ul class="sibs"><li><a href="def.topology.html">拓扑空间与开集</a><span class="lay">layer 2</span></li><li><a href="def.closed-set.html">闭集与闭包</a><span class="lay">layer 3</span></li><li><a href="def.neighborhood-basis.html">邻域与邻域基</a><span class="lay">layer 3</span></li><li><a href="def.subspace-topology.html">子空间拓扑</a><span class="lay">layer 3</span></li><li><a href="def.topology-base.html">基与子基</a><span class="lay">layer 3</span></li><li><a href="def.topology-subbase.html">子基</a><span class="lay">layer 3</span></li><li><a href="def.clopen.html">闭开集</a><span class="lay">layer 4</span></li><li><a href="def.closed-discrete-subgroup.html">闭离散子群</a><span class="lay">layer 4</span></li><li><a href="def.closure.html">拓扑闭包</a><span class="lay">layer 4</span></li><li><a href="def.connected.html">连通与连通分量</a><span class="lay">layer 4</span></li><li><a href="def.interior.html">内部</a><span class="lay">layer 4</span></li><li><a href="def.punctured-neighborhood.html">去心邻域</a><span class="lay">layer 4</span></li><li><a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a><span class="lay">layer 4</span></li><li><a href="prop.topology-basis-criterion.html">拓扑基的生成判据</a><span class="lay">layer 4</span></li><li><a href="def.closed-map.html">闭映射</a><span class="lay">layer 5</span></li><li><a href="def.connected-component.html">连通分量</a><span class="lay">layer 5</span></li><li><a href="def.continuous-map.html">连续映射</a><span class="lay">layer 5</span></li><li><a href="def.dense-subset.html">拓扑稠密性</a><span class="lay">layer 5</span></li><li><a href="def.quotient-topology.html">商拓扑</a><span class="lay">layer 5</span></li><li><a href="prop.connected-components.html">连通分量的极大性与划分</a><span class="lay">layer 5</span></li><li><a href="prop.interior-laws.html">内部与闭包的对偶</a><span class="lay">layer 5</span></li><li><a href="def.homeomorphism.html">同胚</a><span class="lay">layer 6</span></li><li><a href="def.order-topology.html">序拓扑</a><span class="lay">layer 6</span></li><li><a href="def.product-topology.html">积拓扑</a><span class="lay">layer 6</span></li><li><a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a><span class="lay">layer 6</span></li><li><a href="prop.connected-clopen.html">连通性的闭开集判据</a><span class="lay">layer 6</span></li><li><a href="prop.connected-image-closure.html">连通的像与闭包</a><span class="lay">layer 6</span></li><li><a href="prop.continuity-subbasis.html">连续性的基与子基判据</a><span class="lay">layer 6</span></li><li><a href="prop.continuous-composition.html">连续映射的复合</a><span class="lay">layer 6</span></li><li><a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a><span class="lay">layer 6</span></li><li><a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a><span class="lay">layer 6</span></li><li><a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a><span class="lay">layer 6</span></li><li><a href="prop.subspace-continuity.html">子空间拓扑的映射判据</a><span class="lay">layer 6</span></li><li><a href="def.open-cover.html">覆盖与子覆盖</a><span class="lay">layer 7</span></li><li><a href="def.topological-group.html">拓扑群</a><span class="lay">layer 7</span></li><li><a href="prop.order-topology-basis.html">序拓扑的标准基</a><span class="lay">layer 7</span></li><li><a href="def.closed-subgroup.html">闭子群</a><span class="lay">layer 8</span></li><li><a href="def.compact.html">紧</a><span class="lay">layer 8</span></li><li><a href="def.open-subgroup.html">开子群</a><span class="lay">layer 8</span></li><li><a href="def.sequential-space.html">序列空间</a><span class="lay">layer 8</span></li><li><a href="def.sequentially-compact.html">列紧</a><span class="lay">layer 8</span></li><li><a href="prop.hausdorff-net-unique.html">网的极限唯一性</a><span class="lay">layer 8</span></li><li><a href="prop.product-continuity.html">积拓扑的坐标判据</a><span class="lay">layer 8</span></li><li><a href="def.compact-open-subgroup.html">紧开子群</a><span class="lay">layer 9</span></li><li><a href="def.ordered-field-topology.html">有序域的序拓扑</a><span class="lay">layer 9</span></li><li><a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a><span class="lay">layer 9</span></li><li><a href="prop.subspace-transitive.html">子空间拓扑的传递性</a><span class="lay">layer 9</span></li><li><a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a><span class="lay">layer 9</span></li><li><a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a><span class="lay">layer 10</span></li><li><a href="prop.discrete-hom-open-kernel.html">到离散群的连续同态判据</a><span class="lay">layer 10</span></li><li><a href="prop.ordered-field-neighborhood-basis.html">有序域的对称邻域基</a><span class="lay">layer 10</span></li><li><a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a><span class="lay">layer 11</span></li><li><a href="prop.total-separation.html">全分离与全不连通</a><span class="lay">layer 12</span></li><li><a href="def.locally-path-connected.html">局部道路连通</a><span class="lay">layer 17</span></li><li><a href="ex.sierpinski-space.html">Sierpiński 空间</a><span class="lay">layer 17</span></li><li><a href="prop.open-subgroup-closed.html">开子群必为闭子群</a><span class="lay">layer 19</span></li><li><a href="def.jordan-curve.html">Jordan 曲线</a><span class="lay">layer 20</span></li><li><a href="lem.polygon-diagonal.html">简单多边形的对角线</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-schoenflies.html">Jordan–Schönflies 定理</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-polygon.html">多边形 Jordan 定理</a><span class="lay">layer 22</span></li><li><a href="prop.path-components-vs-connected.html">道路分支与连通分量</a><span class="lay">layer 25</span></li><li><a href="prop.jordan-injection.html">Jordan 曲线的连续单射刻画</a><span class="lay">layer 29</span></li><li><a href="thm.jordan-curve.html">Jordan 曲线定理</a><span class="lay">layer 32</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.open-map">在星图里打开「开映射」</a>　·　
+      <a href="../browse/topology.general.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.open-map.md">Markdown 原文</a>　·　
+      <a href="def.open-map.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.open-map</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

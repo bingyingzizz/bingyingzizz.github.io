@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>展开双重交换子，按三重乘积配对相消 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lie 代数 + 环上的代数 ⟹ 交换子 Lie 代数。A 的乘法双线性，故 [·,·] 实双线性。又 [b,a]=ba-ab=-[a,b] ，所以反称。 由结合律，三重乘积不必加括号。于是 beginaligned[a,[b,c]]&amp;=abc-acb-bca+cba, [b,[c…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.commutator-lie-algebra.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">imp.commutator-lie-algebra</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.commutator-lie-algebra</code></p>
+  <h1>展开双重交换子，按三重乘积配对相消</h1>
+  <p class="pf-rel big"><a href="../nodes/def.lie-algebra.html">Lie 代数</a> <span class="op">+</span> <a href="../nodes/def.algebra-over-ring.html">环上的代数</a> <span class="op">⟹</span> <a href="../nodes/prop.commutator-lie-algebra.html">交换子 Lie 代数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-algebra.html">Lie 代数</a> <span class="an-en" lang="en">Lie Algebra</span> <code>def.lie-algebra</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：Lie 代数用双线性括号描述无穷小对称。一个重要例子是 <a class="pn-xlink" data-xlink="def.lie-group" href="../nodes/def.lie-group.html" title="Lie 群">Lie 群</a>在单位元处的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="../nodes/def.tangent-space-manifold.html" title="切空间">切空间</a>，括号由<a class="pn-xlink" data-xlink="def.left-invariant-field" href="../nodes/def.left-invariant-field.html" title="左不变向量场">左不变向量场</a>给出。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.algebra-over-ring.html">环上的代数</a> <span class="an-en" lang="en">Algebra over a Ring</span> <code>def.algebra-over-ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是有单位元的<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换环</a>。<span class="mx">$R$</span>-代数是一个 <span class="mx">$R$</span>-模 <span class="mx">$A$</span> 连同 <span class="mx">$R$</span>-双线性乘法 <span class="mx">$A\times A\to A$</span>，<span class="mx">$(x,y)\mapsto xy$</span>。这意味着固定任一因子后，乘法对另一因子是 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="../nodes/def.module-hom.html" title="模同态">线性映射</a>。对乘法封闭的 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.submodule" href="../nodes/def.submodule.html" title="子模">子模</a>称为<strong>子代数</strong>。若子模 <span class="mx">$I$</span> 还满足任意 <span class="mx">$a$</span> 属于 <span class="mx">$A$</span>、<span class="mx">$x$</span> 属于 <span class="mx">$I$</span> 时 <span class="mx">$ax,xa$</span> 都属于 <span class="mx">$I$</span>，则称它为<strong>双边理想</strong>。这里不要求子代数含原代数的单位元。若乘法满足结合律，称 <span class="mx">$A$</span> 为结合代数；若存在 <span class="mx">$1_A\in A$</span> 使 <span class="mx">$1_Ax=x1_A=x$</span>，称 <span class="mx">$A$</span> 为含幺代数。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.commutator-lie-algebra.html">交换子 Lie 代数</a> <span class="an-en" lang="en">The commutator in an associative algebra defines a Lie algebra</span> <code>prop.commutator-lie-algebra</code>
+  <div class="an-stm"><div data-conclusion="prop.commutator-lie-algebra"><div lang="zh-CN"><p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="../nodes/def.algebra-over-ring.html" title="环上的代数">实结合代数</a>，不要求有单位元。对 <span class="mx">$a,b\in A$</span> 令</p><div class="mx mx-d">$$[a,b]:=ab-ba.$$</div><p>这个<strong>交换子</strong>使 <span class="mx">$A$</span> 成为实 <a class="pn-xlink" data-xlink="def.lie-algebra" href="../nodes/def.lie-algebra.html" title="Lie 代数">Lie 代数</a>。若<a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.html" title="子空间">线性子空间</a> <span class="mx">$W\subseteq A$</span> 对交换子封闭，则 <span class="mx">$W$</span> 配以同一括号也是实 Lie 代数，它是 <span class="mx">$A$</span> 的 Lie 子代数。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.commutator-lie-algebra"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$A$</span> be a real <a class="pn-xlink" data-xlink="def.algebra-over-ring" href="../nodes/def.algebra-over-ring.en.html" title="Algebra over ring">associative algebra</a>, not necessarily unital. For <span class="mx">$a,b\in A$</span> set</p><div class="mx mx-d">$$[a,b]:=ab-ba.$$</div><p>This <strong>commutator</strong> makes <span class="mx">$A$</span> a real <a class="pn-xlink" data-xlink="def.lie-algebra" href="../nodes/def.lie-algebra.en.html" title="Lie Algebra">Lie algebra</a>. If a <a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.en.html" title="subspace">linear subspace</a> <span class="mx">$W\subseteq A$</span> is closed under commutators, then <span class="mx">$W$</span> with the same bracket is also a real Lie algebra, and is a Lie subalgebra of <span class="mx">$A$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Expand the double commutators and cancel paired triple products</h3><div class="proof" lang="en"><p>Multiplication in <span class="mx">$A$</span> is <a class="pn-xlink" data-xlink="def.bilinear-map" href="../nodes/def.bilinear-map.en.html" title="Bilinear map">bilinear</a>, so <span class="mx">$[\cdot,\cdot]$</span> is real-bilinear. Also <span class="mx">$[b,a]=ba-ab=-[a,b]$</span>, proving <a class="pn-xlink" data-xlink="def.lie-algebra" href="../nodes/def.lie-algebra.en.html" title="Lie Algebra">skew-symmetry</a>.</p><p>By associativity, parentheses in triple products are unnecessary. Hence</p><div class="mx mx-d">$$\begin{aligned}[a,[b,c]]&amp;=abc-acb-bca+cba,\\ [b,[c,a]]&amp;=bca-bac-cab+acb,\\ [c,[a,b]]&amp;=cab-cba-abc+bac.\end{aligned}$$</div><p>There are twelve terms on the right. Each of the six permutations of the factors occurs twice with opposite signs, so the sum of the three expressions is zero. This is the Jacobi identity.</p><p>If the subspace <span class="mx">$W$</span> is closed under commutators, the bracket restricts to <span class="mx">$W\times W\to W$</span> and these identities still hold for elements of <span class="mx">$W$</span>. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$A$</span> 的乘法<a class="pn-xlink" data-xlink="def.bilinear-map" href="../nodes/def.bilinear-map.html" title="双线性映射">双线性</a>，故 <span class="mx">$[\cdot,\cdot]$</span> 实双线性。又 <span class="mx">$[b,a]=ba-ab=-[a,b]$</span>，所以<a class="pn-xlink" data-xlink="def.lie-algebra" href="../nodes/def.lie-algebra.html" title="Lie 代数">反称</a>。</p><p>由<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="../nodes/def.algebra-over-ring.html" title="环上的代数">结合律</a>，三重乘积不必加括号。于是</p><div class="mx mx-d">$$\begin{aligned}[a,[b,c]]&amp;=abc-acb-bca+cba,\\ [b,[c,a]]&amp;=bca-bac-cab+acb,\\ [c,[a,b]]&amp;=cab-cba-abc+bac.\end{aligned}$$</div><p>右边共十二项，六种排列的乘积各出现两次且符号相反，故三式之和为零。这就是 Jacobi 恒等式。</p><p>若子空间 <span class="mx">$W$</span> 对交换子封闭，则括号限制为 <span class="mx">$W\times W\to W$</span>，上述恒等式对 <span class="mx">$W$</span> 中的元素仍然成立。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.commutator-lie-algebra">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.commutator-lie-algebra.html#e-imp.commutator-lie-algebra">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.commutator-lie-algebra.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

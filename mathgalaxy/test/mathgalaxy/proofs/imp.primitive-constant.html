@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对两个原函数之差应用中值定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：原函数 + Lagrange 中值定理 + 可导 ⟹ 连续 ⟹ 区间上原函数只差常数。若 G 也是原函数，令 H=G-F 。差商相减得 H'=G'-F'=0 。对任意 x&lt;y 属于 I ， H 在 [x,y] 上连续、内部可导，由中值定理 H(y)-H(x)=(y-x)H'(ξ)=…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.primitive-constant.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.riemann.html#proofs">Riemann 积分</a><span class="sep">›</span><span aria-current="page">imp.primitive-constant</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.primitive-constant</code></p>
+  <h1>对两个原函数之差应用中值定理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.antiderivative.html">原函数</a> <span class="op">+</span> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">+</span> <a href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> <span class="op">⟹</span> <a href="../nodes/prop.antiderivative-constant.html">区间上原函数只差常数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.antiderivative.html">原函数</a> <span class="an-en" lang="en">Antiderivative</span> <code>def.antiderivative</code>
+  <div class="an-stm"><p>设 <span class="mx">$I\subseteq\mathbb R$</span> 为非退化<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a>，<span class="mx">$f:I\to\mathbb R$</span>。若 <span class="mx">$F:I\to\mathbb R$</span> 在 <span class="mx">$I$</span> 上可导且 <span class="mx">$F'(x)=f(x)$</span> 对一切 <span class="mx">$x\in I$</span> 成立，则称 <span class="mx">$F$</span> 为 <span class="mx">$f$</span> 在 <span class="mx">$I$</span> 上的<strong>原函数</strong>。在属于 <span class="mx">$I$</span> 的端点处，<a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">导数</a>取区间内的单侧导数。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="an-en" lang="en">Mean value theorem</span> <code>thm.mvt</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<a class="pn-xlink" data-xlink="def.number-function" href="../nodes/def.number-function.html" title="函数">实值函数</a> <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上<a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续</a>、在 <span class="mx">$(a, b)$</span> 内<a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">可导</a>。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d" data-mg-linked-tex="f(b) - f(a) = \href{../nodes/def.derivative.html}{f'(\xi)}\,(b - a)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.derivative.html&quot;,&quot;target&quot;:&quot;def.derivative&quot;}]">$$f(b) - f(a) = f'(\xi)\,(b - a)$$</div><p>等价地 <a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数"><span class="mx">$f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$</span></a>：<strong>平均变化率必在某点被瞬时变化率取到</strong>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> <span class="an-en" lang="en">Differentiable implies continuous</span> <code>prop.differentiable-implies-continuous</code>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 为非退化实<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a>，<span class="mx">$f:I\to\mathbb C$</span>。若 <span class="mx">$f$</span> 在 <span class="mx">$x_0\in I$</span> <a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">可导</a>，则 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续</a>。若 <span class="mx">$x_0$</span> 是区间的端点，<a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">导数</a>和连续性都从区间内单侧理解。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.antiderivative-constant.html">区间上原函数只差常数</a> <span class="an-en" lang="en">Antiderivatives on an interval differ by a constant</span> <code>prop.antiderivative-constant</code>
+  <div class="an-stm"><div data-conclusion="prop.antiderivative-constant"><div lang="zh-CN"><p>设 <span class="mx">$I$</span> 是非退化实<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a>，<span class="mx">$F$</span> 是 <span class="mx">$f:I\to\mathbb R$</span> 的一个<a class="pn-xlink" data-xlink="def.antiderivative" href="../nodes/def.antiderivative.html" title="原函数">原函数</a>。则 <span class="mx">$f$</span> 在 <span class="mx">$I$</span> 上的全部原函数恰好是 <span class="mx">$\{F+C:C\in\mathbb R\}$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.antiderivative-constant"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$I$</span> be a nondegenerate real <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.en.html" title="interval">interval</a> and <span class="mx">$F$</span> a <a class="pn-xlink" data-xlink="def.antiderivative" href="../nodes/def.antiderivative.en.html" title="antiderivative">primitive</a> of <span class="mx">$f:I\to\mathbb R$</span>. Then all <a class="pn-xlink" data-xlink="def.antiderivative" href="../nodes/def.antiderivative.en.html" title="antiderivative">primitives</a> of <span class="mx">$f$</span> on <span class="mx">$I$</span> are precisely <span class="mx">$\{F+C:C\in\mathbb R\}$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Apply the mean value theorem to the difference of two primitives</h3><div class="proof" lang="en"><p>If <span class="mx">$G$</span> is also a <a class="pn-xlink" data-xlink="def.antiderivative" href="../nodes/def.antiderivative.en.html" title="antiderivative">primitive</a>, put <span class="mx">$H=G-F$</span>. Subtracting the <a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.en.html" title="derivative">difference quotients</a> gives <span class="mx">$H'=G'-F'=0$</span>. For arbitrary <span class="mx">$x&lt;y$</span> belonging to <span class="mx">$I$</span>, <span class="mx">$H$</span> is continuous on <span class="mx">$[x,y]$</span> and <a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.en.html" title="derivative">differentiable</a> inside, so the <a class="pn-xlink" data-xlink="thm.mvt" href="../nodes/thm.mvt.en.html" title="mean value theorem">mean value theorem</a> gives <span class="mx">$H(y)-H(x)=(y-x)H'(\xi)=0$</span>, showing <span class="mx">$H$</span> is constant. Conversely, adding a constant does not change difference quotients, so every <span class="mx">$F+C$</span> remains a primitive.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$G$</span> 也是<a class="pn-xlink" data-xlink="def.antiderivative" href="../nodes/def.antiderivative.html" title="原函数">原函数</a>，令 <span class="mx">$H=G-F$</span>。差商相减得 <span class="mx">$H'=G'-F'=0$</span>。对任意 <span class="mx">$x&lt;y$</span> 属于 <span class="mx">$I$</span>，<span class="mx">$H$</span> 在 <span class="mx">$[x,y]$</span> 上连续、内部可导，由中值定理 <span class="mx">$H(y)-H(x)=(y-x)H'(\xi)=0$</span>，故 <span class="mx">$H$</span> 为常数。反之，加常数不改变差商，故每个 <span class="mx">$F+C$</span> 仍为原函数。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.primitive-constant">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.antiderivative-constant.html#e-imp.primitive-constant">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.riemann.html#proofs">Riemann 积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.primitive-constant.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用 Hartogs 序数排除一个单射方向 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：基数可比定理 + Hartogs 定理 ⟹ 良序定理。设任意两个集合的基数都可比较。对给定集合 A ，由 thm.hartogs 取不能单射进 A 的序数 ℵ(A) 。可比性只留下单射 j:A→ℵ(A) 。令 x…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.cardinal-comparable-wellordering.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/order.choice.html#proofs">选择原理</a><span class="sep">›</span><span aria-current="page">imp.cardinal-comparable-wellordering</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.cardinal-comparable-wellordering</code></p>
+  <h1>用 Hartogs 序数排除一个单射方向</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cardinal-comparable.html">基数可比定理</a> <span class="op">+</span> <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.wellordering.html">良序定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cardinal-comparable.html">基数可比定理</a> <span class="an-en" lang="en">Comparability of cardinals</span> <code>thm.cardinal-comparable</code>
+  <div class="an-stm"><p>基数可比原理断言，对任意两个集合 <span class="mx">$A$</span>、<span class="mx">$B$</span>，必有 <a class="pn-xlink" data-xlink="def.cardinal" href="../nodes/def.cardinal.html" title="基数"><span class="mx">$\#A \le \#B$</span></a> 或 <span class="mx">$\#B \le \#A$</span>。</p><p>在 ZF 中，此原理与 <a class="pn-xlink" data-xlink="thm.wellordering" href="../nodes/thm.wellordering.html" title="良序定理">良序定理</a> 等价，因而也与 <a class="pn-xlink" data-xlink="ax.choice" href="../nodes/ax.choice.html" title="选择公理">选择公理</a> 等价。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <span class="an-en" lang="en">Hartogs</span> <code>thm.hartogs</code>
+  <div class="an-stm"><p>对任意集合 <span class="mx">$X$</span>，都存在不能<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>进 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.html" title="序数">序数</a>。其中最小的一个记作 <span class="mx">$\aleph(X)$</span>，称为 <span class="mx">$X$</span> 的 <strong>Hartogs 数</strong>，也称 Hartogs 序数。换言之，<span class="mx">$\aleph(X)$</span> 是满足下式的唯一序数 <span class="mx">$\alpha$</span>：</p><div class="mx mx-d">$$\neg(\alpha\hookrightarrow X)\ \wedge\ \forall\beta\in\alpha\ (\beta\hookrightarrow X)$$</div><p>其中 <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射"><span class="mx">$\beta\hookrightarrow X$</span></a> 表示存在从 <span class="mx">$\beta$</span> 到 <span class="mx">$X$</span> 的单射。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.wellordering.html">良序定理</a> <span class="an-en" lang="en">Well-ordering theorem</span> <code>thm.wellordering</code>
+  <div class="an-stm"><div data-conclusion="thm.wellordering"><div lang="zh-CN"><p>每个集合 <span class="mx">$X$</span> 都可以赋予一个<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">良序</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.wellordering"><strong>Conclusion</strong><div lang="en"><p>Every set <span class="mx">$X$</span> can be endowed with a <a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.en.html" title="well-order">well-order</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Use the Hartogs ordinal to rule out one direction of injection</h3><div class="proof" lang="en"><p>Suppose the cardinalities of any two sets are comparable. Given a set <span class="mx">$A$</span>, use <a class="pn-xlink" data-xlink="thm.hartogs" href="../nodes/thm.hartogs.en.html" title="Hartogs">Hartogs</a> to choose an ordinal that does not inject into <span class="mx">$A$</span>, denoted <span class="mx">$\aleph(A)$</span>. By comparability, only an injection <span class="mx">$j:A\to\aleph(A)$</span> is possible. Define <span class="mx">$x\preceq y$</span> if and only if <span class="mx">$j(x)=j(y)$</span> or <span class="mx">$j(x)\in j(y)$</span>. Injectivity and the fact that membership on <span class="mx">$\aleph(A)$</span> is a strict total order imply that this gives a total order on <span class="mx">$A$</span>. The image of any nonempty <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> has a least element in <span class="mx">$\aleph(A)$</span>; its unique preimage is the least element of the subset. Thus <span class="mx">$A$</span> is well-orderable. This argument does not use the axiom of choice.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设任意两个集合的<a class="pn-xlink" data-xlink="def.cardinal" href="../nodes/def.cardinal.html" title="基数">基数</a>都可比较。对给定集合 <span class="mx">$A$</span>，由 <a class="pn-xlink" data-xlink="thm.hartogs" href="../nodes/thm.hartogs.html" title="Hartogs 定理">Hartogs 定理</a> 取不能<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>进 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.html" title="序数">序数</a> <span class="mx">$\aleph(A)$</span>。可比性只留下单射 <span class="mx">$j:A\to\aleph(A)$</span>。令 <span class="mx">$x\preceq y$</span> 当且仅当 <span class="mx">$j(x)=j(y)$</span> 或 <span class="mx">$j(x)\in j(y)$</span>。由单射性和 <span class="mx">$\aleph(A)$</span> 上的隶属关系是严格<a class="pn-xlink" data-xlink="def.total-order" href="../nodes/def.total-order.html" title="全序集">全序</a>，这给出 <span class="mx">$A$</span> 上的全序。任一非空<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>的像在 <span class="mx">$\aleph(A)$</span> 中有最小元，其唯一<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>便是该子集的最小元。故 <span class="mx">$A$</span> 可<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">良序化</a>。此论证未使用<a class="pn-xlink" data-xlink="ax.choice" href="../nodes/ax.choice.html" title="选择公理">选择公理</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cardinal-comparable-wellordering">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.wellordering.html#e-imp.cardinal-comparable-wellordering">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/order.choice.html#proofs">选择原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cardinal-comparable-wellordering.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

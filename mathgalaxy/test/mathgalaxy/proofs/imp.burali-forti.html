@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>假设是集合，则它自身成为序数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：序数 + 序数的元素与传递子集 + 序数可比 ⟹ 序数全体不构成集合。若所有序数组成集合 On ，则由 lem.ordinal-elements，每个 α∈On 的每个元素都是序数，故 α⊆On 。于是 On 传递。由序数三歧性及其良序结论，隶属关系在这个集合上是严格良序。因此 O…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.burali-forti.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.ordinal.html#proofs">序数与超限</a><span class="sep">›</span><span aria-current="page">imp.burali-forti</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.burali-forti</code></p>
+  <h1>假设是集合，则它自身成为序数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.ordinal.html">序数</a> <span class="op">+</span> <a href="../nodes/lem.ordinal-elements.html">序数的元素与传递子集</a> <span class="op">+</span> <a href="../nodes/thm.ordinal-trichotomy.html">序数可比</a> <span class="op">⟹</span> <a href="../nodes/thm.burali-forti.html">序数全体不构成集合</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ordinal.html">序数</a> <span class="an-en" lang="en">Ordinal</span> <code>def.ordinal</code>
+  <div class="an-stm"><p>一个集合 <span class="mx">$\alpha$</span> 称为<strong>序数</strong>，如果它是传递集，且 <span class="mx">$\in$</span> 在 <span class="mx">$\alpha$</span> 上构成<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">严格良序</a>。具体地，</p><ol><li value="1">对每个 <span class="mx">$x\in\alpha$</span> 都有 <span class="mx">$x\subseteq\alpha$</span>。</li><li value="2">限制到 <span class="mx">$\alpha$</span> 的隶属关系非自反、传递，任意两个不同元素可比，且每个非空<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>都有<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">最小元</a>。</li></ol><p><a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>满足这两个条件，作为序数记作 <span class="mx">$0$</span>。对序数 <span class="mx">$\alpha,\beta$</span>，用 <span class="mx">$\alpha&lt;\beta$</span> 表示 <span class="mx">$\alpha\in\beta$</span>，用 <span class="mx">$\alpha\le\beta$</span> 表示 <span class="mx">$\alpha\in\beta$</span> 或 <span class="mx">$\alpha=\beta$</span>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.ordinal-elements.html">序数的元素与传递子集</a> <span class="an-en" lang="en">Elements and transitive subsets of ordinals</span> <code>lem.ordinal-elements</code>
+  <div class="an-stm"><p>设 <span class="mx">$\alpha$</span> 是<a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.html" title="序数">序数</a>。</p><ol><li value="1"><span class="mx">$\alpha$</span> 的每个元素 <span class="mx">$\gamma$</span> 都是序数，并且 <span class="mx">$\gamma=\{x\in\alpha:x\in\gamma\}$</span>，即 <span class="mx">$\gamma$</span> 恰由 <span class="mx">$\alpha$</span> 中排在 <span class="mx">$\gamma$</span> 之前的元素组成。</li><li value="2">若 <span class="mx">$\beta\subseteq\alpha$</span> 是<a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.html" title="序数">传递集</a>，则 <span class="mx">$\beta$</span> 是序数，且 <span class="mx">$\beta=\alpha$</span> 或 <span class="mx">$\beta\in\alpha$</span>。</li></ol></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ordinal-trichotomy.html">序数可比</a> <span class="an-en" lang="en">Ordinals are comparable</span> <code>thm.ordinal-trichotomy</code>
+  <div class="an-stm"><p>对任意两个<a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.html" title="序数">序数</a> <span class="mx">$\alpha, \beta$</span>，下式<strong>恰有一个</strong>成立：</p><div class="mx mx-d">$$\alpha \in \beta, \qquad \alpha = \beta, \qquad \beta \in \alpha$$</div><p>并且 <span class="mx">$\alpha\subseteq\beta$</span> 当且仅当 <span class="mx">$\alpha\le\beta$</span>。</p><p>特别地，在任何由序数组成的集合上，<span class="mx">$\in$</span> 都给出<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">严格良序</a>。这里不把所有序数组成的真类当成集合，见 <a class="pn-xlink" data-xlink="thm.burali-forti" href="../nodes/thm.burali-forti.html" title="序数全体不构成集合">序数全体不构成集合</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.burali-forti.html">序数全体不构成集合</a> <span class="an-en" lang="en">Burali-Forti</span> <code>thm.burali-forti</code>
+  <div class="an-stm"><div data-conclusion="thm.burali-forti"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.html" title="序数">序数</a>全体 <span class="mx">$\mathrm{On}$</span> <strong>不构成集合</strong>：不存在一个集合，它的元素恰好是全部序数。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.burali-forti"><strong>Conclusion</strong><div lang="en"><p>The class <span class="mx">$\mathrm{On}$</span> of all ordinals <strong>is not a set</strong>: there is no set whose elements are exactly all the ordinals.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>If the collection were a set, it would itself be an ordinal</h3><div class="proof" lang="en"><p>If all <a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.en.html" title="ordinal">ordinals</a> formed a set <span class="mx">$\mathrm{On}$</span>, then by <a class="pn-xlink" data-xlink="lem.ordinal-elements" href="../nodes/lem.ordinal-elements.en.html" title="Ordinal elements and transitive subsets">Ordinal elements and transitive subsets</a>, every element of each <span class="mx">$\alpha\in\mathrm{On}$</span> would itself be an ordinal, hence <span class="mx">$\alpha\subseteq\mathrm{On}$</span>. Thus <span class="mx">$\mathrm{On}$</span> would be transitive. By ordinal <a class="pn-xlink" data-xlink="thm.ordinal-trichotomy" href="../nodes/thm.ordinal-trichotomy.en.html" title="ordinals are comparable">trichotomy</a> and its well-ordering conclusion, membership would be a <a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.en.html" title="well-order">strict well-order</a> on this set. Therefore <span class="mx">$\mathrm{On}$</span> would itself be an ordinal, hence <span class="mx">$\mathrm{On}\in\mathrm{On}$</span>, contradicting the irreflexivity of that strict order.</p></div><div class="proof" lang="en"><p>The <a class="pn-xlink" data-xlink="ax.sep" href="../nodes/ax.sep.en.html" title="separation schema">separation schema</a> can only form <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subsets</a> of an existing set; it cannot directly give a set of all <a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.en.html" title="ordinal">ordinals</a>. This also avoids Russell&#39;s paradox.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若所有<a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.html" title="序数">序数</a>组成集合 <span class="mx">$\mathrm{On}$</span>，则由 <a class="pn-xlink" data-xlink="lem.ordinal-elements" href="../nodes/lem.ordinal-elements.html" title="序数的元素与传递子集">序数的元素与传递子集</a>，每个 <span class="mx">$\alpha\in\mathrm{On}$</span> 的每个元素都是序数，故 <span class="mx">$\alpha\subseteq\mathrm{On}$</span>。于是 <span class="mx">$\mathrm{On}$</span> 传递。由序数<a class="pn-xlink" data-xlink="thm.ordinal-trichotomy" href="../nodes/thm.ordinal-trichotomy.html" title="序数可比">三歧性</a>及其良序结论，隶属关系在这个集合上是<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">严格良序</a>。因此 <span class="mx">$\mathrm{On}$</span> 本身是序数，故 <span class="mx">$\mathrm{On}\in\mathrm{On}$</span>，违反该严格序的非自反性。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><a class="pn-xlink" data-xlink="ax.sep" href="../nodes/ax.sep.html" title="分离公理模式">分离公理模式</a>只能从已有的集合中取出<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>，不能直接给出由全部<a class="pn-xlink" data-xlink="def.ordinal" href="../nodes/def.ordinal.html" title="序数">序数</a>组成的集合。<a class="pn-xlink" data-xlink="prop.no-universal-set" href="../nodes/prop.no-universal-set.html" title="不存在包含一切集合的集合">Russell 悖论</a>也是这样避免的。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.burali-forti">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.burali-forti.html#e-imp.burali-forti">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.ordinal.html#proofs">序数与超限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.burali-forti.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

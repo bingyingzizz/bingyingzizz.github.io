@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>消去一侧以得到另一侧的逆等式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单态射与满态射 + 截面与收缩 + 同构 ⟹ 单态射有截面当且仅当它是同构。同构可通过复合其逆来左右消去，逆也同时是截面和收缩。反之，若 f 单且 fg=1Y ，则 f(gf)=f=f1X ，消去 f 即得 gf=1X 。若 f 满且 gf=1X ，则 (fg)f=f=1Yf ，消…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mono-section-iso.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.structure.html#proofs">单满、子对象与像</a><span class="sep">›</span><span aria-current="page">imp.mono-section-iso</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mono-section-iso</code></p>
+  <h1>消去一侧以得到另一侧的逆等式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.mono.html">单态射与满态射</a> <span class="op">+</span> <a href="../nodes/def.section-retraction.html">截面与收缩</a> <span class="op">+</span> <a href="../nodes/def.isomorphism.html">同构</a> <span class="op">⟹</span> <a href="../nodes/prop.mono-section-iso.html">单态射有截面当且仅当它是同构</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mono.html">单态射与满态射</a> <span class="an-en" lang="en">Monomorphism, epimorphism and isomorphism</span> <code>def.mono</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">态射</a> <span class="mx">$i : Y \to X$</span> 叫<strong>单态射</strong>（mono），如果对任意对象 <span class="mx">$Z$</span> 与任意 <span class="mx">$f, g : Z \to Y$</span>，</p><div class="mx mx-d">$$i \circ f = i \circ g \;\Longrightarrow\; f = g$$</div><p>这称为左可消。对偶地，若任意两条从 <span class="mx">$X$</span> 出发的平行态射 <span class="mx">$u,v$</span> 满足 <span class="mx">$ui=vi$</span> 时都有 <span class="mx">$u=v$</span>，则称 <span class="mx">$i$</span> 为<strong>满态射</strong>（epi），也称右可消。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.section-retraction.html">截面与收缩</a> <span class="an-en" lang="en">Section / retraction</span> <code>def.section-retraction</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 是<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">范畴</a>里的一条<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">态射</a>。</p><ul><li><span class="mx">$f$</span> 的<strong>截面</strong>（section）是态射 <span class="mx">$g : Y \to X$</span>，使</li></ul><div class="mx mx-d">$$f \circ g = 1_Y$$</div><ul><li><span class="mx">$f$</span> 的<strong>收缩</strong>（retraction）是态射 <span class="mx">$g : Y \to X$</span>，使</li></ul><div class="mx mx-d">$$g \circ f = 1_X$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.isomorphism.html">同构</a> <span class="an-en" lang="en">Isomorphism</span> <code>def.isomorphism</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是<a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">范畴</a>，<span class="mx">$f : X \to Y$</span> 是其中的态射。称 <span class="mx">$f$</span> 是<strong>同构</strong>，如果存在态射 <span class="mx">$g : Y \to X$</span> 使</p><div class="mx mx-d">$$g \circ f = \mathrm{id}_{X}, \qquad f \circ g = \mathrm{id}_{Y}.$$</div><p>这样的 <span class="mx">$g$</span> 唯一（若 <span class="mx">$g, g'$</span> 都行，则 <span class="mx">$g = g' f g = g'$</span>），记 <span class="mx">$g = f^{-1}$</span>；此时称 <span class="mx">$X$</span> 与 <span class="mx">$Y$</span> <strong>同构</strong>，记 <span class="mx">$X \cong Y$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.mono-section-iso.html">单态射有截面当且仅当它是同构</a> <span class="an-en" lang="en">A monomorphism has a section if and only if it is an isomorphism</span> <code>prop.mono-section-iso</code>
+  <div class="an-stm"><div data-conclusion="prop.mono-section-iso"><div lang="zh-CN"><p>态射 <span class="mx">$f:X\to Y$</span> 是<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a>，当且仅当它是<a class="pn-xlink" data-xlink="def.mono" href="../nodes/def.mono.html" title="单态射与满态射">单态射</a>且有<a class="pn-xlink" data-xlink="def.section-retraction" href="../nodes/def.section-retraction.html" title="截面与收缩">截面</a>，也当且仅当它是<a class="pn-xlink" data-xlink="def.mono" href="../nodes/def.mono.html" title="单态射与满态射">满态射</a>且有<a class="pn-xlink" data-xlink="def.section-retraction" href="../nodes/def.section-retraction.html" title="截面与收缩">收缩</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.mono-section-iso"><strong>Conclusion</strong><div lang="en"><p>A <a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.en.html" title="category">morphism</a> <span class="mx">$f:X\to Y$</span> is an <a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.en.html" title="isomorphism">isomorphism</a> if and only if it is a <a class="pn-xlink" data-xlink="def.mono" href="../nodes/def.mono.en.html" title="Monomorphisms and epimorphisms">monomorphism</a> with a <a class="pn-xlink" data-xlink="def.section-retraction" href="../nodes/def.section-retraction.en.html" title="section / retraction">section</a>, and also if and only if it is an <a class="pn-xlink" data-xlink="def.mono" href="../nodes/def.mono.en.html" title="Monomorphisms and epimorphisms">epimorphism</a> with a <a class="pn-xlink" data-xlink="def.section-retraction" href="../nodes/def.section-retraction.en.html" title="section / retraction">retraction</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Cancel on one side to obtain the inverse equation on the other</h3><div class="proof" lang="en"><p>An <a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.en.html" title="isomorphism">isomorphism</a> is left and right <a class="pn-xlink" data-xlink="def.mono" href="../nodes/def.mono.en.html" title="Monomorphisms and epimorphisms">cancellable</a> by composition with its inverse, which is both a <a class="pn-xlink" data-xlink="def.section-retraction" href="../nodes/def.section-retraction.en.html" title="section / retraction">section</a> and a <a class="pn-xlink" data-xlink="def.section-retraction" href="../nodes/def.section-retraction.en.html" title="section / retraction">retraction</a>. Conversely, if <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.mono" href="../nodes/def.mono.en.html" title="Monomorphisms and epimorphisms">monic</a> and <span class="mx">$fg=1_Y$</span>, then <span class="mx">$f(gf)=f=f1_X$</span>; cancelling <span class="mx">$f$</span> gives <span class="mx">$gf=1_X$</span>. If <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.mono" href="../nodes/def.mono.en.html" title="Monomorphisms and epimorphisms">epic</a> and <span class="mx">$gf=1_X$</span>, then <span class="mx">$(fg)f=f=1_Yf$</span>; cancelling <span class="mx">$f$</span> gives <span class="mx">$fg=1_Y$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a>可通过复合其逆来左右消去，逆也同时是<a class="pn-xlink" data-xlink="def.section-retraction" href="../nodes/def.section-retraction.html" title="截面与收缩">截面</a>和<a class="pn-xlink" data-xlink="def.section-retraction" href="../nodes/def.section-retraction.html" title="截面与收缩">收缩</a>。反之，若 <span class="mx">$f$</span> 单且 <span class="mx">$fg=1_Y$</span>，则 <span class="mx">$f(gf)=f=f1_X$</span>，消去 <span class="mx">$f$</span> 即得 <span class="mx">$gf=1_X$</span>。若 <span class="mx">$f$</span> 满且 <span class="mx">$gf=1_X$</span>，则 <span class="mx">$(fg)f=f=1_Yf$</span>，消去 <span class="mx">$f$</span> 得 <span class="mx">$fg=1_Y$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mono-section-iso">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.mono-section-iso.html#e-imp.mono-section-iso">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.structure.html#proofs">单满、子对象与像 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mono-section-iso.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

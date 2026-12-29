@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>线性映射（linear map） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 V, W 是域 K 上的向量空间。def.function T : V → W 叫 K -线性的（或线性映射），当且仅当 T(u + v) = T(u) + T(v), T(cu) = c T(u) 对一切 u, v ∈ V 、 c ∈ K 成立。等价地： T(cu + v) = c T(u) + T(v)… · English: linear map">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.linear-map.html">
+<link rel="alternate" type="text/markdown" href="def.linear-map.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.linear-map.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.linear-map.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.linear-map.html">
+<link rel="alternate" hreflang="x-default" href="def.linear-map.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="线性映射（linear map） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 V, W 是域 K 上的向量空间。def.function T : V → W 叫 K -线性的（或线性映射），当且仅当 T(u + v) = T(u) + T(v), T(cu) = c T(u) 对一切 u, v ∈ V 、 c ∈ K 成立。等价地： T(cu + v) = c T(u) + T(v)… · English: linear map">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.linear-map.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.linear-map.html#concept","name":"线性映射","alternateName":"linear map","description":"设 V, W 是域 K 上的向量空间。def.function T : V → W 叫 K -线性的（或线性映射），当且仅当 T(u + v) = T(u) + T(v), T(cu) = c T(u) 对一切 u, v ∈ V 、 c ∈ K 成立。等价地： T(cu + v) = c T(u) + T(v)…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.linear-map.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.linear-map","keywords":"定义, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"线性映射与秩","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html"},{"@type":"ListItem","position":4,"name":"线性映射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.linear-map.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html">线性映射与秩</a><span class="sep">›</span><span aria-current="page">线性映射</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.linear-map.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>线性映射<span class="en" lang="en">linear map</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.linear-map">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.linear-map.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 9</li><li>抽象代数</li><li>线性映射与秩</li></ul>
+    <p class="idline"><code>def.linear-map</code> · 定义 · 线性代数</p>
+    <p class="aka"><span class="aka-k">又称</span>线性映射<span class="aka-s">·</span>恒等映射<span class="aka-s">·</span>恒等线性映射</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$V, W$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> <span class="mx">$T : V \to W$</span> 叫 <strong><span class="mx">$K$</span>-线性的</strong>（或线性映射），当且仅当</p><div class="mx mx-d">$$T(u + v) = T(u) + T(v), \qquad T(cu) = c\,T(u)$$</div><p>对一切 <span class="mx">$u, v \in V$</span>、<span class="mx">$c \in K$</span> 成立。等价地：<span class="mx">$T(cu + v) = c\,T(u) + T(v)$</span>。</p><p>全体从 <span class="mx">$V$</span> 到 <span class="mx">$W$</span> 的线性映射组成的集合记作 <span class="mx">$\operatorname{Hom}_K(V,W)$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.module-hom.html">模同态</a></section><section class="sec"><h2>特例</h2><a href="def.bounded-operator.html">有界线性算子</a> · <a href="def.representation-morphism.html">表示同态</a></section><section class="sec"><h2>进一步的特例</h2><a href="def.matrix-norm.html">从属矩阵范数</a> · <a href="def.spectral-norm.html">谱范数</a> · <a href="def.dual-banach.html">连续对偶空间</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.linear-hom-operations.html">线性映射的运算</a> · <a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a> · <a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a></section>
+<section class="sec notes"><h2>说明</h2><p>可加性蕴含 <span class="mx">$T(0)=0$</span> 与 <span class="mx">$T(-v)=-T(v)$</span>，却未必保证线性。例如<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复共轭</a>保持加法和<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>乘法，因而是实线性的。但它把 <span class="mx">$i\cdot1$</span> 送到 <span class="mx">$-i$</span>，所以不是复线性的。</p><p>线性映射的逐点运算与复合见 <a class="pn-xlink" data-xlink="prop.linear-hom-operations" href="prop.linear-hom-operations.html" title="线性映射的运算">线性映射的运算</a>。平移 <span class="mx">$v\mapsto v+v_0$</span> 在 <span class="mx">$v_0\ne0$</span> 时不保持原点，是仿射变换。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$V, W$</span> be <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector spaces</a> over a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a> <span class="mx">$K$</span>. A <a class="pn-xlink" data-xlink="def.function" href="def.function.en.html" title="mapping">mapping</a> <span class="mx">$T : V \to W$</span> is <strong><span class="mx">$K$</span>-linear</strong> (or a linear map) if and only if</p><div class="mx mx-d">$$T(u + v) = T(u) + T(v), \qquad T(cu) = c\,T(u)$$</div><p>for all <span class="mx">$u, v \in V$</span> and <span class="mx">$c \in K$</span>. Equivalently, <span class="mx">$T(cu + v) = c\,T(u) + T(v)$</span>.</p><p>The set of all linear maps from <span class="mx">$V$</span> to <span class="mx">$W$</span> is denoted by <span class="mx">$\operatorname{Hom}_K(V,W)$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Additivity implies <span class="mx">$T(0)=0$</span> and <span class="mx">$T(-v)=-T(v)$</span> but need not imply linearity. For example, <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers">complex conjugation</a> preserves addition and multiplication by <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real scalars</a>, so it is real-linear. It sends <span class="mx">$i\cdot1$</span> to <span class="mx">$-i$</span>, so it is not complex-linear.</p><p>For pointwise operations on linear maps and their composition, see <a class="pn-xlink" data-xlink="prop.linear-hom-operations" href="prop.linear-hom-operations.en.html" title="operations on linear maps">operations on linear maps</a>. The translation <span class="mx">$v\mapsto v+v_0$</span> is an affine transformation that does not fix the origin when <span class="mx">$v_0\ne0$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.linear-inverse">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.linear-isomorphism.html">线性同构</a> <span class="plus">+</span> <a href="prop.bijection-inverse.html">双射与双侧逆</a> <span class="arrow">⟹</span> <a href="prop.linear-inverse.html">线性同构的逆</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.linear-inverse.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用原像的唯一性验证逆映射的线性</div>
+<div data-conclusion="prop.linear-inverse"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T:V\to W$</span> 是同一域上<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>之间的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。<span class="mx">$T$</span> 是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>当且仅当存在一个线性映射 <span class="mx">$S:W\to V$</span>，使 <span class="mx">$S\circ T=\operatorname{id}_V$</span> 且 <span class="mx">$T\circ S=\operatorname{id}_W$</span>。此时这个<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双侧逆</a>唯一，记作 <span class="mx">$T^{-1}$</span>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$T$</span> 是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，它就是双射。由 <a class="pn-xlink" data-xlink="prop.bijection-inverse" href="prop.bijection-inverse.html" title="双射与双侧逆">双射与双侧逆</a>，它有唯一的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双侧逆</a> <span class="mx">$S$</span>。任取 <span class="mx">$y,z\in W$</span> 和标量 <span class="mx">$a$</span>。由<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的定义，<span class="mx">$T(aS(y)+S(z))=ay+z$</span>。对等式两边作用 <span class="mx">$S$</span>，得 <span class="mx">$aS(y)+S(z)=S(ay+z)$</span>，所以 <span class="mx">$S$</span> 也线性。反之，若有这样的 <span class="mx">$S$</span>，同一<a class="pn-xlink" data-xlink="prop.bijection-inverse" href="prop.bijection-inverse.html" title="双射与双侧逆">双射判据</a>给出 <span class="mx">$T$</span> 是双射，故它是线性同构。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>恰好当它有线性的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双侧逆</a>，且这个逆唯一。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.linear-hom-operations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.vector-space.html">向量空间</a> <span class="arrow">⟹</span> <a href="prop.linear-hom-operations.html">线性映射的运算</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.linear-hom-operations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐点验证线性，再分别固定复合的两个因子</div>
+<div data-conclusion="prop.linear-hom-operations"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U,V,W$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">标量域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。在<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的集合 <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射"><span class="mx">$\operatorname{Hom}_K(V,W)$</span></a> 上逐点定义加法和数乘</p><div class="mx mx-d">$$(S+T)(v)=S(v)+T(v),\qquad (aT)(v)=aT(v).$$</div><p>这些运算使它成为 <span class="mx">$K$</span>-向量空间。复合</p><div class="mx mx-d" data-mg-linked-tex="\href{def.linear-map.html}{\operatorname{Hom}_K(V,W)}\href{def.cartesian-product.html}{\times}\href{def.linear-map.html}{\operatorname{Hom}_K(U,V)}\longrightarrow\href{def.linear-map.html}{\operatorname{Hom}_K(U,W)},\qquad (T,F)\longmapsto T\circ F" data-mg-part-links="[{&quot;href&quot;:&quot;def.linear-map.html&quot;,&quot;target&quot;:&quot;def.linear-map&quot;},{&quot;href&quot;:&quot;def.cartesian-product.html&quot;,&quot;target&quot;:&quot;def.cartesian-product&quot;},{&quot;href&quot;:&quot;def.linear-map.html&quot;,&quot;target&quot;:&quot;def.linear-map&quot;},{&quot;href&quot;:&quot;def.linear-map.html&quot;,&quot;target&quot;:&quot;def.linear-map&quot;}]">$$\operatorname{Hom}_K(V,W)\times\operatorname{Hom}_K(U,V)\longrightarrow\operatorname{Hom}_K(U,W),\qquad (T,F)\longmapsto T\circ F$$</div><p>是<a class="pn-xlink" data-xlink="def.bilinear-map" href="def.bilinear-map.html" title="双线性映射">双线性</a>的，即固定任一映射后，复合对另一映射是线性的。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$a,b,c\in K$</span> 和<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$S,T:V\to W$</span>，令 <span class="mx">$L=aS+bT$</span>。对 <span class="mx">$x,y\in V$</span>，</p><div class="mx mx-d">$$L(cx+y)=a(cS(x)+S(y))+b(cT(x)+T(y))=cL(x)+L(y).$$</div><p>这里用到<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">标量乘法</a>交换，故 <span class="mx">$L$</span> 仍线性。零映射是加法单位元，<span class="mx">$-T$</span> 是 <span class="mx">$T$</span> 的加法逆元。所有<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间公理</a>逐点化为 <span class="mx">$W$</span> 中的相应恒等式。</p><p>若 <span class="mx">$F:U\to V$</span> 线性，则 <span class="mx">$T(F(cu+v))=T(cF(u)+F(v))=cT(F(u))+T(F(v))$</span>，故复合仍线性。固定 <span class="mx">$F$</span> 时，按逐点运算有</p><div class="mx mx-d">$$(aS+bT)\circ F=a(S\circ F)+b(T\circ F).$$</div><p>固定 <span class="mx">$T$</span> 时，对线性映射 <span class="mx">$F,G:U\to V$</span>，线性性给出</p><div class="mx mx-d">$$T((aF+bG)(u))=aT(F(u))+bT(G(u)).$$</div><p>这就是两个变量各自的线性。</p></div>
+  <div class="edge-note"><p>同一域上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>按逐点运算组成<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，复合对两个变量分别线性。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.kernel-image-vs">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.kernel-image-vs.html">线性映射的核</a> <span class="plus">+</span> <a href="def.image-vs.html">线性映射的像</a> <span class="plus">+</span> <a href="prop.subspace-criterion.html">子空间判据</a> <span class="arrow">⟹</span> <a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.kernel-image-vs.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">检验线性组合并比较两点的差</div>
+<div data-conclusion="prop.kernel-image-vs"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T:V\to W$</span> 是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。则<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a> <a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核"><span class="mx">$\ker T$</span></a> 与<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">像</a> <a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像"><span class="mx">$\operatorname{im} T$</span></a> 分别是 <span class="mx">$V$</span> 与 <span class="mx">$W$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。<span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>当且仅当 <span class="mx">$\ker T=\{0\}$</span>，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>当且仅当 <span class="mx">$\operatorname{im}T=W$</span>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的可加性，<span class="mx">$T(0)=T(0)+T(0)$</span>，所以 <span class="mx">$T(0)=0$</span>，核与像都含零。由 <span class="mx">$T(au+bv)=aT(u)+bT(v)$</span>，<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>中两向量的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性组合</a>仍在核中，<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">像</a>中两向量的线性组合仍在像中。由<a class="pn-xlink" data-xlink="prop.subspace-criterion" href="prop.subspace-criterion.html" title="子空间判据">子空间判据</a>，二者都是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。由 <span class="mx">$T(u)=T(v)\iff u-v\in\ker T$</span> 即得<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>判据，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>判据由像的定义得到。</p></div>
+  <div class="edge-note"><p>线性映射的核与像都是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>等价于<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>为零空间，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>等价于<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">像</a>为整个陪域。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.quotient-vs-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-module-construction.html">商模的运算与自然投影</a> <span class="plus">+</span> <a href="def.quotient-vs.html">商空间</a> <span class="plus">+</span> <a href="def.vector-space.html">向量空间</a> <span class="plus">+</span> <a href="def.subspace.html">子空间</a> <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="arrow">⟹</span> <a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.quotient-vs-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将商模构造应用于域上的模</div>
+<div data-conclusion="prop.quotient-vs-construction"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$U$</span> 是 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，则 <span class="mx">$v\sim w\iff v-w\in U$</span> 是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>，<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>恰为陪集。<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a> <span class="mx">$V/U$</span> 上的加法和数乘良定义，使其成为 <span class="mx">$K$</span>-向量空间。自然投影 <span class="mx" data-mg-linked-tex="\pi:V\to \href{def.quotient-vs.html}{V/U}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-vs.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$\pi:V\to V/U$</span> 是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，也是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，且 <span class="mx" data-mg-linked-tex="\href{def.kernel-image-vs.html}{\ker\pi}=U" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$\ker\pi=U$</span>。</p></div></div>
+  <div class="proof"><p>由于 <span class="mx">$0\in U$</span>，且 <span class="mx">$U$</span> 对取负和加法封闭，按差属于 <span class="mx">$U$</span> 定义的关系具有自反性、对称性与传递性。<span class="mx">$w-v\in U$</span> 当且仅当 <span class="mx">$w=v+u$</span> 对某个 <span class="mx">$u\in U$</span> 成立，故<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>正是<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>。</p><p>域 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>正是左 <span class="mx">$K$</span>-模，<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a> <span class="mx">$U$</span> 对加法及标量乘法封闭，由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a>，乘以 <span class="mx">$-1$</span> 就是取负，故 <span class="mx">$U$</span> 也对取负封闭，是<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。由 <a class="pn-xlink" data-xlink="prop.quotient-module-construction" href="prop.quotient-module-construction.html" title="商模的运算与自然投影">商模的运算与自然投影</a>，陪集上的两种运算良定义，所得模即<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a> <span class="mx">$V/U$</span>。<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">商模</a>投影保持加法和数乘，即为<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，且它<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>、<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>为 <span class="mx">$U$</span>。</p></div>
+  <div class="edge-note"><p>按差属于<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>定义的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>以<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>为<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>。<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>运算良定义，自然投影是满<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>恰为被商去的子空间。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.total-differential-characterization">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.total-differential.html">可微与全微分</a> <span class="plus">+</span> <a href="def.directional-derivative.html">方向导数</a> <span class="arrow">⟹</span> <a href="prop.differential-directions.html">全微分决定方向导数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.total-differential-characterization.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">沿各条直线取差商</div>
+<div data-conclusion="prop.differential-directions"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U\subseteq\mathbb R^n$</span> 开，<span class="mx">$f:U\to\mathbb R^m$</span> 在 <span class="mx">$a\in U$</span> <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">可微</a>。则对每个 <span class="mx">$v\in\mathbb R^n$</span>，<a class="pn-xlink" data-xlink="def.directional-derivative" href="def.directional-derivative.html" title="方向导数">方向导数</a>存在且 <span class="mx" data-mg-linked-tex="\href{def.total-differential.html}{D_vf(a)}=\href{def.total-differential.html}{Df(a)}(v)" data-mg-part-links="[{&quot;href&quot;:&quot;def.total-differential.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;},{&quot;href&quot;:&quot;def.total-differential.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;}]">$D_vf(a)=Df(a)(v)$</span>，因而<a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">全微分</a>唯一。</p></div></div>
+  <div class="proof"><p>若<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$L$</span> 满足定义，对固定 <span class="mx">$v\ne0$</span> 令 <span class="mx">$h=tv$</span>，由齐次性，差商为 <span class="mx">$L(v)+o(|t|)/t$</span>，故 <span class="mx">$D_v f(a)=L(v)$</span>。零方向两边都是零。每个方向上的值都唯一，故 <span class="mx">$L$</span> 唯一。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fa-lincont-bounded">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.bounded-operator.html">有界线性算子</a> <span class="plus">+</span> <a href="def.metric-continuity.html">度量空间的连续</a> <span class="plus">+</span> <a href="def.lipschitz.html">Lipschitz 映射</a> <span class="arrow">⟹</span> <a href="thm.linear-continuous-bounded.html">连续 ⟺ 有界</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.fa-lincont-bounded.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">平移到零点，缩放增量得到统一界</div>
+<div data-conclusion="thm.linear-continuous-bounded"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E, F$</span> 是<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，<span class="mx">$u : E \to F$</span> <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性</a>。则下列<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$u$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>；</li><li value="2"><span class="mx">$u$</span> 在<strong>某一点</strong>连续；</li><li value="3"><span class="mx">$u$</span> 在 <span class="mx">$0$</span> 连续；</li><li value="4"><span class="mx">$u$</span> <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界</a>（即存在 <span class="mx">$C\ge0$</span> 使所有 <span class="mx">$x\in E$</span> 都满足 <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$\|u(x)\| \le C\|x\|$</span></a>）；</li><li value="5"><span class="mx">$u$</span> 是 <a class="pn-xlink" data-xlink="def.lipschitz" href="def.lipschitz.html" title="Lipschitz 映射">Lipschitz</a> 的。</li></ol></div></div>
+  <div class="proof"><p>若 <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$\|u(x)\|\le C\|x\|$</span></a>，则 <span class="mx">$\|u(x)-u(y)\|=\|u(x-y)\|\le C\|x-y\|$</span>，所以 <span class="mx">$u$</span> 是 <a class="pn-xlink" data-xlink="def.lipschitz" href="def.lipschitz.html" title="Lipschitz 映射">Lipschitz 映射</a>。反过来，若已知 <a class="pn-xlink" data-xlink="def.lipschitz" href="def.lipschitz.html" title="Lipschitz 映射">Lipschitz</a> 条件，上式最后的估计也成立。固定 <span class="mx">$y$</span> 令 <span class="mx">$x\to y$</span>，右端趋于零，故 <span class="mx">$u$</span> 处处<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>，特别在某一点连续。</p><p>若 <span class="mx">$u$</span> 在 <span class="mx">$x_0$</span> 连续，令 <span class="mx">$h\to0$</span>，则 <span class="mx">$u(h)=u(x_0+h)-u(x_0)\to0$</span>。故它在零点连续。</p><p>最后，零点连续给出 <span class="mx">$\delta&gt;0$</span>，使 <span class="mx">$\|h\|&lt;\delta$</span> 时 <span class="mx">$\|u(h)\|&lt;1$</span>。对 <span class="mx">$x\ne0$</span> 取 <span class="mx">$h=\delta x/(2\|x\|)$</span>，由<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性</a>有 <span class="mx">$\|u(x)\|&lt;2\|x\|/\delta$</span>。零向量显然也满足非严格的界，因此 <span class="mx">$u$</span> <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界</a>。</p></div>
+  <div class="edge-note"><p>平移是<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性</a>使任一点的增量都可写成零点处的增量。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">60</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.cvect-linearmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-vector-spaces.html">向量空间范畴 Vect</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>态射类正是 K-<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a></p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.homfunctor-linearmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-hom-functor.html">向量空间的 Hom 函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Hom 集由<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>组成，态射作用为前复合或后复合</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-linear-map-linear-full-rank">
+  <div class="edge-line"><span class="edge-head"><a href="cor.linear-full-rank.html">秩与单满射判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>秩与核的判据作用于<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-linear-map-direct-sum-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按分量运算时，加法映射是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-linear-map-dual-map-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原映射以及<a class="pn-xlink" data-xlink="def.dual-map" href="def.dual-map.html" title="对偶映射">对偶映射</a>都是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-linear-map-dual-map-transpose">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要比较<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>与它所诱导的<a class="pn-xlink" data-xlink="def.dual-map" href="def.dual-map.html" title="对偶映射">对偶映射</a>的<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-linear-map-dual-rank">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-rank.html">对偶映射的像与秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要比较给定<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>和由它拉回泛函所得的映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-linear-map-rank">
+  <div class="edge-line"><span class="edge-head"><a href="def.rank.html">秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>作用于列向量给出<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，秩由它的像决定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-linear-map-nullity">
+  <div class="edge-line"><span class="edge-head"><a href="def.nullity.html">零化度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，计算其核的维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-linear-map-rank-nullity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rank-nullity.html">秩-零化度定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解的是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的定义域的维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-linear-map-linear-inverse">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-inverse.html">线性同构的逆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原映射和反向的映射都要求是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-hom-operations">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-hom-operations.html">线性映射的运算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对同源同靶的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>逐点运算，对可复合的线性映射按函数复合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linearmap-for-first-iso-vs">
+  <div class="edge-line"><span class="edge-head"><a href="thm.first-iso-vs.html">向量空间的第一同构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原来的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>在同一陪集上取值相同，可用代表元的值定义<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>上的映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-linear-extension-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所求的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>必须把每个有限线性组合送到各像按原系数组成的线性组合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-evaluation-bidual">
+  <div class="edge-line"><span class="edge-head"><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>求值映射是从原空间到双对偶空间的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>保持线性组合，所以可以通过两个向量的差来检验它们的像是否相同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linearmap-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.image-vs.html">线性映射的像</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>让向量遍历定义域，收集<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的所有取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-vs-construction-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然投影把向量的线性组合送到相应陪集的线性组合，因而是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linearmap-isomorphism">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-isomorphism.html">线性同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性同构首先是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，必须保持加法和数乘。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linearmap-kernelimage">
+  <div class="edge-line"><span class="edge-head"><a href="def.kernel-image-vs.html">线性映射的核</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>在零向量处的原像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linearmap-dualspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.dual-space.html">对偶空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取标量域为陪域，所得<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>就是线性泛函。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dualmap-linearmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.dual-map.html">对偶映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$T$</span> 通过预复合把每个泛函 <span class="mx">$\varphi$</span> 送到 <span class="mx">$\varphi\circ T$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linearmap-matrix">
+  <div class="edge-line"><span class="edge-head"><a href="thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理的两边是 <span class="mx">$\operatorname{Hom}_K(V, W)$</span> 与<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>集合，而左边的元素就是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-change-of-basis">
+  <div class="edge-line"><span class="edge-head"><a href="thm.change-of-basis.html">基变换与相似</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>换基前后表示的是同一个从<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>到自身的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.colspace-linearmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.column-space.html">列空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>列空间就是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$x \mapsto Ax$</span> 的像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-def-diagonalizable">
+  <div class="edge-line"><span class="edge-head"><a href="def.diagonalizable.html">可对角化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象是有限维空间到自身的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-jordan-block">
+  <div class="edge-line"><span class="edge-head"><a href="def.jordan-block.html">Jordan 块</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>算子减去标量恒等映射后把链中的向量送到前一项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-eigenvalue">
+  <div class="edge-line"><span class="edge-head"><a href="def.eigenvalue.html">特征值与特征向量</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求线性自映射把非零向量送到自身的标量倍。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-minimal-poly">
+  <div class="edge-line"><span class="edge-head"><a href="def.minimal-poly.html">极小多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把不定元代为线性自映射，乘方对应反复复合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-uses-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.char-poly.html">特征多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对同一<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上的线性算子取特征多项式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linearmap-invariant">
+  <div class="edge-line"><span class="edge-head"><a href="def.invariant-subspace.html">不变子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>不变性说的是 <span class="mx">$T(U) \subseteq U$</span>，此时线性算子 <span class="mx">$T$</span> 限制到 <span class="mx">$U$</span> 上仍是从 <span class="mx">$U$</span> 到自身的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cyclic-linearmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.cyclic-subspace.html">循环子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>循环子空间由 <span class="mx">$T$</span> 的迭代生成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-self-adjoint-operator">
+  <div class="edge-line"><span class="edge-head"><a href="def.self-adjoint-operator.html">自伴算子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自伴性是同一空间到自身的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-isometry">
+  <div class="edge-line"><span class="edge-head"><a href="def.isometry.html">线性等距映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性等距映射首先是两<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>之间的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-orthogonal-projection-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.orthogonal-projection-criterion.html">正交投影的幂等与自伴判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据作用于内积空间上的线性自映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ml-linear-bilinear">
+  <div class="edge-line"><span class="edge-head"><a href="def.bilinear-form.html">双线性型</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定一个变元后，要求另一个变元上的映射线性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-det-as-exterior">
+  <div class="edge-line"><span class="edge-head"><a href="thm.det-as-exterior.html">行列式 = 最高外幂上的作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性自映射对每个外积因子同时作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-exterior-universal-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.exterior-universal-vs.html">外幂的万有性质与诱导映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交错映射唯一分解为典范外积之后的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-to-tensor-universal-property">
+  <div class="edge-line"><span class="edge-head"><a href="thm.tensor-universal-property.html">张量积的万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构左侧由<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">张量积</a>上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linearmap-total-differential">
+  <div class="edge-line"><span class="edge-head"><a href="def.total-differential.html">可微与全微分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>⭐ 全微分的定义里出现的对象就是一个<strong><a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a></strong> <span class="mx">$L$</span> —— 这条依赖是整个多元微分「线性代数化」的起点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-operator-adjoint">
+  <div class="edge-line"><span class="edge-head"><a href="def.operator-adjoint.html">伴随算子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原映射从定义域到陪域，伴随则是反向的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-finite-adjoint">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-adjoint.html">有限维伴随的存在唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个保持加法和数乘的映射都有反向的线性<a class="pn-xlink" data-xlink="def.operator-adjoint" href="def.operator-adjoint.html" title="伴随算子">伴随算子</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-adjoint-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.adjoint-laws.html">伴随算子的运算律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>相同定义域和陪域的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>可以相加，复合则须把前一映射的陪域与后一映射的定义域衔接起来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-form-isometry">
+  <div class="edge-line"><span class="edge-head"><a href="def.form-isometry.html">双线性空间的等距同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保配对之外还要求映射线性，且在指定的目标空间上为双射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-nilpotent">
+  <div class="edge-line"><span class="edge-head"><a href="def.nilpotent.html">幂零</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同一空间上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>可以反复复合，幂零要求某次复合成为零映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.idem-linmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.idempotent.html">幂等</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性算子是从<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>到自身的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，故可以与自身复合来检验 <span class="mx">$P^2=P$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-ip-gl">
+  <div class="edge-line"><span class="edge-head"><a href="def.invariant-polynomial.html">不变多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mathfrak{gl}(k)$</span> 的元素是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，多项式取在它的矩阵元上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-linear-continuous-bounded-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.linear-continuous-bounded.html">连续 ⟺ 有界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>五个条件的等价以加法与数乘都被保持为前提。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-bidouble-isometry-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.bidouble-isometry.html">到二次对偶的自然映射保范</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然嵌入对向量变量保持加法与数乘。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-ubp-baire-tvs-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ubp-baire-tvs.html">Baire 拓扑向量空间的一致有界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>映射族中每个映射均线性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-open-mapping-f-space-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.open-mapping-f-space.html">F 空间开映射定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>映射须线性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-closed-graph-f-space-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.closed-graph-f-space.html">F 空间闭图像定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>线性，故图像为线性子空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-linear-closedgraph">
+  <div class="edge-line"><span class="edge-head"><a href="thm.closed-graph.html">闭图像定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求 <span class="mx">$u$</span> 保持加法和数乘，所以图像是乘积<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的线性子空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-linmap-op">
+  <div class="edge-line"><span class="edge-head"><a href="def.bounded-operator.html">有界线性算子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有界线性算子是满足统一<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>估计的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，即 <span class="mx">$B(E,F)\subseteq\operatorname{Hom}_{\mathbb K}(E,F)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-quotient-universal-vs-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.quotient-universal-vs.html">商空间的万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$T : V \to W$</span> 若满足 <span class="mx">$U \subseteq \ker T$</span>，就唯一地经商映射分解，给出线性映射 <span class="mx">$\overline{T} : V/U \to W$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.algebra-representation-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebra-representation.html">代数的线性表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作用映射是从代数到表示空间的线性自映射代数的 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.rmorph-linear">
+  <div class="edge-line"><span class="edge-head"><a href="def.representation-morphism.html">表示同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示同态（intertwiner）首先是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a></p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bundle-morphism-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle-morphism.html">向量丛同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同态在每根纤维上的限制是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q24-boundary-tangent-linear">
+  <div class="edge-line"><span class="edge-head"><a href="def.tangent-space-with-boundary.html">切空间（含边界点）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>点导子首先是从函数芽实代数到<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>域的实<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-to-fourier-auto">
+  <div class="edge-line"><span class="edge-head"><a href="cor.fourier-transform-automorphism-schwartz.html">Fourier 变换是 Schwartz 空间的自同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>称变换为自同构还要求它保持复线性组合。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.19-field-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.field.html">域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>数乘相容性要求对<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">标量域</a>中的每个元素成立。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-function-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.function.html">映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性映射首先是从定义域到陪域的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，每个向量有唯一的像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vectorspace-linearmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性映射是「保持两种运算的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>」，两端都是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 3.1</li><li>Hoffman–Kunze, Linear Algebra, Ch. 3</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">为什么矩阵乘法不能交换</span><span class="also">也看 <a href="thm.matrix-ring.html">M_n(K) 是环</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">34 个</span></h2><ul class="sibs"><li><a href="def.direct-sum.html">直和与补空间</a><span class="lay">layer 10</span></li><li><a href="def.dual-space.html">对偶空间</a><span class="lay">layer 10</span></li><li><a href="def.idempotent.html">幂等</a><span class="lay">layer 10</span></li><li><a href="def.image-vs.html">线性映射的像</a><span class="lay">layer 10</span></li><li><a href="def.kernel-image-vs.html">线性映射的核</a><span class="lay">layer 10</span></li><li><a href="def.linear-isomorphism.html">线性同构</a><span class="lay">layer 10</span></li><li><a href="def.annihilator.html">零化子</a><span class="lay">layer 11</span></li><li><a href="def.dual-map.html">对偶映射</a><span class="lay">layer 11</span></li><li><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a><span class="lay">layer 11</span></li><li><a href="prop.linear-hom-operations.html">线性映射的运算</a><span class="lay">layer 11</span></li><li><a href="prop.linear-inverse.html">线性同构的逆</a><span class="lay">layer 11</span></li><li><a href="def.dual-basis.html">对偶基</a><span class="lay">layer 12</span></li><li><a href="def.nullity.html">零化度</a><span class="lay">layer 12</span></li><li><a href="def.rank.html">秩</a><span class="lay">layer 12</span></li><li><a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a><span class="lay">layer 12</span></li><li><a href="def.quotient-vs.html">商空间</a><span class="lay">layer 15</span></li><li><a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a><span class="lay">layer 20</span></li><li><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a><span class="lay">layer 20</span></li><li><a href="prop.dual-basis-expansion.html">对偶基展开与对偶空间的维数</a><span class="lay">layer 21</span></li><li><a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a><span class="lay">layer 21</span></li><li><a href="prop.isomorphism-dimension.html">同构的维数判据</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a><span class="lay">layer 21</span></li><li><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a><span class="lay">layer 22</span></li><li><a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a><span class="lay">layer 22</span></li><li><a href="thm.quotient-universal-vs.html">商空间的万有性质</a><span class="lay">layer 22</span></li><li><a href="prop.quotient-dimension-vs.html">商空间的维数</a><span class="lay">layer 23</span></li><li><a href="thm.first-iso-vs.html">向量空间的第一同构定理</a><span class="lay">layer 23</span></li><li><a href="thm.rank-nullity.html">秩-零化度定理</a><span class="lay">layer 24</span></li><li><a href="cor.linear-full-rank.html">秩与单满射判据</a><span class="lay">layer 25</span></li><li><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a><span class="lay">layer 26</span></li><li><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a><span class="lay">layer 27</span></li><li><a href="prop.dual-rank.html">对偶映射的像与秩</a><span class="lay">layer 28</span></li><li><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.linear-map">在星图里打开「线性映射」</a>　·　
+      <a href="../browse/algebra.linmap.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.linear-map.md">Markdown 原文</a>　·　
+      <a href="def.linear-map.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.linear-map</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

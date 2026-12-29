@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>经分式域乘数刻画同构 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：理想 + 整环 + 模同态 + 分式域子模的对偶 ⟹ 非零理想的同构判据。若 I=cJ ，乘 c 给出 J→ I 的同构，逆为乘 c^-1 。反之取同构 f:J→ I ，复合 I↪ R 后由分式域子模对偶定理，存在 c∈ K 使 f(y)=cy 。 J≠0 且 f 单射，故 c≠0…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.ideal-isomorphism-scalar.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.ideal-isomorphism-scalar</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ideal-isomorphism-scalar</code></p>
+  <h1>经分式域乘数刻画同构</h1>
+  <p class="pf-rel big"><a href="../nodes/def.ideal.html">理想</a> <span class="op">+</span> <a href="../nodes/def.int-domain.html">整环</a> <span class="op">+</span> <a href="../nodes/def.module-hom.html">模同态</a> <span class="op">+</span> <a href="../nodes/prop.fraction-field-submodule-dual.html">分式域子模的对偶</a> <span class="op">⟹</span> <a href="../nodes/prop.ideal-isomorphism-scalar.html">非零理想的同构判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ideal.html">理想</a> <span class="an-en" lang="en">Ideal</span> <code>def.ideal</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是环。<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$I \subseteq A$</span> 叫<strong>（双边）理想</strong>，如果 <span class="mx">$(I, +)$</span> 是<a class="pn-xlink" data-xlink="def.subgroup" href="../nodes/def.subgroup.html" title="子群">加法子群</a>，并且对一切 <span class="mx">$a \in A$</span>、<span class="mx">$x \in I$</span> 有</p><div class="mx mx-d">$$a x \in I, \qquad x a \in I.$$</div><p>（只要求 <span class="mx">$a x \in I$</span> 的叫<strong>左理想</strong>，只要求 <span class="mx">$x a \in I$</span> 的叫<strong>右理想</strong>；交换环里三者一致。）</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.int-domain.html">整环</a> <span class="an-en" lang="en">Integral domain</span> <code>def.int-domain</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换、含幺、且 <span class="mx">$A \ne \{0\}$</span> 的环。若 <span class="mx">$ab = 0$</span> 只可能 <span class="mx">$a = 0$</span> 或 <span class="mx">$b = 0$</span>，就称 <span class="mx">$A$</span> 是<strong>整环</strong>（<span class="mx">$A$</span> 没有零因子）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.module-hom.html">模同态</a> <span class="an-en" lang="en">Module homomorphism</span> <code>def.module-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a>，<span class="mx">$M, N$</span> 是 <span class="mx">$A$</span>-模。映射 <span class="mx">$f : M \to N$</span> 称为 <strong><span class="mx">$A$</span>-模同态</strong>，若 <span class="mx">$f(m + m') = f(m) + f(m'), \qquad f(a m) = a f(m)$</span> 对一切 <span class="mx">$m, m' \in M$</span>、<span class="mx">$a \in A$</span> 成立。</p><p>全体 <span class="mx">$A$</span>-模同态记 <span class="mx">$\operatorname{Hom}_A(M, N)$</span>。有<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双侧逆</a>模同态的模同态称为<strong>模同构</strong>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.fraction-field-submodule-dual.html">分式域子模的对偶</a> <span class="an-en" lang="en">Dual of a submodule of the fraction field</span> <code>prop.fraction-field-submodule-dual</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>，<span class="mx">$K=\operatorname{Frac}(R)$</span>，<span class="mx">$M\subseteq K$</span> 为非零 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.submodule" href="../nodes/def.submodule.html" title="子模">子模</a>。乘法给出 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">模同构</a></p><div class="mx mx-d">$$\{c\in K:cM\subseteq R\}\xrightarrow{\sim}\operatorname{Hom}_R(M,R),\quad c\mapsto[m\mapsto cm].$$</div><p>它对非零子模的包含是逆变自然的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ideal-isomorphism-scalar.html">非零理想的同构判据</a> <span class="an-en" lang="en">Isomorphism criterion for nonzero ideals</span> <code>prop.ideal-isomorphism-scalar</code>
+  <div class="an-stm"><div data-conclusion="prop.ideal-isomorphism-scalar"><div lang="zh-CN"><p>若 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>、<span class="mx" data-mg-linked-tex="K=\href{../nodes/def.field-of-fractions.html}{\operatorname{Frac}}(R)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.field-of-fractions.html&quot;,&quot;target&quot;:&quot;def.field-of-fractions&quot;}]">$K=\operatorname{Frac}(R)$</span>，<span class="mx">$I,J$</span> 为<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">非零理想</a>，则 <span class="mx" data-mg-linked-tex="I\href{../nodes/def.module-hom.html}{\cong_R} J" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.module-hom.html&quot;,&quot;target&quot;:&quot;def.module-hom&quot;}]">$I\cong_R J$</span> 当且仅当存在 <span class="mx" data-mg-linked-tex="c\in \href{../nodes/def.ring-unit.html}{K^\times}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.ring-unit.html&quot;,&quot;target&quot;:&quot;def.ring-unit&quot;}]">$c\in K^\times$</span> 使 <span class="mx">$I=cJ$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.ideal-isomorphism-scalar"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx">$R$</span> is an integral domain with fraction field <span class="mx" data-mg-linked-tex="K=\href{../nodes/def.field-of-fractions.en.html}{\operatorname{Frac}}(R)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.field-of-fractions.en.html&quot;,&quot;target&quot;:&quot;def.field-of-fractions&quot;}]">$K=\operatorname{Frac}(R)$</span> and <span class="mx">$I,J$</span> are nonzero ideals, then <span class="mx" data-mg-linked-tex="I\href{../nodes/def.module-hom.en.html}{\cong_R} J" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.module-hom.en.html&quot;,&quot;target&quot;:&quot;def.module-hom&quot;}]">$I\cong_R J$</span> if and only if <span class="mx">$I=cJ$</span> for some <span class="mx" data-mg-linked-tex="c\in \href{../nodes/def.ring-unit.en.html}{K^\times}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.ring-unit.en.html&quot;,&quot;target&quot;:&quot;def.ring-unit&quot;}]">$c\in K^\times$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Characterize isomorphisms by multipliers in the fraction field</h3><div class="proof" lang="en"><p>If <span class="mx">$I=cJ$</span>, multiplication by <span class="mx">$c$</span> gives an isomorphism <span class="mx">$J\to I$</span> with inverse multiplication by <span class="mx">$c^{-1}$</span>. Conversely, take an isomorphism <span class="mx">$f:J\to I$</span> and compose with <span class="mx">$I\hookrightarrow R$</span>. By the duality theorem for submodules of the fraction field there exists <span class="mx">$c\in K$</span> such that <span class="mx">$f(y)=cy$</span>. Since <span class="mx">$J\ne0$</span> and <span class="mx">$f$</span> is injective, <span class="mx">$c\ne0$</span>. Surjectivity gives <span class="mx">$I=cJ$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$I=cJ$</span>，乘 <span class="mx">$c$</span> 给出 <span class="mx">$J\to I$</span> 的<a class="pn-xlink" data-xlink="def.module-hom" href="../nodes/def.module-hom.html" title="模同态">同构</a>，逆为乘 <span class="mx">$c^{-1}$</span>。反之取同构 <span class="mx">$f:J\to I$</span>，复合 <span class="mx">$I\hookrightarrow R$</span> 后由<a class="pn-xlink" data-xlink="prop.fraction-field-submodule-dual" href="../nodes/prop.fraction-field-submodule-dual.html" title="分式域子模的对偶">分式域子模对偶定理</a>，存在 <span class="mx">$c\in K$</span> 使 <span class="mx">$f(y)=cy$</span>。<span class="mx">$J\ne0$</span> 且 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>，故 <span class="mx">$c\ne0$</span>；<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">满射性</a>给出 <span class="mx">$I=cJ$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ideal-isomorphism-scalar">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ideal-isomorphism-scalar.html#e-imp.ideal-isomorphism-scalar">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ideal-isomorphism-scalar.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

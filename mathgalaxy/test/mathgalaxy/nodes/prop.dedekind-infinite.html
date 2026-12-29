@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="prop.dedekind-infinite">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>无限集的 Dedekind 判据（Equivalent criteria for Dedekind infinitude in ZF） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X 是集合。在 ZF 中，以下三条等价： X 是 Dedekind 无限集。 存在单射 mathbb N→ X 。 X 有可数子集。 它们都推出 X 是无限集。 · English: Equivalent criteria for Dedekind infinitude in ZF">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.dedekind-infinite.html">
+<link rel="alternate" type="text/markdown" href="prop.dedekind-infinite.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.dedekind-infinite.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.dedekind-infinite.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.dedekind-infinite.html">
+<link rel="alternate" hreflang="x-default" href="prop.dedekind-infinite.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="无限集的 Dedekind 判据（Equivalent criteria for Dedekind infinitude in ZF） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X 是集合。在 ZF 中，以下三条等价： X 是 Dedekind 无限集。 存在单射 mathbb N→ X 。 X 有可数子集。 它们都推出 X 是无限集。 · English: Equivalent criteria for Dedekind infinitude in ZF">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.dedekind-infinite.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4F7CF5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.dedekind-infinite.html#concept","name":"无限集的 Dedekind 判据","alternateName":"Equivalent criteria for Dedekind infinitude in ZF","description":"设 X 是集合。在 ZF 中，以下三条等价： X 是 Dedekind 无限集。 存在单射 mathbb N→ X 。 X 有可数子集。 它们都推出 X 是无限集。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.dedekind-infinite.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"无限集, ZF"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"集合论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory"},{"@type":"ListItem","position":3,"name":"基数与等势","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.cardinal.html"},{"@type":"ListItem","position":4,"name":"无限集的 Dedekind 判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.dedekind-infinite.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#4F7CF5">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory">集合论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.cardinal.html">基数与等势</a><span class="sep">›</span><span aria-current="page">无限集的 Dedekind 判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.dedekind-infinite.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>无限集的 Dedekind 判据<span class="en" lang="en">Equivalent criteria for Dedekind infinitude in ZF</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.dedekind-infinite">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.dedekind-infinite.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 14</li><li>集合论</li><li>基数与等势</li></ul>
+    <p class="idline"><code>prop.dedekind-infinite</code> · 无限集 · ZF</p>
+    <p class="aka"><span class="aka-k">又称</span>戴德金无限性的等价判据</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X$</span> 是集合。在 ZF 中，以下三条等价：</p><ol><li value="1"><span class="mx">$X$</span> 是 <a class="pn-xlink" data-xlink="def.dedekind-infinite-set" href="def.dedekind-infinite-set.html" title="Dedekind 无限集">Dedekind 无限集</a>。</li><li value="2">存在<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a> <span class="mx">$\mathbb N\to X$</span>。</li><li value="3"><span class="mx">$X$</span> 有<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">可数子集</a>。</li></ol><p>它们都推出 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.html" title="有限集与无限集">无限集</a>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.dedekind-infinite-set.html">Dedekind 无限集</a></section>
+<section class="sec notes"><h2>说明</h2><p>三条的等价以及它们推出无限，都不需要<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。反过来，要从 <span class="mx">$X$</span> 无限得到这三条，这里用到<a class="pn-xlink" data-xlink="def.countable-choice" href="def.countable-choice.html" title="可数选择公理">可数选择公理</a>，见 <a class="pn-xlink" data-xlink="prop.infinite-countable-subset" href="prop.infinite-countable-subset.html" title="无限集含可数子集">无限集含可数子集</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a set. In ZF the following are equivalent:</p><ol><li value="1"><span class="mx">$X$</span> is <a class="pn-xlink" data-xlink="def.dedekind-infinite-set" href="def.dedekind-infinite-set.en.html" title="Dedekind infinite set">Dedekind infinite</a>.</li><li value="2">There exists an <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">injection</a> <span class="mx">$\mathbb N\to X$</span>.</li><li value="3"><span class="mx">$X$</span> has a <a class="pn-xlink" data-xlink="def.countable" href="def.countable.en.html" title="countable">countable subset</a>.</li></ol><p>All three imply that <span class="mx">$X$</span> is <a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.en.html" title="Finite and infinite sets">infinite</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Neither the equivalence nor the implication of infinitude requires the axiom of choice. Conversely, to derive these conditions from infinitude of <span class="mx">$X$</span>, we use countable choice here; see <a class="pn-xlink" data-xlink="prop.infinite-countable-subset" href="prop.infinite-countable-subset.en.html" title="Countably infinite subsets of infinite sets">Countably infinite subsets of infinite sets</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.infinite-countable-subset">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.countable-choice.html">可数选择公理</a> <span class="plus">+</span> <a href="def.finite-set.html">有限集与无限集</a> <span class="plus">+</span> <a href="prop.finite-set-laws.html">有限集的基本性质</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="plus">+</span> <a href="prop.at-most-countable-criteria.html">至多可数集的判据</a> <span class="arrow">⟹</span> <a href="prop.infinite-countable-subset.html">无限集含可数子集</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.infinite-countable-subset.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对每个长度选一个单射，依次连接后去掉重复项</div>
+<div data-conclusion="prop.infinite-countable-subset"><strong>结论</strong><div lang="zh-CN"><p>假设<a class="pn-xlink" data-xlink="def.countable-choice" href="def.countable-choice.html" title="可数选择公理">可数选择公理</a>。则每个<a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.html" title="有限集与无限集">无限集</a>都有<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">可数子集</a>。因此，一个集合是无限集，当且仅当它是 <a class="pn-xlink" data-xlink="def.dedekind-infinite-set" href="def.dedekind-infinite-set.html" title="Dedekind 无限集">Dedekind 无限集</a>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.html" title="有限集与无限集">无限集</a>，记 <span class="mx">$I_n$</span> 为全体<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a> <span class="mx">$n\to X$</span> 组成的集合。</p><p><strong>各个 <span class="mx">$I_n$</span> 非空。</strong> 对 <span class="mx">$n$</span> <a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳证明</a>。<span class="mx">$I_0$</span> 含<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">空映射</a>。若 <span class="mx">$s\in I_n$</span>，因为 <span class="mx">$X$</span> 不与 <span class="mx">$n$</span> <a class="pn-xlink" data-xlink="def.equinumerous" href="def.equinumerous.html" title="等势">等势</a>，<span class="mx">$s$</span> 不是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。取一个不在 <span class="mx">$s$</span> 的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">像</a>中的元素作为 <span class="mx">$n$</span> 处的值，就得到 <span class="mx">$I_{n+1}$</span> 的元素。</p><p><strong>一次使用<a class="pn-xlink" data-xlink="def.countable-choice" href="def.countable-choice.html" title="可数选择公理">可数选择公理</a>。</strong> <span class="mx">$(I_n)_{n\in\mathbb N}$</span> 是一列事先给定的非空集合。由可数选择公理，对所有 <span class="mx">$n$</span> 同时取定 <span class="mx">$s_n\in I_n$</span>。</p><p><strong>按固定顺序连接。</strong> 按 <span class="mx">$n$</span> 从小到大，同一个 <span class="mx">$n$</span> 内按 <span class="mx">$i=0,1,\ldots,n-1$</span>，把所有 <span class="mx">$s_n(i)$</span> 排成一列 <span class="mx">$z_0,z_1,z_2,\ldots$</span>。每个 <span class="mx">$s_n$</span> 之前只有有限多项，而 <span class="mx">$s_n$</span> 有 <span class="mx">$n$</span> 项，所以这一列由全体<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>编号。令 <span class="mx">$D$</span> 为这一列中出现的全体元素。把 <span class="mx">$d\in D$</span> 送到满足 <span class="mx">$z_q=d$</span> 的最小的 <span class="mx">$q$</span>，就得到单射 <span class="mx">$D\to\mathbb N$</span>。这一步去掉重复项，由最小编号唯一确定，不再使用选择。由 <a class="pn-xlink" data-xlink="prop.at-most-countable-criteria" href="prop.at-most-countable-criteria.html" title="至多可数集的判据">至多可数集的判据</a>，<span class="mx">$D$</span> <a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>。</p><p><strong><span class="mx">$D$</span> 无限。</strong> 假如 <span class="mx">$D$</span> 恰有 <span class="mx">$k$</span> 个元素，把 <span class="mx">$s_{k+1}$</span> 与<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a> <span class="mx">$D\to k$</span> 复合，得到 <span class="mx">$k+1$</span> 到 <span class="mx">$k$</span> 的单射。把它看作 <span class="mx">$k+1$</span> 到自身的映射，它是单射而不是满射，与 <a class="pn-xlink" data-xlink="prop.finite-set-laws" href="prop.finite-set-laws.html" title="有限集的基本性质">有限集的基本性质</a> 的第 1 条矛盾。故 <span class="mx">$D$</span> 无限，又至多可数，所以 <span class="mx">$D$</span> 是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">可数子集</a>。</p><p><strong>等价。</strong> 由 <a class="pn-xlink" data-xlink="prop.dedekind-infinite" href="prop.dedekind-infinite.html" title="无限集的 Dedekind 判据">无限集的 Dedekind 判据</a>，含可数子集的集合是 <a class="pn-xlink" data-xlink="def.dedekind-infinite-set" href="def.dedekind-infinite-set.html" title="Dedekind 无限集">Dedekind 无限集</a>，而 Dedekind 无限集都是无限集。∎</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.dedekind-infinite">
+  <div class="edge-line"><span class="edge-head"><a href="def.dedekind-infinite-set.html">Dedekind 无限集</a>、<a href="def.finite-set.html">有限集与无限集</a>、<a href="def.countable.html">可数与不可数</a>、<a href="prop.finite-set-laws.html">有限集的基本性质</a>、<a href="thm.induction.html">归纳原理与递推定义</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.dedekind-infinite.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从像外一点迭代，反向沿序列移一位</div>
+<div data-conclusion="prop.dedekind-infinite"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是集合。在 ZF 中，以下三条等价：</p><ol><li value="1"><span class="mx">$X$</span> 是 <a class="pn-xlink" data-xlink="def.dedekind-infinite-set" href="def.dedekind-infinite-set.html" title="Dedekind 无限集">Dedekind 无限集</a>。</li><li value="2">存在<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a> <span class="mx">$\mathbb N\to X$</span>。</li><li value="3"><span class="mx">$X$</span> 有<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">可数子集</a>。</li></ol><p>它们都推出 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.html" title="有限集与无限集">无限集</a>。</p></div></div>
+  <div class="proof"><p><strong>第 1 条推出第 2 条。</strong> 按 <a class="pn-xlink" data-xlink="def.dedekind-infinite-set" href="def.dedekind-infinite-set.html" title="Dedekind 无限集">Dedekind 无限集</a> 的定义，设 <span class="mx">$f$</span> 是从 <span class="mx">$X$</span> 到某个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">真子集</a>的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，取一点 <span class="mx">$x_0\in X\setminus f(X)$</span>。由 <a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳原理与递推定义</a> 的递推部分，令 <span class="mx">$x_{n+1}=f(x_n)$</span>。假如 <span class="mx">$m&lt;n$</span> 且 <span class="mx">$x_m=x_n$</span>，由 <span class="mx">$f$</span> 的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>性消去 <span class="mx">$m$</span> 次，得 <span class="mx">$x_0=x_{n-m}\in f(X)$</span>，矛盾。故 <span class="mx">$n\mapsto x_n$</span> 是单射。这里只取了一个点 <span class="mx">$x_0$</span>，其余各项由 <span class="mx">$f$</span> 唯一确定。</p><p><strong>第 2 条推出第 1 条。</strong> 设 <span class="mx">$j:\mathbb N\to X$</span> 是单射。把每个 <span class="mx">$j(n)$</span> 送到 <span class="mx">$j(n+1)$</span>，<span class="mx">$X\setminus j(\mathbb N)$</span> 中的元素不动，得到双射 <span class="mx">$X\to X\setminus\{j(0)\}$</span>，右端是 <span class="mx">$X$</span> 的真子集。</p><p><strong>第 2 条与第 3 条。</strong> 单射 <span class="mx">$j:\mathbb N\to X$</span> 的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">像</a> <span class="mx">$j(\mathbb N)$</span> 与 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> <a class="pn-xlink" data-xlink="def.equinumerous" href="def.equinumerous.html" title="等势">等势</a>，是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">可数子集</a>。反过来，若 <span class="mx">$D\subseteq X$</span> 可数，则双射 <span class="mx">$\mathbb N\to D$</span> 也是到 <span class="mx">$X$</span> 的单射。</p><p><strong>推出无限。</strong> 由 <a class="pn-xlink" data-xlink="prop.finite-set-laws" href="prop.finite-set-laws.html" title="有限集的基本性质">有限集的基本性质</a> 的第 2 条，<a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.html" title="有限集与无限集">有限集</a>不与自己的真子集等势，所以 <a class="pn-xlink" data-xlink="def.dedekind-infinite-set" href="def.dedekind-infinite-set.html" title="Dedekind 无限集">Dedekind 无限集</a>不是有限集，即为<a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.html" title="有限集与无限集">无限集</a>。以上各步都没有使用<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.finite-set-to-dedekind-infinite">
+  <div class="edge-line"><span class="edge-head"><a href="def.finite-set.html">有限集与无限集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>最后的结论说 <span class="mx">$X$</span> 是无限集，即不与任何<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>等势。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dedekind-infinite-set-to-dedekind-infinite">
+  <div class="edge-line"><span class="edge-head"><a href="def.dedekind-infinite-set.html">Dedekind 无限集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 1 条说 <span class="mx">$X$</span> 是 <a class="pn-xlink" data-xlink="def.dedekind-infinite-set" href="def.dedekind-infinite-set.html" title="Dedekind 无限集">Dedekind 无限集</a>，后两条给出它的等价条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bijection-to-dedekind-infinite">
+  <div class="edge-line"><span class="edge-head"><a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 2 条要求有从 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> 出发的单射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.countable-to-dedekind-infinite">
+  <div class="edge-line"><span class="edge-head"><a href="def.countable.html">可数与不可数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 3 条要求 <span class="mx">$X$</span> 的某个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>与 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> 等势。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-to-dedekind-infinite">
+  <div class="edge-line"><span class="edge-head"><a href="def.subset.html">子集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 3 条在 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>中寻找可数集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.omega-to-dedekind-infinite">
+  <div class="edge-line"><span class="edge-head"><a href="def.omega.html">自然数与归纳集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 2 条中单射的定义域是<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>集。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>T. J. Jech, The Axiom of Choice (1973), Ch. 2 §5, Definition 2.6 and Lemma 2.7, p. 25</li><li>H. B. Enderton, Elements of Set Theory (1977), Chapter 6, Corollary 6P, p. 157 (full AC for ordinary infinitude)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">18 个</span></h2><ul class="sibs"><li><a href="def.equinumerous.html">等势</a><span class="lay">layer 5</span></li><li><a href="def.dedekind-infinite-set.html">Dedekind 无限集</a><span class="lay">layer 6</span></li><li><a href="def.finite-set.html">有限集与无限集</a><span class="lay">layer 6</span></li><li><a href="def.countable.html">可数与不可数</a><span class="lay">layer 7</span></li><li><a href="def.cardinal.html">基数</a><span class="lay">layer 8</span></li><li><a href="thm.cantor.html">Cantor 定理</a><span class="lay">layer 9</span></li><li><a href="thm.schroder-bernstein.html">Schröder–Bernstein 定理</a><span class="lay">layer 9</span></li><li><a href="prop.cardinal-comparison-laws.html">基数比较的基本性质</a><span class="lay">layer 10</span></li><li><a href="thm.cardinal-comparable.html">基数可比定理</a><span class="lay">layer 11</span></li><li><a href="thm.hartogs.html">Hartogs 定理</a><span class="lay">layer 11</span></li><li><a href="prop.finite-set-laws.html">有限集的基本性质</a><span class="lay">layer 13</span></li><li><a href="prop.at-most-countable-criteria.html">至多可数集的判据</a><span class="lay">layer 14</span></li><li><a href="prop.initial-ordinal.html">基数的初始序数代表</a><span class="lay">layer 14</span></li><li><a href="lem.infinite-cardinal-square.html">无限基数的平方</a><span class="lay">layer 15</span></li><li><a href="prop.countable-union.html">至多可数集的可数并</a><span class="lay">layer 15</span></li><li><a href="prop.infinite-countable-subset.html">无限集含可数子集</a><span class="lay">layer 15</span></li><li><a href="cor.integer-rational-countable.html">ℤ 与 ℚ 可数</a><span class="lay">layer 17</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.dedekind-infinite">在星图里打开「无限集的 Dedekind 判据」</a>　·　
+      <a href="../browse/set.cardinal.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.dedekind-infinite.md">Markdown 原文</a>　·　
+      <a href="prop.dedekind-infinite.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.dedekind-infinite</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

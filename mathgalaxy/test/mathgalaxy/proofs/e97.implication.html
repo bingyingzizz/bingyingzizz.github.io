@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用共圆判据与交比不变性比较第四点 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：交比为实 ⟺ 四点共圆 + 交比的完全不变性 + 三点决定广义圆 + 分式线性变换成群 ⟹ 保圆性。固定广义圆上的三个互异点。由 prop.mobius-group，变换是扩充复平面的双射，故三个像点也互异，它们决定唯一的广义圆（prop.generalized-circle-th…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/e97.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e97.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e97.implication</code></p>
+  <h1>用共圆判据与交比不变性比较第四点</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a> <span class="op">+</span> <a href="../nodes/prop.cross-ratio-invariant.html">交比的完全不变性</a> <span class="op">+</span> <a href="../nodes/prop.generalized-circle-three-points.html">三点决定广义圆</a> <span class="op">+</span> <a href="../nodes/prop.mobius-group.html">分式线性变换成群</a> <span class="op">⟹</span> <a href="../nodes/prop.mobius-circle.html">保圆性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a> <span class="an-en" lang="en">Real cross ratio iff concyclic</span> <code>prop.cross-ratio-real</code>
+  <div class="an-stm"><p>设 <span class="mx">$z_{1}, z_{2}, z_{3}, z_{4}$</span> 是<a class="pn-xlink" data-xlink="def.riemann-sphere" href="../nodes/def.riemann-sphere.html" title="扩充复平面与球极投影">扩充复平面</a> <span class="mx">$\widehat{\mathbb C}$</span> 中互不相同的四点。则</p><div class="mx mx-d">$$(z_{1}, z_{2}; z_{3}, z_{4}) \in \mathbb{R}$$</div><p>当且仅当 <span class="mx">$z_{1}, z_{2}, z_{3}, z_{4}$</span> 落在同一个<a class="pn-xlink" data-xlink="def.generalized-circle" href="../nodes/def.generalized-circle.html" title="广义圆">广义圆</a>上。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cross-ratio-invariant.html">交比的完全不变性</a> <span class="an-en" lang="en">The cross-ratio characterizes Möbius equivalence classes of ordered quadruples of points</span> <code>prop.cross-ratio-invariant</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.riemann-sphere" href="../nodes/def.riemann-sphere.html" title="扩充复平面与球极投影">扩充复平面</a>上两个各由四个互异点组成的有序四点组，能由一个<a class="pn-xlink" data-xlink="def.mobius" href="../nodes/def.mobius.html" title="分式线性变换">分式线性变换</a>按顺序对应，当且仅当它们的<a class="pn-xlink" data-xlink="def.cross-ratio" href="../nodes/def.cross-ratio.html" title="交比">交比</a>相等。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.generalized-circle-three-points.html">三点决定广义圆</a> <span class="an-en" lang="en">Three distinct points of the extended complex plane determine a unique generalized circle</span> <code>prop.generalized-circle-three-points</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.riemann-sphere" href="../nodes/def.riemann-sphere.html" title="扩充复平面与球极投影">扩充复平面</a> <span class="mx">$\widehat{\mathbb C}$</span> 上任意三个互异点都落在唯一的一个<a class="pn-xlink" data-xlink="def.generalized-circle" href="../nodes/def.generalized-circle.html" title="广义圆">广义圆</a>上。三点中含<a class="pn-xlink" data-xlink="def.riemann-sphere" href="../nodes/def.riemann-sphere.html" title="扩充复平面与球极投影">无穷远点</a>，或三点有限且共线时，它是直线连同无穷远点。其余情形下，它是普通圆。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.mobius-group.html">分式线性变换成群</a> <span class="an-en" lang="en">Möbius transformations form a group</span> <code>prop.mobius-group</code>
+  <div class="an-stm"><p>所有<a class="pn-xlink" data-xlink="def.mobius" href="../nodes/def.mobius.html" title="分式线性变换">分式线性变换</a>在复合下构成一个<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a>，记作 <span class="mx">$\operatorname{PGL}(2, \mathbb{C})$</span>，它同构于 <span class="mx">$2 \times 2$</span> <a class="pn-xlink" data-xlink="def.invertible-matrix" href="../nodes/def.invertible-matrix.html" title="可逆矩阵">可逆复矩阵群</a>模去非零标量矩阵：</p><div class="mx mx-d">$$\mathrm{PGL}(2,\mathbb C)=\mathrm{GL}(2,\mathbb C)/\{\lambda I:\lambda\in\mathbb C^\times\}.$$</div><p>若 <a class="pn-xlink" data-xlink="def.mobius" href="../nodes/def.mobius.html" title="分式线性变换"><span class="mx">$T(z)=(az+b)/(cz+d)$</span></a>，则 <span class="mx">$T^{-1}(w)=(dw-b)/(-cw+a)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.mobius-circle.html">保圆性</a> <span class="an-en" lang="en">Möbius transformations preserve circles</span> <code>prop.mobius-circle</code>
+  <div class="an-stm"><div data-conclusion="prop.mobius-circle"><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.mobius" href="../nodes/def.mobius.html" title="分式线性变换">分式线性变换</a> <span class="mx">$T$</span> 都将<a class="pn-xlink" data-xlink="def.generalized-circle" href="../nodes/def.generalized-circle.html" title="广义圆">广义圆</a>映为广义圆。像是直线连同<a class="pn-xlink" data-xlink="def.riemann-sphere" href="../nodes/def.riemann-sphere.html" title="扩充复平面与球极投影">无穷远点</a>，当且仅当原广义圆经过 <span class="mx">$T^{-1}(\infty)$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.mobius-circle"><strong>Conclusion</strong><div lang="en"><p>Every Möbius transformation <span class="mx">$T$</span> sends generalized circles to generalized circles. The image is a straight line together with infinity if and only if the original generalized circle passes through <span class="mx">$T^{-1}(\infty)$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Compare the fourth point using the concyclicity criterion and cross-ratio invariance</h3><div class="proof" lang="en"><p>Fix three distinct points on the <a class="pn-xlink" data-xlink="def.generalized-circle" href="../nodes/def.generalized-circle.en.html" title="Generalized circle">generalized circle</a>. By <a class="pn-xlink" data-xlink="prop.mobius-group" href="../nodes/prop.mobius-group.en.html" title="Möbius transformations form a group">Möbius transformations form a group</a> the transformation is a <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">bijection</a> of the extended complex plane, so the three images are distinct and determine a unique generalized circle (<a class="pn-xlink" data-xlink="prop.generalized-circle-three-points" href="../nodes/prop.generalized-circle-three-points.en.html" title="Three points determine a generalized circle">Three points determine a generalized circle</a>). By the real cross-ratio criterion and invariance of the cross-ratio, another point belongs to the original generalized circle if and only if its image lies on this generalized circle. Bijectivity implies that the original generalized circle maps onto the entire image circle. The image contains <a class="pn-xlink" data-xlink="def.riemann-sphere" href="../nodes/def.riemann-sphere.en.html" title="Riemann sphere">infinity</a> exactly when the original generalized circle contains its <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage">preimage</a>, and the second assertion follows from the definition of a generalized circle.</p></div><div class="proof" lang="en"><p>In the extended plane, preservation of circles includes lines as generalized circles.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>固定<a class="pn-xlink" data-xlink="def.generalized-circle" href="../nodes/def.generalized-circle.html" title="广义圆">广义圆</a>上的三个互异点。由 <a class="pn-xlink" data-xlink="prop.mobius-group" href="../nodes/prop.mobius-group.html" title="分式线性变换成群">分式线性变换成群</a>，变换是扩充复平面的双射，故三个像点也互异，它们决定唯一的广义圆（<a class="pn-xlink" data-xlink="prop.generalized-circle-three-points" href="../nodes/prop.generalized-circle-three-points.html" title="三点决定广义圆">三点决定广义圆</a>）。根据<a class="pn-xlink" data-xlink="prop.cross-ratio-real" href="../nodes/prop.cross-ratio-real.html" title="交比为实 ⟺ 四点共圆">交比实值判据</a>与<a class="pn-xlink" data-xlink="prop.cross-ratio-invariant" href="../nodes/prop.cross-ratio-invariant.html" title="交比的完全不变性">交比不变性</a>，另一点在原广义圆上当且仅当其像落在这个广义圆上。由<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射性</a>，原广义圆的像恰为整个像圆。像含<a class="pn-xlink" data-xlink="def.riemann-sphere" href="../nodes/def.riemann-sphere.html" title="扩充复平面与球极投影">无穷远点</a>恰好意味着原广义圆含其<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>，由广义圆的定义即得第二句。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「保圆」这条在扩充平面里只有一句话：直线也算圆。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e97.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.mobius-circle.html#e-e97.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e97.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

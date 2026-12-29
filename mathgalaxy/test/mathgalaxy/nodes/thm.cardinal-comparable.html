@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>基数可比定理（需要选择公理）（comparability of cardinals） · 数学星图 MathGalaxy</title>
+<meta name="description" content="基数可比原理断言，对任意两个集合 A 、 B ，必有 #A ≤ #B 或 #B ≤ #A 。 在 ZF 中，此原理与 thm.wellordering 等价，因而也与 ax.choice 等价。 · English: comparability of cardinals">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cardinal-comparable.html">
+<link rel="alternate" type="text/markdown" href="thm.cardinal-comparable.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.cardinal-comparable.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.cardinal-comparable.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.cardinal-comparable.html">
+<link rel="alternate" hreflang="x-default" href="thm.cardinal-comparable.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="基数可比定理（需要选择公理）（comparability of cardinals） · 数学星图 MathGalaxy">
+<meta property="og:description" content="基数可比原理断言，对任意两个集合 A 、 B ，必有 #A ≤ #B 或 #B ≤ #A 。 在 ZF 中，此原理与 thm.wellordering 等价，因而也与 ax.choice 等价。 · English: comparability of cardinals">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cardinal-comparable.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4F7CF5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cardinal-comparable.html#concept","name":"基数可比定理","alternateName":"comparability of cardinals","description":"基数可比原理断言，对任意两个集合 A 、 B ，必有 #A ≤ #B 或 #B ≤ #A 。 在 ZF 中，此原理与 thm.wellordering 等价，因而也与 ax.choice 等价。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cardinal-comparable.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 基数, 选择","abstract":"The cardinal comparability principle asserts that for any two sets $A$ and $B$, either $\\#A \\le \\#B$ or $\\#B \\le \\#A$. In ZF it is equivalent to `thm.wellordering` and hence to `ax.choice`. No order is prescribed on $A$ or $B$; an injection in either direction suffices. Comparison of ordinals holds in ZF; see `thm.ordinal-trichotomy`. Without choice, a general set may fail to be equinumerous with an ordinal."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"集合论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory"},{"@type":"ListItem","position":3,"name":"基数与等势","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.cardinal.html"},{"@type":"ListItem","position":4,"name":"基数可比定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cardinal-comparable.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#4F7CF5">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory">集合论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.cardinal.html">基数与等势</a><span class="sep">›</span><span aria-current="page">基数可比定理</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.cardinal-comparable.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>基数可比定理<span class="en" lang="en">comparability of cardinals</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.cardinal-comparable">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.cardinal-comparable.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">基数可比定理（需要选择公理）</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 11</li><li>集合论</li><li>基数与等势</li></ul>
+    <p class="idline"><code>thm.cardinal-comparable</code> · 定理 · 基数 · 选择</p>
+    <p class="aka"><span class="aka-k">又称</span>基数可比<span class="aka-s">·</span>三分律<span class="aka-s">·</span>comparability of cardinals</p>
+    <p class="xref"><span class="xref-k">图外条目</span><a href="https://en.wikipedia.org/wiki/Cardinal_number" target="_blank" rel="noopener nofollow">Wikipedia ↗</a><span class="aka-s">·</span><a href="https://ncatlab.org/nlab/show/cardinal+number" target="_blank" rel="noopener nofollow">nLab ↗</a></p>
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>基数可比原理断言，对任意两个集合 <span class="mx">$A$</span>、<span class="mx">$B$</span>，必有 <a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数"><span class="mx">$\#A \le \#B$</span></a> 或 <span class="mx">$\#B \le \#A$</span>。</p><p>在 ZF 中，此原理与 <a class="pn-xlink" data-xlink="thm.wellordering" href="thm.wellordering.html" title="良序定理">良序定理</a> 等价，因而也与 <a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a> 等价。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>这里的比较不预先指定 <span class="mx">$A$</span> 或 <span class="mx">$B$</span> 上的次序。两者之间只要存在一个方向的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>就够了。</p><p>任意两个<a class="pn-xlink" data-xlink="def.ordinal" href="def.ordinal.html" title="序数">序数</a>的比较在 ZF 中就成立，见 <a class="pn-xlink" data-xlink="thm.ordinal-trichotomy" href="thm.ordinal-trichotomy.html" title="序数可比">序数可比</a>。没有<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>时，困难在于一般的集合未必能与序数<a class="pn-xlink" data-xlink="def.equinumerous" href="def.equinumerous.html" title="等势">等势</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>The cardinal comparability principle asserts that for any two sets <span class="mx">$A$</span> and <span class="mx">$B$</span>, either <a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.en.html" title="cardinality"><span class="mx">$\#A \le \#B$</span></a> or <span class="mx">$\#B \le \#A$</span>. In ZF it is equivalent to <a class="pn-xlink" data-xlink="thm.wellordering" href="thm.wellordering.en.html" title="well-ordering theorem">well-ordering theorem</a> and hence to <a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.en.html" title="axiom of choice">axiom of choice</a>. No order is prescribed on <span class="mx">$A$</span> or <span class="mx">$B$</span>; an injection in either direction suffices. Comparison of ordinals holds in ZF; see <a class="pn-xlink" data-xlink="thm.ordinal-trichotomy" href="thm.ordinal-trichotomy.en.html" title="ordinals are comparable">ordinals are comparable</a>. Without choice, a general set may fail to be equinumerous with an ordinal.</p><h3>Statement <span class="abs-state">draft</span></h3><p>The cardinal comparability principle asserts that for any two sets <span class="mx">$A$</span> and <span class="mx">$B$</span>, either <a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.en.html" title="cardinality"><span class="mx">$\#A \le \#B$</span></a> or <span class="mx">$\#B \le \#A$</span>.</p><p>In ZF this principle is equivalent to <a class="pn-xlink" data-xlink="thm.wellordering" href="thm.wellordering.en.html" title="well-ordering theorem">well-ordering theorem</a> and hence to <a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.en.html" title="axiom of choice">axiom of choice</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The comparison does not prescribe an order on <span class="mx">$A$</span> or <span class="mx">$B$</span> beforehand; an injection in either direction suffices.</p><p>Comparison of any two ordinals holds in ZF; see <a class="pn-xlink" data-xlink="thm.ordinal-trichotomy" href="thm.ordinal-trichotomy.en.html" title="ordinals are comparable">ordinals are comparable</a>. Without the axiom of choice the difficulty is that a general set need not be equinumerous with an ordinal.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="derived" id="e-imp.cardinal-comparable-wellordering">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.hartogs.html">Hartogs 定理</a> <span class="arrow">⟹</span> <a href="thm.wellordering.html">良序定理</a></span><span class="kind">推论</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.cardinal-comparable-wellordering.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用 Hartogs 序数排除一个单射方向</div>
+<div data-conclusion="thm.wellordering"><strong>结论</strong><div lang="zh-CN"><p>每个集合 <span class="mx">$X$</span> 都可以赋予一个<a class="pn-xlink" data-xlink="def.wellorder" href="def.wellorder.html" title="良序集">良序</a>。</p></div></div>
+  <div class="proof"><p>设任意两个集合的<a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a>都可比较。对给定集合 <span class="mx">$A$</span>，由 <a class="pn-xlink" data-xlink="thm.hartogs" href="thm.hartogs.html" title="Hartogs 定理">Hartogs 定理</a> 取不能<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>进 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.ordinal" href="def.ordinal.html" title="序数">序数</a> <span class="mx">$\aleph(A)$</span>。可比性只留下单射 <span class="mx">$j:A\to\aleph(A)$</span>。令 <span class="mx">$x\preceq y$</span> 当且仅当 <span class="mx">$j(x)=j(y)$</span> 或 <span class="mx">$j(x)\in j(y)$</span>。由单射性和 <span class="mx">$\aleph(A)$</span> 上的隶属关系是严格<a class="pn-xlink" data-xlink="def.total-order" href="def.total-order.html" title="全序集">全序</a>，这给出 <span class="mx">$A$</span> 上的全序。任一非空<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的像在 <span class="mx">$\aleph(A)$</span> 中有最小元，其唯一<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>便是该子集的最小元。故 <span class="mx">$A$</span> 可<a class="pn-xlink" data-xlink="def.wellorder" href="def.wellorder.html" title="良序集">良序化</a>。此论证未使用<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.cardinal-comparable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.wellordering.html">良序定理</a>、<a href="thm.wellorder-ordinal.html">良序集的序型</a>、<a href="thm.ordinal-trichotomy.html">序数可比</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.cardinal-comparable.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">良序化后比较序型</div>
+<div data-conclusion="thm.cardinal-comparable"><strong>结论</strong><div lang="zh-CN"><p>基数可比原理断言，对任意两个集合 <span class="mx">$A$</span>、<span class="mx">$B$</span>，必有 <a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数"><span class="mx">$\#A \le \#B$</span></a> 或 <span class="mx">$\#B \le \#A$</span>。</p><p>在 ZF 中，此原理与 <a class="pn-xlink" data-xlink="thm.wellordering" href="thm.wellordering.html" title="良序定理">良序定理</a> 等价，因而也与 <a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a> 等价。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$A$</span>、<span class="mx">$B$</span> 是任意两个集合。</p><p><strong>① <a class="pn-xlink" data-xlink="def.wellorder" href="def.wellorder.html" title="良序集">良序</a>化。</strong> 由<strong><a class="pn-xlink" data-xlink="thm.wellordering" href="thm.wellordering.html" title="良序定理">良序定理</a></strong>，<span class="mx">$A$</span> 上有一个良序 <span class="mx">$\preceq_A$</span>、<span class="mx">$B$</span> 上有一个良序 <span class="mx">$\preceq_B$</span>。</p><p><strong>② 换成<a class="pn-xlink" data-xlink="def.ordinal" href="def.ordinal.html" title="序数">序数</a>。</strong> 每个<a class="pn-xlink" data-xlink="thm.wellorder-ordinal" href="thm.wellorder-ordinal.html" title="良序集的序型">良序集序同构于唯一的一个序数</a>，记作 <span class="mx">$\alpha$</span>、<span class="mx">$\beta$</span>。于是只需比较两个序数。</p><p><strong>③ 序数可比。</strong> 对任意两个序数 <span class="mx">$\alpha$</span>、<span class="mx">$\beta$</span>，总有 <span class="mx">$\alpha \in \beta$</span>、<span class="mx">$\alpha = \beta$</span>、<span class="mx">$\beta \in \alpha$</span> 三者之一成立（<a class="pn-xlink" data-xlink="thm.ordinal-trichotomy" href="thm.ordinal-trichotomy.html" title="序数可比">序数三歧定理</a>。序数是<a class="pn-xlink" data-xlink="def.ordinal" href="def.ordinal.html" title="序数">传递集</a>，属于另一个序数即为其<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>）。</p><ul><li>若 <span class="mx">$\alpha \subseteq \beta$</span>：<a class="pn-xlink" data-xlink="def.order-iso" href="def.order-iso.html" title="序同构">序同构</a>给出<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a> <span class="mx">$A \to B$</span>，于是 <a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数"><span class="mx">$\#A \le \#B$</span></a>；</li><li>若 <span class="mx">$\beta \subseteq \alpha$</span>：同理 <span class="mx">$\#B \le \#A$</span>。</li></ul><p>所以必有 <span class="mx">$\#A \le \#B$</span> 或 <span class="mx">$\#B \le \#A$</span>。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.cardinal-comparable-thm">
+  <div class="edge-line"><span class="edge-head"><a href="def.cardinal.html">基数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「任意两个基数可比」是关于<strong><a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a></strong>的命题。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Jech, The Axiom of Choice, Ch. 3</li><li>H. B. Enderton, Elements of Set Theory (1977), Chapter 6, Axiom of Choice, p. 151（第五种等价表述）；Oxford B1.2 Set Theory, §8（Hartogs 定理证明反向）, https://people.maths.ox.ac.uk/~bays/teaching/b1set/B1.2.pdf</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">2 条</span></h2><ul class="hooks"><li><span class="q">不用选择公理能不能比较基数</span><span class="also">也看 <a href="ax.choice.html">选择公理</a></span></li><li><span class="q">有没有比无穷大还大的无穷大</span><span class="also">也看 <a href="thm.cantor.html">Cantor 定理</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">18 个</span></h2><ul class="sibs"><li><a href="def.equinumerous.html">等势</a><span class="lay">layer 5</span></li><li><a href="def.dedekind-infinite-set.html">Dedekind 无限集</a><span class="lay">layer 6</span></li><li><a href="def.finite-set.html">有限集与无限集</a><span class="lay">layer 6</span></li><li><a href="def.countable.html">可数与不可数</a><span class="lay">layer 7</span></li><li><a href="def.cardinal.html">基数</a><span class="lay">layer 8</span></li><li><a href="thm.cantor.html">Cantor 定理</a><span class="lay">layer 9</span></li><li><a href="thm.schroder-bernstein.html">Schröder–Bernstein 定理</a><span class="lay">layer 9</span></li><li><a href="prop.cardinal-comparison-laws.html">基数比较的基本性质</a><span class="lay">layer 10</span></li><li><a href="thm.hartogs.html">Hartogs 定理</a><span class="lay">layer 11</span></li><li><a href="prop.finite-set-laws.html">有限集的基本性质</a><span class="lay">layer 13</span></li><li><a href="prop.at-most-countable-criteria.html">至多可数集的判据</a><span class="lay">layer 14</span></li><li><a href="prop.dedekind-infinite.html">无限集的 Dedekind 判据</a><span class="lay">layer 14</span></li><li><a href="prop.initial-ordinal.html">基数的初始序数代表</a><span class="lay">layer 14</span></li><li><a href="lem.infinite-cardinal-square.html">无限基数的平方</a><span class="lay">layer 15</span></li><li><a href="prop.countable-union.html">至多可数集的可数并</a><span class="lay">layer 15</span></li><li><a href="prop.infinite-countable-subset.html">无限集含可数子集</a><span class="lay">layer 15</span></li><li><a href="cor.integer-rational-countable.html">ℤ 与 ℚ 可数</a><span class="lay">layer 17</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.cardinal-comparable">在星图里打开「基数可比定理」</a>　·　
+      <a href="../browse/set.cardinal.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.cardinal-comparable.md">Markdown 原文</a>　·　
+      <a href="thm.cardinal-comparable.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.cardinal-comparable</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

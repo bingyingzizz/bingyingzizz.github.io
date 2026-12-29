@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拓扑空间中集合的闭包（Closure of a set in a topological space） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (X,mathcal T) 是拓扑空间， A⊆ X 。 A 的 闭包 定义为所有包含 A 的闭集之交，记作 overline A=⋂{F⊆ X:A⊆ F, X∖ F∈mathcal T}. · English: Closure of a set in a topological space">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.closure.html">
+<link rel="alternate" type="text/markdown" href="def.closure.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.closure.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.closure.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.closure.html">
+<link rel="alternate" hreflang="x-default" href="def.closure.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="拓扑空间中集合的闭包（Closure of a set in a topological space） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (X,mathcal T) 是拓扑空间， A⊆ X 。 A 的 闭包 定义为所有包含 A 的闭集之交，记作 overline A=⋂{F⊆ X:A⊆ F, X∖ F∈mathcal T}. · English: Closure of a set in a topological space">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.closure.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.closure.html#concept","name":"拓扑闭包","alternateName":"Closure of a set in a topological space","description":"设 (X,mathcal T) 是拓扑空间， A⊆ X 。 A 的 闭包 定义为所有包含 A 的闭集之交，记作 overline A=⋂{F⊆ X:A⊆ F, X∖ F∈mathcal T}.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.closure.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.closure","keywords":"定义, 拓扑, 闭包"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"拓扑空间的基本语汇","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html"},{"@type":"ListItem","position":4,"name":"拓扑闭包","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.closure.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">拓扑闭包</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.closure.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>拓扑闭包<span class="en" lang="en">Closure of a set in a topological space</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.closure">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.closure.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">拓扑空间中集合的闭包</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 4</li><li>拓扑学</li><li>拓扑空间的基本语汇</li></ul>
+    <p class="idline"><code>def.closure</code> · 定义 · 拓扑 · 闭包</p>
+    <p class="aka"><span class="aka-k">又称</span>topological closure of a subset</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$(X,\mathcal T)$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$A\subseteq X$</span>。<span class="mx">$A$</span> 的 <strong>闭包</strong> 定义为所有包含 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>之交，记作</p><div class="mx mx-d" data-mg-linked-tex="\overline A=\href{def.union-inter.html}{\bigcap}\{\href{def.subset.html}{F\subseteq X}:\href{def.subset.html}{A\subseteq F},\ X\setminus F\in\mathcal T\}." data-mg-part-links="[{&quot;href&quot;:&quot;def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;},{&quot;href&quot;:&quot;def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;},{&quot;href&quot;:&quot;def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$$\overline A=\bigcap\{F\subseteq X:A\subseteq F,\ X\setminus F\in\mathcal T\}.$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>最小闭超集及<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>判据见 <a class="pn-xlink" data-xlink="prop.closed-closure-laws" href="prop.closed-closure-laws.html" title="闭集运算与闭包的邻域判据">闭集运算与闭包的邻域判据</a>；第一可数空间中的序列刻画见 <a class="pn-xlink" data-xlink="prop.first-countable-closure" href="prop.first-countable-closure.html" title="第一可数空间的闭包判据">第一可数空间的闭包判据</a>。闭包依赖于环境空间的拓扑；子空间中的闭包须按其<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>计算。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$(X,\mathcal T)$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and let <span class="mx">$A\subseteq X$</span>. The <strong>closure</strong> of <span class="mx">$A$</span> is the intersection of all <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed sets</a> containing <span class="mx">$A$</span>, denoted by</p><div class="mx mx-d" data-mg-linked-tex="\overline A=\href{def.union-inter.en.html}{\bigcap}\{\href{def.subset.en.html}{F\subseteq X}:\href{def.subset.en.html}{A\subseteq F},\ X\setminus F\in\mathcal T\}." data-mg-part-links="[{&quot;href&quot;:&quot;def.union-inter.en.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;},{&quot;href&quot;:&quot;def.subset.en.html&quot;,&quot;target&quot;:&quot;def.subset&quot;},{&quot;href&quot;:&quot;def.subset.en.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$$\overline A=\bigcap\{F\subseteq X:A\subseteq F,\ X\setminus F\in\mathcal T\}.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>For the smallest closed superset and the <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">neighborhood</a> criterion, see <a class="pn-xlink" data-xlink="prop.closed-closure-laws" href="prop.closed-closure-laws.en.html" title="Closed-set operations and the neighborhood criterion for closure">Closed-set operations and the neighborhood criterion for closure</a>. For the sequential characterization in first-countable spaces, see <a class="pn-xlink" data-xlink="prop.first-countable-closure" href="prop.first-countable-closure.en.html" title="closure in first-countable spaces">closure in first-countable spaces</a>. Closure depends on the topology of the ambient space. In a subspace it must be computed using the <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace topology</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fa-openmap">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.banach-space.html">Banach 空间</a> <span class="plus">+</span> <a href="thm.baire.html">Baire 纲定理</a> <span class="plus">+</span> <a href="def.meager-set.html">第一纲 / 第二纲</a> <span class="plus">+</span> <a href="def.nowhere-dense.html">无处稠密</a> <span class="plus">+</span> <a href="thm.linear-continuous-bounded.html">连续 ⟺ 有界</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="plus">+</span> <a href="def.dependent-choice.html">依赖选择原理</a> <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="arrow">⟹</span> <a href="thm.open-mapping-banach.html">开映射定理（Banach 版）</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.fa-openmap.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从第二纲得到闭包中的球，再逐次逼近得到像中的球</div>
+<div data-conclusion="thm.open-mapping-banach"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E$</span> 为 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，<span class="mx">$F$</span> 为同一标量域上的<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$u\in B(E,F)$</span></a>。记 <span class="mx">$B_E=\{x:\|x\|\le1\}$</span>、<span class="mx">$B_F=\{y:\|y\|\le1\}$</span> 为各自的<a class="pn-xlink" data-xlink="prop.norm-induces-metric" href="prop.norm-induces-metric.html" title="范数诱导的距离">闭单位球</a>。</p><ol><li value="1">若 <span class="mx">$u(E)$</span> 在 <span class="mx">$F$</span> 中为<a class="pn-xlink" data-xlink="def.meager-set" href="def.meager-set.html" title="第一纲 / 第二纲">第二纲</a>，则 <span class="mx">$u$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>且是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>。</li><li value="2">若 <span class="mx">$F$</span> 也<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>且 <span class="mx">$u$</span> 满射，则 <span class="mx">$u$</span> 是开映射。</li></ol><p>开映射性等价于存在 <span class="mx">$c&gt;0$</span> 使 <span class="mx">$cB_F\subseteq u(B_E)$</span>。</p></div></div>
+  <div class="proof"><p><strong>在<a class="pn-xlink" data-xlink="def.closure" href="def.closure.html" title="拓扑闭包">闭包</a>中找球。</strong> 若 <span class="mx">$u$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>且 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>，则由 <a class="pn-xlink" data-xlink="thm.baire" href="thm.baire.html" title="Baire 纲定理">Baire 纲定理</a>，非空<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$F$</span> 在自身中为<a class="pn-xlink" data-xlink="def.meager-set" href="def.meager-set.html" title="第一纲 / 第二纲">第二纲</a>。因此两种情形都可从 <span class="mx">$u(E)$</span> 在 <span class="mx">$F$</span> 中为第二纲出发。</p><p>由 <span class="mx">$u(E)=\bigcup_{k\ge1}u(kB_E)$</span> 和<a class="pn-xlink" data-xlink="def.meager-set" href="def.meager-set.html" title="第一纲 / 第二纲">第一纲集</a>的定义，至少有一个 <span class="mx">$u(kB_E)$</span> 在 <span class="mx">$F$</span> 中不是<a class="pn-xlink" data-xlink="def.nowhere-dense" href="def.nowhere-dense.html" title="无处稠密">无处稠密</a>集。按无处稠密的定义，有<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a> <span class="mx" data-mg-linked-tex="B(y_0,\delta)\subseteq\href{def.closure.html}{\overline{u(kB_E)}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.closure.html&quot;,&quot;target&quot;:&quot;def.closure&quot;}]">$B(y_0,\delta)\subseteq\overline{u(kB_E)}$</span>。若 <span class="mx">$\|z\|&lt;\delta$</span>，则 <span class="mx">$y_0+z$</span> 和 <span class="mx">$y_0$</span> 都能用 <span class="mx">$u(kB_E)$</span> 中的点逼近。任给正数 <span class="mx">$t$</span>，用像中两点分别将它们逼近到误差小于 <span class="mx">$t/2$</span>。由三角不等式和线性，这两点的差属于 <span class="mx">$u(2kB_E)$</span>，与 <span class="mx">$z$</span> 的距离小于 <span class="mx">$t$</span>。由线性，取 <span class="mx">$r=\delta/(4k)$</span> 即有</p><div class="mx mx-d" data-mg-linked-tex="B(0,2r)\subseteq\href{def.closure.html}{\overline{u(B_E)}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.closure.html&quot;,&quot;target&quot;:&quot;def.closure&quot;}]">$$B(0,2r)\subseteq\overline{u(B_E)}.$$</div><p><strong>在像中找球。</strong> 对 <span class="mx">$\|y\|&lt;r$</span> 作构造。令 <span class="mx">$z_0=y$</span>，若 <span class="mx">$\|z_{n-1}\|&lt;2^{1-n}r$</span>，则由上式缩放 <span class="mx">$2^{-n}$</span> 得 <a class="pn-xlink" data-xlink="def.closure" href="def.closure.html" title="拓扑闭包"><span class="mx">$z_{n-1}\in\overline{u(2^{-n}B_E)}$</span></a>。可取 <span class="mx">$x_n$</span> 使</p><div class="mx mx-d">$$\|x_n\|\le2^{-n},\qquad z_n=z_{n-1}-u(x_n),\qquad\|z_n\|&lt;2^{-n}r.$$</div><p>对满足这些条件的有限初段应用<a class="pn-xlink" data-xlink="def.dependent-choice" href="def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a>，得到整个序列。令 <span class="mx">$s_n=\sum_{j=1}^n x_j$</span>。由<a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数求和公式</a>，<span class="mx">$\|s_n\|\le1$</span>，且 <span class="mx">$m&gt;n$</span> 时 <span class="mx">$\|s_m-s_n\|\le2^{-n}$</span>。因此 <span class="mx">$(s_n)$</span> 是 <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="def.metric-cauchy-sequence.html" title="度量 Cauchy 列">Cauchy 列</a>。由于 <span class="mx">$E$</span> 是 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，且 <span class="mx">$B_E$</span> 闭，<span class="mx">$(s_n)$</span> 收敛到某个 <span class="mx">$x\in B_E$</span>。<a class="pn-xlink" data-xlink="thm.linear-continuous-bounded" href="thm.linear-continuous-bounded.html" title="连续 ⟺ 有界">有界线性算子连续</a>，故 <span class="mx">$u(x)=\lim_n u(s_n)=\lim_n(y-z_n)=y$</span>。所以 <span class="mx">$c=r/2$</span> 满足 <span class="mx">$cB_F\subseteq u(B_E)$</span>。</p><p><strong>满射性和<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>性。</strong> 对任意 <span class="mx">$y\in F$</span>，取正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$m$</span> 使 <span class="mx">$y/m\in cB_F$</span>。若 <span class="mx">$u(x)=y/m$</span>，则 <span class="mx">$u(mx)=y$</span>。对任意开集 <span class="mx">$U\subseteq E$</span> 和 <span class="mx">$x\in U$</span>，取 <span class="mx">$\rho&gt;0$</span> 使 <span class="mx">$x+\rho B_E\subseteq U$</span>。于是 <span class="mx">$u(x)+\rho c B_F\subseteq u(U)$</span>，故 <span class="mx">$u(U)$</span> 开。反之，若 <span class="mx">$u$</span> 是开映射，开单位球的像是零的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>，缩小半径即得包含于其中的正半径闭球。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="prop.norm-induces-metric" href="prop.norm-induces-metric.html" title="范数诱导的距离">闭单位球</a>的像未必闭。逼近过程中控制每个修正项的<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>，使其和仍属于闭单位球。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.dense-subset-closure">
+  <div class="edge-line"><span class="edge-head"><a href="def.dense-subset.html">拓扑稠密性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭包等于环境空间，正是稠密的定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.smooth-pu-closure">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-partition-unity.html">光滑单位分解的从属条件</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个权函数的支撑是其非零点集在整个流形中的<a class="pn-xlink" data-xlink="def.closure" href="def.closure.html" title="拓扑闭包">闭包</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.closed-set-for-weak-star-tail-tests">
+  <div class="edge-line"><span class="edge-head"><a href="lem.weak-star-tail-tests.html">弱星闭凸包上的范数测试</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取递减闭包的交，保留所有尾部共同的极限点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.closed-set-for-krull-neighborhoods">
+  <div class="edge-line"><span class="edge-head"><a href="prop.krull-neighborhoods.html">Krull 拓扑的邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的闭包是包含这个子群的最小<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>。这里用有限层上的限制刻画其中的自同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.closed-set-krull-galois-correspondence">
+  <div class="edge-line"><span class="edge-head"><a href="thm.krull-galois-correspondence.html">一般 Galois 扩张的闭子群对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先取<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的<a class="pn-xlink" data-xlink="def.fixed-field" href="def.fixed-field.html" title="不动域">不动域</a>，再取逐点固定该域的子群，所得正是原子群在 <a class="pn-xlink" data-xlink="def.krull-topology" href="def.krull-topology.html" title="Krull 拓扑">Krull 拓扑</a>下的闭包。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.closure-closed-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.closed-set.html">闭集与闭包</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭包按包含原集的全体<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>之交定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.closure-intersection">
+  <div class="edge-line"><span class="edge-head"><a href="def.union-inter.html">并集与交集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>使用任意集合族的交运算。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>R. Sharifi, Point-Set Topology, §1.4, Definition 1.4.1, p. 15, https://www.math.ucla.edu/~sharifi/notes/topology.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">64 个</span></h2><ul class="sibs"><li><a href="def.topology.html">拓扑空间与开集</a><span class="lay">layer 2</span></li><li><a href="def.closed-set.html">闭集与闭包</a><span class="lay">layer 3</span></li><li><a href="def.neighborhood-basis.html">邻域与邻域基</a><span class="lay">layer 3</span></li><li><a href="def.subspace-topology.html">子空间拓扑</a><span class="lay">layer 3</span></li><li><a href="def.topology-base.html">基与子基</a><span class="lay">layer 3</span></li><li><a href="def.topology-subbase.html">子基</a><span class="lay">layer 3</span></li><li><a href="def.clopen.html">闭开集</a><span class="lay">layer 4</span></li><li><a href="def.closed-discrete-subgroup.html">闭离散子群</a><span class="lay">layer 4</span></li><li><a href="def.connected.html">连通与连通分量</a><span class="lay">layer 4</span></li><li><a href="def.interior.html">内部</a><span class="lay">layer 4</span></li><li><a href="def.punctured-neighborhood.html">去心邻域</a><span class="lay">layer 4</span></li><li><a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a><span class="lay">layer 4</span></li><li><a href="prop.topology-basis-criterion.html">拓扑基的生成判据</a><span class="lay">layer 4</span></li><li><a href="def.closed-map.html">闭映射</a><span class="lay">layer 5</span></li><li><a href="def.connected-component.html">连通分量</a><span class="lay">layer 5</span></li><li><a href="def.continuous-map.html">连续映射</a><span class="lay">layer 5</span></li><li><a href="def.dense-subset.html">拓扑稠密性</a><span class="lay">layer 5</span></li><li><a href="def.open-map.html">开映射</a><span class="lay">layer 5</span></li><li><a href="def.quotient-topology.html">商拓扑</a><span class="lay">layer 5</span></li><li><a href="prop.connected-components.html">连通分量的极大性与划分</a><span class="lay">layer 5</span></li><li><a href="prop.interior-laws.html">内部与闭包的对偶</a><span class="lay">layer 5</span></li><li><a href="def.homeomorphism.html">同胚</a><span class="lay">layer 6</span></li><li><a href="def.order-topology.html">序拓扑</a><span class="lay">layer 6</span></li><li><a href="def.product-topology.html">积拓扑</a><span class="lay">layer 6</span></li><li><a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a><span class="lay">layer 6</span></li><li><a href="prop.connected-clopen.html">连通性的闭开集判据</a><span class="lay">layer 6</span></li><li><a href="prop.connected-image-closure.html">连通的像与闭包</a><span class="lay">layer 6</span></li><li><a href="prop.continuity-subbasis.html">连续性的基与子基判据</a><span class="lay">layer 6</span></li><li><a href="prop.continuous-composition.html">连续映射的复合</a><span class="lay">layer 6</span></li><li><a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a><span class="lay">layer 6</span></li><li><a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a><span class="lay">layer 6</span></li><li><a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a><span class="lay">layer 6</span></li><li><a href="prop.subspace-continuity.html">子空间拓扑的映射判据</a><span class="lay">layer 6</span></li><li><a href="def.open-cover.html">覆盖与子覆盖</a><span class="lay">layer 7</span></li><li><a href="def.topological-group.html">拓扑群</a><span class="lay">layer 7</span></li><li><a href="prop.order-topology-basis.html">序拓扑的标准基</a><span class="lay">layer 7</span></li><li><a href="def.closed-subgroup.html">闭子群</a><span class="lay">layer 8</span></li><li><a href="def.compact.html">紧</a><span class="lay">layer 8</span></li><li><a href="def.open-subgroup.html">开子群</a><span class="lay">layer 8</span></li><li><a href="def.sequential-space.html">序列空间</a><span class="lay">layer 8</span></li><li><a href="def.sequentially-compact.html">列紧</a><span class="lay">layer 8</span></li><li><a href="prop.hausdorff-net-unique.html">网的极限唯一性</a><span class="lay">layer 8</span></li><li><a href="prop.product-continuity.html">积拓扑的坐标判据</a><span class="lay">layer 8</span></li><li><a href="def.compact-open-subgroup.html">紧开子群</a><span class="lay">layer 9</span></li><li><a href="def.ordered-field-topology.html">有序域的序拓扑</a><span class="lay">layer 9</span></li><li><a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a><span class="lay">layer 9</span></li><li><a href="prop.subspace-transitive.html">子空间拓扑的传递性</a><span class="lay">layer 9</span></li><li><a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a><span class="lay">layer 9</span></li><li><a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a><span class="lay">layer 10</span></li><li><a href="prop.discrete-hom-open-kernel.html">到离散群的连续同态判据</a><span class="lay">layer 10</span></li><li><a href="prop.ordered-field-neighborhood-basis.html">有序域的对称邻域基</a><span class="lay">layer 10</span></li><li><a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a><span class="lay">layer 11</span></li><li><a href="prop.total-separation.html">全分离与全不连通</a><span class="lay">layer 12</span></li><li><a href="def.locally-path-connected.html">局部道路连通</a><span class="lay">layer 17</span></li><li><a href="ex.sierpinski-space.html">Sierpiński 空间</a><span class="lay">layer 17</span></li><li><a href="prop.open-subgroup-closed.html">开子群必为闭子群</a><span class="lay">layer 19</span></li><li><a href="def.jordan-curve.html">Jordan 曲线</a><span class="lay">layer 20</span></li><li><a href="lem.polygon-diagonal.html">简单多边形的对角线</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-schoenflies.html">Jordan–Schönflies 定理</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-polygon.html">多边形 Jordan 定理</a><span class="lay">layer 22</span></li><li><a href="prop.path-components-vs-connected.html">道路分支与连通分量</a><span class="lay">layer 25</span></li><li><a href="prop.jordan-injection.html">Jordan 曲线的连续单射刻画</a><span class="lay">layer 29</span></li><li><a href="thm.jordan-curve.html">Jordan 曲线定理</a><span class="lay">layer 32</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.closure">在星图里打开「拓扑闭包」</a>　·　
+      <a href="../browse/topology.general.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.closure.md">Markdown 原文</a>　·　
+      <a href="def.closure.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.closure</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

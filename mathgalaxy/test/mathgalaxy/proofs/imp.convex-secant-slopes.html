@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>改写凸性不等式并比较加权平均 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：凸函数 ⟹ 凸函数的割线斜率判据。第一条与第二条。 设 x&lt;w&lt;z ，令 t=(w-x)/(z-x) ，则 0&lt;t&lt;1 且 w=(1-t)x+tz 。凸性不等式 f(w)≤(1-t)f(x)+tf(z) 两边乘以 z-x ，得 (z-x)f(w)≤(z-w)f(x)+(w-x)f(…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.convex-secant-slopes.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor</a><span class="sep">›</span><span aria-current="page">imp.convex-secant-slopes</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.convex-secant-slopes</code></p>
+  <h1>改写凸性不等式并比较加权平均</h1>
+  <p class="pf-rel big"><a href="../nodes/def.convex-function.html">凸函数</a> <span class="op">⟹</span> <a href="../nodes/prop.convex-secant-slopes.html">凸函数的割线斜率判据</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.convex-function.html">凸函数</a> <span class="an-en" lang="en">Convex function</span> <code>def.convex-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 是<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a>，<span class="mx">$f : I \to \mathbb{R}$</span>。称 <span class="mx">$f$</span> <strong>凸</strong>，当且仅当对一切 <span class="mx">$x, y \in I$</span> 与一切 <span class="mx">$t \in [0, 1]$</span>，</p><div class="mx mx-d">$$f\bigl( (1 - t) x + t y \bigr) \le (1 - t) f(x) + t f(y)$$</div><p>即图像不高于弦。若当 <span class="mx">$x\ne y$</span> 且 <span class="mx">$0&lt;t&lt;1$</span> 时上式总是严格不等式，则称 <span class="mx">$f$</span> <strong>严格凸</strong>。把两处不等号反向，分别得到<strong>凹<a class="pn-xlink" data-xlink="def.number-function" href="../nodes/def.number-function.html" title="函数">函数</a></strong>（concave）与<strong>严格凹函数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.convex-secant-slopes.html">凸函数的割线斜率判据</a> <span class="an-en" lang="en">Secant-slope criterion for convex functions</span> <code>prop.convex-secant-slopes</code>
+  <div class="an-stm"><div data-conclusion="prop.convex-secant-slopes"><div lang="zh-CN"><p>设 <span class="mx">$I$</span> 是<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a>，<span class="mx">$f:I\to\mathbb R$</span>。对 <span class="mx">$I$</span> 中的 <span class="mx">$u&lt;v$</span>，记割线斜率 <span class="mx">$R(u,v)=\dfrac{f(v)-f(u)}{v-u}$</span>。以下三条等价。</p><ol><li value="1"><span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.convex-function" href="../nodes/def.convex-function.html" title="凸函数">凸函数</a>。</li><li value="2">对 <span class="mx">$I$</span> 中任意 <span class="mx">$x&lt;w&lt;z$</span>，有 <span class="mx">$R(x,w)\le R(w,z)$</span>。</li><li value="3">对 <span class="mx">$I$</span> 中任意 <span class="mx">$x&lt;w&lt;z$</span>，有 <span class="mx">$R(x,w)\le R(x,z)\le R(w,z)$</span>。</li></ol><p>把凸换成<a class="pn-xlink" data-xlink="def.convex-function" href="../nodes/def.convex-function.html" title="凸函数">严格凸</a>，并把各处的 <span class="mx">$\le$</span> 都换成 <span class="mx">$&lt;$</span>，三条仍然等价。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.convex-secant-slopes"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$I$</span> be an <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.en.html" title="interval">interval</a> and let <span class="mx">$f:I\to\mathbb R$</span>. For points of <span class="mx">$I$</span> with <span class="mx">$u&lt;v$</span>, write the secant slope as <span class="mx">$R(u,v)=\dfrac{f(v)-f(u)}{v-u}$</span>. The following are equivalent.</p><ol><li value="1"><span class="mx">$f$</span> is convex.</li><li value="2">For all triples in <span class="mx">$I$</span> with <span class="mx">$x&lt;w&lt;z$</span>, we have <span class="mx">$R(x,w)\le R(w,z)$</span>.</li><li value="3">For all triples in <span class="mx">$I$</span> with <span class="mx">$x&lt;w&lt;z$</span>, we have <span class="mx">$R(x,w)\le R(x,z)\le R(w,z)$</span>.</li></ol><p>The equivalence still holds if we replace convexity by strict convexity and every <span class="mx">$\le$</span> by <span class="mx">$&lt;$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Rewriting the convexity inequality and comparing weighted averages</h3><div class="proof" lang="en"><p><strong>Conditions 1 and 2.</strong> Given <span class="mx">$x&lt;w&lt;z$</span>, put <span class="mx">$t=(w-x)/(z-x)$</span>. Then <span class="mx">$0&lt;t&lt;1$</span> and <span class="mx">$w=(1-t)x+tz$</span>. Multiplying both sides of the convexity inequality <span class="mx">$f(w)\le(1-t)f(x)+tf(z)$</span> by <span class="mx">$z-x$</span> gives</p><div class="mx mx-d">$$(z-x)f(w)\le(z-w)f(x)+(w-x)f(z).$$</div><p>Since <span class="mx">$z-x=(z-w)+(w-x)$</span>, rearranging gives the equivalent inequality <span class="mx">$(z-w)(f(w)-f(x))\le(w-x)(f(z)-f(w))$</span>. Dividing by the positive number <span class="mx">$(z-w)(w-x)$</span> gives the equivalent condition <span class="mx">$R(x,w)\le R(w,z)$</span>.</p><p>Every step is reversible. For <span class="mx">$x&lt;z$</span> and <span class="mx">$0&lt;t&lt;1$</span>, the convexity condition corresponds exactly to all such triples. If <span class="mx">$x&gt;z$</span>, interchange the points and replace <span class="mx">$t$</span> by <span class="mx">$1-t$</span>. If the points coincide or <span class="mx">$t$</span> takes either of the values <span class="mx">$0,1$</span>, equality holds automatically. Thus the first two conditions are equivalent.</p><p><strong>Conditions 2 and 3.</strong> By the identity</p><div class="mx mx-d">$$R(x,z)=\frac{w-x}{z-x}R(x,w)+\frac{z-w}{z-x}R(w,z),$$</div><p>we see that <span class="mx">$R(x,z)$</span> is a weighted average of the other two slopes with positive weights summing to one. Thus the second condition implies the third, and the converse is immediate.</p><p>The same transformations and weighted average argument work for strict inequalities. Strict convexity requires the strict inequality only for distinct points and <span class="mx">$0&lt;t&lt;1$</span>, giving the strict case. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一条与第二条。</strong> 设 <span class="mx">$x&lt;w&lt;z$</span>，令 <span class="mx">$t=(w-x)/(z-x)$</span>，则 <span class="mx">$0&lt;t&lt;1$</span> 且 <span class="mx">$w=(1-t)x+tz$</span>。<a class="pn-xlink" data-xlink="def.convex-function" href="../nodes/def.convex-function.html" title="凸函数">凸性不等式</a> <span class="mx">$f(w)\le(1-t)f(x)+tf(z)$</span> 两边乘以 <span class="mx">$z-x$</span>，得</p><div class="mx mx-d">$$(z-x)f(w)\le(z-w)f(x)+(w-x)f(z).$$</div><p>因 <span class="mx">$z-x=(z-w)+(w-x)$</span>，移项后等价于 <span class="mx">$(z-w)(f(w)-f(x))\le(w-x)(f(z)-f(w))$</span>，再除以正数 <span class="mx">$(z-w)(w-x)$</span>，等价于 <span class="mx">$R(x,w)\le R(w,z)$</span>。</p><p>各步均可逆。当 <span class="mx">$x&lt;z$</span> 且 <span class="mx">$0&lt;t&lt;1$</span> 时，<a class="pn-xlink" data-xlink="def.convex-function" href="../nodes/def.convex-function.html" title="凸函数">凸性条件</a>恰对应全部这样的三点。若 <span class="mx">$x&gt;z$</span>，交换两点并把 <span class="mx">$t$</span> 换成 <span class="mx">$1-t$</span>。若两点相同或 <span class="mx">$t$</span> 为 <span class="mx">$0,1$</span>，不等式自动取等。故前两条等价。</p><p><strong>第二条与第三条。</strong> 由</p><div class="mx mx-d">$$R(x,z)=\frac{w-x}{z-x}R(x,w)+\frac{z-w}{z-x}R(w,z),$$</div><p><span class="mx">$R(x,z)$</span> 是另两个斜率的加权平均，两个权重为正且和为一。因此第二条推出第三条，反向显然。</p><p>以上等价变形和加权平均的论证对严格不等式同样成立，<a class="pn-xlink" data-xlink="def.convex-function" href="../nodes/def.convex-function.html" title="凸函数">严格凸</a>的定义又只涉及不同的两点与 <span class="mx">$0&lt;t&lt;1$</span>，故得严格情形。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.convex-secant-slopes">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.convex-secant-slopes.html#e-imp.convex-secant-slopes">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.convex-secant-slopes.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

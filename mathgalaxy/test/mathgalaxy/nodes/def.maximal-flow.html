@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>向量场的极大流与完备性（Maximal flows and completeness of vector fields） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X 是无边光滑流形 M 上的光滑向量场， φ:mathcal W→ M 是初值取遍 M 的流。若对每个 p∈ M ， Jp={t:(t,p)∈mathcal W} 包含每条满足 γ(0)=p 的积分曲线 γ 的定义区间，就称 φ 为 X 的极大流。 若 mathcal W=mathbb R× M ，称 X 完… · English: Maximal flows and completeness of vector fields">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.maximal-flow.html">
+<link rel="alternate" type="text/markdown" href="def.maximal-flow.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.maximal-flow.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.maximal-flow.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.maximal-flow.html">
+<link rel="alternate" hreflang="x-default" href="def.maximal-flow.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="向量场的极大流与完备性（Maximal flows and completeness of vector fields） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X 是无边光滑流形 M 上的光滑向量场， φ:mathcal W→ M 是初值取遍 M 的流。若对每个 p∈ M ， Jp={t:(t,p)∈mathcal W} 包含每条满足 γ(0)=p 的积分曲线 γ 的定义区间，就称 φ 为 X 的极大流。 若 mathcal W=mathbb R× M ，称 X 完… · English: Maximal flows and completeness of vector fields">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.maximal-flow.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.maximal-flow.html#concept","name":"极大流","alternateName":"Maximal flows and completeness of vector fields","description":"设 X 是无边光滑流形 M 上的光滑向量场， φ:mathcal W→ M 是初值取遍 M 的流。若对每个 p∈ M ， Jp={t:(t,p)∈mathcal W} 包含每条满足 γ(0)=p 的积分曲线 γ 的定义区间，就称 φ 为 X 的极大流。 若 mathcal W=mathbb R× M ，称 X 完…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.maximal-flow.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.maximal-flow","keywords":"极大流, 完备向量场, 单参数群"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"向量场与 Lie 结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html"},{"@type":"ListItem","position":4,"name":"极大流","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.maximal-flow.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">极大流</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.maximal-flow.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>极大流<span class="en" lang="en">Maximal flows and completeness of vector fields</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.maximal-flow">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.maximal-flow.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">向量场的极大流与完备性</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 30</li><li>微分几何</li><li>向量场与 Lie 结构</li></ul>
+    <p class="idline"><code>def.maximal-flow</code> · 极大流 · 完备向量场 · 单参数群</p>
+    <p class="aka"><span class="aka-k">又称</span>maximal flow of a smooth vector field</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X$</span> 是无边<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a> <span class="mx">$M$</span> 上的<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">光滑向量场</a>，<span class="mx">$\varphi:\mathcal W\to M$</span> 是初值取遍 <span class="mx">$M$</span> 的流。若对每个 <span class="mx">$p\in M$</span>，<span class="mx">$J_p=\{t:(t,p)\in\mathcal W\}$</span> 包含每条满足 <span class="mx">$\gamma(0)=p$</span> 的<a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.html" title="积分曲线">积分曲线</a> <span class="mx">$\gamma$</span> 的定义区间，就称 <span class="mx">$\varphi$</span> 为 <span class="mx">$X$</span> 的<strong>极大流</strong>。</p><p>若 <span class="mx">$\mathcal W=\mathbb R\times M$</span>，称 <span class="mx">$X$</span> <strong>完备</strong>。这时 <span class="mx">$t\mapsto\varphi_t$</span> 称为 <span class="mx">$X$</span> 生成的<strong>单参数微分同胚群</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.flow.html">流</a></section><section class="sec"><h2>相关性质与结果</h2><a href="thm.maximal-flow.html">极大流定理</a></section>
+<section class="sec notes"><h2>说明</h2><p>存在唯一性、时间平移和逆映射见 <a class="pn-xlink" data-xlink="thm.maximal-flow" href="thm.maximal-flow.html" title="极大流定理">极大流定理</a>。完备时这些等式对一切<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>时间成立。紧流形上的完备性见 <a class="pn-xlink" data-xlink="thm.flow-complete" href="thm.flow-complete.html" title="流完备性">流完备性</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.en.html" title="Vector Field">smooth vector field</a> on a <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.en.html" title="Smooth Manifold">smooth manifold</a> without boundary <span class="mx">$M$</span>, and let <span class="mx">$\varphi:\mathcal W\to M$</span> be a flow with initial values running over all of <span class="mx">$M$</span>. If for every <span class="mx">$p\in M$</span> the interval <span class="mx">$J_p=\{t:(t,p)\in\mathcal W\}$</span> contains the domain of every <a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.en.html" title="Integral curve">integral curve</a> satisfying <span class="mx">$\gamma(0)=p$</span>, denoted by <span class="mx">$\gamma$</span>, then <span class="mx">$\varphi$</span> is called the <strong>maximal flow</strong> of <span class="mx">$X$</span>.</p><p>If <span class="mx">$\mathcal W=\mathbb R\times M$</span>, then <span class="mx">$X$</span> is called <strong>complete</strong>. In that case <span class="mx">$t\mapsto\varphi_t$</span> is called the <strong>one-parameter group of diffeomorphisms</strong> generated by <span class="mx">$X$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For existence and uniqueness, time translation, and inverse maps, see <a class="pn-xlink" data-xlink="thm.maximal-flow" href="thm.maximal-flow.en.html" title="Maximal flow theorem">Maximal flow theorem</a>. For a complete vector field these equalities hold at every real time. See <a class="pn-xlink" data-xlink="thm.flow-complete" href="thm.flow-complete.en.html" title="completeness of flows">completeness of flows</a> for completeness on compact manifolds.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mf2-flow-complete">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.flow-local.html">局部流</a> <span class="plus">+</span> <a href="thm.maximal-flow.html">极大流定理</a> <span class="plus">+</span> <a href="def.compact.html">紧</a> <span class="arrow">⟹</span> <a href="thm.flow-complete.html">流完备性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.mf2-flow-complete.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">局部存在 <span class="mx">$+$</span> 紧性 <span class="mx">$\implies$</span> 有限端点必逃逸，紧流形上处处完备</div>
+<div data-conclusion="thm.flow-complete"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 是无边界<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场"><span class="mx">$X\in\mathfrak X(M)$</span></a>，<a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流"><span class="mx">$\varphi:\mathcal W\to M$</span></a> 是它的<a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大流</a>。对 <span class="mx">$q\in M$</span>，令 <span class="mx">$J_q=\{t:(t,q)\in\mathcal W\}$</span>，<span class="mx">$\gamma_q(t)=\varphi_t(q)$</span>。</p><ol><li value="1"><span class="mx">$J_q$</span> 是含 <span class="mx">$0$</span> 的开区间 <span class="mx">$(a_q,b_q)$</span>，允许无穷端点。</li><li value="2"><strong>逃逸引理</strong>。若 <span class="mx">$b_q&lt;+\infty$</span>，则对每个<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧集</a> <span class="mx">$K\subseteq M$</span>，存在 <span class="mx">$t_0\in J_q$</span> 使所有 <span class="mx">$t\in(t_0,b_q)$</span> 都满足 <span class="mx">$\gamma_q(t)\notin K$</span>。若 <span class="mx">$a_q&gt;-\infty$</span>，则曲线在充分靠近左端点时也避开每个给定的紧集。</li><li value="3"><span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">完备</a>当且仅当每个 <span class="mx">$J_q=\mathbb R$</span>。特别地，紧无边界流形上的每个<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">光滑向量场</a>都完备。</li></ol></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.maximal-flow" href="thm.maximal-flow.html" title="极大流定理">极大流定理</a>，<a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大流</a>的域开，各时间截面是含 <span class="mx">$0$</span> 的区间。具体地，对任意 <span class="mx">$t\in J_q$</span>，从 <span class="mx">$\gamma_q(t)$</span> 出发的局部解平移时间后与原解在公共区间上相等。由<a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大性</a>，其定义区间也包含于 <span class="mx">$J_q$</span>，故 <span class="mx">$t$</span> 是内点。</p><p><strong>紧集附近的统一时间。</strong> 对非空紧集 <span class="mx">$K$</span> 中每个 <span class="mx">$y$</span>，<a class="pn-xlink" data-xlink="thm.flow-local" href="thm.flow-local.html" title="局部流">局部流定理</a>给出<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$V_y$</span> 和 <span class="mx">$\varepsilon_y&gt;0$</span>，使从任意 <span class="mx">$z\in V_y$</span> 出发的解都存在于 <span class="mx">$(-\varepsilon_y,\varepsilon_y)$</span>。选取<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a> <span class="mx">$V_{y_1},\ldots,V_{y_m}$</span>，令 <span class="mx">$\delta=\min_i\varepsilon_{y_i}&gt;0$</span>。</p><p>若某个 <span class="mx">$t\in J_q$</span> 满足 <span class="mx">$\gamma_q(t)\in K$</span>，则由上述拼接和唯一性，<span class="mx">$(t-\delta,t+\delta)\subseteq J_q$</span>。于是右端点有限时，所有 <span class="mx">$b_q-\delta&lt;t&lt;b_q$</span> 的时刻都不可能落在 <span class="mx">$K$</span> 内。左端点有限时同理使用 <span class="mx">$a_q&lt;t&lt;a_q+\delta$</span>。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>的情形显然。</p><p>由 <span class="mx">$\mathcal W=\bigcup_{q\in M}J_q\times\{q\}$</span> 得<a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">完备</a>判据。若 <span class="mx">$M$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>，取 <span class="mx">$K=M$</span>，曲线不可能避开它，因此两端都无限。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.maximal-flow">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.flow-local.html">局部流</a> <span class="arrow">⟹</span> <a href="thm.maximal-flow.html">极大流定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.maximal-flow.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">拼接积分曲线并平移极大区间</div>
+<div data-conclusion="thm.maximal-flow"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是无边光滑流形 <span class="mx">$M$</span> 上的<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">光滑向量场</a>。<span class="mx">$X$</span> 有唯一的<strong><a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大流</a></strong> <span class="mx">$\varphi:\mathcal W\to M$</span>（见 <a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大流</a>），其定义域 <span class="mx">$\mathcal{W} \subseteq \mathbb{R}\times M$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。记 <span class="mx">$J_q=\{t:(t,q)\in\mathcal W\}$</span>，<span class="mx">$M_t=\{q:(t,q)\in\mathcal W\}$</span>，则</p><p><strong>极大流的群性质</strong>：若 <span class="mx">$t\in J_q$</span>，则 <span class="mx">$J_{\varphi_t(q)}=\{s:s+t\in J_q\}$</span>，并且对其中的 <span class="mx">$s$</span> 有 <span class="mx">$\varphi_s(\varphi_t(q))=\varphi_{s+t}(q)$</span>。因此 <span class="mx">$M_t$</span> 是开集，<span class="mx">$\varphi_t:M_t\to M_{-t}$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">微分同胚</a>，逆映射为 <span class="mx">$\varphi_{-t}$</span>。</p></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大流</a>。</strong> 由 <a class="pn-xlink" data-xlink="thm.flow-local" href="thm.flow-local.html" title="局部流">局部流</a>，在每个初值附近都有<a class="pn-xlink" data-xlink="def.flow" href="def.flow.html" title="流">局部流</a>，且<a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.html" title="积分曲线">积分曲线</a>在公共区间上唯一。对每个初值取所有含零的解区间的并，由唯一性拼成极大解。若解到达时刻 <span class="mx">$t_0$</span>，其从 <span class="mx">$0$</span> 到 <span class="mx">$t_0$</span> 的<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧轨迹段</a>可由有限多个局部流<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>覆盖。把时间段分成长度小于这些邻域的公共存在时间下界的若干段，每段在起点所在的一个邻域中选取局部流，逐次利用连续依赖缩小初值邻域，使各段起点仍在相应邻域内，故同一有限次复合仍有定义，并在最后一段容许终时小幅变化。故极大流定义域开，且其上流光滑。任一极大流的时间截面都必须等于这些极大区间，由唯一性，取值也相同，故极大流唯一。</p><p><strong>极大流的群性质。</strong> 设 <span class="mx">$t\in J_q$</span>。曲线 <span class="mx">$s\mapsto\varphi_{s+t}(q)$</span> 在区间 <span class="mx">$\{s:s+t\in J_q\}$</span> 上是从 <span class="mx">$\varphi_t(q)$</span> 出发的积分曲线，由极大性，这个区间含于 <span class="mx">$J_{\varphi_t(q)}$</span>，且在其上 <span class="mx">$\varphi_{s+t}(q)=\varphi_s(\varphi_t(q))$</span>。特别地 <span class="mx">$-t\in J_{\varphi_t(q)}$</span>，<span class="mx">$\varphi_{-t}(\varphi_t(q))=q$</span>。对点 <span class="mx">$\varphi_t(q)$</span> 与时刻 <span class="mx">$-t$</span> 用同一结论，若 <span class="mx">$s\in J_{\varphi_t(q)}$</span>，则 <span class="mx">$s+t\in J_q$</span>。这就是反向的包含。</p><p><span class="mx">$M_t$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$\mathcal W$</span> 在时刻 <span class="mx">$t$</span> 的截面，故开。刚才的等式说明 <span class="mx">$\varphi_t(M_t)\subseteq M_{-t}$</span>，且 <span class="mx">$\varphi_{-t}\circ\varphi_t$</span> 是 <span class="mx">$M_t$</span> 上的恒等映射。交换 <span class="mx">$t$</span> 与 <span class="mx">$-t$</span> 得另一方向，两个映射都光滑，所以互为逆<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">微分同胚</a>。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.commuting-flows-flow">
+  <div class="edge-line"><span class="edge-head"><a href="prop.commuting-flows.html">交换向量场与流</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>后几个条件比较两个<a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大流</a>的复合及其定义域，末句假设两个场完备。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.flow-lie-derivative-flow">
+  <div class="edge-line"><span class="edge-head"><a href="prop.flow-lie-derivative.html">沿流拉回的时间导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回沿<a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大流</a>进行，各时刻映射的定义域由极大流决定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf2-flow-flowcomplete">
+  <div class="edge-line"><span class="edge-head"><a href="thm.flow-complete.html">流完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>完备指<a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大流</a>的定义域是 <span class="mx">$\mathbb{R}\times M$</span>，定理用各点的极大区间来刻画它。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-maximal">
+  <div class="edge-line"><span class="edge-head"><a href="thm.maximal-flow.html">极大流定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论给出<a class="pn-xlink" data-xlink="def.maximal-flow" href="def.maximal-flow.html" title="极大流">极大流</a>的唯一性及各个时间截面。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.q25-max-flow">
+  <div class="edge-line"><span class="edge-head"><a href="def.flow.html">流</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极大性要求流的各初值时间区间均已取到最大。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-max-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-field.html">向量场</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>完备性是对生成极大流的<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>提出的条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-r2-max-curve">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-curve.html">积分曲线</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极大性要比较所有具有指定初值的<a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.html" title="积分曲线">积分曲线</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. M. Lee, Introduction to Smooth Manifolds, 2nd ed., pp. 211–213, Theorem 9.12（极大流、平移后的定义区间与逆映射）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">42 个</span></h2><ul class="sibs"><li><a href="def.lie-algebra.html">Lie 代数</a><span class="lay">layer 10</span></li><li><a href="prop.commutator-lie-algebra.html">交换子 Lie 代数</a><span class="lay">layer 11</span></li><li><a href="ex-sl2-commutator.html">sl₂ 的交换子</a><span class="lay">layer 12</span></li><li><a href="def.differential-map.html">切映射</a><span class="lay">layer 27</span></li><li><a href="def.vector-field.html">向量场</a><span class="lay">layer 27</span></li><li><a href="def.integral-curve.html">积分曲线</a><span class="lay">layer 28</span></li><li><a href="def.lie-bracket.html">Lie 括号</a><span class="lay">layer 28</span></li><li><a href="def.related-vector-fields.html">相关向量场</a><span class="lay">layer 28</span></li><li><a href="def.tangent-distribution.html">切分布</a><span class="lay">layer 28</span></li><li><a href="def.flow.html">流</a><span class="lay">layer 29</span></li><li><a href="def.involutive-distribution.html">对合分布</a><span class="lay">layer 29</span></li><li><a href="def.tensor-field.html">张量场</a><span class="lay">layer 29</span></li><li><a href="def.integral-manifold.html">积分流形</a><span class="lay">layer 30</span></li><li><a href="def.interior-product.html">内乘</a><span class="lay">layer 30</span></li><li><a href="def.tensor-contraction.html">缩并</a><span class="lay">layer 30</span></li><li><a href="def.tensor-pullback.html">张量场的拉回</a><span class="lay">layer 30</span></li><li><a href="thm.flow-local.html">局部流</a><span class="lay">layer 30</span></li><li><a href="def.lie-derivative.html">Lie 导数</a><span class="lay">layer 31</span></li><li><a href="prop.interior-product-laws.html">内乘的反导子律与坐标公式</a><span class="lay">layer 31</span></li><li><a href="thm.maximal-flow.html">极大流定理</a><span class="lay">layer 31</span></li><li><a href="thm.flow-complete.html">流完备性</a><span class="lay">layer 32</span></li><li><a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a><span class="lay">layer 33</span></li><li><a href="prop.differential-chain-rule.html">切映射的链式法则</a><span class="lay">layer 36</span></li><li><a href="prop.distribution-local-frame.html">切分布的局部标架判据</a><span class="lay">layer 38</span></li><li><a href="prop.tensor-bundle-smooth.html">张量丛的换卡公式</a><span class="lay">layer 38</span></li><li><a href="prop.vector-field-derivation.html">光滑向量场与导子</a><span class="lay">layer 38</span></li><li><a href="prop.distribution-one-form-kernel.html">余维一分布与一形式的核</a><span class="lay">layer 39</span></li><li><a href="prop.lie-bracket-coordinate.html">Lie 括号的坐标公式</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-contraction-laws.html">缩并的良定义性与运算律</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-pullback-laws.html">张量拉回的运算律</a><span class="lay">layer 39</span></li><li><a href="prop.exterior-derivative-one-form.html">一形式外微分的括号公式</a><span class="lay">layer 40</span></li><li><a href="prop.flow-lie-derivative.html">沿流拉回的时间导数</a><span class="lay">layer 40</span></li><li><a href="prop.involutive-frame.html">对合性的局部标架判据</a><span class="lay">layer 40</span></li><li><a href="prop.related-vector-fields.html">相关向量场的括号</a><span class="lay">layer 40</span></li><li><a href="prop.vector-fields-lie-algebra.html">光滑向量场的 Lie 代数</a><span class="lay">layer 40</span></li><li><a href="lem.integral-manifold-involutive.html">积分流形上的括号</a><span class="lay">layer 41</span></li><li><a href="prop.codimension-one-involutive.html">余维一分布的对合判据</a><span class="lay">layer 41</span></li><li><a href="prop.lie-derivative-laws.html">Lie 导数的张量运算律与交换子公式</a><span class="lay">layer 41</span></li><li><a href="prop.commuting-flows.html">交换向量场与流</a><span class="lay">layer 42</span></li><li><a href="thm.cartan-formula.html">Cartan 公式</a><span class="lay">layer 42</span></li><li><a href="thm.frobenius.html">Frobenius 定理</a><span class="lay">layer 42</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.maximal-flow">在星图里打开「极大流」</a>　·　
+      <a href="../browse/diffgeom.vector.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.maximal-flow.md">Markdown 原文</a>　·　
+      <a href="def.maximal-flow.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.maximal-flow</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内射层是天际线层之积的直和因子 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：足够多内射层 + 松弛层 + 内射对象的判据 ⟹ 内射层松弛。由 thm.pushforward-enough-injectives 取单射 j:I↪ P=∏x ix,Jx 。由内射性，把恒等映射沿 j 延拓成 r:P→ I ，使 rj=1I 。给定 s∈ I(V) ，把 j(s)…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.injective-sheaf-flabby.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.injective-sheaf-flabby</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.injective-sheaf-flabby</code></p>
+  <h1>内射层是天际线层之积的直和因子</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.pushforward-enough-injectives.html">足够多内射层</a> <span class="op">+</span> <a href="../nodes/def.flabby-sheaf.html">松弛层</a> <span class="op">+</span> <a href="../nodes/prop.injective-criterion.html">内射对象的判据</a> <span class="op">⟹</span> <a href="../nodes/prop.injective-sheaf-flabby.html">内射层松弛</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pushforward-enough-injectives.html">足够多内射层</a> <span class="an-en" lang="en">Abelian Sheaves Have Enough Injectives</span> <code>thm.pushforward-enough-injectives</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>。则<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="../nodes/def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a><a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">范畴</a> <span class="mx">$\mathbf{Ab}(X)$</span> <strong>有<a class="pn-xlink" data-xlink="def.enough-injectives" href="../nodes/def.enough-injectives.html" title="足够多内射对象">足够多内射对象</a></strong>：对每个 <span class="mx">$\mathcal{F} \in \mathbf{Ab}(X)$</span>，对每个 <span class="mx">$x$</span> 选取到某个内射<a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的单射 <span class="mx">$\mathcal{F}_{x} \rightarrowtail I_{x}$</span>，这些选择诱导的映射</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.flabby-sheaf.html">松弛层</a> <span class="an-en" lang="en">Flabby sheaf</span> <code>def.flabby-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$\mathcal{F}$</span> 是 <span class="mx">$X$</span> 上的阿贝尔群层。称 <span class="mx">$\mathcal{F}$</span> 为<strong>松弛层</strong>（或<strong>软弛层</strong>、flabby sheaf），如果对任意<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U\subseteq X$</span>，限制映射 <span class="mx">$\Gamma(X,\mathcal{F})\to\Gamma(U,\mathcal{F})$</span> 是满射：即每个开集上的截面都能延拓为全空间上的截面。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.injective-criterion.html">内射对象的判据</a> <span class="an-en" lang="en">Injective criterion</span> <code>prop.injective-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是<a class="pn-xlink" data-xlink="def.abelian-category" href="../nodes/def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>，<span class="mx">$I \in \mathcal{A}$</span>。下列等价：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.injective-sheaf-flabby.html">内射层松弛</a> <span class="an-en" lang="en">Injective sheaves of abelian groups on a topological space are flabby</span> <code>prop.injective-sheaf-flabby</code>
+  <div class="an-stm"><div data-conclusion="prop.injective-sheaf-flabby"><div lang="zh-CN"><p>设 <span class="mx">$I$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 上的内射阿贝尔群层。对任意<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$V\subseteq U$</span>，限制 <span class="mx">$I(U)\to I(V)$</span> 满射。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.injective-sheaf-flabby"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$I$</span> be an <a class="pn-xlink" data-xlink="def.projective-object" href="../nodes/def.projective-object.en.html" title="Projective and Injective">injective</a> <a class="pn-xlink" data-xlink="def.abelian-sheaf" href="../nodes/def.abelian-sheaf.en.html" title="abelian sheaf">abelian sheaf</a> on a <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">topological space</a> <span class="mx">$X$</span>. For all <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open subsets</a> <span class="mx">$V\subseteq U$</span>, restriction <span class="mx">$I(U)\to I(V)$</span> is <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">surjective</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>An injective sheaf is a direct summand of a product of skyscraper sheaves</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="thm.pushforward-enough-injectives" href="../nodes/thm.pushforward-enough-injectives.en.html" title="Enough Injectives">Enough Injectives</a> take a <a class="pn-xlink" data-xlink="def.mono" href="../nodes/def.mono.en.html" title="Monomorphisms and epimorphisms">monomorphism</a> <span class="mx">$j:I\hookrightarrow P=\prod_x i_{x,*}J_x$</span>. <a class="pn-xlink" data-xlink="def.projective-object" href="../nodes/def.projective-object.en.html" title="Projective and Injective">Injectivity</a> extends the identity along <span class="mx">$j$</span> to <span class="mx">$r:P\to I$</span> with <span class="mx">$rj=1_I$</span>. Given <span class="mx">$s\in I(V)$</span>, extend <span class="mx">$j(s)$</span> by zero at all points of <span class="mx">$U\setminus V$</span> to obtain an extension in <span class="mx">$P(U)$</span>. Applying <span class="mx">$r$</span> yields an extension of <span class="mx">$s$</span> to <span class="mx">$U$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.pushforward-enough-injectives" href="../nodes/thm.pushforward-enough-injectives.html" title="足够多内射层">足够多内射层</a> 取单射 <span class="mx">$j:I\hookrightarrow P=\prod_x i_{x,*}J_x$</span>。由内射性，把恒等映射沿 <span class="mx">$j$</span> 延拓成 <span class="mx">$r:P\to I$</span>，使 <span class="mx">$rj=1_I$</span>。给定 <span class="mx">$s\in I(V)$</span>，把 <span class="mx">$j(s)$</span> 在 <span class="mx">$U\setminus V$</span> 的各点补零即得 <span class="mx">$P(U)$</span> 中的延拓，作用 <span class="mx">$r$</span> 后得到 <span class="mx">$s$</span> 在 <span class="mx">$U$</span> 上的延拓。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.injective-sheaf-flabby">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.injective-sheaf-flabby.html#e-imp.injective-sheaf-flabby">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.injective-sheaf-flabby.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

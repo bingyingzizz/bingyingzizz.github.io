@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>幂级数（power series） · 数学星图 MathGalaxy</title>
+<meta name="description" content="给定数列 {an} ⊆ ℝ （或 ℂ ）与中心 x0 ，形如 ∑n=0^∞ an (x - x0)^n 的表达式叫幂级数。使它在某个 x 处收敛的那些 x 构成收敛域。内部和边界的收敛性见 thm.convergence-radius。 · English: power series">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.power-series.html">
+<link rel="alternate" type="text/markdown" href="def.power-series.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.power-series.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.power-series.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.power-series.html">
+<link rel="alternate" hreflang="x-default" href="def.power-series.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="幂级数（power series） · 数学星图 MathGalaxy">
+<meta property="og:description" content="给定数列 {an} ⊆ ℝ （或 ℂ ）与中心 x0 ，形如 ∑n=0^∞ an (x - x0)^n 的表达式叫幂级数。使它在某个 x 处收敛的那些 x 构成收敛域。内部和边界的收敛性见 thm.convergence-radius。 · English: power series">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.power-series.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.power-series.html#concept","name":"幂级数","alternateName":"power series","description":"给定数列 {an} ⊆ ℝ （或 ℂ ）与中心 x0 ，形如 ∑n=0^∞ an (x - x0)^n 的表达式叫幂级数。使它在某个 x 处收敛的那些 x 构成收敛域。内部和边界的收敛性见 thm.convergence-radius。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.power-series.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.power-series","keywords":"定义, 幂级数, 级数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"函数列、幂级数与初等函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html"},{"@type":"ListItem","position":4,"name":"幂级数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.power-series.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">幂级数</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.power-series.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>幂级数<span class="en" lang="en">power series</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.power-series">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.power-series.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 22</li><li>数学分析</li><li>函数列、幂级数与初等函数</li></ul>
+    <p class="idline"><code>def.power-series</code> · 定义 · 幂级数 · 级数</p>
+    <p class="aka"><span class="aka-k">又称</span>幂级数</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>给定数列 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\{a_n\} \subseteq \mathbb{R}$</span></a>（或 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb{C}$</span></a>）与中心 <span class="mx">$x_0$</span>，形如</p><a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><div class="mx mx-d">$$\sum_{n=0}^{\infty} a_n (x - x_0)^{n}$$</div></a><p>的表达式叫<strong>幂级数</strong>。使它在某个 <span class="mx">$x$</span> 处收敛的那些 <span class="mx">$x$</span> 构成<strong>收敛域</strong>。内部和边界的收敛性见 <a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="lem.power-series-calculus-radius.html">幂级数逐项微分与积分的半径不变性</a> · <a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a> · <a href="cor.power-series-integral-at-convergent-endpoints.html">含收敛端点的幂级数逐项积分</a> · <a href="thm.radius-ratio-bounds.html">收敛半径的比值上下界</a> · <a href="prop.power-series-endpoint-derivative.html">导数级数在端点收敛时的单侧导数</a></section>
+<section class="sec notes"><h2>说明</h2><p>固定自变量后得到<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">数项级数</a>，在整个收敛域上则得到和函数。若<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a>有限且为正，实变量的左右端点要分别判断。若在端点收敛，把中心移到零、所考察的端点化为一，便可用 <a class="pn-xlink" data-xlink="thm.abel-endpoint" href="thm.abel-endpoint.html" title="Abel 第二定理">Abel 第二定理</a>。复值时分实部、虚部取<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">左极限</a>。实轴内部的<a class="pn-xlink" data-xlink="thm.power-series-analytic" href="thm.power-series-analytic.html" title="幂级数的逐项运算">逐项求导</a>和<a class="pn-xlink" data-xlink="thm.power-series-analytic" href="thm.power-series-analytic.html" title="幂级数的逐项运算">逐项积分</a>见 <a class="pn-xlink" data-xlink="thm.power-series-analytic" href="thm.power-series-analytic.html" title="幂级数的逐项运算">幂级数的逐项运算</a>。复变量求导见 <a class="pn-xlink" data-xlink="thm.complex-power-series-derivative" href="thm.complex-power-series-derivative.html" title="复幂级数的逐项求导">复幂级数的逐项求导</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Given a numerical sequence <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers"><span class="mx">$\{a_n\} \subseteq \mathbb{R}$</span></a> (or <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers"><span class="mx">$\mathbb{C}$</span></a>) and a center <span class="mx">$x_0$</span>, an expression of the form</p><a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><div class="mx mx-d">$$\sum_{n=0}^{\infty} a_n (x - x_0)^{n}$$</div></a><p>is called a <strong>power series</strong>. Its <strong>domain of convergence</strong> is the set of all <span class="mx">$x$</span> for which the series converges at <span class="mx">$x$</span>. For convergence in the interior and on the boundary, see <a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.en.html" title="radius of convergence">radius of convergence</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Fixing the variable gives a <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series">numerical series</a>, while the entire domain of convergence gives a sum function. If the <a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.en.html" title="radius of convergence">radius of convergence</a> is finite and positive, the left and right endpoints for a real variable must be examined separately. If the series converges at an endpoint, shift the center to zero and scale the endpoint in question to one; then <a class="pn-xlink" data-xlink="thm.abel-endpoint" href="thm.abel-endpoint.en.html" title="Abel's second theorem on endpoints">Abel's second theorem on endpoints</a> applies. In the complex-valued case take <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.en.html" title="one-sided limit">left-hand limits</a> of the real and imaginary parts separately. For termwise differentiation and integration in the interior of the real interval, see <a class="pn-xlink" data-xlink="thm.power-series-analytic" href="thm.power-series-analytic.en.html" title="termwise operations on power series">termwise operations on power series</a>. For complex differentiation see <a class="pn-xlink" data-xlink="thm.complex-power-series-derivative" href="thm.complex-power-series-derivative.en.html" title="termwise differentiation of complex power series">termwise differentiation of complex power series</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="derived" id="e-imp.convergence-radius">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.complex-field.html">复数域与模的乘法性</a> <span class="plus">+</span> <a href="thm.nth-root.html">n 次方根</a> <span class="plus">+</span> <a href="def.limsup-liminf.html">数列的上、下极限</a> <span class="plus">+</span> <a href="thm.bernoulli.html">Bernoulli 不等式</a> <span class="plus">+</span> <a href="thm.comparison-test.html">比较判别法</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="plus">+</span> <a href="def.series.html">级数收敛</a> <span class="plus">+</span> <a href="def.absolute-convergence.html">绝对收敛</a> <span class="arrow">⟹</span> <a href="thm.convergence-radius.html">收敛半径</a></span><span class="kind">推论</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.convergence-radius.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先确定通项有界的半径，再用几何级数比较</div>
+<div data-conclusion="thm.convergence-radius"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数"><span class="mx">$\sum a_n (x - x_0)^{n}$</span></a> 是<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>，令（约定 <span class="mx">$1/0 = +\infty$</span>、<span class="mx">$1/{+\infty} = 0$</span>）</p><div class="mx mx-d" data-mg-linked-tex="R := \frac{1}{\href{def.limsup-liminf.html}{\limsup_{n \to \infty}} \href{def.nonnegative-nth-root.html}{\sqrt[n]{|a_n|}}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.limsup-liminf.html&quot;,&quot;target&quot;:&quot;def.limsup-liminf&quot;},{&quot;href&quot;:&quot;def.nonnegative-nth-root.html&quot;,&quot;target&quot;:&quot;def.nonnegative-nth-root&quot;}]">$$R := \frac{1}{\limsup_{n \to \infty} \sqrt[n]{|a_n|}}$$</div><p>则：<span class="mx">$|x - x_0| &lt; R$</span> 时级数<strong><a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a></strong>；<span class="mx">$|x - x_0| &gt; R$</span> 时级数<strong>发散</strong>；仅当 <span class="mx">$0&lt;R&lt;+\infty$</span> 时，边界 <span class="mx">$|x-x_0|=R$</span> 的收敛性需要另行判断。中心 <span class="mx">$x_0$</span> 总是绝对收敛，即使 <span class="mx">$R=0$</span>。</p></div></div>
+  <div class="proof"><p>记 <a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限"><span class="mx">$L=\limsup_{n\to\infty}\sqrt[n]{|a_n|}$</span></a>，<span class="mx">$R=1/L$</span>，并令</p><div class="mx mx-d">$$B=\{s&gt;0:\sup_{n\ge0}|a_n|s^n&lt;\infty\}.$$</div><p>由 <a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a> 和 <a class="pn-xlink" data-xlink="prop.complex-field" href="prop.complex-field.html" title="复数域与模的乘法性">复数域与模的乘法性</a>，当 <span class="mx">$r=|x-x_0|&gt;0$</span> 时，第 <span class="mx">$n$</span> 项的模为 <span class="mx">$|a_n|r^n$</span>。当 <span class="mx">$r=0$</span> 时只有常数项可能非零，故总是<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>。</p><p><strong>确定有界范围。</strong> 若 <span class="mx">$0&lt;s&lt;R$</span>，则 <span class="mx">$L&lt;1/s$</span>。由 <a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限">数列的上、下极限</a>，最终 <span class="mx">$\sqrt[n]{|a_n|}&lt;1/s$</span>。由 <a class="pn-xlink" data-xlink="thm.nth-root" href="thm.nth-root.html" title="n 次方根">n 次方根</a> 的严格单调性，<span class="mx">$|a_n|s^n&lt;1$</span>（零系数时也成立），加上有限个初项仍有界，故 <span class="mx">$s\in B$</span>。若 <span class="mx">$s&gt;R$</span>，取有限的 <span class="mx">$1/s&lt;c&lt;L$</span>，无穷多个 <span class="mx">$n$</span> 满足 <span class="mx">$\sqrt[n]{|a_n|}&gt;c$</span>。对这些 <span class="mx">$n$</span>，由 <a class="pn-xlink" data-xlink="thm.bernoulli" href="thm.bernoulli.html" title="Bernoulli 不等式">Bernoulli 不等式</a> 得</p><div class="mx mx-d">$$|a_n|s^n&gt;(cs)^n\ge 1+n(cs-1),$$</div><p>故 <span class="mx">$s\notin B$</span>。这两个判断包括 <span class="mx">$L=0$</span> 和 <span class="mx">$L=+\infty$</span> 时各自非空的区间。</p><p><strong>判断敛散。</strong> 若 <span class="mx">$0&lt;r&lt;R$</span>，取 <span class="mx">$r&lt;s&lt;R$</span>，则 <a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界"><span class="mx">$C=\sup_n |a_n|s^n$</span></a> 有限，且 <span class="mx">$|a_n|r^n\le C(r/s)^n$</span>。由 <a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a> 和 <a class="pn-xlink" data-xlink="thm.comparison-test" href="thm.comparison-test.html" title="比较判别法">比较判别法</a> 知模的级数收敛，即按 <a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a> 绝对收敛。若 <span class="mx">$r&gt;R$</span>，则 <span class="mx">$r\notin B$</span>，原级数通项无界。由 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">级数收敛</a>，收敛级数的<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a>收敛，相邻部分和之差趋于零，故原级数发散。</p><p><strong>边界。</strong> 取 <span class="mx">$x_0=0$</span>，从 <span class="mx">$n=1$</span> 起分别令 <span class="mx">$a_n=1$</span> 和 <span class="mx">$a_n=1/[n(n+1)]$</span>。当 <span class="mx">$0&lt;s\le1$</span> 时两者都满足 <span class="mx">$|a_n|s^n\le1$</span>。当 <span class="mx">$s&gt;1$</span> 时，第一列的 <span class="mx">$s^n$</span> 无界，第二列的 <span class="mx">$s^n/[n(n+1)]$</span> 相邻项比为 <span class="mx">$sn/(n+2)$</span>，最终大于某个固定的 <span class="mx">$q&gt;1$</span>，故由 <span class="mx">$q^k\ge1+k(q-1)$</span> 也无界。两者都有 <span class="mx">$B=(0,1]$</span>，由上面的有界范围知半径均为 <span class="mx">$1$</span>。在 <span class="mx">$x=1$</span> 处前者发散，后者的前 <span class="mx">$N$</span> 项和为 <span class="mx">$1-1/(N+1)$</span>，故收敛。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.abel-endpoint">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="plus">+</span> <a href="thm.comparison-test.html">比较判别法</a> <span class="plus">+</span> <a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="plus">+</span> <a href="thm.series-linearity.html">收敛级数的线性组合</a> <span class="plus">+</span> <a href="prop.limit-basic.html">极限的基本性质</a> <span class="plus">+</span> <a href="def.complex.html">复数 ℂ</a> <span class="plus">+</span> <a href="prop.complex-triangle.html">模长的三角不等式</a> <span class="arrow">⟹</span> <a href="thm.abel-endpoint.html">Abel 第二定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.abel-endpoint.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用部分和的几何加权平均控制端点误差</div>
+<div data-conclusion="thm.abel-endpoint"><strong>结论</strong><div lang="zh-CN"><p>设系数为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>或<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>，<span class="mx">$x$</span> 为实变量，<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数"><span class="mx">$f(x) = \sum_{n=0}^{\infty} a_n x^{n}$</span></a> 的<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a> <span class="mx">$R = 1$</span>，且 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> <strong>收敛</strong>（即右端 <span class="mx">$x = 1$</span> 处收敛）。则</p><div class="mx mx-d" data-mg-linked-tex="\lim_{\href{def.function-limit-onesided.html}{x \to 1^{-}}} f(x) = \href{def.series.html}{\sum_{n=0}^{\infty} a_n}" data-mg-part-links="[{&quot;href&quot;:&quot;def.function-limit-onesided.html&quot;,&quot;target&quot;:&quot;def.function-limit-onesided&quot;},{&quot;href&quot;:&quot;def.series.html&quot;,&quot;target&quot;:&quot;def.series&quot;}]">$$\lim_{x \to 1^{-}} f(x) = \sum_{n=0}^{\infty} a_n$$</div><p>以该级数的和为端点值，<span class="mx">$f$</span> 就在 <span class="mx">$1$</span> 处左连续。若系数为复数，极限的误差用复数的模度量，等价于<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">实部</a>和<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">虚部</a>各自的<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">左极限</a>等于相应的端点值。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$R = 1$</span>、<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> 收敛，要证 <span class="mx" data-mg-linked-tex="\lim_{\href{def.function-limit-onesided.html}{x \to 1^{-}}} f(x) = \href{def.series.html}{\sum a_n}" data-mg-part-links="[{&quot;href&quot;:&quot;def.function-limit-onesided.html&quot;,&quot;target&quot;:&quot;def.function-limit-onesided&quot;},{&quot;href&quot;:&quot;def.series.html&quot;,&quot;target&quot;:&quot;def.series&quot;}]">$\lim_{x \to 1^{-}} f(x) = \sum a_n$</span>。复系数时，因 <span class="mx">$x$</span> 从实轴上趋近端点，可把以下论证分别用于<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">实部</a>与<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">虚部</a>，分量误差不超过复误差的模，合并时复误差的模不超过两分量误差绝对值之和。它只用到端点系数之和收敛，无须两个分量的收敛半径都恰为一。记 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$s := \sum_{n} a_n$</span></a>、<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$s_N := \sum_{n \le N} a_n$</span></a>。</p><ol><li value="1"><strong><a class="pn-xlink" data-xlink="lem.abel-summation" href="lem.abel-summation.html" title="Abel 求和（分部求和）">分部求和</a>（<a class="pn-xlink" data-xlink="lem.abel-summation" href="lem.abel-summation.html" title="Abel 求和（分部求和）">Abel 求和</a>）</strong>：对 <span class="mx">$0 \le x &lt; 1$</span>，</li></ol><div class="mx mx-d" data-mg-linked-tex="f(x) = \href{def.power-series.html}{\sum_{n=0}^{\infty} a_n x^{n}} = (1 - x)\href{def.power-series.html}{\sum_{n=0}^{\infty} s_n x^{n}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;},{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;}]">$$f(x) = \sum_{n=0}^{\infty} a_n x^{n} = (1 - x)\sum_{n=0}^{\infty} s_n x^{n}$$</div><p>（证明：把 <span class="mx">$a_n = s_n - s_{n-1}$</span> 代入，约定首项之前的<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a>为零。部分和序列因收敛而有界，乘以相应几何权后由<a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a>比较知<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>。因此分成两个级数并把第二个级数的指标平移一位，得到 <span class="mx">$(1-x)\sum s_n x^n$</span>。）</p><ol><li value="2">由 <span class="mx">$\sum a_n = s$</span> 收敛，<span class="mx">$\{s_n\}$</span> 有界，且 <span class="mx">$s_n \to s$</span>。把上式改写成</li></ol><div class="mx mx-d">$$f(x) - s = (1 - x)\sum_{n=0}^{\infty} (s_n - s)\, x^{n}$$</div><ol><li value="3">给定 <span class="mx">$\varepsilon &gt; 0$</span>，取 <span class="mx">$N$</span> 使 <span class="mx">$n \ge N$</span> 时 <span class="mx">$|s_n - s| &lt; \varepsilon / 2$</span>。</li></ol><p>把和拆成前 <span class="mx">$N$</span> 项与尾部：前 <span class="mx">$N$</span> 项乘上 <span class="mx">$(1 - x)$</span> 当 <span class="mx">$x \to 1^{-}$</span> 时趋于零；</p><p>尾部被 <span class="mx">$(1-x)\sum_{n \ge N} \varepsilon/2 \cdot x^{n} \le \varepsilon/2$</span> 控制。</p><ol><li value="4">取所有包含某个区间 <span class="mx">$(1-\delta,1)$</span>（<span class="mx">$0&lt;\delta&lt;1$</span>）的集合组成的<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>。前段在充分短的这种区间内可小于任意给定正数，加上尾部的统一界，再对各区间内的误差<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">上确界</a>取<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">下确界</a>，得到 <a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><span class="mx">$\limsup_{x \to 1^{-}} |f(x) - s| \le \varepsilon/2 &lt; \varepsilon$</span></a>，故极限为 <span class="mx">$s$</span>。∎</li></ol><p>Abel 求和把逐项的系数换成部分和，端点极限由收敛的部分和序列控制。</p></div>
+  <div class="edge-note"><p>「<span class="mx">$(1-x)\sum s_n x^{n}$</span>」这个改写把 <span class="mx">$\{s_n\}$</span> 的<strong>收敛性</strong>变成了权重 <span class="mx">$(1-x)x^{n}$</span> 的<strong>平均</strong> —— 权重之和恰为 <span class="mx">$1$</span>，所以极限读起来就是「<span class="mx">$s_n$</span> 的加权平均趋于 <span class="mx">$s$</span>」。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.power-series-uniform-on-convergence-interval">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.convergence-radius.html">收敛半径</a> <span class="plus">+</span> <a href="thm.uniform-abel-dirichlet.html">一致收敛的 Abel 判别法</a> <span class="plus">+</span> <a href="def.uniform-convergence.html">一致收敛</a> <span class="arrow">⟹</span> <a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.power-series-uniform-on-convergence-interval.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">端点处用 Abel 型估计</div>
+<div data-conclusion="thm.power-series-uniform-on-convergence-interval"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$a_n,x_0\in\mathbb R$</span>，<span class="mx" data-mg-linked-tex="I=\{x\in\href{def.real.html}{\mathbb R}:\href{def.power-series.html}{\sum_{n=0}^{\infty}a_n(x-x_0)^n}\text{ converges}\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.real.html&quot;,&quot;target&quot;:&quot;def.real&quot;},{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;}]">$I=\{x\in\mathbb R:\sum_{n=0}^{\infty}a_n(x-x_0)^n\text{ converges}\}$</span>。则该级数在任意<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭有界区间</a> <span class="mx">$[a,b]\subseteq I$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>（包括 <span class="mx">$[a,b]$</span> 含有收敛端点的情形）。</p></div></div>
+  <div class="proof"><p>对 <a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a> 中以 <span class="mx">$x_0$</span> 为中心的级数，记其<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a>为 <span class="mx">$R$</span>。若 <span class="mx">$R=0$</span>，则 <span class="mx">$I=\{x_0\}$</span>，<span class="mx">$[a,b]$</span> 只能是单点，级数在该点收敛即得结论。以下 <span class="mx">$R&gt;0$</span>。</p><p>由<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径定理</a>，<span class="mx">$I$</span> 含所有 <span class="mx">$|x-x_0|&lt;R$</span> 的点且不含 <span class="mx">$|x-x_0|&gt;R$</span> 的点，故 <span class="mx">$I$</span> 是含中心 <span class="mx">$x_0$</span> 的区间（可退化为一点）。</p><p>设 <span class="mx">$b&gt;x_0$</span> 且 <span class="mx">$b\in I$</span>。令 <span class="mx">$u_n=a_n(b-x_0)^n$</span>、<span class="mx">$v_n(x)=\left((x-x_0)/(b-x_0)\right)^n$</span>（<span class="mx">$v_0=1$</span>）。常函数项级数 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum u_n$</span></a> 收敛，故在 <span class="mx">$[x_0,b]$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>；<span class="mx">$v_n$</span> 在 <span class="mx">$[x_0,b]$</span> 上以 <span class="mx">$1$</span> 为界，且对每个 <span class="mx">$x$</span> 随 <span class="mx">$n$</span> 单调不增。由 <a class="pn-xlink" data-xlink="thm.uniform-abel-dirichlet" href="thm.uniform-abel-dirichlet.html" title="一致收敛的 Abel 判别法">Abel 判别法</a>，<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数"><span class="mx">$\sum u_nv_n(x)=\sum a_n(x-x_0)^n$</span></a> 在 <span class="mx">$[x_0,b]$</span> 上一致收敛。</p><p>若某一侧端点就是 <span class="mx">$x_0$</span>，相应的子区间退化，略去即可。<span class="mx">$a&lt;x_0$</span> 时在 <span class="mx">$[a,x_0]$</span> 上用 <span class="mx">$a$</span> 代替 <span class="mx">$b$</span> 得同样结论。<span class="mx">$[a,b]$</span> 包含于这些<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭区间</a>（以及单点 <span class="mx">$\{x_0\}$</span>）的并，按 <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，给定同一个误差上界，取各区间所需起始指标的最大值即可。 ∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.convergence-radius-2">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.complex-field.html">复数域与模的乘法性</a> <span class="plus">+</span> <a href="thm.nth-root.html">n 次方根</a> <span class="plus">+</span> <a href="def.limsup-liminf.html">数列的上、下极限</a> <span class="plus">+</span> <a href="thm.root-test.html">根值判别法</a> <span class="plus">+</span> <a href="def.absolute-convergence.html">绝对收敛</a> <span class="plus">+</span> <a href="def.series.html">级数收敛</a> <span class="plus">+</span> <a href="thm.bernoulli.html">Bernoulli 不等式</a> <span class="arrow">⟹</span> <a href="thm.convergence-radius.html">收敛半径</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.convergence-radius-2.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对通项的模应用根值判别法</div>
+<div data-conclusion="thm.convergence-radius"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数"><span class="mx">$\sum a_n (x - x_0)^{n}$</span></a> 是<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>，令（约定 <span class="mx">$1/0 = +\infty$</span>、<span class="mx">$1/{+\infty} = 0$</span>）</p><div class="mx mx-d" data-mg-linked-tex="R := \frac{1}{\href{def.limsup-liminf.html}{\limsup_{n \to \infty}} \href{def.nonnegative-nth-root.html}{\sqrt[n]{|a_n|}}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.limsup-liminf.html&quot;,&quot;target&quot;:&quot;def.limsup-liminf&quot;},{&quot;href&quot;:&quot;def.nonnegative-nth-root.html&quot;,&quot;target&quot;:&quot;def.nonnegative-nth-root&quot;}]">$$R := \frac{1}{\limsup_{n \to \infty} \sqrt[n]{|a_n|}}$$</div><p>则：<span class="mx">$|x - x_0| &lt; R$</span> 时级数<strong><a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a></strong>；<span class="mx">$|x - x_0| &gt; R$</span> 时级数<strong>发散</strong>；仅当 <span class="mx">$0&lt;R&lt;+\infty$</span> 时，边界 <span class="mx">$|x-x_0|=R$</span> 的收敛性需要另行判断。中心 <span class="mx">$x_0$</span> 总是绝对收敛，即使 <span class="mx">$R=0$</span>。</p></div></div>
+  <div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a> 记 <span class="mx">$c_n=a_n(x-x_0)^n$</span>，令 <span class="mx">$t=|x-x_0|$</span>，<a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限"><span class="mx">$L=\limsup_{n\to\infty}|a_n|^{1/n}$</span></a>，<span class="mx">$R=1/L$</span>。当 <span class="mx">$t=0$</span> 时，从一次项起均为零，故即使 <span class="mx">$R=0$</span> 也<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>。</p><p>若 <span class="mx">$t&gt;0$</span>，由 <a class="pn-xlink" data-xlink="prop.complex-field" href="prop.complex-field.html" title="复数域与模的乘法性">复数域与模的乘法性</a> 与 <a class="pn-xlink" data-xlink="thm.nth-root" href="thm.nth-root.html" title="n 次方根">n 次方根</a>，<span class="mx">$|c_n|^{1/n}=t|a_n|^{1/n}$</span>（<span class="mx">$n\ge1$</span>，零系数时两边均为零）。因 <span class="mx">$t$</span> 为正常数，<a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限">数列的上、下极限</a> 中各尾集的上确界及其下确界都乘以 <span class="mx">$t$</span>，故</p><a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限"><div class="mx mx-d">$$\limsup_{n\to\infty}|c_n|^{1/n}=tL.$$</div></a><p>当 <span class="mx">$L=+\infty$</span> 时右端也为 <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]"><span class="mx">$+\infty$</span></a>。</p><p>若 <span class="mx">$t&lt;R$</span>，则 <span class="mx">$tL&lt;1$</span>，由 <a class="pn-xlink" data-xlink="thm.root-test" href="thm.root-test.html" title="根值判别法">根值判别法</a> 知<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">非负级数</a> <a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛"><span class="mx">$\sum |c_n|$</span></a> 收敛，即原级数绝对收敛。若 <span class="mx">$t&gt;R$</span>，则 <span class="mx">$tL&gt;1$</span>，无穷多个 <span class="mx">$n$</span> 满足 <span class="mx">$|c_n|^{1/n}&gt;1$</span>。因此 <span class="mx">$c_n$</span> 不趋于零。若<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">原级数收敛</a>，相邻<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a>之差 <span class="mx">$c_n$</span> 必趋于零，矛盾。</p><p>当 <span class="mx">$0&lt;R&lt;+\infty$</span> 且 <span class="mx">$t=R$</span>，根值<a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限">上极限</a>为 <span class="mx">$1$</span>。取 <span class="mx">$x_0=0$</span>，从 <span class="mx">$n=1$</span> 起分别令 <span class="mx">$a_n=1$</span> 和 <span class="mx">$a_n=1/[n(n+1)]$</span>。前者半径为 <span class="mx">$1$</span>。对后者，任取 <span class="mx">$s&gt;1$</span>，<span class="mx">$s^n/[n(n+1)]$</span> 的相邻项比为 <span class="mx">$sn/(n+2)$</span>，最终大于某个固定的 <span class="mx">$q&gt;1$</span>。由 <a class="pn-xlink" data-xlink="thm.bernoulli" href="thm.bernoulli.html" title="Bernoulli 不等式">Bernoulli 不等式</a>，<span class="mx">$q^k\ge1+k(q-1)$</span>，故该数列最终超过 <span class="mx">$1$</span>。于是最终有 <span class="mx">$1/s&lt;|a_n|^{1/n}\le1$</span>，令 <span class="mx">$s\downarrow1$</span> 得半径亦为 <span class="mx">$1$</span>。在 <span class="mx">$x=1$</span> 处，前者发散，后者由 <span class="mx">$1/[n(n+1)]=1/n-1/(n+1)$</span> 裂项相消而收敛。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.radius-ratio-bounds">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.convergence-radius.html">收敛半径</a> <span class="plus">+</span> <a href="thm.comparison-test.html">比较判别法</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="plus">+</span> <a href="def.limsup-liminf.html">数列的上、下极限</a> <span class="plus">+</span> <a href="prop.complex-field.html">复数域与模的乘法性</a> <span class="plus">+</span> <a href="thm.series-term-zero.html">级数收敛的必要条件</a> <span class="plus">+</span> <a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="arrow">⟹</span> <a href="thm.radius-ratio-bounds.html">收敛半径的比值上下界</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.radius-ratio-bounds.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">与几何级数比较</div>
+<div data-conclusion="thm.radius-ratio-bounds"><strong>结论</strong><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a> <span class="mx">$\sum a_n(x-x_0)^n$</span> 的系数 <span class="mx">$a_n$</span> 全部非零，<span class="mx">$R$</span> 为其<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a>。则 <span class="mx" data-mg-linked-tex="\href{def.limsup-liminf.html}{\liminf}|a_n/a_{n+1}|\le \href{thm.convergence-radius.html}{R}\le\href{def.limsup-liminf.html}{\limsup}|a_n/a_{n+1}|" data-mg-part-links="[{&quot;href&quot;:&quot;def.limsup-liminf.html&quot;,&quot;target&quot;:&quot;def.limsup-liminf&quot;},{&quot;href&quot;:&quot;thm.convergence-radius.html&quot;,&quot;target&quot;:&quot;thm.convergence-radius&quot;},{&quot;href&quot;:&quot;def.limsup-liminf.html&quot;,&quot;target&quot;:&quot;def.limsup-liminf&quot;}]">$\liminf|a_n/a_{n+1}|\le R\le\limsup|a_n/a_{n+1}|$</span>。特别地，若极限 <span class="mx">$\lim|a_n/a_{n+1}|$</span> 在 <span class="mx">$[0,+\infty]$</span> 中存在，则它等于 <span class="mx">$R$</span>。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$q_n=|a_n/a_{n+1}|$</span>。设 <span class="mx">$0&lt;r&lt;\liminf q_n$</span>（若<a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限">下极限</a> <a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限"><span class="mx">$\liminf q_n$</span></a> 为零则左侧不等式显然）。从某项起 <span class="mx">$q_n\ge r$</span>，即 <span class="mx">$|a_{n+1}|r^{n+1}\le|a_n|r^n$</span>，故 <span class="mx">$|a_n|r^n$</span> 有界。于是当 <span class="mx">$|x-x_0|&lt;r$</span> 时，通项的模不超过某个常数乘以 <span class="mx">$(|x-x_0|/r)^n$</span>，与<a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a>比较可得<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，因而收敛，得 <span class="mx">$R\ge r$</span>。</p><p>设 <span class="mx">$r&gt;\limsup q_n$</span>（若<a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限">上极限</a> <a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限"><span class="mx">$\limsup q_n$</span></a> 为 <span class="mx">$+\infty$</span> 则右侧显然）。从某项 <span class="mx">$N$</span> 起 <span class="mx">$q_n\le r$</span>，故当 <span class="mx">$n\ge N$</span> 时 <span class="mx">$|a_n|r^n\ge|a_N|r^N&gt;0$</span>。于是在 <span class="mx">$|x-x_0|=r$</span> 处通项的模不趋于零。若级数绝对收敛，则由<a class="pn-xlink" data-xlink="thm.series-term-zero" href="thm.series-term-zero.html" title="级数收敛的必要条件">收敛级数的通项性质</a>，该模应趋于零。因此此点不在收敛圆的内部，得 <span class="mx">$R\le r$</span>。因两种估计分别对每个满足相应严格不等式的正数 <span class="mx">$r$</span> 成立，得到所述上下界（下极限无穷时半径无穷）。若比值的模有极限，则两界相同。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">17</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.u36-power-series-complex-power-series-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="thm.complex-power-series-derivative.html">复幂级数的逐项求导</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对各次幂分别微分得到一个同中心的级数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-power-series-power-series-calculus-radius">
+  <div class="edge-line"><span class="edge-head"><a href="lem.power-series-calculus-radius.html">幂级数逐项微分与积分的半径不变性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以同一中心比较原系数与移位后两组系数决定的收敛范围。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-power-series-trig-series-radius">
+  <div class="edge-line"><span class="edge-head"><a href="prop.trig-series-radius.html">正弦与余弦的收敛半径</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以零为中心比较两个级数的收敛范围。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-power-series-abel-means-bounded-partial-sums">
+  <div class="edge-line"><span class="edge-head"><a href="lem.abel-means-bounded-partial-sums.html">Abel 平均有界时的部分和有界性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>加权和是以零为中心、系数为原数列的<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>在实半径处的值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.power-series-to-power-series-analytic">
+  <div class="edge-line"><span class="edge-head"><a href="thm.power-series-analytic.html">幂级数的逐项运算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>展开中心和收敛半径划定了逐项计算适用的开区间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.power-series-to-abel-endpoint">
+  <div class="edge-line"><span class="edge-head"><a href="thm.abel-endpoint.html">Abel 第二定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在收敛区间内部定义和函数，考察它向边界点逼近时的行为。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.powerseries-exp">
+  <div class="edge-line"><span class="edge-head"><a href="def.exp-function.html">指数函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\exp$</span> 的级数 <span class="mx">$\sum z^{n}/n!$</span> 就是一个收敛半径为 <span class="mx">$+\infty$</span> 的<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.powerseries-trig">
+  <div class="edge-line"><span class="edge-head"><a href="def.trig-function.html">正弦与余弦</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\cos$</span> 与 <span class="mx">$\sin$</span> 同样由<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>定义，只保留偶次项 / 奇次项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.power-series-to-convergence-radius">
+  <div class="edge-line"><span class="edge-head"><a href="thm.convergence-radius.html">收敛半径</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>的系数决定半径，中心决定从哪一点量起距离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.laurent-power-series">
+  <div class="edge-line"><span class="edge-head"><a href="def.laurent-series.html">Laurent 级数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则部分就是普通的<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>；主部是把 <span class="mx">$(z - a)$</span> 换成 <span class="mx">$(z - a)^{-1}$</span> 的同一种级数。两者的收敛域一内一外，交成环域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.taylor-power-series">
+  <div class="edge-line"><span class="edge-head"><a href="thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>解析性要求各点附近有局部<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>表示。本定理给出更强的全盘结论：以 <span class="mx">$a$</span> 为中心的同一 Taylor 级数在整个 <span class="mx">$B(a,R)$</span> 内收敛到 <span class="mx">$f$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q22q23-analytic-series">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex-analytic.html">解析函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部表示为收敛复<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.power-series-power-series-uniform-on-convergence-interval">
+  <div class="edge-line"><span class="edge-head"><a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭区间须包含在收敛点集内，可以取到使级数收敛的端点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.power-series-power-series-integral-at-convergent-endpoints">
+  <div class="edge-line"><span class="edge-head"><a href="cor.power-series-integral-at-convergent-endpoints.html">含收敛端点的幂级数逐项积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分后每项的次数增加一，收敛半径保持不变。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.power-series-taylor-series-remainder">
+  <div class="edge-line"><span class="edge-head"><a href="def.taylor-series-remainder.html">Taylor 级数与余项</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各阶导数除以相应的<a class="pn-xlink" data-xlink="def.factorial" href="def.factorial.html" title="阶乘">阶乘</a>给出以展开点为中心的<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.power-series-radius-ratio-bounds">
+  <div class="edge-line"><span class="edge-head"><a href="thm.radius-ratio-bounds.html">收敛半径的比值上下界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>半径描述以展开中心为基准的收敛范围，比较用的是相邻系数的模比。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.power-series-power-series-endpoint-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="prop.power-series-endpoint-derivative.html">导数级数在端点收敛时的单侧导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在同一展开中心逐项求导，检验所得<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>在所取端点 <span class="mx">$b$</span> 的收敛性。</p></div>
+</li></ul>
+<h3 class="kind-h">类比 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-def-link.fps-power">
+  <div class="edge-line"><span class="edge-head"><a href="def.formal-power-series.html">形式幂级数</a></span><span class="kind">类比</span></div>
+  
+  
+  <div class="edge-note"><p>两种幂级数都用系数序列表示，加法逐项进行，乘法按次数卷积。解析问题还要考察代入后的收敛性，形式运算则直接在系数环中定义。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.series-powerseries">
+  <div class="edge-line"><span class="edge-head"><a href="def.series.html">级数收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>幂级数是通项为 <span class="mx">$a_n (x - x_0)^{n}$</span> 的函数项级数，固定 <span class="mx">$x$</span> 后即为数项级数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sym-complex-def-power-series">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数允许为<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>。到中心的距离小于<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a>时绝对收敛，大于半径时发散。有限正半径的边界点须另行判断。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.power-series-power">
+  <div class="edge-line"><span class="edge-head"><a href="def.power.html">整数幂</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>幂级数 <span class="mx">$\sum a_n (x - x_0)^{n}$</span> 里的 <span class="mx">$n$</span> 次幂就是 <a class="pn-xlink" data-xlink="def.power" href="def.power.html" title="整数幂">整数幂</a> 的<a class="pn-xlink" data-xlink="def.power" href="def.power.html" title="整数幂">整数幂</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>W. Rudin, Principles of Mathematical Analysis, 3rd ed., Theorem 8.2（Abel 定理）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">46 个</span></h2><ul class="sibs"><li><a href="def.formal-power-series.html">形式幂级数</a><span class="lay">layer 8</span></li><li><a href="prop.formal-series-laws.html">形式幂级数的运算</a><span class="lay">layer 9</span></li><li><a href="thm.lagrange-inversion.html">Lagrange 反演公式</a><span class="lay">layer 18</span></li><li><a href="def.pointwise-convergence.html">逐点收敛</a><span class="lay">layer 21</span></li><li><a href="def.uniform-convergence.html">一致收敛</a><span class="lay">layer 22</span></li><li><a href="def.absolute-uniform-convergence.html">绝对一致收敛</a><span class="lay">layer 23</span></li><li><a href="def.compact-interval-uniform-convergence.html">内闭一致收敛</a><span class="lay">layer 23</span></li><li><a href="def.exp-function.html">指数函数</a><span class="lay">layer 23</span></li><li><a href="def.trig-function.html">正弦与余弦</a><span class="lay">layer 23</span></li><li><a href="def.uniform-cauchy.html">一致 Cauchy 列</a><span class="lay">layer 23</span></li><li><a href="thm.dini.html">Dini 定理</a><span class="lay">layer 23</span></li><li><a href="thm.uniform-limit-continuous.html">一致收敛保连续</a><span class="lay">layer 23</span></li><li><a href="def.log-function.html">对数函数与 e</a><span class="lay">layer 24</span></li><li><a href="def.pi.html">圆周率 π</a><span class="lay">layer 24</span></li><li><a href="prop.uniform-sup-criterion.html">一致收敛与一致 Cauchy 的上确界判据</a><span class="lay">layer 24</span></li><li><a href="thm.uniform-limit-integral.html">积分与极限交换</a><span class="lay">layer 27</span></li><li><a href="thm.convergence-radius.html">收敛半径</a><span class="lay">layer 28</span></li><li><a href="lem.power-series-calculus-radius.html">幂级数逐项微分与积分的半径不变性</a><span class="lay">layer 29</span></li><li><a href="prop.trig-series-radius.html">正弦与余弦的收敛半径</a><span class="lay">layer 29</span></li><li><a href="prop.uniform-cauchy-criterion.html">实值函数列的一致 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.uniform-cauchy-series.html">函数项级数一致收敛的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a><span class="lay">layer 30</span></li><li><a href="prop.exp-convergence.html">指数级数在全平面绝对收敛</a><span class="lay">layer 30</span></li><li><a href="prop.weierstrass-m-test.html">Weierstrass 判别法</a><span class="lay">layer 30</span></li><li><a href="ex.continuous-nowhere-differentiable-base4.html">处处不可导的连续函数</a><span class="lay">layer 31</span></li><li><a href="lem.abel-means-bounded-partial-sums.html">Abel 平均有界时的部分和有界性</a><span class="lay">layer 31</span></li><li><a href="thm.abel-endpoint.html">Abel 第二定理</a><span class="lay">layer 31</span></li><li><a href="thm.complex-power-series-derivative.html">复幂级数的逐项求导</a><span class="lay">layer 31</span></li><li><a href="thm.euler-formula.html">Euler 公式</a><span class="lay">layer 31</span></li><li><a href="thm.radius-ratio-bounds.html">收敛半径的比值上下界</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-abel-dirichlet.html">一致收敛的 Abel 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-dirichlet-test.html">一致收敛的 Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-limit-derivative.html">导数与极限交换</a><span class="lay">layer 31</span></li><li><a href="prop.exp-properties.html">指数函数的加法公式与复导数</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-analytic.html">幂级数的逐项运算</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a><span class="lay">layer 32</span></li><li><a href="cor.power-series-integral-at-convergent-endpoints.html">含收敛端点的幂级数逐项积分</a><span class="lay">layer 33</span></li><li><a href="prop.exp-real-range.html">实指数函数的单调性与值域</a><span class="lay">layer 33</span></li><li><a href="prop.power-series-endpoint-derivative.html">导数级数在端点收敛时的单侧导数</a><span class="lay">layer 33</span></li><li><a href="prop.trig-derivatives.html">正弦与余弦的复导数</a><span class="lay">layer 33</span></li><li><a href="prop.log-properties.html">实对数的乘积公式与导数</a><span class="lay">layer 34</span></li><li><a href="prop.pi-exists.html">余弦的首个正零点</a><span class="lay">layer 34</span></li><li><a href="cor.abel-alternating-harmonic.html">交错调和级数的和</a><span class="lay">layer 35</span></li><li><a href="prop.trig-period.html">正弦、余弦的周期与 Euler 恒等式</a><span class="lay">layer 35</span></li><li><a href="prop.sine-harmonic-series-local-uniform.html">正弦调和级数的内闭一致收敛</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.power-series">在星图里打开「幂级数」</a>　·　
+      <a href="../browse/analysis.uniform.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.power-series.md">Markdown 原文</a>　·　
+      <a href="def.power-series.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.power-series</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

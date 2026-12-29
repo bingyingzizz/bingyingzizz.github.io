@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐分量用链式法则后作单调换元 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：弧长 + 求导法则 + 换元积分 ⟹ 弧长的换参不变性。逐分量用链式法则，新速度的模为 |γ'(h(t))| |h'(t)| 。若 h 不减则 |h'|=h' ，换元后得到从 h(c) 到 h(d) 的速度模积分。若 h 不增则 |h'|=-h' ，换元后得到从 h(d) 到 h(…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.tu-length-change.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">imp.tu-length-change</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-length-change</code></p>
+  <h1>逐分量用链式法则后作单调换元</h1>
+  <p class="pf-rel big"><a href="../nodes/def.arc-length.html">弧长</a> <span class="op">+</span> <a href="../nodes/thm.derivative-rules.html">求导法则</a> <span class="op">+</span> <a href="../nodes/prop.integration-substitution.html">换元积分</a> <span class="op">⟹</span> <a href="../nodes/prop.arc-length-reparametrization.html">弧长的换参不变性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.arc-length.html">弧长</a> <span class="an-en" lang="en">Arc Length</span> <code>def.arc-length</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma:[a,b]\to\mathbb{R}^{3}$</span> 是 <span class="mx">$C^{1}$</span> <a class="pn-xlink" data-xlink="def.regular-curve" href="../nodes/def.regular-curve.html" title="正则曲线">参数曲线</a>，<span class="mx">$a&lt;b$</span>。它的<strong>弧长</strong>是</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.derivative-rules.html">求导法则</a> <span class="an-en" lang="en">Rules for differentiation</span> <code>thm.derivative-rules</code>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 为非退化实<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a>，<span class="mx">$x_0\in I$</span>，<span class="mx">$f,g:I\to\mathbb R$</span> 在 <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">可导</a>，<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$c \in \mathbb{R}$</span></a>。在区间端点取相应的<a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">单侧导数</a>。则</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integration-substitution.html">换元积分</a> <span class="an-en" lang="en">Integration by Substitution</span> <code>prop.integration-substitution</code>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi : [\alpha, \beta] \to [a, b]$</span> 有连续<a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">导数</a>，<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续。则</p><div class="mx mx-d">$$\int_{\alpha}^{\beta} f\bigl(\varphi(t)\bigr)\,\varphi'(t)\,dt = \int_{\varphi(\alpha)}^{\varphi(\beta)} f(x)\,dx$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.arc-length-reparametrization.html">弧长的换参不变性</a> <span class="an-en" lang="en">Reparametrization invariance of arc length</span> <code>prop.arc-length-reparametrization</code>
+  <div class="an-stm"><div data-conclusion="prop.arc-length-reparametrization"><div lang="zh-CN"><p>设 <span class="mx">$a&lt;b$</span>、<span class="mx">$c&lt;d$</span>，<span class="mx">$\gamma:[a,b]\to\mathbb R^3$</span> 为 <span class="mx">$C^1$</span> 曲线。若 <span class="mx">$h:[c,d]\to[a,b]$</span> 是单调的 <span class="mx">$C^1$</span> 满射，则 <span class="mx">$L(\gamma\circ h)=L(\gamma)$</span>。若 <span class="mx">$h$</span> 仅单调而不满，则 <span class="mx">$L(\gamma\circ h)$</span> 等于 <span class="mx">$\gamma$</span> 在子区间 <span class="mx">$h([c,d])$</span> 上的<a class="pn-xlink" data-xlink="def.arc-length" href="../nodes/def.arc-length.html" title="弧长">弧长</a>。特别地，<span class="mx">$h$</span> 为常值时两者都为零。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.arc-length-reparametrization"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$a&lt;b$</span> and <span class="mx">$c&lt;d$</span>, and let <span class="mx">$\gamma:[a,b]\to\mathbb R^3$</span> be a <span class="mx">$C^1$</span> curve. If <span class="mx">$h:[c,d]\to[a,b]$</span> is a monotone <span class="mx">$C^1$</span> surjection, then <span class="mx">$L(\gamma\circ h)=L(\gamma)$</span>. If <span class="mx">$h$</span> is monotone but not surjective, <span class="mx">$L(\gamma\circ h)$</span> equals the <a class="pn-xlink" data-xlink="def.arc-length" href="../nodes/def.arc-length.en.html" title="Arc Length">arc length</a> of <span class="mx">$\gamma$</span> on the subinterval <span class="mx">$h([c,d])$</span>. In particular, when <span class="mx">$h$</span> is constant, both quantities are zero.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Apply the chain rule componentwise, followed by a monotone change of variables</h3><div class="proof" lang="en"><p>By the componentwise <a class="pn-xlink" data-xlink="thm.derivative-rules" href="../nodes/thm.derivative-rules.en.html" title="rules for differentiation">chain rule</a>, the new speed is <span class="mx">$\|\gamma'(h(t))\|\,|h'(t)|$</span>. If <span class="mx">$h$</span> is nondecreasing, then <span class="mx">$|h'|=h'$</span>, and <a class="pn-xlink" data-xlink="prop.integration-substitution" href="../nodes/prop.integration-substitution.en.html" title="Substitution">substitution</a> gives the integral of speed from <span class="mx">$h(c)$</span> to <span class="mx">$h(d)$</span>. If <span class="mx">$h$</span> is nonincreasing, then <span class="mx">$|h'|=-h'$</span>, and substitution gives the integral from <span class="mx">$h(d)$</span> to <span class="mx">$h(c)$</span>. Thus one obtains exactly the <a class="pn-xlink" data-xlink="def.arc-length" href="../nodes/def.arc-length.en.html" title="Arc Length">arc length</a> of <span class="mx">$\gamma$</span> on the subinterval <span class="mx">$h([c,d])$</span>; in the surjective case this is the entire length. If <span class="mx">$h$</span> is constant, then <span class="mx">$h'=0$</span>, the left-hand side is zero, and the right-hand side is the arc length on a singleton subinterval, also zero by convention.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>逐分量用<a class="pn-xlink" data-xlink="thm.derivative-rules" href="../nodes/thm.derivative-rules.html" title="求导法则">链式法则</a>，新速度的模为 <span class="mx">$\|\gamma'(h(t))\|\,|h'(t)|$</span>。若 <span class="mx">$h$</span> 不减则 <span class="mx">$|h'|=h'$</span>，<a class="pn-xlink" data-xlink="prop.integration-substitution" href="../nodes/prop.integration-substitution.html" title="换元积分">换元</a>后得到从 <span class="mx">$h(c)$</span> 到 <span class="mx">$h(d)$</span> 的速度模积分。若 <span class="mx">$h$</span> 不增则 <span class="mx">$|h'|=-h'$</span>，换元后得到从 <span class="mx">$h(d)$</span> 到 <span class="mx">$h(c)$</span> 的积分。因此恰得 <span class="mx">$\gamma$</span> 在子区间 <span class="mx">$h([c,d])$</span> 上的<a class="pn-xlink" data-xlink="def.arc-length" href="../nodes/def.arc-length.html" title="弧长">弧长</a>，满射时即为全长。若 <span class="mx">$h$</span> 为常值，则 <span class="mx">$h'=0$</span>，左端为零，右端是单点子区间上的弧长，按约定也为零。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-length-change">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.arc-length-reparametrization.html#e-imp.tu-length-change">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-length-change.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

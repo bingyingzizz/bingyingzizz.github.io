@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用单点的闭包刻画 T_0（Characterizing $T_0$ by closures of singletons） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X 是拓扑空间， x,y∈ X 。则 x 与 y 的开邻域族相同，当且仅当 {x}={y} 。 因此 X 满足 T0 ，当且仅当不同点的单点闭包不同。 · English: Characterizing $T_0$ by closures of singletons">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.t0-criteria.html">
+<link rel="alternate" type="text/markdown" href="prop.t0-criteria.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.t0-criteria.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.t0-criteria.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.t0-criteria.html">
+<link rel="alternate" hreflang="x-default" href="prop.t0-criteria.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="用单点的闭包刻画 T_0（Characterizing $T_0$ by closures of singletons） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X 是拓扑空间， x,y∈ X 。则 x 与 y 的开邻域族相同，当且仅当 {x}={y} 。 因此 X 满足 T0 ，当且仅当不同点的单点闭包不同。 · English: Characterizing $T_0$ by closures of singletons">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.t0-criteria.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.t0-criteria.html#concept","name":"T₀ 空间的闭包判据","alternateName":"Characterizing $T_0$ by closures of singletons","description":"设 X 是拓扑空间， x,y∈ X 。则 x 与 y 的开邻域族相同，当且仅当 {x}={y} 。 因此 X 满足 T0 ，当且仅当不同点的单点闭包不同。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.t0-criteria.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"分离公理, T0, 闭包"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"分离公理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.separation.html"},{"@type":"ListItem","position":4,"name":"T₀ 空间的闭包判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.t0-criteria.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.separation.html">分离公理</a><span class="sep">›</span><span aria-current="page">T₀ 空间的闭包判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.t0-criteria.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>T₀ 空间的闭包判据<span class="en" lang="en">Characterizing $T_0$ by closures of singletons</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.t0-criteria">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.t0-criteria.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">用单点的闭包刻画 <span class="mx">$T_0$</span></p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 5</li><li>拓扑学</li><li>分离公理</li></ul>
+    <p class="idline"><code>prop.t0-criteria</code> · 分离公理 · T0 · 闭包</p>
+    <p class="aka"><span class="aka-k">又称</span>T0 的闭包判据<span class="aka-s">·</span>单点闭包不同<span class="aka-s">·</span>distinct points have distinct closures</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$x,y\in X$</span>。则 <span class="mx">$x$</span> 与 <span class="mx">$y$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>族相同，当且仅当 <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包"><span class="mx">$\overline{\{x\}}=\overline{\{y\}}$</span></a>。</p><p>因此 <span class="mx">$X$</span> 满足 <a class="pn-xlink" data-xlink="def.t0-space" href="def.t0-space.html" title="T0 空间"><span class="mx">$T_0$</span></a>，当且仅当不同点的单点闭包不同。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.t0-space.html">T0 空间</a></section>
+<section class="sec notes"><h2>说明</h2><p>两个<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>不同，不表示它们不交。<a class="pn-xlink" data-xlink="ex.sierpinski-space" href="ex.sierpinski-space.html" title="Sierpiński 空间">Sierpiński 空间</a>中，<span class="mx">$\overline{\{1\}}$</span> 是全空间，<span class="mx">$\overline{\{0\}}=\{0\}$</span>，前者包含后者。若进一步要求每个单点集都等于自己的闭包，便得到 <a class="pn-xlink" data-xlink="def.t1-space" href="def.t1-space.html" title="T1 空间"><span class="mx">$T_1$</span></a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and <span class="mx">$x,y\in X$</span>. The points <span class="mx">$x$</span> and <span class="mx">$y$</span> have the same families of <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhoods</a> if and only if <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure"><span class="mx">$\overline{\{x\}}=\overline{\{y\}}$</span></a>.</p><p>Consequently, <span class="mx">$X$</span> satisfies <a class="pn-xlink" data-xlink="def.t0-space" href="def.t0-space.en.html" title="T0 Space"><span class="mx">$T_0$</span></a> if and only if distinct points have distinct singleton <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closures</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Distinct <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closures</a> need not be disjoint. In the <a class="pn-xlink" data-xlink="ex.sierpinski-space" href="ex.sierpinski-space.en.html" title="Sierpiński space">Sierpiński space</a> <span class="mx">$\overline{\{1\}}$</span> is the entire space, and <span class="mx">$\overline{\{0\}}=\{0\}$</span>; the former contains the latter. Requiring that each singleton equal its own closure gives <a class="pn-xlink" data-xlink="def.t1-space" href="def.t1-space.en.html" title="T1 Space"><span class="mx">$T_1$</span></a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.adic-spectral">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.adic-spectrum.html">离散 Huber 对的谱</a> <span class="plus">+</span> <a href="thm.tykhonov.html">Tychonoff 定理</a> <span class="plus">+</span> <a href="def.product-topology.html">积拓扑</a> <span class="plus">+</span> <a href="prop.compact-basic-operations.html">紧性的基本操作</a> <span class="plus">+</span> <a href="prop.compact-fip.html">紧性的有限交判据</a> <span class="plus">+</span> <a href="def.spectral-space.html">谱空间</a> <span class="plus">+</span> <a href="def.ring-valuation.html">交换环上的赋值</a> <span class="plus">+</span> <a href="def.discrete-adic-rational-open.html">离散有理开集</a> <span class="arrow">⟹</span> <a href="prop.adic-spectral.html">离散 Huber 对的谱是谱空间</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.adic-spectral.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将赋值比较编码成二值坐标</div>
+<div data-conclusion="prop.adic-spectral"><strong>结论</strong><div lang="zh-CN"><p>离散 Huber 对的 <a class="pn-xlink" data-xlink="def.adic-spectrum" href="def.adic-spectrum.html" title="离散 Huber 对的谱">adic 谱</a>是 <a class="pn-xlink" data-xlink="def.spectral-space" href="def.spectral-space.html" title="谱空间">谱空间</a>：<a class="pn-xlink" data-xlink="def.discrete-adic-rational-open" href="def.discrete-adic-rational-open.html" title="离散有理开集">有理开集</a>构成对有限交封闭的<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">拟紧</a>开基，并且每个非空<a class="pn-xlink" data-xlink="def.spectral-space" href="def.spectral-space.html" title="谱空间">不可约闭集</a>都是唯一一点的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>。这里拟紧不要求 Hausdorff，空谱也满足条件。</p></div></div>
+  <div class="proof"><p>把<a class="pn-xlink" data-xlink="def.ring-valuation" href="def.ring-valuation.html" title="交换环上的赋值">赋值类</a>编码为 <span class="mx">$\{0,1\}^{A\times A}$</span> 中的关系 <span class="mx">$a\preceq b$</span>，意为 <span class="mx">$|a|\le|b|$</span>。其像恰好满足以下条件：全预序，<span class="mx">$0$</span> 最小且 <span class="mx">$0\prec1$</span>，<span class="mx">$c\preceq0$</span> 时对所有 <span class="mx">$a$</span> 都有 <span class="mx">$ac\preceq0$</span>，<span class="mx">$c\succ0$</span> 时 <span class="mx">$ac\preceq bc\iff a\preceq b$</span>，<span class="mx">$a\preceq b$</span> 时 <span class="mx">$a+b\preceq b$</span>，且 <a class="pn-xlink" data-xlink="def.discrete-huber-pair" href="def.discrete-huber-pair.html" title="离散 Huber 对"><span class="mx">$A^+$</span></a> 中元素都不超过 <span class="mx">$1$</span>。事实上，将严格大于零的元素按双向比较取商，由消去条件，乘两个这样的元素仍严格大于零，且换代表元不改变乘积的类。乘法给出<a class="pn-xlink" data-xlink="def.total-order" href="def.total-order.html" title="全序集">全序</a>可消去交换<a class="pn-xlink" data-xlink="def.monoid" href="def.monoid.html" title="幺半群">幺半群</a>。取形式分数，按交叉相乘比较（双向相等即视为同一分数），消去律使之成为全序群；零值类乘任意元素仍为零，故恢复<a class="pn-xlink" data-xlink="def.ring-valuation" href="def.ring-valuation.html" title="交换环上的赋值">赋值</a>。</p><p>例如零值吸收律失效，只需查看固定的 <span class="mx">$c$</span> 与 <span class="mx">$ac$</span> 各自同零的比较。每条条件的违反都只涉及有限坐标，所以像在离散二点空间的积中闭，由 <a class="pn-xlink" data-xlink="thm.tykhonov" href="thm.tykhonov.html" title="Tychonoff 定理">Tychonoff 定理</a>知紧。<a class="pn-xlink" data-xlink="def.discrete-adic-rational-open" href="def.discrete-adic-rational-open.html" title="离散有理开集">有理开集</a>只规定有限坐标，因而在这种<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">较细拓扑</a>中开闭，故在原拓扑中<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">拟紧</a>，包括整个空间。两有理开集相交时将分母相乘，各自分子乘另一分母即可。由 <span class="mx">$|b|\ne0$</span> 与 <span class="mx">$|a|\le|b|\ne0$</span> 的真值可恢复所有比较，故为 <a class="pn-xlink" data-xlink="def.t0-space" href="def.t0-space.html" title="T0 空间"><span class="mx">$T_0$</span></a>。</p><p>设 <span class="mx">$F$</span> 为非空<a class="pn-xlink" data-xlink="def.spectral-space" href="def.spectral-space.html" title="谱空间">不可约闭集</a>，即任何两个与之相交的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>之交仍与之相交。在较细拓扑中 <span class="mx">$F$</span> 闭，它与所有遇到它的有理开集组成具有有限交性质的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>族。由 <a class="pn-xlink" data-xlink="prop.compact-fip" href="prop.compact-fip.html" title="紧性的有限交判据">紧性的有限交判据</a> 取公共点 <span class="mx">$x$</span>，则 <span class="mx">$F$</span> 中任一点的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>都含 <span class="mx">$x$</span>，故 <span class="mx">$F=\overline{\{x\}}$</span>。空间满足 <span class="mx">$T_0$</span>，由 <a class="pn-xlink" data-xlink="prop.t0-criteria" href="prop.t0-criteria.html" title="T₀ 空间的闭包判据">T₀ 空间的闭包判据</a>，不同点的单点闭包不同，故这样的 <span class="mx">$x$</span> 唯一。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.t0-criteria">
+  <div class="edge-line"><span class="edge-head"><a href="def.t0-space.html">T0 空间</a>、<a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.t0-criteria.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较两点各自属于对方闭包的条件</div>
+<div data-conclusion="prop.t0-criteria"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$x,y\in X$</span>。则 <span class="mx">$x$</span> 与 <span class="mx">$y$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>族相同，当且仅当 <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包"><span class="mx">$\overline{\{x\}}=\overline{\{y\}}$</span></a>。</p><p>因此 <span class="mx">$X$</span> 满足 <a class="pn-xlink" data-xlink="def.t0-space" href="def.t0-space.html" title="T0 空间"><span class="mx">$T_0$</span></a>，当且仅当不同点的单点闭包不同。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.closed-closure-laws" href="prop.closed-closure-laws.html" title="闭集运算与闭包的邻域判据">闭包的邻域判据</a>，<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包"><span class="mx">$x\in\overline{\{y\}}$</span></a> 当且仅当 <span class="mx">$x$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>都含 <span class="mx">$y$</span>，因为每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都包含一个开邻域。所以两点的开邻域族相同，当且仅当 <span class="mx">$x\in\overline{\{y\}}$</span> 且 <span class="mx">$y\in\overline{\{x\}}$</span>。</p><p><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>是包含原集合的最小<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>，故 <span class="mx">$x\in\overline{\{y\}}$</span> 等价于 <span class="mx">$\overline{\{x\}}\subseteq\overline{\{y\}}$</span>。交换两点再合并，便知上述两个条件同时成立，当且仅当 <span class="mx">$\overline{\{x\}}=\overline{\{y\}}$</span>。</p><p>空间满足 <a class="pn-xlink" data-xlink="def.t0-space" href="def.t0-space.html" title="T0 空间"><span class="mx">$T_0$</span></a> 恰好表示不同点的开邻域族不同，代入第一个等价式即得最后的判据。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.t0-criteria-uses-t0-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.t0-space.html">T0 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据改写的是不同点可由<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>区分这一条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.t0-criteria-uses-closed-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.closed-set.html">闭集与闭包</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据比较两个单点集的闭包。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.t0-criteria-uses-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head"><a href="def.neighborhood-basis.html">邻域与邻域基</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一个等价式比较两点的全体<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. P. May, Finite Spaces and Larger Contexts, Definition 2.3.5, p. 20（只引开邻域族相同的等价关系，闭包判据由图内自证）, https://math.uchicago.edu/~may/REU2017/FiniteAugBOOK.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">25 个</span></h2><ul class="sibs"><li><a href="def.hausdorff.html">Hausdorff 空间</a><span class="lay">layer 3</span></li><li><a href="def.t0-space.html">T0 空间</a><span class="lay">layer 4</span></li><li><a href="def.t1-space.html">T1 空间</a><span class="lay">layer 4</span></li><li><a href="def.t3-space.html">T3 空间</a><span class="lay">layer 4</span></li><li><a href="def.normal-space.html">正规空间</a><span class="lay">layer 5</span></li><li><a href="def.regular-space.html">正则空间</a><span class="lay">layer 5</span></li><li><a href="prop.t1-criteria.html">T₁ 空间的等价判据</a><span class="lay">layer 5</span></li><li><a href="def.completely-normal-space.html">完全正规空间</a><span class="lay">layer 6</span></li><li><a href="def.perfectly-normal-space.html">完美正规空间</a><span class="lay">layer 6</span></li><li><a href="def.t35-space.html">T3.5 空间</a><span class="lay">layer 6</span></li><li><a href="prop.closed-normal-subspace.html">正规空间的闭子空间正规</a><span class="lay">layer 6</span></li><li><a href="prop.normal-locally-closed.html">正规空间的邻域里有闭邻域</a><span class="lay">layer 6</span></li><li><a href="prop.normal-shrink.html">正规空间的邻域收缩判据</a><span class="lay">layer 6</span></li><li><a href="prop.t3-shrink.html">T₃ 的邻域收缩判据</a><span class="lay">layer 6</span></li><li><a href="prop.t3-t0-regular.html">T₃ 空间中 T₀ 与 T₁ 等价</a><span class="lay">layer 6</span></li><li><a href="def.completely-regular-space.html">完全正则空间</a><span class="lay">layer 7</span></li><li><a href="prop.completely-normal-separated.html">完全正规空间的分离集判据</a><span class="lay">layer 7</span></li><li><a href="prop.kolmogorov-quotient.html">Kolmogorov 商的泛性质</a><span class="lay">layer 7</span></li><li><a href="lem.urysohn.html">Урысон 引理</a><span class="lay">layer 8</span></li><li><a href="prop.regular-countability-normal.html">正则空间的两种可数条件</a><span class="lay">layer 9</span></li><li><a href="prop.tychonoff-cube.html">完全正则空间的方体嵌入判据</a><span class="lay">layer 9</span></li><li><a href="prop.compact-hausdorff-normal.html">紧 Hausdorff 空间正规</a><span class="lay">layer 10</span></li><li><a href="prop.hausdorff-reflective.html">Hausdorff 空间是反射子范畴</a><span class="lay">layer 11</span></li><li><a href="prop.perfectly-normal-zero.html">完美正规空间的零点集判据</a><span class="lay">layer 24</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.t0-criteria">在星图里打开「T₀ 空间的闭包判据」</a>　·　
+      <a href="../browse/topology.separation.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.t0-criteria.md">Markdown 原文</a>　·　
+      <a href="prop.t0-criteria.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.t0-criteria</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

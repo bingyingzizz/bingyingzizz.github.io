@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在不同不可约表示上实现坐标投影（Partition of Unity for Irreducible Representations） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 V1,…,Vs 是含幺结合 F -代数 A 的两两不同构的有限维不可约含幺表示。则存在 ai∈ A ，使对所有 i,j 有 θj(ai)=δijidVj 。 · English: Partition of Unity for Irreducible Representations">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.partition-of-unity.html">
+<link rel="alternate" type="text/markdown" href="prop.partition-of-unity.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.partition-of-unity.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.partition-of-unity.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.partition-of-unity.html">
+<link rel="alternate" hreflang="x-default" href="prop.partition-of-unity.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="在不同不可约表示上实现坐标投影（Partition of Unity for Irreducible Representations） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 V1,…,Vs 是含幺结合 F -代数 A 的两两不同构的有限维不可约含幺表示。则存在 ai∈ A ，使对所有 i,j 有 θj(ai)=δijidVj 。 · English: Partition of Unity for Irreducible Representations">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.partition-of-unity.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.partition-of-unity.html#concept","name":"不可约表示的坐标投影","alternateName":"Partition of Unity for Irreducible Representations","description":"设 V1,…,Vs 是含幺结合 F -代数 A 的两两不同构的有限维不可约含幺表示。则存在 ai∈ A ，使对所有 i,j 有 θj(ai)=δijidVj 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.partition-of-unity.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"表示论, 抽象代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"代数表示与结构分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.algebra-representations.html"},{"@type":"ListItem","position":4,"name":"不可约表示的坐标投影","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.partition-of-unity.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.algebra-representations.html">代数表示与结构分解</a><span class="sep">›</span><span aria-current="page">不可约表示的坐标投影</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.partition-of-unity.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>不可约表示的坐标投影<span class="en" lang="en">Partition of Unity for Irreducible Representations</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.partition-of-unity">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.partition-of-unity.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">在不同不可约表示上实现坐标投影</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 17</li><li>抽象代数</li><li>代数表示与结构分解</li></ul>
+    <p class="idline"><code>prop.partition-of-unity</code> · 表示论 · 抽象代数</p>
+    <p class="aka"><span class="aka-k">又称</span>不可约表示的单位分解<span class="aka-s">·</span>正交幂等元分解<span class="aka-s">·</span>单位分解</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$V_1,\ldots,V_s$</span> 是含幺结合 <span class="mx">$F$</span>-代数 <span class="mx">$A$</span> 的两两不同构的有限维<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约</a><strong>含幺</strong>表示。则存在 <span class="mx">$a_i\in A$</span>，使对所有 <span class="mx">$i,j$</span> 有 <span class="mx">$\theta_j(a_i)=\delta_{ij}\operatorname{id}_{V_j}$</span>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>「含幺」不能省：若允许 <span class="mx">$\theta(a)=0$</span> 的一维表示算作<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约</a>，任何 <span class="mx">$a$</span> 在它上面都作用为 <span class="mx">$0$</span>，不可能等于恒等。</p><p>令 <span class="mx">$V=\bigoplus_jV_j$</span>。各 <span class="mx">$a_i$</span> 在 <span class="mx">$V$</span> 上诱导的算子是两两乘积为零的<a class="pn-xlink" data-xlink="def.idempotent" href="def.idempotent.html" title="幂等">幂等投影</a>。原代数中的 <span class="mx">$a_i$</span> 未必幂等，例如<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环">多项式代数</a> <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$F[x]$</span></a> 在两点取值可以给出这样的算子，而<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a> <span class="mx">$F[x]$</span> 只有平凡幂等元。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$V_1,\ldots,V_s$</span> be pairwise non-isomorphic finite-dimensional irreducible <strong>unital</strong> representations of a unital associative <span class="mx">$F$</span>-algebra <span class="mx">$A$</span>. Then there exist <span class="mx">$a_i\in A$</span> with <span class="mx">$\theta_j(a_i)=\delta_{ij}\operatorname{id}_{V_j}$</span> for all <span class="mx">$i,j$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The unital hypothesis is essential. If a one-dimensional representation with <span class="mx">$\theta(a)=0$</span> were allowed as irreducible, every <span class="mx">$a$</span> would act by <span class="mx">$0$</span> and could never act as the identity.</p><p>Let <span class="mx">$V=\bigoplus_jV_j$</span>. The operators induced by the <span class="mx">$a_i$</span> on <span class="mx">$V$</span> are idempotent projections with pairwise zero products. The <span class="mx">$a_i$</span> need not be idempotents in the original algebra. For instance, evaluating polynomials in <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.en.html" title="polynomial ring"><span class="mx">$F[x]$</span></a> at two points can yield such operators, whereas the domain <span class="mx">$F[x]$</span> has only trivial idempotents.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.char-determines">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.algebra-character-laws.html">代数特征标的同构不变性与可加性</a> <span class="plus">+</span> <a href="def.semisimple-representation.html">半单表示</a> <span class="arrow">⟹</span> <a href="thm.character-determines-semisimple.html">特征标决定半单表示</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.char-determines.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用不可约分量上的坐标投影读出重数</div>
+<div data-conclusion="thm.character-determines-semisimple"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征"><span class="mx">$\operatorname{char}F=0$</span></a>，<span class="mx">$A$</span> 是含幺结合 <span class="mx">$F$</span>-代数。若 <span class="mx">$W_1,W_2$</span> 是 <span class="mx">$A$</span> 的有限维<a class="pn-xlink" data-xlink="def.semisimple-representation" href="def.semisimple-representation.html" title="半单表示">半单</a><strong>含幺</strong>表示，则 <span class="mx">$W_1\cong W_2$</span> 当且仅当 <a class="pn-xlink" data-xlink="def.character" href="def.character.html" title="代数的特征标"><span class="mx">$\chi_{W_1}=\chi_{W_2}$</span></a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.algebra-character-laws" href="prop.algebra-character-laws.html" title="代数特征标的同构不变性与可加性">代数特征标的同构不变性</a>，同构表示有相同特征标。反之，设 <span class="mx">$V_1,\ldots,V_s$</span> 是在 <span class="mx">$W_1$</span> 或 <span class="mx">$W_2$</span> 中出现的全部不可约分量（按同构类取代表，它们都是含幺表示，因为是含幺表示的子表示），写 <span class="mx">$W_k\cong\bigoplus_i n_i^{(k)}V_i$</span>。由<a class="pn-xlink" data-xlink="prop.partition-of-unity" href="prop.partition-of-unity.html" title="不可约表示的坐标投影">不可约表示的坐标投影</a>命题，取元素 <span class="mx">$a_i\in A$</span>。它在与该指标对应的每份不可约分量上作用为恒等，在其余各分量上作用为零。按分块求迹，在 <span class="mx">$F$</span> 中有</p><div class="mx mx-d">$$\chi_{W_k}(a_i)=n_i^{(k)}\dim V_i.$$</div><p>若 <span class="mx">$\chi_{W_1}=\chi_{W_2}$</span>，因 <span class="mx">$\operatorname{char}F=0$</span> 且 <span class="mx">$\dim V_i\ge1$</span>，可除以 <span class="mx">$\dim V_i$</span>，得 <span class="mx">$n_i^{(1)}=n_i^{(2)}$</span>，故 <span class="mx">$W_1\cong W_2$</span>。<span class="mx">$\blacksquare$</span></p></div>
+  <div class="edge-note"><p>结论：当 <span class="mx">$\operatorname{char}F=0$</span> 时，两个有限维半单含幺表示同构，当且仅当 <span class="mx">$\chi_{W_1}=\chi_{W_2}$</span>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.partition">
+  <div class="edge-line"><span class="edge-head"><a href="thm.burnside-surjectivity.html">半单表示的双中心化子定理</a>、<a href="thm.schur-lemma.html">Schur 引理</a>、<a href="def.direct-sum-representation.html">表示的直和</a>、<a href="prop.unital-representation-module.html">含幺表示与左模的对应</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.partition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用 Schur 引理和双中心化子定理实现坐标投影</div>
+<div data-conclusion="prop.partition-of-unity"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V_1,\ldots,V_s$</span> 是含幺结合 <span class="mx">$F$</span>-代数 <span class="mx">$A$</span> 的两两不同构的有限维<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约</a><strong>含幺</strong>表示。则存在 <span class="mx">$a_i\in A$</span>，使对所有 <span class="mx">$i,j$</span> 有 <span class="mx">$\theta_j(a_i)=\delta_{ij}\operatorname{id}_{V_j}$</span>。</p></div></div>
+  <div class="proof"><p>令 <span class="mx">$V=\bigoplus_{i=1}^sV_i$</span>。由<a class="pn-xlink" data-xlink="prop.unital-representation-module" href="prop.unital-representation-module.html" title="含幺表示与左模的对应">含幺表示与左模的对应</a>，各<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约含幺表示</a>对应于<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单左模</a>，故它们的<a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.html" title="表示的直和">直和</a>是有限维<a class="pn-xlink" data-xlink="def.semisimple-module" href="def.semisimple-module.html" title="半单模">半单</a>含幺 <span class="mx">$A$</span>-模。记 <span class="mx">$e_i\in\operatorname{End}_F(V)$</span> 为到 <span class="mx">$V_i$</span> 的投影。</p><p><span class="mx">$A'=\operatorname{End}_A(V)$</span> 中的元素按分块是一族 <span class="mx">$A$</span>-<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">线性映射</a> <span class="mx">$h_{jk}:V_k\to V_j$</span>。由 <a class="pn-xlink" data-xlink="thm.schur-lemma" href="thm.schur-lemma.html" title="Schur 引理">Schur 引理</a>，非零的 <span class="mx">$h_{jk}$</span> 是同构，而 <span class="mx">$j\ne k$</span> 时 <span class="mx">$V_j\not\cong V_k$</span>，故 <span class="mx">$h_{jk}=0$</span>。所以 <span class="mx">$A'$</span> 保持每个 <span class="mx">$V_i$</span>，从而与每个 <span class="mx">$e_i$</span> 交换，即 <span class="mx">$e_i\in A''=\operatorname{End}_{A'}(V)$</span>。</p><p>由<a class="pn-xlink" data-xlink="thm.burnside-surjectivity" href="thm.burnside-surjectivity.html" title="半单表示的双中心化子定理">半单表示的双中心化子定理</a>，存在 <span class="mx">$a_i\in A$</span> 在 <span class="mx">$V$</span> 上的作用等于 <span class="mx">$e_i$</span>。<span class="mx">$e_i$</span> 在 <span class="mx">$V_j$</span> 上是 <span class="mx">$\delta_{ij}\operatorname{id}$</span>，故 <span class="mx">$\theta_j(a_i)=\delta_{ij}\operatorname{id}_{V_j}$</span>。</p></div>
+  <div class="edge-note"><p>结论：对有限个两两不同构的有限维<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约含幺表示</a> <span class="mx">$(V_j,\theta_j)$</span>，存在 <span class="mx">$a_i\in A$</span> 使 <span class="mx">$\theta_j(a_i)=\delta_{ij}\operatorname{id}_{V_j}$</span>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.irreducible-representation-for-partition-of-unity">
+  <div class="edge-line"><span class="edge-head"><a href="def.irreducible-representation.html">不可约表示</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求这些<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约表示</a>两两不同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.algebra-representation-for-partition-of-unity">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebra-representation.html">代数的线性表示</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同一个代数元素在指定表示中作用为恒等，在其余表示中作用为零。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>P. Etingof et al., Introduction to representation theory, arXiv:0901.0827v5, Theorem 2.5(ii), p. 24（密度定理的投影情形，本文使用双中心化子版本）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">45 个</span></h2><ul class="sibs"><li><a href="def.algebra-over-ring.html">环上的代数</a><span class="lay">layer 10</span></li><li><a href="lem.dedekind-independence.html">Dedekind 特征标线性无关定理</a><span class="lay">layer 10</span></li><li><a href="def.algebra-representation.html">代数的线性表示</a><span class="lay">layer 11</span></li><li><a href="def.division-algebra.html">除法代数</a><span class="lay">layer 11</span></li><li><a href="def.quaternion-algebra.html">广义四元数代数</a><span class="lay">layer 11</span></li><li><a href="def.simple-algebra.html">单代数</a><span class="lay">layer 11</span></li><li><a href="cor.division-algebra-algebraically-closed.html">代数闭域上的有限维除代数</a><span class="lay">layer 12</span></li><li><a href="def.central-simple-algebra.html">中心单代数</a><span class="lay">layer 12</span></li><li><a href="def.representation-annihilator.html">模与表示的零化子</a><span class="lay">layer 12</span></li><li><a href="def.semisimple-algebra.html">半单代数</a><span class="lay">layer 12</span></li><li><a href="lem.finite-dimensional-simple-algebra-semisimple.html">有限维单代数是半单的</a><span class="lay">layer 12</span></li><li><a href="prop.quaternion-inverse.html">四元数的可逆判据</a><span class="lay">layer 12</span></li><li><a href="cor.finite-dimensional-simple-central-over-center.html">单代数在中心上中心单</a><span class="lay">layer 13</span></li><li><a href="def.jacobson-radical.html">Jacobson 根</a><span class="lay">layer 13</span></li><li><a href="prop.quaternion-central-simple.html">四元数代数是中心单代数</a><span class="lay">layer 13</span></li><li><a href="prop.unital-representation-module.html">含幺表示与左模的对应</a><span class="lay">layer 13</span></li><li><a href="thm.semisimple-ring-structure.html">半单环的结构与左右对称性</a><span class="lay">layer 13</span></li><li><a href="def.indecomposable-representation.html">不可分解表示</a><span class="lay">layer 14</span></li><li><a href="prop.annihilator-two-sided.html">零化子是双边理想</a><span class="lay">layer 14</span></li><li><a href="thm.schur-lemma.html">Schur 引理</a><span class="lay">layer 14</span></li><li><a href="lem.iso-factorization.html">同构因子引理</a><span class="lay">layer 15</span></li><li><a href="prop.irreducible-indecomposable.html">不可约表示不可分解</a><span class="lay">layer 15</span></li><li><a href="prop.jacobson-maximal.html">Jacobson 根的左右极大理想刻画</a><span class="lay">layer 15</span></li><li><a href="prop.wedderburn-simple-uniqueness.html">Wedderburn 分解的唯一性</a><span class="lay">layer 15</span></li><li><a href="thm.burnside-surjectivity.html">半单表示的双中心化子定理</a><span class="lay">layer 16</span></li><li><a href="def.quotient-ralgebra.html">商代数</a><span class="lay">layer 17</span></li><li><a href="thm.first-iso-ralgebra.html">代数的第一同构定理</a><span class="lay">layer 18</span></li><li><a href="prop.quaternion-model.html">四元数代数的构造与唯一性</a><span class="lay">layer 22</span></li><li><a href="prop.quotient-ralgebra-universal.html">商代数的良定义与泛性质</a><span class="lay">layer 22</span></li><li><a href="prop.quaternion-algebra-invariance.html">四元数代数的参数变换</a><span class="lay">layer 23</span></li><li><a href="thm.jacobson-criterion.html">Jacobson 根判定半单</a><span class="lay">layer 24</span></li><li><a href="thm.wedderburn-artin.html">Wedderburn–Artin 定理</a><span class="lay">layer 24</span></li><li><a href="cor.jacobson-quotient.html">除去 Jacobson 根得到半单代数</a><span class="lay">layer 25</span></li><li><a href="prop.fitting-decomposition.html">Fitting 分解</a><span class="lay">layer 26</span></li><li><a href="cor.indecomposable-endomorphism.html">不可分解表示的自同态</a><span class="lay">layer 27</span></li><li><a href="lem.endomorphism-local.html">自同态环是局部环</a><span class="lay">layer 28</span></li><li><a href="cor.schur-scalar.html">代数闭域上的 Schur 推论</a><span class="lay">layer 29</span></li><li><a href="lem.nilpotent-sum.html">幂零自同态之和</a><span class="lay">layer 29</span></li><li><a href="thm.krull-schmidt.html">Krull–Schmidt 定理</a><span class="lay">layer 29</span></li><li><a href="thm.wedderburn-simple.html">单代数的 Wedderburn 结构定理</a><span class="lay">layer 30</span></li><li><a href="cor.central-simple-wedderburn.html">中心单代数的矩阵形式</a><span class="lay">layer 31</span></li><li><a href="thm.character-determines-semisimple.html">特征标决定半单表示</a><span class="lay">layer 32</span></li><li><a href="thm.quaternion-splitting-criteria.html">四元数代数分裂的判据</a><span class="lay">layer 32</span></li><li><a href="thm.dixmier-countable-schur.html">可数维单模的 Schur 引理</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.partition-of-unity">在星图里打开「不可约表示的坐标投影」</a>　·　
+      <a href="../browse/algebra.algebra-representations.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.partition-of-unity.md">Markdown 原文</a>　·　
+      <a href="prop.partition-of-unity.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.partition-of-unity</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

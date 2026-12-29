@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>取逆反转乘法次序 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：群环 + 反环 ⟹ 群环取逆与反环。记线性延拓为 ι 。在基元素上 ι(gh)=h^-1g^-1=ι(h)ι(g) ，由于乘法双线性，等式延拓到任意群环元素。又 ι(e)=e ， ι^2 在基上是恒等，故它给出到反环的同构。 对左模令 m· a=ι(a)m 。则 (m· a)· b…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.group-ring-inversion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.group.html#proofs">群上同调</a><span class="sep">›</span><span aria-current="page">imp.group-ring-inversion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.group-ring-inversion</code></p>
+  <h1>取逆反转乘法次序</h1>
+  <p class="pf-rel big"><a href="../nodes/def.group-ring.html">群环</a> <span class="op">+</span> <a href="../nodes/def.opposite-ring.html">反环</a> <span class="op">⟹</span> <a href="../nodes/prop.group-ring-inversion.html">群环取逆与反环</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-ring.html">群环</a> <span class="an-en" lang="en">Group Ring</span> <code>def.group-ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是交换<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a>、<span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a>。<strong>群环</strong> <span class="mx">$R[G]$</span> 的元素是<strong>形式有限和</strong></p><div class="mx mx-d">$$\sum_{g \in G} a_{g}\, g ,$$</div><p>其中 <span class="mx">$a_{g} \in R$</span>，且 <span class="mx">$a_{g} = 0$</span> 对除有限多个 <span class="mx">$g$</span> 之外的所有 <span class="mx">$g$</span> 成立。加法逐分量，乘法按双线性展开：</p><div class="mx mx-d">$$\Bigl(\sum_{g} a_{g} g\Bigr)\Bigl(\sum_{h} b_{h} h\Bigr) := \sum_{g,h}\, a_{g} b_{h}\, (gh) .$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.opposite-ring.html">反环</a> <span class="an-en" lang="en">Opposite ring</span> <code>def.opposite-ring</code>
+  <div class="an-stm"><p>环 <span class="mx">$R$</span> 的<strong>反环</strong> <span class="mx">$R^{\mathrm{op}}$</span> 与 <span class="mx">$R$</span> 有相同的加法群。把 <span class="mx">$a\in R$</span> 在反环中对应的元素记作 <span class="mx">$a^{\mathrm{op}}$</span>，乘法定义为</p><div class="mx mx-d">$$a^{\mathrm{op}}b^{\mathrm{op}}=(ba)^{\mathrm{op}}.$$</div><p>若 <span class="mx">$R$</span> 有乘法单位元，它在反环中仍是单位元。对域上的<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="../nodes/def.algebra-over-ring.html" title="环上的代数">结合代数</a>，保留原来的标量乘法并将乘积次序反过来，就得到<strong>反代数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.group-ring-inversion.html">群环取逆与反环</a> <span class="an-en" lang="en">Inversion identifies a group ring with its opposite ring</span> <code>prop.group-ring-inversion</code>
+  <div class="an-stm"><div data-conclusion="prop.group-ring-inversion"><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为交换<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a>，<span class="mx">$G$</span> 为<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a>。线性延拓 <span class="mx">$g\mapsto g^{-1}$</span> 给出 <span class="mx" data-mg-linked-tex="\href{../nodes/def.group-ring.html}{R[G]}\cong \href{../nodes/def.group-ring.html}{R[G]}^{\href{../nodes/def.opposite-ring.html}{\mathrm{op}}}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.group-ring.html&quot;,&quot;target&quot;:&quot;def.group-ring&quot;},{&quot;href&quot;:&quot;../nodes/def.group-ring.html&quot;,&quot;target&quot;:&quot;def.group-ring&quot;},{&quot;href&quot;:&quot;../nodes/def.opposite-ring.html&quot;,&quot;target&quot;:&quot;def.opposite-ring&quot;}]">$R[G]\cong R[G]^{\mathrm{op}}$</span>。因而任一左 <a class="pn-xlink" data-xlink="def.group-ring" href="../nodes/def.group-ring.html" title="群环"><span class="mx">$R[G]$</span></a>-模可换成同一底层 <span class="mx">$R$</span>-模上的右 <span class="mx">$R[G]$</span>-模 <span class="mx">$m\cdot g=g^{-1}m$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.group-ring-inversion"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$R$</span> be a commutative unital ring and <span class="mx">$G$</span> a group. Extending <span class="mx">$g\mapsto g^{-1}$</span> linearly gives <span class="mx" data-mg-linked-tex="\href{../nodes/def.group-ring.en.html}{R[G]}\cong \href{../nodes/def.group-ring.en.html}{R[G]}^{\href{../nodes/def.opposite-ring.en.html}{\mathrm{op}}}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.group-ring.en.html&quot;,&quot;target&quot;:&quot;def.group-ring&quot;},{&quot;href&quot;:&quot;../nodes/def.group-ring.en.html&quot;,&quot;target&quot;:&quot;def.group-ring&quot;},{&quot;href&quot;:&quot;../nodes/def.opposite-ring.en.html&quot;,&quot;target&quot;:&quot;def.opposite-ring&quot;}]">$R[G]\cong R[G]^{\mathrm{op}}$</span>. Consequently any left <a class="pn-xlink" data-xlink="def.group-ring" href="../nodes/def.group-ring.en.html" title="Group Ring"><span class="mx">$R[G]$</span></a>-module can be converted, on the same underlying <span class="mx">$R$</span>-module, into a right <span class="mx">$R[G]$</span>-module via <span class="mx">$m\cdot g=g^{-1}m$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Inversion reverses the order of multiplication</h3><div class="proof" lang="en"><p>Denote the linear extension by <span class="mx">$\iota$</span>. On basis elements, <span class="mx">$\iota(gh)=h^{-1}g^{-1}=\iota(h)\iota(g)$</span>, and bilinearity of multiplication extends the equality to arbitrary <a class="pn-xlink" data-xlink="def.group-ring" href="../nodes/def.group-ring.en.html" title="Group Ring">group-ring</a> elements. Also <span class="mx">$\iota(e)=e$</span>, and <span class="mx">$\iota^2$</span> is the identity on the basis, so this gives an isomorphism to the <a class="pn-xlink" data-xlink="def.opposite-ring" href="../nodes/def.opposite-ring.en.html" title="Opposite ring">opposite ring</a>.</p><p>For a left module set <span class="mx">$m\cdot a=\iota(a)m$</span>. Then <span class="mx">$(m\cdot a)\cdot b=\iota(b)\iota(a)m=\iota(ab)m=m\cdot(ab)$</span>, and the identity still acts as the identity. Applying inversion again recovers the original left action.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记线性延拓为 <span class="mx">$\iota$</span>。在基元素上 <span class="mx">$\iota(gh)=h^{-1}g^{-1}=\iota(h)\iota(g)$</span>，由于乘法双线性，等式延拓到任意<a class="pn-xlink" data-xlink="def.group-ring" href="../nodes/def.group-ring.html" title="群环">群环</a>元素。又 <span class="mx">$\iota(e)=e$</span>，<span class="mx">$\iota^2$</span> 在基上是恒等，故它给出到<a class="pn-xlink" data-xlink="def.opposite-ring" href="../nodes/def.opposite-ring.html" title="反环">反环</a>的同构。</p><p>对左模令 <span class="mx">$m\cdot a=\iota(a)m$</span>。则 <span class="mx">$(m\cdot a)\cdot b=\iota(b)\iota(a)m=\iota(ab)m=m\cdot(ab)$</span>，单位元仍作用为恒等。再取逆便恢复原<a class="pn-xlink" data-xlink="def.group-action" href="../nodes/def.group-action.html" title="群作用">左作用</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.group-ring-inversion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.group-ring-inversion.html#e-imp.group-ring-inversion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.group.html#proofs">群上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.group-ring-inversion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

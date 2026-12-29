@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多项式的 Bézout 等式（Bézout’s identity for polynomials） · 数学星图 MathGalaxy</title>
+<meta name="description" content="域 F 上不同时为零的多项式 f,g 有唯一的首一最大公因式 d 。它生成理想 (f,g) ，故存在 u,v∈ F[x] 使 uf+vg=d 。特别地， f,g 互素当且仅当某个这样的组合等于 1 。 · English: Bézout’s identity for polynomials">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-bezout.html">
+<link rel="alternate" type="text/markdown" href="prop.polynomial-bezout.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.polynomial-bezout.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.polynomial-bezout.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.polynomial-bezout.html">
+<link rel="alternate" hreflang="x-default" href="prop.polynomial-bezout.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="多项式的 Bézout 等式（Bézout’s identity for polynomials） · 数学星图 MathGalaxy">
+<meta property="og:description" content="域 F 上不同时为零的多项式 f,g 有唯一的首一最大公因式 d 。它生成理想 (f,g) ，故存在 u,v∈ F[x] 使 uf+vg=d 。特别地， f,g 互素当且仅当某个这样的组合等于 1 。 · English: Bézout’s identity for polynomials">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-bezout.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-bezout.html#concept","name":"多项式的 Bézout 等式","alternateName":"Bézout’s identity for polynomials","description":"域 F 上不同时为零的多项式 f,g 有唯一的首一最大公因式 d 。它生成理想 (f,g) ，故存在 u,v∈ F[x] 使 uf+vg=d 。特别地， f,g 互素当且仅当某个这样的组合等于 1 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-bezout.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"多项式的 Bézout 等式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"多项式与因式分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.polynomial.html"},{"@type":"ListItem","position":4,"name":"多项式的 Bézout 等式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-bezout.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.polynomial.html">多项式与因式分解</a><span class="sep">›</span><span aria-current="page">多项式的 Bézout 等式</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.polynomial-bezout.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>多项式的 Bézout 等式<span class="en" lang="en">Bézout’s identity for polynomials</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.polynomial-bezout">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.polynomial-bezout.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 13</li><li>抽象代数</li><li>多项式与因式分解</li></ul>
+    <p class="idline"><code>prop.polynomial-bezout</code> · 多项式的 Bézout 等式</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>域 <span class="mx">$F$</span> 上不同时为零的多项式 <span class="mx">$f,g$</span> 有唯一的<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">首一</a><a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因式</a> <span class="mx">$d$</span>。它生成<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想"><span class="mx">$(f,g)$</span></a>，故存在 <span class="mx" data-mg-linked-tex="u,v\in \href{def.polynomial-ring.html}{F[x]}" data-mg-part-links="[{&quot;href&quot;:&quot;def.polynomial-ring.html&quot;,&quot;target&quot;:&quot;def.polynomial-ring&quot;}]">$u,v\in F[x]$</span> 使 <span class="mx">$uf+vg=d$</span>。特别地，<span class="mx">$f,g$</span> <a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">互素</a>当且仅当某个这样的组合等于 <span class="mx">$1$</span>。</p>
+  </section>
+
+  
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Over a field <span class="mx">$F$</span>, two polynomials <span class="mx">$f,g$</span> that are not both zero have a unique monic <a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.en.html" title="Greatest common divisor in an integral domain">greatest common divisor</a> <span class="mx">$d$</span>. It generates the <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">ideal</a> <a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.en.html" title="Finitely generated ideal"><span class="mx">$(f,g)$</span></a>, so there exist <span class="mx" data-mg-linked-tex="u,v\in \href{def.polynomial-ring.en.html}{F[x]}" data-mg-part-links="[{&quot;href&quot;:&quot;def.polynomial-ring.en.html&quot;,&quot;target&quot;:&quot;def.polynomial-ring&quot;}]">$u,v\in F[x]$</span> such that <span class="mx">$uf+vg=d$</span>. In particular, <span class="mx">$f,g$</span> are relatively prime if and only if some such combination equals <span class="mx">$1$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mg4h1-multiple-root-gcd">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.factor-theorem.html">因式定理与根</a> <span class="plus">+</span> <a href="thm.poly-ufd.html">K[x] 是唯一分解整环</a> <span class="plus">+</span> <a href="def.formal-derivative.html">形式导数</a> <span class="arrow">⟹</span> <a href="thm.multiple-root-gcd.html">重根的最大公因式判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.mg4h1-multiple-root-gcd.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先检测共同根，再用 Bézout 等式回到底域</div>
+<div data-conclusion="thm.multiple-root-gcd"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F$</span> 为域且 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$0\ne f\in F[X]$</span></a>。则 <span class="mx">$f$</span> 在<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>中有<a class="pn-xlink" data-xlink="prop.root-bound" href="prop.root-bound.html" title="根的个数不超过次数">重根</a>当且仅当 <span class="mx" data-mg-linked-tex="\href{def.domain-gcd.html}{\gcd}(f,\href{def.formal-derivative.html}{f^{\prime}})\ne1" data-mg-part-links="[{&quot;href&quot;:&quot;def.domain-gcd.html&quot;,&quot;target&quot;:&quot;def.domain-gcd&quot;},{&quot;href&quot;:&quot;def.formal-derivative.html&quot;,&quot;target&quot;:&quot;def.formal-derivative&quot;}]">$\gcd(f,f^{\prime})\ne1$</span>，其中<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因式</a>取<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">首一</a>形式。</p></div></div>
+  <div class="proof"><p>在<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a> <span class="mx">$L$</span> 中，对任一根 <span class="mx">$a$</span>，由<a class="pn-xlink" data-xlink="thm.factor-theorem" href="thm.factor-theorem.html" title="因式定理与根">因式定理</a>写 <a class="pn-xlink" data-xlink="thm.factor-theorem" href="thm.factor-theorem.html" title="因式定理与根"><span class="mx">$f=(X-a)h$</span></a>。<a class="pn-xlink" data-xlink="def.formal-derivative" href="def.formal-derivative.html" title="形式导数">形式导数</a>满足 <span class="mx">$(Xh)'=h+Xh'$</span>，因为对每一项 <span class="mx">$b_iX^i$</span>，两侧相应的系数都是 <span class="mx">$(i+1)b_i$</span>。故 <span class="mx">$f'=h+(X-a)h'$</span>，于是 <span class="mx">$f'(a)=h(a)$</span>。再用因式定理，<span class="mx">$f'(a)=0$</span> 恰好意味着 <span class="mx" data-mg-linked-tex="(X-a)^2\href{def.domain-divisibility.html}{\mid} f" data-mg-part-links="[{&quot;href&quot;:&quot;def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$(X-a)^2\mid f$</span>。</p><p>若 <span class="mx">$f,f'$</span> 在 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$F[X]$</span></a> 中互素，由<a class="pn-xlink" data-xlink="prop.polynomial-bezout" href="prop.polynomial-bezout.html" title="多项式的 Bézout 等式">多项式的 Bézout 等式</a>，存在 <span class="mx">$u,v$</span> 使 <span class="mx">$uf+vf'=1$</span>。在 <span class="mx">$L$</span> 中代入任何共同根都会得到 <span class="mx">$0=1$</span>。</p><p>反之，若首一<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因式</a> <span class="mx">$d$</span> 非常数，则 <span class="mx" data-mg-linked-tex="d\href{def.domain-divisibility.html}{\mid} f" data-mg-part-links="[{&quot;href&quot;:&quot;def.domain-divisibility.html&quot;,&quot;target&quot;:&quot;def.domain-divisibility&quot;}]">$d\mid f$</span>。由 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$L[X]$</span></a> 中的<a class="pn-xlink" data-xlink="thm.poly-ufd" href="thm.poly-ufd.html" title="K[x] 是唯一分解整环">唯一分解</a>，<span class="mx">$d$</span> 也是一次因子的乘积，故有根。这个根同时使 <span class="mx">$f$</span> 与 <span class="mx">$f'$</span> 为零。非零常数情形没有根，且最大公因式为 <span class="mx">$1$</span>，也符合结论。</p></div>
+  <div class="edge-note"><p>结论：对 <span class="mx">$0\ne f\in F[X]$</span>，<span class="mx">$f$</span> 在<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>中有<a class="pn-xlink" data-xlink="prop.root-bound" href="prop.root-bound.html" title="根的个数不超过次数">重根</a>，当且仅当 <span class="mx">$\gcd(f,f')\ne1$</span>，这里<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因式</a>在 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$F[X]$</span></a> 中计算。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.poly-quotient-crt">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.crt-rings.html">中国剩余定理（环论形式）</a> <span class="plus">+</span> <a href="thm.poly-ufd.html">K[x] 是唯一分解整环</a> <span class="arrow">⟹</span> <a href="cor.poly-quotient-crt.html">多项式商环的中国剩余分解</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.poly-quotient-crt.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">验证各幂理想两两互素，再应用中国剩余定理</div>
+<div data-conclusion="cor.poly-quotient-crt"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F$</span> 是域，<span class="mx">$f=a\prod_{i=1}^{k}p_i^{m_i}$</span>，其中 <a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元"><span class="mx">$a\in F^{\times}$</span></a>，<span class="mx" data-mg-linked-tex="p_1,\ldots,p_k\in \href{def.polynomial-ring.html}{F[x]}" data-mg-part-links="[{&quot;href&quot;:&quot;def.polynomial-ring.html&quot;,&quot;target&quot;:&quot;def.polynomial-ring&quot;}]">$p_1,\ldots,p_k\in F[x]$</span> 是两两不同的首一<a class="pn-xlink" data-xlink="def.irreducible-poly" href="def.irreducible-poly.html" title="不可约多项式">不可约多项式</a>，<span class="mx">$k\ge1$</span>，<span class="mx">$m_i\ge1$</span>。则映射 <span class="mx">$g+(f)\mapsto\bigl(g+(p_1^{m_1}),\ldots,g+(p_k^{m_k})\bigr)$</span> 是环同构</p><div class="mx mx-d">$$F[x]/(f)\;\cong\;\prod_{i=1}^{k}F[x]/(p_i^{m_i}).$$</div></div></div>
+  <div class="proof"><p>记 <span class="mx">$I_i=(p_i^{m_i})$</span>。</p><p><strong>两两互素。</strong> 设 <span class="mx">$i\ne j$</span>，由 <a class="pn-xlink" data-xlink="prop.polynomial-bezout" href="prop.polynomial-bezout.html" title="多项式的 Bézout 等式">多项式的 Bézout 等式</a>，两个幂 <span class="mx">$p_i^{m_i}$</span> 与 <span class="mx">$p_j^{m_j}$</span> 的首一最大公因式 <span class="mx">$d$</span> 生成 <span class="mx">$I_i+I_j$</span>。若 <span class="mx">$\deg d\ge1$</span>，<span class="mx">$d$</span> 有不可约因子，由唯一分解（<a class="pn-xlink" data-xlink="thm.poly-ufd" href="thm.poly-ufd.html" title="K[x] 是唯一分解整环">K[x] 是唯一分解整环</a>），将这个因子首一化后，它既等于 <span class="mx">$p_i$</span> 又等于 <span class="mx">$p_j$</span>，与 <span class="mx">$p_i\ne p_j$</span> 矛盾。故 <span class="mx">$d=1$</span>，<span class="mx">$I_i+I_j=F[x]$</span>。</p><p><strong>计算理想的交。</strong> <span class="mx">$g=0$</span> 属于每个理想，也属于 <span class="mx">$(f)$</span>。对 <span class="mx">$g\ne0$</span>：<span class="mx">$g\in\bigcap_iI_i$</span> 当且仅当每个 <span class="mx">$p_i^{m_i}$</span> <a class="pn-xlink" data-xlink="def.domain-divisibility" href="def.domain-divisibility.html" title="整环中的整除">整除</a> <span class="mx">$g$</span>；由唯一分解，这当且仅当 <span class="mx">$\prod_ip_i^{m_i}$</span> 整除 <span class="mx">$g$</span>。因 <span class="mx">$a$</span> 是单位，<span class="mx">$\bigcap_iI_i=(f)$</span>。</p><p>由 <a class="pn-xlink" data-xlink="thm.crt-rings" href="thm.crt-rings.html" title="中国剩余定理（环论形式）">中国剩余定理（环论形式）</a>，题述映射给出环同构。∎</p></div>
+  <div class="edge-note"><p>不同首一不可约因子的幂两两互素；中国剩余定理把模乘积的<a class="pn-xlink" data-xlink="def.quotient-ring" href="def.quotient-ring.html" title="商环">商环</a>分解为模各幂的商环的直积。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.frobenius-root-multiplicity">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.factor-theorem.html">因式定理与根</a> <span class="plus">+</span> <a href="prop.frobenius-endomorphism.html">Frobenius 同态</a> <span class="plus">+</span> <a href="thm.multiple-root-gcd.html">重根的最大公因式判据</a> <span class="plus">+</span> <a href="prop.polynomial-ring-domain.html">域上多项式环的整环性质与乘积次数</a> <span class="plus">+</span> <a href="def.formal-derivative.html">形式导数</a> <span class="arrow">⟹</span> <a href="cor.frobenius-root-multiplicity.html">正特征下根的精确重数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.frobenius-root-multiplicity.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用 Frobenius 幂与可分因子计算重数</div>
+<div data-conclusion="cor.frobenius-root-multiplicity"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为 <span class="mx">$p&gt;0$</span>，<span class="mx">$f(X)=g(X^{p^e})$</span>，其中 <span class="mx">$e\ge0$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>，<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$g\in F[X]$</span></a> 为非常数<a class="pn-xlink" data-xlink="def.separable-polynomial" href="def.separable-polynomial.html" title="可分多项式">可分多项式</a>（即在<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>中无重根）。则 <span class="mx">$f$</span> 的每个根在其分裂域中恰有重数 <span class="mx">$p^e$</span>。</p></div></div>
+  <div class="proof"><p>任取 <span class="mx">$f$</span> 在<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a> <span class="mx">$M$</span> 中的一个根 <span class="mx">$\beta$</span>，令 <span class="mx">$q=p^e$</span>、<span class="mx">$\gamma=\beta^q\in M$</span>。则 <span class="mx">$g(\gamma)=f(\beta)=0$</span>。由 <a class="pn-xlink" data-xlink="thm.factor-theorem" href="thm.factor-theorem.html" title="因式定理与根">因式定理与根</a>，在 <span class="mx">$M[Y]$</span> 中有 <span class="mx">$g(Y)=(Y-\gamma)h(Y)$</span>。</p><p><strong><span class="mx">$h(\gamma)\ne0$</span>。</strong> 按 <a class="pn-xlink" data-xlink="def.formal-derivative" href="def.formal-derivative.html" title="形式导数">形式导数</a> 逐项比较系数，<span class="mx">$(Yh)'=h+Yh'$</span>，又 <span class="mx">$(\gamma h)'=\gamma h'$</span>，故 <span class="mx">$g'=h+(Y-\gamma)h'$</span>，<span class="mx">$g'(\gamma)=h(\gamma)$</span>。<span class="mx">$g$</span> <a class="pn-xlink" data-xlink="def.separable-polynomial" href="def.separable-polynomial.html" title="可分多项式">可分</a>，即在分裂域中无重根，由 <a class="pn-xlink" data-xlink="thm.multiple-root-gcd" href="thm.multiple-root-gcd.html" title="重根的最大公因式判据">重根的最大公因式判据</a> 得 <span class="mx">$\gcd(g,g')=1$</span>。由 <span class="mx">$F[Y]$</span> 中的 <a class="pn-xlink" data-xlink="prop.polynomial-bezout" href="prop.polynomial-bezout.html" title="多项式的 Bézout 等式">Bézout 等式</a>，存在 <span class="mx">$u,v\in F[Y]$</span> 使 <span class="mx">$ug+vg'=1$</span>。若 <span class="mx">$h(\gamma)=0$</span>，则 <span class="mx">$g(\gamma)=g'(\gamma)=0$</span>，在 <span class="mx">$M$</span> 中代入 <span class="mx">$\gamma$</span> 得 <span class="mx">$0=1$</span>，矛盾。</p><p><strong>重数。</strong> <span class="mx">$M[X]$</span> 是满足 <span class="mx">$p\cdot1=0$</span> 的<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺交换环</a>。由 <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态">Frobenius 同态</a>迭代 <span class="mx">$e$</span> 次，<span class="mx">$(X-\beta)^q=X^q-\beta^q=X^q-\gamma$</span>。代入 <span class="mx">$Y=X^q$</span>，得</p><div class="mx mx-d">$$f(X)=g(X^q)=(X-\beta)^q\,h(X^q).$$</div><p><span class="mx">$h(X^q)$</span> 在 <span class="mx">$\beta$</span> 处取值 <span class="mx">$h(\gamma)\ne0$</span>，由 <a class="pn-xlink" data-xlink="thm.factor-theorem" href="thm.factor-theorem.html" title="因式定理与根">因式定理与根</a>，<span class="mx">$X-\beta$</span> 不整除 <span class="mx">$h(X^q)$</span>。若 <span class="mx">$(X-\beta)^{q+1}\mid f$</span>，由 <a class="pn-xlink" data-xlink="prop.polynomial-ring-domain" href="prop.polynomial-ring-domain.html" title="域上多项式环的整环性质与乘积次数">域上多项式环的整环性质与乘积次数</a>，可在<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a> <span class="mx">$M[X]$</span> 中约去 <span class="mx">$(X-\beta)^q$</span> 得 <span class="mx">$X-\beta\mid h(X^q)$</span>，矛盾。所以 <span class="mx">$\beta$</span> 的重数恰为 <span class="mx">$q=p^e$</span>。<span class="mx">$e=0$</span> 时 <span class="mx">$q=1$</span>，论证不变。∎</p></div>
+  <div class="edge-note"><p>结论：在<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a> <span class="mx">$p$</span> 的域上，设 <span class="mx">$e\in\mathbb Z_{\ge0}$</span>。若 <span class="mx">$g$</span> 是非常数<a class="pn-xlink" data-xlink="def.separable-polynomial" href="def.separable-polynomial.html" title="可分多项式">可分多项式</a>，则 <span class="mx">$g(X^{p^e})$</span> 在<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>中的每个根都恰有重数 <span class="mx">$p^e$</span>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.polynomial-bezout">
+  <div class="edge-line"><span class="edge-head"><a href="prop.monic-ideal-generator.html">多项式理想的唯一首一生成元</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><a class="edge-perma" href="../proofs/imp.polynomial-bezout.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将最大公因式识别为理想的首一生成元</div>
+<div data-conclusion="prop.polynomial-bezout"><strong>结论</strong><div lang="zh-CN"><p>域 <span class="mx">$F$</span> 上不同时为零的多项式 <span class="mx">$f,g$</span> 有唯一的<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">首一</a><a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因式</a> <span class="mx">$d$</span>。它生成<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想"><span class="mx">$(f,g)$</span></a>，故存在 <span class="mx" data-mg-linked-tex="u,v\in \href{def.polynomial-ring.html}{F[x]}" data-mg-part-links="[{&quot;href&quot;:&quot;def.polynomial-ring.html&quot;,&quot;target&quot;:&quot;def.polynomial-ring&quot;}]">$u,v\in F[x]$</span> 使 <span class="mx">$uf+vg=d$</span>。特别地，<span class="mx">$f,g$</span> <a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">互素</a>当且仅当某个这样的组合等于 <span class="mx">$1$</span>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.monic-ideal-generator" href="prop.monic-ideal-generator.html" title="多项式理想的唯一首一生成元">首一生成元定理</a>，非零<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$(f,g)$</span> 唯一写为 <span class="mx">$(d)$</span>，其中 <span class="mx">$d$</span> 首一。由于 <span class="mx">$f,g\in(d)$</span>，<span class="mx">$d$</span> 同时整除二者。又 <span class="mx">$d$</span> 属于 <span class="mx">$(f,g)$</span>，由<a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想">生成理想</a>的定义可写成 <span class="mx">$uf+vg$</span>，从而任何公因式都整除 <span class="mx">$d$</span>。</p><p>反过来，任何首一<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因式</a>都与 <span class="mx">$d$</span> <a class="pn-xlink" data-xlink="def.domain-divisibility" href="def.domain-divisibility.html" title="整环中的整除">互相整除</a>，生成同一理想，由唯一性必为 <span class="mx">$d$</span>。因此互素恰好表示这个理想由 <span class="mx">$1$</span> 生成。</p></div>
+  <div class="edge-note"><p>目标是首一<a class="pn-xlink" data-xlink="def.domain-gcd" href="def.domain-gcd.html" title="整环的最大公因子">最大公因式</a>可写成两个多项式的线性组合；<a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想">生成理想</a>的唯一首一生成元正是这个公因式。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.generated-ideal-for-polynomial-bezout">
+  <div class="edge-line"><span class="edge-head"><a href="def.finitely-generated-ideal.html">有限生成理想</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$(f,g)$</span> 由所有多项式组合 <span class="mx">$uf+vg$</span> 构成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ideal-for-polynomial-bezout">
+  <div class="edge-line"><span class="edge-head"><a href="def.ideal.html">理想</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个多项式生成的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>由它们的首一最大公因式生成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gcd-domain-for-polynomial-bezout">
+  <div class="edge-line"><span class="edge-head"><a href="def.domain-gcd.html">整环的最大公因子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按整除关系刻画最大公因式，再用首一条件确定代表。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.polynomial-ring-for-polynomial-bezout">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial-ring.html">多项式环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>组合系数也取自同一个域上的<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环">多项式环</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Fields and Galois Theory, v5.10, 1.8–1.9, pp. 10–11</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">18 个</span></h2><ul class="sibs"><li><a href="def.polynomial.html">一元多项式</a><span class="lay">layer 8</span></li><li><a href="def.formal-derivative.html">形式导数</a><span class="lay">layer 9</span></li><li><a href="def.polynomial-ring.html">多项式环</a><span class="lay">layer 9</span></li><li><a href="thm.factor-theorem.html">因式定理与根</a><span class="lay">layer 9</span></li><li><a href="def.irreducible-poly.html">不可约多项式</a><span class="lay">layer 10</span></li><li><a href="prop.polynomial-ring-domain.html">域上多项式环的整环性质与乘积次数</a><span class="lay">layer 10</span></li><li><a href="prop.root-bound.html">根的个数不超过次数</a><span class="lay">layer 10</span></li><li><a href="prop.low-degree-root-test.html">二、三次多项式的无根判据</a><span class="lay">layer 11</span></li><li><a href="thm.division-algorithm.html">带余除法</a><span class="lay">layer 11</span></li><li><a href="prop.monic-ideal-generator.html">多项式理想的唯一首一生成元</a><span class="lay">layer 12</span></li><li><a href="thm.poly-ufd.html">K[x] 是唯一分解整环</a><span class="lay">layer 15</span></li><li><a href="lem.monic-factor-integer.html">整系数首一多项式的有理首一因子是整系数的</a><span class="lay">layer 21</span></li><li><a href="prop.eisenstein-criterion.html">Eisenstein 不可约判据</a><span class="lay">layer 21</span></li><li><a href="prop.polynomial-quotient-basis.html">多项式商环的余式基</a><span class="lay">layer 21</span></li><li><a href="cor.poly-quotient-crt.html">多项式商环的中国剩余分解</a><span class="lay">layer 22</span></li><li><a href="prop.poly-quotient-field-iff-irreducible.html">不可约与商环成域</a><span class="lay">layer 23</span></li><li><a href="thm.fundamental-algebra.html">代数基本定理</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.polynomial-bezout">在星图里打开「多项式的 Bézout 等式」</a>　·　
+      <a href="../browse/algebra.polynomial.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.polynomial-bezout.md">Markdown 原文</a>　·　
+      <a href="prop.polynomial-bezout.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.polynomial-bezout</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

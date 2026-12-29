@@ -1,0 +1,7 @@
+# 一般正合列　`def.exact-sequence`　·　续页（第 4 页）
+[在星图里打开](../#n=def.exact-sequence)　·　第 1 页 [nodes/def.exact-sequence.md](./def.exact-sequence.md)　·　上一页 [nodes/def.exact-sequence.3.md](./def.exact-sequence.3.md)
+
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.image`](../nodes/def.image.md) 像 / 余像：用到了定义 像 / 余像　[proofs/def-dep.exseq-image.md](../proofs/def-dep.exseq-image.md)
+
+> 续见 [nodes/def.exact-sequence.5.md](./def.exact-sequence.5.md)

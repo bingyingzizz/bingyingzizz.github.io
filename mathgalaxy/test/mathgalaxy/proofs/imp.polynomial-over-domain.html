@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考察卷积中唯一的最高次项 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：交换环上的多项式环 + 整环 ⟹ 整环上多项式的次数与单位。逐项加法使有限支撑的系数族构成交换群。卷积的第 k 项只用有限多个系数。若 f,g 的次数分别为 m,n ，则 km+n 时卷积的每个乘积项都为零，故结果仍有有限支撑。零多项式乘任何多项式仍为零。交换、分配律由系数环的运算…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.polynomial-over-domain.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.polynomial-over-domain</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.polynomial-over-domain</code></p>
+  <h1>考察卷积中唯一的最高次项</h1>
+  <p class="pf-rel big"><a href="../nodes/def.polynomial-ring-over-ring.html">交换环上的多项式环</a> <span class="op">+</span> <a href="../nodes/def.int-domain.html">整环</a> <span class="op">⟹</span> <a href="../nodes/prop.polynomial-over-domain.html">整环上多项式的次数与单位</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.polynomial-ring-over-ring.html">交换环上的多项式环</a> <span class="an-en" lang="en">Polynomial ring over a commutative ring</span> <code>def.polynomial-ring-over-ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a>。多项式环 <span class="mx">$R[X]$</span> 由有限支撑的系数族 <span class="mx">$(a_i)_{i\ge0}$</span> 组成，记作 <span class="mx">$\sum_i a_iX^i$</span>，加法逐项，乘法为卷积 <span class="mx">$c_k=\sum_{i+j=k}a_ib_j$</span>。单位元是 <span class="mx">$(1,0,0,\ldots)$</span>，常值嵌入 <span class="mx">$R\to R[X]$</span> 把 <span class="mx">$r$</span> 送到 <span class="mx">$(r,0,0,\ldots)$</span>。非零多项式的次数是满足 <span class="mx">$a_i\ne0$</span> 的最大下标 <span class="mx">$i$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.int-domain.html">整环</a> <span class="an-en" lang="en">Integral domain</span> <code>def.int-domain</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换、含幺、且 <span class="mx">$A \ne \{0\}$</span> 的环。若 <span class="mx">$ab = 0$</span> 只可能 <span class="mx">$a = 0$</span> 或 <span class="mx">$b = 0$</span>，就称 <span class="mx">$A$</span> 是<strong>整环</strong>（<span class="mx">$A$</span> 没有零因子）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.polynomial-over-domain.html">整环上多项式的次数与单位</a> <span class="an-en" lang="en">Degrees and units of polynomials over an integral domain</span> <code>prop.polynomial-over-domain</code>
+  <div class="an-stm"><div data-conclusion="prop.polynomial-over-domain"><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>。则 <span class="mx">$R[X]$</span> 为整环，对非零 <span class="mx">$f,g$</span> 有 <span class="mx">$\deg(fg)=\deg f+\deg g$</span>。其<a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.html" title="环的可逆元">单位</a>恰为 <span class="mx">$R$</span> 中的<a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.html" title="环的可逆元">单位常数</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.polynomial-over-domain"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$R$</span> be an <a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.en.html" title="integral domain">integral domain</a>. Then <span class="mx">$R[X]$</span> is an integral domain, and for nonzero <span class="mx">$f,g$</span>, <span class="mx">$\deg(fg)=\deg f+\deg g$</span>. Its <a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.en.html" title="Ring unit">units</a> are precisely the <a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.en.html" title="Ring unit">unit constants</a> in <span class="mx">$R$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Examine the unique highest-degree term in the convolution</h3><div class="proof" lang="en"><p>Componentwise addition makes finitely supported coefficient families an <a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.en.html" title="abelian group">abelian group</a>. The <span class="mx">$k$</span>-th <a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="../nodes/def.polynomial-ring-over-ring.en.html" title="Polynomial ring over a commutative ring">convolution</a> term uses only finitely many coefficients. If <span class="mx">$f,g$</span> have degrees <span class="mx">$m,n$</span>, then for <span class="mx">$k&gt;m+n$</span> every product in the convolution is zero, so the result remains finitely supported. The zero polynomial times any polynomial is zero. Commutativity and distributivity follow from the laws in the coefficient ring; the <span class="mx">$k$</span>-th term of a product of three factors under either parenthesization is <span class="mx">$\sum_{i+j+l=k}a_i b_j c_l$</span>, and the constant <span class="mx">$1$</span> is the identity.</p><p>When <span class="mx">$k=m+n$</span>, the only potentially nonzero term is <span class="mx">$a_m b_n$</span>, which is nonzero by the <a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.en.html" title="integral domain">integral domain</a> hypothesis. Thus degrees add and the product of nonzero elements is nonzero. If <span class="mx">$fg=1$</span>, the two nonnegative degrees sum to zero, so both are constant and <a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.en.html" title="Ring unit">inverse</a> to each other in <span class="mx">$R$</span>. Conversely, the inverse of a constant is still an inverse in <span class="mx">$R[X]$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>逐项加法使有限支撑的系数族构成<a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">交换群</a>。<a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="../nodes/def.polynomial-ring-over-ring.html" title="交换环上的多项式环">卷积</a>的第 <span class="mx">$k$</span> 项只用有限多个系数。若 <span class="mx">$f,g$</span> 的次数分别为 <span class="mx">$m,n$</span>，则 <span class="mx">$k&gt;m+n$</span> 时卷积的每个乘积项都为零，故结果仍有有限支撑。零多项式乘任何多项式仍为零。交换、分配律由系数环的运算律得到，两种括号下三因子乘积的第 <span class="mx">$k$</span> 项均为 <span class="mx">$\sum_{i+j+l=k}a_i b_j c_l$</span>，常数 <span class="mx">$1$</span> 是单位元。</p><p>在 <span class="mx">$k=m+n$</span> 时唯一可能非零的项是 <span class="mx">$a_m b_n$</span>，由<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>条件它非零。因此次数相加，非零元之积非零。若 <span class="mx">$fg=1$</span>，两个非负次数之和为零，故两者都是常数且在 <span class="mx">$R$</span> 中<a class="pn-xlink" data-xlink="def.ring-unit" href="../nodes/def.ring-unit.html" title="环的可逆元">互逆</a>。反之，常数的逆在 <span class="mx">$R[X]$</span> 内仍是逆。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.polynomial-over-domain">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.polynomial-over-domain.html#e-imp.polynomial-over-domain">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.polynomial-over-domain.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

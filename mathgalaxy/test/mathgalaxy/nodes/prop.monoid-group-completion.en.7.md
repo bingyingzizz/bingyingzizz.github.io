@@ -1,0 +1,13 @@
+# Group completion of a monoid and its universal property　`prop.monoid-group-completion`
+English entry · root `../`
+[in graph](../#n=prop.monoid-group-completion)　·　[Chinese page (authoritative)](./prop.monoid-group-completion.md)
+
+- [dep.monoid-group-completion-group-hom](../proofs/dep.monoid-group-completion-group-hom.en.md) · definition (draft)
+
+- [dep.monoid-group-completion-functor](../proofs/dep.monoid-group-completion-functor.en.md) · definition (draft)
+
+- [dep.monoid-group-completion-natural](../proofs/dep.monoid-group-completion-natural.en.md) · definition (draft)
+
+- [dep.monoid-group-completion-adjoint](../proofs/dep.monoid-group-completion-adjoint.en.md) · definition (draft)
+
+> continued in nodes/prop.monoid-group-completion.en.8.md

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交换环上模的对称幂（Symmetric power of a module over a commutative ring） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 为交换含幺环， M 为 R 上的 def.module。对整数 k≥1 ，在张量幂 M^⊗R k 中，令 Dk 为所有纯张量与交换相邻两个因子后所得纯张量之差生成的子模。定义 M 的第 k 次对称幂 SymR^k M=M^⊗R k/Dk. 纯张量的像记为 m1⋯ mk ；约定 SymR^0M=R 。 · English: Symmetric power of a module over a commutative ring">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symmetric-power-module.html">
+<link rel="alternate" type="text/markdown" href="def.symmetric-power-module.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.symmetric-power-module.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.symmetric-power-module.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.symmetric-power-module.html">
+<link rel="alternate" hreflang="x-default" href="def.symmetric-power-module.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="交换环上模的对称幂（Symmetric power of a module over a commutative ring） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 为交换含幺环， M 为 R 上的 def.module。对整数 k≥1 ，在张量幂 M^⊗R k 中，令 Dk 为所有纯张量与交换相邻两个因子后所得纯张量之差生成的子模。定义 M 的第 k 次对称幂 SymR^k M=M^⊗R k/Dk. 纯张量的像记为 m1⋯ mk ；约定 SymR^0M=R 。 · English: Symmetric power of a module over a commutative ring">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symmetric-power-module.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symmetric-power-module.html#concept","name":"交换环上模的对称幂","alternateName":"Symmetric power of a module over a commutative ring","description":"设 R 为交换含幺环， M 为 R 上的 def.module。对整数 k≥1 ，在张量幂 M^⊗R k 中，令 Dk 为所有纯张量与交换相邻两个因子后所得纯张量之差生成的子模。定义 M 的第 k 次对称幂 SymR^k M=M^⊗R k/Dk. 纯张量的像记为 m1⋯ mk ；约定 SymR^0M=R 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symmetric-power-module.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.symmetric-power-module","keywords":"多重线性代数, 对称代数, 交换环上模的对称幂"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"多重线性与张量","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html"},{"@type":"ListItem","position":4,"name":"交换环上模的对称幂","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.symmetric-power-module.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html">多重线性与张量</a><span class="sep">›</span><span aria-current="page">交换环上模的对称幂</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.symmetric-power-module.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>交换环上模的对称幂<span class="en" lang="en">Symmetric power of a module over a commutative ring</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.symmetric-power-module">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.symmetric-power-module.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 18</li><li>抽象代数</li><li>多重线性与张量</li></ul>
+    <p class="idline"><code>def.symmetric-power-module</code> · 多重线性代数 · 对称代数 · 交换环上模的对称幂</p>
+    <p class="aka"><span class="aka-k">又称</span>Sym_R^k M</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>，<span class="mx">$M$</span> 为 <span class="mx">$R$</span> 上的 <a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">模</a>。对<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$k\ge1$</span>，在<a class="pn-xlink" data-xlink="def.tensor-algebra-module" href="def.tensor-algebra-module.html" title="模的张量代数">张量幂</a> <a class="pn-xlink" data-xlink="def.tensor-algebra-module" href="def.tensor-algebra-module.html" title="模的张量代数"><span class="mx">$M^{\otimes_R k}$</span></a> 中，令 <span class="mx">$D_k$</span> 为所有<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">纯张量</a>与交换相邻两个因子后所得纯张量之差生成的<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。定义 <span class="mx">$M$</span> 的第 <span class="mx">$k$</span> 次<strong>对称幂</strong></p><div class="mx mx-d" data-mg-linked-tex="\operatorname{Sym}_R^k M=\href{def.tensor-algebra-module.html}{M^{\otimes_R k}}/D_k." data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-algebra-module.html&quot;,&quot;target&quot;:&quot;def.tensor-algebra-module&quot;}]">$$\operatorname{Sym}_R^k M=M^{\otimes_R k}/D_k.$$</div><p>纯张量的像记为 <span class="mx">$m_1\cdots m_k$</span>；约定 <span class="mx">$\operatorname{Sym}_R^0M=R$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.symmetric-power.html">对称幂</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.symmetric-power-finite-free-basis.html">有限自由模对称幂的单项式基</a></section>
+<section class="sec notes"><h2>说明</h2><p>在任意特征下取商，不需要除以阶乘。<a class="pn-xlink" data-xlink="def.symmetric-power" href="def.symmetric-power.html" title="对称幂">域上版本</a>见 <a class="pn-xlink" data-xlink="def.symmetric-power" href="def.symmetric-power.html" title="对称幂">对称幂</a>；<a class="pn-xlink" data-xlink="prop.symmetric-algebra-components-universal" href="prop.symmetric-algebra-components-universal.html" title="对称代数的齐次分量与万有性质">对称多线性映射的分解</a>见 <a class="pn-xlink" data-xlink="prop.symmetric-algebra-components-universal" href="prop.symmetric-algebra-components-universal.html" title="对称代数的齐次分量与万有性质">对称代数的齐次分量与万有性质</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$R$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">commutative unital ring</a> and let <span class="mx">$M$</span> be an <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">module</a>. For an <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integer</a> <span class="mx">$k\ge1$</span>, in the tensor power <a class="pn-xlink" data-xlink="def.tensor-algebra-module" href="def.tensor-algebra-module.en.html" title="Tensor and exterior algebra of a module"><span class="mx">$M^{\otimes_R k}$</span></a>, let <span class="mx">$D_k$</span> be the <a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.en.html" title="submodule">submodule</a> generated by all differences between a <a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.en.html" title="Tensor Product">pure tensor</a> and the tensor obtained by interchanging two adjacent factors. Define the <strong>symmetric power</strong> of <span class="mx">$M$</span> in degree <span class="mx">$k$</span> by</p><div class="mx mx-d" data-mg-linked-tex="\operatorname{Sym}_R^k M=\href{def.tensor-algebra-module.en.html}{M^{\otimes_R k}}/D_k." data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-algebra-module.en.html&quot;,&quot;target&quot;:&quot;def.tensor-algebra-module&quot;}]">$$\operatorname{Sym}_R^k M=M^{\otimes_R k}/D_k.$$</div><p>The image of a pure tensor is denoted <span class="mx">$m_1\cdots m_k$</span>; set <span class="mx">$\operatorname{Sym}_R^0M=R$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>This quotient is taken in arbitrary characteristic, with no need to divide by a factorial. For the version over a field see <a class="pn-xlink" data-xlink="def.symmetric-power" href="def.symmetric-power.en.html" title="symmetric power">symmetric power</a>, and for factorization of symmetric multilinear maps see <a class="pn-xlink" data-xlink="prop.symmetric-algebra-components-universal" href="prop.symmetric-algebra-components-universal.en.html" title="homogeneous components and universal property of the symmetric algebra">homogeneous components and universal property of the symmetric algebra</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.symmetric-algebra-components-universal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.symmetric-algebra-module.html">交换环上模的对称代数</a> <span class="plus">+</span> <a href="prop.tensor-algebra-universal.html">张量代数的万有性质</a> <span class="plus">+</span> <a href="prop.module-tensor-universal.html">张量积对双线性映射万有</a> <span class="plus">+</span> <a href="prop.quotient-module-universal.html">商模的泛性质</a> <span class="plus">+</span> <a href="prop.quotient-ring-universal.html">商环的泛性质</a> <span class="arrow">⟹</span> <a href="prop.symmetric-algebra-components-universal.html">对称代数的齐次分量与万有性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.symmetric-algebra-components-universal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对称代数与对称多线性映射的万有性质</div>
+<div data-conclusion="prop.symmetric-algebra-components-universal"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>，<span class="mx">$M,N$</span> 为 <span class="mx">$R$</span>-模。<a class="pn-xlink" data-xlink="def.symmetric-algebra-module" href="def.symmetric-algebra-module.html" title="交换环上模的对称代数">对称代数</a>是交换含幺 <span class="mx">$R$</span>-代数，其第 <span class="mx">$k$</span> 次<a class="pn-xlink" data-xlink="def.symmetric-algebra-module" href="def.symmetric-algebra-module.html" title="交换环上模的对称代数">齐次分量</a>为 <a class="pn-xlink" data-xlink="def.symmetric-power-module" href="def.symmetric-power-module.html" title="交换环上模的对称幂"><span class="mx">$\operatorname{Sym}_R^k M$</span></a>：</p><div class="mx mx-d" data-mg-linked-tex="\href{def.symmetric-algebra-module.html}{\operatorname{Sym}_R^\bullet M}\cong\href{def.module-constructions.html}{\bigoplus_{k\ge0}}\href{def.symmetric-power-module.html}{\operatorname{Sym}_R^k M}." data-mg-part-links="[{&quot;href&quot;:&quot;def.symmetric-algebra-module.html&quot;,&quot;target&quot;:&quot;def.symmetric-algebra-module&quot;},{&quot;href&quot;:&quot;def.module-constructions.html&quot;,&quot;target&quot;:&quot;def.module-constructions&quot;},{&quot;href&quot;:&quot;def.symmetric-power-module.html&quot;,&quot;target&quot;:&quot;def.symmetric-power-module&quot;}]">$$\operatorname{Sym}_R^\bullet M\cong\bigoplus_{k\ge0}\operatorname{Sym}_R^k M.$$</div><p>对 <span class="mx">$k\ge1$</span>，每个关于所有输入置换不变的 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.exterior-power-module" href="def.exterior-power-module.html" title="交换环上模的外幂">多线性映射</a> <span class="mx">$F:M^k\to N$</span> 在纯对称积后唯一分解为<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a> <span class="mx" data-mg-linked-tex="\href{def.symmetric-power-module.html}{\operatorname{Sym}_R^k M}\to N" data-mg-part-links="[{&quot;href&quot;:&quot;def.symmetric-power-module.html&quot;,&quot;target&quot;:&quot;def.symmetric-power-module&quot;}]">$\operatorname{Sym}_R^k M\to N$</span>。 对交换含幺 <span class="mx">$R$</span>-代数 <span class="mx">$A$</span>，每个模同态 <span class="mx">$f:M\to A$</span> 唯一延拓为保幺 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.category-of-algebras" href="def.category-of-algebras.html" title="R-代数范畴">代数同态</a> <span class="mx" data-mg-linked-tex="\widetilde f:\href{def.symmetric-algebra-module.html}{\operatorname{Sym}_R^\bullet M}\to A" data-mg-part-links="[{&quot;href&quot;:&quot;def.symmetric-algebra-module.html&quot;,&quot;target&quot;:&quot;def.symmetric-algebra-module&quot;}]">$\widetilde f:\operatorname{Sym}_R^\bullet M\to A$</span>，满足 <span class="mx">$\widetilde f(m_1\cdots m_k)=f(m_1)\cdots f(m_k)$</span>。</p></div></div>
+  <div class="proof"><p>生成理想的 <span class="mx">$k$</span> 次齐次分量由在一个二次交换关系前后拼接<a class="pn-xlink" data-xlink="def.tensor-module" href="def.tensor-module.html" title="张量积">纯张量</a>产生，这恰是 <span class="mx">$D_k$</span> 的生成元；任意张量是纯张量的线性组合，故这两组关系生成同一子模。取齐次商得到各次<a class="pn-xlink" data-xlink="def.symmetric-power-module" href="def.symmetric-power-module.html" title="交换环上模的对称幂">对称幂</a>的直和。<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">相邻交换</a>在商中不改变乘积，任意两个纯对称积通过相邻交换可换序，再按双线性推广，故代数交换。</p><p>固定 <span class="mx">$k\ge1$</span>。从一次情形开始，固定末变量，反复用<a class="pn-xlink" data-xlink="prop.module-tensor-universal" href="prop.module-tensor-universal.html" title="张量积对双线性映射万有">模张量积的万有性质</a>把<a class="pn-xlink" data-xlink="def.exterior-power-module" href="def.exterior-power-module.html" title="交换环上模的外幂">多线性映射</a>唯一转成<a class="pn-xlink" data-xlink="def.tensor-algebra-module" href="def.tensor-algebra-module.html" title="模的张量代数">张量幂</a>上的<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>。它在每次迭代中对末变量线性，因为相应等式在生成张量上成立。置换不变性等价于消去 <span class="mx">$D_k$</span>，因为任意排列都可用相邻交换逐位排到指定次序。由<a class="pn-xlink" data-xlink="prop.quotient-module-universal" href="prop.quotient-module-universal.html" title="商模的泛性质">商模的万有性质</a>得到唯一分解，反向复合纯对称积显然给出置换不变的多线性映射。</p><p>由<a class="pn-xlink" data-xlink="prop.tensor-algebra-universal" href="prop.tensor-algebra-universal.html" title="张量代数的万有性质">张量代数的万有性质</a>，<span class="mx">$f:M\to A$</span> 唯一延拓为 <span class="mx" data-mg-linked-tex="\href{def.tensor-algebra-module.html}{T_R(M)}\to A" data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-algebra-module.html&quot;,&quot;target&quot;:&quot;def.tensor-algebra-module&quot;}]">$T_R(M)\to A$</span>。目标交换，故每个生成交换关系映到零，整个生成的<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">双边理想</a>也映到零。记该理想为 <span class="mx">$J$</span>。它由二次齐次元生成，不含非零的零次分量，故 <span class="mx">$J\cap R=0$</span>。若 <span class="mx">$R$</span> 非零，则 <span class="mx">$1\notin J$</span>，由<a class="pn-xlink" data-xlink="prop.quotient-ring-universal" href="prop.quotient-ring-universal.html" title="商环的泛性质">商环的万有性质</a>，原延拓唯一下降到<a class="pn-xlink" data-xlink="def.symmetric-algebra-module" href="def.symmetric-algebra-module.html" title="交换环上模的对称代数">对称代数</a>。下降映射将<a class="pn-xlink" data-xlink="def.quotient-ring" href="def.quotient-ring.html" title="商环">商单位</a> <span class="mx">$[1]$</span> 送到原延拓的单位像 <span class="mx">$1_A$</span>，并保持标量作用和乘法。若允许零环且 <span class="mx">$R=0$</span>，则依含幺模和含幺代数的约定（<span class="mx">$1_R=0$</span>），有 <span class="mx">$M=0$</span>、<span class="mx">$T_R(M)=0$</span>、<span class="mx">$A=0$</span>，商与目标均为零代数；唯一映射仍保单位（<span class="mx">$[1]=0=1_A$</span>）。这里不调用要求理想为真理想的商环结论。在纯对称积上的公式由乘法性给出。所有对应均由在生成元上的取值唯一决定，故与源、目标同态的复合相容。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.ml14-symmetric-power-module-to-symmetric-algebra-components-universal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.symmetric-algebra-components-universal.html">对称代数的齐次分量与万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每一齐次分量由交换因子的张量商刻画。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ml14-symmetric-power-module-to-symmetric-power-finite-free-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.symmetric-power-finite-free-basis.html">有限自由模对称幂的单项式基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基元素为指定次数的纯对称积。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.ml14-tensor-algebra-module-to-symmetric-power-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-algebra-module.html">模的张量代数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用模的<a class="pn-xlink" data-xlink="def.tensor-algebra-module" href="def.tensor-algebra-module.html" title="模的张量代数">张量幂</a>作为取商前的空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ml14-quotient-module-to-symmetric-power-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-module.html">商模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>消去交换相邻因子造成的差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ml14-module-to-symmetric-power-module">
+  <div class="edge-line"><span class="edge-head"><a href="def.module.html">模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象及其各次对称幂都是同环上的模。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>The Stacks Project, Commutative Algebra, Section 10.13 (Tensor algebra), Tag 00DM, https://stacks.math.columbia.edu/tag/00DM</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">61 个</span></h2><ul class="sibs"><li><a href="def.bilinear-form.html">双线性型</a><span class="lay">layer 10</span></li><li><a href="def.bilinear-map.html">双线性映射</a><span class="lay">layer 10</span></li><li><a href="def.multilinear-map.html">多线性映射</a><span class="lay">layer 10</span></li><li><a href="def.algebraic-perfect-pairing.html">代数完美配对</a><span class="lay">layer 11</span></li><li><a href="def.alternating-map.html">交错多线性映射</a><span class="lay">layer 11</span></li><li><a href="def.form-orthogonal-complement.html">双线性型的正交补</a><span class="lay">layer 11</span></li><li><a href="def.isotropic-vector.html">迷向向量</a><span class="lay">layer 11</span></li><li><a href="def.nondegenerate-form.html">双线性型的非退化性</a><span class="lay">layer 11</span></li><li><a href="def.tensor-product-vs.html">张量积（向量空间）</a><span class="lay">layer 11</span></li><li><a href="def.form-isometry.html">双线性空间的等距同构</a><span class="lay">layer 12</span></li><li><a href="def.isotropic-subspace.html">迷向子空间</a><span class="lay">layer 12</span></li><li><a href="def.matrix-of-bilinear-form.html">双线性型的矩阵</a><span class="lay">layer 12</span></li><li><a href="def.symplectic-form.html">辛形式</a><span class="lay">layer 12</span></li><li><a href="def.hyperbolic-plane.html">双曲平面</a><span class="lay">layer 13</span></li><li><a href="def.lagrangian-subspace.html">Lagrange 子空间</a><span class="lay">layer 13</span></li><li><a href="def.symplectic-basis.html">辛基</a><span class="lay">layer 13</span></li><li><a href="lem.equal-norm-isometry.html">等二次型值向量的等距变换</a><span class="lay">layer 13</span></li><li><a href="def.symplectic-matrix.html">辛矩阵与辛群</a><span class="lay">layer 14</span></li><li><a href="def.exterior-power.html">外幂</a><span class="lay">layer 16</span></li><li><a href="def.symmetric-power.html">对称幂</a><span class="lay">layer 16</span></li><li><a href="def.exterior-algebra.html">外代数</a><span class="lay">layer 17</span></li><li><a href="def.symmetric-algebra.html">对称代数</a><span class="lay">layer 17</span></li><li><a href="def.exterior-power-module.html">交换环上模的外幂</a><span class="lay">layer 18</span></li><li><a href="def.symmetric-algebra-module.html">交换环上模的对称代数</a><span class="lay">layer 18</span></li><li><a href="prop.tensor-vs-basis.html">纯张量映射的双线性与张量积维数</a><span class="lay">layer 20</span></li><li><a href="def.congruent-matrices.html">合同矩阵</a><span class="lay">layer 21</span></li><li><a href="def.gram-matrix.html">Gram 矩阵</a><span class="lay">layer 21</span></li><li><a href="prop.form-coordinates.html">双线性型的坐标与合同换基</a><span class="lay">layer 22</span></li><li><a href="def.inertia-index.html">惯性指数</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-module-universal-and-operations.html">模外幂的泛性质与运算</a><span class="lay">layer 23</span></li><li><a href="prop.gram-positive.html">Gram 矩阵的正定性与线性无关</a><span class="lay">layer 23</span></li><li><a href="thm.tensor-universal-property.html">张量积的万有性质</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-universal-vs.html">外幂的万有性质与诱导映射</a><span class="lay">layer 24</span></li><li><a href="prop.symmetric-algebra-components-universal.html">对称代数的齐次分量与万有性质</a><span class="lay">layer 24</span></li><li><a href="prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a><span class="lay">layer 24</span></li><li><a href="thm.exterior-power-direct-sum.html">直和的外幂分解</a><span class="lay">layer 24</span></li><li><a href="thm.exterior-power-finite-free-basis.html">有限自由模外幂的基</a><span class="lay">layer 24</span></li><li><a href="prop.determinant-finite-free-top-exterior.html">顶外幂给出的行列式</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-basis-vs.html">外幂的基与维数</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-complementary-perfect-pairing.html">互补次数外幂的完美配对</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-graded-product.html">外积的良定义与分次交换律</a><span class="lay">layer 25</span></li><li><a href="prop.gram-coordinates.html">内积的坐标与 Gram 矩阵换基</a><span class="lay">layer 25</span></li><li><a href="prop.symmetric-power-finite-free-basis.html">有限自由模对称幂的单项式基</a><span class="lay">layer 25</span></li><li><a href="prop.form-splitting.html">非退化子空间的正交分解</a><span class="lay">layer 26</span></li><li><a href="prop.symmetric-monomials.html">对称幂的单项式基与维数</a><span class="lay">layer 26</span></li><li><a href="prop.symplectic-group.html">辛矩阵与辛基的变换</a><span class="lay">layer 26</span></li><li><a href="thm.det-as-exterior.html">行列式 = 最高外幂上的作用</a><span class="lay">layer 26</span></li><li><a href="thm.lagrange-identity.html">Lagrange 恒等式</a><span class="lay">layer 26</span></li><li><a href="lem.witt-extension.html">Witt 延拓引理</a><span class="lay">layer 27</span></li><li><a href="prop.adjoint-gram.html">一般基下的伴随矩阵公式</a><span class="lay">layer 27</span></li><li><a href="prop.symplectic-determinant.html">辛矩阵的行列式为一</a><span class="lay">layer 27</span></li><li><a href="thm.sylvester-law-inertia.html">惯性定理</a><span class="lay">layer 27</span></li><li><a href="thm.symplectic-normal-form.html">辛标准形定理</a><span class="lay">layer 27</span></li><li><a href="cor.inertia-rank.html">惯性指数与秩、定性</a><span class="lay">layer 28</span></li><li><a href="prop.form-complement-dimension.html">正交补的维数与二重正交补</a><span class="lay">layer 28</span></li><li><a href="prop.gram-determinant.html">Gram 行列式与正交化</a><span class="lay">layer 28</span></li><li><a href="thm.witt-cancellation.html">Witt 消去定理</a><span class="lay">layer 28</span></li><li><a href="prop.lagrangian-criteria.html">Lagrange 子空间判据</a><span class="lay">layer 29</span></li><li><a href="thm.witt-decomposition.html">Witt 分解定理</a><span class="lay">layer 29</span></li><li><a href="cor.witt-index.html">Witt 指标与双曲平面的个数</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.symmetric-power-module">在星图里打开「交换环上模的对称幂」</a>　·　
+      <a href="../browse/algebra.multilinear.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.symmetric-power-module.md">Markdown 原文</a>　·　
+      <a href="def.symmetric-power-module.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.symmetric-power-module</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

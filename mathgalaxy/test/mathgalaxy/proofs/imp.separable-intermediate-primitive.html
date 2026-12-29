@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先取本原元，再用单扩张判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：本原元定理 + 单扩张与中间域有限性 ⟹ 有限可分扩张只有有限个中间域。由 thm.primitive-element，有限可分扩张 K/F 可写成 K=F(α) 。由于扩张有限，应用 thm.simple-iff-finite-intermediate-fields 的正向蕴含…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.separable-intermediate-primitive.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.separable-normal.html#proofs">可分性、正规扩张与代数闭包</a><span class="sep">›</span><span aria-current="page">imp.separable-intermediate-primitive</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.separable-intermediate-primitive</code></p>
+  <h1>先取本原元，再用单扩张判据</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.primitive-element.html">本原元定理</a> <span class="op">+</span> <a href="../nodes/thm.simple-iff-finite-intermediate-fields.html">单扩张与中间域有限性</a> <span class="op">⟹</span> <a href="../nodes/cor.separable-finite-intermediate-fields.html">有限可分扩张只有有限个中间域</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.primitive-element.html">本原元定理</a> <span class="an-en" lang="en">Primitive element theorem</span> <code>thm.primitive-element</code>
+  <div class="an-stm"><p>设<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">有限扩张</a> <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$E/F$</span></a> 满足 <span class="mx">$E=F(\alpha_1,\ldots,\alpha_r)$</span>，其中 <span class="mx">$r\ge1$</span>，除 <span class="mx">$\alpha_1$</span> 外的<a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域">生成元</a>都在 <span class="mx">$F$</span> 上<a class="pn-xlink" data-xlink="def.separable-element" href="../nodes/def.separable-element.html" title="可分代数元">可分</a>。则存在 <span class="mx">$\gamma\in E$</span> 使 <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域"><span class="mx">$E=F(\gamma)$</span></a>，称 <span class="mx">$\gamma$</span> 为<strong>本原元</strong>。</p><p>特别地，每个有限<a class="pn-xlink" data-xlink="def.separable-extension" href="../nodes/def.separable-extension.html" title="可分扩张">可分扩张</a>都是<a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域">单扩张</a>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.simple-iff-finite-intermediate-fields.html">单扩张与中间域有限性</a> <span class="an-en" lang="en">Simple finite extensions and finiteness of intermediate fields</span> <code>thm.simple-iff-finite-intermediate-fields</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$E/F$</span></a> 为<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">有限扩张</a>。则 <span class="mx">$E/F$</span> 是<a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域">单扩张</a>（即存在 <span class="mx">$\alpha\in E$</span> 使 <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域"><span class="mx">$E=F(\alpha)$</span></a>），当且仅当 <span class="mx">$E/F$</span> 只有有限多个<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">中间域</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.separable-finite-intermediate-fields.html">有限可分扩张只有有限个中间域</a> <span class="an-en" lang="en">Finiteness of intermediate fields of a finite separable extension</span> <code>cor.separable-finite-intermediate-fields</code>
+  <div class="an-stm"><div data-conclusion="cor.separable-finite-intermediate-fields"><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 是<a class="pn-xlink" data-xlink="def.separable-extension" href="../nodes/def.separable-extension.html" title="可分扩张">有限可分扩张</a>。则满足 <span class="mx">$F\subseteq E\subseteq K$</span> 的域 <span class="mx">$E$</span> 只有有限多个。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="cor.separable-finite-intermediate-fields"><strong>Conclusion</strong><div lang="en"><p>Let <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.en.html" title="field extension"><span class="mx">$K/F$</span></a> be a finite <a class="pn-xlink" data-xlink="def.separable-extension" href="../nodes/def.separable-extension.en.html" title="separable extension">separable extension</a>. Then there are only finitely many fields <span class="mx">$E$</span> satisfying <span class="mx">$F\subseteq E\subseteq K$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Choose a primitive element and apply the criterion for simple extensions</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="thm.primitive-element" href="../nodes/thm.primitive-element.en.html" title="Primitive element theorem">Primitive element theorem</a> the finite <a class="pn-xlink" data-xlink="def.separable-extension" href="../nodes/def.separable-extension.en.html" title="separable extension">separable extension</a> <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.en.html" title="field extension"><span class="mx">$K/F$</span></a> can be written as <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.en.html" title="Field generated by elements"><span class="mx">$K=F(\alpha)$</span></a>. Since the extension is finite, the forward implication of <a class="pn-xlink" data-xlink="thm.simple-iff-finite-intermediate-fields" href="../nodes/thm.simple-iff-finite-intermediate-fields.en.html" title="Simple finite extensions and finiteness of intermediate fields">Simple finite extensions and finiteness of intermediate fields</a> gives finiteness of the set of intermediate fields.</p></div><div class="proof" lang="en"><p>A finite <a class="pn-xlink" data-xlink="def.separable-extension" href="../nodes/def.separable-extension.en.html" title="separable extension">separable extension</a> <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.en.html" title="field extension"><span class="mx">$K/F$</span></a> has only finitely many intermediate fields.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.primitive-element" href="../nodes/thm.primitive-element.html" title="本原元定理">本原元定理</a>，有限<a class="pn-xlink" data-xlink="def.separable-extension" href="../nodes/def.separable-extension.html" title="可分扩张">可分扩张</a> <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 可写成 <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域"><span class="mx">$K=F(\alpha)$</span></a>。由于扩张有限，应用 <a class="pn-xlink" data-xlink="thm.simple-iff-finite-intermediate-fields" href="../nodes/thm.simple-iff-finite-intermediate-fields.html" title="单扩张与中间域有限性">单扩张与中间域有限性</a> 的正向蕴含，便知<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">中间域</a>只有有限多个。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>结论：有限<a class="pn-xlink" data-xlink="def.separable-extension" href="../nodes/def.separable-extension.html" title="可分扩张">可分扩张</a> <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 只有有限多个<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">中间域</a>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.separable-intermediate-primitive">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.separable-finite-intermediate-fields.html#e-imp.separable-intermediate-primitive">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.separable-normal.html#proofs">可分性、正规扩张与代数闭包 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.separable-intermediate-primitive.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

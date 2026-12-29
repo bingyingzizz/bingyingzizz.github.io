@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="def.banach-ab-group">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banach 阿贝尔群的分离性与完备性（Banach abelian group） · 数学星图 MathGalaxy</title>
+<meta name="description" content="Banach 阿贝尔群是半范数阿贝尔群 M ，且满足 |s| = 0 ⟹ s = 0 （分离性，即半范数其实是范数）； M 对范数导出的度量完备。 · English: Banach abelian group">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.banach-ab-group.html">
+<link rel="alternate" type="text/markdown" href="def.banach-ab-group.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.banach-ab-group.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.banach-ab-group.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.banach-ab-group.html">
+<link rel="alternate" hreflang="x-default" href="def.banach-ab-group.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Banach 阿贝尔群的分离性与完备性（Banach abelian group） · 数学星图 MathGalaxy">
+<meta property="og:description" content="Banach 阿贝尔群是半范数阿贝尔群 M ，且满足 |s| = 0 ⟹ s = 0 （分离性，即半范数其实是范数）； M 对范数导出的度量完备。 · English: Banach abelian group">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.banach-ab-group.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1F8A70">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.banach-ab-group.html#concept","name":"Banach 阿贝尔群","alternateName":"Banach abelian group","description":"Banach 阿贝尔群是半范数阿贝尔群 M ，且满足 |s| = 0 ⟹ s = 0 （分离性，即半范数其实是范数）； M 对范数导出的度量完备。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.banach-ab-group.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.banach-ab-group","keywords":"凝聚态数学, Banach, 完备化, Hausdorff 化"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"凝聚态数学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed"},{"@type":"ListItem","position":3,"name":"凝聚态导出函子","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.cohomology.html"},{"@type":"ListItem","position":4,"name":"Banach 阿贝尔群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.banach-ab-group.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#1F8A70">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed">凝聚态数学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.cohomology.html">凝聚态导出函子</a><span class="sep">›</span><span aria-current="page">Banach 阿贝尔群</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.banach-ab-group.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Banach 阿贝尔群<span class="en" lang="en">Banach abelian group</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.banach-ab-group">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.banach-ab-group.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Banach 阿贝尔群的分离性与完备性</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 22</li><li>凝聚态数学</li><li>数学分析</li><li>凝聚态导出函子</li></ul>
+    <p class="idline"><code>def.banach-ab-group</code> · 凝聚态数学 · Banach · 完备化 · Hausdorff 化</p>
+    <p class="aka"><span class="aka-k">又称</span>Banach 阿贝尔群<span class="aka-s">·</span>Banach abelian group<span class="aka-s">·</span>Banach 化<span class="aka-s">·</span>巴拿赫阿贝尔群</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><strong>Banach 阿贝尔群</strong>是<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数阿贝尔群</a> <span class="mx">$M$</span>，且满足</p><ul><li><span class="mx">$\|s\| = 0 \implies s = 0$</span>（<strong>分离性</strong>，即<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数</a>其实是范数）；</li><li><span class="mx">$M$</span> 对范数导出的度量<strong><a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a></strong>。</li></ul>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.semi-normed-ab-group.html">半范数阿贝尔群</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.banach-ab-completion.html">半范数阿贝尔群的分离完备化</a></section>
+<section class="sec notes"><h2>说明</h2><p>Banach 化见 <a class="pn-xlink" data-xlink="prop.banach-ab-completion" href="prop.banach-ab-completion.html" title="半范数阿贝尔群的分离完备化">半范数阿贝尔群的分离完备化</a>。关联的<a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>由 <a class="pn-xlink" data-xlink="def.condensation" href="def.condensation.html" title="拓扑空间的凝聚态化">拓扑空间的凝聚态化</a> 构造，只记录<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$S\to M$</span> 组成的群及其拉回。<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数</a>是额外数据：<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>绝对值乘二不改变拓扑或凝聚态群，却改变函数群的上确界范数。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <strong>Banach abelian group</strong> is a seminormed <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a> <span class="mx">$M$</span> satisfying:</p><ul><li><span class="mx">$\|s\| = 0 \implies s = 0$</span> (<strong>separation</strong>, i.e. the seminorm is in fact a norm);</li><li><span class="mx">$M$</span> is <strong>complete</strong> for the metric induced by the norm.</li></ul><h3>Notes <span class="abs-state">draft</span></h3><p>For Banach completion, see <a class="pn-xlink" data-xlink="prop.banach-ab-completion" href="prop.banach-ab-completion.en.html" title="Separated completion of a seminormed abelian group">Separated completion of a seminormed abelian group</a>. The associated <a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.en.html" title="condensed abelian group">condensed abelian group</a> is constructed by <a class="pn-xlink" data-xlink="def.condensation" href="def.condensation.en.html" title="Condensation of a topological space">Condensation of a topological space</a>, retaining only the groups of continuous maps <span class="mx">$S\to M$</span> and their pullbacks. The seminorm is additional data: multiplying the usual absolute value on the real numbers by two changes neither the topology nor the condensed group, but does change the supremum norm on the function groups.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.banach-ab-completion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="plus">+</span> <a href="def.complete.html">完备</a> <span class="plus">+</span> <a href="thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="plus">+</span> <a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="plus">+</span> <a href="def.countable-choice.html">可数选择公理</a> <span class="plus">+</span> <a href="def.bounded-seminormed-ab-hom.html">半范数阿贝尔群的有界同态</a> <span class="plus">+</span> <a href="def.quotient-group.html">商群</a> <span class="arrow">⟹</span> <a href="prop.banach-ab-completion.html">半范数阿贝尔群的分离完备化</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.banach-ab-completion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">半范数阿贝尔群的分离完备化</div>
+<div data-conclusion="prop.banach-ab-completion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数阿贝尔群</a>，<span class="mx">$M_0=\{x\in M:\|x\|=0\}$</span>。则 <span class="mx">$M/M_0$</span> 是<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">范数阿贝尔群</a>，存在 <a class="pn-xlink" data-xlink="def.banach-ab-group" href="def.banach-ab-group.html" title="Banach 阿贝尔群">Banach 阿贝尔群</a> <span class="mx">$\widehat M$</span> 与<a class="pn-xlink" data-xlink="def.bounded-seminormed-ab-hom" href="def.bounded-seminormed-ab-hom.html" title="半范数阿贝尔群的有界同态">保半范数</a>的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$j:M\to\widehat M$</span>，其<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>为 <span class="mx">$M_0$</span>，<a class="pn-xlink" data-xlink="def.group-image" href="def.group-image.html" title="群同态的像">像</a>稠密。每个到 Banach 阿贝尔群的<a class="pn-xlink" data-xlink="def.bounded-seminormed-ab-hom" href="def.bounded-seminormed-ab-hom.html" title="半范数阿贝尔群的有界同态">有界同态</a>都沿 <span class="mx">$j$</span> 唯一延拓为有界同态，并保留原有的范数界。</p></div></div>
+  <div class="proof"><p>三角不等式与对称性给出 <span class="mx">$\|x-y\|\le\|x\|+\|y\|$</span> 和 <span class="mx">$|\|x\|-\|y\||\le\|x-y\|$</span>，故 <span class="mx">$M_0$</span> 为<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，且 <span class="mx">$\|x+M_0\|=\|x\|$</span> 良定义并分离。 令 <span class="mx">$\widehat M$</span> 为 <span class="mx">$M$</span> 中 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>按 <span class="mx">$\|x_n-y_n\|\to0$</span> 所得的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价类</a>。逐项加法与取负保持等价关系，<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列 <span class="mx">$(\|x_n\|)$</span> 由反三角不等式为 Cauchy 列。故 <span class="mx">$\|[x_n]\|=\lim_n\|x_n\|$</span> 良定义，满足三角不等式与对称性。范数为零恰表示与零列等价。常值列映射 <span class="mx">$j$</span> 保<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数</a>，<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>为 <span class="mx">$M_0$</span>。由 Cauchy 性，<span class="mx">$\|j(x_m)-[x_n]\|=\lim_n\|x_m-x_n\|\to0$</span>，故<a class="pn-xlink" data-xlink="def.group-image" href="def.group-image.html" title="群同态的像">像</a>稠密。 若 <span class="mx">$(z_m)$</span> 是 <span class="mx">$\widehat M$</span> 中 Cauchy 列，由 <a class="pn-xlink" data-xlink="def.countable-choice" href="def.countable-choice.html" title="可数选择公理">可数选择公理</a> 逐项取 <span class="mx">$\|j(y_m)-z_m\|&lt;1/m$</span>。由三角不等式 <span class="mx">$(y_m)$</span> 是 <span class="mx">$M$</span> 中的 Cauchy 列，且 <span class="mx">$z_m$</span> 与 <span class="mx">$j(y_m)$</span> 都趋于 <span class="mx">$[y_m]$</span>，故<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>。给定 <a class="pn-xlink" data-xlink="def.bounded-seminormed-ab-hom" href="def.bounded-seminormed-ab-hom.html" title="半范数阿贝尔群的有界同态">半范数阿贝尔群的有界同态</a>，若 <span class="mx">$\|u(x)\|\le C\|x\|$</span>，则 <span class="mx">$(u(x_n))$</span> 是靶群中的 Cauchy 列，极限只依赖等价类。以此极限定义延拓，逐项取极限可知它是同态且保留界 <span class="mx">$C$</span>。稠密性及靶群分离性保证连续延拓唯一。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.k-bounded-implies-exact">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.k-bounded-exact.html">K-有界正合</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="plus">+</span> <a href="def.dependent-choice.html">依赖选择原理</a> <span class="arrow">⟹</span> <a href="prop.k-bounded-implies-exact.html">相邻两条 K-有界 推出 正合</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.k-bounded-implies-exact.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">修正近似原像后求和</div>
+<div data-conclusion="prop.k-bounded-implies-exact"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.cochain-complex" href="def.cochain-complex.html" title="上链复形"><span class="mx">$M^\bullet$</span></a> 是 <a class="pn-xlink" data-xlink="def.banach-ab-group" href="def.banach-ab-group.html" title="Banach 阿贝尔群">Banach 阿贝尔群</a>的<a class="pn-xlink" data-xlink="def.cochain-complex" href="def.cochain-complex.html" title="上链复形">上链复形</a>，<a class="pn-xlink" data-xlink="def.bounded-seminormed-ab-hom" href="def.bounded-seminormed-ab-hom.html" title="半范数阿贝尔群的有界同态">微分有界</a>。若它在 <span class="mx">$M^{n-1}$</span> 与 <span class="mx">$M^n$</span> 两处均 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.k-bounded-exact" href="def.k-bounded-exact.html" title="K-有界正合">有界正合</a>，则 <span class="mx">$\ker d^n=\operatorname{im}d^{n-1}$</span>。</p></div></div>
+  <div class="proof"><p>设复形按 <span class="mx">$\cdots \to M^{n-1} \to M^{n} \to M^{n+1}$</span> 排列，微分有界，在 <span class="mx">$M^{n-1}$</span> 与 <span class="mx">$M^n$</span> 处 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.k-bounded-exact" href="def.k-bounded-exact.html" title="K-有界正合">有界正合</a>。取<a class="pn-xlink" data-xlink="def.cycle" href="def.cycle.html" title="闭链">闭上链</a> <span class="mx">$s \in M^{n}$</span>。</p><p>先造一个范数受控的近似原像：给定 <span class="mx">$\delta &gt; 0$</span>，由 <span class="mx">$M^{n}$</span> 处的有界正合有 <span class="mx">$u \in M^{n-1}$</span> 使 <span class="mx">$\|s - d u\| \le \delta$</span>。再对 <span class="mx">$u$</span> 在 <span class="mx">$M^{n-1}$</span> 处用有界正合，有 <span class="mx">$v$</span> 使 <span class="mx">$\|u - d v\| \le K \|d u\| + \delta$</span>。令 <span class="mx">$u' = u - d v$</span>，则 <span class="mx">$d u' = d u$</span>，故 <span class="mx">$\|s - d u'\| \le \delta$</span>，且 <span class="mx">$\|u'\| \le K(\|s\| + \delta) + \delta$</span>。</p><p>现在令 <span class="mx">$s_{1} = s$</span>。取 <span class="mx">$\delta_{k} = 2^{-k}$</span>，由 <a class="pn-xlink" data-xlink="def.dependent-choice" href="def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a> 递归地对闭上链 <span class="mx">$s_{k}$</span> 取 <span class="mx">$u_{k}$</span> 使 <span class="mx">$\|s_{k} - d u_{k}\| \le \delta_{k}$</span>、<span class="mx">$\|u_{k}\| \le K(\|s_{k}\| + \delta_{k}) + \delta_{k}$</span>，再令 <span class="mx">$s_{k+1} = s_{k} - d u_{k}$</span>，它仍闭，因为微分的平方为零。由 <span class="mx">$\|s_{k}\| \le \delta_{k-1}$</span>（<span class="mx">$k \ge 2$</span>），<span class="mx">$\sum \|u_{k}\|$</span> 由<a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a>比较收敛。每个有限尾和的范数均不超过其各项范数之和，故部分和列为 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>。<span class="mx">$M^{n-1}$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>，故 <span class="mx">$u = \sum u_{k}$</span> 存在；<a class="pn-xlink" data-xlink="def.bounded-seminormed-ab-hom" href="def.bounded-seminormed-ab-hom.html" title="半范数阿贝尔群的有界同态">有界微分</a> <span class="mx">$d$</span> 连续且 <span class="mx">$M^{n}$</span> 分离，故 <span class="mx">$d u = \lim_{N} \sum_{k \le N} d u_{k} = \lim_{N}(s - s_{N+1}) = s$</span>。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.continuous-functions-normed">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="plus">+</span> <a href="prop.stone-clopen-refinement.html">Stone 空间的闭开加细</a> <span class="arrow">⟹</span> <a href="prop.continuous-functions-normed.html">连续函数空间的范数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.continuous-functions-normed.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐点验证后取上确界</div>
+<div data-conclusion="prop.continuous-functions-normed"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a>，<span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数阿贝尔群</a>。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>组成的<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a> <span class="mx">$C(S,M)$</span> 带有<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">上确界半范数</a></p><div class="mx mx-d">$$\lVert f\rVert_\infty=\sup_{x\in S}\lVert f(x)\rVert.$$</div><p>空空间上唯一映射的<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数</a>约定为零。若 <span class="mx">$M$</span> 的半范数是范数，则上式也是范数。若 <span class="mx">$M$</span> 是 <a class="pn-xlink" data-xlink="def.banach-ab-group" href="def.banach-ab-group.html" title="Banach 阿贝尔群">Banach 阿贝尔群</a>，则 <span class="mx">$C(S,M)$</span> 也是。</p><p>若 <span class="mx">$S$</span> 是 <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>，将同一群赋予<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>所得的群记为 <span class="mx">$M^{\mathrm{disc}}$</span>。此时 <span class="mx">$C(S,M^{\mathrm{disc}})$</span> 的像在 <span class="mx">$C(S,M)$</span> 中稠密。</p></div></div>
+  <div class="proof"><p>空空间的结论直接成立。设 <span class="mx">$S$</span> 非空。由 <a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数阿贝尔群</a> 的三角不等式交换两点即得反三角不等式，因而<a class="pn-xlink" data-xlink="def.semi-normed-ab-group" href="def.semi-normed-ab-group.html" title="半范数阿贝尔群">半范数</a>是连续的，所以 <span class="mx">$x\mapsto\lVert f(x)\rVert$</span> 在紧空间上有界。逐点使用零元、取负和三角不等式的公理，再取上确界，就得到半范数。若系数群的范数分离点，则上确界为零迫使函数处处为零。</p><p>设 <span class="mx">$M$</span> 是 <a class="pn-xlink" data-xlink="def.banach-ab-group" href="def.banach-ab-group.html" title="Banach 阿贝尔群">Banach 阿贝尔群</a>，<span class="mx">$(f_j)$</span> 是一致范数下的 Cauchy 列。由 <a class="pn-xlink" data-xlink="def.banach-ab-group" href="def.banach-ab-group.html" title="Banach 阿贝尔群">Banach 阿贝尔群</a> 的完备性逐点取极限 <span class="mx">$f(x)=\lim_j f_j(x)$</span>。给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$N$</span> 使得 <span class="mx">$j,k\ge N$</span> 时 <span class="mx">$\lVert f_j-f_k\rVert_\infty&lt;\varepsilon/3$</span>。逐点令 <span class="mx">$k$</span> 趋于无穷，便有 <span class="mx">$\lVert f_j(x)-f(x)\rVert\le\varepsilon/3$</span>，对所有 <span class="mx">$x$</span> 同时成立。固定一个 <span class="mx">$j\ge N$</span>，在任一点附近用 <span class="mx">$f_j$</span> 的连续性把它与该点函数值的距离控制在 <span class="mx">$\varepsilon/3$</span> 以内，再加上两端的逼近误差，即得 <span class="mx">$f$</span> 连续。因此<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致极限</a>仍属于此群。</p><p>若 <span class="mx">$S$</span> 是 <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>，对 <span class="mx">$f\in C(S,M)$</span> 和 <span class="mx">$\varepsilon&gt;0$</span>，用 <span class="mx">$f^{-1}(B(m,\varepsilon/2))$</span> 随 <span class="mx">$m\in M$</span> 变化得到<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>。由 <a class="pn-xlink" data-xlink="prop.stone-clopen-refinement" href="prop.stone-clopen-refinement.html" title="Stone 空间的闭开加细">Stone 空间的闭开加细</a> 取有限两两不交的闭开加细，在每片上选取一个对应的球心作为函数 <span class="mx">$g$</span> 的值。这样 <span class="mx">$g$</span> 到离散群连续，且 <span class="mx">$\lVert f-g\rVert_\infty\le\varepsilon/2$</span>，故得稠密性。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.banach-ab-group-to-banach-ab-completion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.banach-ab-completion.html">半范数阿贝尔群的分离完备化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>完备化的目标必须分离且完备，才能为每个柯西列确定唯一极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.cfn-banach">
+  <div class="edge-line"><span class="edge-head"><a href="prop.continuous-functions-normed.html">连续函数空间的范数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论里出现 <a class="pn-xlink" data-xlink="def.banach-ab-group" href="def.banach-ab-group.html" title="Banach 阿贝尔群">Banach 阿贝尔群</a>（系数的完备性传给连续函数空间）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.kbcomp-banach">
+  <div class="edge-line"><span class="edge-head"><a href="lem.k-bounded-completion.html">K-有界正合在完备化下不变</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>完备化之后是 <strong>Banach</strong> <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.kbimpl-banach">
+  <div class="edge-line"><span class="edge-head"><a href="prop.k-bounded-implies-exact.html">相邻两条 K-有界 推出 正合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在 <span class="mx">$M^{n-1}$</span> 中用完备性对范数可求和的近似原像级数求和，再用微分连续和 <span class="mx">$M^n$</span> 分离确定极限的像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.kacyc-banach">
+  <div class="edge-line"><span class="edge-head"><a href="cor.k-acyclic-acyclic.html">K-有界零调 推出 零调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里要求复形各项都是 <strong>Banach</strong> <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.banstone-banach">
+  <div class="edge-line"><span class="edge-head"><a href="prop.banach-stone-acyclic.html">Banach 在 Stone 上零调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数是 <strong>Banach</strong> <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.realbanach-banach">
+  <div class="edge-line"><span class="edge-head"><a href="thm.real-banach-chaus-acyclic.html">实 Banach 在紧 Hausdorff 上零调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作为系数的实 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>在加法下是 <strong><a class="pn-xlink" data-xlink="def.banach-ab-group" href="def.banach-ab-group.html" title="Banach 阿贝尔群">Banach 阿贝尔群</a></strong>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-dep.banach-seminorm">
+  <div class="edge-line"><span class="edge-head"><a href="def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Banach 阿贝尔群是<strong>半范数</strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>加上分离性与完备性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.banach-complete">
+  <div class="edge-line"><span class="edge-head"><a href="def.complete.html">完备</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「Banach」的那一半就是<strong><a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a></strong>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>B. Le Stum, An introduction to condensed mathematics (2025-03-10), §8.2, p. 147</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">2 条</span></h2><ul class="hooks"><li><span class="q">什么是 Banach 阿贝尔群</span><span class="also">也看 <a href="def.semi-normed-ab-group.html">半范数阿贝尔群</a>、<a href="prop.banach-stone-acyclic.html">Banach 在 Stone 上零调</a></span></li><li><span class="q">有限维 Banach 之间的 RHom</span><span class="also">也看 <a href="ex.finite-banach-rhom.html">有限维 Banach 空间之间的导出 Hom</a>、<a href="prop.rhom-banach-discrete-zero.html">有限维实向量群到离散群的导出 Hom 消失</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">15 个</span></h2><ul class="sibs"><li><a href="def.semi-normed-ab-group.html">半范数阿贝尔群</a><span class="lay">layer 19</span></li><li><a href="def.bounded-seminormed-ab-hom.html">半范数阿贝尔群的有界同态</a><span class="lay">layer 20</span></li><li><a href="def.k-bounded-exact.html">K-有界正合</a><span class="lay">layer 21</span></li><li><a href="prop.k-bounded-exact-filtered-colimit.html">K-有界正合沿滤过余极限保持</a><span class="lay">layer 22</span></li><li><a href="prop.continuous-functions-normed.html">连续函数空间的范数</a><span class="lay">layer 23</span></li><li><a href="prop.k-bounded-implies-exact.html">相邻两条 K-有界 推出 正合</a><span class="lay">layer 25</span></li><li><a href="thm.tietze-banach.html">Tietze 延拓（Banach 值）</a><span class="lay">layer 25</span></li><li><a href="cor.k-acyclic-acyclic.html">K-有界零调 推出 零调</a><span class="lay">layer 26</span></li><li><a href="lem.banach-chaus-cech-bound.html">实 Banach 系数的 Čech 估计</a><span class="lay">layer 26</span></li><li><a href="prop.banach-ab-completion.html">半范数阿贝尔群的分离完备化</a><span class="lay">layer 29</span></li><li><a href="lem.k-bounded-completion.html">K-有界正合在完备化下不变</a><span class="lay">layer 30</span></li><li><a href="prop.cond-stone-cech-acyclic-criterion.html">Stone 覆盖的凝聚态零调判据</a><span class="lay">layer 35</span></li><li><a href="prop.banach-stone-acyclic.html">Banach 在 Stone 上零调</a><span class="lay">layer 36</span></li><li><a href="thm.real-banach-chaus-acyclic.html">实 Banach 在紧 Hausdorff 上零调</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.banach-ab-group">在星图里打开「Banach 阿贝尔群」</a>　·　
+      <a href="../browse/cond.cohomology.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.banach-ab-group.md">Markdown 原文</a>　·　
+      <a href="def.banach-ab-group.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.banach-ab-group</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

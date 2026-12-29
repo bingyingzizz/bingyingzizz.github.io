@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>收缩映射与收缩核：逐点固定子空间的连续映射（Retractions and retracts: continuous maps onto a subspace that fix it pointwise） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A 是拓扑空间 X 的子空间， i:A↪ X 是包含映射。若连续映射 r:X→ A 满足 r∘ i=idA, 即 r|A=idA ，也就是对每个 a∈ A 有 r(a)=a ，就称 r 为 X 到 A 的收缩映射，简称收缩。存在这样的 r 时，称 A 为 X 的收缩核，也称收缩子空间。 · English: Retractions and retracts: continuous maps onto a subspace that fix it pointwise">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.retraction.html">
+<link rel="alternate" type="text/markdown" href="def.retraction.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.retraction.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.retraction.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.retraction.html">
+<link rel="alternate" hreflang="x-default" href="def.retraction.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="收缩映射与收缩核：逐点固定子空间的连续映射（Retractions and retracts: continuous maps onto a subspace that fix it pointwise） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A 是拓扑空间 X 的子空间， i:A↪ X 是包含映射。若连续映射 r:X→ A 满足 r∘ i=idA, 即 r|A=idA ，也就是对每个 a∈ A 有 r(a)=a ，就称 r 为 X 到 A 的收缩映射，简称收缩。存在这样的 r 时，称 A 为 X 的收缩核，也称收缩子空间。 · English: Retractions and retracts: continuous maps onto a subspace that fix it pointwise">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.retraction.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.retraction.html#concept","name":"收缩核","alternateName":"Retractions and retracts: continuous maps onto a subspace that fix it pointwise","description":"设 A 是拓扑空间 X 的子空间， i:A↪ X 是包含映射。若连续映射 r:X→ A 满足 r∘ i=idA, 即 r|A=idA ，也就是对每个 a∈ A 有 r(a)=a ，就称 r 为 X 到 A 的收缩映射，简称收缩。存在这样的 r 时，称 A 为 X 的收缩核，也称收缩子空间。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.retraction.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.retraction","keywords":"拓扑学, 收缩映射, 收缩核, 收缩子空间, retraction, retract"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"基本群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html"},{"@type":"ListItem","position":4,"name":"收缩核","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.retraction.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.fg.html">基本群</a><span class="sep">›</span><span aria-current="page">收缩核</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.retraction.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>收缩核<span class="en" lang="en">Retractions and retracts: continuous maps onto a subspace that fix it pointwise</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.retraction">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.retraction.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">收缩映射与收缩核：逐点固定子空间的连续映射</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 7</li><li>拓扑学</li><li>基本群</li></ul>
+    <p class="idline"><code>def.retraction</code> · 拓扑学 · 收缩映射 · 收缩核 · 收缩子空间 · retraction · retract</p>
+    <p class="aka"><span class="aka-k">又称</span>收缩子空间</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间</a>，<span class="mx">$i:A\hookrightarrow X$</span> 是包含映射。若<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$r:X\to A$</span> 满足</p><div class="mx mx-d">$$r\circ i=\mathrm{id}_A,$$</div><p>即 <span class="mx">$r|_A=\mathrm{id}_A$</span>，也就是对每个 <span class="mx">$a\in A$</span> 有 <span class="mx">$r(a)=a$</span>，就称 <span class="mx">$r$</span> 为 <span class="mx">$X$</span> 到 <span class="mx">$A$</span> 的<strong>收缩映射</strong>，简称<strong>收缩</strong>。存在这样的 <span class="mx">$r$</span> 时，称 <span class="mx">$A$</span> 为 <span class="mx">$X$</span> 的<strong>收缩核</strong>，也称<strong>收缩子空间</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.section-retraction.html">截面与收缩</a></section><section class="sec"><h2>特例</h2><a href="def.deformation-retraction.html">形变收缩</a></section><section class="sec"><h2>进一步的特例</h2><a href="def.strong-deformation-retraction.html">强形变收缩</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.retract-pi1-injective.html">收缩核的基本群单射</a></section>
+<section class="sec notes"><h2>说明</h2><p>在拓扑空间范畴中，收缩映射就是包含映射 <span class="mx">$i$</span> 的<a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">左逆</a>，这是 <a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">截面与收缩</a> 中收缩的特例。</p><p><strong>收缩核未必是<a class="pn-xlink" data-xlink="def.deformation-retraction" href="def.deformation-retraction.html" title="形变收缩">形变收缩核</a>。</strong> 定义不要求 <span class="mx">$i\circ r$</span> <a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.html" title="映射同伦">同伦</a>于 <span class="mx">$\mathrm{id}_X$</span>，加上这样一段同伦才得到 <a class="pn-xlink" data-xlink="def.deformation-retraction" href="def.deformation-retraction.html" title="形变收缩">形变收缩</a>。例如圆周到一点 <span class="mx">$x_0\in S^1$</span> 的常值映射是收缩映射，所以 <span class="mx">$\{x_0\}$</span> 是 <span class="mx">$S^1$</span> 的收缩核。它不是形变收缩核，否则由 <a class="pn-xlink" data-xlink="prop.pi1-free-homotopy" href="prop.pi1-free-homotopy.html" title="基本群的同伦不变性">基本群的同伦不变性</a>，<a class="pn-xlink" data-xlink="thm.pi1-circle" href="thm.pi1-circle.html" title="圆周的基本群">圆周的基本群</a>平凡，与 <a class="pn-xlink" data-xlink="thm.pi1-circle" href="thm.pi1-circle.html" title="圆周的基本群">圆周的基本群</a> 矛盾。普通收缩核只保证包含映射在<a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.html" title="基本群">基本群</a>上诱导<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，见 <a class="pn-xlink" data-xlink="prop.retract-pi1-injective" href="prop.retract-pi1-injective.html" title="收缩核的基本群单射">收缩核的基本群单射</a>。</p><p><strong><a class="pn-xlink" data-xlink="def.homotopy-maps" href="def.homotopy-maps.html" title="映射同伦">可缩</a>空间的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间</a>未必是收缩核。</strong> 闭圆盘可缩，但其边界圆周不是它的收缩核，见 <a class="pn-xlink" data-xlink="thm.no-retraction-disk" href="thm.no-retraction-disk.html" title="圆周不是闭圆盘的收缩子空间">圆周不是闭圆盘的收缩子空间</a>。</p><p><a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>中缩小距离的映射是另一个概念，见 <a class="pn-xlink" data-xlink="def.contraction" href="def.contraction.html" title="压缩映射">压缩映射</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> be a <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace</a> of the <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> <span class="mx">$X$</span>, and let <span class="mx">$i:A\hookrightarrow X$</span> be the <a class="pn-xlink" data-xlink="def.function" href="def.function.en.html" title="mapping">inclusion map</a>. If a <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous map</a> <span class="mx">$r:X\to A$</span> satisfies</p><div class="mx mx-d">$$r\circ i=\mathrm{id}_A,$$</div><p>that is, <span class="mx">$r|_A=\mathrm{id}_A$</span>, or equivalently for every <span class="mx">$a\in A$</span> we have <span class="mx">$r(a)=a$</span>, then <span class="mx">$r$</span> is called a <strong>retraction</strong> from <span class="mx">$X$</span> onto <span class="mx">$A$</span>. When such an <span class="mx">$r$</span> exists, <span class="mx">$A$</span> is called a <strong>retract</strong> of <span class="mx">$X$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>In the category of topological spaces, a retraction is a left inverse of the inclusion <span class="mx">$i$</span>, a special case of the retraction in <a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.en.html" title="section / retraction">section / retraction</a>.</p><p><strong>A retract need not be a deformation retract.</strong> The definition does not require <span class="mx">$i\circ r$</span> to be homotopic to <span class="mx">$\mathrm{id}_X$</span>. Adding such a homotopy gives <a class="pn-xlink" data-xlink="def.deformation-retraction" href="def.deformation-retraction.en.html" title="Deformation retraction">Deformation retraction</a>. For example, the constant map from a circle to a point <span class="mx">$x_0\in S^1$</span> is a retraction; thus <span class="mx">$\{x_0\}$</span> is a retract of <span class="mx">$S^1$</span>. It is not a deformation retract, because otherwise by <a class="pn-xlink" data-xlink="prop.pi1-free-homotopy" href="prop.pi1-free-homotopy.en.html" title="Homotopy invariance of the fundamental group">Homotopy invariance of the fundamental group</a> the fundamental group of the circle would be trivial, contradicting <a class="pn-xlink" data-xlink="thm.pi1-circle" href="thm.pi1-circle.en.html" title="the fundamental group of the circle">the fundamental group of the circle</a>. An ordinary retract only guarantees that the inclusion induces an injection on fundamental groups; see <a class="pn-xlink" data-xlink="prop.retract-pi1-injective" href="prop.retract-pi1-injective.en.html" title="Fundamental group of a retract">Fundamental group of a retract</a>.</p><p><strong>A <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace</a> of a contractible space need not be a retract.</strong> A closed disk is contractible, but its boundary circle is not a retract of it; see <a class="pn-xlink" data-xlink="thm.no-retraction-disk" href="thm.no-retraction-disk.en.html" title="the disk does not retract onto the circle">the disk does not retract onto the circle</a>.</p><p>A contraction mapping in a <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">metric space</a> is a different notion; see <a class="pn-xlink" data-xlink="def.contraction" href="def.contraction.en.html" title="Contraction Mapping">Contraction Mapping</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.retract-pi1-injective">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.induced-homomorphism.html">诱导同态</a> <span class="arrow">⟹</span> <a href="prop.retract-pi1-injective.html">收缩核的基本群单射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.retract-pi1-injective.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对收缩等式取诱导同态</div>
+<div data-conclusion="prop.retract-pi1-injective"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.html" title="收缩核">收缩核</a>，<span class="mx">$i:A\hookrightarrow X$</span> 是<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">包含映射</a>，<span class="mx">$a\in A$</span>。则</p><a class="pn-xlink" data-xlink="prop.induced-homomorphism" href="prop.induced-homomorphism.html" title="诱导同态"><div class="mx mx-d">$$i_*:\pi_1(A,a)\longrightarrow\pi_1(X,a)$$</div></a><p>是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。更精确地，对任一<a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.html" title="收缩核">收缩映射</a> <span class="mx">$r:X\to A$</span>，<a class="pn-xlink" data-xlink="prop.induced-homomorphism" href="prop.induced-homomorphism.html" title="诱导同态">诱导同态</a> <a class="pn-xlink" data-xlink="prop.induced-homomorphism" href="prop.induced-homomorphism.html" title="诱导同态"><span class="mx">$r_*:\pi_1(X,a)\to\pi_1(A,a)$</span></a> 满足</p><div class="mx mx-d">$$r_*\circ i_*=\mathrm{id}_{\pi_1(A,a)}.$$</div><p>所以 <span class="mx">$i_*$</span> 是有<a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">左逆</a>的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，也称可裂单同态，而 <span class="mx">$r_*$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div></div>
+  <div class="proof"><p>取<a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.html" title="收缩核">收缩映射</a> <span class="mx">$r:X\to A$</span>。由 <a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.html" title="收缩核">收缩核</a>，<a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.html" title="收缩核"><span class="mx">$r\circ i=\mathrm{id}_A$</span></a>，特别地 <span class="mx">$r(a)=a$</span>，故 <span class="mx">$i$</span> 与 <span class="mx">$r$</span> 都把<a class="pn-xlink" data-xlink="def.fundamental-group" href="def.fundamental-group.html" title="基本群">基点</a> <span class="mx">$a$</span> 送到 <span class="mx">$a$</span>。由 <a class="pn-xlink" data-xlink="prop.induced-homomorphism" href="prop.induced-homomorphism.html" title="诱导同态">诱导同态</a> 的<a class="pn-xlink" data-xlink="prop.induced-homomorphism" href="prop.induced-homomorphism.html" title="诱导同态">函子性</a>，</p><div class="mx mx-d">$$r_*\circ i_*=(r\circ i)_*=(\mathrm{id}_A)_*=\mathrm{id}_{\pi_1(A,a)}.$$</div><p>若 <span class="mx">$i_*(\xi)=i_*(\eta)$</span>，两边作用 <span class="mx">$r_*$</span> 得 <span class="mx">$\xi=\eta$</span>，故 <span class="mx">$i_*$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。对任意 <span class="mx">$\xi\in\pi_1(A,a)$</span> 有 <span class="mx">$r_*(i_*(\xi))=\xi$</span>，故 <span class="mx">$r_*$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.stonean-retract-uses-retraction">
+  <div class="edge-line"><span class="edge-head"><a href="cor.stonean-retract.html">Stonean 是收缩核</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$A$</span> 的像 <span class="mx">$B\subseteq X$</span> 须有逐点固定 <span class="mx">$B$</span> 的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$X\to B$</span>，不要求形变。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.retract-pi1-injective-uses-retraction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.retract-pi1-injective.html">收缩核的基本群单射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设 <span class="mx">$A$</span> 是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.html" title="收缩核">收缩核</a>，左逆由收缩映射 <span class="mx">$r$</span> 诱导。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.deformation-retraction-uses-retraction">
+  <div class="edge-line"><span class="edge-head"><a href="def.deformation-retraction.html">形变收缩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>形变收缩的终点映射 <span class="mx">$i\circ r$</span> 由收缩映射 <span class="mx">$r$</span> 给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.no-retraction-disk-uses-retraction">
+  <div class="edge-line"><span class="edge-head"><a href="thm.no-retraction-disk.html">圆周不是闭圆盘的收缩子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理否定的是收缩映射 <span class="mx">$D^2\to S^1$</span> 的存在，即 <span class="mx">$S^1$</span> 不是 <span class="mx">$D^2$</span> 的<a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.html" title="收缩核">收缩核</a>，不涉及形变。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.retraction-for-degree-nonextendable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.degree-nonextendable.html">度非零的映射不能延拓到球</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭球到边界球面的收缩映射是恒等映射的延拓。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.retraction-uses-section-retraction">
+  <div class="edge-line"><span class="edge-head"><a href="def.section-retraction.html">截面与收缩</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>收缩映射是子空间包含映射在拓扑空间范畴中的左逆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.retraction-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-map.html">连续映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐点固定 <span class="mx">$A$</span> 的映射 <span class="mx">$r$</span> 还须连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.retraction-uses-subspace-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace-topology.html">子空间拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>收缩映射的靶 <span class="mx">$A$</span> 取<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>A. Hatcher, Algebraic Topology, §1.1, pp. 32, 36（p. 32 的 Brouwer 论证写明收缩映射在边界圆周上逐点不动；p. 36 的 Proposition 1.17 由收缩映射得到包含映射的左逆）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">37 个</span></h2><ul class="sibs"><li><a href="def.covering-space.html">覆叠空间</a><span class="lay">layer 7</span></li><li><a href="def.homotopy-maps.html">映射同伦</a><span class="lay">layer 7</span></li><li><a href="def.deformation-retraction.html">形变收缩</a><span class="lay">layer 8</span></li><li><a href="prop.covering-sheets.html">覆叠层数的良定义</a><span class="lay">layer 8</span></li><li><a href="prop.relative-homotopy-equivalence.html">相对同伦是等价关系</a><span class="lay">layer 8</span></li><li><a href="def.strong-deformation-retraction.html">强形变收缩</a><span class="lay">layer 9</span></li><li><a href="def.path-homotopy.html">道路同伦</a><span class="lay">layer 15</span></li><li><a href="def.path-concatenation.html">道路拼接</a><span class="lay">layer 16</span></li><li><a href="def.path-connected.html">道路连通</a><span class="lay">layer 16</span></li><li><a href="prop.free-path-homotopy.html">允许端点移动时的道路同伦判据</a><span class="lay">layer 16</span></li><li><a href="def.fundamental-group.html">基本群</a><span class="lay">layer 17</span></li><li><a href="def.fundamental-groupoid.html">基本群胚</a><span class="lay">layer 17</span></li><li><a href="def.path-component.html">道路连通分支</a><span class="lay">layer 17</span></li><li><a href="lem.path-product.html">道路拼接的算律</a><span class="lay">layer 17</span></li><li><a href="def.lens-space.html">透镜空间</a><span class="lay">layer 18</span></li><li><a href="def.simply-connected.html">单连通</a><span class="lay">layer 18</span></li><li><a href="prop.path-components.html">道路可达关系与分支的极大性</a><span class="lay">layer 18</span></li><li><a href="prop.pi1-group.html">π₁ 是群</a><span class="lay">layer 18</span></li><li><a href="def.universal-cover.html">万有覆叠</a><span class="lay">layer 19</span></li><li><a href="prop.fundamental-groupoid-functor.html">基本群胚的函子性</a><span class="lay">layer 19</span></li><li><a href="prop.induced-homomorphism.html">诱导同态</a><span class="lay">layer 19</span></li><li><a href="prop.pi1-basepoint.html">基点变换</a><span class="lay">layer 19</span></li><li><a href="prop.pi1-free-homotopy.html">基本群的同伦不变性</a><span class="lay">layer 20</span></li><li><a href="prop.retract-pi1-injective.html">收缩核的基本群单射</a><span class="lay">layer 20</span></li><li><a href="prop.simply-connected-basepoint.html">单连通与基点无关</a><span class="lay">layer 20</span></li><li><a href="prop.simply-connected-paths.html">单连通的道路同伦判据</a><span class="lay">layer 21</span></li><li><a href="lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a><span class="lay">layer 26</span></li><li><a href="thm.lifting.html">提升定理</a><span class="lay">layer 29</span></li><li><a href="thm.van-kampen.html">van Kampen 定理</a><span class="lay">layer 29</span></li><li><a href="thm.van-kampen-groupoid.html">群胚版 van Kampen 定理</a><span class="lay">layer 29</span></li><li><a href="prop.covering-index.html">覆叠的指数</a><span class="lay">layer 30</span></li><li><a href="thm.pi1-circle.html">圆周的基本群</a><span class="lay">layer 31</span></li><li><a href="cor.pi1-sphere.html">n 维球面的基本群</a><span class="lay">layer 32</span></li><li><a href="thm.no-retraction-disk.html">圆周不是闭圆盘的收缩子空间</a><span class="lay">layer 32</span></li><li><a href="prop.lens-space-pi1.html">透镜空间的基本群</a><span class="lay">layer 33</span></li><li><a href="prop.lens-space-smooth-manifold.html">透镜空间的光滑结构</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.retraction">在星图里打开「收缩核」</a>　·　
+      <a href="../browse/topology.fg.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.retraction.md">Markdown 原文</a>　·　
+      <a href="def.retraction.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.retraction</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

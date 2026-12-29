@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>稠密子空间上的有界算子唯一延拓（extension of bounded operators from a dense subspace） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 E 是赋范空间， F 是 Banach 空间， G ⊆ E 是稠密子空间， u : G → F 有界（线性）。则存在唯一的有界线性 tilde u : E → F 使 tilde u|G = u ，并且 |tilde u| = |u| . · English: extension of bounded operators from a dense subspace">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bounded-extension.html">
+<link rel="alternate" type="text/markdown" href="thm.bounded-extension.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.bounded-extension.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.bounded-extension.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.bounded-extension.html">
+<link rel="alternate" hreflang="x-default" href="thm.bounded-extension.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="稠密子空间上的有界算子唯一延拓（extension of bounded operators from a dense subspace） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 E 是赋范空间， F 是 Banach 空间， G ⊆ E 是稠密子空间， u : G → F 有界（线性）。则存在唯一的有界线性 tilde u : E → F 使 tilde u|G = u ，并且 |tilde u| = |u| . · English: extension of bounded operators from a dense subspace">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bounded-extension.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bounded-extension.html#concept","name":"有界算子的延拓","alternateName":"extension of bounded operators from a dense subspace","description":"设 E 是赋范空间， F 是 Banach 空间， G ⊆ E 是稠密子空间， u : G → F 有界（线性）。则存在唯一的有界线性 tilde u : E → F 使 tilde u|G = u ，并且 |tilde u| = |u| .","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bounded-extension.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"泛函分析, 延拓, 有界算子"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"赋范空间与有界算子","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.norm.html"},{"@type":"ListItem","position":4,"name":"有界算子的延拓","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bounded-extension.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.norm.html">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">有界算子的延拓</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.bounded-extension.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>有界算子的延拓<span class="en" lang="en">extension of bounded operators from a dense subspace</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.bounded-extension">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.bounded-extension.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">稠密子空间上的有界算子唯一延拓</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 25</li><li>泛函分析</li><li>赋范空间与有界算子</li></ul>
+    <p class="idline"><code>thm.bounded-extension</code> · 泛函分析 · 延拓 · 有界算子</p>
+    <p class="aka"><span class="aka-k">又称</span>延拓定理<span class="aka-s">·</span>稠密延拓<span class="aka-s">·</span>唯一延拓</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$E$</span> 是<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，<span class="mx">$F$</span> 是 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，<span class="mx">$G \subseteq E$</span> 是<strong><a class="pn-xlink" data-xlink="def.dense-subset" href="def.dense-subset.html" title="拓扑稠密性">稠密</a></strong><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，<span class="mx">$u : G \to F$</span> 有界（线性）。则存在<strong>唯一</strong>的有界线性 <span class="mx">$\tilde u : E \to F$</span> 使 <span class="mx">$\tilde u|_G = u$</span>，并且</p><a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><div class="mx mx-d">$$\|\tilde u\| = \|u\| .$$</div></a>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>可以先在<a class="pn-xlink" data-xlink="def.dense-subset" href="def.dense-subset.html" title="拓扑稠密性">稠密</a><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>上构造<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界线性算子</a>，再保范延拓。例如在 <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.html" title="L^p 空间与（拟）范数"><span class="mx">$L^1 \cap L^2$</span></a> 上定义 Fourier 变换，证明平方可积范数的估计后再延拓到整个平方可积空间。</p><p>定义域无须<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>。若值域不完备，延拓可能不存在。例如，令 <span class="mx">$G=F=c_{00}$</span> 为有限支撑序列空间，赋上确界范数，<span class="mx">$E=c_0$</span> 为趋于零的序列空间。恒等映射 <span class="mx">$G\to F$</span> 不能连续延拓到 <span class="mx">$E$</span>，因为 <span class="mx">$(1/n)_{n\ge1}$</span> 的有限截断构成 <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="def.metric-cauchy-sequence.html" title="度量 Cauchy 列">Cauchy 列</a>，在 <span class="mx">$E$</span> 中收敛，在 <span class="mx">$F$</span> 中却没有极限。</p><p>若 <span class="mx">$G$</span> 不稠密，唯一性一般失效。<a class="pn-xlink" data-xlink="thm.hahn-banach" href="thm.hahn-banach.html" title="Hahn–Banach 定理">Hahn–Banach 定理</a>对标量值<a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.html" title="连续对偶空间">有界线性泛函</a>仍保证保范延拓，但不能据此断言一般向量值算子也能保范延拓。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$E$</span> be a <a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.en.html" title="Normed Space">normed space</a>, <span class="mx">$F$</span> a <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.en.html" title="Banach Space">Banach space</a>, <span class="mx">$G \subseteq E$</span> a <strong><a class="pn-xlink" data-xlink="def.dense-subset" href="def.dense-subset.en.html" title="dense subset">dense</a></strong> <a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.en.html" title="subspace">subspace</a>, and <span class="mx">$u : G \to F$</span> a bounded (linear) map. There exists a <strong>unique</strong> bounded <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> <span class="mx">$\tilde u : E \to F$</span> satisfying <span class="mx">$\tilde u|_G = u$</span>, and</p><a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.en.html" title="bounded operator and operator norm"><div class="mx mx-d">$$\|\tilde u\| = \|u\| .$$</div></a><h3>Notes <span class="abs-state">draft</span></h3><p>A <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.en.html" title="bounded operator and operator norm">bounded linear operator</a> can first be constructed on a <a class="pn-xlink" data-xlink="def.dense-subset" href="def.dense-subset.en.html" title="dense subset">dense</a> <a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.en.html" title="subspace">subspace</a> and then extended without increasing its norm. For example, define the Fourier transform on <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.en.html" title="Lp norm"><span class="mx">$L^1 \cap L^2$</span></a>, prove the estimate in the square-integrable norm, and extend it to the entire square-integrable space.</p><p>The domain need not be <a class="pn-xlink" data-xlink="def.complete" href="def.complete.en.html" title="complete">complete</a>. If the codomain is incomplete, an extension may fail to exist. For example, let <span class="mx">$G=F=c_{00}$</span> be the finitely supported sequence space with the supremum norm and <span class="mx">$E=c_0$</span> the space of null sequences. The identity map <span class="mx">$G\to F$</span> cannot be extended continuously to <span class="mx">$E$</span>, because finite truncations of <span class="mx">$(1/n)_{n\ge1}$</span> form a <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="def.metric-cauchy-sequence.en.html" title="Cauchy sequence in a metric space">Cauchy sequence</a> that converges in <span class="mx">$E$</span> but has no limit in <span class="mx">$F$</span>.</p><p>If <span class="mx">$G$</span> is not dense, uniqueness generally fails. The <a class="pn-xlink" data-xlink="thm.hahn-banach" href="thm.hahn-banach.en.html" title="Hahn–Banach">Hahn–Banach theorem</a> still ensures norm-preserving extensions of scalar-valued <a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.en.html" title="the continuous dual space">bounded linear functionals</a>, but one cannot infer that general vector-valued operators have norm-preserving extensions.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fa-extension">
+  <div class="edge-line"><span class="edge-head"><a href="def.complete.html">完备</a>、<a href="def.dense-subset.html">拓扑稠密性</a>、<a href="ax.choice.html">选择公理</a>、<a href="def.bounded-operator.html">有界线性算子</a>、<a href="thm.linear-continuous-bounded.html">连续 ⟺ 有界</a>、<a href="prop.operator-norm.html">算子范数与最小有界常数</a>、<a href="def.metric-cauchy-sequence.html">度量 Cauchy 列</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.fa-extension.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">以逼近列的像的极限定义延拓</div>
+<div data-conclusion="thm.bounded-extension"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E$</span> 是<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，<span class="mx">$F$</span> 是 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，<span class="mx">$G \subseteq E$</span> 是<strong><a class="pn-xlink" data-xlink="def.dense-subset" href="def.dense-subset.html" title="拓扑稠密性">稠密</a></strong><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，<span class="mx">$u : G \to F$</span> 有界（线性）。则存在<strong>唯一</strong>的有界线性 <span class="mx">$\tilde u : E \to F$</span> 使 <span class="mx">$\tilde u|_G = u$</span>，并且</p><a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><div class="mx mx-d">$$\|\tilde u\| = \|u\| .$$</div></a></div></div>
+  <div class="proof"><p><strong>定义延拓。</strong> 对 <span class="mx">$x\in E$</span>，由<a class="pn-xlink" data-xlink="def.dense-subset" href="def.dense-subset.html" title="拓扑稠密性">稠密</a>性和<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>取 <span class="mx">$g_n\in G$</span> 使 <span class="mx">$\|g_n-x\|&lt;1/n$</span>。由 <a class="pn-xlink" data-xlink="prop.operator-norm" href="prop.operator-norm.html" title="算子范数与最小有界常数">算子范数与最小有界常数</a>，</p><div class="mx mx-d">$$\|u(g_n)-u(g_m)\|\le\|u\|\,\|g_n-g_m\|\le\|u\|(1/n+1/m).$$</div><p>因此 <span class="mx">$(u(g_n))$</span> 是 <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="def.metric-cauchy-sequence.html" title="度量 Cauchy 列">Cauchy 列</a>，由 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>可令 <span class="mx">$\tilde u(x)=\lim_{n\to\infty}u(g_n)$</span>。对任意另一列 <span class="mx">$g_n'\in G$</span> 趋于 <span class="mx">$x$</span>，也有</p><div class="mx mx-d">$$\|u(g_n)-u(g_n')\|\le\|u\|\bigl(\|g_n-x\|+\|x-g_n'\|\bigr)\to0.$$</div><p>所以任意逼近列都给出同一个值，特别在 <span class="mx">$G$</span> 上可取常值列。</p><p><strong>线性与保范。</strong> 若 <span class="mx">$g_n\to x,h_n\to y$</span>，则 <span class="mx">$\alpha g_n+\beta h_n\to\alpha x+\beta y$</span>，把 <span class="mx">$u(\alpha g_n+\beta h_n)=\alpha u(g_n)+\beta u(h_n)$</span> 两端取极限即得线性。由 <span class="mx">$\|u(g_n)\|\le\|u\|\|g_n\|$</span> 得 <span class="mx">$\|\tilde u(x)\|\le\|u\|\|x\|$</span>，故 <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$\|\tilde u\|\le\|u\|$</span></a>。将 <span class="mx">$\tilde u$</span> 限制到 <span class="mx">$G$</span> 的闭单位球上，得反向不等式。</p><p><strong>唯一性。</strong> 若 <span class="mx">$v$</span> 是另一<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界线性延拓</a>，由 <a class="pn-xlink" data-xlink="thm.linear-continuous-bounded" href="thm.linear-continuous-bounded.html" title="连续 ⟺ 有界">连续 ⟺ 有界</a>，<span class="mx">$v$</span> 连续，故 <span class="mx">$v(x)=\lim_n v(g_n)=\lim_n u(g_n)=\tilde u(x)$</span>。</p></div>
+  <div class="edge-note"><p>定义域只需是<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备性</a>用于保证像的 <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="def.metric-cauchy-sequence.html" title="度量 Cauchy 列">Cauchy 列</a>在值域中有极限。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.fa48-bounded-extension-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace.html">子空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>延拓前的定义域须对线性组合封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-direct-extension">
+  <div class="edge-line"><span class="edge-head"><a href="def.bounded-operator.html">有界线性算子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>延拓保持算子范数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bounded-extension-dense">
+  <div class="edge-line"><span class="edge-head"><a href="def.dense-subset.html">拓扑稠密性</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>稠密保证每个待延拓点都可由子空间中的点逼近。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bounded-extension-source">
+  <div class="edge-line"><span class="edge-head"><a href="def.normed-space.html">赋范空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义域的范数用来度量逼近误差，不要求定义域完备。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-bounded-extension-banach-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.banach-space.html">Banach 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>值域 <span class="mx">$F$</span> 完备使像的 Cauchy 列收敛，定义域 <span class="mx">$E$</span> 无须完备。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>W. Rudin, Functional Analysis, 2nd ed., Ch. 1, Exercise 19, p. 40（原题值域为 F 空间，保范估计在赋范情形直接验证）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">64 个</span></h2><ul class="sibs"><li><a href="def.separable-space.html">可分空间</a><span class="lay">layer 8</span></li><li><a href="prop.separable-image.html">可分空间的连续像可分</a><span class="lay">layer 9</span></li><li><a href="def.seminorm.html">半范数</a><span class="lay">layer 20</span></li><li><a href="def.norm.html">范数</a><span class="lay">layer 21</span></li><li><a href="prop.separable-metric-subspace.html">可分度量空间的子空间可分</a><span class="lay">layer 21</span></li><li><a href="def.norm-equivalence.html">等价范数</a><span class="lay">layer 22</span></li><li><a href="def.bounded-operator.html">有界线性算子</a><span class="lay">layer 23</span></li><li><a href="def.schauder-basis.html">Schauder 基</a><span class="lay">layer 23</span></li><li><a href="def.strictly-convex.html">严格凸</a><span class="lay">layer 23</span></li><li><a href="def.uniformly-convex.html">一致凸</a><span class="lay">layer 23</span></li><li><a href="prop.norm-induces-metric.html">范数诱导的距离</a><span class="lay">layer 23</span></li><li><a href="def.banach-algebra.html">Banach 代数</a><span class="lay">layer 24</span></li><li><a href="def.complemented-subspace.html">可补子空间</a><span class="lay">layer 24</span></li><li><a href="def.dual-banach.html">连续对偶空间</a><span class="lay">layer 24</span></li><li><a href="def.gateaux-derivative.html">Gâteaux 导数</a><span class="lay">layer 24</span></li><li><a href="prop.ell-infty-nonseparable.html">有界数列空间不可分</a><span class="lay">layer 24</span></li><li><a href="prop.norm-equivalence-criteria.html">等价范数的判据</a><span class="lay">layer 24</span></li><li><a href="prop.operator-norm.html">算子范数与最小有界常数</a><span class="lay">layer 24</span></li><li><a href="prop.schauder-separable.html">有 Schauder 基的空间可分</a><span class="lay">layer 24</span></li><li><a href="prop.uniformly-strict-convex.html">一致凸蕴含严格凸</a><span class="lay">layer 24</span></li><li><a href="thm.frechet-derivative.html">Fréchet 导数</a><span class="lay">layer 24</span></li><li><a href="thm.linear-continuous-bounded.html">连续 ⟺ 有界</a><span class="lay">layer 24</span></li><li><a href="def.banach-algebra-spectrum.html">Banach 代数的谱</a><span class="lay">layer 25</span></li><li><a href="def.ell2-space.html">ℓ²(I)</a><span class="lay">layer 25</span></li><li><a href="def.perfect-pairing.html">完美配对</a><span class="lay">layer 25</span></li><li><a href="def.reflexive-space.html">自反空间</a><span class="lay">layer 25</span></li><li><a href="def.weak-star-topology.html">弱*拓扑</a><span class="lay">layer 25</span></li><li><a href="def.weak-topology.html">弱拓扑</a><span class="lay">layer 25</span></li><li><a href="lem.almost-orthogonal.html">几乎正交引理</a><span class="lay">layer 25</span></li><li><a href="prop.banach-product-continuous.html">Banach 代数的乘法连续</a><span class="lay">layer 25</span></li><li><a href="prop.operator-algebra.html">算子乘法的范数不等式</a><span class="lay">layer 25</span></li><li><a href="thm.bounded-operators-banach.html">B(E,F) 完备</a><span class="lay">layer 25</span></li><li><a href="thm.hahn-banach.html">Hahn–Banach 定理</a><span class="lay">layer 25</span></li><li><a href="def.banach-spectral-radius.html">Banach 代数谱半径</a><span class="lay">layer 26</span></li><li><a href="prop.bidouble-isometry.html">到二次对偶的自然映射保范</a><span class="lay">layer 26</span></li><li><a href="prop.strict-convex-criteria.html">严格凸的等价判据</a><span class="lay">layer 26</span></li><li><a href="prop.weak-star-net.html">弱星收敛的判据</a><span class="lay">layer 26</span></li><li><a href="thm.banach-algebra-neumann.html">Banach 代数的 Neumann 级数</a><span class="lay">layer 26</span></li><li><a href="thm.neumann-series.html">Neumann 级数</a><span class="lay">layer 26</span></li><li><a href="thm.complemented-subspace-criterion.html">可补子空间的判别</a><span class="lay">layer 27</span></li><li><a href="prop.dual-complete.html">连续对偶空间完备</a><span class="lay">layer 29</span></li><li><a href="thm.banach-alaoglu.html">Banach–Alaoglu 定理</a><span class="lay">layer 29</span></li><li><a href="thm.norm-equiv-finite-dim.html">有限维范数等价</a><span class="lay">layer 29</span></li><li><a href="lem.weak-star-tail-tests.html">弱星闭凸包上的范数测试</a><span class="lay">layer 30</span></li><li><a href="prop.finite-dimensional-heine-borel.html">有限维赋范空间的紧集判据</a><span class="lay">layer 30</span></li><li><a href="prop.finite-dimensional-subspace-closed.html">有限维子空间的闭性</a><span class="lay">layer 30</span></li><li><a href="prop.weak-star-ball-metric.html">可分空间的对偶闭单位球弱星可度量</a><span class="lay">layer 30</span></li><li><a href="thm.riesz-perfect-pairing.html">Riesz 表示定理（完美配对）</a><span class="lay">layer 30</span></li><li><a href="prop.banach-hamel-uncountable.html">无限维 Banach 空间的代数基不可数</a><span class="lay">layer 31</span></li><li><a href="prop.ell-one-c0-pairing.html">完美配对可以只有一侧满射</a><span class="lay">layer 31</span></li><li><a href="prop.frechet-calculus.html">Fréchet 导数的基本性质</a><span class="lay">layer 31</span></li><li><a href="thm.riesz-ball-compact.html">单位球紧 ⟺ 有限维</a><span class="lay">layer 31</span></li><li><a href="prop.ell2-hilbert.html">平方可和族的可数支撑与完备性</a><span class="lay">layer 32</span></li><li><a href="prop.weak-first-countable.html">弱拓扑第一可数当且仅当空间有限维</a><span class="lay">layer 32</span></li><li><a href="prop.weak-star-metrizable.html">全对偶空间的弱星可度量性</a><span class="lay">layer 32</span></li><li><a href="prop.strict-c0-renorming.html">严格凸而非一致凸的等价范数</a><span class="lay">layer 33</span></li><li><a href="thm.goldstine.html">Goldstine 定理</a><span class="lay">layer 33</span></li><li><a href="lem.james-separation.html">非自反空间中的三角分离列</a><span class="lay">layer 34</span></li><li><a href="prop.reflexive-weak-compact.html">自反性与闭单位球的弱紧性</a><span class="lay">layer 34</span></li><li><a href="thm.milman-pettis.html">Milman–Pettis 定理</a><span class="lay">layer 34</span></li><li><a href="thm.james.html">James 定理</a><span class="lay">layer 35</span></li><li><a href="thm.banach-spectrum-compact.html">Banach 代数的谱非空且紧</a><span class="lay">layer 44</span></li><li><a href="thm.banach-spectral-radius.html">Banach 代数的谱半径公式</a><span class="lay">layer 45</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.bounded-extension">在星图里打开「有界算子的延拓」</a>　·　
+      <a href="../browse/fa.norm.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.bounded-extension.md">Markdown 原文</a>　·　
+      <a href="thm.bounded-extension.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.bounded-extension</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

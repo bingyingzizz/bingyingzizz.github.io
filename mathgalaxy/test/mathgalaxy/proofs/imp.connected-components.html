@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>利用相交性排除分离 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：连通与连通分量 + 子空间拓扑 ⟹ 连通分量的极大性与划分。若并能分成两块不交非空相对开集，则每个连通成员必全落在其中一块，否则两块在该成员上的限制构成分离。取任一非空成员，其余各成员均与它相交，所以都落在同一块，矛盾。所有含指定点的连通子集两两相交，且包括单点集，故其并是含此点的…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.connected-components.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">imp.connected-components</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.connected-components</code></p>
+  <h1>利用相交性排除分离</h1>
+  <p class="pf-rel big"><a href="../nodes/def.connected.html">连通与连通分量</a> <span class="op">+</span> <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.connected-components.html">连通分量的极大性与划分</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.connected.html">连通与连通分量</a> <span class="an-en" lang="en">Connected</span> <code>def.connected</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 叫<strong>不连通的</strong>，如果它可以写成两个不交非空开集之并 <span class="mx">$X = U \sqcup V$</span>，这样的 <span class="mx">$U,V$</span> 称为 <span class="mx">$X$</span> 的一个<strong>分离</strong>；否则叫<strong>连通的</strong>。<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$A\subseteq X$</span> <strong>连通</strong>，是指 <span class="mx">$A$</span> 取<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>后连通。</p><p>包含 <span class="mx">$x$</span> 的<strong>连通分量</strong> <span class="mx">$C(x)$</span> 定义为所有含 <span class="mx">$x$</span> 的连通子集的并。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="an-en" lang="en">Subspace topology</span> <code>def.subspace-topology</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$(X, \mathcal{T})$</span></a> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$Y \subseteq X$</span>。<span class="mx">$Y$</span> 上的<strong>子空间拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, U \cap Y : U \in \mathcal{T} \,\}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.connected-components.html">连通分量的极大性与划分</a> <span class="an-en" lang="en">Maximality and partition by connected components</span> <code>prop.connected-components</code>
+  <div class="an-stm"><div data-conclusion="prop.connected-components"><div lang="zh-CN"><p>两两相交的<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">连通子集</a>之并连通。每一点所属的<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">连通分量</a>是含它的最大连通子集，各<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">分量</a>构成划分。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.connected-components"><strong>Conclusion</strong><div lang="en"><p>The union of a pairwise intersecting family of <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">connected subsets</a> is <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">connected</a>. The <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">connected component</a> containing a point is the largest <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">connected subset</a> containing it, and the <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">components</a> form a partition.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Use pairwise intersections to rule out a separation</h3><div class="proof" lang="en"><p>If the union were partitioned into two disjoint nonempty <a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.en.html" title="subspace topology">relatively open sets</a>, each <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">connected</a> member would lie entirely in one of the two sets; otherwise their restrictions would form a <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">separation</a> of that member. Fix any nonempty member; all the others intersect it and hence lie in the same piece, a contradiction. All <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">connected subsets</a> containing the specified point intersect pairwise and include the singleton, so their union is the largest <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">connected subset</a> containing the point. Once two <a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.en.html" title="connected">components</a> intersect, their union is connected and maximality forces them to coincide.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若并能分成两块不交非空<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">相对开集</a>，则每个连通成员必全落在其中一块，否则两块在该成员上的限制构成<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">分离</a>。取任一非空成员，其余各成员均与它相交，所以都落在同一块，矛盾。所有含指定点的<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">连通子集</a>两两相交，且包括单点集，故其并是含此点的最大连通子集。两个<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">分量</a>一旦相交，并仍连通，由极大性便相同。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.connected-components">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.connected-components.html#e-imp.connected-components">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.connected-components.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>定理（Cayley–Hamilton）：\chi_T(T) = 0（Cayley–Hamilton theorem） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 T : V → V 是有限维 K -向量空间上的线性映射， χT 是它的特征多项式。把 χT 里出现的 x 换成 T （常数项乘 I ），得到算子 χT(T) 。则 χT(T) = 0 右边是零算子。 矩阵形式：对 A ∈ Mn(K) 有 χA(A) = 0 （零矩阵）。 · English: Cayley–Hamilton theorem">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cayley-hamilton.html">
+<link rel="alternate" type="text/markdown" href="thm.cayley-hamilton.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.cayley-hamilton.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.cayley-hamilton.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.cayley-hamilton.html">
+<link rel="alternate" hreflang="x-default" href="thm.cayley-hamilton.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="定理（Cayley–Hamilton）：\chi_T(T) = 0（Cayley–Hamilton theorem） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 T : V → V 是有限维 K -向量空间上的线性映射， χT 是它的特征多项式。把 χT 里出现的 x 换成 T （常数项乘 I ），得到算子 χT(T) 。则 χT(T) = 0 右边是零算子。 矩阵形式：对 A ∈ Mn(K) 有 χA(A) = 0 （零矩阵）。 · English: Cayley–Hamilton theorem">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cayley-hamilton.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cayley-hamilton.html#concept","name":"Cayley–Hamilton 定理","alternateName":"Cayley–Hamilton theorem","description":"设 T : V → V 是有限维 K -向量空间上的线性映射， χT 是它的特征多项式。把 χT 里出现的 x 换成 T （常数项乘 I ），得到算子 χT(T) 。则 χT(T) = 0 右边是零算子。 矩阵形式：对 A ∈ Mn(K) 有 χA(A) = 0 （零矩阵）。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cayley-hamilton.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 线性代数, 谱"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"Cayley–Hamilton 定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cayley-hamilton.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">Cayley–Hamilton 定理</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.cayley-hamilton.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Cayley–Hamilton 定理<span class="en" lang="en">Cayley–Hamilton theorem</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.cayley-hamilton">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.cayley-hamilton.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">定理（Cayley–Hamilton）：<span class="mx">$\chi_T(T) = 0$</span></p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 22</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
+    <p class="idline"><code>thm.cayley-hamilton</code> · 定理 · 线性代数 · 谱</p>
+    <p class="aka"><span class="aka-k">又称</span>Cayley–Hamilton 定理<span class="aka-s">·</span>凯莱-哈密顿定理<span class="aka-s">·</span>哈密顿-凯莱定理</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$T : V \to V$</span> 是有限维 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，<span class="mx">$\chi_T$</span> 是它的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>。把 <span class="mx">$\chi_T$</span> 里出现的 <span class="mx">$x$</span> 换成 <span class="mx">$T$</span>（常数项乘 <span class="mx">$I$</span>），得到算子 <span class="mx">$\chi_T(T)$</span>。则</p><div class="mx mx-d">$$\chi_T(T) = 0$$</div><p>右边是<strong>零算子</strong>。</p><p>矩阵形式：对 <span class="mx">$A \in M_n(K)$</span> 有 <span class="mx">$\chi_A(A) = 0$</span>（零矩阵）。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>先在 <span class="mx">$K[x]$</span> 中求出 <span class="mx">$\chi_T(x)=\sum_k c_kx^k$</span>，再按 <span class="mx">$\sum_k c_kT^k$</span> 求值。不能直接在行列式的每一项中把标量变量换成矩阵。由于 <span class="mx">$\chi_T$</span> 零化 <span class="mx">$T$</span>，让 <span class="mx">$x$</span> 作用为 <span class="mx">$T$</span> 得到的 <span class="mx">$K[x]$</span>-模结构可降到 <span class="mx">$K[x]/(\chi_T)$</span> 上。若 <span class="mx">$A$</span> 可逆，则 <span class="mx">$c_0\ne0$</span>，把 <span class="mx">$\chi_A(A)=0$</span> 乘以 <span class="mx">$A^{-1}$</span> 得 <span class="mx">$A^{-1}=-c_0^{-1}\sum_{k=1}^n c_kA^{k-1}$</span>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$T : V \to V$</span> be a <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> on a finite-dimensional <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> over <span class="mx">$K$</span> and <span class="mx">$\chi_T$</span> its characteristic polynomial. Replace <span class="mx">$x$</span> in <span class="mx">$\chi_T$</span> by <span class="mx">$T$</span> (multiply the constant term by <span class="mx">$I$</span>) to obtain the operator <span class="mx">$\chi_T(T)$</span>. Then</p><div class="mx mx-d">$$\chi_T(T) = 0$$</div><p>where the right-hand side is the <strong>zero operator</strong>.</p><p>Matrix form: for <span class="mx">$A \in M_n(K)$</span>, <span class="mx">$\chi_A(A) = 0$</span> (the zero matrix).</p><h3>Notes <span class="abs-state">draft</span></h3><p>First compute <span class="mx">$\chi_T(x)=\sum_k c_kx^k$</span> in <span class="mx">$K[x]$</span> and then evaluate according to <span class="mx">$\sum_k c_kT^k$</span>. One cannot replace the scalar variable by a matrix inside each term of the determinant. Since <span class="mx">$\chi_T$</span> annihilates <span class="mx">$T$</span>, the <span class="mx">$K[x]$</span>-module structure given by letting <span class="mx">$x$</span> act as <span class="mx">$T$</span> descends to <span class="mx">$K[x]/(\chi_T)$</span>. If <span class="mx">$A$</span> is invertible, <span class="mx">$c_0\ne0$</span>; multiplying <span class="mx">$\chi_A(A)=0$</span> by <span class="mx">$A^{-1}$</span> gives <span class="mx">$A^{-1}=-c_0^{-1}\sum_{k=1}^n c_kA^{k-1}$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.nilpotent-criteria">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.nilpotent.html">幂零</a> <span class="plus">+</span> <a href="thm.algebraic-closure-exists.html">代数闭包的存在性</a> <span class="plus">+</span> <a href="def.determinant.html">行列式</a> <span class="plus">+</span> <a href="prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="arrow">⟹</span> <a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.nilpotent-criteria.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在代数闭包上判定根，再比较底域中的系数</div>
+<div data-conclusion="prop.nilpotent-criteria"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T$</span> 是 <span class="mx">$n$</span> 维空间上的线性算子，<span class="mx">$n\ge1$</span>。以下条件等价：<span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>；<span class="mx">$T^n=0$</span>；<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a> <span class="mx">$\chi_T(x)=x^n$</span>；在<a class="pn-xlink" data-xlink="def.algebraic-closure" href="def.algebraic-closure.html" title="代数闭包">代数闭包</a>中所有<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>均为零。此时迹与<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>均为零。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="thm.algebraic-closure-exists" href="thm.algebraic-closure-exists.html" title="代数闭包的存在性">取底域的一个代数闭包</a>，把 <span class="mx">$T$</span> 的矩阵视作这个扩域上的矩阵。<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式的置换展开</a>只涉及底域系数的和与积，故扩域后<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>不变。</p><p>若 <span class="mx">$T^s=0$</span>，这个矩阵等式在扩域后仍成立。对非零<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a> <span class="mx">$v$</span>，有 <span class="mx">$0=T^sv=\lambda^sv$</span>，故 <span class="mx">$\lambda=0$</span>。</p><p>反过来，若在<a class="pn-xlink" data-xlink="def.algebraic-closure" href="def.algebraic-closure.html" title="代数闭包">代数闭包</a>中所有<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>均为零，由<a class="pn-xlink" data-xlink="prop.char-poly-basic" href="prop.char-poly-basic.html" title="特征多项式的系数与根">特征多项式的根判据</a>，特征多项式的所有根都是零。它在代数闭包中分裂且为 <span class="mx">$n$</span> 次首一多项式，因而等于 <span class="mx">$x^n$</span>。系数均在底域中，这个等式在底域也成立。</p><p>若 <span class="mx">$\chi_T=x^n$</span>，由 <a class="pn-xlink" data-xlink="thm.cayley-hamilton" href="thm.cayley-hamilton.html" title="Cayley–Hamilton 定理">Cayley–Hamilton 定理</a>，<span class="mx">$T^n=0$</span>，这又给出<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>性。特征多项式的次高次项系数和常数项分别为 <span class="mx">$-\operatorname{tr}T$</span> 与 <span class="mx">$(-1)^n\det T$</span>，因此二者均为零。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.operator-minimal-polynomial">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="plus">+</span> <a href="prop.monic-ideal-generator.html">多项式理想的唯一首一生成元</a> <span class="arrow">⟹</span> <a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.operator-minimal-polynomial.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用特征多项式保证零化理想非零</div>
+<div data-conclusion="prop.operator-minimal-polynomial"><strong>结论</strong><div lang="zh-CN"><p>有限维线性算子 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>存在且唯一。其零化<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>满足</p><div class="mx mx-d">$$I_T=\{f\in K[x]:f(T)=0\}=(\mu_T).$$</div><p>特别地，<span class="mx">$f(T)=0$</span> 当且仅当 <span class="mx">$\mu_T\mid f$</span>。</p></div></div>
+  <div class="proof"><p>由于 <span class="mx">$T^iT^j=T^{i+j}$</span>，逐项相乘可得 <span class="mx">$(fg)(T)=f(T)g(T)$</span>。代入还保持加减法，所以 <span class="mx">$I_T$</span> 是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。由 <a class="pn-xlink" data-xlink="thm.cayley-hamilton" href="thm.cayley-hamilton.html" title="Cayley–Hamilton 定理">Cayley–Hamilton 定理</a>，<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a> <a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式"><span class="mx">$\chi_T$</span></a> 属于 <span class="mx">$I_T$</span>，而它是首一多项式，故 <span class="mx">$I_T$</span> 非零。由<a class="pn-xlink" data-xlink="prop.monic-ideal-generator" href="prop.monic-ideal-generator.html" title="多项式理想的唯一首一生成元">首一生成元定理</a>，<span class="mx">$I_T$</span> 有唯一的最低次首一元素，并由它生成。这正是定义中的 <a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式"><span class="mx">$\mu_T$</span></a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.minimal-poly-divisor">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a> <span class="plus">+</span> <a href="prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="arrow">⟹</span> <a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.minimal-poly-divisor.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先证整除，再把零化关系作用于特征向量</div>
+<div data-conclusion="thm.minimal-poly-divisor"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T$</span> 为 <span class="mx">$n$</span> 维 <span class="mx">$K$</span> 空间上的线性算子。则 <span class="mx">$\mu_T\mid\chi_T$</span>，特别地 <span class="mx">$\deg\mu_T\le n$</span>。二者在任一扩域中的根集合都相同，重数可以不同。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.cayley-hamilton" href="thm.cayley-hamilton.html" title="Cayley–Hamilton 定理">Cayley–Hamilton 定理</a>和<a class="pn-xlink" data-xlink="prop.operator-minimal-polynomial" href="prop.operator-minimal-polynomial.html" title="算子极小多项式的存在唯一性与整除判据">算子极小多项式的整除判据</a>，<span class="mx">$\mu_T\mid\chi_T$</span>。<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>首一且次数为 <span class="mx">$n$</span>，故得到次数界。整除关系在任意扩域中仍成立，所以 <span class="mx">$\mu_T$</span> 的根都是 <a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式"><span class="mx">$\chi_T$</span></a> 的根。</p><p>反过来，取矩阵 <span class="mx">$A$</span> 表示 <span class="mx">$T$</span>，在含根 <span class="mx">$\lambda$</span> 的扩域上看同一矩阵。行列式的置换公式仍给出原来的特征多项式。由<a class="pn-xlink" data-xlink="prop.char-poly-basic" href="prop.char-poly-basic.html" title="特征多项式的系数与根">特征多项式的根判据</a>，存在<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a> <span class="mx">$v$</span> 满足 <span class="mx">$Av=\lambda v$</span>。矩阵等式 <span class="mx">$\mu_T(A)=0$</span> 扩域后仍成立，故 <span class="mx">$0=\mu_T(A)v=\mu_T(\lambda)v$</span>，从而 <span class="mx">$\mu_T(\lambda)=0$</span>。</p></div>
+  <div class="edge-note"><p>整除关系给出根集的一侧包含，反向则把零化关系作用到扩域后的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>上。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.cayley-hamilton">
+  <div class="edge-line"><span class="edge-head"><a href="def.char-poly.html">特征多项式</a>、<a href="thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a>、<a href="prop.polynomial-ring-domain.html">域上多项式环的整环性质与乘积次数</a>、<a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a>、<a href="prop.adjugate-identity.html">古典伴随矩阵恒等式</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.cayley-hamilton.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">特征多项式 + 伴随矩阵 <span class="mx">$\implies$</span> Cayley–Hamilton</div>
+<div data-conclusion="thm.cayley-hamilton"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T : V \to V$</span> 是有限维 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，<span class="mx">$\chi_T$</span> 是它的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>。把 <span class="mx">$\chi_T$</span> 里出现的 <span class="mx">$x$</span> 换成 <span class="mx">$T$</span>（常数项乘 <span class="mx">$I$</span>），得到算子 <span class="mx">$\chi_T(T)$</span>。则</p><div class="mx mx-d">$$\chi_T(T) = 0$$</div><p>右边是<strong>零算子</strong>。</p><p>矩阵形式：对 <span class="mx">$A \in M_n(K)$</span> 有 <span class="mx">$\chi_A(A) = 0$</span>（零矩阵）。</p></div></div>
+  <div class="proof"><p>零维时恒等算子即零算子。否则取基，记矩阵为 <span class="mx">$A$</span>，置 <span class="mx">$B=xI-A$</span>。<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环">多项式环</a> <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$K[x]$</span></a> 是<a class="pn-xlink" data-xlink="prop.polynomial-ring-domain" href="prop.polynomial-ring-domain.html" title="域上多项式环的整环性质与乘积次数">整环</a>，在其<a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域">分式域</a> <a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域"><span class="mx">$K(x)$</span></a> 上应用<a class="pn-xlink" data-xlink="prop.adjugate-identity" href="prop.adjugate-identity.html" title="古典伴随矩阵恒等式">古典伴随矩阵恒等式</a>，得 <a class="pn-xlink" data-xlink="prop.adjugate-identity" href="prop.adjugate-identity.html" title="古典伴随矩阵恒等式"><span class="mx">$B\operatorname{adj} B=\chi_A(x)I$</span></a>。各项都在 <span class="mx">$K[x]$</span> 中，由<a class="pn-xlink" data-xlink="prop.fraction-field-universal" href="prop.fraction-field-universal.html" title="分式域的构造与泛性质">自然嵌入的单射性</a>，这也是多项式恒等式。</p><p>每个<a class="pn-xlink" data-xlink="def.matrix-cofactor" href="def.matrix-cofactor.html" title="余子式与代数余子式">余子式</a>是至多 <span class="mx">$n-1$</span> 个一次或常数因子的乘积之和，故非零余子式的次数至多为 <span class="mx">$n-1$</span>。写 <a class="pn-xlink" data-xlink="def.adjugate-matrix" href="def.adjugate-matrix.html" title="古典伴随矩阵"><span class="mx">$\operatorname{adj}B=\sum_{j=0}^{n-1}B_jx^j$</span></a>，令 <span class="mx">$B_{-1}=B_n=0$</span>，写 <a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式"><span class="mx">$\chi_A=\sum_{k=0}^n c_kx^k$</span></a>。比较系数得</p><div class="mx mx-d">$$B_{k-1}-AB_k=c_kI\qquad(0\le k\le n).$$</div><p>分别左乘 <span class="mx">$A^k$</span> 再求和，得</p><div class="mx mx-d">$$\chi_A(A)=\sum_{k=0}^n A^k B_{k-1}-\sum_{k=0}^n A^{k+1}B_k=0.$$</div><p>两和去掉零端项后只差指标平移。<a class="pn-xlink" data-xlink="thm.matrix-linear-map" href="thm.matrix-linear-map.html" title="线性映射 ⟷ 矩阵">线性映射的复合对应矩阵乘法</a>，加法和数乘也逐项对应，故 <span class="mx">$\chi_T(T)$</span> 的矩阵是 <span class="mx">$\chi_A(A)$</span>，原算子也满足特征方程。</p></div>
+  <div class="edge-note"><p>全程保留 <span class="mx">$B_j$</span> 在右侧，无须假定它与 <span class="mx">$A$</span> 交换。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.char-poly-for-thm-cayley-hamilton">
+  <div class="edge-line"><span class="edge-head"><a href="def.char-poly.html">特征多项式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>将算子自身的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>代入该算子，得到零算子。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 9.64 (real and complex cases)</li><li>Horn–Johnson, Matrix Analysis, 2nd ed., Ch. 1</li><li>Hoffman–Kunze, Linear Algebra, Ch. 6</li><li>Lang, Linear Algebra</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.trace.html">迹</a><span class="lay">layer 9</span></li><li><a href="def.companion-matrix.html">友矩阵</a><span class="lay">layer 10</span></li><li><a href="def.cyclic-subspace.html">循环子空间</a><span class="lay">layer 10</span></li><li><a href="def.eigenvalue.html">特征值与特征向量</a><span class="lay">layer 10</span></li><li><a href="def.jordan-block.html">Jordan 块</a><span class="lay">layer 10</span></li><li><a href="def.minimal-poly.html">极小多项式</a><span class="lay">layer 10</span></li><li><a href="def.nilpotent.html">幂零</a><span class="lay">layer 10</span></li><li><a href="def.char-poly.html">特征多项式</a><span class="lay">layer 11</span></li><li><a href="def.invariant-subspace.html">不变子空间</a><span class="lay">layer 11</span></li><li><a href="def.similarity.html">相似</a><span class="lay">layer 11</span></li><li><a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a><span class="lay">layer 11</span></li><li><a href="def.eigenspace.html">特征子空间</a><span class="lay">layer 12</span></li><li><a href="def.invariant-factor.html">Smith 标准形与不变因子</a><span class="lay">layer 12</span></li><li><a href="prop.eigenline.html">特征向量与不变直线</a><span class="lay">layer 12</span></li><li><a href="def.diagonalizable.html">可对角化</a><span class="lay">layer 13</span></li><li><a href="def.elementary-divisor.html">初等因子（矩阵）</a><span class="lay">layer 13</span></li><li><a href="def.generalized-eigenvector.html">广义特征向量</a><span class="lay">layer 13</span></li><li><a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a><span class="lay">layer 21</span></li><li><a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a><span class="lay">layer 21</span></li><li><a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a><span class="lay">layer 23</span></li><li><a href="cor.pid-elementary-divisor-form.html">PID 上有限生成模的初等因子形式</a><span class="lay">layer 24</span></li><li><a href="prop.char-poly-basic.html">特征多项式的系数与根</a><span class="lay">layer 28</span></li><li><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a><span class="lay">layer 29</span></li><li><a href="prop.operator-presentation.html">算子模的表示矩阵与不变因子</a><span class="lay">layer 29</span></li><li><a href="prop.cyclic-annihilator.html">循环子空间的基与向量零化理想</a><span class="lay">layer 30</span></li><li><a href="prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a><span class="lay">layer 30</span></li><li><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a><span class="lay">layer 30</span></li><li><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a><span class="lay">layer 30</span></li><li><a href="prop.similar-minimal.html">相似矩阵有相同的极小多项式</a><span class="lay">layer 30</span></li><li><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a><span class="lay">layer 30</span></li><li><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a><span class="lay">layer 31</span></li><li><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a><span class="lay">layer 31</span></li><li><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a><span class="lay">layer 31</span></li><li><a href="prop.trace-contraction.html">一上一下两个指标的缩并与迹</a><span class="lay">layer 31</span></li><li><a href="thm.diagonalizable.html">可对角化判据</a><span class="lay">layer 31</span></li><li><a href="thm.primary-decomposition.html">根子空间分解</a><span class="lay">layer 32</span></li><li><a href="thm.rational-canonical-form.html">有理标准形</a><span class="lay">layer 32</span></li><li><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a><span class="lay">layer 33</span></li><li><a href="thm.jordan-canonical-form.html">Jordan 标准形</a><span class="lay">layer 33</span></li><li><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a><span class="lay">layer 34</span></li><li><a href="cor.jordan-uniqueness.html">Jordan 型的唯一性</a><span class="lay">layer 34</span></li><li><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.cayley-hamilton">在星图里打开「Cayley–Hamilton 定理」</a>　·　
+      <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.cayley-hamilton.md">Markdown 原文</a>　·　
+      <a href="thm.cayley-hamilton.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.cayley-hamilton</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

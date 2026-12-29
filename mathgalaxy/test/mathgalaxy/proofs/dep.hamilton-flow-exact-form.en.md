@@ -1,0 +1,7 @@
+# dep.hamilton-flow-exact-form · definition · draft translation
+
+def.exact-form used by prop.hamilton-flow
+
+The one-form produced by interior multiplication must be the differential of a global function in order for a global Hamiltonian function to exist.
+
+[Chinese original](./dep.hamilton-flow-exact-form.md)

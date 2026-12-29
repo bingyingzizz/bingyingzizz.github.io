@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光滑映射与光滑函数（Smooth Map） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 N,M 是维数分别为 n,m 的光滑流形。连续映射 F:N→ M 称为光滑映射，若对任意一对源、目标光滑图卡 (U,φ) 、 (V,ψ) ，坐标表示 ψ∘ F∘φ^-1:φ(U∩ F^-1(V))⟶ψ(V) 是欧氏开集间的光滑映射。不要求 F(U)⊆ V ；定义域只取能使用这两张卡的点。 光滑双射若逆映射也光… · English: Smooth Map">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-map.html">
+<link rel="alternate" type="text/markdown" href="def.smooth-map.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.smooth-map.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.smooth-map.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.smooth-map.html">
+<link rel="alternate" hreflang="x-default" href="def.smooth-map.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="光滑映射与光滑函数（Smooth Map） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 N,M 是维数分别为 n,m 的光滑流形。连续映射 F:N→ M 称为光滑映射，若对任意一对源、目标光滑图卡 (U,φ) 、 (V,ψ) ，坐标表示 ψ∘ F∘φ^-1:φ(U∩ F^-1(V))⟶ψ(V) 是欧氏开集间的光滑映射。不要求 F(U)⊆ V ；定义域只取能使用这两张卡的点。 光滑双射若逆映射也光… · English: Smooth Map">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-map.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-map.html#concept","name":"光滑映射","alternateName":"Smooth Map","description":"设 N,M 是维数分别为 n,m 的光滑流形。连续映射 F:N→ M 称为光滑映射，若对任意一对源、目标光滑图卡 (U,φ) 、 (V,ψ) ，坐标表示 ψ∘ F∘φ^-1:φ(U∩ F^-1(V))⟶ψ(V) 是欧氏开集间的光滑映射。不要求 F(U)⊆ V ；定义域只取能使用这两张卡的点。 光滑双射若逆映射也光…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-map.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.smooth-map","keywords":"定义, 微分流形, 光滑映射, 光滑函数, 微分同胚"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"流形与向量丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html"},{"@type":"ListItem","position":4,"name":"光滑映射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-map.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html">流形与向量丛</a><span class="sep">›</span><span aria-current="page">光滑映射</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.smooth-map.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>光滑映射<span class="en" lang="en">Smooth Map</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.smooth-map">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.smooth-map.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">光滑映射与光滑函数</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 25</li><li>微分几何</li><li>流形与向量丛</li></ul>
+    <p class="idline"><code>def.smooth-map</code> · 定义 · 微分流形 · 光滑映射 · 光滑函数 · 微分同胚</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$N,M$</span> 是维数分别为 <span class="mx">$n,m$</span> 的<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$F:N\to M$</span> 称为<strong>光滑映射</strong>，若对任意一对源、目标光滑<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a> <span class="mx">$(U,\varphi)$</span>、<span class="mx">$(V,\psi)$</span>，坐标表示</p><div class="mx mx-d" data-mg-linked-tex="\psi\circ F\circ\href{def.manifold-chart.html}{\varphi}^{-1}:\varphi(U\cap \href{def.preimage.html}{F^{-1}(V)})\longrightarrow\psi(V)" data-mg-part-links="[{&quot;href&quot;:&quot;def.manifold-chart.html&quot;,&quot;target&quot;:&quot;def.manifold-chart&quot;},{&quot;href&quot;:&quot;def.preimage.html&quot;,&quot;target&quot;:&quot;def.preimage&quot;}]">$$\psi\circ F\circ\varphi^{-1}:\varphi(U\cap F^{-1}(V))\longrightarrow\psi(V)$$</div><p>是欧氏<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>间的光滑映射。不要求 <span class="mx">$F(U)\subseteq V$</span>；定义域只取能使用这两张卡的点。</p><p>光滑双射若逆映射也光滑，就称为<strong>微分同胚</strong>。光滑函数是值域为 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a> 的光滑映射；全体光滑函数按逐点加乘组成实代数 <span class="mx">$C^\infty(M)$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.smooth-map-local-composition.html">光滑映射的局部判据与复合</a></section>
+<section class="sec notes"><h2>说明</h2><p>光滑性的局部<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>检验与光滑映射的复合见 <a class="pn-xlink" data-xlink="prop.smooth-map-local-composition" href="prop.smooth-map-local-composition.html" title="光滑映射的局部判据与复合">光滑映射的局部判据与复合</a>。</p><p>微分在每点单射与满射分别给出<a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.html" title="流形间的浸入与淹没">浸入</a>与<a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.html" title="流形间的浸入与淹没">淹没</a>。<a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.html" title="流形间的浸入与淹没">局部微分同胚</a>只要求在每点附近可逆，未必是全局双射，见 <a class="pn-xlink" data-xlink="prop.immersion-local-form" href="prop.immersion-local-form.html" title="浸入与淹没的局部标准形">浸入与淹没的局部标准形</a>。淹没的每个非空点原像都是<a class="pn-xlink" data-xlink="def.embedded-submanifold" href="def.embedded-submanifold.html" title="嵌入子流形">嵌入子流形</a>，见 <a class="pn-xlink" data-xlink="thm.regular-value-manifold" href="thm.regular-value-manifold.html" title="流形间映射的正则值定理">流形间映射的正则值定理</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$N,M$</span> be smooth manifolds of dimensions <span class="mx">$n,m$</span> respectively. A <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous map</a> <span class="mx">$F:N\to M$</span> is <strong>smooth</strong> if for every pair of smooth source and target charts <span class="mx">$(U,\varphi)$</span> and <span class="mx">$(V,\psi)$</span> its coordinate expression</p><div class="mx mx-d" data-mg-linked-tex="\psi\circ F\circ\href{def.manifold-chart.en.html}{\varphi}^{-1}:\varphi(U\cap \href{def.preimage.en.html}{F^{-1}(V)})\longrightarrow\psi(V)" data-mg-part-links="[{&quot;href&quot;:&quot;def.manifold-chart.en.html&quot;,&quot;target&quot;:&quot;def.manifold-chart&quot;},{&quot;href&quot;:&quot;def.preimage.en.html&quot;,&quot;target&quot;:&quot;def.preimage&quot;}]">$$\psi\circ F\circ\varphi^{-1}:\varphi(U\cap F^{-1}(V))\longrightarrow\psi(V)$$</div><p>is smooth between Euclidean open sets. One need not assume <span class="mx">$F(U)\subseteq V$</span>: the domain comprises only points where both charts apply.</p><p>A smooth bijection with smooth inverse is a <strong>diffeomorphism</strong>. A smooth function is a smooth map into <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers"><span class="mx">$\mathbb R$</span></a>. Smooth functions form a real algebra <span class="mx">$C^\infty(M)$</span> under pointwise addition and multiplication.</p><h3>Notes <span class="abs-state">draft</span></h3><p>See <a class="pn-xlink" data-xlink="prop.smooth-map-local-composition" href="prop.smooth-map-local-composition.en.html" title="Local criterion for smooth maps and composition">Local criterion for smooth maps and composition</a> for the local chart criterion for smoothness and composition of smooth maps.</p><p>Pointwise injectivity and surjectivity of the differential give <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">immersions</a> and <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">submersions</a>, respectively. A <a class="pn-xlink" data-xlink="def.manifold-immersion" href="def.manifold-immersion.en.html" title="Immersions and submersions">local diffeomorphism</a> need only be invertible near every point, not globally bijective; see <a class="pn-xlink" data-xlink="prop.immersion-local-form" href="prop.immersion-local-form.en.html" title="Local normal forms of immersions and submersions">Local normal forms of immersions and submersions</a>. Each nonempty fiber of a submersion is an <a class="pn-xlink" data-xlink="def.embedded-submanifold" href="def.embedded-submanifold.en.html" title="Embedded submanifold">embedded submanifold</a>; see <a class="pn-xlink" data-xlink="thm.regular-value-manifold" href="thm.regular-value-manifold.en.html" title="Regular value theorem for maps between manifolds">Regular value theorem for maps between manifolds</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mf-diff-chain-rule">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.differential-map.html">切映射</a> <span class="plus">+</span> <a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a> <span class="plus">+</span> <a href="def.jacobian.html">Jacobi 矩阵</a> <span class="plus">+</span> <a href="thm.chain-rule-multi.html">多元链式法则</a> <span class="plus">+</span> <a href="prop.smooth-map-local-composition.html">光滑映射的局部判据与复合</a> <span class="arrow">⟹</span> <a href="prop.differential-chain-rule.html">切映射的链式法则</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.mf-diff-chain-rule.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在坐标中对代表曲线求导，再复合像曲线</div>
+<div data-conclusion="prop.differential-chain-rule"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F:N\to M$</span> 与 <span class="mx">$G:M\to P$</span> <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑</a>，<span class="mx">$p\in N$</span>。 取<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a> <span class="mx">$(U,\varphi)$</span>、<span class="mx">$(V,\psi)$</span>，使 <span class="mx">$p\in U$</span> 且 <span class="mx">$F(U)\subseteq V$</span>。在相应<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">坐标基</a>下，<span class="mx">$\mathrm{d}F_{p}$</span> 的矩阵就是 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">局部表示</a>的 <a class="pn-xlink" data-xlink="def.jacobian" href="def.jacobian.html" title="Jacobi 矩阵">Jacobi 矩阵</a>：</p><div class="mx mx-d">$$\Bigl[\mathrm{d}F_{p}\Bigr]_{\varphi,\psi} = \Bigl(\frac{\partial (\psi \circ F \circ \varphi^{-1})^{i}}{\partial x^{j}}(x)\Bigr)_{i,j},\qquad x = \varphi(p).$$</div><p><span class="mx">$\mathrm{d}F_{p}$</span> 良定义且<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性</a>，并满足<strong>链式法则</strong></p><div class="mx mx-d">$$\mathrm{d}(G \circ F)_{p} = \mathrm{d}G_{F(p)} \circ \mathrm{d}F_{p},\qquad \mathrm{d}(\operatorname{id}_{N})_{p} = \operatorname{id}_{T_{p}N}.$$</div></div></div>
+  <div class="proof"><p>缩小<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">源图卡</a>使 <span class="mx">$F(U)\subseteq V$</span>。记 <span class="mx">$x=\varphi(p)$</span>，<span class="mx">$\widehat F=\psi\circ F\circ\varphi^{-1}$</span>。由<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>的定义，<span class="mx">$\widehat F$</span> 在 <span class="mx">$x$</span> 附近光滑。</p><p>对 <span class="mx">$v=[\gamma]\in T_pN$</span>，令 <span class="mx">$\xi=(\varphi\circ\gamma)'(0)$</span>。由<a class="pn-xlink" data-xlink="thm.chain-rule-multi" href="thm.chain-rule-multi.html" title="多元链式法则">多元链式法则</a>，</p><div class="mx mx-d">$$(\psi\circ F\circ\gamma)'(0)=D\widehat F(x)\,\xi.$$</div><p>右侧仅依赖于 <span class="mx">$\xi$</span>，因此相切的曲线有相切的像。换卡时坐标速度由<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">转移映射</a>的导数变换，速度相等性不变。由 <a class="pn-xlink" data-xlink="prop.tangent-space-coordinates" href="prop.tangent-space-coordinates.html" title="切空间的坐标基与导子刻画">切空间的坐标基与导子刻画</a>，源和目标的坐标速度映射都是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，故上式也证明 <span class="mx">$\mathrm dF_p$</span> 线性。</p><p>令 <span class="mx">$\xi$</span> 为第 <span class="mx">$j$</span> 个<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">标准基向量</a>，例如取 <span class="mx">$\gamma(t)=\varphi^{-1}(x+t\xi)$</span>，其中 <span class="mx">$|t|$</span> 充分小。像曲线速度的第 <span class="mx">$i$</span> 个坐标是 <span class="mx">$\partial_j\widehat F^i(x)$</span>，这正是 <a class="pn-xlink" data-xlink="def.jacobian" href="def.jacobian.html" title="Jacobi 矩阵">Jacobi 矩阵</a>的第 <span class="mx">$(i,j)$</span> 元。</p><p>最后，由 <a class="pn-xlink" data-xlink="prop.smooth-map-local-composition" href="prop.smooth-map-local-composition.html" title="光滑映射的局部判据与复合">光滑映射的局部判据与复合</a>，复合 <span class="mx">$G\circ F$</span> 光滑；直接对曲线取像得到</p><div class="mx mx-d">$$\mathrm d(G\circ F)_p(v)=[G\circ(F\circ\gamma)]=\mathrm dG_{F(p)}(\mathrm dF_p(v)).$$</div><p>恒等映射保持每个曲线类。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.smooth-map-local-composition">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.manifold-chart.html">图卡</a> <span class="plus">+</span> <a href="prop.continuous-composition.html">连续映射的复合</a> <span class="plus">+</span> <a href="thm.chain-rule-multi.html">多元链式法则</a> <span class="arrow">⟹</span> <a href="prop.smooth-map-local-composition.html">光滑映射的局部判据与复合</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.smooth-map-local-composition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">换卡局部表达及欧氏光滑映射的复合</div>
+<div data-conclusion="prop.smooth-map-local-composition"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F:N\to M$</span> 是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>之间的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。若每个 <span class="mx">$p\in N$</span> 附近存在源<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>和目标图卡，使 <span class="mx">$F$</span> 的坐标表示在 <span class="mx">$p$</span> 的某个邻域光滑，则 <span class="mx">$F$</span> 光滑。反之显然成立。因而只须用任意一对覆盖图册逐点检验。</p><p>若 <span class="mx">$F:N\to M$</span> 和 <span class="mx">$G:M\to P$</span> 都光滑，则 <span class="mx">$G\circ F$</span> 光滑；恒等映射也光滑。</p></div></div>
+  <div class="proof"><p>只需在每个 <span class="mx">$p\in N$</span> 附近找一对<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>，使 <span class="mx">$F$</span> 的局部表示光滑。换用另一对卡 <span class="mx">$(U',\varphi')$</span>、<span class="mx">$(V',\psi')$</span> 后，在共同适用的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上，新表示为</p><div class="mx mx-d">$$(\psi'\circ\psi^{-1})\circ(\psi\circ F\circ\varphi^{-1})\circ(\varphi\circ(\varphi')^{-1}).$$</div><p>两端是<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">光滑换卡</a>。光滑性是局部性质，因此可用任一组生成同一光滑结构的图册来检验。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续性</a>保证每个 <span class="mx">$U\cap F^{-1}(V)$</span> 都开。</p><p>设 <span class="mx">$F,G$</span> 光滑。对任一点 <span class="mx">$p$</span>，取包含 <span class="mx">$p,F(p),G(F(p))$</span> 的图卡 <span class="mx">$\varphi,\psi,\theta$</span>。由连续性缩小图卡定义域，使 <span class="mx">$F$</span> 的像落在 <span class="mx">$\psi$</span> 的定义域中、<span class="mx">$G$</span> 的相应像落在 <span class="mx">$\theta$</span> 的定义域中。于是</p><div class="mx mx-d">$$\theta\circ G\circ F\circ\varphi^{-1}=(\theta\circ G\circ\psi^{-1})\circ(\psi\circ F\circ\varphi^{-1}).$$</div><p>两因子光滑，逐阶应用 <a class="pn-xlink" data-xlink="thm.chain-rule-multi" href="thm.chain-rule-multi.html" title="多元链式法则">多元链式法则</a>，欧氏<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>的复合仍光滑，故按第一条逐点检验即可。复合连续性由 <a class="pn-xlink" data-xlink="prop.continuous-composition" href="prop.continuous-composition.html" title="连续映射的复合">连续映射的复合</a> 得出。恒等映射在同一张图卡中的坐标表示为恒等映射，故光滑。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.pullback-bundle-smooth">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.pullback-bundle.html">拉回丛</a> <span class="plus">+</span> <a href="lem.bundle-structure-from-trivializations.html">由局部纤维坐标构造向量丛</a> <span class="plus">+</span> <a href="lem.matrix-inverse-regularity.html">可逆矩阵取逆的连续性与光滑性</a> <span class="arrow">⟹</span> <a href="prop.pullback-bundle-smooth.html">拉回丛的光滑结构与复合</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.pullback-bundle-smooth.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将局部平凡化拉回并比较复合的坐标</div>
+<div data-conclusion="prop.pullback-bundle-smooth"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:M'\to M$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>，<span class="mx">$E\to M$</span> 为秩 <span class="mx">$k$</span> 的光滑 <span class="mx">$\mathbb K$</span> 向量丛（<span class="mx">$\mathbb K=\mathbb R$</span> 或 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a>）。<a class="pn-xlink" data-xlink="def.pullback-bundle" href="def.pullback-bundle.html" title="拉回丛">拉回丛</a> <span class="mx">$f^*E$</span> 有唯一使局部光滑标架 <span class="mx">$s_i$</span> 拉回所得标架 <span class="mx">$x\mapsto(x,s_i(f(x)))$</span> 光滑的<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">光滑向量丛</a>结构，其底层拓扑即拉回丛的子空间拓扑。若原丛的<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>为 <span class="mx">$g_{\alpha\beta}$</span>，则拉回丛的为 <span class="mx">$g_{\alpha\beta}\circ f$</span>。</p><p>对另一光滑映射 <span class="mx">$h:M''\to M'$</span>，有自然的光滑丛同构 <span class="mx">$(f\circ h)^*E\cong h^*(f^*E)$</span>，且 <span class="mx">$\operatorname{id}_M^*E\cong E$</span>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$\Phi_{\alpha,p}:E_p\to\mathbb K^k$</span> 是原丛的局部平凡化在纤维上的线性坐标。对 <span class="mx">$x\in f^{-1}(U_\alpha)$</span>，令 <span class="mx">$L_{\alpha,x}(x,e)=\Phi_{\alpha,f(x)}(e)$</span>。换图为 <span class="mx">$G_{\alpha\beta}(x)=g_{\alpha\beta}(f(x))$</span>，由<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>的复合而光滑。用 <a class="pn-xlink" data-xlink="lem.bundle-structure-from-trivializations" href="lem.bundle-structure-from-trivializations.html" title="由局部纤维坐标构造向量丛">由局部纤维坐标构造向量丛</a> 得到唯一的光滑向量丛结构。依 <a class="pn-xlink" data-xlink="def.pullback-bundle" href="def.pullback-bundle.html" title="拉回丛">拉回丛</a> 的局部平凡化与逆公式，这些局部平凡化原本就是子空间拓扑下的同胚，故所得拓扑不变。在任一光滑丛结构中，指定标架光滑等价于对应坐标平凡化光滑：与任一光滑平凡化比较，变换矩阵的列是该标架的光滑分量，矩阵处处可逆；由 <a class="pn-xlink" data-xlink="lem.matrix-inverse-regularity" href="lem.matrix-inverse-regularity.html" title="可逆矩阵取逆的连续性与光滑性">可逆矩阵取逆的连续性与光滑性</a>，逆矩阵亦光滑。因此唯一性也可表述为诱导标架光滑。</p><p>对于复合，<span class="mx">$h^*(f^*E)$</span> 中元素 <span class="mx">$(y,(h(y),e))$</span> 对应于 <span class="mx">$(f\circ h)^*E$</span> 中 <span class="mx">$(y,e)$</span>；该对应与其逆在诱导局部平凡化下都写成 <span class="mx">$(y,v)\mapsto(y,v)$</span>，故是光滑丛同构。恒等映射情形由 <span class="mx">$(p,e)\mapsto e$</span> 及其逆同理。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">33</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.pullback-smoothmap">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pullback-forms.html">拉回（开集间）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回形式沿<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-ode-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.smooth-autonomous-ode.html">光滑自治方程的初值问题</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>欧氏<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>视为光滑流形，解映射要求联合光滑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-diff-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.differential-map.html">切映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>映射光滑保证代表曲线复合后可微，从而能由像曲线的速度定义微分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-smooth-map-liegroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.lie-group.html">Lie 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>乘法与取逆都要求是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-diff-rule-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>在中间<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>下可用欧氏空间的链式法则。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-bundle-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tangent-bundle-smooth.html">切丛的光滑结构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>检验<a class="pn-xlink" data-xlink="def.tangent-bundle" href="def.tangent-bundle.html" title="切丛">切丛</a><a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>间的过渡及自然投影在局部坐标中光滑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q27-smooth-local-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.smooth-map-local-composition.html">光滑映射的局部判据与复合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>须检验<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>在坐标下的光滑性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.related-fields-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.related-vector-fields.html">相关向量场</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>沿一个<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>比较，推前要求该映射是微分同胚。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-field-derivation-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="prop.vector-field-derivation.html">光滑向量场与导子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>导子的定义域和值域都是流形上的光滑函数组成的实代数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lie-inverse-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lie-inverse-smooth.html">取逆映射的光滑性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只假定乘法在图卡中光滑，所要推出的是取逆也光滑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.smooth-pu-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-partition-unity.html">光滑单位分解的从属条件</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在无边的坐标域内使用通常的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑实值函数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-21-change-of-variables-manifold-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.change-of-variables-manifold.html">流形上的换元公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>换元要求微分同胚。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-3-smooth-singular-complex-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-singular-complex.html">光滑奇异单形链</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单形局部光滑延拓。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-homdiff-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lie-group-hom-differential.html">Lie 群同态的微分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同态还须是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>，末句的局部微分同胚也按流形间的光滑映射理解。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-integration-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lie-hom-integration.html">Lie 代数同态的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$F$</span> 须光滑，它在单位元处的微分才有定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-max-diffeo">
+  <div class="edge-line"><span class="edge-head"><a href="thm.maximal-flow.html">极大流定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正、反时间映射是互逆的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-pull-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-pullback.html">张量场的拉回</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>纯协变情形只要求映射光滑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-r2-curve-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-curve.html">积分曲线</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>曲线是从开<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>到流形的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lens-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lens-space-smooth-manifold.html">透镜空间的光滑结构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑结构由商映射是局部微分同胚这一条件唯一确定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-manifold-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群元素的作用光滑，商映射是局部微分同胚。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.smooth-map-to-pullback-form-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.pullback-form-manifold.html">流形上微分形式的拉回</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑性使 <span class="mx">$dF_p$</span> 可将各个切向量送到目标点，供形式逐个取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-fb-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.fiber-bundle.html">纤维丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\pi$</span> 与每个 <span class="mx">$\Phi$</span> 都要求光滑，丛才是一个光滑对象而不是拓扑对象。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sm-immersion">
+  <div class="edge-line"><span class="edge-head"><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Lagrange 浸入与 Lagrange 嵌入都是流形之间的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>，再各加条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-boundary-manifold-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.boundary-manifold.html">带边流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>边界图卡之间的换卡映射必须光滑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-vector-bundle-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle.html">向量丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑向量丛的投影与<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>均为<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-bundle-section-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.bundle-section.html">丛的截面</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>截面要求「挑得<strong>光滑</strong>」—— 截面是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a> <span class="mx">$s : B \to E$</span> 且 <span class="mx">$\pi \circ s = \mathrm{id}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.manifold-immersion-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.manifold-immersion.html">流形间的浸入与淹没</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>浸入、淹没与嵌入都是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>，再对各点的微分加条件。局部微分同胚还要求局部逆映射光滑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.submanifold-structure-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.embedded-submanifold-structure.html">嵌入子流形的光滑结构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取值在子流形中的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>，作为到子流形的映射仍光滑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.regular-value-manifold-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.regular-value-manifold.html">流形映射的正则值</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所考察的是两个光滑流形之间的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bundle-morphism-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle-morphism.html">向量丛同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>之间的同态要求是总空间之间的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-bundle-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.pullback-bundle.html">拉回丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑情形沿底流形之间的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.smooth-partition-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.smooth-partition-unity.html">光滑单位分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>无边情形使用通常的光滑函数。边界点的条件见<a class="pn-xlink" data-xlink="def.boundary-manifold" href="def.boundary-manifold.html" title="带边流形">带边流形</a>的局部延拓约定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q27-pullback-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pullback-bundle-smooth.html">拉回丛的光滑结构与复合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑性保证原<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>与拉回映射的复合仍光滑。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mf-smoothmanifold-smoothmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-manifold.html">光滑流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑映射的定义要下到卡里，而「哪些卡算数」由光滑结构指定；没有光滑结构就没有局部表示可言。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-smooth-map-partial-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.partial-derivative.html">偏导数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑映射要求坐标表示具有各阶连续<a class="pn-xlink" data-xlink="def.partial-derivative" href="def.partial-derivative.html" title="偏导数">偏导数</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>L. W. Tu, An Introduction to Manifolds, 2nd ed. (Universitext), §§6.1–6.2</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">72 个</span></h2><ul class="sibs"><li><a href="def.topological-manifold-with-boundary.html">带边拓扑流形</a><span class="lay">layer 9</span></li><li><a href="def.invariant-polynomial.html">不变多项式</a><span class="lay">layer 10</span></li><li><a href="def.manifold-chart.html">图卡</a><span class="lay">layer 19</span></li><li><a href="def.topological-manifold.html">拓扑流形</a><span class="lay">layer 19</span></li><li><a href="prop.maximal-atlas.html">极大图册</a><span class="lay">layer 20</span></li><li><a href="def.embedded-submanifold.html">嵌入子流形</a><span class="lay">layer 21</span></li><li><a href="def.local-trivialization.html">局部平凡化</a><span class="lay">layer 21</span></li><li><a href="def.topological-fiber-bundle.html">拓扑纤维丛</a><span class="lay">layer 22</span></li><li><a href="def.topological-vector-bundle.html">拓扑向量丛</a><span class="lay">layer 23</span></li><li><a href="def.unit-sphere.html">单位球面</a><span class="lay">layer 23</span></li><li><a href="def.continuous-bundle-section.html">丛的连续截面</a><span class="lay">layer 24</span></li><li><a href="def.topological-bundle-operations.html">拓扑向量丛的逐纤维运算</a><span class="lay">layer 24</span></li><li><a href="def.transition-function.html">转移函数</a><span class="lay">layer 24</span></li><li><a href="prop.sphere-atlas.html">球面的球极图册</a><span class="lay">layer 24</span></li><li><a href="def.complexified-bundle.html">复化丛</a><span class="lay">layer 25</span></li><li><a href="def.oriented-vector-bundle.html">定向向量丛</a><span class="lay">layer 25</span></li><li><a href="def.boundary-manifold.html">带边流形</a><span class="lay">layer 26</span></li><li><a href="def.fiber-bundle.html">纤维丛</a><span class="lay">layer 26</span></li><li><a href="def.tangent-bundle.html">切丛</a><span class="lay">layer 26</span></li><li><a href="prop.complex-bundle-real-orientation.html">复向量丛的复定向良定义</a><span class="lay">layer 26</span></li><li><a href="prop.sphere-connected.html">单位球面的连通性</a><span class="lay">layer 26</span></li><li><a href="prop.topological-bundle-operations.html">逐纤维运算的连续换图</a><span class="lay">layer 26</span></li><li><a href="def.smooth-partition-unity.html">光滑单位分解的从属条件</a><span class="lay">layer 27</span></li><li><a href="def.tangent-space-with-boundary.html">切空间（含边界点）</a><span class="lay">layer 27</span></li><li><a href="def.vector-bundle.html">向量丛</a><span class="lay">layer 27</span></li><li><a href="def.bundle-operations.html">向量丛的逐纤维运算</a><span class="lay">layer 28</span></li><li><a href="def.bundle-section.html">丛的截面</a><span class="lay">layer 28</span></li><li><a href="def.cotangent-bundle.html">余切丛</a><span class="lay">layer 28</span></li><li><a href="def.manifold-immersion.html">流形间的浸入与淹没</a><span class="lay">layer 28</span></li><li><a href="def.orientable-manifold.html">可定向流形</a><span class="lay">layer 28</span></li><li><a href="def.pullback-bundle.html">拉回丛</a><span class="lay">layer 28</span></li><li><a href="def.regular-value-manifold.html">流形映射的正则值</a><span class="lay">layer 28</span></li><li><a href="def.vector-bundle-morphism.html">向量丛同态</a><span class="lay">layer 28</span></li><li><a href="prop.smooth-map-local-composition.html">光滑映射的局部判据与复合</a><span class="lay">layer 28</span></li><li><a href="def.boundary-orientation.html">边界的诱导定向</a><span class="lay">layer 29</span></li><li><a href="def.fiber-metric.html">纤维度量</a><span class="lay">layer 29</span></li><li><a href="def.immersed-submanifold.html">浸入子流形</a><span class="lay">layer 29</span></li><li><a href="def.parallelizable-manifold.html">可平行化流形</a><span class="lay">layer 29</span></li><li><a href="prop.bundle-isomorphism-criterion.html">丛同构的逐纤维判据</a><span class="lay">layer 29</span></li><li><a href="prop.sphere-compact.html">单位球面的闭性与紧性</a><span class="lay">layer 29</span></li><li><a href="def.euler-class.html">Euler 类</a><span class="lay">layer 30</span></li><li><a href="def.stiefel-whitney-class.html">Stiefel–Whitney 类</a><span class="lay">layer 30</span></li><li><a href="prop.bundle-section-frame.html">整体标架判据</a><span class="lay">layer 30</span></li><li><a href="def.pontryagin-class.html">Pontryagin 类</a><span class="lay">layer 31</span></li><li><a href="prop.euler-class-properties.html">Euler 类的基本性质</a><span class="lay">layer 31</span></li><li><a href="prop.invariance-of-dimension.html">维数不变性</a><span class="lay">layer 32</span></li><li><a href="prop.topological-manifold-boundary.html">带边拓扑流形的内在边界</a><span class="lay">layer 32</span></li><li><a href="thm.smooth-partition-unity.html">光滑单位分解</a><span class="lay">layer 33</span></li><li><a href="prop.bundle-metric.html">纤维度量的存在性</a><span class="lay">layer 34</span></li><li><a href="prop.volume-form-orientation.html">体积与定向</a><span class="lay">layer 34</span></li><li><a href="prop.orientable-iff-w1.html">定向与 w1 消失</a><span class="lay">layer 35</span></li><li><a href="prop.parallelizable-criterion.html">可平行化的判据</a><span class="lay">layer 35</span></li><li><a href="lem.bundle-structure-from-trivializations.html">由局部纤维坐标构造向量丛</a><span class="lay">layer 36</span></li><li><a href="prop.tangent-space-boundary-coordinates.html">带边切空间的坐标刻画</a><span class="lay">layer 36</span></li><li><a href="ex.s1-tangent-bundle.html">圆的切丛是平凡丛</a><span class="lay">layer 37</span></li><li><a href="prop.immersion-local-form.html">浸入与淹没的局部标准形</a><span class="lay">layer 37</span></li><li><a href="prop.manifold-boundary.html">边界的流形结构</a><span class="lay">layer 37</span></li><li><a href="prop.manifold-orientation-atlas.html">定向的图册判据</a><span class="lay">layer 37</span></li><li><a href="prop.pullback-bundle-smooth.html">拉回丛的光滑结构与复合</a><span class="lay">layer 37</span></li><li><a href="prop.sphere-manifold.html">单位球面的流形结构</a><span class="lay">layer 37</span></li><li><a href="prop.tangent-bundle-smooth.html">切丛的光滑结构</a><span class="lay">layer 37</span></li><li><a href="thm.hairy-ball.html">毛球定理</a><span class="lay">layer 37</span></li><li><a href="prop.boundary-orientation.html">诱导定向的良定义性</a><span class="lay">layer 38</span></li><li><a href="prop.bundle-operations-smooth.html">丛运算的光滑结构</a><span class="lay">layer 38</span></li><li><a href="prop.embedded-submanifold-structure.html">嵌入子流形的光滑结构</a><span class="lay">layer 38</span></li><li><a href="prop.complexification-decomposition.html">复化丛的分解</a><span class="lay">layer 39</span></li><li><a href="prop.cotangent-bundle-smooth.html">余切丛的换卡公式</a><span class="lay">layer 39</span></li><li><a href="prop.matrix-conjugation-invariants.html">共轭不变多项式的生成元</a><span class="lay">layer 39</span></li><li><a href="thm.regular-value-manifold.html">流形间映射的正则值定理</a><span class="lay">layer 39</span></li><li><a href="prop.real-complexification-classes.html">复化丛的陈类与 Pontryagin 类</a><span class="lay">layer 40</span></li><li><a href="prop.euler-pfaffian.html">Euler 类的 Pfaffian 公式</a><span class="lay">layer 44</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.smooth-map">在星图里打开「光滑映射」</a>　·　
+      <a href="../browse/diffgeom.manifold.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.smooth-map.md">Markdown 原文</a>　·　
+      <a href="def.smooth-map.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.smooth-map</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

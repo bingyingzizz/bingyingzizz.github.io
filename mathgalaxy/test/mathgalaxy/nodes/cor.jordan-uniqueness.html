@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jordan 块的唯一性与计数（uniqueness of the Jordan form） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A 的特征多项式在底域分裂。对每个特征值 λ 记 dk=dimker(A-λ I)^k ， d0=0 。对每个整数 k≥1 ，对应于 λ 的大小至少为 k 的 Jordan 块有 dk-dk-1 个，大小恰为 k 的有 2dk-dk-1-dk+1 个。两个特征多项式均分裂的矩阵相似，当且仅当各特征值对应的块大… · English: uniqueness of the Jordan form">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.jordan-uniqueness.html">
+<link rel="alternate" type="text/markdown" href="cor.jordan-uniqueness.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="cor.jordan-uniqueness.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="cor.jordan-uniqueness.en.html">
+<link rel="alternate" hreflang="zh-CN" href="cor.jordan-uniqueness.html">
+<link rel="alternate" hreflang="x-default" href="cor.jordan-uniqueness.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Jordan 块的唯一性与计数（uniqueness of the Jordan form） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A 的特征多项式在底域分裂。对每个特征值 λ 记 dk=dimker(A-λ I)^k ， d0=0 。对每个整数 k≥1 ，对应于 λ 的大小至少为 k 的 Jordan 块有 dk-dk-1 个，大小恰为 k 的有 2dk-dk-1-dk+1 个。两个特征多项式均分裂的矩阵相似，当且仅当各特征值对应的块大… · English: uniqueness of the Jordan form">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.jordan-uniqueness.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.jordan-uniqueness.html#concept","name":"Jordan 型的唯一性","alternateName":"uniqueness of the Jordan form","description":"设 A 的特征多项式在底域分裂。对每个特征值 λ 记 dk=dimker(A-λ I)^k ， d0=0 。对每个整数 k≥1 ，对应于 λ 的大小至少为 k 的 Jordan 块有 dk-dk-1 个，大小恰为 k 的有 2dk-dk-1-dk+1 个。两个特征多项式均分裂的矩阵相似，当且仅当各特征值对应的块大…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.jordan-uniqueness.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"推论, 线性代数, 谱, 标准形"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"Jordan 型的唯一性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.jordan-uniqueness.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">Jordan 型的唯一性</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="cor.jordan-uniqueness.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Jordan 型的唯一性<span class="en" lang="en">uniqueness of the Jordan form</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=cor.jordan-uniqueness">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="cor.jordan-uniqueness.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Jordan 块的唯一性与计数</p>
+    <ul class="facts"><li>推论</li><li>依赖深度 layer 34</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
+    <p class="idline"><code>cor.jordan-uniqueness</code> · 推论 · 线性代数 · 谱 · 标准形</p>
+    <p class="aka"><span class="aka-k">又称</span>Jordan 型的唯一性<span class="aka-s">·</span>若尔当型唯一性</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>在底域分裂。对每个<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a> <span class="mx">$\lambda$</span> 记 <span class="mx">$d_k=\dim\ker(A-\lambda I)^k$</span>，<span class="mx">$d_0=0$</span>。对每个<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$k\ge1$</span>，对应于 <span class="mx">$\lambda$</span> 的大小至少为 <span class="mx">$k$</span> 的 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块">Jordan 块</a>有 <span class="mx">$d_k-d_{k-1}$</span> 个，大小恰为 <span class="mx">$k$</span> 的有 <span class="mx">$2d_k-d_{k-1}-d_{k+1}$</span> 个。两个特征多项式均分裂的矩阵<a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>，当且仅当各特征值对应的块大小与重数都相同。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.jordan-block.html">Jordan 块</a></section>
+<section class="sec notes"><h2>说明</h2><p>取 <span class="mx">$k=1$</span> 可见，对应于一个<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的块总数就是<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">几何重数</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Suppose the characteristic polynomial of <span class="mx">$A$</span> splits over the base field. For each <a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvalue</a> <span class="mx">$\lambda$</span> write <span class="mx">$d_k=\dim\ker(A-\lambda I)^k$</span>, <span class="mx">$d_0=0$</span>. For every integer <span class="mx">$k\ge1$</span>, there are <span class="mx">$d_k-d_{k-1}$</span> Jordan blocks for <span class="mx">$\lambda$</span> of size at least <span class="mx">$k$</span> and <span class="mx">$2d_k-d_{k-1}-d_{k+1}$</span> of size exactly <span class="mx">$k$</span>. Two matrices with split characteristic polynomials are similar if and only if the block sizes and multiplicities for every eigenvalue agree.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Setting <span class="mx">$k=1$</span> shows that the total number of blocks for an <a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvalue</a> equals its <a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.en.html" title="Eigenspace">geometric multiplicity</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.jordan-uniqueness">
+  <div class="edge-line"><span class="edge-head"><a href="thm.jordan-canonical-form.html">Jordan 标准形</a>、<a href="thm.change-of-basis.html">基变换与相似</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.jordan-uniqueness.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐块计算核维数的相邻差</div>
+<div data-conclusion="cor.jordan-uniqueness"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>在底域分裂。对每个<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a> <span class="mx">$\lambda$</span> 记 <span class="mx">$d_k=\dim\ker(A-\lambda I)^k$</span>，<span class="mx">$d_0=0$</span>。对每个<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$k\ge1$</span>，对应于 <span class="mx">$\lambda$</span> 的大小至少为 <span class="mx">$k$</span> 的 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块">Jordan 块</a>有 <span class="mx">$d_k-d_{k-1}$</span> 个，大小恰为 <span class="mx">$k$</span> 的有 <span class="mx">$2d_k-d_{k-1}-d_{k+1}$</span> 个。两个特征多项式均分裂的矩阵<a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>，当且仅当各特征值对应的块大小与重数都相同。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.jordan-canonical-form" href="thm.jordan-canonical-form.html" title="Jordan 标准形">Jordan 标准形定理</a>选取分块基。换基时 <span class="mx">$(A-\lambda I)^k$</span> 也按同一矩阵共轭，故它的核经坐标变换同构，维数不变。</p><p>在大小为 <span class="mx">$s$</span> 的 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块"><span class="mx">$J_s(\lambda)$</span></a> 中，减去 <span class="mx">$\lambda I$</span> 就是沿链向前移一位，故第 <span class="mx">$k$</span> 次幂的核由前 <span class="mx">$\min(k,s)$</span> 个向量张成。其他<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的块减去 <span class="mx">$\lambda I$</span> 后<a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角</a>且对角元非零，从最后一行向上回代可知核为零，各次幂也无核。各块独立，所以 <span class="mx">$d_k-d_{k-1}$</span> 恰好数出 <span class="mx">$s\ge k$</span> 的块。再减去下一项差就得到大小恰为 <span class="mx">$k$</span> 的块数。</p><p><a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似矩阵</a>的这些计数相同。反之，块数据相同时重排各链即可得到同一矩阵，由<a class="pn-xlink" data-xlink="thm.change-of-basis" href="thm.change-of-basis.html" title="基变换与相似">换基定理</a>得原矩阵<a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>。</p></div>
+  <div class="edge-note"><p>核维数的一阶差分给出大小至少为 <span class="mx">$k$</span> 的块数。相邻两个这样的计数之差给出大小恰为 <span class="mx">$k$</span> 的块数。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-cor-jordan-uniqueness">
+  <div class="edge-line"><span class="edge-head"><a href="def.eigenvalue.html">特征值与特征向量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对每个<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>分别计数相应的块。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-jordan-uniqueness">
+  <div class="edge-line"><span class="edge-head"><a href="def.kernel-image-vs.html">线性映射的核</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐次幂的核维数之差确定达到相应长度的链数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.similarity-for-jordan-uniqueness">
+  <div class="edge-line"><span class="edge-head"><a href="def.similarity.html">相似</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>换基保持各次幂的核维数，因而保持块型。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.jordan-block-for-jordan-uniqueness">
+  <div class="edge-line"><span class="edge-head"><a href="def.jordan-block.html">Jordan 块</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>需要确定每种<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>和块长对应的块数。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 8.44–8.46, §8C Exercise 13 (number of nilpotent blocks)</li><li>Hoffman and Kunze, Linear Algebra, 2nd ed., §§6.8, 7.3</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.trace.html">迹</a><span class="lay">layer 9</span></li><li><a href="def.companion-matrix.html">友矩阵</a><span class="lay">layer 10</span></li><li><a href="def.cyclic-subspace.html">循环子空间</a><span class="lay">layer 10</span></li><li><a href="def.eigenvalue.html">特征值与特征向量</a><span class="lay">layer 10</span></li><li><a href="def.jordan-block.html">Jordan 块</a><span class="lay">layer 10</span></li><li><a href="def.minimal-poly.html">极小多项式</a><span class="lay">layer 10</span></li><li><a href="def.nilpotent.html">幂零</a><span class="lay">layer 10</span></li><li><a href="def.char-poly.html">特征多项式</a><span class="lay">layer 11</span></li><li><a href="def.invariant-subspace.html">不变子空间</a><span class="lay">layer 11</span></li><li><a href="def.similarity.html">相似</a><span class="lay">layer 11</span></li><li><a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a><span class="lay">layer 11</span></li><li><a href="def.eigenspace.html">特征子空间</a><span class="lay">layer 12</span></li><li><a href="def.invariant-factor.html">Smith 标准形与不变因子</a><span class="lay">layer 12</span></li><li><a href="prop.eigenline.html">特征向量与不变直线</a><span class="lay">layer 12</span></li><li><a href="def.diagonalizable.html">可对角化</a><span class="lay">layer 13</span></li><li><a href="def.elementary-divisor.html">初等因子（矩阵）</a><span class="lay">layer 13</span></li><li><a href="def.generalized-eigenvector.html">广义特征向量</a><span class="lay">layer 13</span></li><li><a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a><span class="lay">layer 21</span></li><li><a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a><span class="lay">layer 21</span></li><li><a href="thm.cayley-hamilton.html">Cayley–Hamilton 定理</a><span class="lay">layer 22</span></li><li><a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a><span class="lay">layer 23</span></li><li><a href="cor.pid-elementary-divisor-form.html">PID 上有限生成模的初等因子形式</a><span class="lay">layer 24</span></li><li><a href="prop.char-poly-basic.html">特征多项式的系数与根</a><span class="lay">layer 28</span></li><li><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a><span class="lay">layer 29</span></li><li><a href="prop.operator-presentation.html">算子模的表示矩阵与不变因子</a><span class="lay">layer 29</span></li><li><a href="prop.cyclic-annihilator.html">循环子空间的基与向量零化理想</a><span class="lay">layer 30</span></li><li><a href="prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a><span class="lay">layer 30</span></li><li><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a><span class="lay">layer 30</span></li><li><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a><span class="lay">layer 30</span></li><li><a href="prop.similar-minimal.html">相似矩阵有相同的极小多项式</a><span class="lay">layer 30</span></li><li><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a><span class="lay">layer 30</span></li><li><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a><span class="lay">layer 31</span></li><li><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a><span class="lay">layer 31</span></li><li><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a><span class="lay">layer 31</span></li><li><a href="prop.trace-contraction.html">一上一下两个指标的缩并与迹</a><span class="lay">layer 31</span></li><li><a href="thm.diagonalizable.html">可对角化判据</a><span class="lay">layer 31</span></li><li><a href="thm.primary-decomposition.html">根子空间分解</a><span class="lay">layer 32</span></li><li><a href="thm.rational-canonical-form.html">有理标准形</a><span class="lay">layer 32</span></li><li><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a><span class="lay">layer 33</span></li><li><a href="thm.jordan-canonical-form.html">Jordan 标准形</a><span class="lay">layer 33</span></li><li><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a><span class="lay">layer 34</span></li><li><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=cor.jordan-uniqueness">在星图里打开「Jordan 型的唯一性」</a>　·　
+      <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="cor.jordan-uniqueness.md">Markdown 原文</a>　·　
+      <a href="cor.jordan-uniqueness.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>cor.jordan-uniqueness</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

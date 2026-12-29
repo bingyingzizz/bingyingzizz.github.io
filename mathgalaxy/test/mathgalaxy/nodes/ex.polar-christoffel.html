@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>极坐标下三个非零 Christoffel 符号（Christoffel symbols in polar coordinates） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在 ℝ^2∖{0} 上局部取极坐标 (r, φ) ，度量为 g = dr^2 + r^2 dφ^2 。取该度量的 Levi-Civita 联络，则 Christoffel 符号只有三个非零： Γ^rφφ = -r, Γ^φrφ = Γ^φφ r = (1)/(r). · English: Christoffel symbols in polar coordinates">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.polar-christoffel.html">
+<link rel="alternate" type="text/markdown" href="ex.polar-christoffel.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="ex.polar-christoffel.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="ex.polar-christoffel.en.html">
+<link rel="alternate" hreflang="zh-CN" href="ex.polar-christoffel.html">
+<link rel="alternate" hreflang="x-default" href="ex.polar-christoffel.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="极坐标下三个非零 Christoffel 符号（Christoffel symbols in polar coordinates） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在 ℝ^2∖{0} 上局部取极坐标 (r, φ) ，度量为 g = dr^2 + r^2 dφ^2 。取该度量的 Levi-Civita 联络，则 Christoffel 符号只有三个非零： Γ^rφφ = -r, Γ^φrφ = Γ^φφ r = (1)/(r). · English: Christoffel symbols in polar coordinates">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.polar-christoffel.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.polar-christoffel.html#concept","name":"极坐标的 Christoffel 符号","alternateName":"Christoffel symbols in polar coordinates","description":"在 ℝ^2∖{0} 上局部取极坐标 (r, φ) ，度量为 g = dr^2 + r^2 dφ^2 。取该度量的 Levi-Civita 联络，则 Christoffel 符号只有三个非零： Γ^rφφ = -r, Γ^φrφ = Γ^φφ r = (1)/(r).","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.polar-christoffel.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"例, 微分几何, 联络, 极坐标"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"内蕴几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html"},{"@type":"ListItem","position":4,"name":"极坐标的 Christoffel 符号","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.polar-christoffel.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html">内蕴几何</a><span class="sep">›</span><span aria-current="page">极坐标的 Christoffel 符号</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="ex.polar-christoffel.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>极坐标的 Christoffel 符号<span class="en" lang="en">Christoffel symbols in polar coordinates</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=ex.polar-christoffel">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="ex.polar-christoffel.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">极坐标下三个非零 Christoffel 符号</p>
+    <ul class="facts"><li>例</li><li>依赖深度 layer 34</li><li>微分几何</li><li>geometry</li><li>内蕴几何</li></ul>
+    <p class="idline"><code>ex.polar-christoffel</code> · 例 · 微分几何 · 联络 · 极坐标</p>
+    <p class="aka"><span class="aka-k">又称</span>极坐标的 Christoffel 符号</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>在 <span class="mx">$\mathbb{R}^{2}\setminus\{0\}$</span> 上局部取极坐标 <span class="mx">$(r, \varphi)$</span>，度量为 <span class="mx">$g = \mathrm{d}r^{2} + r^{2}\,\mathrm{d}\varphi^{2}$</span>。取该度量的 <a class="pn-xlink" data-xlink="def.levi-civita-connection" href="def.levi-civita-connection.html" title="Levi-Civita 联络">Levi-Civita 联络</a>，则 <a class="pn-xlink" data-xlink="def.christoffel-symbol" href="def.christoffel-symbol.html" title="Christoffel 符号">Christoffel 符号</a>只有三个非零：</p><div class="mx mx-d">$$\Gamma^{r}_{\varphi\varphi} = -r, \qquad \Gamma^{\varphi}_{r\varphi} = \Gamma^{\varphi}_{\varphi r} = \frac{1}{r}.$$</div>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.christoffel-symbol.html">Christoffel 符号</a></section>
+<section class="sec notes"><h2>说明</h2><p>按 <a class="pn-xlink" data-xlink="def.curvature-tensor" href="def.curvature-tensor.html" title="Riemann 曲率张量">Riemann 曲率张量</a> 的下标顺序，<span class="mx">$R^r_{r\varphi\varphi}=\partial_r(-r)-\Gamma^r_{\varphi\varphi}\Gamma^\varphi_{r\varphi}=-1+1=0$</span>。非零联络系数与平坦性相容。</p><p><a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.html" title="测地线">测地线</a> 的方程化为 <span class="mx">$\ddot r-r\dot\varphi^2=0$</span> 和 <span class="mx">$r\ddot\varphi+2\dot r\dot\varphi=0$</span>。故 <span class="mx">$z=r e^{i\varphi}$</span> 满足 <span class="mx">$\ddot z=e^{i\varphi}(\ddot r-r\dot\varphi^2+i(r\ddot\varphi+2\dot r\dot\varphi))=0$</span>，即直角坐标下作匀速直线运动或静止。原点处角坐标无定义。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>On <span class="mx">$\mathbb{R}^{2}\setminus\{0\}$</span> choose local polar coordinates <span class="mx">$(r, \varphi)$</span> with metric <span class="mx">$g = \mathrm{d}r^{2} + r^{2}\,\mathrm{d}\varphi^{2}$</span>. For the <a class="pn-xlink" data-xlink="def.levi-civita-connection" href="def.levi-civita-connection.en.html" title="Levi-Civita connection">Levi-Civita connection</a> of this metric, precisely three <a class="pn-xlink" data-xlink="def.christoffel-symbol" href="def.christoffel-symbol.en.html" title="Christoffel Symbols">Christoffel symbols</a> are nonzero, namely</p><div class="mx mx-d">$$\Gamma^{r}_{\varphi\varphi} = -r, \qquad \Gamma^{\varphi}_{r\varphi} = \Gamma^{\varphi}_{\varphi r} = \frac{1}{r}.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>With the index order of <a class="pn-xlink" data-xlink="def.curvature-tensor" href="def.curvature-tensor.en.html" title="Riemann Tensor">Riemann Tensor</a>, we have <span class="mx">$R^r_{r\varphi\varphi}=\partial_r(-r)-\Gamma^r_{\varphi\varphi}\Gamma^\varphi_{r\varphi}=-1+1=0$</span>. Nonzero connection coefficients are compatible with flatness.</p><p>The equations in <a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.en.html" title="Geodesic">Geodesic</a> reduce to <span class="mx">$\ddot r-r\dot\varphi^2=0$</span> and <span class="mx">$r\ddot\varphi+2\dot r\dot\varphi=0$</span>. Thus <span class="mx">$z=r e^{i\varphi}$</span> satisfies <span class="mx">$\ddot z=e^{i\varphi}(\ddot r-r\dot\varphi^2+i(r\ddot\varphi+2\dot r\dot\varphi))=0$</span>, giving either straight-line motion at constant speed or rest in Cartesian coordinates. The angular coordinate is undefined at the origin.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.polar-christoffel-computation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.levi-civita-christoffel-formula.html">Levi-Civita 联络的 Christoffel 公式</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><a class="edge-perma" href="../proofs/imp.polar-christoffel-computation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把极坐标度量代入 Levi-Civita 联络公式</div>
+<div data-conclusion="ex.polar-christoffel"><strong>结论</strong><div lang="zh-CN"><p>在 <span class="mx">$\mathbb{R}^{2}\setminus\{0\}$</span> 上局部取极坐标 <span class="mx">$(r, \varphi)$</span>，度量为 <span class="mx">$g = \mathrm{d}r^{2} + r^{2}\,\mathrm{d}\varphi^{2}$</span>。取该度量的 <a class="pn-xlink" data-xlink="def.levi-civita-connection" href="def.levi-civita-connection.html" title="Levi-Civita 联络">Levi-Civita 联络</a>，则 <a class="pn-xlink" data-xlink="def.christoffel-symbol" href="def.christoffel-symbol.html" title="Christoffel 符号">Christoffel 符号</a>只有三个非零：</p><div class="mx mx-d">$$\Gamma^{r}_{\varphi\varphi} = -r, \qquad \Gamma^{\varphi}_{r\varphi} = \Gamma^{\varphi}_{\varphi r} = \frac{1}{r}.$$</div></div></div>
+  <div class="proof"><p>所用联络为该黎曼度量的 <a class="pn-xlink" data-xlink="def.levi-civita-connection" href="def.levi-civita-connection.html" title="Levi-Civita 联络">Levi-Civita 联络</a>。在 <span class="mx">$r&gt;0$</span> 的局部坐标中，<a class="pn-xlink" data-xlink="def.riemannian-metric" href="def.riemannian-metric.html" title="Riemann 度量">度量矩阵</a>为 <span class="mx">$\operatorname{diag}(1,r^2)$</span>，<a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">逆矩阵</a>为 <span class="mx">$\operatorname{diag}(1,r^{-2})$</span>。代入 <a class="pn-xlink" data-xlink="prop.levi-civita-christoffel-formula" href="prop.levi-civita-christoffel-formula.html" title="Levi-Civita 联络的 Christoffel 公式">Levi-Civita 联络的 Christoffel 公式</a> 时，只有 <span class="mx" data-mg-linked-tex="\href{def.partial-derivative.html}{\partial_r} g_{\varphi\varphi}=2r" data-mg-part-links="[{&quot;href&quot;:&quot;def.partial-derivative.html&quot;,&quot;target&quot;:&quot;def.partial-derivative&quot;}]">$\partial_r g_{\varphi\varphi}=2r$</span> 非零，故 <span class="mx" data-mg-linked-tex="\href{def.christoffel-symbol.html}{\Gamma^r_{\varphi\varphi}}=-r" data-mg-part-links="[{&quot;href&quot;:&quot;def.christoffel-symbol.html&quot;,&quot;target&quot;:&quot;def.christoffel-symbol&quot;}]">$\Gamma^r_{\varphi\varphi}=-r$</span>，而两个混合项均为 <span class="mx">$r^{-2}(2r)/2=1/r$</span>。</p><p>其他度量分量均为常数或恒零，且唯一非零导数是所列的径向导数。代入公式，除 <span class="mx" data-mg-linked-tex="\href{def.christoffel-symbol.html}{\Gamma^r_{\varphi\varphi}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.christoffel-symbol.html&quot;,&quot;target&quot;:&quot;def.christoffel-symbol&quot;}]">$\Gamma^r_{\varphi\varphi}$</span>、<span class="mx" data-mg-linked-tex="\href{def.christoffel-symbol.html}{\Gamma^\varphi_{r\varphi}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.christoffel-symbol.html&quot;,&quot;target&quot;:&quot;def.christoffel-symbol&quot;}]">$\Gamma^\varphi_{r\varphi}$</span>、<span class="mx" data-mg-linked-tex="\href{def.christoffel-symbol.html}{\Gamma^\varphi_{\varphi r}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.christoffel-symbol.html&quot;,&quot;target&quot;:&quot;def.christoffel-symbol&quot;}]">$\Gamma^\varphi_{\varphi r}$</span> 外，其余各系数均为零。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.curvature-tensor-polar-christoffel">
+  <div class="edge-line"><span class="edge-head"><a href="def.curvature-tensor.html">Riemann 曲率张量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>计算曲率分量时须同时计入联络系数的偏导项和乘积项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.polar-christoffel">
+  <div class="edge-line"><span class="edge-head"><a href="def.christoffel-symbol.html">Christoffel 符号</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>本例的 <span class="mx">$\Gamma^{k}_{ij}$</span> 是联络在给定极坐标系中的坐标系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.polar-geodesic">
+  <div class="edge-line"><span class="edge-head"><a href="def.geodesic.html">测地线</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>注里用<a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.html" title="测地线">测地线</a>方程检验「直线仍是直线」，用到测地线的定义（<span class="mx">$\ddot\gamma + \Gamma(\dot\gamma,\dot\gamma) = 0$</span>）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.polar-christoffel-levi-civita">
+  <div class="edge-line"><span class="edge-head"><a href="def.levi-civita-connection.html">Levi-Civita 联络</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>本例的 <a class="pn-xlink" data-xlink="def.christoffel-symbol" href="def.christoffel-symbol.html" title="Christoffel 符号">Christoffel 符号</a>取自给定欧氏极坐标度量的 <a class="pn-xlink" data-xlink="def.levi-civita-connection" href="def.levi-civita-connection.html" title="Levi-Civita 联络">Levi-Civita 联络</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>do Carmo, Riemannian Geometry, Ch. 2（极坐标的例子）</li><li>C. Hirata, A Worked Example: Vector Calculus in Polar Coordinates, §I.A, equations (1)–(6), p. 1, https://www.tapir.caltech.edu/~chirata/ph236/sup01.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.smooth-manifold.html">光滑流形</a><span class="lay">layer 20</span></li><li><a href="def.tangent-space-manifold.html">切空间</a><span class="lay">layer 25</span></li><li><a href="def.affine-connection.html">仿射联络</a><span class="lay">layer 26</span></li><li><a href="def.christoffel-symbol.html">Christoffel 符号</a><span class="lay">layer 27</span></li><li><a href="def.riemannian-metric.html">Riemann 度量</a><span class="lay">layer 28</span></li><li><a href="def.curvature-tensor.html">Riemann 曲率张量</a><span class="lay">layer 29</span></li><li><a href="def.isometry-surface.html">等距</a><span class="lay">layer 29</span></li><li><a href="def.riemannian-manifold.html">黎曼流形</a><span class="lay">layer 29</span></li><li><a href="def.torsion-free-connection.html">无挠联络</a><span class="lay">layer 29</span></li><li><a href="prop.surface-induced-metric.html">浸入曲面的诱导度量</a><span class="lay">layer 29</span></li><li><a href="def.gauss-curvature.html">Gauss 曲率</a><span class="lay">layer 30</span></li><li><a href="def.intrinsic-quantity.html">内蕴量</a><span class="lay">layer 30</span></li><li><a href="def.metric-compatible-connection.html">保度量联络</a><span class="lay">layer 30</span></li><li><a href="def.ricci-curvature.html">Ricci 曲率</a><span class="lay">layer 30</span></li><li><a href="def.sectional-curvature.html">截面曲率</a><span class="lay">layer 30</span></li><li><a href="prop.curvature-tensor-symmetries.html">曲率张量的对称性</a><span class="lay">layer 30</span></li><li><a href="prop.surface-induced-connection.html">曲面的切向投影联络</a><span class="lay">layer 30</span></li><li><a href="def.integral-form.html">形式的积分</a><span class="lay">layer 31</span></li><li><a href="def.levi-civita-connection.html">Levi-Civita 联络</a><span class="lay">layer 31</span></li><li><a href="prop.ricci-surface.html">二维 Ricci 曲率</a><span class="lay">layer 31</span></li><li><a href="prop.sectional-curvature-invariance.html">截面曲率的良定义性与逐点常曲率公式</a><span class="lay">layer 31</span></li><li><a href="thm.bianchi-identity.html">Bianchi 恒等式</a><span class="lay">layer 31</span></li><li><a href="def.geodesic.html">测地线</a><span class="lay">layer 32</span></li><li><a href="prop.levi-civita-connection.html">Levi-Civita 联络存在唯一性</a><span class="lay">layer 32</span></li><li><a href="thm.schur-sectional-curvature.html">Schur 曲率引理</a><span class="lay">layer 32</span></li><li><a href="def.exponential-map.html">指数映射</a><span class="lay">layer 33</span></li><li><a href="def.geodesic-curvature.html">测地曲率</a><span class="lay">layer 33</span></li><li><a href="prop.christoffel-frame.html">标架下的联络系数</a><span class="lay">layer 33</span></li><li><a href="prop.levi-civita-christoffel-formula.html">Levi-Civita 联络的 Christoffel 公式</a><span class="lay">layer 33</span></li><li><a href="prop.curvature-split.html">曲率分解</a><span class="lay">layer 34</span></li><li><a href="prop.geodesic-existence.html">测地线的局部存在唯一性</a><span class="lay">layer 34</span></li><li><a href="thm.liouville-formula.html">Liouville 公式</a><span class="lay">layer 34</span></li><li><a href="lem.normal-coord-euclidean.html">法坐标的欧氏性</a><span class="lay">layer 35</span></li><li><a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a><span class="lay">layer 35</span></li><li><a href="ex.sphere-curvature.html">球面的曲率</a><span class="lay">layer 36</span></li><li><a href="lem.gauss-lemma.html">Gauss 引理</a><span class="lay">layer 36</span></li><li><a href="thm.regular-level-set.html">正则水平集定理</a><span class="lay">layer 36</span></li><li><a href="thm.theorema-egregium.html">绝妙定理</a><span class="lay">layer 36</span></li><li><a href="prop.geodesic-circle-length.html">小测地圆周长与曲率</a><span class="lay">layer 37</span></li><li><a href="thm.constant-gauss-curvature.html">常 Gauss 曲率曲面</a><span class="lay">layer 37</span></li><li><a href="thm.stokes.html">Stokes 定理</a><span class="lay">layer 37</span></li><li><a href="thm.gauss-bonnet.html">Gauss–Bonnet 定理</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=ex.polar-christoffel">在星图里打开「极坐标的 Christoffel 符号」</a>　·　
+      <a href="../browse/diffgeom.intrinsic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="ex.polar-christoffel.md">Markdown 原文</a>　·　
+      <a href="ex.polar-christoffel.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>ex.polar-christoffel</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

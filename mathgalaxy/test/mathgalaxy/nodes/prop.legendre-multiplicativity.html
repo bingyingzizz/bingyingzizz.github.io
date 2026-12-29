@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legendre 符号是非主实 Dirichlet 特征标（The Legendre symbol is a nonprincipal real Dirichlet character） · 数学星图 MathGalaxy</title>
+<meta name="description" content="固定奇素数 p ，记 χp(a)=((a)/(p)) 。则 χp 只依赖于 a 的模 p 剩余类，并对任意整数 a,b 满足 χp(ab)=χp(a)χp(b). 它限制到单位群时给出满群同态 χp:(mathbb Z/pmathbb Z)^×⟶{1,-1}, 核恰为所有非零平方组成的子群。因此 χp 是模 p… · English: The Legendre symbol is a nonprincipal real Dirichlet character">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-multiplicativity.html">
+<link rel="alternate" type="text/markdown" href="prop.legendre-multiplicativity.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.legendre-multiplicativity.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.legendre-multiplicativity.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.legendre-multiplicativity.html">
+<link rel="alternate" hreflang="x-default" href="prop.legendre-multiplicativity.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Legendre 符号是非主实 Dirichlet 特征标（The Legendre symbol is a nonprincipal real Dirichlet character） · 数学星图 MathGalaxy">
+<meta property="og:description" content="固定奇素数 p ，记 χp(a)=((a)/(p)) 。则 χp 只依赖于 a 的模 p 剩余类，并对任意整数 a,b 满足 χp(ab)=χp(a)χp(b). 它限制到单位群时给出满群同态 χp:(mathbb Z/pmathbb Z)^×⟶{1,-1}, 核恰为所有非零平方组成的子群。因此 χp 是模 p… · English: The Legendre symbol is a nonprincipal real Dirichlet character">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-multiplicativity.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#6E8B3D">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-multiplicativity.html#concept","name":"Legendre 符号的完全积性","alternateName":"The Legendre symbol is a nonprincipal real Dirichlet character","description":"固定奇素数 p ，记 χp(a)=((a)/(p)) 。则 χp 只依赖于 a 的模 p 剩余类，并对任意整数 a,b 满足 χp(ab)=χp(a)χp(b). 它限制到单位群时给出满群同态 χp:(mathbb Z/pmathbb Z)^×⟶{1,-1}, 核恰为所有非零平方组成的子群。因此 χp 是模 p…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-multiplicativity.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"数论, 二次剩余, 完全积性, 二次特征"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number"},{"@type":"ListItem","position":3,"name":"二次剩余与原根","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.quadratic.html"},{"@type":"ListItem","position":4,"name":"Legendre 符号的完全积性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-multiplicativity.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#6E8B3D">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number">数论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.quadratic.html">二次剩余与原根</a><span class="sep">›</span><span aria-current="page">Legendre 符号的完全积性</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.legendre-multiplicativity.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Legendre 符号的完全积性<span class="en" lang="en">The Legendre symbol is a nonprincipal real Dirichlet character</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.legendre-multiplicativity">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.legendre-multiplicativity.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Legendre 符号是非主实 Dirichlet 特征标</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 23</li><li>数论</li><li>二次剩余与原根</li></ul>
+    <p class="idline"><code>prop.legendre-multiplicativity</code> · 数论 · 二次剩余 · 完全积性 · 二次特征</p>
+    <p class="aka"><span class="aka-k">又称</span>Legendre 符号乘法性<span class="aka-s">·</span>Legendre 乘性<span class="aka-s">·</span>Legendre 符号完全积性<span class="aka-s">·</span>勒让德符号乘性<span class="aka-s">·</span>二次特征标</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>固定奇<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>，记 <a class="pn-xlink" data-xlink="def.legendre-symbol" href="def.legendre-symbol.html" title="Legendre 符号"><span class="mx">$\chi_p(a)=\left(\frac{a}{p}\right)$</span></a>。则 <span class="mx">$\chi_p$</span> 只依赖于 <span class="mx">$a$</span> 的模 <span class="mx">$p$</span> 剩余类，并对任意<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$a,b$</span> 满足 <a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数"><span class="mx">$\chi_p(ab)=\chi_p(a)\chi_p(b).$</span></a> 它限制到<a class="pn-xlink" data-xlink="prop.zmodn-units" href="prop.zmodn-units.html" title="剩余类环的单位群">单位群</a>时给出满<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态"><span class="mx">$\chi_p:(\mathbb Z/p\mathbb Z)^\times\longrightarrow\{1,-1\},$</span></a> <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>恰为所有<a class="pn-xlink" data-xlink="def.quadratic-residue" href="def.quadratic-residue.html" title="二次剩余">非零平方</a>组成的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。因此 <span class="mx">$\chi_p$</span> 是模 <span class="mx">$p$</span> 的非主实 <a class="pn-xlink" data-xlink="def.dirichlet-character" href="def.dirichlet-character.html" title="Dirichlet 特征标">Dirichlet 特征标</a>；限制到正整数时是<a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数">完全积性函数</a>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>任一因子被 <span class="mx">$p$</span> 整除时，乘性等式两端均为零。因此这里的积性不要求两个因子与 <span class="mx">$p$</span> 互素，也不要求两个因子彼此互素。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Fix an <a class="pn-xlink" data-xlink="def.prime" href="def.prime.en.html" title="prime number">odd prime</a> <span class="mx">$p$</span> and write <a class="pn-xlink" data-xlink="def.legendre-symbol" href="def.legendre-symbol.en.html" title="Legendre symbol"><span class="mx">$\chi_p(a)=\left(\frac{a}{p}\right)$</span></a>. Then <span class="mx">$\chi_p$</span> depends only on the residue class of <span class="mx">$a$</span> modulo <span class="mx">$p$</span>, and for any <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integers</a> <span class="mx">$a,b$</span> it satisfies <a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.en.html" title="multiplicative function"><span class="mx">$\chi_p(ab)=\chi_p(a)\chi_p(b).$</span></a> Restriction to the unit group gives a surjective <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.en.html" title="group homomorphism">group homomorphism</a> <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.en.html" title="group homomorphism"><span class="mx">$\chi_p:(\mathbb Z/p\mathbb Z)^\times\longrightarrow\{1,-1\},$</span></a> whose <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.en.html" title="Kernel of a group homomorphism">kernel</a> is precisely the <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.en.html" title="subgroup">subgroup</a> of all nonzero squares. Hence <span class="mx">$\chi_p$</span> is a nonprincipal real <a class="pn-xlink" data-xlink="def.dirichlet-character" href="def.dirichlet-character.en.html" title="Dirichlet character">Dirichlet character</a> modulo <span class="mx">$p$</span>, and its restriction to the <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">positive integers</a> is a completely multiplicative function.</p><h3>Notes <span class="abs-state">draft</span></h3><p>If either factor is divisible by <span class="mx">$p$</span>, both sides of the multiplicativity equation are zero. Thus multiplicativity here does not require the two factors to be coprime to <span class="mx">$p$</span>, nor to each other.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.jacobi-laws-proof">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.jacobi-symbol.html">Jacobi 符号</a> <span class="plus">+</span> <a href="thm.fundamental-arithmetic.html">算术基本定理</a> <span class="plus">+</span> <a href="thm.quadratic-reciprocity.html">二次互反律</a> <span class="arrow">⟹</span> <a href="thm.jacobi-laws.html">Jacobi 符号的计算法则</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.jacobi-laws-proof.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Jacobi 符号的乘性、互反律与补充公式</div>
+<div data-conclusion="thm.jacobi-laws"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$m, n$</span> 是正奇数，<span class="mx">$a, b \in \mathbb{Z}$</span>。用 <a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号"><span class="mx">$\left(\frac{a}{n}\right)$</span></a> 表示 <a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号">Jacobi 符号</a>。前两条乘法公式无需<a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数">互素</a>条件。<strong>第三条互反律要求 <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数"><span class="mx">$\gcd(m,n) = 1$</span></a></strong> —— 取 <span class="mx">$m = n = 3$</span>：左端 <span class="mx">$0\cdot 0 = 0$</span>，右端 <span class="mx">$(-1)^{1} = -1$</span>。</p><a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号"><div class="mx mx-d">$$\left(\frac{ab}{n}\right) = \left(\frac{a}{n}\right)\left(\frac{b}{n}\right), \qquad \left(\frac{a}{mn}\right) = \left(\frac{a}{m}\right)\left(\frac{a}{n}\right),$$</div></a><a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号"><div class="mx mx-d">$$\gcd(m,n) = 1:\quad \left(\frac{m}{n}\right)\left(\frac{n}{m}\right) = (-1)^{\frac{m-1}{2}\cdot\frac{n-1}{2}} .$$</div></a><p>对任意正奇数 <span class="mx">$n$</span>，还有两条补充公式</p><a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号"><div class="mx mx-d">$$\left(\frac{-1}{n}\right) = (-1)^{\frac{n-1}{2}}, \qquad \left(\frac{2}{n}\right) = (-1)^{\frac{n^{2}-1}{8}} .$$</div></a></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="thm.fundamental-arithmetic" href="thm.fundamental-arithmetic.html" title="算术基本定理">算术基本定理</a>，把奇<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素因子</a>按重数列出，写成 <span class="mx">$m=\prod_i p_i$</span>、<span class="mx">$n=\prod_j q_j$</span>。这里 <a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号"><span class="mx">$\left(\frac{m}{n}\right)$</span></a> 和 <a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号"><span class="mx">$\left(\frac{n}{m}\right)$</span></a> 是 <a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号">Jacobi 符号</a>，展开后 <a class="pn-xlink" data-xlink="def.legendre-symbol" href="def.legendre-symbol.html" title="Legendre 符号"><span class="mx">$\left(\frac{p_i}{q_j}\right)$</span></a> 和 <a class="pn-xlink" data-xlink="def.legendre-symbol" href="def.legendre-symbol.html" title="Legendre 符号"><span class="mx">$\left(\frac{q_j}{p_i}\right)$</span></a> 是 <a class="pn-xlink" data-xlink="def.legendre-symbol" href="def.legendre-symbol.html" title="Legendre 符号">Legendre 符号</a>。<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$1$</span> 对应空积，符号值为 <span class="mx">$1$</span>。</p><p><strong>乘性。</strong> 由 <a class="pn-xlink" data-xlink="prop.legendre-multiplicativity" href="prop.legendre-multiplicativity.html" title="Legendre 符号的完全积性">Legendre 符号的完全积性</a>，对每个 <span class="mx">$q_j$</span> 都有 <a class="pn-xlink" data-xlink="def.legendre-symbol" href="def.legendre-symbol.html" title="Legendre 符号"><span class="mx">$\left(\frac{ab}{q_j}\right)=\left(\frac{a}{q_j}\right)\left(\frac{b}{q_j}\right)$</span></a>，即使 <span class="mx">$q_j$</span> <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a>某个因子也成立。将这些等式相乘，按 Jacobi 符号的定义得到分子的乘法公式。把 <span class="mx">$m,n$</span> 的素因子列表拼接起来即得分母的乘法公式，允许两表有公共素因子。</p><p><strong>指数的奇偶性。</strong> 对正奇数 <span class="mx">$u$</span>，令 <span class="mx">$h(u)=(u-1)/2$</span>、<span class="mx">$k(u)=(u^2-1)/8$</span>。对任意正奇数 <span class="mx">$u,v$</span> 有</p><div class="mx mx-d">$$h(uv)=h(u)+h(v)+2h(u)h(v),\qquad k(uv)=k(u)+k(v)+8k(u)k(v).$$</div><p>因此取模 <span class="mx">$2$</span> 后，乘积的指数与各因子指数之和<a class="pn-xlink" data-xlink="def.congruence" href="def.congruence.html" title="同余">同余</a>。</p><p><strong>互反与补充公式。</strong> 若 <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数"><span class="mx">$\gcd(m,n)=1$</span></a>，则每对 <span class="mx">$p_i,q_j$</span> 都是不同的奇<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>。由乘性和<a class="pn-xlink" data-xlink="thm.quadratic-reciprocity" href="thm.quadratic-reciprocity.html" title="二次互反律">二次互反律</a>，</p><div class="mx mx-d">$$\left(\frac{m}{n}\right)\left(\frac{n}{m}\right)=\prod_{i,j}\left(\frac{p_i}{q_j}\right)\left(\frac{q_j}{p_i}\right)=(-1)^{\sum_{i,j}h(p_i)h(q_j)}=(-1)^{h(m)h(n)}.$$</div><p>最后一步只用了指数的奇偶性。对各 <span class="mx">$q_j$</span> 分别应用<a class="pn-xlink" data-xlink="thm.quadratic-reciprocity" href="thm.quadratic-reciprocity.html" title="二次互反律">素数模的两条补充公式</a>，得到</p><a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号"><div class="mx mx-d">$$\left(\frac{-1}{n}\right)=(-1)^{\sum_j h(q_j)}=(-1)^{h(n)},\qquad \left(\frac{2}{n}\right)=(-1)^{\sum_j k(q_j)}=(-1)^{k(n)}.$$</div></a></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.jacobi-symbol" href="def.jacobi-symbol.html" title="Jacobi 符号">Jacobi 符号</a>对分子的积性用到 Legendre 符号的完全积性，对分母的积性来自定义。奇互素模数间的互反律由<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>情形展开得到。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.legendre-multiplicativity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.euler-criterion.html">Euler 判别法</a>、<a href="lem.euclid-prime-divisor.html">Euclid 引理与素数的乘积判据</a>、<a href="prop.quadratic-residue-count.html">模奇素数的二次剩余计数</a>、<a href="prop.zmodn-units.html">剩余类环的单位群</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.legendre-multiplicativity.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Euler 判别法给完全积性，平方根配对确定核与像</div>
+<div data-conclusion="prop.legendre-multiplicativity"><strong>结论</strong><div lang="zh-CN"><p>固定奇<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>，记 <a class="pn-xlink" data-xlink="def.legendre-symbol" href="def.legendre-symbol.html" title="Legendre 符号"><span class="mx">$\chi_p(a)=\left(\frac{a}{p}\right)$</span></a>。则 <span class="mx">$\chi_p$</span> 只依赖于 <span class="mx">$a$</span> 的模 <span class="mx">$p$</span> 剩余类，并对任意<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$a,b$</span> 满足 <a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数"><span class="mx">$\chi_p(ab)=\chi_p(a)\chi_p(b).$</span></a> 它限制到<a class="pn-xlink" data-xlink="prop.zmodn-units" href="prop.zmodn-units.html" title="剩余类环的单位群">单位群</a>时给出满<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态"><span class="mx">$\chi_p:(\mathbb Z/p\mathbb Z)^\times\longrightarrow\{1,-1\},$</span></a> <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>恰为所有<a class="pn-xlink" data-xlink="def.quadratic-residue" href="def.quadratic-residue.html" title="二次剩余">非零平方</a>组成的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。因此 <span class="mx">$\chi_p$</span> 是模 <span class="mx">$p$</span> 的非主实 <a class="pn-xlink" data-xlink="def.dirichlet-character" href="def.dirichlet-character.html" title="Dirichlet 特征标">Dirichlet 特征标</a>；限制到正整数时是<a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数">完全积性函数</a>。</p></div></div>
+  <div class="proof"><p>若 <a class="pn-xlink" data-xlink="def.congruence" href="def.congruence.html" title="同余"><span class="mx">$a\equiv b\pmod p$</span></a>，<a class="pn-xlink" data-xlink="def.congruence" href="def.congruence.html" title="同余">平方同余</a> <span class="mx">$x^2\equiv a$</span> 与 <span class="mx">$x^2\equiv b$</span> 的解集相同，且 <span class="mx">$p$</span> 同时整除或同时不整除两者。因此符号只依赖于模 <span class="mx">$p$</span> 的<a class="pn-xlink" data-xlink="def.zmodn" href="def.zmodn.html" title="剩余类环">剩余类</a>。</p><p>若 <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$p\mid a$</span></a> 或 <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$p\mid b$</span></a>，<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$p\mid ab$</span></a>，乘法等式两边均为零。否则由 <a class="pn-xlink" data-xlink="lem.euclid-prime-divisor" href="lem.euclid-prime-divisor.html" title="Euclid 引理与素数的乘积判据">Euclid 引理</a>，<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$p\nmid ab$</span></a>。记 <span class="mx">$n=(p-1)/2$</span>，对 <span class="mx">$ab,a,b$</span> 使用 <a class="pn-xlink" data-xlink="thm.euler-criterion" href="thm.euler-criterion.html" title="Euler 判别法">Euler 判别法</a>：</p><div class="mx mx-d">$$\chi_p(ab)\equiv(ab)^n=a^nb^n\equiv\chi_p(a)\chi_p(b)\pmod p.$$</div><p>此时两端的符号都在 <span class="mx">$\{1,-1\}$</span> 内，奇<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>模下两值不同，从同余得到<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>相等。</p><p>由 <a class="pn-xlink" data-xlink="prop.zmodn-units" href="prop.zmodn-units.html" title="剩余类环的单位群">剩余类环的单位群</a>，模 <span class="mx">$p$</span> 的单位是非零类，故符号在<a class="pn-xlink" data-xlink="prop.zmodn-units" href="prop.zmodn-units.html" title="剩余类环的单位群">单位群</a>上的值属于<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">乘法群</a> <span class="mx">$\{1,-1\}$</span>；由乘法等式，这是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。非零平方的符号是 <span class="mx">$1$</span>，<a class="pn-xlink" data-xlink="def.quadratic-residue" href="def.quadratic-residue.html" title="二次剩余">二次非剩余</a>的符号是 <span class="mx">$-1$</span>。根据 <a class="pn-xlink" data-xlink="prop.quadratic-residue-count" href="prop.quadratic-residue-count.html" title="模奇素数的二次剩余计数">模奇素数的二次剩余计数</a>，两者各有至少一个，故同态满射，且其<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>为非零平方。核为<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>：单位元为平方，两个平方的乘积及平方的逆元仍为平方。将 <span class="mx">$\{1,-1\}$</span> 嵌入 <span class="mx">$\mathbb C^\times$</span>，该同态给出<a class="pn-xlink" data-xlink="def.group-representation" href="def.group-representation.html" title="有限群表示">一维复表示</a>，非单位处补零即为 <a class="pn-xlink" data-xlink="def.dirichlet-character" href="def.dirichlet-character.html" title="Dirichlet 特征标">Dirichlet 特征标</a>；因取实值且存在符号为 <span class="mx">$-1$</span> 的单位，它是非主实特征标。又 <span class="mx">$\chi_p(1)=1$</span>，所以限制到正整数是<a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数">完全积性函数</a>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">10</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.group-kernel-for-def-legendre-symbol">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-kernel.html">群同态的核</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论把单位群中<a class="pn-xlink" data-xlink="def.quadratic-residue" href="def.quadratic-residue.html" title="二次剩余">二次剩余</a>识别为符号同态的核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e160.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.multiplicative-function.html">积性函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制到正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>后 <a class="pn-xlink" data-xlink="def.legendre-symbol" href="def.legendre-symbol.html" title="Legendre 符号">Legendre 符号</a>符合完全<a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数">积性函数</a>的定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-symbol">
+  <div class="edge-line"><span class="edge-head"><a href="def.legendre-symbol.html">Legendre 符号</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定奇<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>的 <a class="pn-xlink" data-xlink="def.legendre-symbol" href="def.legendre-symbol.html" title="Legendre 符号">Legendre 符号</a>是本命题所研究的函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-prime">
+  <div class="edge-line"><span class="edge-head"><a href="def.prime.html">素数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分母 p 为奇<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-int">
+  <div class="edge-line"><span class="edge-head"><a href="def.int.html">整数 ℤ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>符号的定义域为全体<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-zmodn">
+  <div class="edge-line"><span class="edge-head"><a href="def.zmodn.html">剩余类环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数按剩余类取值并限制到单位群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-grouphom">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-hom.html">群同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>乘法等式表明符号是到正负一乘法群的同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-dirichlet">
+  <div class="edge-line"><span class="edge-head"><a href="def.dirichlet-character.html">Dirichlet 特征标</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>符号在非单位处补零，属于模 p 的实 <a class="pn-xlink" data-xlink="def.dirichlet-character" href="def.dirichlet-character.html" title="Dirichlet 特征标">Dirichlet 特征标</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-qr">
+  <div class="edge-line"><span class="edge-head"><a href="def.quadratic-residue.html">二次剩余</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同态的核恰为非零<a class="pn-xlink" data-xlink="def.quadratic-residue" href="def.quadratic-residue.html" title="二次剩余">二次剩余</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-mult-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.subgroup.html">子群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核是非零平方组成的单位群<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>F. Al-Faisal, PMATH 340 Elementary Number Theory (2026-09-14), Proposition 20.6(a),(b), pp. 109–110 and Remark, p. 110（单位处周期性、乘性、同态及核；补零与 Dirichlet 特征标解释为下证）, https://www.math.uwaterloo.ca/~f2alfais/notes/pm340-notes.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">14 个</span></h2><ul class="sibs"><li><a href="def.order-mod-n.html">模 n 的阶</a><span class="lay">layer 19</span></li><li><a href="def.quadratic-residue.html">二次剩余</a><span class="lay">layer 19</span></li><li><a href="def.legendre-symbol.html">Legendre 符号</a><span class="lay">layer 20</span></li><li><a href="def.primitive-root.html">原根</a><span class="lay">layer 20</span></li><li><a href="thm.order-divides-phi.html">阶整除 Euler 函数</a><span class="lay">layer 20</span></li><li><a href="def.discrete-log.html">离散对数</a><span class="lay">layer 21</span></li><li><a href="def.jacobi-symbol.html">Jacobi 符号</a><span class="lay">layer 21</span></li><li><a href="prop.quadratic-residue-count.html">模奇素数的二次剩余计数</a><span class="lay">layer 21</span></li><li><a href="thm.euler-criterion.html">Euler 判别法</a><span class="lay">layer 22</span></li><li><a href="lem.gauss-qr.html">Gauss 引理（二次剩余）</a><span class="lay">layer 23</span></li><li><a href="thm.primitive-root-exists.html">模素数有原根</a><span class="lay">layer 23</span></li><li><a href="thm.quadratic-reciprocity.html">二次互反律</a><span class="lay">layer 24</span></li><li><a href="thm.jacobi-laws.html">Jacobi 符号的计算法则</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.legendre-multiplicativity">在星图里打开「Legendre 符号的完全积性」</a>　·　
+      <a href="../browse/number.quadratic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.legendre-multiplicativity.md">Markdown 原文</a>　·　
+      <a href="prop.legendre-multiplicativity.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.legendre-multiplicativity</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

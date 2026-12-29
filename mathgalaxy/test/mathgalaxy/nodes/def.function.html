@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>映射（mapping） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A,B 是集合。关系 f⊆ A× B 称为从 A 到 B 的映射，记作 f:A→ B ，若每个 a∈ A 恰对应一个 b∈ B ，即 (∀ a∈ A)(∃! b∈ B) (a,b)∈ f. 记这个 b 为 f(a) 。称 A 为定义域， B 为陪域。 · English: mapping">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.function.html">
+<link rel="alternate" type="text/markdown" href="def.function.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.function.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.function.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.function.html">
+<link rel="alternate" hreflang="x-default" href="def.function.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="映射（mapping） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A,B 是集合。关系 f⊆ A× B 称为从 A 到 B 的映射，记作 f:A→ B ，若每个 a∈ A 恰对应一个 b∈ B ，即 (∀ a∈ A)(∃! b∈ B) (a,b)∈ f. 记这个 b 为 f(a) 。称 A 为定义域， B 为陪域。 · English: mapping">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.function.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4F7CF5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.function.html#concept","name":"映射","alternateName":"mapping","description":"设 A,B 是集合。关系 f⊆ A× B 称为从 A 到 B 的映射，记作 f:A→ B ，若每个 a∈ A 恰对应一个 b∈ B ，即 (∀ a∈ A)(∃! b∈ B) (a,b)∈ f. 记这个 b 为 f(a) 。称 A 为定义域， B 为陪域。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.function.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.function","keywords":"定义, 映射, 对应","abstract":"Let $A,B$ be sets. A relation $f\\subseteq A\\times B$ is called a **map** from $A$ to $B$, written $f:A\\to B$, if each $a\\in A$ corresponds to exactly one $b\\in B$. In symbols,\n$$(\\forall a\\in A)(\\exists! b\\in B)\\ (a,b)\\in f.$$\nWrite this $b$ as $f(a)$. We call $A$ the domain and $B$ the codomain.\nGiven $f:A\\to B$ and $g:B\\to C$, their composite $g\\circ f:A\\to C$ is defined by $(g\\circ f)(a)=g(f(a))$. Apply $f$ first, then $g$.\n\nRequiring the map to be defined only on a subset of $A$ gives a partial map from $A$ to $B$. The codomain can be larger than the set of values actually attained. See `def.preimage` and `def.bijection`. For a map whose codomain is a set of numbers, see `def.number-function`."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"集合论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory"},{"@type":"ListItem","position":3,"name":"关系与函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.rel.html"},{"@type":"ListItem","position":4,"name":"映射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.function.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#4F7CF5">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory">集合论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.rel.html">关系与函数</a><span class="sep">›</span><span aria-current="page">映射</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.function.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>映射<span class="en" lang="en">mapping</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.function">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.function.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 3</li><li>集合论</li><li>关系与函数</li></ul>
+    <p class="idline"><code>def.function</code> · 定义 · 映射 · 对应</p>
+    <p class="aka"><span class="aka-k">又称</span>映射<span class="aka-s">·</span>mapping<span class="aka-s">·</span>map<span class="aka-s">·</span>对应</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A,B$</span> 是集合。<a class="pn-xlink" data-xlink="def.rel" href="def.rel.html" title="关系">关系</a> <span class="mx">$f\subseteq A\times B$</span> 称为从 <span class="mx">$A$</span> 到 <span class="mx">$B$</span> 的<strong>映射</strong>，记作 <span class="mx">$f:A\to B$</span>，若每个 <span class="mx">$a\in A$</span> 恰对应一个 <span class="mx">$b\in B$</span>，即</p><div class="mx mx-d">$$(\forall a\in A)(\exists! b\in B)\ (a,b)\in f.$$</div><p>记这个 <span class="mx">$b$</span> 为 <span class="mx">$f(a)$</span>。称 <span class="mx">$A$</span> 为定义域，<span class="mx">$B$</span> 为陪域。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>给定 <span class="mx">$f:A\to B$</span> 和 <span class="mx">$g:B\to C$</span>，它们的复合 <span class="mx">$g\circ f:A\to C$</span> 由 <span class="mx">$(g\circ f)(a)=g(f(a))$</span> 定义。先用 <span class="mx">$f$</span>，再用 <span class="mx">$g$</span>。</p><p>只要求在 <span class="mx">$A$</span> 的某个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上有定义，得到从 <span class="mx">$A$</span> 到 <span class="mx">$B$</span> 的部分映射。陪域可以比实际取到的值的集合大，见 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">像与原像</a> 和 <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射 / 满射 / 双射</a>。以数集为陪域的情形见 <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">函数</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A,B$</span> be sets. A relation <span class="mx">$f\subseteq A\times B$</span> is called a <strong>map</strong> from <span class="mx">$A$</span> to <span class="mx">$B$</span>, written <span class="mx">$f:A\to B$</span>, if each <span class="mx">$a\in A$</span> corresponds to exactly one <span class="mx">$b\in B$</span>. In symbols,</p><div class="mx mx-d">$$(\forall a\in A)(\exists! b\in B)\ (a,b)\in f.$$</div><p>Write this <span class="mx">$b$</span> as <span class="mx">$f(a)$</span>. We call <span class="mx">$A$</span> the domain and <span class="mx">$B$</span> the codomain. Given <span class="mx">$f:A\to B$</span> and <span class="mx">$g:B\to C$</span>, their composite <span class="mx">$g\circ f:A\to C$</span> is defined by <span class="mx">$(g\circ f)(a)=g(f(a))$</span>. Apply <span class="mx">$f$</span> first, then <span class="mx">$g$</span>.</p><p>Requiring the map to be defined only on a <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of <span class="mx">$A$</span> gives a partial map from <span class="mx">$A$</span> to <span class="mx">$B$</span>. The codomain can be larger than the set of values actually attained. See <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.en.html" title="image and preimage">image and preimage</a> and <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">injective, surjective, bijective</a>. For a map whose codomain is a set of numbers, see <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function">function</a>.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A,B$</span> be sets. A relation <span class="mx">$f\subseteq A\times B$</span> is called a <strong>map</strong> from <span class="mx">$A$</span> to <span class="mx">$B$</span>, written <span class="mx">$f:A\to B$</span>, if each <span class="mx">$a\in A$</span> corresponds to exactly one <span class="mx">$b\in B$</span>, that is,</p><div class="mx mx-d">$$(\forall a\in A)(\exists! b\in B)\ (a,b)\in f.$$</div><p>Denote this <span class="mx">$b$</span> by <span class="mx">$f(a)$</span>. Call <span class="mx">$A$</span> the domain and <span class="mx">$B$</span> the codomain.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Given <span class="mx">$f:A\to B$</span> and <span class="mx">$g:B\to C$</span>, their composition <span class="mx">$g\circ f:A\to C$</span> is defined by <span class="mx">$(g\circ f)(a)=g(f(a))$</span>. Apply <span class="mx">$f$</span> first, then <span class="mx">$g$</span>.</p><p>Requiring the map to be defined only on a <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of <span class="mx">$A$</span> gives a partial map from <span class="mx">$A$</span> to <span class="mx">$B$</span>. The codomain can be larger than the set of values actually attained; see <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.en.html" title="image and preimage">image and preimage</a> and <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">injective, surjective, bijective</a>. For the case of a numerical codomain, see <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function">function</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.preimage-composition">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.preimage.html">像与原像</a> <span class="plus">+</span> <a href="ax.ext.html">外延公理</a> <span class="arrow">⟹</span> <a href="prop.preimage-composition.html">复合映射的像与原像</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.preimage-composition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">分别展开像与原像的定义</div>
+<div data-conclusion="prop.preimage-composition"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:X\to Y$</span>，<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$g:Y\to Z$</span></a>。对 <span class="mx">$A\subseteq X$</span>、<span class="mx">$C\subseteq Z$</span>，有</p><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><div class="mx mx-d">$$(g\circ f)(A)=g(f(A)),\qquad (g\circ f)^{-1}(C)=f^{-1}(g^{-1}(C)).$$</div></a></div></div>
+  <div class="proof"><p>对 <span class="mx">$z\in Z$</span>，存在 <span class="mx">$x\in A$</span> 使 <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$z=g(f(x))$</span></a> 当且仅当存在 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$y\in f(A)$</span></a> 使 <span class="mx">$z=g(y)$</span>。正向取 <span class="mx">$y=f(x)$</span>，反向用 <span class="mx">$y\in f(A)$</span> 的见证 <span class="mx">$x$</span>。对 <span class="mx">$x\in X$</span>，有 <span class="mx">$g(f(x))\in C$</span> 当且仅当 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$f(x)\in g^{-1}(C)$</span></a>，即 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$x\in f^{-1}(g^{-1}(C))$</span></a>。据<a class="pn-xlink" data-xlink="ax.ext" href="ax.ext.html" title="外延公理">外延公理</a>得两式。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-dep.omega-induction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.omega.html">自然数集存在</a> <span class="plus">+</span> <a href="thm.product.html">笛卡尔积存在</a> <span class="plus">+</span> <a href="prop.ordered-pair-equality.html">有序对相等判据</a> <span class="plus">+</span> <a href="ax.sep.html">分离公理模式</a> <span class="plus">+</span> <a href="ax.union.html">并集公理</a> <span class="arrow">⟹</span> <a href="thm.induction.html">归纳原理与递推定义</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/dep.omega-induction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">最小归纳集与递推图的最小封闭关系</div>
+<div data-conclusion="thm.induction"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\omega$</span> 是<a class="pn-xlink" data-xlink="thm.omega" href="thm.omega.html" title="自然数集存在">最小归纳集</a>（即 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb{N}$</span></a>）。</p><p><strong>(i) 归纳原理</strong>：若 <span class="mx">$S \subseteq \omega$</span> 满足</p><div class="mx mx-d">$$\emptyset \in S, \qquad x \in S \implies x \cup \{x\} \in S$$</div><p>则 <span class="mx">$S = \omega$</span>。</p><p><strong>(ii) 递推定义</strong>：给定集合 <span class="mx">$A$</span>、元素 <span class="mx">$a_0 \in A$</span> 与<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">函数</a> <span class="mx">$F : A \to A$</span>，存在<strong>唯一</strong>的函数 <span class="mx">$g : \omega \to A$</span> 使</p><div class="mx mx-d">$$g(\emptyset) = a_0, \qquad g(x \cup \{x\}) = F(g(x)) \quad \forall x \in \omega$$</div></div></div>
+  <div class="proof"><p>写 <span class="mx">$0=\emptyset$</span>、<span class="mx">$s(x)=x\cup\{x\}$</span>。若 <span class="mx">$S\subseteq\omega$</span> 含 <span class="mx">$0$</span> 且对 <span class="mx">$s$</span> 封闭，则它是<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">归纳集</a>，由<a class="pn-xlink" data-xlink="thm.omega" href="thm.omega.html" title="自然数集存在">最小性</a> <span class="mx">$\omega\subseteq S$</span>，故 <span class="mx">$S=\omega$</span>。这就证明了归纳原理。</p><p><strong>后继的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>性。</strong> 归纳可知每个 <span class="mx">$x\in\omega$</span> 都是<a class="pn-xlink" data-xlink="def.ordinal" href="def.ordinal.html" title="序数">传递集</a>，即 <span class="mx">$y\in x$</span> 蕴含 <span class="mx">$y\subseteq x$</span>。这对<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>显然，且 <span class="mx">$s(x)$</span> 的元素或为 <span class="mx">$x$</span> 或属于 <span class="mx">$x$</span>，两种情形都给出 <span class="mx">$s(x)$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。因此 <span class="mx">$\bigcup s(x)=x$</span>，所以 <span class="mx">$s$</span> 在 <span class="mx">$\omega$</span> 上为单射。又 <span class="mx">$x\in s(x)$</span>，故 <span class="mx">$0$</span> 不是后继。</p><p><strong>构造函数。</strong> 在集合 <span class="mx">$\omega\times A$</span> 中用<a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.html" title="分离公理模式">分离公理</a>取关系 <span class="mx">$R$</span>，规定某对属于 <span class="mx">$R$</span>，当且仅当它属于每个含 <span class="mx">$(0,a_0)$</span> 且对 <span class="mx">$T(x,y)=(s(x),F(y))$</span> 封闭的子集。这样的子集至少有整个乘积。<span class="mx">$R$</span> 本身也含初始对且对 <span class="mx">$T$</span> 封闭。由分离取 <span class="mx">$R'= \{(0,a_0)\}\cup T[R]$</span>，其中像可在乘积中用存在量词截取。由 <span class="mx">$R'\subseteq R$</span> 得 <span class="mx">$T[R']\subseteq T[R]\subseteq R'$</span>，故由最小性 <span class="mx">$R=R'$</span>。</p><p>由此，首坐标为 <span class="mx">$0$</span> 的对只有 <span class="mx">$(0,a_0)$</span>。若首坐标为 <span class="mx">$x$</span> 的对恰有一个 <span class="mx">$(x,y)$</span>，则首坐标为 <span class="mx">$s(x)$</span> 的对必由 <span class="mx">$T$</span> 得来，由后继单射性其原对首坐标必为 <span class="mx">$x$</span>，故这样的对恰有 <span class="mx">$(s(x),F(y))$</span> 一个。归纳可知 <span class="mx">$R$</span> 是所求函数的图。任意两解在 <span class="mx">$0$</span> 处相等，在 <span class="mx">$x$</span> 处相等就必在 <span class="mx">$s(x)$</span> 处相等，再用归纳即得唯一性。</p></div>
+  <div class="edge-note"><p>后继的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>性可由<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>的传递性推出。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.universe-closure">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.universe.html">Grothendieck 宇宙</a> <span class="plus">+</span> <a href="def.pair.html">有序对</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="arrow">⟹</span> <a href="prop.universe-closure.html">小集合的封闭性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.universe-closure.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在幂集中取子集，再用有限子集的大小构造自然数集</div>
+<div data-conclusion="prop.universe-closure"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">宇宙</a>，<span class="mx">$X,Y\in U$</span>。则 <span class="mx">$X$</span> 的每个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>以及<a class="pn-xlink" data-xlink="ax.pair" href="ax.pair.html" title="配对公理">单点集</a> <a class="pn-xlink" data-xlink="ax.pair" href="ax.pair.html" title="配对公理"><span class="mx">$\{X\}$</span></a>、<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">二元并</a> <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$X\cup Y$</span></a>、<a class="pn-xlink" data-xlink="def.pair" href="def.pair.html" title="有序对">有序对</a> <a class="pn-xlink" data-xlink="def.pair" href="def.pair.html" title="有序对"><span class="mx">$(X,Y)$</span></a>、<a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积">笛卡尔积</a> <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积"><span class="mx">$X\times Y$</span></a> 和<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">函数集</a> <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$Y^X$</span></a> 都属于 <span class="mx">$U$</span>。</p><p>若有无限集 <span class="mx">$A\in U$</span>，则<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数集</a> <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\omega$</span></a> 也属于 <span class="mx">$U$</span>。</p></div></div>
+  <div class="proof"><p>若 <a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$B\subseteq X$</span></a>，则 <span class="mx">$B\in\mathcal P(X)\in U$</span>，由<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">传递性</a> <span class="mx">$B\in U$</span>。对 <span class="mx">$X,X$</span> <a class="pn-xlink" data-xlink="ax.pair" href="ax.pair.html" title="配对公理">配对</a>得到 <a class="pn-xlink" data-xlink="ax.pair" href="ax.pair.html" title="配对公理"><span class="mx">$\{X\}$</span></a>，再对 <span class="mx">$\{X\}$</span> 和 <a class="pn-xlink" data-xlink="ax.pair" href="ax.pair.html" title="配对公理"><span class="mx">$\{X,Y\}$</span></a> 配对就得到 <a class="pn-xlink" data-xlink="def.pair" href="def.pair.html" title="有序对">有序对</a> 中的 <a class="pn-xlink" data-xlink="def.pair" href="def.pair.html" title="有序对"><span class="mx">$(X,Y)$</span></a>。以 <span class="mx">$\{X,Y\}$</span> 为指标集，令每个指标对应它自身，按宇宙的<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">取并公理</a>得到 <span class="mx">$X\cup Y\in U$</span>。</p><p>令 <span class="mx">$D=X\cup Y$</span>。若 <span class="mx">$x\in X,y\in Y$</span>，则 <span class="mx">$\{x\},\{x,y\}\subseteq D$</span>，故 <span class="mx">$(x,y)\in\mathcal P(\mathcal P(D))$</span>。因此整个<a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积">笛卡尔积</a>是这个<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">小集合</a>的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，仍小。按 <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，函数由它的图像给出，所以 <span class="mx">$Y^X\subseteq\mathcal P(X\times Y)$</span>，同样小。</p><p>现在设 <span class="mx">$A\in U$</span> 无限。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>是 <span class="mx">$A$</span> 的子集，因而小。从 <span class="mx">$n\in U$</span> 得 <span class="mx">$n\cup\{n\}\in U$</span>，<a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳</a>得到每个<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>都小。但要把它们收成一个小集合，还需要一个已知是小集合的指标集。</p><p>取指标集 <a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathcal P(A)$</span></a>。对每个有限子集 <span class="mx">$B$</span> 令 <span class="mx">$f(B)=\{|B|\}$</span>，对其余子集令 <span class="mx">$f(B)=\emptyset$</span>。这些值都属于 <span class="mx">$U$</span>。从空集出发，每次都能在 <span class="mx">$A$</span> 中找到一个尚未选入有限子集的元素，否则 <span class="mx">$A$</span> 有限。故对每个 <span class="mx">$n$</span> 都有大小为 <span class="mx">$n$</span> 的子集。于是 <span class="mx">$\bigcup_{B\subseteq A} f(B)=\omega$</span>，由取并公理得到 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\omega\in U$</span></a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.set-initial-final">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.final-initial.html">终对象 / 始对象</a> <span class="arrow">⟹</span> <a href="prop.set-initial-final.html">集合范畴的始对象与终对象</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.set-initial-final.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">考察以空集为源和以单点集为靶的函数</div>
+<div data-conclusion="prop.set-initial-final"><strong>结论</strong><div lang="zh-CN"><p>在 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中，<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>是<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">始对象</a>，任一单点集都是<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">终对象</a>，不存在<a class="pn-xlink" data-xlink="def.zero-object" href="def.zero-object.html" title="零对象">零对象</a>。</p></div></div>
+  <div class="proof"><p>对任意集合 <span class="mx">$X$</span>，空图像是唯一的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">函数</a> <span class="mx">$\emptyset\to X$</span>，每个 <span class="mx">$x\in X$</span> 只能映到 <span class="mx">$*$</span>，所以也恰有一个函数 <span class="mx">$X\to\{*\}$</span>。这分别是<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">始对象</a>和<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">终对象</a>的泛性质。若存在<a class="pn-xlink" data-xlink="def.zero-object" href="def.zero-object.html" title="零对象">零对象</a> <span class="mx">$O$</span>，由终性和始性就分别有函数 <span class="mx">$\{*\}\to O$</span> 与 <span class="mx">$O\to\emptyset$</span>。复合必须把 <span class="mx">$*$</span> 送到<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>的某个元素，矛盾。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">51</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.function-thm-arbitrary-product">
+  <div class="edge-line"><span class="edge-head"><a href="thm.arbitrary-product.html">任意族笛卡尔积存在</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所收集的对象是定义在 <span class="mx">$I$</span> 上的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，<span class="mx">$I=\emptyset$</span> 时唯一的元素是空函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.power-set-binary-functions-function">
+  <div class="edge-line"><span class="edge-head"><a href="prop.power-set-binary-functions.html">子集与二值映射的对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\{0,1\}^X$</span> 的元素是从 <span class="mx">$X$</span> 到 <span class="mx">$\{0,1\}$</span> 的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.finite-power-set-count-function">
+  <div class="edge-line"><span class="edge-head"><a href="cor.finite-power-set-count.html">有限集的子集个数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>计数的另一对象是全体<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> <span class="mx">$X\to\{0,1\}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.function-to-arbitrary-product">
+  <div class="edge-line"><span class="edge-head"><a href="def.indexed-product.html">指标族的笛卡尔积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积中每个元素都是在全体指标上有定义的单值<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.prop.preimage-composition-function">
+  <div class="edge-line"><span class="edge-head"><a href="prop.preimage-composition.html">复合映射的像与原像</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先作用第一个<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，再作用第二个映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q04-map-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.order-preserving.html">保序映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保序映射首先是两集合间的函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.function-to-countable-choice">
+  <div class="edge-line"><span class="edge-head"><a href="def.countable-choice.html">可数选择公理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同时选出的元素用定义域为 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> 的函数 <span class="mx">$f$</span> 记录。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.function-section">
+  <div class="edge-line"><span class="edge-head"><a href="def.section.html">截口</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定 <span class="mx">$x$</span> 得到函数 <span class="mx">$f_x:Y\to S$</span>，固定 <span class="mx">$y$</span> 得到函数 <span class="mx">$f^y:X\to S$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.function-to-quotient-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-set.html">商集与等价类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然投影给每个元素指定唯一的等价类，陪域为商集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.function-to-quotient-factorization">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-factorization.html">商集的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要在商集上定义<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，所赋的值必须与代表元的选取无关。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.function-bijection">
+  <div class="edge-line"><span class="edge-head"><a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单射、满射、双射都是<strong><a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a></strong>的性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preimage-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.preimage.html">像与原像</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>像 <span class="mx">$f(A)$</span> 与原像 <span class="mx">$f^{-1}(B)$</span> 都预设 <span class="mx">$f$</span> 是<strong><a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.function-cauchy-null">
+  <div class="edge-line"><span class="edge-head"><a href="def.cauchy-null.html">Cauchy 列与零列</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「数列」就是函数 <span class="mx">$\omega \to \mathbb{Q}$</span>；下标、子列都是函数语言。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.function-to-recursion-wellorder">
+  <div class="edge-line"><span class="edge-head"><a href="thm.recursion-wellorder.html">超限递归</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$G$</span> 的输入是定义在前段上的函数，所求的 <span class="mx">$F$</span> 是定义在整个 <span class="mx">$W$</span> 上的函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.function-to-unique-readability">
+  <div class="edge-line"><span class="edge-head"><a href="lem.unique-readability.html">唯一可读性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>递归的数据和所得的赋值规则都是<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，结论是满足递归等式的映射存在且唯一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.function-to-satisfaction">
+  <div class="edge-line"><span class="edge-head"><a href="def.satisfaction.html">满足关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数符号解释为论域上的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，赋值是从变元集到论域的映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.set-function-arrows">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-sets.html">集合范畴 Set</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>集合范畴的态射是<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r10-group-hom-laws-function">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复合同态与逆<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>都先按底层集合的映射理解。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r10-quotient-group-universal-function">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-group-universal.html">商群的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解的条件是<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>上的同态复合投影后等于给定同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-group-presentation-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-presentation.html">群的生成元与关系展示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从生成集到<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>的自然<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>不要求单射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-prop-group-presentation-function">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-presentation.html">群展示的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先在生成集上任意指定到目标群的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-group-hom-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-hom.html">群同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群同态首先是从源群到目标群的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-free-group-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-group.html">自由群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单字母<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>从生成集取值到约化字集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-monoid-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.monoid.html">幺半群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>幺半群同态是同时保持运算和单位元的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.function-for-ring-hom">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-hom.html">环同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>环同态是从源环到目标环的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，须逐项保持运算和单位元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-function-linear-extension-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基上的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>可以任意取值，不预先假设它保持运算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-function-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-map.html">线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性映射首先是从定义域到陪域的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，每个向量有唯一的像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-action-uses-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-action.html">群作用</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作用同时依赖<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群元素</a>和集合中的点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.equivariant-map-uses-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.equivariant-map.html">等变映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等变条件限制了两个集合之间的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.058">
+  <div class="edge-line"><span class="edge-head"><a href="def.cocycle-2.html">二维上圈与上边界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>上链是任意函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hg81.095">
+  <div class="edge-line"><span class="edge-head"><a href="def.crossed-homomorphism.html">交叉同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交叉同态是群到系数模的函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e34.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.path-homotopy.html">道路同伦</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>道路是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$\gamma : [0,1] \to X$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.function-filter-limsup">
+  <div class="edge-line"><span class="edge-head"><a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数从<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>的底集取值到扩充实数系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-function-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.limsup-function.html">函数的上、下极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数的定义域是<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，取扩充实数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-closed-graph-f-space-function">
+  <div class="edge-line"><span class="edge-head"><a href="thm.closed-graph-f-space.html">F 空间闭图像定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>图像为每个输入与其函数值组成的有序对集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-function-closedgraph">
+  <div class="edge-line"><span class="edge-head"><a href="thm.closed-graph.html">闭图像定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>图像由所有形如 <span class="mx">$(x,u(x))$</span> 的有序对组成，每个 <span class="mx">$x$</span> 恰好对应一个函数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.function-binaryop">
+  <div class="edge-line"><span class="edge-head"><a href="def.binary-operation.html">二元运算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>运算就是一个<strong><a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a></strong>（<span class="mx">$S \times S \to S$</span>）；「封闭性」由像集落在 <span class="mx">$S$</span> 内自动给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.numberfn-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.number-function.html">函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数就是<strong>取值在数集</strong>的那种<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a> —— 先把「映射」定下来，才谈得上挑出其中一类叫函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.choicefn-rel">
+  <div class="edge-line"><span class="edge-head"><a href="def.choicefn.html">选择函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>选择函数首先是一个<strong>函数</strong>：定义里直接要求「<span class="mx">$f$</span> 是函数，<span class="mx">$\operatorname{dom} f = F$</span>」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-metric-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-space.html">距离空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>距离 <span class="mx">$d : X \times X \to [0, +\infty)$</span> 是一个<strong>函数</strong>，记号 <span class="mx">$d(x, y)$</span> 用的就是函数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-product-sigma">
+  <div class="edge-line"><span class="edge-head"><a href="def.product-sigma.html">积 σ-代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>投影 <span class="mx">$\pi_\alpha$</span> 是<strong>函数</strong>，柱集 <span class="mx">$\pi_\alpha^{-1}(E_\alpha)$</span> 用的是逆像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-measurable-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.measurable-function.html">可测函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可测性的载体是<strong>函数</strong> <span class="mx">$f : X \to Y$</span> —— 先有函数，才谈得上「每个可测集的原像可测」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-graph">
+  <div class="edge-line"><span class="edge-head"><a href="def.graph.html">图</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>起点<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>与终点映射 <span class="mx">$s, t : E \to V$</span> 是两个<strong>函数</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-graph-morphism">
+  <div class="edge-line"><span class="edge-head"><a href="def.graph-morphism.html">图的态射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>图的态射是一<strong>对函数</strong> <span class="mx">$(\varphi_1, \varphi_2)$</span>，再加上两条交换性等式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-functor">
+  <div class="edge-line"><span class="edge-head"><a href="def.functor.html">函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函子在对象层与态射层各给一个<strong>函数</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-simplicial">
+  <div class="edge-line"><span class="edge-head"><a href="def.simplicial.html">单纯对象</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\Delta$</span> 的态射是<strong>单调映射</strong> <span class="mx">$[n] \to [m]$</span>，面映射与退化映射是两类基本<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>（跳过一点 / 重复一点）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-cone">
+  <div class="edge-line"><span class="edge-head"><a href="def.cone.html">锥</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>锥是一<strong>族</strong>态射 <span class="mx">$p_i : X \to D(i)$</span>，族的底层是一个以 <span class="mx">$I$</span> 的对象为定义域的函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-el">
+  <div class="edge-line"><span class="edge-head"><a href="def.elements-category.html">元素范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>元素范畴的对象是 <span class="mx">$(Y, t)$</span>，其中 <span class="mx">$t \in F(Y)$</span>。<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$F$</span> 把每个态射送到集合之间的函数，因而可以比较元素的像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-representable">
+  <div class="edge-line"><span class="edge-head"><a href="def.representable.html">表示函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$f:X\to Y$</span> 是原<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中的态射；在 <span class="mx">$F(f)(s)=t$</span> 中，对元素求值的是集合间函数 <span class="mx">$F(f):F(X)\to F(Y)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-adjoint">
+  <div class="edge-line"><span class="edge-head"><a href="def.adjoint.html">伴随函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随的同构逐对对象给一个<strong>双射</strong>，其底层是函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.group-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>群运算是 <span class="mx">$G \times G \to G$</span>，一个<strong>函数</strong>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-dep.rel-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.rel.html">关系</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数是<strong>特殊的<a class="pn-xlink" data-xlink="def.rel" href="def.rel.html" title="关系">关系</a></strong>：只多要求「每个输入的输出唯一」。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>I. Ben-Yaacov, MATH 770: Foundations of Mathematics (2005), Definition 5.1.4, p. 85</li><li>Math 521 (UW–Madison, Spring 2010), §6.1, p. 13（复合）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">14 个</span></h2><ul class="sibs"><li><a href="def.rel.html">关系</a><span class="lay">layer 2</span></li><li><a href="def.equivalence-relation.html">等价关系</a><span class="lay">layer 3</span></li><li><a href="def.bijection.html">单射 / 满射 / 双射</a><span class="lay">layer 4</span></li><li><a href="def.preimage.html">像与原像</a><span class="lay">layer 4</span></li><li><a href="prop.bijection-inverse.html">双射与双侧逆</a><span class="lay">layer 5</span></li><li><a href="prop.image-operations.html">像保持并与单射判据</a><span class="lay">layer 5</span></li><li><a href="prop.image-preimage-laws.html">像与原像的包含判据</a><span class="lay">layer 5</span></li><li><a href="prop.preimage-composition.html">复合映射的像与原像</a><span class="lay">layer 5</span></li><li><a href="prop.preimage-operations.html">原像保持并、交与补</a><span class="lay">layer 5</span></li><li><a href="def.quotient-set.html">商集与等价类</a><span class="lay">layer 14</span></li><li><a href="prop.quotient-partition.html">等价类与划分</a><span class="lay">layer 15</span></li><li><a href="prop.quotient-factorization.html">商集的泛性质</a><span class="lay">layer 16</span></li><li><a href="def.number-function.html">函数</a><span class="lay">layer 20</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.function">在星图里打开「映射」</a>　·　
+      <a href="../browse/set.rel.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.function.md">Markdown 原文</a>　·　
+      <a href="def.function.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.function</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

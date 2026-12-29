@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用绕数排除闭圆盘到边界的收缩 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：绕数的同伦不变性 + 绕数的积分表示 ⟹ 圆周不是闭圆盘的收缩子空间。反设有连续映射 r:D^2→ S^1 在边界上逐点不动。令 γ(s)=e^2π i s ，取 H(s,t)=r(tγ(s)) 。当 t 固定时…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/e17.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">e17.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>e17.implication</code></p>
+  <h1>用绕数排除闭圆盘到边界的收缩</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="op">+</span> <a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> <span class="op">⟹</span> <a href="../nodes/thm.no-retraction-disk.html">圆周不是闭圆盘的收缩子空间</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="an-en" lang="en">Homotopy invariance of the winding number</span> <code>thm.winding-homotopy</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma_{0}, \gamma_{1}$</span> 是 <span class="mx">$\mathbb{C} \setminus \{a\}$</span> 中<a class="pn-xlink" data-xlink="def.homotopy-maps" href="../nodes/def.homotopy-maps.html" title="映射同伦">同伦</a>的分段 <span class="mx">$C^{1}$</span> 闭曲线（连续同伦 <span class="mx">$H : [0,1]^{2} \to \mathbb{C}\setminus\{a\}$</span> 两端分别给出 <span class="mx">$\gamma_{0}, \gamma_{1}$</span>，且对每个 <span class="mx">$s \in [0,1]$</span>，<span class="mx">$H(\cdot, s)$</span> 是闭曲线，即 <span class="mx">$H(0, s) = H(1, s)$</span>）。则</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> <span class="an-en" lang="en">Integral formula for the winding number</span> <code>prop.winding-integral</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma:[0,1]\to\mathbb C$</span> 为分段 <span class="mx">$C^1$</span> 闭曲线，<span class="mx">$a$</span> 不在曲线上。存在连续实函数 <span class="mx">$\theta$</span> 使 <span class="mx">$\gamma(t)-a=|\gamma(t)-a|e^{i\theta(t)}$</span>。对任意这样的 <span class="mx">$\theta$</span>，按积分定义的<a class="pn-xlink" data-xlink="def.winding-number" href="../nodes/def.winding-number.html" title="绕数">绕数</a>满足</p><div class="mx mx-d">$$n(\gamma,a)=\frac{\theta(1)-\theta(0)}{2\pi}\in\mathbb Z.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.no-retraction-disk.html">圆周不是闭圆盘的收缩子空间</a> <span class="an-en" lang="en">The disk does not retract onto the circle</span> <code>thm.no-retraction-disk</code>
+  <div class="an-stm"><div data-conclusion="thm.no-retraction-disk"><div lang="zh-CN"><p>令 <span class="mx">$D^{2} := \{\, z \in \mathbb{C} : |z| \le 1 \,\}$</span> 为闭圆盘，<span class="mx">$S^{1} = \partial D^{2}$</span> 为其边界圆周。则<strong>不存在</strong><a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续映射</a></p><div class="mx mx-d">$$r : D^{2} \longrightarrow S^{1}$$</div><p>满足 <span class="mx">$r|_{S^{1}}=\mathrm{id}_{S^{1}}$</span>，即 <span class="mx">$r(z) = z$</span> 对一切 <span class="mx">$z \in S^{1}$</span> 成立。</p><p>换句话说，没有从 <span class="mx">$D^{2}$</span> 到 <span class="mx">$S^{1}$</span> 的<strong><a class="pn-xlink" data-xlink="def.retraction" href="../nodes/def.retraction.html" title="收缩核">收缩映射</a></strong>，<span class="mx">$S^{1}$</span> 不是 <span class="mx">$D^{2}$</span> 的<strong><a class="pn-xlink" data-xlink="def.retraction" href="../nodes/def.retraction.html" title="收缩核">收缩核</a></strong>（也称<strong><a class="pn-xlink" data-xlink="def.retraction" href="../nodes/def.retraction.html" title="收缩核">收缩子空间</a></strong>）。 等价地：包含映射 <span class="mx">$i : S^{1} \hookrightarrow D^{2}$</span> 没有连续的<a class="pn-xlink" data-xlink="def.section-retraction" href="../nodes/def.section-retraction.html" title="截面与收缩">左逆</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.no-retraction-disk"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$D^{2} := \{\, z \in \mathbb{C} : |z| \le 1 \,\}$</span> be the closed disk and <span class="mx">$S^{1} = \partial D^{2}$</span> its boundary circle. There <strong>does not exist</strong> a <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous map</a></p><div class="mx mx-d">$$r : D^{2} \longrightarrow S^{1}$$</div><p>satisfying <span class="mx">$r|_{S^{1}}=\mathrm{id}_{S^{1}}$</span>, that is, <span class="mx">$r(z) = z$</span> for every <span class="mx">$z \in S^{1}$</span>.</p><p>In other words, there is no <strong><a class="pn-xlink" data-xlink="def.retraction" href="../nodes/def.retraction.en.html" title="Retract">retraction</a></strong> from <span class="mx">$D^{2}$</span> to <span class="mx">$S^{1}$</span>, and <span class="mx">$S^{1}$</span> is not a <strong><a class="pn-xlink" data-xlink="def.retraction" href="../nodes/def.retraction.en.html" title="Retract">retract</a></strong> of <span class="mx">$D^{2}$</span>. Equivalently, the inclusion <span class="mx">$i : S^{1} \hookrightarrow D^{2}$</span> has no continuous left inverse.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Use winding numbers to rule out a retraction from the closed disk onto its boundary</h3><div class="proof" lang="en"><p>Suppose for contradiction there is a <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous map</a> <span class="mx">$r:D^2\to S^1$</span> fixing the boundary pointwise. Let <span class="mx">$\gamma(s)=e^{2\pi i s}$</span> and take <span class="mx">$H(s,t)=r(t\gamma(s))$</span>. For fixed <span class="mx">$t$</span>, the images of the two endpoints <span class="mx">$s=0,1$</span> coincide, so this is a family of closed curves avoiding zero. It continuously deforms the constant path <span class="mx">$r(0)$</span> into the unit circle <span class="mx">$\gamma$</span>.</p><p>Both endpoint curves are smooth, so by homotopy invariance of winding number their winding numbers about zero agree. The argument of the constant path can be taken constant, while a continuous argument of <span class="mx">$\gamma$</span> can be taken to be <span class="mx">$2\pi s$</span>. By the formula for the increment of argument, the two winding numbers are respectively <span class="mx">$0$</span> and <span class="mx">$1$</span>, a contradiction.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>反设有<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$r:D^2\to S^1$</span> 在边界上逐点不动。令 <span class="mx">$\gamma(s)=e^{2\pi i s}$</span>，取 <span class="mx">$H(s,t)=r(t\gamma(s))$</span>。当 <span class="mx">$t$</span> 固定时，两端 <span class="mx">$s=0,1$</span> 的像相同，故这是一族避开零点的闭曲线。它连续地把常路 <span class="mx">$r(0)$</span> 变为单位圆周 <span class="mx">$\gamma$</span>。</p><p>两个端点曲线都光滑，故由<a class="pn-xlink" data-xlink="thm.winding-homotopy" href="../nodes/thm.winding-homotopy.html" title="绕数的同伦不变性">绕数的同伦不变性</a>，它们关于零点的<a class="pn-xlink" data-xlink="def.winding-number" href="../nodes/def.winding-number.html" title="绕数">绕数</a>相同。常路的辐角可取常数，<span class="mx">$\gamma$</span> 的连续辐角可取 <span class="mx">$2\pi s$</span>。由<a class="pn-xlink" data-xlink="prop.winding-integral" href="../nodes/prop.winding-integral.html" title="绕数的积分表示">辐角增量公式</a>，两个绕数分别为 <span class="mx">$0$</span> 和 <span class="mx">$1$</span>，矛盾。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e17.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.no-retraction-disk.html#e-e17.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e17.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

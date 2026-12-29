@@ -1,0 +1,9 @@
+# the adic spectrum　`def.adic-spectrum`
+English entry · root `../`
+[in graph](../#n=def.adic-spectrum)　·　[Chinese page (authoritative)](./def.adic-spectrum.md)
+
+- [dep.q19-rational-basis](../proofs/dep.q19-rational-basis.en.md) · definition (draft)
+
+
+Cite: `def.adic-spectrum` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

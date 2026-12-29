@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hilbert 空间中的正交族：平方可和与网收敛（Square summability and convergence of the net of partial sums for orthogonal families in Hilbert space） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 H 为实或复 Hilbert 空间， (vi)i∈ I 为两两正交的向量族，允许零向量。令 mathcal F(I) 为 I 的有限子集按包含关系排序，记 S=supJ∈mathcal F(I)∑i∈ J|vi|^2∈[0,∞]. 下列等价： S&lt;∞ （平方可和）； 有限部分和的网 sJ=∑i∈ Jvi 在范… · English: Square summability and convergence of the net of partial sums for orthogonal families in Hilbert space">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.orthogonal-family-summation.html">
+<link rel="alternate" type="text/markdown" href="prop.orthogonal-family-summation.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.orthogonal-family-summation.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.orthogonal-family-summation.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.orthogonal-family-summation.html">
+<link rel="alternate" hreflang="x-default" href="prop.orthogonal-family-summation.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Hilbert 空间中的正交族：平方可和与网收敛（Square summability and convergence of the net of partial sums for orthogonal families in Hilbert space） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 H 为实或复 Hilbert 空间， (vi)i∈ I 为两两正交的向量族，允许零向量。令 mathcal F(I) 为 I 的有限子集按包含关系排序，记 S=supJ∈mathcal F(I)∑i∈ J|vi|^2∈[0,∞]. 下列等价： S&lt;∞ （平方可和）； 有限部分和的网 sJ=∑i∈ Jvi 在范… · English: Square summability and convergence of the net of partial sums for orthogonal families in Hilbert space">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.orthogonal-family-summation.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.orthogonal-family-summation.html#concept","name":"正交族的可求和判据","alternateName":"Square summability and convergence of the net of partial sums for orthogonal families in Hilbert space","description":"设 H 为实或复 Hilbert 空间， (vi)i∈ I 为两两正交的向量族，允许零向量。令 mathcal F(I) 为 I 的有限子集按包含关系排序，记 S=supJ∈mathcal F(I)∑i∈ J|vi|^2∈[0,∞]. 下列等价： S<∞ （平方可和）； 有限部分和的网 sJ=∑i∈ Jvi 在范…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.orthogonal-family-summation.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"泛函分析, 正交族, 正交级数, 网收敛"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"Hilbert 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html"},{"@type":"ListItem","position":4,"name":"正交族的可求和判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.orthogonal-family-summation.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">正交族的可求和判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.orthogonal-family-summation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>正交族的可求和判据<span class="en" lang="en">Square summability and convergence of the net of partial sums for orthogonal families in Hilbert space</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.orthogonal-family-summation">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.orthogonal-family-summation.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Hilbert 空间中的正交族：平方可和与网收敛</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 25</li><li>泛函分析</li><li>Hilbert 空间</li></ul>
+    <p class="idline"><code>prop.orthogonal-family-summation</code> · 泛函分析 · 正交族 · 正交级数 · 网收敛</p>
+    <p class="aka"><span class="aka-k">又称</span>正交族可求和<span class="aka-s">·</span>正交级数<span class="aka-s">·</span>平方可和正交族<span class="aka-s">·</span>orthogonal family summation</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$H$</span> 为实或复 <a class="pn-xlink" data-xlink="def.hilbert-space" href="def.hilbert-space.html" title="Hilbert 空间">Hilbert 空间</a>，<span class="mx">$(v_i)_{i\in I}$</span> 为<a class="pn-xlink" data-xlink="def.orthogonality" href="def.orthogonality.html" title="正交">两两正交</a>的向量族，允许零向量。令 <span class="mx">$\mathcal F(I)$</span> 为 <span class="mx">$I$</span> 的有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>按包含关系排序，记</p><div class="mx mx-d" data-mg-linked-tex="S=\href{def.bound.html}{\sup_{J\in\mathcal F(I)}}\sum_{i\in J}\|v_i\|^2\in[0,\infty]." data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.html&quot;,&quot;target&quot;:&quot;def.bound&quot;}]">$$S=\sup_{J\in\mathcal F(I)}\sum_{i\in J}\|v_i\|^2\in[0,\infty].$$</div><p>下列等价：</p><ol><li value="1"><span class="mx">$S&lt;\infty$</span>（平方可和）；</li><li value="2">有限部分和的<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a> <a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网"><span class="mx">$s_J=\sum_{i\in J}v_i$</span></a> 在范数下收敛。</li></ol><p>此时非零项<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>，且若 <span class="mx">$s=\lim_J s_J$</span>，则</p><div class="mx mx-d">$$\|s\|^2=\sum_{i\in I}\|v_i\|^2=S.$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p><span class="mx">$I$</span> 允许不可数或为空；空和为零。若非零项无限，可按任一枚举作普通级数，所得和相同，但有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a>才是不依赖枚举的定义。<a class="pn-xlink" data-xlink="def.orthonormal-family" href="def.orthonormal-family.html" title="标准正交族">标准正交族</a> <span class="mx">$(e_i)$</span> 的加权和可取 <span class="mx">$v_i=\lambda_i e_i$</span>。<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备性</a>用于保证平方可和的<a class="pn-xlink" data-xlink="def.orthogonality" href="def.orthogonality.html" title="正交">正交</a>族的和仍属于 <span class="mx">$H$</span>；例如有限支撑序列空间 <span class="mx">$c_{00}$</span> 取 <a class="pn-xlink" data-xlink="def.ell2-space" href="def.ell2-space.html" title="ℓ²(I)"><span class="mx">$\ell^2$</span></a> 范数时，<span class="mx">$v_n=2^{-n}e_n$</span> 平方可和，部分和的极限不在 <span class="mx">$c_{00}$</span> 中。Bessel–Parseval 判据见 <a class="pn-xlink" data-xlink="thm.bessel-parseval" href="thm.bessel-parseval.html" title="Bessel 与 Parseval">Bessel 与 Parseval</a>，坐标同构见 <a class="pn-xlink" data-xlink="thm.separable-hilbert-is-l2" href="thm.separable-hilbert-is-l2.html" title="Hilbert 空间的正交基坐标">Hilbert 空间的正交基坐标</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$H$</span> be a real or complex <a class="pn-xlink" data-xlink="def.hilbert-space" href="def.hilbert-space.en.html" title="Hilbert space">Hilbert space</a> and <span class="mx">$(v_i)_{i\in I}$</span> a <a class="pn-xlink" data-xlink="def.orthogonality" href="def.orthogonality.en.html" title="orthogonality">pairwise orthogonal</a> family of vectors, allowing zero vectors. Order the <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">finite subsets</a> <span class="mx">$\mathcal F(I)$</span> of <span class="mx">$I$</span> by inclusion and write</p><div class="mx mx-d" data-mg-linked-tex="S=\href{def.bound.en.html}{\sup_{J\in\mathcal F(I)}}\sum_{i\in J}\|v_i\|^2\in[0,\infty]." data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.en.html&quot;,&quot;target&quot;:&quot;def.bound&quot;}]">$$S=\sup_{J\in\mathcal F(I)}\sum_{i\in J}\|v_i\|^2\in[0,\infty].$$</div><p>The following are equivalent:</p><ol><li value="1"><span class="mx">$S&lt;\infty$</span> (square summability);</li><li value="2">The <a class="pn-xlink" data-xlink="def.net" href="def.net.en.html" title="Net">net of finite partial sums</a> <a class="pn-xlink" data-xlink="def.net" href="def.net.en.html" title="Net"><span class="mx">$s_J=\sum_{i\in J}v_i$</span></a> converges in norm.</li></ol><p>In this case <a class="pn-xlink" data-xlink="def.countable" href="def.countable.en.html" title="countable">at most countably</a> many terms are nonzero; if <span class="mx">$s=\lim_J s_J$</span>, then</p><div class="mx mx-d">$$\|s\|^2=\sum_{i\in I}\|v_i\|^2=S.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>The index set <span class="mx">$I$</span> may be uncountable or empty; the empty sum is zero. If infinitely many terms are nonzero, summing as an ordinary series along any enumeration gives the same sum. However, the net over <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">finite subsets</a> is the enumeration-independent definition. For weighted sums of an orthonormal family <span class="mx">$(e_i)$</span>, take <span class="mx">$v_i=\lambda_i e_i$</span>. Completeness ensures that the sum of a square-summable orthogonal family still belongs to <span class="mx">$H$</span>. For instance, in the space of finitely supported sequences <span class="mx">$c_{00}$</span> with the <a class="pn-xlink" data-xlink="def.ell2-space" href="def.ell2-space.en.html" title="the space l2 of index set I"><span class="mx">$\ell^2$</span></a> norm, <span class="mx">$v_n=2^{-n}e_n$</span> is square summable but the partial sums have a limit outside <span class="mx">$c_{00}$</span>. For the Bessel–Parseval criteria see <a class="pn-xlink" data-xlink="thm.bessel-parseval" href="thm.bessel-parseval.en.html" title="Bessel inequality and Parseval identity">Bessel inequality and Parseval identity</a>, and for the coordinate isomorphism see <a class="pn-xlink" data-xlink="thm.separable-hilbert-is-l2" href="thm.separable-hilbert-is-l2.en.html" title="separable Hilbert spaces are l2">separable Hilbert spaces are l2</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fa-bessel-l2">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.bessel-parseval.html">Bessel 与 Parseval</a> <span class="plus">+</span> <a href="thm.orthonormal-basis-exists.html">正交基存在</a> <span class="plus">+</span> <a href="def.separable-space.html">可分空间</a> <span class="plus">+</span> <a href="prop.ell2-hilbert.html">平方可和族的可数支撑与完备性</a> <span class="plus">+</span> <a href="thm.cauchy-schwarz.html">Cauchy–Schwarz 不等式</a> <span class="plus">+</span> <a href="thm.polarization.html">极化恒等式</a> <span class="arrow">⟹</span> <a href="thm.separable-hilbert-is-l2.html">Hilbert 空间的正交基坐标</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.fa-bessel-l2.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用 Parseval 等式证明保范，用有限截断构造原像</div>
+<div data-conclusion="thm.separable-hilbert-is-l2"><strong>结论</strong><div lang="zh-CN"><p>每个 <a class="pn-xlink" data-xlink="def.hilbert-space" href="def.hilbert-space.html" title="Hilbert 空间">Hilbert 空间</a> <span class="mx">$H$</span> 都有标准正交基。选定任意一组这样的基 <span class="mx">$(e_i)_{i\in I}$</span> 后，坐标映射 <span class="mx" data-mg-linked-tex="U\colon H\to\href{def.ell2-space.html}{\ell^2(I)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.ell2-space.html&quot;,&quot;target&quot;:&quot;def.ell2-space&quot;}]">$U\colon H\to\ell^2(I)$</span>，<span class="mx">$Ux=(\langle x,e_i\rangle)_{i\in I}$</span>，是保<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>的线性等距同构。特别地，若 <span class="mx">$H$</span> <a class="pn-xlink" data-xlink="def.separable-space" href="def.separable-space.html" title="可分空间">可分</a>且无穷维，则 <span class="mx">$H$</span> 等距同构于 <a class="pn-xlink" data-xlink="def.ell2-space" href="def.ell2-space.html" title="ℓ²(I)"><span class="mx">$\ell^2(\mathbb N)$</span></a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="thm.orthonormal-basis-exists" href="thm.orthonormal-basis-exists.html" title="正交基存在">正交基存在定理</a>，可选一组<a class="pn-xlink" data-xlink="def.orthonormal-set" href="def.orthonormal-set.html" title="完备标准正交族">标准正交基</a> <span class="mx">$(e_i)_{i\in I}$</span>。令 <span class="mx">$Ux=(\langle x,e_i\rangle)_{i\in I}$</span>。<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>对第一变量线性，故 <span class="mx">$U$</span> 线性。<a class="pn-xlink" data-xlink="thm.bessel-parseval" href="thm.bessel-parseval.html" title="Bessel 与 Parseval">Bessel 不等式</a>保证 <a class="pn-xlink" data-xlink="def.ell2-space" href="def.ell2-space.html" title="ℓ²(I)"><span class="mx">$Ux\in\ell^2(I)$</span></a>，基的<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备性</a>与 <a class="pn-xlink" data-xlink="thm.bessel-parseval" href="thm.bessel-parseval.html" title="Bessel 与 Parseval">Parseval 等式</a>给出 <span class="mx">$\|Ux\|_2=\|x\|$</span>，故 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>且保持距离。由 <a class="pn-xlink" data-xlink="prop.ell2-hilbert" href="prop.ell2-hilbert.html" title="平方可和族的可数支撑与完备性">平方可和族的可数支撑与完备性</a>，靶空间的<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>也来自内积，因此对两边应用<a class="pn-xlink" data-xlink="thm.polarization" href="thm.polarization.html" title="极化恒等式">极化恒等式</a>得到 <span class="mx">$\langle Ux,Uy\rangle=\langle x,y\rangle$</span>。</p><p><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>：给定 <span class="mx">$(\lambda_i)\in\ell^2(I)$</span>，取<a class="pn-xlink" data-xlink="def.orthogonality" href="def.orthogonality.html" title="正交">正交族</a> <span class="mx">$v_i=\lambda_i e_i$</span>。它平方可和，由 <a class="pn-xlink" data-xlink="prop.orthogonal-family-summation" href="prop.orthogonal-family-summation.html" title="正交族的可求和判据">正交族的可求和判据</a> 得<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">有限部分和的网</a> <span class="mx">$s_J=\sum_{i\in J}\lambda_i e_i$</span> 趋于某个 <span class="mx">$x\in H$</span>。固定 <span class="mx">$i$</span>，只要 <span class="mx">$J$</span> 含 <span class="mx">$i$</span> 就有 <span class="mx">$\langle s_J,e_i\rangle=\lambda_i$</span>；由 <a class="pn-xlink" data-xlink="thm.cauchy-schwarz" href="thm.cauchy-schwarz.html" title="Cauchy–Schwarz 不等式">Cauchy–Schwarz 不等式</a>，<a class="pn-xlink" data-xlink="thm.cauchy-schwarz" href="thm.cauchy-schwarz.html" title="Cauchy–Schwarz 不等式"><span class="mx">$|\langle x-s_J,e_i\rangle|\le\|x-s_J\|$</span></a>，故 <span class="mx">$\langle x,e_i\rangle=\lambda_i$</span>。</p><p><a class="pn-xlink" data-xlink="def.separable-space" href="def.separable-space.html" title="可分空间">可分</a>时取<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密集</a>。不同基向量距离为 <span class="mx">$\sqrt 2$</span>，以各基向量为中心的半径 <span class="mx">$1/2$</span> 的<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a>两两不交，按稠密集的一个枚举给每个球取其中第一个点，就得到从基到稠密集的单射，故基至多可数。若基有限，由<a class="pn-xlink" data-xlink="def.orthogonality" href="def.orthogonality.html" title="正交">正交</a>展开，每个向量都是有限<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性组合</a>，空间便是有限维的。故无穷维时基可按<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>重新编号，得到 <span class="mx">$H\cong\ell^2(\mathbb N)$</span>。</p></div>
+  <div class="edge-note"><p>有限截断只需逼近平方和，无须穷尽整个指标集。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.orthogonal-family-summation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.inner-pythagoras.html">内积空间的勾股定理</a>、<a href="def.complete.html">完备</a>、<a href="def.net.html">网</a>、<a href="def.bound.html">界与确界</a>、<a href="prop.countable-union.html">至多可数集的可数并</a>、<a href="def.countable-choice.html">可数选择公理</a>、<a href="lem.archimedean.html">Archimedes 性质</a>、<a href="def.topological-convergence.html">极限（滤子/网）</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.orthogonal-family-summation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限正交和的平方恒等式与完备性</div>
+<div data-conclusion="prop.orthogonal-family-summation"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$H$</span> 为实或复 <a class="pn-xlink" data-xlink="def.hilbert-space" href="def.hilbert-space.html" title="Hilbert 空间">Hilbert 空间</a>，<span class="mx">$(v_i)_{i\in I}$</span> 为<a class="pn-xlink" data-xlink="def.orthogonality" href="def.orthogonality.html" title="正交">两两正交</a>的向量族，允许零向量。令 <span class="mx">$\mathcal F(I)$</span> 为 <span class="mx">$I$</span> 的有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>按包含关系排序，记</p><div class="mx mx-d" data-mg-linked-tex="S=\href{def.bound.html}{\sup_{J\in\mathcal F(I)}}\sum_{i\in J}\|v_i\|^2\in[0,\infty]." data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.html&quot;,&quot;target&quot;:&quot;def.bound&quot;}]">$$S=\sup_{J\in\mathcal F(I)}\sum_{i\in J}\|v_i\|^2\in[0,\infty].$$</div><p>下列等价：</p><ol><li value="1"><span class="mx">$S&lt;\infty$</span>（平方可和）；</li><li value="2">有限部分和的<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a> <a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网"><span class="mx">$s_J=\sum_{i\in J}v_i$</span></a> 在范数下收敛。</li></ol><p>此时非零项<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>，且若 <span class="mx">$s=\lim_J s_J$</span>，则</p><div class="mx mx-d">$$\|s\|^2=\sum_{i\in I}\|v_i\|^2=S.$$</div></div></div>
+  <div class="proof"><p>对每个有限集 <span class="mx">$J$</span> 由 <a class="pn-xlink" data-xlink="prop.inner-pythagoras" href="prop.inner-pythagoras.html" title="内积空间的勾股定理">内积空间的勾股定理</a> 归纳得 <span class="mx">$\|s_J\|^2=\sum_{i\in J}\|v_i\|^2$</span>。若 <span class="mx">$S&lt;\infty$</span>，用<a class="pn-xlink" data-xlink="def.countable-choice" href="def.countable-choice.html" title="可数选择公理">可数选择</a>取有限集 <span class="mx">$F_n$</span> 使 <span class="mx">$\sum_{i\in F_n}\|v_i\|^2&gt;S-2^{-n}$</span>，并以此前各集的有限并替代 <span class="mx">$F_n$</span>，使其递增。对 <span class="mx">$m\ge n$</span>，</p><div class="mx mx-d">$$\|s_{F_m}-s_{F_n}\|^2=\sum_{i\in F_m\setminus F_n}\|v_i\|^2&lt;2^{-n}.$$</div><p>因此 <span class="mx">$(s_{F_n})$</span> 是 <a class="pn-xlink" data-xlink="def.cauchy-sequence" href="def.cauchy-sequence.html" title="Cauchy 列">Cauchy 列</a>，由<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备性</a>趋于某个 <span class="mx">$s\in H$</span>。若任意有限集 <span class="mx">$J\supseteq F_n$</span>，同样有 <span class="mx">$\|s_J-s_{F_n}\|^2&lt;2^{-n}$</span>，故<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">三角不等式</a>给出 <span class="mx">$s_J\to s$</span>，这是全体有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>组成的<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a>的收敛。由范数连续性，<span class="mx">$\|s\|^2=S$</span>。</p><p>反之，若 <span class="mx">$s_J\to s$</span>，存在有限 <span class="mx">$F$</span> 使 <span class="mx">$\|s_J\|\le\|s\|+1$</span> 对所有 <span class="mx">$J\supseteq F$</span> 成立。任意有限 <span class="mx">$J$</span> 与 <span class="mx">$F$</span> 的并仍有限，故</p><div class="mx mx-d">$$\sum_{i\in J}\|v_i\|^2\le\|s_{J\cup F}\|^2\le(\|s\|+1)^2.$$</div><p>取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>得 <span class="mx">$S&lt;\infty$</span>。最后对每个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，集合 <span class="mx">$\{i:\|v_i\|^2\ge 1/n\}$</span> 必有限（否则有限子和无界）。由 <a class="pn-xlink" data-xlink="lem.archimedean" href="lem.archimedean.html" title="Archimedes 性质">Archimedes 性质</a>，其<a class="pn-xlink" data-xlink="prop.countable-union" href="prop.countable-union.html" title="至多可数集的可数并">可数并</a>恰是非零项的指标集，所以<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备性</a>只用于平方可和推出向量和存在。非零支撑<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>并不意味着有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a><a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a>必须有可数共尾子集。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.orthogonal-sum-countable">
+  <div class="edge-line"><span class="edge-head"><a href="def.countable.html">可数与不可数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平方可和的非零支撑至多可数，包含有限的情形。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.orthogonal-sum-hilbert">
+  <div class="edge-line"><span class="edge-head"><a href="def.hilbert-space.html">Hilbert 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>向量和在完备内积空间中收敛。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.orthogonal-sum-orthogonality">
+  <div class="edge-line"><span class="edge-head"><a href="def.orthogonality.html">正交</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.orthogonality" href="def.orthogonality.html" title="正交">正交</a>族要求不同指标向量两两正交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.orthogonal-sum-net">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-convergence.html">极限（滤子/网）</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的包含次序定义收敛网。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.orthogonal-sum-bound">
+  <div class="edge-line"><span class="edge-head"><a href="def.bound.html">界与确界</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平方和定义为非负有限部分和的上确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u1228-object-orthogonal-family-summation">
+  <div class="edge-line"><span class="edge-head"><a href="def.net.html">网</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>任意有限指标<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>按包含关系构成有向集，相应有限<a class="pn-xlink" data-xlink="def.orthogonality" href="def.orthogonality.html" title="正交">正交</a>和组成网。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>C. Thiele, Analysis II, Lecture notes (Sommersemester 2015, version 5 July 2016), Universität Bonn, §1.3.3, Proposition 1.40, p. 29（标准正交族的平方可和系数给出有限子集网的收敛；此处推广任意正交族并证明逆向）, https://www.math.uni-bonn.de/ag/ana/SoSe2015/analysis2/lecture_notes/Analysis_2.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.convex-combination.html">凸组合</a><span class="lay">layer 9</span></li><li><a href="def.convex-set.html">凸集</a><span class="lay">layer 9</span></li><li><a href="def.star-shaped-at-point.html">关于一点的星形集</a><span class="lay">layer 9</span></li><li><a href="def.convex-hull.html">凸包</a><span class="lay">layer 10</span></li><li><a href="def.star-shaped.html">星形集</a><span class="lay">layer 10</span></li><li><a href="prop.convex-finite-combinations.html">凸集的有限凸组合判据</a><span class="lay">layer 10</span></li><li><a href="prop.convex-hull-combinations.html">凸包的有限凸组合刻画</a><span class="lay">layer 11</span></li><li><a href="thm.convex-star-shaped-every-point.html">凸集在每一点处星形</a><span class="lay">layer 11</span></li><li><a href="thm.polarization.html">极化恒等式</a><span class="lay">layer 23</span></li><li><a href="def.hilbert-space.html">Hilbert 空间</a><span class="lay">layer 24</span></li><li><a href="def.orthonormal-set.html">完备标准正交族</a><span class="lay">layer 24</span></li><li><a href="thm.parallelogram-inner-product.html">平行四边形法则</a><span class="lay">layer 24</span></li><li><a href="def.partial-isometry.html">部分等距</a><span class="lay">layer 25</span></li><li><a href="def.unitary-operator.html">酉算子</a><span class="lay">layer 25</span></li><li><a href="thm.bessel-parseval.html">Bessel 与 Parseval</a><span class="lay">layer 25</span></li><li><a href="thm.hilbert-uniformly-convex.html">Hilbert 空间一致凸</a><span class="lay">layer 25</span></li><li><a href="thm.projection-convex.html">凸闭集的最近点</a><span class="lay">layer 25</span></li><li><a href="prop.unitary-partial.html">酉算子是部分等距</a><span class="lay">layer 26</span></li><li><a href="thm.projection-subspace.html">闭子空间的正交投影</a><span class="lay">layer 26</span></li><li><a href="thm.orthonormal-basis-exists.html">正交基存在</a><span class="lay">layer 27</span></li><li><a href="thm.riesz-hilbert.html">Riesz 表示定理（Hilbert 空间）</a><span class="lay">layer 27</span></li><li><a href="thm.adjoint-hilbert.html">Hilbert 空间上伴随的存在与范数</a><span class="lay">layer 28</span></li><li><a href="thm.lax-milgram.html">Lax–Milgram 定理</a><span class="lay">layer 28</span></li><li><a href="prop.partial-isometry-criteria.html">部分等距的等价判据</a><span class="lay">layer 29</span></li><li><a href="prop.unitary-criteria.html">酉算子的等价判据</a><span class="lay">layer 29</span></li><li><a href="thm.separable-hilbert-is-l2.html">Hilbert 空间的正交基坐标</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.orthogonal-family-summation">在星图里打开「正交族的可求和判据」</a>　·　
+      <a href="../browse/fa.hilbert.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.orthogonal-family-summation.md">Markdown 原文</a>　·　
+      <a href="prop.orthogonal-family-summation.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.orthogonal-family-summation</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

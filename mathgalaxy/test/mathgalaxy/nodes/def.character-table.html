@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限群的特征标表（Character Table） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 G 为有限群， F 为代数闭域且 |G|·1F≠0 。记 IrrF(G) 为不可约表示的同构类集合，选取代表 V1,…,Vs 。从各共轭类 C1,…,Cr 各取一个代表 gj 。称矩阵 T=(χVi(gj))i,j 为特征标表。 · English: Character Table">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.character-table.html">
+<link rel="alternate" type="text/markdown" href="def.character-table.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.character-table.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.character-table.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.character-table.html">
+<link rel="alternate" hreflang="x-default" href="def.character-table.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="有限群的特征标表（Character Table） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 G 为有限群， F 为代数闭域且 |G|·1F≠0 。记 IrrF(G) 为不可约表示的同构类集合，选取代表 V1,…,Vs 。从各共轭类 C1,…,Cr 各取一个代表 gj 。称矩阵 T=(χVi(gj))i,j 为特征标表。 · English: Character Table">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.character-table.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.character-table.html#concept","name":"特征标表","alternateName":"Character Table","description":"设 G 为有限群， F 为代数闭域且 |G|·1F≠0 。记 IrrF(G) 为不可约表示的同构类集合，选取代表 V1,…,Vs 。从各共轭类 C1,…,Cr 各取一个代表 gj 。称矩阵 T=(χVi(gj))i,j 为特征标表。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.character-table.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.character-table","keywords":"表示论, 抽象代数, 特征标"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征标与特征标表","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.character-theory.html"},{"@type":"ListItem","position":4,"name":"特征标表","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.character-table.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.character-theory.html">特征标与特征标表</a><span class="sep">›</span><span aria-current="page">特征标表</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.character-table.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>特征标表<span class="en" lang="en">Character Table</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.character-table">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.character-table.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">有限群的特征标表</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 15</li><li>抽象代数</li><li>特征标与特征标表</li></ul>
+    <p class="idline"><code>def.character-table</code> · 表示论 · 抽象代数 · 特征标</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$G$</span> 为有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 为<a class="pn-xlink" data-xlink="def.algebraically-closed" href="def.algebraically-closed.html" title="代数闭域">代数闭域</a>且 <span class="mx">$|G|\cdot1_F\ne0$</span>。记 <a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示"><span class="mx">$\operatorname{Irr}_F(G)$</span></a> 为<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约表示</a>的同构类集合，选取代表 <span class="mx">$V_1,\ldots,V_s$</span>。从各<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭类</a> <span class="mx">$C_1,\ldots,C_r$</span> 各取一个代表 <span class="mx">$g_j$</span>。称<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a> <span class="mx" data-mg-linked-tex="T=(\href{def.group-character.html}{\chi_{V_i}(g_j)})_{i,j}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-character.html&quot;,&quot;target&quot;:&quot;def.group-character&quot;}]">$T=(\chi_{V_i}(g_j))_{i,j}$</span> 为<strong>特征标表</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.character-table-columns.html">特征标表的加权列正交关系</a> · <a href="prop.character-table-rows.html">特征标表的加权行正交关系</a></section>
+<section class="sec notes"><h2>说明</h2><p>列与代表元的选择无关，见 <a class="pn-xlink" data-xlink="prop.character-class-function" href="prop.character-class-function.html" title="特征标的共轭不变性">特征标的共轭不变性</a>。行的权重见 <a class="pn-xlink" data-xlink="prop.character-table-rows" href="prop.character-table-rows.html" title="特征标表的加权行正交关系">特征标表的加权行正交关系</a>，列的正交关系见 <a class="pn-xlink" data-xlink="prop.character-table-columns" href="prop.character-table-columns.html" title="特征标表的加权列正交关系">特征标表的加权列正交关系</a>。行数为什么等于列数，见 <a class="pn-xlink" data-xlink="thm.character-basis" href="thm.character-basis.html" title="不可约特征标是类函数空间的基">不可约特征标是类函数空间的基</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$G$</span> be a finite group and <span class="mx">$F$</span> an algebraically closed field with <span class="mx">$|G|\cdot1_F\ne0$</span>. Write <a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.en.html" title="Irreducible rep"><span class="mx">$\operatorname{Irr}_F(G)$</span></a> for the set of isomorphism classes of irreducible representations and choose representatives <span class="mx">$V_1,\ldots,V_s$</span>. From the conjugacy classes <span class="mx">$C_1,\ldots,C_r$</span> choose one representative <span class="mx">$g_j$</span> per class. The matrix <span class="mx" data-mg-linked-tex="T=(\href{def.group-character.en.html}{\chi_{V_i}(g_j)})_{i,j}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-character.en.html&quot;,&quot;target&quot;:&quot;def.group-character&quot;}]">$T=(\chi_{V_i}(g_j))_{i,j}$</span> is called the <strong>character table</strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For independence of the columns from the choice of representatives, see <a class="pn-xlink" data-xlink="prop.character-class-function" href="prop.character-class-function.en.html" title="Characters are class functions">Characters are class functions</a>. For the row weights, see <a class="pn-xlink" data-xlink="prop.character-table-rows" href="prop.character-table-rows.en.html" title="Weighted row orthogonality of character tables">Weighted row orthogonality of character tables</a>, and for column orthogonality, see <a class="pn-xlink" data-xlink="prop.character-table-columns" href="prop.character-table-columns.en.html" title="Weighted column orthogonality of character tables">Weighted column orthogonality of character tables</a>. For why the numbers of rows and columns agree, see <a class="pn-xlink" data-xlink="thm.character-basis" href="thm.character-basis.en.html" title="Basis of class functions by irreducible characters">Basis of class functions by irreducible characters</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.110-character-table-prop-character-table-columns">
+  <div class="edge-line"><span class="edge-head"><a href="prop.character-table-columns.html">特征标表的加权列正交关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按<a class="pn-xlink" data-xlink="def.character-table" href="def.character-table.html" title="特征标表">特征标表</a>的列编号比较正交关系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.character-table-for-character-basis">
+  <div class="edge-line"><span class="edge-head"><a href="thm.character-basis.html">不可约特征标是类函数空间的基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把基函数按共轭类取值，得到<a class="pn-xlink" data-xlink="def.character-table" href="def.character-table.html" title="特征标表">特征标表</a>的各行。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.character-table-for-character-table-rows">
+  <div class="edge-line"><span class="edge-head"><a href="prop.character-table-rows.html">特征标表的加权行正交关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对表中两行逐列配对，再按共轭类大小求和。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.110-orbit-def-character-table">
+  <div class="edge-line"><span class="edge-head"><a href="def.orbit.html">轨道</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>列的索引是共轭作用的<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-matrix-def-character-table">
+  <div class="edge-line"><span class="edge-head"><a href="def.matrix.html">矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按不可约类型和共轭类排列成<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.algebraically-closed-for-character-table">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebraically-closed.html">代数闭域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>代数闭性保证群代数分解为基域上的全<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>代数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.chartable-classfun">
+  <div class="edge-line"><span class="edge-head"><a href="def.class-function.html">类函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征标表的行为<a class="pn-xlink" data-xlink="def.class-function" href="def.class-function.html" title="类函数">类函数</a></p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.chartable-groupchar">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-character.html">群特征标</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表的行是不可约特征标</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.chartable-irr">
+  <div class="edge-line"><span class="edge-head"><a href="def.irreducible-representation.html">不可约表示</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>行按<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约表示</a>编号</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>P. Etingof et al., Introduction to representation theory, arXiv:0901.0827v5, §3.8, pp. 40–41</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">19 个</span></h2><ul class="sibs"><li><a href="def.class-function.html">类函数</a><span class="lay">layer 8</span></li><li><a href="def.group-character.html">群特征标</a><span class="lay">layer 14</span></li><li><a href="def.character-inner-product.html">特征标配对</a><span class="lay">layer 15</span></li><li><a href="prop.character-class-function.html">特征标的共轭不变性</a><span class="lay">layer 15</span></li><li><a href="def.group-function-hermitian-inner-product.html">群函数的 Hermite 内积</a><span class="lay">layer 21</span></li><li><a href="prop.group-function-hermitian-inner-product.html">群函数内积的良定义</a><span class="lay">layer 22</span></li><li><a href="prop.character-operations.html">特征标的运算</a><span class="lay">layer 25</span></li><li><a href="prop.induced-character-formula.html">诱导表示的特征标公式</a><span class="lay">layer 25</span></li><li><a href="prop.square-characters.html">对称平方与外平方的特征标</a><span class="lay">layer 27</span></li><li><a href="lem.fixed-space-dimension.html">不动点维数与特征标</a><span class="lay">layer 31</span></li><li><a href="prop.character-inner-product-hom.html">特征标配对与 Hom 维数</a><span class="lay">layer 32</span></li><li><a href="cor.group-character-determines.html">群特征标决定表示</a><span class="lay">layer 33</span></li><li><a href="thm.character-orthogonality.html">不可约特征标的正交性</a><span class="lay">layer 33</span></li><li><a href="cor.character-multiplicity.html">重数与特征标配对</a><span class="lay">layer 34</span></li><li><a href="prop.character-table-rows.html">特征标表的加权行正交关系</a><span class="lay">layer 34</span></li><li><a href="thm.character-basis.html">不可约特征标是类函数空间的基</a><span class="lay">layer 35</span></li><li><a href="prop.complex-character-inversion.html">复特征标的取逆与共轭</a><span class="lay">layer 39</span></li><li><a href="prop.character-table-columns.html">特征标表的加权列正交关系</a><span class="lay">layer 40</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.character-table">在星图里打开「特征标表」</a>　·　
+      <a href="../browse/algebra.character-theory.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.character-table.md">Markdown 原文</a>　·　
+      <a href="def.character-table.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.character-table</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

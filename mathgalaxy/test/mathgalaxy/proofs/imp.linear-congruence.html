@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先判定整系数组合，再比较两解之差 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：同余 + Bézout 恒等式 + 整除的基本性质 ⟹ 一次同余方程的可解判据与解集。方程等价于存在整数 y 使 ax+ny=b 。由 Bézout 定理，所有左边恰好组成 dmathbb Z 。 设 x0 是一个解，则 x 也是解当且仅当 n/dmid (a/d)(x-x0) 。…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.linear-congruence.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.linear-congruence</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.linear-congruence</code></p>
+  <h1>先判定整系数组合，再比较两解之差</h1>
+  <p class="pf-rel big"><a href="../nodes/def.congruence.html">同余</a> <span class="op">+</span> <a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <span class="op">+</span> <a href="../nodes/prop.integer-divisibility-laws.html">整除的基本性质</a> <span class="op">⟹</span> <a href="../nodes/prop.linear-congruence.html">一次同余方程的可解判据与解集</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.congruence.html">同余</a> <span class="an-en" lang="en">Congruence modulo n</span> <code>def.congruence</code>
+  <div class="an-stm"><p>设 <span class="mx">$n$</span> 为正<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>，且 <span class="mx">$a,b\in\mathbb Z$</span>。称 <span class="mx">$a$</span> 与 <span class="mx">$b$</span> <strong>模 <span class="mx">$n$</span> 同余</strong>，记 <span class="mx">$a \equiv b \pmod n$</span>，若 <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$n \mid (a - b)$</span></a>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <span class="an-en" lang="en">Bézout identity</span> <code>thm.bezout</code>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span> 不全为零，<a class="pn-xlink" data-xlink="def.gcd" href="../nodes/def.gcd.html" title="最大公因数"><span class="mx">$d = \gcd(a, b)$</span></a>。则存在 <span class="mx">$u, v \in \mathbb{Z}$</span> 使</p><div class="mx mx-d">$$u a + v b = d .$$</div><p>更一般地，<span class="mx">$\{\, ua + vb : u, v \in \mathbb{Z} \,\} = d\,\mathbb{Z}$</span>，故 <span class="mx">$d$</span> 是最小的正整系数组合。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integer-divisibility-laws.html">整除的基本性质</a> <span class="an-en" lang="en">Transitivity, linear combinations and mutual divisibility for integer divisibility</span> <code>prop.integer-divisibility-laws</code>
+  <div class="an-stm"><p>设 <span class="mx">$a,b,c$</span> 为<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>。<span class="mx">$a \mid b \implies a \mid bc$</span>；<a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$a \mid b$</span></a> 且 <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$b \mid c$</span></a> <span class="mx">$\implies$</span> <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$a \mid c$</span></a>；<span class="mx">$a \mid b$</span> 且 <span class="mx">$a \mid c$</span> <span class="mx">$\implies$</span> <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$a \mid (mb + nc)$</span></a> 对一切 <span class="mx">$m, n \in \mathbb{Z}$</span>；</p><p>若 <span class="mx">$a, b \ne 0$</span>，则 <span class="mx">$a \mid b$</span> 且 <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$b \mid a$</span></a> <span class="mx">$\iff$</span> <span class="mx">$a = \pm b$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.linear-congruence.html">一次同余方程的可解判据与解集</a> <span class="an-en" lang="en">Solvability criterion and solution set of linear congruences</span> <code>prop.linear-congruence</code>
+  <div class="an-stm"><div data-conclusion="prop.linear-congruence"><div lang="zh-CN"><p>设 <span class="mx">$a,b\in\mathbb Z$</span>，<span class="mx">$n\ge1$</span>，<a class="pn-xlink" data-xlink="def.gcd" href="../nodes/def.gcd.html" title="最大公因数"><span class="mx">$d=\gcd(a,n)$</span></a>。方程 <a class="pn-xlink" data-xlink="def.congruence" href="../nodes/def.congruence.html" title="同余"><span class="mx">$ax\equiv b\pmod n$</span></a> 有解当且仅当 <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$d\mid b$</span></a>。有解时全部解组成模 <span class="mx">$n/d$</span> 的一个<a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.html" title="剩余类环">同余类</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.linear-congruence"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$a,b\in\mathbb Z$</span>, <span class="mx">$n\ge1$</span>, and <a class="pn-xlink" data-xlink="def.gcd" href="../nodes/def.gcd.en.html" title="greatest common divisor"><span class="mx">$d=\gcd(a,n)$</span></a>. The equation <a class="pn-xlink" data-xlink="def.congruence" href="../nodes/def.congruence.en.html" title="congruence modulo n"><span class="mx">$ax\equiv b\pmod n$</span></a> has a solution if and only if <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility"><span class="mx">$d\mid b$</span></a>. When solutions exist, they form a single <a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.en.html" title="the ring of residue classes">congruence class</a> modulo <span class="mx">$n/d$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>First test integral linear combinations, then compare the difference of two solutions</h3><div class="proof" lang="en"><p>The equation is equivalent to the existence of an <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integer</a> <span class="mx">$y$</span> such that <span class="mx">$ax+ny=b$</span>. By <a class="pn-xlink" data-xlink="thm.bezout" href="../nodes/thm.bezout.en.html" title="Bézout identity">Bézout&#39;s theorem</a>, the possible left-hand sides form exactly <span class="mx">$d\mathbb Z$</span>.</p><p>Suppose <span class="mx">$x_0$</span> is a solution. Then <span class="mx">$x$</span> is a solution if and only if <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility"><span class="mx">$n/d\mid (a/d)(x-x_0)$</span></a>. Dividing <span class="mx">$ua+vn=d$</span> by <span class="mx">$d$</span> and multiplying by <span class="mx">$x-x_0$</span>, we see that the preceding condition implies <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility"><span class="mx">$n/d\mid x-x_0$</span></a>. The converse follows immediately from <a class="pn-xlink" data-xlink="prop.integer-divisibility-laws" href="../nodes/prop.integer-divisibility-laws.en.html" title="Basic properties of integer divisibility">multiplicative divisibility</a>, and when <span class="mx">$d=n$</span>, the formula gives all <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integers</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>方程等价于存在<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$y$</span> 使 <span class="mx">$ax+ny=b$</span>。由 <a class="pn-xlink" data-xlink="thm.bezout" href="../nodes/thm.bezout.html" title="Bézout 恒等式">Bézout 定理</a>，所有左边恰好组成 <span class="mx">$d\mathbb Z$</span>。</p><p>设 <span class="mx">$x_0$</span> 是一个解，则 <span class="mx">$x$</span> 也是解当且仅当 <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$n/d\mid (a/d)(x-x_0)$</span></a>。将 <span class="mx">$ua+vn=d$</span> 除以 <span class="mx">$d$</span> 再乘以 <span class="mx">$x-x_0$</span>，可知上述条件推出 <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$n/d\mid x-x_0$</span></a>。反向由<a class="pn-xlink" data-xlink="prop.integer-divisibility-laws" href="../nodes/prop.integer-divisibility-laws.html" title="整除的基本性质">整除的乘法性质</a>立即成立，且 <span class="mx">$d=n$</span> 时公式给出全部整数。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.linear-congruence">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.linear-congruence.html#e-imp.linear-congruence">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.linear-congruence.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

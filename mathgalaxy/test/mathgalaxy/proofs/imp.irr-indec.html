@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>排除非平凡直和分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：不可约表示 + 不可分解表示 ⟹ 不可约表示不可分解。若 V=W1⊕ W2 且 W1,W2 非零，则 W1 是非平凡子表示，与不可约性矛盾；故 V 不可分解。∎">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.irr-indec.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.algebra-representations.html#proofs">代数表示与结构分解</a><span class="sep">›</span><span aria-current="page">imp.irr-indec</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.irr-indec</code></p>
+  <h1>排除非平凡直和分解</h1>
+  <p class="pf-rel big"><a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="op">+</span> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="op">⟹</span> <a href="../nodes/prop.irreducible-indecomposable.html">不可约表示不可分解</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="an-en" lang="en">Irreducible Representation</span> <code>def.irreducible-representation</code>
+  <div class="an-stm"><p>非零表示 <span class="mx">$V$</span> 称为不可约（单）表示，若它只有 <span class="mx">$0$</span> 与 <span class="mx">$V$</span> 两个<a class="pn-xlink" data-xlink="def.subrepresentation" href="../nodes/def.subrepresentation.html" title="子表示">子表示</a>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="an-en" lang="en">Indecomposable Representation</span> <code>def.indecomposable-representation</code>
+  <div class="an-stm"><p>非零表示 <span class="mx">$V$</span> 称为不可分解，若由<a class="pn-xlink" data-xlink="def.subrepresentation" href="../nodes/def.subrepresentation.html" title="子表示">子表示</a>写成 <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="../nodes/def.direct-sum-representation.html" title="表示的直和"><span class="mx">$V=W_1\oplus W_2$</span></a> 时必有 <span class="mx">$W_1=0$</span> 或 <span class="mx">$W_2=0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.irreducible-indecomposable.html">不可约表示不可分解</a> <span class="an-en" lang="en">Irreducible representations are indecomposable</span> <code>prop.irreducible-indecomposable</code>
+  <div class="an-stm"><div data-conclusion="prop.irreducible-indecomposable"><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.irreducible-representation" href="../nodes/def.irreducible-representation.html" title="不可约表示">不可约表示</a>都是<a class="pn-xlink" data-xlink="def.indecomposable-representation" href="../nodes/def.indecomposable-representation.html" title="不可分解表示">不可分解表示</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.irreducible-indecomposable"><strong>Conclusion</strong><div lang="en"><p>Every <a class="pn-xlink" data-xlink="def.irreducible-representation" href="../nodes/def.irreducible-representation.en.html" title="Irreducible rep">irreducible representation</a> is an <a class="pn-xlink" data-xlink="def.indecomposable-representation" href="../nodes/def.indecomposable-representation.en.html" title="Indecomposable">indecomposable representation</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Ruling out nontrivial direct sum decompositions</h3><div class="proof" lang="en"><p>If <span class="mx">$V=W_1\oplus W_2$</span> with <span class="mx">$W_1,W_2$</span> both nonzero, then <span class="mx">$W_1$</span> is a nonzero proper subrepresentation, contradicting irreducibility. Thus <span class="mx">$V$</span> is indecomposable. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$V=W_1\oplus W_2$</span> 且 <span class="mx">$W_1,W_2$</span> 非零，则 <span class="mx">$W_1$</span> 是非平凡<a class="pn-xlink" data-xlink="def.subrepresentation" href="../nodes/def.subrepresentation.html" title="子表示">子表示</a>，与<a class="pn-xlink" data-xlink="def.irreducible-representation" href="../nodes/def.irreducible-representation.html" title="不可约表示">不可约性</a>矛盾；故 <span class="mx">$V$</span> <a class="pn-xlink" data-xlink="def.indecomposable-representation" href="../nodes/def.indecomposable-representation.html" title="不可分解表示">不可分解</a>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.irr-indec">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.irreducible-indecomposable.html#e-imp.irr-indec">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.algebra-representations.html#proofs">代数表示与结构分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.irr-indec.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

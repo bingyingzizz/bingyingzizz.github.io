@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>符号测度（signed measure） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (X, M) 是可测空间。 ν : M → [-∞, +∞] 是符号测度，当且仅当 ν(∅) = 0 ； ν 至多取到 pm ∞ 中的一个（不能同时取到 ∞ 与 -∞ ）； 对两两不交的 {Ej} ⊆ M ： ν( bigsqcupj Ej ) = ∑j ν(Ej), 其中右边的级数绝对收敛（在 |ν(big… · English: signed measure">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.signed-measure.html">
+<link rel="alternate" type="text/markdown" href="def.signed-measure.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.signed-measure.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.signed-measure.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.signed-measure.html">
+<link rel="alternate" hreflang="x-default" href="def.signed-measure.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="符号测度（signed measure） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (X, M) 是可测空间。 ν : M → [-∞, +∞] 是符号测度，当且仅当 ν(∅) = 0 ； ν 至多取到 pm ∞ 中的一个（不能同时取到 ∞ 与 -∞ ）； 对两两不交的 {Ej} ⊆ M ： ν( bigsqcupj Ej ) = ∑j ν(Ej), 其中右边的级数绝对收敛（在 |ν(big… · English: signed measure">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.signed-measure.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.signed-measure.html#concept","name":"符号测度","alternateName":"signed measure","description":"设 (X, M) 是可测空间。 ν : M → [-∞, +∞] 是符号测度，当且仅当 ν(∅) = 0 ； ν 至多取到 pm ∞ 中的一个（不能同时取到 ∞ 与 -∞ ）； 对两两不交的 {Ej} ⊆ M ： ν( bigsqcupj Ej ) = ∑j ν(Ej), 其中右边的级数绝对收敛（在 |ν(big…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.signed-measure.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.signed-measure","keywords":"定义, 符号测度","abstract":"Let $(X, \\mathcal{M})$ be a measurable space. $\\nu : \\mathcal{M} \\to [-\\infty, +\\infty]$ is a **signed measure** if and only if $\\nu(\\emptyset) = 0$, $\\nu$ takes **at most one of $\\pm \\infty$** (not both $\\infty$ and $-\\infty$), and for pairwise disjoint $\\{E_j\\} \\subseteq \\mathcal{M}$,\n\n$$\\nu( \\bigsqcup_j E_j ) = \\sum_j \\nu(E_j),$$\nwith the series on the right absolutely convergent when $|\\nu(\\bigsqcup_j E_j)| < \\infty$. A **finite signed measure** takes finite values on all measurable sets. If $X$ has a countable cover by measurable sets $E_j$ with $|\\nu(E_j)|<\\infty$, it is a **$\\sigma$-finite signed measure**. See `prop.signed-finiteness` for total variation. The one-sided infinity condition is essential to avoid $\\infty - \\infty$ in countable additivity. See `prop.measure-difference-signed` for differences of positive measures, `prop.integral-gives-ac` for construction using extended integrable functions, and `thm.jordan-decomposition` for the reverse decomposition."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"符号测度与分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.signed.html"},{"@type":"ListItem","position":4,"name":"符号测度","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.signed-measure.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.signed.html">符号测度与分解</a><span class="sep">›</span><span aria-current="page">符号测度</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.signed-measure.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>符号测度<span class="en" lang="en">signed measure</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.signed-measure">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.signed-measure.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 23</li><li>实变函数</li><li>数学分析</li><li>符号测度与分解</li></ul>
+    <p class="idline"><code>def.signed-measure</code> · 定义 · 符号测度</p>
+    <p class="aka"><span class="aka-k">又称</span>符号测度<span class="aka-s">·</span>signed measure</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$(X, \mathcal{M})$</span></a> 是<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测空间</a>。<span class="mx">$\nu : \mathcal{M} \to [-\infty, +\infty]$</span> 是<strong>符号测度</strong>，当且仅当</p><ul><li><span class="mx">$\nu(\emptyset) = 0$</span>；</li><li><span class="mx">$\nu$</span> <strong>至多取到 <span class="mx">$\pm \infty$</span> 中的一个</strong>（不能同时取到 <span class="mx">$\infty$</span> 与 <span class="mx">$-\infty$</span>）；</li><li>对两两不交的 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span></a>：</li></ul><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j),$$</div><p>其中右边的级数<strong><a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a></strong>（在 <span class="mx">$|\nu(\bigsqcup_j E_j)| &lt; \infty$</span> 时）。</p><p>若所有<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a>上的值均有限，称为<strong>有限符号测度</strong>。若 <span class="mx">$X$</span> 可由可数个满足 <span class="mx">$|\nu(E_j)|&lt;\infty$</span> 的可测集 <span class="mx">$E_j$</span> 覆盖，称为 <strong><span class="mx">$\sigma$</span>-有限符号测度</strong>。与<a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差">全变差</a>的关系见 <a class="pn-xlink" data-xlink="prop.signed-finiteness" href="prop.signed-finiteness.html" title="符号测度与全变差的有限性">符号测度与全变差的有限性</a>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.signed-finiteness.html">符号测度与全变差的有限性</a> · <a href="prop.measure-difference-signed.html">正测度之差构造符号测度</a></section>
+<section class="sec notes"><h2>说明</h2><p>⚠ 「至多取到一个无穷」这一条是<strong>必需的</strong>：否则<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">可数可加性</a>会碰上 <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]"><span class="mx">$\infty - \infty$</span></a>。</p><p>由两个正<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>作差得到符号测度的条件见 <a class="pn-xlink" data-xlink="prop.measure-difference-signed" href="prop.measure-difference-signed.html" title="正测度之差构造符号测度">正测度之差构造符号测度</a>，由<a class="pn-xlink" data-xlink="def.integral-real" href="def.integral-real.html" title="扩充实值函数的积分">广义可积函数</a>构造符号测度见 <a class="pn-xlink" data-xlink="prop.integral-gives-ac" href="prop.integral-gives-ac.html" title="积分给出绝对连续测度">积分给出绝对连续测度</a>。反向分解见 <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.html" title="Jordan 分解定理">Jordan 分解定理</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$(X, \mathcal{M})$</span></a> be a measurable space. <span class="mx">$\nu : \mathcal{M} \to [-\infty, +\infty]$</span> is a <strong>signed measure</strong> if and only if <span class="mx">$\nu(\emptyset) = 0$</span>, <span class="mx">$\nu$</span> takes <strong>at most one of <span class="mx">$\pm \infty$</span></strong> (not both <span class="mx">$\infty$</span> and <span class="mx">$-\infty$</span>), and for pairwise disjoint <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span></a>,</p><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j),$$</div><p>with the series on the right absolutely convergent when <span class="mx">$|\nu(\bigsqcup_j E_j)| &lt; \infty$</span>. A <strong>finite signed measure</strong> takes finite values on all measurable sets. If <span class="mx">$X$</span> has a countable cover by measurable sets <span class="mx">$E_j$</span> with <span class="mx">$|\nu(E_j)|&lt;\infty$</span>, it is a <strong><span class="mx">$\sigma$</span>-finite signed measure</strong>. See <a class="pn-xlink" data-xlink="prop.signed-finiteness" href="prop.signed-finiteness.en.html" title="Finiteness of a signed measure and its total variation">Finiteness of a signed measure and its total variation</a> for total variation. The one-sided infinity condition is essential to avoid <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.en.html" title="extended real"><span class="mx">$\infty - \infty$</span></a> in <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure">countable additivity</a>. See <a class="pn-xlink" data-xlink="prop.measure-difference-signed" href="prop.measure-difference-signed.en.html" title="Difference of positive measures">Difference of positive measures</a> for differences of <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure">positive measures</a>, <a class="pn-xlink" data-xlink="prop.integral-gives-ac" href="prop.integral-gives-ac.en.html" title="the integral gives an absolutely continuous measure">the integral gives an absolutely continuous measure</a> for construction using extended integrable functions, and <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.en.html" title="Jordan decomposition">Jordan decomposition</a> for the reverse decomposition.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$(X, \mathcal{M})$</span></a> be a measurable space. <span class="mx">$\nu : \mathcal{M} \to [-\infty, +\infty]$</span> is a <strong>signed measure</strong> if and only if</p><ul><li><span class="mx">$\nu(\emptyset) = 0$</span>;</li><li><span class="mx">$\nu$</span> takes <strong>at most one of <span class="mx">$\pm \infty$</span></strong> (cannot take both <span class="mx">$\infty$</span> and <span class="mx">$-\infty$</span>);</li><li>for pairwise disjoint <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span></a>:</li></ul><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j),$$</div><p>where the series on the right <strong>converges absolutely</strong> (when <span class="mx">$|\nu(\bigsqcup_j E_j)| &lt; \infty$</span>).</p><p>If the values on all measurable sets are finite, it is a <strong>finite signed measure</strong>. If <span class="mx">$X$</span> can be covered by countably many measurable sets <span class="mx">$E_j$</span> satisfying <span class="mx">$|\nu(E_j)|&lt;\infty$</span>, it is a <strong><span class="mx">$\sigma$</span>-finite signed measure</strong>. See <a class="pn-xlink" data-xlink="prop.signed-finiteness" href="prop.signed-finiteness.en.html" title="Finiteness of a signed measure and its total variation">Finiteness of a signed measure and its total variation</a> for the relation to total variation.</p><h3>Notes <span class="abs-state">draft</span></h3><p>⚠ The requirement that a signed measure never take both positive and negative infinity as values is <strong>essential</strong>; otherwise <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure">countable additivity</a> encounters <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.en.html" title="extended real"><span class="mx">$\infty - \infty$</span></a>.</p><p>See <a class="pn-xlink" data-xlink="prop.measure-difference-signed" href="prop.measure-difference-signed.en.html" title="Difference of positive measures">Difference of positive measures</a> for the conditions under which the difference of two <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure">positive measures</a> is a signed measure, <a class="pn-xlink" data-xlink="prop.integral-gives-ac" href="prop.integral-gives-ac.en.html" title="the integral gives an absolutely continuous measure">the integral gives an absolutely continuous measure</a> for construction from an extended-real-valued measurable function whose positive or negative part has finite integral, and <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.en.html" title="Jordan decomposition">Jordan decomposition</a> for decomposition in the reverse direction.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.signed-finiteness">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.jordan-decomposition.html">Jordan 分解定理</a> <span class="plus">+</span> <a href="prop.total-variation-basics.html">全变差的基本性质</a> <span class="plus">+</span> <a href="def.finite-measure.html">有限测度</a> <span class="plus">+</span> <a href="def.sigma-finite-measure.html">σ-有限测度</a> <span class="arrow">⟹</span> <a href="prop.signed-finiteness.html">符号测度与全变差的有限性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.signed-finiteness.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较正负变差的和与差</div>
+<div data-conclusion="prop.signed-finiteness"><strong>结论</strong><div lang="zh-CN"><p>对<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a> <span class="mx">$\nu$</span> 和任一<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <span class="mx">$E$</span>，<span class="mx">$|\nu(E)|&lt;\infty$</span> 当且仅当 <a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差"><span class="mx">$|\nu|(E)&lt;\infty$</span></a>。因此 <span class="mx">$\nu$</span> 有限（或 <span class="mx">$\sigma$</span>-有限）当且仅当 <a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差"><span class="mx">$|\nu|$</span></a> 有限（或 <span class="mx">$\sigma$</span>-有限）。</p></div></div>
+  <div class="proof"><p>令 <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.html" title="Jordan 分解定理"><span class="mx">$a=\nu^+(E)$</span></a>、<span class="mx">$b=\nu^-(E)$</span>。由 <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.html" title="Jordan 分解定理">Jordan 分解</a>，至少有一个变差在全集上有限，所以 <span class="mx">$a,b$</span> 至少一个有限。于是 <span class="mx">$|a-b|$</span> 有限当且仅当二者都有限，也就是 <a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差"><span class="mx">$a+b=|\nu|(E)$</span></a> 有限。对全集应用此结论并用<a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差">全变差</a>的单调性得到有限性的等价。对覆盖中的每一项应用它，即得 <span class="mx">$\sigma$</span>-有限性的等价。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.measure-difference-signed">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.measure.html">测度</a> <span class="arrow">⟹</span> <a href="prop.measure-difference-signed.html">正测度之差构造符号测度</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.measure-difference-signed.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对不交并分别求和并控制绝对值</div>
+<div data-conclusion="prop.measure-difference-signed"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$\mu_1,\mu_2$</span></a> 为同一<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测空间</a>上的正<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>，至少一个有限。则 <span class="mx">$\nu(E)=\mu_1(E)-\mu_2(E)$</span> 是<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p></div></div>
+  <div class="proof"><p>不妨设 <a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度"><span class="mx">$\mu_2(X)&lt;\infty$</span></a>，另一情形交换两项后取负。于是差在<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>上为零，且不会取负无穷。对两两不交的 <span class="mx">$E_j$</span>，若 <span class="mx">$\mu_1(\bigcup_j E_j)&lt;\infty$</span>，则各项差的绝对值之和至多为两个<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>在<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>上的值之和，故级数<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，逐项相减得到<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">可数可加性</a>。若前者无穷，第一列的部分和趋于正无穷，第二列的部分和趋于有限值，故差的部分和趋于正无穷，仍等于并集上的差。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.signed-positive-union">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.positive-negative-null.html">正集 / 负集 / 零集</a> <span class="arrow">⟹</span> <a href="prop.positive-set-closure.html">正集的封闭性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.signed-positive-union.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">正集不交化后检验任意可测子集</div>
+<div data-conclusion="prop.positive-set-closure"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\nu$</span> 是<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p><ul><li><a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>的每个可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>都是正集；</li><li><strong>可数多个正集之并仍是正集</strong>。</li></ul></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>的可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>仍满足正集定义。设 <span class="mx">$P_j$</span> 为正集，令 <span class="mx">$Q_j=P_j\setminus\bigcup_{i&lt;j}P_i$</span>。各 <span class="mx">$Q_j$</span> 是正集且两两不交。对任意可测 <span class="mx">$A\subseteq\bigcup_jP_j$</span>，由<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">可数可加性</a>，<span class="mx">$\nu(A)=\sum_j\nu(A\cap Q_j)\ge0$</span>，故并为正集。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.hahn">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.positive-negative-null.html">正集 / 负集 / 零集</a> <span class="plus">+</span> <a href="prop.positive-set-closure.html">正集的封闭性</a> <span class="arrow">⟹</span> <a href="thm.hahn-decomposition.html">Hahn 分解定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.hahn.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐次移去负测度的部分，再取正集测度的上确界</div>
+<div data-conclusion="thm.hahn-decomposition"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\nu$</span> 是 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$(X, \mathcal{M})$</span></a> 上的<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。则存在 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$P, N \in \mathcal{M}$</span></a> 使</p><div class="mx mx-d">$$P \cup N = X, \quad  P \cap N = \emptyset, $$</div><p>其中 <strong><span class="mx">$P$</span> 是<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>、<span class="mx">$N$</span> 是<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">负集</a></strong>。</p><p>若 <span class="mx">$P', N'$</span> 是另一对这样的集合，则 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$P \triangle  P' = N \triangle  N'$</span></a> 是 <span class="mx">$\nu$</span><a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">零集</a>。</p></div></div>
+  <div class="proof"><p><strong>约定。</strong> <a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>至多取 <span class="mx">$\pm\infty$</span> 之一。若 <span class="mx">$\nu$</span> 不取 <span class="mx">$+\infty$</span>，直接证明；否则对 <span class="mx">$-\nu$</span> 证明，所得 <span class="mx">$P,N$</span> 互换角色。下设 <span class="mx">$\nu$</span> 不取 <span class="mx">$+\infty$</span>。</p><p><strong>抽取<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>。</strong> 设 <span class="mx">$E$</span> 可测且 <span class="mx">$\nu(E)&gt;0$</span>。则 <span class="mx">$E$</span> 含有正集 <span class="mx">$B$</span> 满足 <span class="mx">$\nu(B)\ge\nu(E)$</span>。</p><p>若 <span class="mx">$E$</span> 是正集，取 <span class="mx">$B=E$</span>。否则令 <span class="mx">$R_1=E$</span>。在第 <span class="mx">$j$</span> 步，若 <span class="mx">$R_j$</span> 已是正集便停止。否则取最小的正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n_j$</span>，使 <span class="mx">$R_j$</span> 含有<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <span class="mx">$E_j$</span> 满足 <span class="mx">$\nu(E_j)&lt;-1/n_j$</span>。选定这样的 <span class="mx">$E_j$</span> 后令 <span class="mx">$R_{j+1}=R_j\setminus E_j$</span>。</p><p>令 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$B=E\setminus\bigcup E_j$</span></a>。移去的集合两两不交，由可数可加性，<span class="mx">$\nu(E)=\nu(B)+\sum_j\nu(E_j)$</span>。左端有限，右端各项都不可能是正无穷，且级数各项为负。因此 <span class="mx">$\nu(B)$</span> 有限，级数<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，且 <span class="mx">$\nu(B)=\nu(E)+\sum_j|\nu(E_j)|\ge\nu(E)$</span>。</p><p>若过程终止，<span class="mx">$B$</span> 就是最后的正集。否则 <span class="mx">$\nu(E_j)\to0$</span>，故 <span class="mx">$n_j\to\infty$</span>。若有可测集 <span class="mx">$F\subseteq B$</span> 满足 <span class="mx">$\nu(F)&lt;0$</span>，取正整数 <span class="mx">$m$</span> 使 <span class="mx">$\nu(F)&lt;-1/m$</span>。每个 <span class="mx">$R_j$</span> 都包含 <span class="mx">$F$</span>，由最小性有 <span class="mx">$n_j\le m$</span>，矛盾。因此 <span class="mx">$B$</span> 是正集。</p><p><strong>存在性。</strong> 记 <span class="mx">$\mathcal P_+$</span> 为所有正集组成的族，令 <span class="mx">$m=\sup_{P\in\mathcal P_+}\nu(P)\in[0,\infty]$</span>。取正集 <span class="mx">$P_j$</span> 使 <span class="mx">$\nu(P_j)\to m$</span>，令 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$P=\bigcup P_j$</span></a>，由 <a class="pn-xlink" data-xlink="prop.positive-set-closure" href="prop.positive-set-closure.html" title="正集的封闭性">正集的封闭性</a> 知 <span class="mx">$P$</span> 是正集。<a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$P\setminus P_j$</span></a> 是正集的可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，故为正集，<span class="mx">$\nu(P)=\nu(P_j)+\nu(P\setminus P_j)\ge\nu(P_j)$</span>，所以 <span class="mx">$\nu(P)=m$</span>；又 <span class="mx">$\nu$</span> 不取 <span class="mx">$+\infty$</span>，故 <span class="mx">$m&lt;\infty$</span>。</p><p>令 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$N=X\setminus P$</span></a>。若 <span class="mx">$N$</span> 不是<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">负集</a>，有可测集 <span class="mx">$E\subseteq N$</span> 使 <span class="mx">$\nu(E)&gt;0$</span>（<span class="mx">$\nu(E)&lt;\infty$</span>）。由上一步取正集 <span class="mx">$B\subseteq E$</span>，<span class="mx">$\nu(B)&gt;0$</span>。则 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$P\cup B$</span></a> 是正集（不交并），<span class="mx">$\nu(P\cup B)=m+\nu(B)&gt;m$</span>，与 <span class="mx">$m$</span> 的定义矛盾。故 <span class="mx">$N$</span> 是负集，<span class="mx">$X=P\sqcup N$</span> 为所求。</p><p><strong>唯一性。</strong> 若 <span class="mx">$X=P\sqcup N=P'\sqcup N'$</span> 是两种分解，则 <span class="mx">$P\setminus P'=P\cap N'$</span> 既是正集又是负集，故其每个可测子集都取值为零。对 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$P'\setminus P$</span></a> 同理。任一包含在两者之并中的可测集可按这两块分成不交的两部分，故 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$P\triangle P'=N\triangle N'$</span></a> 是 <span class="mx">$\nu$</span> <a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">零集</a>。</p></div>
+  <div class="edge-note"><p>每一步只从剩余集合中移去测度为负的一块，最小指标控制所有尚未移去的负质量。取<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>的可数并时，用到了正集对可数并的封闭性。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.jordan">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="plus">+</span> <a href="def.positive-negative-null.html">正集 / 负集 / 零集</a> <span class="plus">+</span> <a href="def.mutually-singular.html">相互奇异</a> <span class="arrow">⟹</span> <a href="thm.jordan-decomposition.html">Jordan 分解定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.jordan.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在 Hahn 分解的两块上分别取限制，再比较两种分解</div>
+<div data-conclusion="thm.jordan-decomposition"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\nu$</span> 是<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。则存在两个<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">正测度</a></strong> <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$\mu_1, \mu_2$</span></a> 使</p><div class="mx mx-d">$$\nu = \mu_1 - \mu_2, \quad  \mu_1 \perp  \mu_2, $$</div><p>且其中<strong>至少一个是有限的</strong>。这样的分解是唯一的。</p><p>具体地，取 <span class="mx">$\nu$</span> 的一个 <a class="pn-xlink" data-xlink="thm.hahn-decomposition" href="thm.hahn-decomposition.html" title="Hahn 分解定理">Hahn 分解</a> <a class="pn-xlink" data-xlink="thm.hahn-decomposition" href="thm.hahn-decomposition.html" title="Hahn 分解定理"><span class="mx">$X = P \sqcup  N$</span></a>，令</p><div class="mx mx-d">$$\nu^+ := \nu(\cdot \cap P), \quad  \nu^- := -\nu(\cdot \cap N)$$</div><p>则 <span class="mx">$\nu = \nu^+ - \nu^-$</span> 且 <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异"><span class="mx">$\nu^+ \perp  \nu^-$</span></a>。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$\nu$</span> 的一个 <a class="pn-xlink" data-xlink="thm.hahn-decomposition" href="thm.hahn-decomposition.html" title="Hahn 分解定理">Hahn 分解</a> <a class="pn-xlink" data-xlink="thm.hahn-decomposition" href="thm.hahn-decomposition.html" title="Hahn 分解定理"><span class="mx">$X = P \sqcup  N$</span></a>（<span class="mx">$P$</span> 正、<span class="mx">$N$</span> 负）。定义</p><div class="mx mx-d">$$\nu^+(E) := \nu(E \cap P), \quad  \nu^-(E) := -\nu(E \cap N)$$</div><p><strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">正测度</a>与有限性。</strong> 两者都在<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>上取零。对两两不交的<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <span class="mx">$E_j$</span>，有</p><div class="mx mx-d">$$\nu^+(\bigsqcup_j E_j)=\nu(\bigsqcup_j(E_j \cap P))=\sum_j\nu(E_j \cap P)=\sum_j\nu^+(E_j).$$</div><p>每个 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$E_j \cap P$</span></a> 都是<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>的可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，故各项非负。对<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">负集</a> <span class="mx">$N$</span> 上的限制取相反数，同样得到正测度。<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>不能同时取到正负无穷，故 <span class="mx">$\nu^+(X)=\nu(P)$</span> 与 <span class="mx">$\nu^-(X)=-\nu(N)$</span> 至少有一个有限。</p><p><strong>分解与<a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异">奇异性</a>。</strong> 对每个可测集 <span class="mx">$E$</span>，</p><div class="mx mx-d">$$\nu(E)=\nu(E\cap P)+\nu(E\cap N)=\nu^+(E)-\nu^-(E).$$</div><p>由于 <span class="mx">$\nu^+(N)=\nu^-(P)=0$</span>，这两个正测度分别集中在不交的 <span class="mx">$P,N$</span> 上，故 <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异"><span class="mx">$\nu ^{+} \perp \nu ^{-}$</span></a>。</p><p><strong>唯一性。</strong> 设另有分解 <span class="mx">$\nu=\mu_1-\mu_2$</span>，其中 <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异"><span class="mx">$\mu_1 \perp  \mu_2$</span></a>。取可测划分 <span class="mx">$X=E\sqcup F$</span> 使 <span class="mx">$\mu_1(E)=\mu_2(F)=0$</span>。在 <span class="mx">$F$</span> 的可测子集上 <span class="mx">$\nu$</span> 等于 <span class="mx">$\mu_1$</span>，在 <span class="mx">$E$</span> 的可测子集上则等于 <span class="mx">$-\mu_2$</span>。故 <span class="mx">$F,E$</span> 分别为正集、负集。交错部分 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$F\cap N$</span></a> 与 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$E\cap P$</span></a> 都既正又负，其每个可测子集都取值为零。</p><p>因此对任一可测集 <span class="mx">$A$</span>，删去上述交错部分不改变相应的测度值，得到</p><div class="mx mx-d">$$\mu_1(A)=\nu(A\cap F)=\nu(A\cap F\cap P)=\nu(A\cap P)=\nu^+(A).$$</div><p>同理 <span class="mx">$\mu_2(A)=-\nu(A\cap E)=-\nu(A\cap N)=\nu^-(A)$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.rn-complex">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.complex-measure.html">复测度</a> <span class="plus">+</span> <a href="thm.jordan-decomposition.html">Jordan 分解定理</a> <span class="plus">+</span> <a href="thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="plus">+</span> <a href="prop.lebesgue-decomposition-restriction.html">Lebesgue 分解的限制公式与唯一性</a> <span class="plus">+</span> <a href="def.mutually-singular.html">相互奇异</a> <span class="plus">+</span> <a href="prop.integral-gives-ac.html">积分给出绝对连续测度</a> <span class="plus">+</span> <a href="prop.L1-vector-space.html">L¹ 是向量空间</a> <span class="plus">+</span> <a href="def.integral-complex.html">复函数的积分</a> <span class="plus">+</span> <a href="prop.integrals-equal-iff.html">何时两个函数积分处处相同</a> <span class="arrow">⟹</span> <a href="thm.rn-complex.html">复测度的 Radon–Nikodym</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">10 前提</span><a class="edge-perma" href="../proofs/imp.rn-complex.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把实部与虚部分成四个有限正测度，再合并密度和奇异部分</div>
+<div data-conclusion="thm.rn-complex"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\nu$</span> 是<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>，<span class="mx">$\mu$</span> 是 <strong><span class="mx">$\sigma$</span>-有限</strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">正测度</a>，二者定义在同一<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测空间</a>上。则存在复测度 <span class="mx">$\lambda$</span> 与 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f \in L^1(\mu)$</span></a>，使得</p><div class="mx mx-d" data-mg-linked-tex="\href{def.lebesgue-decomposition.html}{d\nu=d\lambda+f\,d\mu},\qquad \href{def.mutually-singular.html}{\lambda\perp\mu}." data-mg-part-links="[{&quot;href&quot;:&quot;def.lebesgue-decomposition.html&quot;,&quot;target&quot;:&quot;def.lebesgue-decomposition&quot;},{&quot;href&quot;:&quot;def.mutually-singular.html&quot;,&quot;target&quot;:&quot;def.mutually-singular&quot;}]">$$d\nu=d\lambda+f\,d\mu,\qquad \lambda\perp\mu.$$</div><p>这是 <span class="mx">$\nu$</span> 关于 <span class="mx">$\mu$</span> 的 <a class="pn-xlink" data-xlink="def.lebesgue-decomposition" href="def.lebesgue-decomposition.html" title="Lebesgue 分解">Lebesgue 分解</a>。<a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异">奇异部分</a>作为测度唯一，密度在 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等的意义下唯一。</p></div></div>
+  <div class="proof"><p><strong>分解实部与虚部。</strong> 写 <span class="mx">$\nu=\nu_1+i\nu_2$</span>。在两两不交的<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a>列上，<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">复测度</a>的可加性等式右端<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，故逐项取实部或虚部都保持可加性。两者都只取有限<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>值，所以是有限<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p><p>对 <span class="mx">$\rho=\nu_1$</span> 和 <span class="mx">$\rho=\nu_2$</span> 分别作 <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.html" title="Jordan 分解定理">Jordan 分解</a> <span class="mx">$\rho=\rho^+-\rho^-$</span>。按 <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.html" title="Jordan 分解定理">Jordan 分解定理</a> 给出的公式，正、负变差的总质量分别是 <span class="mx">$\rho$</span> 在 <a class="pn-xlink" data-xlink="thm.hahn-decomposition" href="thm.hahn-decomposition.html" title="Hahn 分解定理">Hahn 分解</a>的<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">正集</a>上的值和在<a class="pn-xlink" data-xlink="def.positive-negative-null" href="def.positive-negative-null.html" title="正集 / 负集 / 零集">负集</a>上的值的相反数。<span class="mx">$\rho$</span> 只取有限值，所以两者都有限。对每个正测度应用 <a class="pn-xlink" data-xlink="thm.lebesgue-radon-nikodym" href="thm.lebesgue-radon-nikodym.html" title="Lebesgue–Radon–Nikodym 定理">Lebesgue–Radon–Nikodym 定理</a>，得到</p><div class="mx mx-d">$$d\rho^\pm=d\rho_s^\pm+h^\pm\,d\mu.$$</div><p>对正、负变差分别取承载相应奇异部分的 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a> <span class="mx">$S$</span>。密度给出的测度关于 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续">绝对连续</a>，故由 <a class="pn-xlink" data-xlink="prop.lebesgue-decomposition-restriction" href="prop.lebesgue-decomposition-restriction.html" title="Lebesgue 分解的限制公式与唯一性">Lebesgue 分解的限制公式与唯一性</a>，对每个可测集 <span class="mx">$A$</span> 都有</p><div class="mx mx-d">$$\rho_s^\pm(A)=\rho^\pm(A\cap S),\qquad \int_A h^\pm\,d\mu=\rho^\pm(A\setminus S).$$</div><p>两部分都是有限正测度。由 <a class="pn-xlink" data-xlink="prop.integral-gives-ac" href="prop.integral-gives-ac.html" title="积分给出绝对连续测度">积分给出绝对连续测度</a> 的有限性判据，可取 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$h^\pm\in L^1(\mu)$</span></a>。</p><p><strong>合并。</strong> 用下标 <span class="mx">$k=1,2$</span> 区分上述两次分解，令 <span class="mx">$g_k=h_k^+-h_k^-$</span>、<span class="mx">$\lambda_k=\rho_{k,s}^+-\rho_{k,s}^-$</span>。由<a class="pn-xlink" data-xlink="prop.L1-vector-space" href="prop.L1-vector-space.html" title="L¹ 是向量空间">实积分的线性性</a>和<a class="pn-xlink" data-xlink="def.integral-complex" href="def.integral-complex.html" title="复函数的积分">复积分的定义</a>，<span class="mx">$f=g_1+ig_2$</span> 可积，且</p><div class="mx mx-d">$$d\nu=d\lambda+f\,d\mu,\qquad \lambda=\lambda_1+i\lambda_2.$$</div><p>在任一两两不交的可测集列上，<span class="mx">$\lambda$</span> 的取值的绝对值之和不超过四个奇异部分的总质量之和，故它是复测度。将四个承载奇异部分的零集合并，仍是 <span class="mx">$\mu$</span> 零集，其外每个可测<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上两个 <span class="mx">$\lambda_k$</span> 都为零。故 <a class="pn-xlink" data-xlink="def.mutually-singular" href="def.mutually-singular.html" title="相互奇异"><span class="mx">$\lambda_{k}\perp\mu$</span></a>，也有 <span class="mx">$\lambda\perp\mu$</span>。</p><p><strong>唯一性。</strong> 若另有分解 <span class="mx">$d\nu=d\lambda'+f'\,d\mu$</span>，由 <a class="pn-xlink" data-xlink="prop.lebesgue-decomposition-restriction" href="prop.lebesgue-decomposition-restriction.html" title="Lebesgue 分解的限制公式与唯一性">Lebesgue 分解的限制公式与唯一性</a> 得 <span class="mx">$\lambda=\lambda'$</span>，两个绝对连续部分也相等。于是 <span class="mx">$f,f'$</span> 在每个可测集上的积分都相同。按 <a class="pn-xlink" data-xlink="prop.integrals-equal-iff" href="prop.integrals-equal-iff.html" title="何时两个函数积分处处相同">何时两个函数积分处处相同</a> 中的判据分别比较实部和虚部，即得 <span class="mx">$f=f'$</span> 在 <span class="mx">$\mu$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>成立。</p></div>
+  <div class="edge-note"><p>有限性保证实部和虚部的正负变差都有限，因此四个密度都可积，作差时不会出现无穷减无穷。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">23</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.signed-measure-lebesgue-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.lebesgue-decomposition.html">Lebesgue 分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被分解的 <span class="mx">$\nu$</span> 可以是<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>，此时两部分也是符号测度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.signed-measure-tv-null-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.total-variation-null-sets.html">零集与奇异性的全变差判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\nu$</span> 可以是<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>，此时还可用正负变差判定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.signed-measure-integral-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-signed-measure.html">对符号测度与复测度的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一种情形对<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.signed-measure-ac-and-variations">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ac-and-variations.html">绝对连续与变差</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\nu$</span> 可以是<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>，此时还可用正负变差判定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.signed-measure-integral-gives-ac">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integral-gives-ac.html">积分给出绝对连续测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>扩展实值密度给出<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.signed-measure-signed-finiteness">
+  <div class="edge-line"><span class="edge-head"><a href="prop.signed-finiteness.html">符号测度与全变差的有限性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限与 <span class="mx">$\sigma$</span>-有限的<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>按它在可测集上的值定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.signed-measure-lebesgue-radon-nikodym">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被分解的是允许取单侧无穷值的<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.prop.positive-set-closure-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="prop.positive-set-closure.html">正集的封闭性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正集与负集相对于固定的<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.thm.hahn-decomposition-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解针对一个给定的<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.thm.ac-epsilon-delta-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被估计的集合函数是有限<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.prop.rn-chain-rule-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="prop.rn-chain-rule.html">Radon–Nikodym 导数的链式法则</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>外层测度允许带符号。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-signed-diff">
+  <div class="edge-line"><span class="edge-head"><a href="prop.measure-difference-signed.html">正测度之差构造符号测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论要求满足<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>的可数可加性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-rn-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.rn-derivative.html">Radon–Nikodym 导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>求导的 <span class="mx">$\nu$</span> 可以是 <span class="mx">$\sigma$</span> 有限<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tv-signed">
+  <div class="edge-line"><span class="edge-head"><a href="def.measure-total-variation.html">测度的全变差</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>允许单侧无穷值，划分和也可以无穷大。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.signed-positive">
+  <div class="edge-line"><span class="edge-head"><a href="def.positive-negative-null.html">正集 / 负集 / 零集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正负集是针对<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>定义的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.signed-jordan">
+  <div class="edge-line"><span class="edge-head"><a href="thm.jordan-decomposition.html">Jordan 分解定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Jordan 分解把<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>拆成两个测度之差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.diff-signed-measure-L1">
+  <div class="edge-line"><span class="edge-head"><a href="prop.L1-signed.html">L¹(ν) 与全变差</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>为陈述的输入之一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.analytic74-signed-measure-to-rl1-not-analytic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.rl1-not-analytic.html">有界测度给出的预解析环反例</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个有限正 <a class="pn-xlink" data-xlink="def.radon-measure" href="def.radon-measure.html" title="Radon 测度">Radon 测度</a>之差是有限<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-mutually-singular-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.mutually-singular.html">相互奇异</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>互相奇异是对<strong><a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a></strong>说的（<span class="mx">$|\nu| \perp \mu$</span> 里的全变差要用符号测度的分解）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.signed-total-variation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.total-variation-basics.html">全变差的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>设 <span class="mx">$\nu$</span> 是<strong><a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a></strong>，<span class="mx">$|\nu|$</span> 是它的<a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差">全变差</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.signed-measure-absolute-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="def.absolute-continuity.html">绝对连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里的 <span class="mx">$\nu$</span> 是一个<strong><a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.signed-complex-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex-measure.html">复测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复测度的实部和虚部分别是有限<strong><a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.signed-regular-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.regular-measure.html">正则 Borel 测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「<strong><a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a></strong> <span class="mx">$\nu$</span> 叫正则 <span class="mx">$\iff$</span> <span class="mx">$|\nu|$</span> 正则」—— 正则性是借助符号测度说的。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.gap-signed-measure-absolute-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.absolute-convergence.html">绝对收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>符号测度在不交并上取有限值时，相应的级数<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.sigma-algebra-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.sigma-algebra.html">σ-代数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>符号测度定义在<strong>可测空间</strong> <span class="mx">$(X, \mathcal{M})$</span> 上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-signed-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.measure.html">测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>的取值从 <span class="mx">$[0,+\infty]$</span> 放宽到 <span class="mx">$[-\infty,+\infty]$</span>，仍要求<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>取零和可数可加。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>G. B. Folland, Real Analysis, 2nd ed., §3.1, pp. 85, 88（定义及有限性）</li><li>Halmos, Measure Theory, §28</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">符号测度怎么拆成两个正测度</span><span class="also">也看 <a href="thm.hahn-decomposition.html">Hahn 分解定理</a>、<a href="thm.jordan-decomposition.html">Jordan 分解定理</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.complex-measure.html">复测度</a><span class="lay">layer 24</span></li><li><a href="prop.measure-difference-signed.html">正测度之差构造符号测度</a><span class="lay">layer 24</span></li><li><a href="def.measure-total-variation.html">测度的全变差</a><span class="lay">layer 25</span></li><li><a href="def.positive-negative-null.html">正集 / 负集 / 零集</a><span class="lay">layer 25</span></li><li><a href="def.absolute-continuity.html">绝对连续</a><span class="lay">layer 26</span></li><li><a href="def.integral-signed-measure.html">对符号测度与复测度的积分</a><span class="lay">layer 26</span></li><li><a href="def.mutually-singular.html">相互奇异</a><span class="lay">layer 26</span></li><li><a href="prop.positive-set-closure.html">正集的封闭性</a><span class="lay">layer 26</span></li><li><a href="def.lebesgue-decomposition.html">Lebesgue 分解</a><span class="lay">layer 27</span></li><li><a href="def.rn-derivative.html">Radon–Nikodym 导数</a><span class="lay">layer 27</span></li><li><a href="thm.hahn-decomposition.html">Hahn 分解定理</a><span class="lay">layer 27</span></li><li><a href="ex.density-abs-continuous.html">密度型测度绝对连续</a><span class="lay">layer 28</span></li><li><a href="lem.singular-or-lower-bound.html">要么奇异、要么有下界</a><span class="lay">layer 28</span></li><li><a href="prop.lebesgue-decomposition-restriction.html">Lebesgue 分解的限制公式与唯一性</a><span class="lay">layer 28</span></li><li><a href="thm.jordan-decomposition.html">Jordan 分解定理</a><span class="lay">layer 28</span></li><li><a href="prop.integral-gives-ac.html">积分给出绝对连续测度</a><span class="lay">layer 34</span></li><li><a href="prop.total-variation-basics.html">全变差的基本性质</a><span class="lay">layer 35</span></li><li><a href="prop.signed-finiteness.html">符号测度与全变差的有限性</a><span class="lay">layer 36</span></li><li><a href="prop.total-variation-null-sets.html">零集与奇异性的全变差判据</a><span class="lay">layer 36</span></li><li><a href="prop.ac-and-variations.html">绝对连续与变差</a><span class="lay">layer 37</span></li><li><a href="thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a><span class="lay">layer 37</span></li><li><a href="prop.rn-chain-rule.html">Radon–Nikodym 导数的链式法则</a><span class="lay">layer 38</span></li><li><a href="thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a><span class="lay">layer 38</span></li><li><a href="thm.rn-complex.html">复测度的 Radon–Nikodym</a><span class="lay">layer 38</span></li><li><a href="cor.ac-integral-continuity.html">积分的绝对连续性</a><span class="lay">layer 39</span></li><li><a href="cor.rn-inverse.html">互为绝对连续时导数互逆</a><span class="lay">layer 39</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.signed-measure">在星图里打开「符号测度」</a>　·　
+      <a href="../browse/analysis.signed.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.signed-measure.md">Markdown 原文</a>　·　
+      <a href="def.signed-measure.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.signed-measure</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

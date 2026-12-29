@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拓扑阿贝尔群与连续同态（topological abelian group） · 数学星图 MathGalaxy</title>
+<meta name="description" content="拓扑阿贝尔群 (M, +, τ) 是一个阿贝尔群 M 连带一个拓扑 τ ，使运算为连续映射（积取积拓扑）： : M × M ⟶ M, - : M ⟶ M. 两个拓扑阿贝尔群之间的连续同态记作 Cℤ(M, N) ⊆ C(M, N), 右边带紧开拓扑，左边取子空间拓扑。 范畴 AbTop 的对象为拓扑阿贝尔群、态射为… · English: topological abelian group">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topo-ab-group.html">
+<link rel="alternate" type="text/markdown" href="def.topo-ab-group.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.topo-ab-group.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.topo-ab-group.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.topo-ab-group.html">
+<link rel="alternate" hreflang="x-default" href="def.topo-ab-group.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="拓扑阿贝尔群与连续同态（topological abelian group） · 数学星图 MathGalaxy">
+<meta property="og:description" content="拓扑阿贝尔群 (M, +, τ) 是一个阿贝尔群 M 连带一个拓扑 τ ，使运算为连续映射（积取积拓扑）： : M × M ⟶ M, - : M ⟶ M. 两个拓扑阿贝尔群之间的连续同态记作 Cℤ(M, N) ⊆ C(M, N), 右边带紧开拓扑，左边取子空间拓扑。 范畴 AbTop 的对象为拓扑阿贝尔群、态射为… · English: topological abelian group">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topo-ab-group.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1F8A70">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topo-ab-group.html#concept","name":"拓扑阿贝尔群","alternateName":"topological abelian group","description":"拓扑阿贝尔群 (M, +, τ) 是一个阿贝尔群 M 连带一个拓扑 τ ，使运算为连续映射（积取积拓扑）： : M × M ⟶ M, - : M ⟶ M. 两个拓扑阿贝尔群之间的连续同态记作 Cℤ(M, N) ⊆ C(M, N), 右边带紧开拓扑，左边取子空间拓扑。 范畴 AbTop 的对象为拓扑阿贝尔群、态射为…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topo-ab-group.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.topo-ab-group","keywords":"凝聚态, 拓扑阿贝尔群, 连续同态, 紧开拓扑"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"凝聚态数学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed"},{"@type":"ListItem","position":3,"name":"拓扑阿贝尔群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.topo.html"},{"@type":"ListItem","position":4,"name":"拓扑阿贝尔群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topo-ab-group.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1F8A70">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed">凝聚态数学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.topo.html">拓扑阿贝尔群</a><span class="sep">›</span><span aria-current="page">拓扑阿贝尔群</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.topo-ab-group.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>拓扑阿贝尔群<span class="en" lang="en">topological abelian group</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.topo-ab-group">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.topo-ab-group.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">拓扑阿贝尔群与连续同态</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 11</li><li>凝聚态数学</li><li>拓扑学</li><li>拓扑阿贝尔群</li></ul>
+    <p class="idline"><code>def.topo-ab-group</code> · 凝聚态 · 拓扑阿贝尔群 · 连续同态 · 紧开拓扑</p>
+    <p class="aka"><span class="aka-k">又称</span>拓扑阿贝尔群<span class="aka-s">·</span>topological abelian group<span class="aka-s">·</span>AbTop<span class="aka-s">·</span>连续同态<span class="aka-s">·</span>CZ(M,N)</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><strong>拓扑阿贝尔群</strong> <span class="mx">$(M, +, \tau)$</span> 是一个<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong> <span class="mx">$M$</span> 连带一个<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑</a></strong> <a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集"><span class="mx">$\tau$</span></a>，使运算为<strong><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a></strong>（积取<a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">积拓扑</a>）：</p><div class="mx mx-d">$$+ : M \times M \longrightarrow M, \qquad - : M \longrightarrow M.$$</div><p>两个拓扑阿贝尔群之间的<strong><a class="pn-xlink" data-xlink="def.topological-group" href="def.topological-group.html" title="拓扑群">连续同态</a></strong>记作</p><div class="mx mx-d" data-mg-linked-tex="C_{\mathbb{Z}}(M, N) \;\subseteq\; \href{def.compact-open-topology.html}{C(M, N)}," data-mg-part-links="[{&quot;href&quot;:&quot;def.compact-open-topology.html&quot;,&quot;target&quot;:&quot;def.compact-open-topology&quot;}]">$$C_{\mathbb{Z}}(M, N) \;\subseteq\; C(M, N),$$</div><p>右边带<strong><a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开拓扑</a></strong>，左边取<strong><a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a></strong>。 <a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a> <span class="mx">$\mathbf{AbTop}$</span> 的对象为拓扑阿贝尔群、态射为连续同态。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.topological-group.html">拓扑群</a></section><section class="sec"><h2>特例</h2><a href="def.circle-group.html">圆群</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.lc-ab-preabelian.html">局部紧阿贝尔群不是阿贝尔范畴</a> · <a href="def.pontryagin-dual.html">Pontryagin 对偶</a> · <a href="prop.topo-ab-hom-compact-open.html">连续同态空间的拓扑群结构</a> · <a href="prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.topological-group" href="def.topological-group.html" title="拓扑群">连续同态</a>若为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>且逆映射也连续，就称为拓扑群同构。<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开拓扑</a>见 <a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开拓扑</a>。连续同态空间的逐点运算连续，见 <a class="pn-xlink" data-xlink="prop.topo-ab-hom-compact-open" href="prop.topo-ab-hom-compact-open.html" title="连续同态空间的拓扑群结构">连续同态空间的拓扑群结构</a>。连续同态群与凝聚态<a class="pn-xlink" data-xlink="def.internal-hom" href="def.internal-hom.html" title="内 Hom">内部 Hom</a> 的比较见 <a class="pn-xlink" data-xlink="prop.continuous-hom-condensed" href="prop.continuous-hom-condensed.html" title="连续同态与内部 Hom">连续同态与内部 Hom</a>，其中生成条件只加在定义域上。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <strong>topological abelian group</strong> <span class="mx">$(M, +, \tau)$</span> is an <strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a></strong> <span class="mx">$M$</span> equipped with a <strong>topology</strong> <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology"><span class="mx">$\tau$</span></a> for which the group operations are <strong><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous maps</a></strong> (the product has the <a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.en.html" title="product topology">product topology</a>):</p><div class="mx mx-d">$$+ : M \times M \longrightarrow M, \qquad - : M \longrightarrow M.$$</div><p>The <strong>continuous homomorphisms</strong> between two topological abelian groups are denoted by</p><div class="mx mx-d" data-mg-linked-tex="C_{\mathbb{Z}}(M, N) \;\subseteq\; \href{def.compact-open-topology.en.html}{C(M, N)}," data-mg-part-links="[{&quot;href&quot;:&quot;def.compact-open-topology.en.html&quot;,&quot;target&quot;:&quot;def.compact-open-topology&quot;}]">$$C_{\mathbb{Z}}(M, N) \;\subseteq\; C(M, N),$$</div><p>The right side has the <strong>compact-open topology</strong>, and the left side has the <strong><a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace topology</a></strong>. The <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">category</a> <span class="mx">$\mathbf{AbTop}$</span> has topological abelian groups as <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">objects</a> and continuous homomorphisms as <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">morphisms</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>A <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">bijective</a> continuous homomorphism whose inverse is also continuous is called an isomorphism of <a class="pn-xlink" data-xlink="def.topological-group" href="def.topological-group.en.html" title="Topological group">topological groups</a>. For the compact-open topology see <a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.en.html" title="compact-open topology">compact-open topology</a>. Pointwise operations on spaces of continuous homomorphisms are continuous; see <a class="pn-xlink" data-xlink="prop.topo-ab-hom-compact-open" href="prop.topo-ab-hom-compact-open.en.html" title="topological group of continuous homomorphisms">topological group of continuous homomorphisms</a>. For the comparison between the group of continuous homomorphisms and condensed <a class="pn-xlink" data-xlink="def.internal-hom" href="def.internal-hom.en.html" title="internal hom">internal Hom</a>, see <a class="pn-xlink" data-xlink="prop.continuous-hom-condensed" href="prop.continuous-hom-condensed.en.html" title="continuous homomorphisms and the internal hom">continuous homomorphisms and the internal hom</a>, where the generation condition is imposed only on the domain.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.abtop-to-abcond">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.top-cond-adjoint.html">Top 与 Cond 的伴随</a> <span class="plus">+</span> <a href="def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="plus">+</span> <a href="def.limit.html">极限/余极限</a> <span class="arrow">⟹</span> <a href="prop.abtop-to-abcond.html">拓扑阿贝尔群的凝聚态化</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.abtop-to-abcond.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在每个测试空间上计算极限并检验加法</div>
+<div data-conclusion="prop.abtop-to-abcond"><strong>结论</strong><div lang="zh-CN"><p>固定测试界 <a class="pn-xlink" data-xlink="def.condensed-set" href="def.condensed-set.html" title="凝聚态集"><span class="mx">$\kappa$</span></a>。<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx" data-mg-linked-tex="\href{def.topo-ab-group.html}{\mathbf{AbTop}}\to\href{def.condensed-abelian-group-category.html}{\mathrm{CondAb}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.topo-ab-group.html&quot;,&quot;target&quot;:&quot;def.topo-ab-group&quot;},{&quot;href&quot;:&quot;def.condensed-abelian-group-category.html&quot;,&quot;target&quot;:&quot;def.condensed-abelian-group-category&quot;}]">$\mathbf{AbTop}\to\mathrm{CondAb}$</span> 把 <span class="mx">$M$</span> 送到 <span class="mx">$\underline M:S\mapsto C(S,M)$</span>，把<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">连续同态</a>送到后合成。它忠实并保持所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小极限</a>。在满足 <a class="pn-xlink" data-xlink="def.kappa-compactly-generated" href="def.kappa-compactly-generated.html" title="界内紧生成空间"><span class="mx">$k_\kappa M=M$</span></a> 的<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>组成的<a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.html" title="子范畴">满子范畴</a>上，它<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">全忠实</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>按点相加及取逆仍连续，因而 <span class="mx">$\underline M$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a>。对一点求值恢复原<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，所以该<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>忠实。<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>的<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小极限</a>取相容元组组成的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，赋积空间的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。由此对每个测试空间 <span class="mx">$S$</span> 都有 <span class="mx" data-mg-linked-tex="C(S,\href{def.limit.html}{\varprojlim}_i M_i)\cong\href{def.limit.html}{\varprojlim}_i C(S,M_i)" data-mg-part-links="[{&quot;href&quot;:&quot;def.limit.html&quot;,&quot;target&quot;:&quot;def.limit&quot;},{&quot;href&quot;:&quot;def.limit.html&quot;,&quot;target&quot;:&quot;def.limit&quot;}]">$C(S,\varprojlim_i M_i)\cong\varprojlim_i C(S,M_i)$</span>，且加法逐点相容。层的极限逐对象计算，因为相容族的粘合可逐分量进行，故函子保持小极限。</p><p>若 <span class="mx">$k_\kappa M=M$</span>，由<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>与<a class="pn-xlink" data-xlink="def.condensed-set" href="def.condensed-set.html" title="凝聚态集">凝聚态集</a>的伴随，任何 <span class="mx">$\underline M\to\underline N$</span> 的底层态射来自唯一连续映射 <span class="mx">$M\to N$</span>。该态射若保持加法，在一点取值得到群同态。反过来，群同态在每个测试空间上逐点保持加法。故在所述<a class="pn-xlink" data-xlink="def.subcategory" href="def.subcategory.html" title="子范畴">满子范畴</a>上<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">全忠实</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ab-of-categories">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.abelian-group-object.html">阿贝尔群对象</a> <span class="plus">+</span> <a href="def.category-of-groups.html">群范畴 Grp</a> <span class="plus">+</span> <a href="def.lie-group.html">Lie 群</a> <span class="plus">+</span> <a href="thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a> <span class="plus">+</span> <a href="thm.abelian-sheaf-equiv.html">阿贝尔层即拓扑斯里的阿贝尔群</a> <span class="plus">+</span> <a href="def.condensed-set.html">凝聚态集</a> <span class="arrow">⟹</span> <a href="ex.ab-of-categories.html">Ab(C) 的例子</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.ab-of-categories.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐一解释结构映射，群范畴用交换律论证</div>
+<div data-conclusion="ex.ab-of-categories"><strong>结论</strong><div lang="zh-CN"><ul><li><span class="mx">$\mathrm{Ab}(\mathbf{Set}) = \mathbf{Ab}$</span>；</li><li><span class="mx">$\mathrm{Ab}(\mathbf{Top})$</span> = <strong><a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a></strong>；</li><li>有限维<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>与<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中的<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a>是阿贝尔 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a>，态射为光滑同态。</li><li><span class="mx">$\mathrm{Ab}(\mathbf{Grp})\simeq\mathbf{Ab}$</span>，且<a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp">群范畴</a>中的任意群对象都自动交换。</li><li><span class="mx">$\mathrm{Ab}(\mathrm{Cond}) = \mathrm{CondAb}$</span>；</li><li><span class="mx">$\mathrm{Ab}(\widehat{\mathcal{C}})$</span> = <a class="pn-xlink" data-xlink="def.presheaf-cat" href="def.presheaf-cat.html" title="预层范畴">预层范畴</a>里的阿贝尔群对象 <span class="mx">$\simeq$</span> 值在 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a> 的<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>。</li></ul></div></div>
+  <div class="proof"><p>在集合中把三个结构映射写成元素运算，就得到通常的<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>公理。<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>和<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>的<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">有限积</a>分别取乘积拓扑和乘积光滑结构，故还要求运算连续或光滑。态射分别是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>、<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">连续同态</a>和光滑同态。</p><p>在<a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp">群范畴</a>中，记原群运算为并置，单位元为 <span class="mx">$e$</span>。内部单位是从平凡群出发的同态，只能选出 <span class="mx">$e$</span>。内部乘法 <span class="mx">$\mu:G\times G\to G$</span> 也是群同态，故</p><div class="mx mx-d">$$\mu(x,y)=\mu(x,e)\mu(e,y)=xy,\qquad
+\mu(x,y)=\mu(e,y)\mu(x,e)=yx.$$</div><p>这既证明交换性，也说明内部乘法由原运算唯一决定。内部逆元满足原群的逆元等式，故也由原群唯一决定。反过来，阿贝尔群的乘法与取逆都是群同态，且任意群同态保持这些运算。</p><p><a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>的有限积逐点计算，故每个取值成为阿贝尔群。结构映射的自然性正是各<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">限制映射</a>保持群运算。反过来，逐点给出的运算也因此拼成<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>，态射同样逐点判定。<a class="pn-xlink" data-xlink="def.condensed-set" href="def.condensed-set.html" title="凝聚态集">凝聚态集</a>为给定测试景上的集合值层，在该景应用 <a class="pn-xlink" data-xlink="thm.abelian-sheaf-equiv" href="thm.abelian-sheaf-equiv.html" title="阿贝尔层即拓扑斯里的阿贝尔群">阿贝尔层即拓扑斯里的阿贝尔群</a> 即得凝聚态情形。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.topo-ab-hom-compact-open">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.compact-open-topology.html">紧开拓扑</a> <span class="plus">+</span> <a href="prop.compact-hausdorff-normal.html">紧 Hausdorff 空间正规</a> <span class="plus">+</span> <a href="prop.compact-basic-operations.html">紧性的基本操作</a> <span class="plus">+</span> <a href="def.hausdorff.html">Hausdorff 空间</a> <span class="arrow">⟹</span> <a href="prop.topo-ab-hom-compact-open.html">连续同态空间的拓扑群结构</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.topo-ab-hom-compact-open.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在紧 Hausdorff 探测源上作有限闭细化</div>
+<div data-conclusion="prop.topo-ab-hom-compact-open"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M,N$</span> 是<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">连续同态空间</a> <span class="mx" data-mg-linked-tex="\href{def.topo-ab-group.html}{C_{\mathbb Z}}(M,N)" data-mg-part-links="[{&quot;href&quot;:&quot;def.topo-ab-group.html&quot;,&quot;target&quot;:&quot;def.topo-ab-group&quot;}]">$C_{\mathbb Z}(M,N)$</span> 配由<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff</a> 探测生成的<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开拓扑</a>，则逐点加法和取负使它成为拓扑阿贝尔群。若 <span class="mx">$N$</span> 是 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>，则该同态空间也是 Hausdorff 空间。沿任意<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">连续同态</a> <span class="mx">$u:M'\to M$</span> 预合成给出连续同态 <span class="mx" data-mg-linked-tex="\href{def.topo-ab-group.html}{C_{\mathbb Z}}(M,N)\to \href{def.topo-ab-group.html}{C_{\mathbb Z}}(M',N)" data-mg-part-links="[{&quot;href&quot;:&quot;def.topo-ab-group.html&quot;,&quot;target&quot;:&quot;def.topo-ab-group&quot;},{&quot;href&quot;:&quot;def.topo-ab-group.html&quot;,&quot;target&quot;:&quot;def.topo-ab-group&quot;}]">$C_{\mathbb Z}(M,N)\to C_{\mathbb Z}(M',N)$</span>。</p></div></div>
+  <div class="proof"><p>逐点加法与取负保持<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，因为值域 <span class="mx">$N$</span> 是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，也保持<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续性</a>。取负对<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开子基</a> <span class="mx">$W_{g,U}$</span> 的原像为 <span class="mx">$W_{g,-U}$</span>，其中 <span class="mx">$-U$</span> 开。设 <span class="mx">$f+h\in W_{g,U}$</span>，<span class="mx">$g:S\to M$</span> 为连续探测，<span class="mx">$S$</span> <a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff</a>。对每个 <span class="mx">$s\in S$</span>，由加法连续性，选 <span class="mx">$N$</span> 中<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$V_s,W_s$</span> 分别包含 <span class="mx">$f(g(s)),h(g(s))$</span>，满足 <span class="mx">$V_s+W_s\subseteq U$</span>。连续性使 <span class="mx">$O_s=(f\circ g)^{-1}(V_s)\cap(h\circ g)^{-1}(W_s)$</span> 是 <span class="mx">$s$</span> 的开邻域。由紧 Hausdorff 的正规性，取 <span class="mx">$s$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">闭邻域</a> <span class="mx">$K_s\subseteq O_s$</span>（内含 <span class="mx">$s$</span> 的开邻域）。有限多个 <span class="mx">$K_s$</span> 的内部覆盖 <span class="mx">$S$</span>。每个 <span class="mx">$K_s$</span> 都紧 Hausdorff，限制 <span class="mx">$g|_{K_s}$</span> 仍是允许的探测。分别要求 <span class="mx">$f'$</span> 与 <span class="mx">$h'$</span> 在这有限多个探测上的值落入相应 <span class="mx">$V_s,W_s$</span>，得到 <span class="mx">$f,h$</span> 的开邻域，且任意这两<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>中的映射之和仍属于 <span class="mx">$W_{g,U}$</span>。若 <span class="mx">$S$</span> 为空则条件自动成立。这证明联合加法连续。 若 <span class="mx">$N$</span> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a>，任意两个不同的映射在某一点取值不同，单点探测的取值可用不交开邻域分离，因此同态空间 Hausdorff。<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">连续同态</a> <span class="mx">$u:M'\to M$</span> 的预合成是逐点群同态，子基 <span class="mx">$W_{g,U}$</span> 的原像恰为 <span class="mx">$W_{u\circ g,U}$</span>，所以连续。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ab-axioms-examples">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ab-axioms.html">Grothendieck 的 AB 公理</a> <span class="plus">+</span> <a href="prop.pontryagin-discrete-compact-duality.html">离散群与紧群的对偶</a> <span class="plus">+</span> <a href="def.pre-abelian-category.html">预阿贝尔范畴</a> <span class="plus">+</span> <a href="prop.ab5-implications.html">拓扑斯上阿贝尔层的 AB 公理</a> <span class="plus">+</span> <a href="thm.condab-ab.html">凝聚态阿贝尔群满足 AB6 与 AB4*</a> <span class="plus">+</span> <a href="prop.zmod-is-ab.html">Z-模就是阿贝尔群</a> <span class="plus">+</span> <a href="prop.module-category-properties.html">模范畴的正合性与生成元</a> <span class="plus">+</span> <a href="def.abelian-presheaf.html">阿贝尔群预层</a> <span class="plus">+</span> <a href="def.abelian-category.html">阿贝尔范畴</a> <span class="plus">+</span> <a href="def.kernel-cokernel.html">核与余核</a> <span class="plus">+</span> <a href="def.product.html">积 / 余积</a> <span class="arrow">⟹</span> <a href="prop.ab-axioms-examples.html">AB 公理的例子表</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">12 前提</span><a class="edge-perma" href="../proofs/imp.ab-axioms-examples.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">分别检验逐点计算、对偶与层化的情形</div>
+<div data-conclusion="prop.ab-axioms-examples"><strong>结论</strong><div lang="zh-CN"><ul><li><a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab"><span class="mx">$\mathbf{Ab}$</span></a>：<a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB6</a> 与 <a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB4*</a>。</li><li><a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群"><span class="mx">$\mathbf{AbTop}$</span></a>：<a class="pn-xlink" data-xlink="def.pre-abelian-category" href="def.pre-abelian-category.html" title="预阿贝尔范畴">预阿贝尔</a>但非阿贝尔。</li><li><span class="mx">$\mathbf{AbCHaus}$</span>：由 <a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶">Pontryagin 对偶</a>反等价于 <span class="mx">$\mathbf{Ab}$</span>，所以是<a class="pn-xlink" data-xlink="def.abelian-category" href="def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>，满足 <a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB6*</a> 与 <a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB4</a>。</li><li><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">小范畴</a> <span class="mx">$\mathcal C$</span> 上的<a class="pn-xlink" data-xlink="def.abelian-presheaf" href="def.abelian-presheaf.html" title="阿贝尔群预层">阿贝尔群预层</a>：AB6 与 AB4*。</li><li><a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">Grothendieck 拓扑斯</a> <span class="mx">$\mathcal T$</span> 中的<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象范畴</a>：满足 <a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB5 条件</a>，也满足 <a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB3 的对偶条件</a>。</li><li>固定小景上的 <a class="pn-xlink" data-xlink="def.condensed-abelian-group-category" href="def.condensed-abelian-group-category.html" title="凝聚态阿贝尔群范畴 CondAb"><span class="mx">$\mathrm{CondAb}$</span></a>：AB6 与 AB4*。</li></ul></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="prop.zmod-is-ab.html" title="Z-模就是阿贝尔群">Z-模就是阿贝尔群</a>，<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>是<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>模范畴。将 <a class="pn-xlink" data-xlink="prop.module-category-properties" href="prop.module-category-properties.html" title="模范畴的正合性与生成元">模范畴的正合性与生成元</a> 取系数环为整数环，得到 <a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB6</a>、<a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB4*</a>。<a class="pn-xlink" data-xlink="def.abelian-presheaf" href="def.abelian-presheaf.html" title="阿贝尔群预层">阿贝尔群预层</a>的极限、余极限与正合性都逐对象计算：各对象上分别作相应构造后，泛性质唯一诱导<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>的限制同态，故结论相同。</p><p><a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>的态射可逐点相加，<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">有限积</a>兼作<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">直和</a>，<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核</a>取<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>，<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">余核</a>取按像作商的<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>。<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">商投影开</a>，故其平方仍为<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>，加法在商上连续，取逆同理。这给出<a class="pn-xlink" data-xlink="def.pre-abelian-category" href="def.pre-abelian-category.html" title="预阿贝尔范畴">预阿贝尔</a>性。从离散<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>加法群到通常实数加法群的恒等同态既单又满，逆映射却不连续，故该<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>非阿贝尔。</p><p><a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff</a> <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>由 <a class="pn-xlink" data-xlink="prop.pontryagin-discrete-compact-duality" href="prop.pontryagin-discrete-compact-duality.html" title="离散群与紧群的对偶">离散群与紧群的对偶</a> 与阿贝尔群反等价，极限和余极限、核和余核互换，故阿贝尔性保留，AB6 和 AB4* 分别变为 <a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB6*</a> 和 <a class="pn-xlink" data-xlink="def.ab-axioms" href="def.ab-axioms.html" title="Grothendieck 的 AB 公理">AB4</a>。<a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">Grothendieck 拓扑斯</a>中的<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象范畴</a>和凝聚态景上的结论分别由 <a class="pn-xlink" data-xlink="prop.ab5-implications" href="prop.ab5-implications.html" title="拓扑斯上阿贝尔层的 AB 公理">拓扑斯上阿贝尔层的 AB 公理</a> 和 <a class="pn-xlink" data-xlink="thm.condab-ab" href="thm.condab-ab.html" title="凝聚态阿贝尔群满足 AB6 与 AB4*">凝聚态阿贝尔群满足 AB6 与 AB4*</a> 给出。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.abhaus-strict-exact">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quotient-topology.html">商拓扑</a> <span class="plus">+</span> <a href="def.kernel-cokernel.html">核与余核</a> <span class="plus">+</span> <a href="def.exact-sequence.html">一般正合列</a> <span class="arrow">⟹</span> <a href="prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.abhaus-strict-exact.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">闭嵌入与开满射刻画严格正合</div>
+<div data-conclusion="prop.abhaus-strict-exact"><strong>结论</strong><div lang="zh-CN"><p>在 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a> <a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>及其<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">连续同态</a>组成的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a> <span class="mx">$\mathbf{AbHaus}$</span> 中，<span class="mx">$0\to A\xrightarrow i B\xrightarrow q C\to0$</span> <strong>严格正合</strong>指 <span class="mx">$i$</span> 是 <span class="mx">$q$</span> 的<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核</a>，<span class="mx">$q$</span> 是 <span class="mx">$i$</span> 的<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">余核</a>。</p><ol><li value="1">对 <span class="mx">$f:M\to N$</span>，核是带<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>的 <span class="mx">$f^{-1}(0)$</span>，余核是带<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>的 <span class="mx">$N/\overline{f(M)}$</span>。</li><li value="2">态射是核当且仅当它是到<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">闭子群</a>的<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>嵌入。态射是余核当且仅当它是开<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</li><li value="3">上列严格正合当且仅当底层<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>列正合、<span class="mx">$i$</span> 是闭嵌入且 <span class="mx">$q$</span> 是开满射。</li></ol></div></div>
+  <div class="proof"><p>在 <a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a> 的 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a> 对象之间，设<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx">$f:M\to N$</span> 连续。<span class="mx">$f^{-1}(0)$</span> 是<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">闭子群</a>。由<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>的泛性质，任意被 <span class="mx">$f$</span> 杀掉的同态唯一地连续分解到该<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。若<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">连续同态</a> <span class="mx">$h:N\to P$</span> 满足 <span class="mx">$hf=0$</span>，则因 <span class="mx">$P$</span> 为 Hausdorff，闭子群 <span class="mx" data-mg-linked-tex="\href{def.kernel-cokernel.html}{\ker} h" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-cokernel.html&quot;,&quot;target&quot;:&quot;def.kernel-cokernel&quot;}]">$\ker h$</span> 包含 <span class="mx">$\overline{f(M)}$</span>。由 <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a> 的泛性质，<span class="mx">$h$</span> 唯一地经 <span class="mx">$N/\overline{f(M)}$</span> 分解。记 <span class="mx">$H=\overline{f(M)}$</span>，它是子群，因为减法连续，两个<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>点之差的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都与 <span class="mx">$f(M)-f(M)$</span> 相交。若 <span class="mx">$x-y\notin H$</span>，由减法连续取 <span class="mx">$x,y$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$U,V$</span> 使 <span class="mx">$(U-V)\cap H=\emptyset$</span>。<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>开（见下），所以两邻域的像是分离两陪集的不交<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。商映射与自身的积也开而满，故减法连续下降。</p><p><a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核</a>因此都是闭嵌入。反过来，闭嵌入 <span class="mx">$i:A\to B$</span> 通过<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a> <span class="mx">$A\cong i(A)$</span> 实现商映射 <span class="mx">$B\to B/i(A)$</span> 的核。群商映射 <span class="mx">$\pi:B\to B/H$</span> 是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>，因为开集 <span class="mx">$U$</span> 满足 <span class="mx">$\pi^{-1}\pi(U)=\bigcup_{h\in H}(U+h)$</span> 开。因此<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">余核</a>都是开<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。反过来，若 <span class="mx">$q:B\to C$</span> 连续、开且满，则诱导的连续<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a> <span class="mx" data-mg-linked-tex="B/\href{def.kernel-cokernel.html}{\ker} q\to C" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-cokernel.html&quot;,&quot;target&quot;:&quot;def.kernel-cokernel&quot;}]">$B/\ker q\to C$</span> 也是开映射，故为同胚。于是 <span class="mx">$q$</span> 是其核的余核。</p><p>按 <a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核与余核</a>，若 <span class="mx">$i$</span> 与 <span class="mx">$q$</span> 互为核和余核，则 <span class="mx">$i$</span> 是闭嵌入，<span class="mx">$q$</span> 是开满射，且 <span class="mx" data-mg-linked-tex="\href{def.kernel-cokernel.html}{\ker} q=i(A)" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-cokernel.html&quot;,&quot;target&quot;:&quot;def.kernel-cokernel&quot;}]">$\ker q=i(A)$</span>，所以按 <a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">一般正合列</a>，底层群列正合。反过来，抽象正合给出 <span class="mx" data-mg-linked-tex="\href{def.kernel-cokernel.html}{\ker} q=i(A)" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-cokernel.html&quot;,&quot;target&quot;:&quot;def.kernel-cokernel&quot;}]">$\ker q=i(A)$</span>，闭嵌入使 <span class="mx">$A$</span> 带有该核的子空间拓扑，开满射使 <span class="mx">$C$</span> 带有相应的<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>。这正是两条泛性质。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.cond-quotient-topological">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quotient-topology.html">商拓扑</a> <span class="plus">+</span> <a href="prop.cond-epi-open-surjective.html">紧提升与凝聚态满态射</a> <span class="plus">+</span> <a href="def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="plus">+</span> <a href="def.condensed-abelian-group-category.html">凝聚态阿贝尔群范畴 CondAb</a> <span class="plus">+</span> <a href="thm.condab-ab.html">凝聚态阿贝尔群满足 AB6 与 AB4*</a> <span class="arrow">⟹</span> <a href="prop.cond-quotient-topological.html">商群在凝聚态意义下一致</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.cond-quotient-topological.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由开满射得到凝聚态满态射并逐项识别核</div>
+<div data-conclusion="prop.cond-quotient-topological"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 为<a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a> <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，<span class="mx">$N\subseteq M$</span> 为<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">闭子群</a>，赋予<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。则拓扑<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>诱导<a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>的典范同构 <span class="mx">$\underline M/\underline N\xrightarrow{\sim}\underline{M/N}$</span>，其中 <span class="mx">$M/N$</span> 取<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>。</p></div></div>
+  <div class="proof"><p>在 <a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a> 的记号下，记 <span class="mx">$q:M\to M/N$</span>。对<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U$</span>，<span class="mx">$q^{-1}q(U)=\bigcup_{n\in N}(U+n)$</span> 开，由 <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a> 知 <span class="mx">$q$</span> 是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开满射</a>。<span class="mx">$q\times q$</span> 也开而满，所以加法和取负从 <span class="mx">$M$</span> 下降为连续运算。若 <span class="mx">$q(x)\ne q(y)$</span>，则 <span class="mx">$x-y\notin N$</span>；由 <span class="mx">$N$</span> 闭和减法连续，可取 <span class="mx">$x,y$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$U,V$</span> 使 <span class="mx">$(U-V)\cap N=\emptyset$</span>，从而 <span class="mx">$q(U),q(V)$</span> 是不交开邻域。因此商 Hausdorff，特别地<a class="pn-xlink" data-xlink="def.weak-hausdorff" href="def.weak-hausdorff.html" title="弱 Hausdorff 空间">弱 Hausdorff</a>。每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">紧邻域</a>的像由连续性紧，由开性又是像点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，故商仍<a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a>。 由 <a class="pn-xlink" data-xlink="prop.cond-epi-open-surjective" href="prop.cond-epi-open-surjective.html" title="紧提升与凝聚态满态射">紧提升与凝聚态满态射</a>，<span class="mx">$\underline q$</span> 是<a class="pn-xlink" data-xlink="prop.cond-epi" href="prop.cond-epi.html" title="凝聚态集满态射的判据">凝聚态集的满态射</a>。它也是<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">凝聚态阿贝尔群的满态射</a>，因为按 <a class="pn-xlink" data-xlink="def.condensed-abelian-group-category" href="def.condensed-abelian-group-category.html" title="凝聚态阿贝尔群范畴 CondAb">凝聚态阿贝尔群范畴 CondAb</a>，<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘群结构的函子</a><a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">忠实</a>，对两个群态射可在遗忘后检验<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">右消去律</a>。对任一测试空间 <span class="mx">$S$</span>，<span class="mx">$C(S,M)\to C(S,M/N)$</span> 的<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核</a>恰为 <span class="mx">$C(S,N)$</span>，由<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>此识别自然。按 <a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>，上述逐项核是<a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>中的核。故在 <a class="pn-xlink" data-xlink="thm.condab-ab" href="thm.condab-ab.html" title="凝聚态阿贝尔群满足 AB6 与 AB4*">凝聚态阿贝尔群满足 AB6 与 AB4*</a> 给出的阿贝尔范畴 <a class="pn-xlink" data-xlink="def.condensed-abelian-group-category" href="def.condensed-abelian-group-category.html" title="凝聚态阿贝尔群范畴 CondAb"><span class="mx">$\mathrm{CondAb}$</span></a> 中，<span class="mx">$\underline q$</span> 是其核 <span class="mx">$\underline N\to\underline M$</span> 的<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">余核</a>。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a>的判据是局部提升，<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核</a>的识别则可在每个测试空间上直接计算。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">29</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.abtop-exact-groups">
+  <div class="edge-line"><span class="edge-head"><a href="prop.exact-sequence-topo-ab.html">紧提升条件与凝聚态正合性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原序列由连续<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>组成，核还要带有从中项诱导的拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.72-topo-ab-group-to-rhom-compact-circle">
+  <div class="edge-line"><span class="edge-head"><a href="prop.rhom-compact-circle.html">紧群到圆群及整数群的内部导出 Hom</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>的源及<a class="pn-xlink" data-xlink="def.circle-group" href="def.circle-group.html" title="圆群">圆群</a>带<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.rhom-chaus-banach-zero-uses-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.rhom-chaus-banach-zero.html">紧阿贝尔群到实 Banach 空间的导出 Hom 消失</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一变量保留紧群的拓扑，第二变量用实 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>的加法与范数拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lc-ext-vanishing-uses-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lc-ext-vanishing.html">局部紧阿贝尔群高次 Ext 消失</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>源与目标均带连续的群运算，<a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a>性与 Hausdorff 条件施加于各自的群拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connected-lc-ext-uses-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="ex.connected-lc-ext.html">连通局部紧群到离散群的 Ext 仅一次可能非零</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连通源到离散目标的连续同态只能取单位元，这排除了零次的贡献。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topo-ab-group-to-cond-torus-exact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cond-torus-exact.html">圆群的凝聚态短正合列</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.circle-group" href="def.circle-group.html" title="圆群">圆群</a>取<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>群模<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的商拓扑，使商映射成为连续<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dual-rhom-characterization-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-rhom-characterization.html">Pontryagin 对偶的导出 Hom 刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>计算对象为<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-lc-ab-preabelian">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lc-ab-preabelian.html">局部紧阿贝尔群不是阿贝尔范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象为<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-connected-abelian-lie-coordinates">
+  <div class="edge-line"><span class="edge-head"><a href="lem.connected-abelian-lie-coordinates.html">连通交换 Lie 群的坐标</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连通交换 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a>及商同构保留群拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-pontryagin-dual-topology">
+  <div class="edge-line"><span class="edge-head"><a href="lem.pontryagin-dual-topology.html">紧开拓扑与对偶群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论说明对偶仍为<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-pontryagin-compact-discrete-bidual">
+  <div class="edge-line"><span class="edge-head"><a href="lem.pontryagin-compact-discrete-bidual.html">离散群与紧群的双对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论为拓扑群同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-lc-structure">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lc-structure.html">局部紧阿贝尔群结构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">开子群</a>及分解是<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-pontryagin-discrete-compact-duality">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pontryagin-discrete-compact-duality.html">离散群与紧群的对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>离散、<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>的对象均<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-pontryagin-torsion-stone">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pontryagin-torsion-stone.html">挠群与 Stone 空间的对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原群离散，对偶为<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-pontryagin-finite-dim-banach">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pontryagin-finite-dim-banach.html">有限维实空间的 Pontryagin 对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论为拓扑群同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-circle-group-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="prop.circle-group-quotient.html">圆群的指数商表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指数是连续<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>并诱导拓扑群同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-topo-ab-hom-compact-open">
+  <div class="edge-line"><span class="edge-head"><a href="prop.topo-ab-hom-compact-open.html">连续同态空间的拓扑群结构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象及连续同态空间均为<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-pontryagin-strict-exact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pontryagin-strict-exact.html">Pontryagin 对偶反转严格正合列</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>严格正合列的对象均为<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.compact-abelian-character-separation-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="lem.compact-abelian-character-separation.html">紧交换群的连续特征标分离点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求特征标与群运算相容且连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.abhaus-topab">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里讨论 Hausdorff <a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>及其连续同态组成的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.qdisc-topab">
+  <div class="edge-line"><span class="edge-head"><a href="prop.condab-quotient-r-disc.html">R/R_disc 在 Stone 上的截面</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb{R}$</span></a> 与 <span class="mx">$\mathbb{R}^{\mathrm{disc}}$</span> 是<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。将它们看作<a class="pn-xlink" data-xlink="def.condensed-abelian-group" href="def.condensed-abelian-group.html" title="凝聚态阿贝尔群">凝聚态阿贝尔群</a>后再取商 <span class="mx">$Q$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.chaus-two-term-resolution-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.chaus-two-term-resolution.html">紧阿贝尔群的两项消解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>消解在紧 Hausdorff <a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>中构造。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond-quotient-topological-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cond-quotient-topological.html">商群在凝聚态意义下一致</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被取商的对象是<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-ab-of-categories-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="ex.ab-of-categories.html">Ab(C) 的例子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mathrm{Ab}(\mathbf{Top})$</span> 的对象正是<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-prop.ab-axioms-examples-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ab-axioms-examples.html">AB 公理的例子表</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a> <span class="mx">$\mathbf{AbTop}$</span> 是预阿贝尔范畴，但不是阿贝尔范畴。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.abtopabcond-topoab">
+  <div class="edge-line"><span class="edge-head"><a href="prop.abtop-to-abcond.html">拓扑阿贝尔群的凝聚态化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的定义域是<strong><a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.conthom-topoab">
+  <div class="edge-line"><span class="edge-head"><a href="prop.continuous-hom-condensed.html">连续同态与内部 Hom</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题说的是两个<strong><a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a></strong>的连续同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.pontryagin-topoab">
+  <div class="edge-line"><span class="edge-head"><a href="def.pontryagin-dual.html">Pontryagin 对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对偶的对象是<strong><a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.pvk-topoab">
+  <div class="edge-line"><span class="edge-head"><a href="thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理在<strong><a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a> Hausdorff <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>上说话。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">8</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.cond69-category-to-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.category.html">范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的对象为拓扑阿贝尔群、态射为连续同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-continuous-map-to-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-map.html">连续映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>加法、取负与<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>均须连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-product-topology-to-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.product-topology.html">积拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>二元加法的源取<a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">积拓扑</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-subspace-topology-to-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace-topology.html">子空间拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续同态空间取紧开函数空间的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-group-hom-to-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-hom.html">群同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续同态首先是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.topoab-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group.html">阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底群要求加法交换，即为<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>；另要求加法与取负对所给拓扑连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.topoab-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「运算连续」要在<strong>拓扑</strong>里说。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.topoab-compactopen">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact-open-topology.html">紧开拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$C_{\mathbb{Z}}(M,N)$</span> 是 <span class="mx">$C(M,N)$</span> 带<strong><a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开拓扑</a></strong>的子空间。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>B. Le Stum, An introduction to condensed mathematics (10 March 2025), §6.2.1, pp. 113–114.</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">2 条</span></h2><ul class="hooks"><li><span class="q">拓扑阿贝尔群怎么进凝聚态</span><span class="also">也看 <a href="prop.abtop-to-abcond.html">拓扑阿贝尔群的凝聚态化</a>、<a href="def.condensed-abelian-group.html">凝聚态阿贝尔群</a></span></li><li><span class="q">拓扑阿贝尔群是怎么定义的</span><span class="also">也看 <a href="ex.ab-of-categories.html">Ab(C) 的例子</a>、<a href="def.group-object.html">群对象</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">21 个</span></h2><ul class="sibs"><li><a href="prop.topo-ab-hom-compact-open.html">连续同态空间的拓扑群结构</a><span class="lay">layer 12</span></li><li><a href="prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a><span class="lay">layer 19</span></li><li><a href="def.circle-group.html">圆群</a><span class="lay">layer 20</span></li><li><a href="prop.lc-ab-preabelian.html">局部紧阿贝尔群不是阿贝尔范畴</a><span class="lay">layer 20</span></li><li><a href="def.pontryagin-dual.html">Pontryagin 对偶</a><span class="lay">layer 21</span></li><li><a href="prop.abtop-to-abcond.html">拓扑阿贝尔群的凝聚态化</a><span class="lay">layer 34</span></li><li><a href="prop.exact-sequence-topo-ab.html">紧提升条件与凝聚态正合性</a><span class="lay">layer 35</span></li><li><a href="prop.continuous-hom-condensed.html">连续同态与内部 Hom</a><span class="lay">layer 36</span></li><li><a href="prop.circle-group-quotient.html">圆群的指数商表示</a><span class="lay">layer 37</span></li><li><a href="lem.pontryagin-dual-topology.html">紧开拓扑与对偶群</a><span class="lay">layer 38</span></li><li><a href="prop.pontryagin-finite-dim-banach.html">有限维实空间的 Pontryagin 对偶</a><span class="lay">layer 38</span></li><li><a href="lem.connected-abelian-lie-coordinates.html">连通交换 Lie 群的坐标</a><span class="lay">layer 42</span></li><li><a href="lem.compact-abelian-character-separation.html">紧交换群的连续特征标分离点</a><span class="lay">layer 43</span></li><li><a href="thm.lc-structure.html">局部紧阿贝尔群结构定理</a><span class="lay">layer 43</span></li><li><a href="lem.pontryagin-compact-discrete-bidual.html">离散群与紧群的双对偶</a><span class="lay">layer 44</span></li><li><a href="thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a><span class="lay">layer 45</span></li><li><a href="prop.pontryagin-discrete-compact-duality.html">离散群与紧群的对偶</a><span class="lay">layer 46</span></li><li><a href="prop.pontryagin-strict-exact.html">Pontryagin 对偶反转严格正合列</a><span class="lay">layer 46</span></li><li><a href="prop.chaus-two-term-resolution.html">紧阿贝尔群的两项消解</a><span class="lay">layer 47</span></li><li><a href="prop.pontryagin-torsion-stone.html">挠群与 Stone 空间的对偶</a><span class="lay">layer 47</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.topo-ab-group">在星图里打开「拓扑阿贝尔群」</a>　·　
+      <a href="../browse/cond.topo.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.topo-ab-group.md">Markdown 原文</a>　·　
+      <a href="def.topo-ab-group.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.topo-ab-group</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

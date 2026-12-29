@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>常 Gauss 曲率曲面的局部等距分类（surfaces of constant Gauss curvature） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 S 是欧氏三维空间中的光滑正则曲面，def.gauss-curvature K 为常数。则每一点都有与下列模型的开集等距的邻域。 K=0 时为欧氏平面。 K0 时为半径 1/sqrt K 的圆球面。 K&lt;0 时为双曲圆盘 |z|&lt;1 ，度量为 4|mathrm dz|^2/[(-K)(1-|z|^2)^2]… · English: surfaces of constant Gauss curvature">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.constant-gauss-curvature.html">
+<link rel="alternate" type="text/markdown" href="thm.constant-gauss-curvature.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.constant-gauss-curvature.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.constant-gauss-curvature.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.constant-gauss-curvature.html">
+<link rel="alternate" hreflang="x-default" href="thm.constant-gauss-curvature.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="常 Gauss 曲率曲面的局部等距分类（surfaces of constant Gauss curvature） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 S 是欧氏三维空间中的光滑正则曲面，def.gauss-curvature K 为常数。则每一点都有与下列模型的开集等距的邻域。 K=0 时为欧氏平面。 K0 时为半径 1/sqrt K 的圆球面。 K&lt;0 时为双曲圆盘 |z|&lt;1 ，度量为 4|mathrm dz|^2/[(-K)(1-|z|^2)^2]… · English: surfaces of constant Gauss curvature">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.constant-gauss-curvature.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.constant-gauss-curvature.html#concept","name":"常 Gauss 曲率曲面","alternateName":"surfaces of constant Gauss curvature","description":"设 S 是欧氏三维空间中的光滑正则曲面，def.gauss-curvature K 为常数。则每一点都有与下列模型的开集等距的邻域。 K=0 时为欧氏平面。 K0 时为半径 1/sqrt K 的圆球面。 K<0 时为双曲圆盘 |z|<1 ，度量为 4|mathrm dz|^2/[(-K)(1-|z|^2)^2]…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.constant-gauss-curvature.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 微分几何, 常曲率, 测地极坐标, 高斯曲率"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"内蕴几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html"},{"@type":"ListItem","position":4,"name":"常 Gauss 曲率曲面","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.constant-gauss-curvature.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html">内蕴几何</a><span class="sep">›</span><span aria-current="page">常 Gauss 曲率曲面</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.constant-gauss-curvature.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>常 Gauss 曲率曲面<span class="en" lang="en">surfaces of constant Gauss curvature</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.constant-gauss-curvature">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.constant-gauss-curvature.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">常 Gauss 曲率曲面的局部等距分类</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 37</li><li>微分几何</li><li>内蕴几何</li></ul>
+    <p class="idline"><code>thm.constant-gauss-curvature</code> · 定理 · 微分几何 · 常曲率 · 测地极坐标 · 高斯曲率</p>
+    <p class="aka"><span class="aka-k">又称</span>常 Gauss 曲率曲面</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$S$</span> 是欧氏三维空间中的光滑正则曲面，<a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">Gauss 曲率</a> <span class="mx">$K$</span> 为常数。则每一点都有与下列模型的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a><a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p><ul><li><span class="mx">$K=0$</span> 时为欧氏平面。</li><li><span class="mx">$K&gt;0$</span> 时为半径 <span class="mx">$1/\sqrt K$</span> 的圆球面。</li><li><span class="mx">$K&lt;0$</span> 时为<a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.html" title="Poincaré 圆盘与双曲几何">双曲圆盘</a> <span class="mx">$|z|&lt;1$</span>，度量为 <span class="mx">$4|\mathrm dz|^2/[(-K)(1-|z|^2)^2]$</span>。</li></ul><p>具体地，在任一点附近去掉中心并局部选取角度后，<a class="pn-xlink" data-xlink="def.exponential-map" href="def.exponential-map.html" title="指数映射">测地极坐标</a>下的<a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.html" title="第一基本形式">第一基本形式</a>为</p><div class="mx mx-d">$$I=\mathrm d\rho^2+S_K(\rho)^2\,\mathrm d\theta^2,\qquad
+S_K(\rho)=\begin{cases}
+\rho &amp; K=0,\\
+\sin(\sqrt K\,\rho)/\sqrt K &amp; K&gt;0,\\
+\sinh(\sqrt{-K}\,\rho)/\sqrt{-K} &amp; K&lt;0.
+\end{cases}$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>这里的<a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.html" title="Poincaré 圆盘与双曲几何">双曲圆盘</a>是常负曲率的<a class="pn-xlink" data-xlink="def.riemannian-metric" href="def.riemannian-metric.html" title="Riemann 度量">黎曼度量</a>模型；它的度量是 <a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.html" title="Poincaré 圆盘与双曲几何">Poincaré 圆盘与双曲几何</a> 的度量乘以 <span class="mx">$1/(-K)$</span>，不是欧氏双曲面。仅从欧氏空间中某个双曲面的形状不能推出它具有常负曲率。</p><p><a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">局部等距</a>不必延拓为整体<a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>。例如平坦圆柱面上有闭测地线，欧氏平面上没有非恒定的闭测地线。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$S$</span> be a smooth regular surface in three-dimensional Euclidean space whose <a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.en.html" title="Gaussian Curvature">Gaussian Curvature</a> <span class="mx">$K$</span> is constant. Then each point has a <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">neighborhood</a> <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">isometric</a> to an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open</a> <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the following models:</p><ul><li>If <span class="mx">$K=0$</span>, the Euclidean plane.</li><li>If <span class="mx">$K&gt;0$</span>, the round sphere of radius <span class="mx">$1/\sqrt K$</span>.</li><li>If <span class="mx">$K&lt;0$</span>, the hyperbolic disk <span class="mx">$|z|&lt;1$</span>, with metric <span class="mx">$4|\mathrm dz|^2/[(-K)(1-|z|^2)^2]$</span>.</li></ul><p>More explicitly, near any point, after removing the center and locally choosing the angle, the <a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.en.html" title="First Fundamental Form">first fundamental form</a> in geodesic polar coordinates is</p><div class="mx mx-d">$$I=\mathrm d\rho^2+S_K(\rho)^2\,\mathrm d\theta^2,\qquad
+S_K(\rho)=\begin{cases}
+\rho &amp; K=0,\\
+\sin(\sqrt K\,\rho)/\sqrt K &amp; K&gt;0,\\
+\sinh(\sqrt{-K}\,\rho)/\sqrt{-K} &amp; K&lt;0.
+\end{cases}$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>The hyperbolic disk here is a <a class="pn-xlink" data-xlink="def.riemannian-metric" href="def.riemannian-metric.en.html" title="Riemannian Metric">Riemannian metric</a> model of constant negative curvature. Its metric is that of <a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.en.html" title="Poincaré disk and hyperbolic geometry">Poincaré disk and hyperbolic geometry</a> multiplied by <span class="mx">$1/(-K)$</span>, not that of a Euclidean hyperboloid. The shape of a hyperboloid in Euclidean space alone does not imply constant negative curvature.</p><p>A <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">local isometry</a> need not extend to a global isometry. For example, there are closed geodesics on the flat cylinder, while the Euclidean plane has no nonconstant closed geodesic.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.developable-flat">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.theorema-egregium.html">绝妙定理</a> <span class="plus">+</span> <a href="prop.levi-civita-christoffel-formula.html">Levi-Civita 联络的 Christoffel 公式</a> <span class="plus">+</span> <a href="def.curvature-tensor.html">Riemann 曲率张量</a> <span class="arrow">⟹</span> <a href="prop.developable-flat.html">可展曲面的零曲率判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.developable-flat.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将局部等距的曲率不变性与平坦模型结合</div>
+<div data-conclusion="prop.developable-flat"><strong>结论</strong><div lang="zh-CN"><p>欧氏三维空间中的<a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">光滑正则曲面</a><a class="pn-xlink" data-xlink="def.developable-surface" href="def.developable-surface.html" title="可展曲面">可展</a>，当且仅当其 <a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">Gauss 曲率</a>恒为零。</p></div></div>
+  <div class="proof"><p>若曲面可展，每个点附近都能<a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">局部等距</a>地映到平面。平面的直角坐标中度量矩阵恒为单位矩阵，各一阶偏导数为零，由 <a class="pn-xlink" data-xlink="prop.levi-civita-christoffel-formula" href="prop.levi-civita-christoffel-formula.html" title="Levi-Civita 联络的 Christoffel 公式">Levi-Civita 联络的 Christoffel 公式</a>，<a class="pn-xlink" data-xlink="def.christoffel-symbol" href="def.christoffel-symbol.html" title="Christoffel 符号">Christoffel 符号</a>全为零。<a class="pn-xlink" data-xlink="def.curvature-tensor" href="def.curvature-tensor.html" title="Riemann 曲率张量">曲率张量</a>的坐标分量由这些符号的一阶偏导数及两两乘积相减而得，也都为零，故 <a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">Gauss 曲率</a>为零。由 <a class="pn-xlink" data-xlink="thm.theorema-egregium" href="thm.theorema-egregium.html" title="绝妙定理">绝妙定理</a>，原曲面上每一点的曲率也为零。</p><p>反过来，若曲率恒为零，由 <a class="pn-xlink" data-xlink="thm.constant-gauss-curvature" href="thm.constant-gauss-curvature.html" title="常 Gauss 曲率曲面">常 Gauss 曲率曲面</a>，每个点都有等距于欧氏平面<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，正符合可展的定义。这里无需将所有邻域拼成同一张平面图。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-dep-cgc-geo">
+  <div class="edge-line"><span class="edge-head"><a href="lem.normal-coord-euclidean.html">法坐标的欧氏性</a>、<a href="lem.gauss-lemma.html">Gauss 引理</a>、<a href="lem.adapted-frame.html">适配标架的余标架展开</a>、<a href="thm.structure-equations.html">结构方程</a>、<a href="prop.connection-antisymmetric.html">联络形式反对称</a>、<a href="thm.gauss-equation.html">Gauss 方程</a>、<a href="thm.inverse-function.html">逆映射定理</a>、<a href="prop.levi-civita-christoffel-formula.html">Levi-Civita 联络的 Christoffel 公式</a>、<a href="def.curvature-tensor.html">Riemann 曲率张量</a>、<a href="thm.power-series-analytic.html">幂级数的逐项运算</a>、<a href="def.gauss-curvature.html">Gauss 曲率</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">11 前提</span><a class="edge-perma" href="../proofs/dep-cgc-geo.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">解径向方程并在法坐标中比较度量</div>
+<div data-conclusion="thm.constant-gauss-curvature"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$S$</span> 是欧氏三维空间中的光滑正则曲面，<a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">Gauss 曲率</a> <span class="mx">$K$</span> 为常数。则每一点都有与下列模型的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a><a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p><ul><li><span class="mx">$K=0$</span> 时为欧氏平面。</li><li><span class="mx">$K&gt;0$</span> 时为半径 <span class="mx">$1/\sqrt K$</span> 的圆球面。</li><li><span class="mx">$K&lt;0$</span> 时为<a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.html" title="Poincaré 圆盘与双曲几何">双曲圆盘</a> <span class="mx">$|z|&lt;1$</span>，度量为 <span class="mx">$4|\mathrm dz|^2/[(-K)(1-|z|^2)^2]$</span>。</li></ul><p>具体地，在任一点附近去掉中心并局部选取角度后，<a class="pn-xlink" data-xlink="def.exponential-map" href="def.exponential-map.html" title="指数映射">测地极坐标</a>下的<a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.html" title="第一基本形式">第一基本形式</a>为</p><div class="mx mx-d">$$I=\mathrm d\rho^2+S_K(\rho)^2\,\mathrm d\theta^2,\qquad
+S_K(\rho)=\begin{cases}
+\rho &amp; K=0,\\
+\sin(\sqrt K\,\rho)/\sqrt K &amp; K&gt;0,\\
+\sinh(\sqrt{-K}\,\rho)/\sqrt{-K} &amp; K&lt;0.
+\end{cases}$$</div></div></div>
+  <div class="proof"><p><strong>极坐标与初值。</strong> 在 <span class="mx">$T_pS$</span> 中取标准正交基 <span class="mx">$a_1,a_2$</span>，令 <span class="mx">$u(\theta)=a_1\cos\theta+a_2\sin\theta$</span>。由 <a class="pn-xlink" data-xlink="lem.normal-coord-euclidean" href="lem.normal-coord-euclidean.html" title="法坐标的欧氏性">法坐标的欧氏性</a>，<span class="mx">$\exp_p$</span> 在零向量附近为微分同胚。写 <span class="mx">$q=\exp_p(\rho u(\theta))$</span>。由 <a class="pn-xlink" data-xlink="lem.gauss-lemma" href="lem.gauss-lemma.html" title="Gauss 引理">Gauss 引理</a>，径向坐标向量长为一且与角向坐标向量正交，故 <span class="mx">$I=\mathrm d\rho^2+f^2\,\mathrm d\theta^2$</span>，其中</p><div class="mx mx-d">$$f=\lVert\partial_\theta q\rVert=\rho\lVert(\mathrm d\exp_p)_{\rho u(\theta)}u'(\theta)\rVert.$$</div><p>因 <span class="mx">$(\mathrm d\exp_p)_0$</span> 是恒等映射且 <span class="mx">$u'$</span> 为单位向量，范数因子光滑且在零处为一，故 <span class="mx">$f(0,\theta)=0$</span>、<span class="mx">$f_\rho(0,\theta)=1$</span>。</p><p><strong>径向方程。</strong> 在 <span class="mx">$\rho&gt;0$</span> 的小扇区上 <span class="mx">$f&gt;0$</span>。取 <span class="mx">$e_1=\partial_\rho q$</span>、<span class="mx">$e_2=f^{-1}\partial_\theta q$</span>，补上单位法向 <span class="mx">$e_3=e_1\times e_2$</span>。由 <a class="pn-xlink" data-xlink="lem.adapted-frame" href="lem.adapted-frame.html" title="适配标架的余标架展开">适配标架的余标架展开</a>，<span class="mx">$\omega^3=0$</span>，切向余标架为 <span class="mx">$\omega^1=\mathrm d\rho$</span>、<span class="mx">$\omega^2=f\,\mathrm d\theta$</span>。由 <a class="pn-xlink" data-xlink="thm.structure-equations" href="thm.structure-equations.html" title="结构方程">结构方程</a> 的第一式与 <a class="pn-xlink" data-xlink="prop.connection-antisymmetric" href="prop.connection-antisymmetric.html" title="联络形式反对称">联络形式反对称</a>，</p><div class="mx mx-d">$$0=\mathrm d\omega^1=\omega^2\wedge\omega^1_{\ 2},\qquad
+f_\rho\,\mathrm d\rho\wedge\mathrm d\theta=\mathrm d\omega^2=-\omega^1\wedge\omega^1_{\ 2}.$$</div><p>第一式排除 <span class="mx">$\omega^1_{\ 2}$</span> 的径向分量，第二式给出 <span class="mx">$\omega^1_{\ 2}=-f_\rho\,\mathrm d\theta$</span>。再用 <a class="pn-xlink" data-xlink="thm.gauss-equation" href="thm.gauss-equation.html" title="Gauss 方程">Gauss 方程</a> 得</p><div class="mx mx-d">$$-f_{\rho\rho}\,\mathrm d\rho\wedge\mathrm d\theta=\mathrm d\omega^1_{\ 2}=K f\,\mathrm d\rho\wedge\mathrm d\theta.$$</div><p>固定 <span class="mx">$\theta$</span>，所列 <span class="mx">$S_K$</span> 满足 <span class="mx">$f_{\rho\rho}+Kf=0$</span> 和上述初值。为看出唯一性，令 <span class="mx">$h=f-S_K$</span>，取<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a> <span class="mx">$\lambda$</span> 使 <span class="mx">$\lambda^2=-K$</span>。则 <span class="mx">$\mathrm e^{-\lambda\rho}(h'+\lambda h)$</span> 的导数为零且初值为零，故 <span class="mx">$(\mathrm e^{\lambda\rho}h)'=0$</span>，由 <span class="mx">$h(0)=0$</span> 得 <span class="mx">$h=0$</span>。</p><p><strong>模型与中心。</strong> 平面取通常的极坐标。球面取余纬 <span class="mx">$\sqrt K\,\rho$</span>、经度 <span class="mx">$\theta$</span>，半径为 <span class="mx">$1/\sqrt K$</span>，纬圈半径正是 <span class="mx">$S_K(\rho)$</span>，子午线按弧长参数化且与纬圈正交。负曲率时令 <span class="mx">$c=\sqrt{-K}$</span>，取 <span class="mx">$z=t\mathrm e^{i\theta}$</span>，<span class="mx">$t=\tanh(c\rho/2)$</span>。由 <span class="mx">$|\mathrm dz|^2=\mathrm dt^2+t^2\mathrm d\theta^2$</span>、<span class="mx">$2\mathrm dt=c(1-t^2)\mathrm d\rho$</span> 和 <span class="mx">$2t/(1-t^2)=\sinh(c\rho)$</span>，代入<a class="pn-xlink" data-xlink="prop.poincare-disk" href="prop.poincare-disk.html" title="Poincaré 圆盘与双曲几何">圆盘度量</a>即得径向系数为 <span class="mx">$1$</span>，角向系数为 <span class="mx">$S_K(\rho)^2$</span>。</p><p>把曲面和模型按相同的 <span class="mx">$(\rho,\theta)$</span> 对应起来，在删去中心的整个小<a class="pn-xlink" data-xlink="def.exponential-map" href="def.exponential-map.html" title="指数映射">法坐标</a>圆盘上度量相同（各角坐标扇区相容，因为使用同一个初始方向）。此对应在中心也光滑可逆。在法坐标 <span class="mx">$(\rho\cos\theta,\rho\sin\theta)$</span> 中，球面模型的前两坐标和圆盘坐标分别将该向量乘以 <span class="mx">$S_K(\rho)/\rho$</span> 和 <span class="mx">$\tanh(c\rho/2)/\rho$</span>。由<a class="pn-xlink" data-xlink="thm.power-series-analytic" href="thm.power-series-analytic.html" title="幂级数的逐项运算">幂级数</a>，二者都光滑依赖于 <span class="mx">$\rho^2$</span>，且在零处极限非零。因而对应在中心的微分可逆。由<a class="pn-xlink" data-xlink="thm.inverse-function" href="thm.inverse-function.html" title="逆映射定理">反函数定理</a>，它在中心附近也是微分同胚，度量相等由连续性延至中心。</p><p>还可直接核验圆盘的曲率。在极坐标中令 <span class="mx">$F=S_K(\rho)$</span>。按 <a class="pn-xlink" data-xlink="prop.levi-civita-christoffel-formula" href="prop.levi-civita-christoffel-formula.html" title="Levi-Civita 联络的 Christoffel 公式">Levi-Civita 联络的 Christoffel 公式</a>，仅可能非零的系数是 <span class="mx">$\Gamma^\rho_{\theta\theta}=-FF'$</span>、<span class="mx">$\Gamma^\theta_{\rho\theta}=\Gamma^\theta_{\theta\rho}=F'/F$</span>。由 <a class="pn-xlink" data-xlink="def.curvature-tensor" href="def.curvature-tensor.html" title="Riemann 曲率张量">Riemann 曲率张量</a>，<span class="mx">$R^\rho_{\rho\theta\theta}=-(FF')'+(F')^2=-FF''$</span>。除以度量行列式 <span class="mx">$F^2$</span> 得 <span class="mx">$-F''/F=K$</span>，中心由连续性得到同一曲率。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep-cgc-regular">
+  <div class="edge-line"><span class="edge-head"><a href="def.regular-surface.html">曲面与参数化</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定的曲面是欧氏三维空间中的光滑正则曲面。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-cgc-k">
+  <div class="edge-line"><span class="edge-head"><a href="def.gauss-curvature.html">Gauss 曲率</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>主语是「<a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">Gauss 曲率</a>为常数」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-cgc-form">
+  <div class="edge-line"><span class="edge-head"><a href="def.first-fundamental-form.html">第一基本形式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>测地极坐标中给出<a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.html" title="第一基本形式">第一基本形式</a>的径向系数与角向系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-cgc-exp">
+  <div class="edge-line"><span class="edge-head"><a href="def.exponential-map.html">指数映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>测地极坐标由<a class="pn-xlink" data-xlink="def.exponential-map" href="def.exponential-map.html" title="指数映射">指数映射</a>作用于切平面的极坐标得到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-cgc-iso">
+  <div class="edge-line"><span class="edge-head"><a href="def.isometry-surface.html">等距</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论是局部<a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>于三种模型之一，未断言整体等距。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>M. P. do Carmo, Differential Geometry of Curves and Surfaces (Prentice-Hall, 1976), §4-6, equation (2) and Minding’s theorem, pp. 288–290</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.smooth-manifold.html">光滑流形</a><span class="lay">layer 20</span></li><li><a href="def.tangent-space-manifold.html">切空间</a><span class="lay">layer 25</span></li><li><a href="def.affine-connection.html">仿射联络</a><span class="lay">layer 26</span></li><li><a href="def.christoffel-symbol.html">Christoffel 符号</a><span class="lay">layer 27</span></li><li><a href="def.riemannian-metric.html">Riemann 度量</a><span class="lay">layer 28</span></li><li><a href="def.curvature-tensor.html">Riemann 曲率张量</a><span class="lay">layer 29</span></li><li><a href="def.isometry-surface.html">等距</a><span class="lay">layer 29</span></li><li><a href="def.riemannian-manifold.html">黎曼流形</a><span class="lay">layer 29</span></li><li><a href="def.torsion-free-connection.html">无挠联络</a><span class="lay">layer 29</span></li><li><a href="prop.surface-induced-metric.html">浸入曲面的诱导度量</a><span class="lay">layer 29</span></li><li><a href="def.gauss-curvature.html">Gauss 曲率</a><span class="lay">layer 30</span></li><li><a href="def.intrinsic-quantity.html">内蕴量</a><span class="lay">layer 30</span></li><li><a href="def.metric-compatible-connection.html">保度量联络</a><span class="lay">layer 30</span></li><li><a href="def.ricci-curvature.html">Ricci 曲率</a><span class="lay">layer 30</span></li><li><a href="def.sectional-curvature.html">截面曲率</a><span class="lay">layer 30</span></li><li><a href="prop.curvature-tensor-symmetries.html">曲率张量的对称性</a><span class="lay">layer 30</span></li><li><a href="prop.surface-induced-connection.html">曲面的切向投影联络</a><span class="lay">layer 30</span></li><li><a href="def.integral-form.html">形式的积分</a><span class="lay">layer 31</span></li><li><a href="def.levi-civita-connection.html">Levi-Civita 联络</a><span class="lay">layer 31</span></li><li><a href="prop.ricci-surface.html">二维 Ricci 曲率</a><span class="lay">layer 31</span></li><li><a href="prop.sectional-curvature-invariance.html">截面曲率的良定义性与逐点常曲率公式</a><span class="lay">layer 31</span></li><li><a href="thm.bianchi-identity.html">Bianchi 恒等式</a><span class="lay">layer 31</span></li><li><a href="def.geodesic.html">测地线</a><span class="lay">layer 32</span></li><li><a href="prop.levi-civita-connection.html">Levi-Civita 联络存在唯一性</a><span class="lay">layer 32</span></li><li><a href="thm.schur-sectional-curvature.html">Schur 曲率引理</a><span class="lay">layer 32</span></li><li><a href="def.exponential-map.html">指数映射</a><span class="lay">layer 33</span></li><li><a href="def.geodesic-curvature.html">测地曲率</a><span class="lay">layer 33</span></li><li><a href="prop.christoffel-frame.html">标架下的联络系数</a><span class="lay">layer 33</span></li><li><a href="prop.levi-civita-christoffel-formula.html">Levi-Civita 联络的 Christoffel 公式</a><span class="lay">layer 33</span></li><li><a href="ex.polar-christoffel.html">极坐标的 Christoffel 符号</a><span class="lay">layer 34</span></li><li><a href="prop.curvature-split.html">曲率分解</a><span class="lay">layer 34</span></li><li><a href="prop.geodesic-existence.html">测地线的局部存在唯一性</a><span class="lay">layer 34</span></li><li><a href="thm.liouville-formula.html">Liouville 公式</a><span class="lay">layer 34</span></li><li><a href="lem.normal-coord-euclidean.html">法坐标的欧氏性</a><span class="lay">layer 35</span></li><li><a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a><span class="lay">layer 35</span></li><li><a href="ex.sphere-curvature.html">球面的曲率</a><span class="lay">layer 36</span></li><li><a href="lem.gauss-lemma.html">Gauss 引理</a><span class="lay">layer 36</span></li><li><a href="thm.regular-level-set.html">正则水平集定理</a><span class="lay">layer 36</span></li><li><a href="thm.theorema-egregium.html">绝妙定理</a><span class="lay">layer 36</span></li><li><a href="prop.geodesic-circle-length.html">小测地圆周长与曲率</a><span class="lay">layer 37</span></li><li><a href="thm.stokes.html">Stokes 定理</a><span class="lay">layer 37</span></li><li><a href="thm.gauss-bonnet.html">Gauss–Bonnet 定理</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.constant-gauss-curvature">在星图里打开「常 Gauss 曲率曲面」</a>　·　
+      <a href="../browse/diffgeom.intrinsic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.constant-gauss-curvature.md">Markdown 原文</a>　·　
+      <a href="thm.constant-gauss-curvature.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.constant-gauss-curvature</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frobenius 互反：诱导表示是限制表示的左伴随（Induction is left adjoint to restriction (Frobenius reciprocity)） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 H≤ G 是任意群 G 的子群， F 是域， W 是以 F 为系数的左群模（群 H 作用）， V 是以同一域为系数的左群模（群 G 作用）。诱导函子是限制函子的左伴随： HomG(IndH^G W,V)≅HomH(W,ResH^G V). 这里的 Hom 是 F -线性交织映射空间；同构对 W 反变、对 V… · English: Induction is left adjoint to restriction (Frobenius reciprocity)">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.frobenius-reciprocity.html">
+<link rel="alternate" type="text/markdown" href="prop.frobenius-reciprocity.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.frobenius-reciprocity.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.frobenius-reciprocity.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.frobenius-reciprocity.html">
+<link rel="alternate" hreflang="x-default" href="prop.frobenius-reciprocity.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Frobenius 互反：诱导表示是限制表示的左伴随（Induction is left adjoint to restriction (Frobenius reciprocity)） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 H≤ G 是任意群 G 的子群， F 是域， W 是以 F 为系数的左群模（群 H 作用）， V 是以同一域为系数的左群模（群 G 作用）。诱导函子是限制函子的左伴随： HomG(IndH^G W,V)≅HomH(W,ResH^G V). 这里的 Hom 是 F -线性交织映射空间；同构对 W 反变、对 V… · English: Induction is left adjoint to restriction (Frobenius reciprocity)">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.frobenius-reciprocity.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.frobenius-reciprocity.html#concept","name":"Frobenius 互反性","alternateName":"Induction is left adjoint to restriction (Frobenius reciprocity)","description":"设 H≤ G 是任意群 G 的子群， F 是域， W 是以 F 为系数的左群模（群 H 作用）， V 是以同一域为系数的左群模（群 G 作用）。诱导函子是限制函子的左伴随： HomG(IndH^G W,V)≅HomH(W,ResH^G V). 这里的 Hom 是 F -线性交织映射空间；同构对 W 反变、对 V…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.frobenius-reciprocity.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"表示论, 诱导表示, 限制表示, 伴随"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"群与代数表示","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.representation.html"},{"@type":"ListItem","position":4,"name":"Frobenius 互反性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.frobenius-reciprocity.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.representation.html">群与代数表示</a><span class="sep">›</span><span aria-current="page">Frobenius 互反性</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.frobenius-reciprocity.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Frobenius 互反性<span class="en" lang="en">Induction is left adjoint to restriction (Frobenius reciprocity)</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.frobenius-reciprocity">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.frobenius-reciprocity.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Frobenius 互反：诱导表示是限制表示的左伴随</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 23</li><li>抽象代数</li><li>群与代数表示</li></ul>
+    <p class="idline"><code>prop.frobenius-reciprocity</code> · 表示论 · 诱导表示 · 限制表示 · 伴随</p>
+    <p class="aka"><span class="aka-k">又称</span>Frobenius 互反<span class="aka-s">·</span>Frobenius互反<span class="aka-s">·</span>Frobenius互反律<span class="aka-s">·</span>Frobenius互反定理<span class="aka-s">·</span>Frobenius reciprocity theorem<span class="aka-s">·</span>诱导限制伴随</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群"><span class="mx">$H\le G$</span></a> 是任意<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，<span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<span class="mx">$W$</span> 是以 <span class="mx">$F$</span> 为系数的<a class="pn-xlink" data-xlink="def.g-module" href="def.g-module.html" title="群模">左群模</a>（群 <span class="mx">$H$</span> 作用），<span class="mx">$V$</span> 是以同一域为系数的左群模（群 <span class="mx">$G$</span> 作用）。<a class="pn-xlink" data-xlink="def.induction-restriction-representation" href="def.induction-restriction-representation.html" title="诱导表示与限制表示">诱导函子</a>是<a class="pn-xlink" data-xlink="def.induction-restriction-representation" href="def.induction-restriction-representation.html" title="诱导表示与限制表示">限制函子</a>的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>：</p><div class="mx mx-d" data-mg-linked-tex="\href{def.representation-morphism.html}{\operatorname{Hom}_G}(\href{def.induction-restriction-representation.html}{\operatorname{Ind}_H^G W},V)\cong\href{def.representation-morphism.html}{\operatorname{Hom}_H}(W,\href{def.induction-restriction-representation.html}{\operatorname{Res}_H^G V})." data-mg-part-links="[{&quot;href&quot;:&quot;def.representation-morphism.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;},{&quot;href&quot;:&quot;def.induction-restriction-representation.html&quot;,&quot;target&quot;:&quot;def.induction-restriction-representation&quot;},{&quot;href&quot;:&quot;def.representation-morphism.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;},{&quot;href&quot;:&quot;def.induction-restriction-representation.html&quot;,&quot;target&quot;:&quot;def.induction-restriction-representation&quot;}]">$$\operatorname{Hom}_G(\operatorname{Ind}_H^G W,V)\cong\operatorname{Hom}_H(W,\operatorname{Res}_H^G V).$$</div><p>这里的 Hom 是 <span class="mx">$F$</span>-线性<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织映射</a>空间；同构对 <span class="mx">$W$</span> 反变、对 <span class="mx">$V$</span> 协变，给定 <span class="mx">$f$</span> 的对应映射为 <a class="pn-xlink" data-xlink="prop.scalar-extension-adjunction" href="prop.scalar-extension-adjunction.html" title="标量扩张与限制互为伴随"><span class="mx">$w\mapsto f(1\otimes w)$</span></a>，逆把 <span class="mx">$H$</span>-等变的 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$u$</span> 送到 <a class="pn-xlink" data-xlink="prop.scalar-extension-adjunction" href="prop.scalar-extension-adjunction.html" title="标量扩张与限制互为伴随"><span class="mx">$g\otimes w\mapsto g u(w)$</span></a> 的线性延拓。不要求<a class="pn-xlink" data-xlink="def.subgroup-index" href="def.subgroup-index.html" title="子群指数">有限指数</a>或有限维。</p>
+  </section>
+
+  <section class="sec"><h2>一般结论</h2><a href="prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a></section><section class="sec"><h2>所属主题</h2><a href="def.induction-restriction-representation.html">诱导表示与限制表示</a></section>
+<section class="sec notes"><h2>说明</h2><p>这里采用左诱导即平衡张量的约定（<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>）。Etingof §4.10 Thm 4.33 给的是函数模型即一般<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>的右<a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模">余诱导</a>的右伴随关系；其 Exercise (d),(e) 在有限群情形识别张量模型并给出本式。任意群不能无条件反转这个 Hom 关系；一般的右伴随见 <a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.html" title="余诱导模">余诱导模</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.en.html" title="subgroup"><span class="mx">$H\le G$</span></a> be a <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.en.html" title="subgroup">subgroup</a> of an arbitrary group <span class="mx">$G$</span>, let <span class="mx">$F$</span> be a field, let <span class="mx">$W$</span> be a left group module over <span class="mx">$F$</span> (with an action of <span class="mx">$H$</span>), and let <span class="mx">$V$</span> be a left group module over the same field (with an action of <span class="mx">$G$</span>). Induction is left adjoint to restriction:</p><div class="mx mx-d" data-mg-linked-tex="\href{def.representation-morphism.en.html}{\operatorname{Hom}_G}(\href{def.induction-restriction-representation.en.html}{\operatorname{Ind}_H^G W},V)\cong\href{def.representation-morphism.en.html}{\operatorname{Hom}_H}(W,\href{def.induction-restriction-representation.en.html}{\operatorname{Res}_H^G V})." data-mg-part-links="[{&quot;href&quot;:&quot;def.representation-morphism.en.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;},{&quot;href&quot;:&quot;def.induction-restriction-representation.en.html&quot;,&quot;target&quot;:&quot;def.induction-restriction-representation&quot;},{&quot;href&quot;:&quot;def.representation-morphism.en.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;},{&quot;href&quot;:&quot;def.induction-restriction-representation.en.html&quot;,&quot;target&quot;:&quot;def.induction-restriction-representation&quot;}]">$$\operatorname{Hom}_G(\operatorname{Ind}_H^G W,V)\cong\operatorname{Hom}_H(W,\operatorname{Res}_H^G V).$$</div><p>Here Hom denotes the space of <span class="mx">$F$</span>-linear intertwining maps. The isomorphism is natural contravariantly in <span class="mx">$W$</span> and covariantly in <span class="mx">$V$</span>: a given <span class="mx">$f$</span> corresponds to <a class="pn-xlink" data-xlink="prop.scalar-extension-adjunction" href="prop.scalar-extension-adjunction.en.html" title="Extension–Restriction Adjunction"><span class="mx">$w\mapsto f(1\otimes w)$</span></a>, and the inverse sends an equivariant map for <span class="mx">$H$</span> that is <span class="mx">$F$</span>-linear, denoted by <span class="mx">$u$</span>, to the linear extension of <a class="pn-xlink" data-xlink="prop.scalar-extension-adjunction" href="prop.scalar-extension-adjunction.en.html" title="Extension–Restriction Adjunction"><span class="mx">$g\otimes w\mapsto g u(w)$</span></a>. Neither finite index nor finite dimension is required.</p><h3>Notes <span class="abs-state">draft</span></h3><p>We use the convention of left induction, defined by the balanced tensor product (a left adjoint). Etingof §4.10, Theorem 4.33, gives the right adjunction for the function model, namely right coinduction for general groups; Exercises (d) and (e) identify the tensor model in the finite-group case and yield the displayed formula. For an arbitrary group this Hom relation cannot be reversed without further hypotheses; for the general right adjoint see <a class="pn-xlink" data-xlink="def.coinduced-module" href="def.coinduced-module.en.html" title="Coinduced module">Coinduced module</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.frobenius-reciprocity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a>、<a href="prop.group-ring-action.html">群模与群环模的对应</a>、<a href="def.induction-restriction-representation.html">诱导表示与限制表示</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.frobenius-reciprocity.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">沿群环包含特化标量扩张的伴随</div>
+<div data-conclusion="prop.frobenius-reciprocity"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群"><span class="mx">$H\le G$</span></a> 是任意<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，<span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<span class="mx">$W$</span> 是以 <span class="mx">$F$</span> 为系数的<a class="pn-xlink" data-xlink="def.g-module" href="def.g-module.html" title="群模">左群模</a>（群 <span class="mx">$H$</span> 作用），<span class="mx">$V$</span> 是以同一域为系数的左群模（群 <span class="mx">$G$</span> 作用）。<a class="pn-xlink" data-xlink="def.induction-restriction-representation" href="def.induction-restriction-representation.html" title="诱导表示与限制表示">诱导函子</a>是<a class="pn-xlink" data-xlink="def.induction-restriction-representation" href="def.induction-restriction-representation.html" title="诱导表示与限制表示">限制函子</a>的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>：</p><div class="mx mx-d" data-mg-linked-tex="\href{def.representation-morphism.html}{\operatorname{Hom}_G}(\href{def.induction-restriction-representation.html}{\operatorname{Ind}_H^G W},V)\cong\href{def.representation-morphism.html}{\operatorname{Hom}_H}(W,\href{def.induction-restriction-representation.html}{\operatorname{Res}_H^G V})." data-mg-part-links="[{&quot;href&quot;:&quot;def.representation-morphism.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;},{&quot;href&quot;:&quot;def.induction-restriction-representation.html&quot;,&quot;target&quot;:&quot;def.induction-restriction-representation&quot;},{&quot;href&quot;:&quot;def.representation-morphism.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;},{&quot;href&quot;:&quot;def.induction-restriction-representation.html&quot;,&quot;target&quot;:&quot;def.induction-restriction-representation&quot;}]">$$\operatorname{Hom}_G(\operatorname{Ind}_H^G W,V)\cong\operatorname{Hom}_H(W,\operatorname{Res}_H^G V).$$</div><p>这里的 Hom 是 <span class="mx">$F$</span>-线性<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织映射</a>空间；同构对 <span class="mx">$W$</span> 反变、对 <span class="mx">$V$</span> 协变，给定 <span class="mx">$f$</span> 的对应映射为 <a class="pn-xlink" data-xlink="prop.scalar-extension-adjunction" href="prop.scalar-extension-adjunction.html" title="标量扩张与限制互为伴随"><span class="mx">$w\mapsto f(1\otimes w)$</span></a>，逆把 <span class="mx">$H$</span>-等变的 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$u$</span> 送到 <a class="pn-xlink" data-xlink="prop.scalar-extension-adjunction" href="prop.scalar-extension-adjunction.html" title="标量扩张与限制互为伴随"><span class="mx">$g\otimes w\mapsto g u(w)$</span></a> 的线性延拓。不要求<a class="pn-xlink" data-xlink="def.subgroup-index" href="def.subgroup-index.html" title="子群指数">有限指数</a>或有限维。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.group-ring-action" href="prop.group-ring-action.html" title="群模与群环模的对应">群模与群环模的对应</a>，以 <span class="mx">$F$</span> 为系数的<a class="pn-xlink" data-xlink="def.g-module" href="def.g-module.html" title="群模">左群模</a>与含幺左<a class="pn-xlink" data-xlink="prop.group-ring-action" href="prop.group-ring-action.html" title="群模与群环模的对应">群环模</a>相对应，<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织映射</a>恰为相应模同态。取 <a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环"><span class="mx">$R=F[H]$</span></a>、<a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环"><span class="mx">$S=F[G]$</span></a>，<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>为群包含所诱导的含幺环同态。按<a class="pn-xlink" data-xlink="def.induction-restriction-representation" href="def.induction-restriction-representation.html" title="诱导表示与限制表示">诱导与限制的定义</a>，沿此同态的<a class="pn-xlink" data-xlink="def.scalar-extension" href="def.scalar-extension.html" title="标量扩张">标量扩张</a>和<a class="pn-xlink" data-xlink="def.scalar-restriction" href="def.scalar-restriction.html" title="标量限制">标量限制</a>正是所述两个<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。由 <a class="pn-xlink" data-xlink="prop.scalar-extension-adjunction" href="prop.scalar-extension-adjunction.html" title="标量扩张与限制互为伴随">标量扩张与限制互为伴随</a> 得所需<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a>及求值 <a class="pn-xlink" data-xlink="prop.scalar-extension-adjunction" href="prop.scalar-extension-adjunction.html" title="标量扩张与限制互为伴随"><span class="mx">$w\mapsto f(1\otimes w)$</span></a>。 逆对应的<a class="pn-xlink" data-xlink="prop.balanced-tensor-universal" href="prop.balanced-tensor-universal.html" title="平衡映射的万有性质">平衡映射</a>为 <span class="mx">$(x,w)\mapsto x u(w)$</span>。由于 <span class="mx">$u$</span> 是相应的 <span class="mx">$F$</span>-线性交织映射，它也是 <span class="mx">$F[H]$</span>-线性的，故对 <span class="mx">$h\in H$</span> 有 <span class="mx">$(xh)u(w)=x u(hw)$</span>，再按有限和线性延拓即对所有 <span class="mx">$F[H]$</span> 元素成立。所得张量映射是 <span class="mx">$F[G]$</span>-线性的，特别地把 <span class="mx">$g\otimes w$</span> 送到 <span class="mx">$g u(w)$</span>。原同构的自然性在群环模对应下保留；这两方向也都是 <span class="mx">$F$</span>-线性的，因而是所述交织空间的自然同构。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.21-frob-ind">
+  <div class="edge-line"><span class="edge-head"><a href="def.induction-restriction-representation.html">诱导表示与限制表示</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随的两端正是诱导与限制函子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-frob-adjoint">
+  <div class="edge-line"><span class="edge-head"><a href="def.adjoint.html">伴随函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个交织空间的自然同构刻画左伴随。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-frob-intertwiner">
+  <div class="edge-line"><span class="edge-head"><a href="def.representation-morphism.html">表示同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两边 Hom 都是相应群的线性交织映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-frob-gmodule">
+  <div class="edge-line"><span class="edge-head"><a href="def.g-module.html">群模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>输入输出取任意群在域上的左<a class="pn-xlink" data-xlink="def.g-module" href="def.g-module.html" title="群模">群模</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>P. Etingof et al., Introduction to representation theory, arXiv:0901.0827v5, §4.10, p. 56 Thm 4.33（右余诱导）, p. 57 Exercise (d),(e)（有限群张量模型与左伴随式）；本陈述在任意群、任意域下由既有一般标量扩张伴随特化。</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.group-representation.html">有限群表示</a><span class="lay">layer 11</span></li><li><a href="def.character.html">代数的特征标</a><span class="lay">layer 12</span></li><li><a href="def.dual-representation.html">对偶表示</a><span class="lay">layer 12</span></li><li><a href="def.representation-morphism.html">表示同态</a><span class="lay">layer 12</span></li><li><a href="def.subrepresentation.html">子表示</a><span class="lay">layer 12</span></li><li><a href="def.tensor-representation.html">张量积表示</a><span class="lay">layer 12</span></li><li><a href="def.direct-sum-representation.html">表示的直和</a><span class="lay">layer 13</span></li><li><a href="def.irreducible-representation.html">不可约表示</a><span class="lay">layer 13</span></li><li><a href="def.semisimple-representation.html">半单表示</a><span class="lay">layer 14</span></li><li><a href="ex.regular-representation.html">正则表示</a><span class="lay">layer 14</span></li><li><a href="prop.direct-sum-representation-universal.html">直和表示的泛性质</a><span class="lay">layer 14</span></li><li><a href="prop.group-algebra-representation.html">群表示与群代数的含幺表示</a><span class="lay">layer 15</span></li><li><a href="thm.semisimple-characterizations.html">半单表示的等价刻画</a><span class="lay">layer 15</span></li><li><a href="def.quotient-representation.html">商表示</a><span class="lay">layer 16</span></li><li><a href="def.exterior-power-representation.html">外平方表示</a><span class="lay">layer 17</span></li><li><a href="def.symmetric-power-representation.html">对称平方表示</a><span class="lay">layer 17</span></li><li><a href="def.induction-restriction-representation.html">诱导表示与限制表示</a><span class="lay">layer 18</span></li><li><a href="prop.quotient-representation-construction.html">商表示的良定义与投影</a><span class="lay">layer 22</span></li><li><a href="prop.semisimple-subquotient.html">半单表示的子与商</a><span class="lay">layer 23</span></li><li><a href="thm.maschke.html">Maschke 定理</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-representation-construction.html">张量积表示的良定义与函子性</a><span class="lay">layer 24</span></li><li><a href="cor.group-algebra-wedderburn.html">群代数的 Wedderburn 分解</a><span class="lay">layer 25</span></li><li><a href="cor.regular-character-decomposition.html">正则特征标的分解</a><span class="lay">layer 26</span></li><li><a href="thm.four-dimensional-division-quaternion.html">四维中心除代数是四元数代数</a><span class="lay">layer 26</span></li><li><a href="prop.algebra-character-laws.html">代数特征标的同构不变性与可加性</a><span class="lay">layer 31</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.frobenius-reciprocity">在星图里打开「Frobenius 互反性」</a>　·　
+      <a href="../browse/algebra.representation.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.frobenius-reciprocity.md">Markdown 原文</a>　·　
+      <a href="prop.frobenius-reciprocity.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.frobenius-reciprocity</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>区分可逆类与补零的类 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Dirichlet 特征标 ⟹ Dirichlet 特征标的完全积性。单位元作用为恒等映射，所以 χ(1)=1 。若 [a],[b] 均可逆，则 [ab] 可逆，群同态的乘法公式给出 χ(ab)=χ(a)χ(b) 。反过来，若 [ab] 有逆元 u ，则 [b]u 是 [a] 的逆…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.dirichlet-multiplicative.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.dirichlet-multiplicative</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dirichlet-multiplicative</code></p>
+  <h1>区分可逆类与补零的类</h1>
+  <p class="pf-rel big"><a href="../nodes/def.dirichlet-character.html">Dirichlet 特征标</a> <span class="op">⟹</span> <a href="../nodes/prop.dirichlet-multiplicative.html">Dirichlet 特征标的完全积性</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.dirichlet-character.html">Dirichlet 特征标</a> <span class="an-en" lang="en">Dirichlet character</span> <code>def.dirichlet-character</code>
+  <div class="an-stm"><p>固定<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n\ge1$</span>。记<a class="pn-xlink" data-xlink="prop.zmodn-units" href="../nodes/prop.zmodn-units.html" title="剩余类环的单位群">剩余类环的单位群</a>为 <span class="mx">$G=(\mathbb Z/n\mathbb Z)^\times$</span>，模 <span class="mx">$1$</span> 时取<a class="pn-xlink" data-xlink="ex.trivial-group" href="../nodes/ex.trivial-group.html" title="平凡群">平凡群</a>。模 <span class="mx">$n$</span> 的 <strong>Dirichlet 特征标</strong>来自 <span class="mx">$G$</span> 的一维复表示（<a class="pn-xlink" data-xlink="def.group-representation" href="../nodes/def.group-representation.html" title="有限群表示">有限群表示</a>）。在一维空间上，每个群元素都按一个非零标量作用，故可将表示写成<a class="pn-xlink" data-xlink="def.group-hom" href="../nodes/def.group-hom.html" title="群同态">群同态</a></p><div class="mx mx-d">$$\rho:G\longrightarrow\mathbb C^\times.$$</div><p>一阶矩阵的<a class="pn-xlink" data-xlink="def.trace" href="../nodes/def.trace.html" title="迹">迹</a>就是这个标量。将对应的<a class="pn-xlink" data-xlink="def.group-character" href="../nodes/def.group-character.html" title="群特征标">群特征标</a>在不可逆的<a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.html" title="剩余类环">剩余类</a>上补零，就得到整数上的函数</p><div class="mx mx-d" data-mg-linked-tex="\chi(a)=\begin{cases}\rho([a]),&amp;\href{../nodes/def.gcd.html}{\gcd(a,n)=1},\\0,&amp;\gcd(a,n)&gt;1.\end{cases}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.gcd.html&quot;,&quot;target&quot;:&quot;def.gcd&quot;}]">$$\chi(a)=\begin{cases}\rho([a]),&amp;\gcd(a,n)=1,\\0,&amp;\gcd(a,n)&gt;1.\end{cases}$$</div><p>平凡表示给出<strong>主特征标</strong> <span class="mx">$\chi_0$</span>，它在可逆类上恒为 <span class="mx">$1$</span>，在其余类上为零。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.dirichlet-multiplicative.html">Dirichlet 特征标的完全积性</a> <span class="an-en" lang="en">Complete multiplicativity of Dirichlet characters</span> <code>prop.dirichlet-multiplicative</code>
+  <div class="an-stm"><div data-conclusion="prop.dirichlet-multiplicative"><div lang="zh-CN"><p>模 <span class="mx">$n$</span> 的 <a class="pn-xlink" data-xlink="def.dirichlet-character" href="../nodes/def.dirichlet-character.html" title="Dirichlet 特征标">Dirichlet 特征标</a> <span class="mx">$\chi$</span> 满足 <span class="mx">$\chi(1)=1$</span> 且对所有<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$a,b$</span> 有 <span class="mx">$\chi(ab)=\chi(a)\chi(b)$</span>。因此它在正整数上<a class="pn-xlink" data-xlink="def.multiplicative-function" href="../nodes/def.multiplicative-function.html" title="积性函数">完全积性</a>。其非零值都是<a class="pn-xlink" data-xlink="def.roots-of-unity" href="../nodes/def.roots-of-unity.html" title="单位根">单位根</a>，故 <span class="mx">$|\chi(a)|\le1$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.dirichlet-multiplicative"><strong>Conclusion</strong><div lang="en"><p>A Dirichlet character <span class="mx">$\chi$</span> modulo <span class="mx">$n$</span> satisfies <span class="mx">$\chi(1)=1$</span> and <span class="mx">$\chi(ab)=\chi(a)\chi(b)$</span> for all integers <span class="mx">$a,b$</span>. It is therefore completely multiplicative on the positive integers. Its nonzero values are roots of unity, so <span class="mx">$|\chi(a)|\le1$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Separate units from the classes where the extension vanishes</h3><div class="proof" lang="en"><p>The identity acts by the identity map, so <span class="mx">$\chi(1)=1$</span>. If <span class="mx">$[a],[b]$</span> are units, then <span class="mx">$[ab]$</span> is a unit, and the homomorphism law gives <span class="mx">$\chi(ab)=\chi(a)\chi(b)$</span>. Conversely, if <span class="mx">$[ab]$</span> has inverse <span class="mx">$u$</span>, then <span class="mx">$[b]u$</span> is an inverse of <span class="mx">$[a]$</span> and <span class="mx">$[a]u$</span> is an inverse of <span class="mx">$[b]$</span>. Thus if either factor is a nonunit, so is the product, and both sides vanish.</p><p>If <span class="mx">$\chi(a)\ne0$</span>, then <span class="mx">$[a]$</span> belongs to the finite unit group. Two of its powers must coincide. Cancelling the lower power gives <span class="mx">$[a]^d=[1]$</span> for some <span class="mx">$d&gt;0$</span>. Thus <span class="mx">$\chi(a)^d=1$</span>, so <span class="mx">$|\chi(a)|=1$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>单位元作用为恒等映射，所以 <span class="mx">$\chi(1)=1$</span>。若 <span class="mx">$[a],[b]$</span> 均可逆，则 <span class="mx">$[ab]$</span> 可逆，<a class="pn-xlink" data-xlink="def.group-hom" href="../nodes/def.group-hom.html" title="群同态">群同态</a>的乘法公式给出 <span class="mx">$\chi(ab)=\chi(a)\chi(b)$</span>。反过来，若 <span class="mx">$[ab]$</span> 有逆元 <span class="mx">$u$</span>，则 <span class="mx">$[b]u$</span> 是 <span class="mx">$[a]$</span> 的逆元，<span class="mx">$[a]u$</span> 是 <span class="mx">$[b]$</span> 的逆元。因此任一因子不可逆时，乘积也不可逆，等式两边都为零。</p><p>若 <span class="mx">$\chi(a)\ne0$</span>，则 <span class="mx">$[a]$</span> 在有限<a class="pn-xlink" data-xlink="prop.zmodn-units" href="../nodes/prop.zmodn-units.html" title="剩余类环的单位群">单位群</a>中。它的幂必有重复，约去较低次幂得 <span class="mx">$[a]^d=[1]$</span>，其中 <span class="mx">$d&gt;0$</span>。于是 <span class="mx">$\chi(a)^d=1$</span>，故 <span class="mx">$|\chi(a)|=1$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dirichlet-multiplicative">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.dirichlet-multiplicative.html#e-imp.dirichlet-multiplicative">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dirichlet-multiplicative.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

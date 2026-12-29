@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.fourier-transform-convolution">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>f 与 g 的卷积的 Fourier 变换等于 f 的变换乘以 g 的变换（Fourier transform of a convolution） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f,g∈mathcal S(mathbb R) 。则对一切 ξ∈mathbb R ， fg(ξ)=hat f(ξ) hat g(ξ). 直接证明使用 Fubini 定理和平移公式。另一种证明从 Fourier 反演出发，先求出乘积的逆变换。 · English: Fourier transform of a convolution">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.fourier-transform-convolution.html">
+<link rel="alternate" type="text/markdown" href="thm.fourier-transform-convolution.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.fourier-transform-convolution.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.fourier-transform-convolution.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.fourier-transform-convolution.html">
+<link rel="alternate" hreflang="x-default" href="thm.fourier-transform-convolution.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="f 与 g 的卷积的 Fourier 变换等于 f 的变换乘以 g 的变换（Fourier transform of a convolution） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f,g∈mathcal S(mathbb R) 。则对一切 ξ∈mathbb R ， fg(ξ)=hat f(ξ) hat g(ξ). 直接证明使用 Fubini 定理和平移公式。另一种证明从 Fourier 反演出发，先求出乘积的逆变换。 · English: Fourier transform of a convolution">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.fourier-transform-convolution.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.fourier-transform-convolution.html#concept","name":"卷积的 Fourier 变换是变换之积","alternateName":"Fourier transform of a convolution","description":"设 f,g∈mathcal S(mathbb R) 。则对一切 ξ∈mathbb R ， fg(ξ)=hat f(ξ) hat g(ξ). 直接证明使用 Fubini 定理和平移公式。另一种证明从 Fourier 反演出发，先求出乘积的逆变换。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.fourier-transform-convolution.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 卷积定理, Fourier 变换, Fubini"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"Fourier 分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.fourier.html"},{"@type":"ListItem","position":4,"name":"卷积的 Fourier 变换是变换之积","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.fourier-transform-convolution.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.fourier.html">Fourier 分析</a><span class="sep">›</span><span aria-current="page">卷积的 Fourier 变换是变换之积</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.fourier-transform-convolution.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>卷积的 Fourier 变换是变换之积<span class="en" lang="en">Fourier transform of a convolution</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.fourier-transform-convolution">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.fourier-transform-convolution.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">f 与 g 的卷积的 Fourier 变换等于 f 的变换乘以 g 的变换</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 37</li><li>实变函数</li><li>Fourier 分析</li></ul>
+    <p class="idline"><code>thm.fourier-transform-convolution</code> · 定理 · 卷积定理 · Fourier 变换 · Fubini</p>
+    <p class="aka"><span class="aka-k">又称</span>Fourier transform of a convolution</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$f,g\in\mathcal S(\mathbb R)$</span>。则对一切 <span class="mx">$\xi\in\mathbb R$</span>，</p><div class="mx mx-d">$$\widehat{f*g}(\xi)=\hat f(\xi)\,\hat g(\xi).$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>直接证明使用 Fubini 定理和平移公式。另一种证明从 Fourier 反演出发，先求出乘积的逆变换。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$f,g\in\mathcal S(\mathbb R)$</span>. Then for all <span class="mx">$\xi\in\mathbb R$</span>,</p><div class="mx mx-d">$$\widehat{f*g}(\xi)=\hat f(\xi)\,\hat g(\xi).$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>The direct proof uses Fubini&#39;s theorem and the translation formula. Another proof starts with Fourier inversion and computes the inverse transform of the product first.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fourier-transform-convolution-fubini">
+  <div class="edge-line"><span class="edge-head"><a href="prop.convolution-schwartz-closed.html">Schwartz 函数的卷积仍是 Schwartz 函数</a>、<a href="thm.tonelli.html">Tonelli 定理</a>、<a href="thm.fubini-tonelli.html">Fubini 定理</a>、<a href="lem.schwartz-integrable-bounded.html">Schwartz 函数有界且可积</a>、<a href="prop.fourier-affine-modulation.html">平移、伸缩与调制的联合 Fourier 公式</a>、<a href="lem.integral-affine-real-line.html">全实轴上的仿射换元</a>、<a href="cor.continuous-measurable.html">连续 ⟹ Borel 可测</a>、<a href="cor.borel-product.html">可数积的 Borel 代数</a>、<a href="prop.complex-exp-polar.html">复指数的极坐标表示与周期</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.fourier-transform-convolution-fubini.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由绝对可积性换序，再用平移公式</div>
+<div data-conclusion="thm.fourier-transform-convolution"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f,g\in\mathcal S(\mathbb R)$</span>。则对一切 <span class="mx">$\xi\in\mathbb R$</span>，</p><div class="mx mx-d">$$\widehat{f*g}(\xi)=\hat f(\xi)\,\hat g(\xi).$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.convolution-schwartz-closed" href="prop.convolution-schwartz-closed.html" title="Schwartz 函数的卷积仍是 Schwartz 函数">Schwartz 函数的卷积仍是 Schwartz 函数</a>，卷积属于 <a class="pn-xlink" data-xlink="def.schwartz-space" href="def.schwartz-space.html" title="Schwartz 空间">Schwartz 空间</a>，其 Fourier 变换在每个频率上都有定义。固定频率 <span class="mx">$\xi$</span>，考虑连续函数 <span class="mx">$H(x,t)=f(t)g(x-t)e^{-2\pi ix\xi}$</span>。由 <a class="pn-xlink" data-xlink="cor.continuous-measurable" href="cor.continuous-measurable.html" title="连续 ⟹ Borel 可测">连续 ⟹ Borel 可测</a>，<span class="mx">$H$</span> 是 Borel 可测的。由 <a class="pn-xlink" data-xlink="cor.borel-product" href="cor.borel-product.html" title="可数积的 Borel 代数">可数积的 Borel 代数</a>（其余因子取单点空间），平面 Borel 集属于两个 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">Lebesgue 可测空间</a>的积 <span class="mx">$\sigma$</span> 代数。实直线上的 Lebesgue 测度是 <span class="mx">$\sigma$</span> 有限的。由 <a class="pn-xlink" data-xlink="prop.complex-exp-polar" href="prop.complex-exp-polar.html" title="复指数的极坐标表示与周期">复指数的极坐标表示与周期</a>，指数因子的模为 <span class="mx">$1$</span>。用 <a class="pn-xlink" data-xlink="thm.tonelli" href="thm.tonelli.html" title="Tonelli 定理">Tonelli 定理</a> 得</p><div class="mx mx-d">$$\iint |H(x,t)|\,dx\,dt=\int |f(t)|\left(\int |g(x-t)|\,dx\right)dt=\|f\|_1\|g\|_1&lt;\infty.$$</div><p>其中换元由 <a class="pn-xlink" data-xlink="lem.integral-affine-real-line" href="lem.integral-affine-real-line.html" title="全实轴上的仿射换元">全实轴上的仿射换元</a> 对 <span class="mx">$g$</span> 取 <span class="mx">$a=1,b=-t$</span> 得到，两个范数有限由 <a class="pn-xlink" data-xlink="lem.schwartz-integrable-bounded" href="lem.schwartz-integrable-bounded.html" title="Schwartz 函数有界且可积">Schwartz 函数有界且可积</a> 保证。</p><p>由 Fubini 定理交换次序。内层是 <span class="mx">$g(\cdot-t)$</span> 的 Fourier 变换，由 <a class="pn-xlink" data-xlink="prop.fourier-affine-modulation" href="prop.fourier-affine-modulation.html" title="平移、伸缩与调制的联合 Fourier 公式">平移、伸缩与调制的联合 Fourier 公式</a> 取 <span class="mx">$a=1,b=-t,c=0$</span>，</p><div class="mx mx-d">$$\widehat{f*g}(\xi)=\int f(t)\left(\int g(x-t)e^{-2\pi ix\xi}\,dx\right)dt
+=\int f(t)e^{-2\pi it\xi}\hat g(\xi)\,dt=\hat f(\xi)\hat g(\xi).$$</div></div>
+  
+</li>
+<li class="edge" data-kind="derived" id="e-imp.fourier-transform-convolution">
+  <div class="edge-line"><span class="edge-head"><a href="def.fourier-transform-schwartz.html">Schwartz 函数的 Fourier 变换</a>、<a href="def.convolution.html">Schwartz 函数的卷积</a>、<a href="cor.fourier-transform-automorphism-schwartz.html">Fourier 变换是 Schwartz 空间的自同构</a>、<a href="prop.fourier-multiplication-formula.html">Fourier 变换的双线性配对公式（乘法公式）</a>、<a href="prop.schwartz-closed-translation-dilation-modulation.html">Schwartz 空间对平移、伸缩与调制封闭</a>、<a href="prop.schwartz-pointwise-algebra.html">Schwartz 空间对线性组合、逐点乘积与共轭封闭</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推论</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.fourier-transform-convolution.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由调制与乘法公式得到卷积的反演表达，再用 Fourier 自同构</div>
+<div data-conclusion="thm.fourier-transform-convolution"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f,g\in\mathcal S(\mathbb R)$</span>。则对一切 <span class="mx">$\xi\in\mathbb R$</span>，</p><div class="mx mx-d">$$\widehat{f*g}(\xi)=\hat f(\xi)\,\hat g(\xi).$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="cor.fourier-transform-automorphism-schwartz" href="cor.fourier-transform-automorphism-schwartz.html" title="Fourier 变换是 Schwartz 空间的自同构">Fourier 变换是 Schwartz 空间的自同构</a>，<span class="mx">$\hat f,\hat g\in\mathcal S$</span> 且 <span class="mx">$\mathcal F^*$</span> 是 <span class="mx">$\mathcal F$</span> 的逆。令 <span class="mx">$u=\hat f\hat g$</span>。由 <a class="pn-xlink" data-xlink="prop.schwartz-pointwise-algebra" href="prop.schwartz-pointwise-algebra.html" title="Schwartz 空间对线性组合、逐点乘积与共轭封闭">Schwartz 空间对线性组合、逐点乘积与共轭封闭</a>，<span class="mx">$u\in\mathcal S$</span>。</p><p>固定 <span class="mx">$x$</span>，由 <a class="pn-xlink" data-xlink="prop.schwartz-closed-translation-dilation-modulation" href="prop.schwartz-closed-translation-dilation-modulation.html" title="Schwartz 空间对平移、伸缩与调制封闭">Schwartz 空间对平移、伸缩与调制封闭</a>，<span class="mx">$h_x(\xi)=e^{2\pi ix\xi}\hat g(\xi)$</span> 属于 <span class="mx">$\mathcal S$</span>。由 <a class="pn-xlink" data-xlink="def.fourier-transform-schwartz" href="def.fourier-transform-schwartz.html" title="Schwartz 函数的 Fourier 变换">Schwartz 函数的 Fourier 变换</a>，</p><div class="mx mx-d">$$\widehat{h_x}(t)=(\mathcal F^*\hat g)(x-t)=g(x-t).$$</div><p>因此按 <a class="pn-xlink" data-xlink="def.convolution" href="def.convolution.html" title="Schwartz 函数的卷积">Schwartz 函数的卷积</a> 和 <a class="pn-xlink" data-xlink="prop.fourier-multiplication-formula" href="prop.fourier-multiplication-formula.html" title="Fourier 变换的双线性配对公式（乘法公式）">Fourier 变换的双线性配对公式（乘法公式）</a>，</p><div class="mx mx-d">$$(f*g)(x)=\int f(t)\widehat{h_x}(t)\,dt=\int\hat f(\xi)h_x(\xi)\,d\xi=(\mathcal F^*u)(x).$$</div><p>乘法公式已保证两侧绝对收敛。于是 <span class="mx">$f*g\in\mathcal S$</span>，施以 <span class="mx">$\mathcal F$</span> 即得 <span class="mx">$\widehat{f*g}=u$</span>。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.fourier-transform-schwartz-fourier-transform-convolution">
+  <div class="edge-line"><span class="edge-head"><a href="def.fourier-transform-schwartz.html">Schwartz 函数的 Fourier 变换</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对卷积和两个因子采用同一负号指数核，等式两边在同一频率上取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.convolution-fourier-transform-convolution">
+  <div class="edge-line"><span class="edge-head"><a href="def.convolution.html">Schwartz 函数的卷积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先对两个函数作卷积，再对所得函数作 Fourier 变换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.schwartz-to-transform-convolution">
+  <div class="edge-line"><span class="edge-head"><a href="def.schwartz-space.html">Schwartz 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>卷积的两个因子都取自 <a class="pn-xlink" data-xlink="def.schwartz-space" href="def.schwartz-space.html" title="Schwartz 空间">Schwartz 空间</a>，因而可以对它们及其卷积作变换。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>E. M. Stein and R. Shakarchi, Fourier Analysis: An Introduction, Ch. 5, Proposition 1.11(iii), pp. 142–143</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">34 个</span></h2><ul class="sibs"><li><a href="def.schwartz-space.html">Schwartz 空间</a><span class="lay">layer 25</span></li><li><a href="def.convolution.html">Schwartz 函数的卷积</a><span class="lay">layer 26</span></li><li><a href="def.fourier-transform-schwartz.html">Schwartz 函数的 Fourier 变换</a><span class="lay">layer 26</span></li><li><a href="prop.schwartz-closed-derivative-x.html">Schwartz 空间对求导与乘 x 封闭</a><span class="lay">layer 28</span></li><li><a href="prop.schwartz-pointwise-algebra.html">Schwartz 空间对线性组合、逐点乘积与共轭封闭</a><span class="lay">layer 28</span></li><li><a href="lem.schwartz-integrable-bounded.html">Schwartz 函数有界且可积</a><span class="lay">layer 32</span></li><li><a href="prop.moderate-decrease-integrable.html">二次下降函数的广义积分</a><span class="lay">layer 32</span></li><li><a href="prop.schwartz-closed-translation-dilation-modulation.html">Schwartz 空间对平移、伸缩与调制封闭</a><span class="lay">layer 33</span></li><li><a href="prop.schwartz-inner-product.html">Schwartz 空间的内积</a><span class="lay">layer 33</span></li><li><a href="lem.integral-affine-real-line.html">全实轴上的仿射换元</a><span class="lay">layer 34</span></li><li><a href="lem.schwartz-integration-by-parts.html">Schwartz 函数在全实轴上的分部积分</a><span class="lay">layer 34</span></li><li><a href="prop.convolution-well-defined.html">卷积良定</a><span class="lay">layer 34</span></li><li><a href="prop.fourier-transform-well-defined.html">Schwartz 函数的 Fourier 积分良定</a><span class="lay">layer 34</span></li><li><a href="prop.convolution-schwartz-closed.html">Schwartz 函数的卷积仍是 Schwartz 函数</a><span class="lay">layer 35</span></li><li><a href="prop.fourier-affine-modulation.html">平移、伸缩与调制的联合 Fourier 公式</a><span class="lay">layer 35</span></li><li><a href="prop.schwartz-position-derivative.html">Schwartz 函数的位置与导数范数估计</a><span class="lay">layer 35</span></li><li><a href="prop.gaussian-schwartz.html">Gauss 函数属于 Schwartz 空间</a><span class="lay">layer 36</span></li><li><a href="lem.planar-divergence-c1.html">正则连续可导边界的平面散度公式</a><span class="lay">layer 37</span></li><li><a href="prop.fourier-multiplication-formula.html">Fourier 变换的双线性配对公式（乘法公式）</a><span class="lay">layer 37</span></li><li><a href="prop.fourier-transform-rules.html">Fourier 变换的运算规则</a><span class="lay">layer 37</span></li><li><a href="prop.schwartz-periodization.html">Schwartz 函数的周期化与整数频率采样</a><span class="lay">layer 38</span></li><li><a href="thm.fourier-transform-schwartz-to-schwartz.html">Fourier 变换把 Schwartz 空间映到自身</a><span class="lay">layer 38</span></li><li><a href="prop.gaussian-integral.html">Gauss 积分</a><span class="lay">layer 39</span></li><li><a href="thm.gaussian-fixed-by-fourier.html">Gauss 函数的 Fourier 自对偶</a><span class="lay">layer 40</span></li><li><a href="cor.gaussian-kernel-fourier.html">Gauss 核的 Fourier 变换</a><span class="lay">layer 41</span></li><li><a href="thm.poisson-summation-schwartz.html">Poisson 求和公式</a><span class="lay">layer 41</span></li><li><a href="prop.fourier-gaussian-regularization.html">Gauss 卷积的频率积分公式</a><span class="lay">layer 42</span></li><li><a href="thm.gaussian-kernels-good.html">Gauss 核是好核</a><span class="lay">layer 42</span></li><li><a href="cor.approximate-identity-schwartz.html">Gauss 核卷积的一致逼近</a><span class="lay">layer 43</span></li><li><a href="thm.fourier-inversion.html">Fourier 反演公式</a><span class="lay">layer 44</span></li><li><a href="cor.fourier-transform-automorphism-schwartz.html">Fourier 变换是 Schwartz 空间的自同构</a><span class="lay">layer 45</span></li><li><a href="thm.plancherel-schwartz.html">Schwartz 空间上的 Plancherel 公式</a><span class="lay">layer 46</span></li><li><a href="thm.heisenberg-uncertainty.html">Heisenberg 不确定性不等式</a><span class="lay">layer 47</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.fourier-transform-convolution">在星图里打开「卷积的 Fourier 变换是变换之积」</a>　·　
+      <a href="../browse/analysis.fourier.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.fourier-transform-convolution.md">Markdown 原文</a>　·　
+      <a href="thm.fourier-transform-convolution.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.fourier-transform-convolution</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

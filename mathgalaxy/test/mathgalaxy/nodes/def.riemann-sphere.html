@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="def.riemann-sphere">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>扩充复平面：把 \infty 补进来，并用球极投影给出模型（Riemann sphere） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在复平面上添一个点 ∞ ，得到扩充复平面 mathbb C=mathbb C∪{∞} 。有限点沿用通常邻域基， ∞ 处取邻域基 UR={∞}∪{z∈mathbb C:|z|R} ， R0 。有限部分用坐标 z ，去掉 0 后用坐标 1/z ，约定 1/∞=0 。 令 N=(0,0,1) 为单位球面 S^2 的北极… · English: Riemann sphere">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.riemann-sphere.html">
+<link rel="alternate" type="text/markdown" href="def.riemann-sphere.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.riemann-sphere.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.riemann-sphere.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.riemann-sphere.html">
+<link rel="alternate" hreflang="x-default" href="def.riemann-sphere.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="扩充复平面：把 \infty 补进来，并用球极投影给出模型（Riemann sphere） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在复平面上添一个点 ∞ ，得到扩充复平面 mathbb C=mathbb C∪{∞} 。有限点沿用通常邻域基， ∞ 处取邻域基 UR={∞}∪{z∈mathbb C:|z|R} ， R0 。有限部分用坐标 z ，去掉 0 后用坐标 1/z ，约定 1/∞=0 。 令 N=(0,0,1) 为单位球面 S^2 的北极… · English: Riemann sphere">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.riemann-sphere.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3E7FB8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.riemann-sphere.html#concept","name":"扩充复平面与球极投影","alternateName":"Riemann sphere","description":"在复平面上添一个点 ∞ ，得到扩充复平面 mathbb C=mathbb C∪{∞} 。有限点沿用通常邻域基， ∞ 处取邻域基 UR={∞}∪{z∈mathbb C:|z|R} ， R0 。有限部分用坐标 z ，去掉 0 后用坐标 1/z ，约定 1/∞=0 。 令 N=(0,0,1) 为单位球面 S^2 的北极…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.riemann-sphere.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.riemann-sphere","keywords":"复变函数, 扩充复平面, 球极投影, Riemann 球"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"复变函数基础","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html"},{"@type":"ListItem","position":4,"name":"扩充复平面与球极投影","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.riemann-sphere.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#3E7FB8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html">复变函数基础</a><span class="sep">›</span><span aria-current="page">扩充复平面与球极投影</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.riemann-sphere.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>扩充复平面与球极投影<span class="en" lang="en">Riemann sphere</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.riemann-sphere">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.riemann-sphere.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">扩充复平面：把 <span class="mx">$\infty$</span> 补进来，并用球极投影给出模型</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 20</li><li>复变函数</li><li>复变函数基础</li></ul>
+    <p class="idline"><code>def.riemann-sphere</code> · 复变函数 · 扩充复平面 · 球极投影 · Riemann 球</p>
+    <p class="aka"><span class="aka-k">又称</span>黎曼球面<span class="aka-s">·</span>Riemann sphere<span class="aka-s">·</span>扩充平面<span class="aka-s">·</span>复射影直线</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>在复平面上添一个点 <span class="mx">$\infty$</span>，得到<strong>扩充复平面</strong> <span class="mx">$\widehat{\mathbb C}=\mathbb C\cup\{\infty\}$</span>。有限点沿用通常<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>，<span class="mx">$\infty$</span> 处取邻域基 <span class="mx">$U_R=\{\infty\}\cup\{z\in\mathbb C:|z|&gt;R\}$</span>，<span class="mx">$R&gt;0$</span>。有限部分用坐标 <span class="mx">$z$</span>，去掉 <span class="mx">$0$</span> 后用坐标 <span class="mx">$1/z$</span>，约定 <span class="mx">$1/\infty=0$</span>。</p><p>令 <span class="mx">$N=(0,0,1)$</span> 为单位球面 <span class="mx">$S^2$</span> 的北极。定义<strong>球极投影</strong> <span class="mx">$\pi:S^2\to\widehat{\mathbb C}$</span> 为</p><div class="mx mx-d">$$\pi(N)=\infty,\qquad \pi(x,y,w)=\frac{x+iy}{1-w}\quad(w\ne1).$$</div>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.stereographic-homeomorphism.html">球极投影是同胚</a> · <a href="prop.stereographic-circle.html">球极投影保圆且共形</a> · <a href="prop.extended-plane-compact.html">扩充复平面是紧的</a></section>
+<section class="sec notes"><h2>说明</h2><p>从北极向球面上另一点作直线，它与赤道平面的交点给出投影坐标。<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">逆映射</a>见 <a class="pn-xlink" data-xlink="prop.stereographic-homeomorphism" href="prop.stereographic-homeomorphism.html" title="球极投影是同胚">球极投影是同胚</a>，圆和直线的对应见 <a class="pn-xlink" data-xlink="prop.stereographic-circle" href="prop.stereographic-circle.html" title="球极投影保圆且共形">球极投影保圆且共形</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Adjoin a point <span class="mx">$\infty$</span> to the complex plane to obtain the <strong>extended complex plane</strong> <span class="mx">$\widehat{\mathbb C}=\mathbb C\cup\{\infty\}$</span>. At finite points retain the usual neighborhood basis; at <span class="mx">$\infty$</span> take the basis <span class="mx">$U_R=\{\infty\}\cup\{z\in\mathbb C:|z|&gt;R\}$</span>, <span class="mx">$R&gt;0$</span>. Use coordinate <span class="mx">$z$</span> on the finite part; after removing <span class="mx">$0$</span> use coordinate <span class="mx">$1/z$</span> with the convention <span class="mx">$1/\infty=0$</span>.</p><p>Let <span class="mx">$N=(0,0,1)$</span> be the north pole of the unit sphere <span class="mx">$S^2$</span>. Define <strong>stereographic projection</strong> <span class="mx">$\pi:S^2\to\widehat{\mathbb C}$</span> by</p><div class="mx mx-d">$$\pi(N)=\infty,\qquad \pi(x,y,w)=\frac{x+iy}{1-w}\quad(w\ne1).$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>Draw a line from the north pole through another point on the sphere; its intersection with the equatorial plane gives the projection coordinate. For the inverse map see <a class="pn-xlink" data-xlink="prop.stereographic-homeomorphism" href="prop.stereographic-homeomorphism.en.html" title="Stereographic projection is a homeomorphism">Stereographic projection is a homeomorphism</a> and for correspondence of circles and lines see <a class="pn-xlink" data-xlink="prop.stereographic-circle" href="prop.stereographic-circle.en.html" title="stereographic projection">stereographic projection</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-e105.implication">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.topology-base.html">基与子基</a> <span class="plus">+</span> <a href="def.homeomorphism.html">同胚</a> <span class="plus">+</span> <a href="prop.set-distributive-laws.html">并与交的分配律</a> <span class="arrow">⟹</span> <a href="prop.stereographic-homeomorphism.html">球极投影是同胚</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/e105.implication.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">外部邻域基与球极投影的同胚性</div>
+<div data-conclusion="prop.stereographic-homeomorphism"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.riemann-sphere" href="def.riemann-sphere.html" title="扩充复平面与球极投影">扩充复平面</a>的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>约定确定一个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑</a>。<a class="pn-xlink" data-xlink="def.riemann-sphere" href="def.riemann-sphere.html" title="扩充复平面与球极投影">球极投影</a> <a class="pn-xlink" data-xlink="def.riemann-sphere" href="def.riemann-sphere.html" title="扩充复平面与球极投影"><span class="mx">$\pi:S^2\to\widehat{\mathbb C}$</span></a> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，其<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">逆映射</a> <span class="mx">$\sigma$</span> 满足 <span class="mx">$\sigma(\infty)=N$</span>，且对 <span class="mx">$z=u+iv$</span> 有</p><div class="mx mx-d">$$\sigma(z)=\left(\frac{2u}{1+|z|^2},\frac{2v}{1+|z|^2},\frac{|z|^2-1}{1+|z|^2}\right).$$</div></div></div>
+  <div class="proof"><p>在 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a> 外添一个新点 <span class="mx">$\infty$</span>。令 <a class="pn-xlink" data-xlink="def.riemann-sphere" href="def.riemann-sphere.html" title="扩充复平面与球极投影"><span class="mx">$U_R=\{\infty\}\cup\{z\in\mathbb C:|z|&gt;R\}$</span></a>，其中 <span class="mx">$R&gt;0$</span>。平面的通常<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>与所有 <span class="mx">$U_R$</span> 覆盖扩充平面。两个通常开集的交仍开，<span class="mx">$U_R\cap U_S=U_{\max(R,S)}$</span>，通常开集 <span class="mx">$V$</span> 与 <span class="mx">$U_R$</span> 的交是平面开集 <span class="mx">$V\cap\{|z|&gt;R\}$</span>。因此这些集合的任意并构成<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑</a>：空并和全体之并给<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>和全空间，任意并仍为这类并，有限交由<a class="pn-xlink" data-xlink="prop.set-distributive-laws" href="prop.set-distributive-laws.html" title="并与交的分配律">分配律</a>化为<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">基元素</a>的交之并。</p><p>记题中的<a class="pn-xlink" data-xlink="def.riemann-sphere" href="def.riemann-sphere.html" title="扩充复平面与球极投影">逆球极投影</a>为 <span class="mx">$\sigma:\widehat{\mathbb C}\to S^2$</span>。设 <span class="mx">$r=|z|$</span>。由 <span class="mx">$4r^2+(r^2-1)^2=(1+r^2)^2$</span>，有限点的像在球面上且不为北极 <span class="mx">$N$</span>。若 <span class="mx">$(x,y,w)\in S^2\setminus\{N\}$</span>，则 <span class="mx">$z=(x+iy)/(1-w)$</span> 满足 <span class="mx">$|z|^2=(1+w)/(1-w)$</span>，代回即得原球面点；反向代入也还原 <span class="mx">$z$</span>。再令 <span class="mx">$\sigma(\infty)=N$</span>，便是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。两方向的有理式在分母非零的开集上连续。</p><p>余下两点由同一等式处理：</p><div class="mx mx-d">$$\|\sigma(z)-N\|^2=2(1-w)=\frac4{1+|z|^2}.$$</div><p>因此 <span class="mx">$\sigma(U_R)=S^2\cap B(N,2/\sqrt{1+R^2})$</span>。半径随 <span class="mx">$R&gt;0$</span> 取遍 <span class="mx">$(0,2)$</span>，所以这两族<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>一一对应。这同时证明 <span class="mx">$\sigma$</span> 在 <span class="mx">$\infty$</span> 处及其逆在 <span class="mx">$N$</span> 处连续。</p></div>
+  <div class="edge-note"><p>无穷远点的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都包含某个基本邻域，未必本身就是圆盘的外部加上无穷远点。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.hyperelliptic-genus">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.riemann-hurwitz.html">Riemann–Hurwitz 公式</a> <span class="plus">+</span> <a href="prop.stereographic-homeomorphism.html">球极投影是同胚</a> <span class="plus">+</span> <a href="ex.sphere.html">球面 S²</a> <span class="plus">+</span> <a href="thm.inverse-function.html">逆映射定理</a> <span class="plus">+</span> <a href="cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="plus">+</span> <a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a> <span class="arrow">⟹</span> <a href="ex.hyperelliptic-genus.html">超椭圆曲线的亏格</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.hyperelliptic-genus.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐点确定双层覆盖的分歧，检查无穷远处</div>
+<div data-conclusion="ex.hyperelliptic-genus"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$g\ge2$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>，<span class="mx">$a_1,\ldots,a_{2g+2}$</span> 为两两不同的<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>。仿射曲线</p><div class="mx mx-d">$$y^2=\prod_{i=1}^{2g+2}(x-a_i)$$</div><p>在无穷远补上两个<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">非分歧点</a>，得到<a class="pn-xlink" data-xlink="def.genus" href="def.genus.html" title="亏格">亏格</a>为 <span class="mx">$g$</span> 的紧连通 <a class="pn-xlink" data-xlink="def.riemann-surface" href="def.riemann-surface.html" title="Riemann 曲面">Riemann 面</a>。坐标 <span class="mx">$x$</span> 给出到 <a class="pn-xlink" data-xlink="def.riemann-sphere" href="def.riemann-sphere.html" title="扩充复平面与球极投影">Riemann 球面</a>的二次<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">分支覆盖</a>。</p></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.riemann-surface" href="def.riemann-surface.html" title="Riemann 曲面">局部坐标</a>。</strong> 记右端为 <span class="mx">$P(x)$</span>。在 <span class="mx">$P(x)\ne0$</span> 处，用平方映射的<a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.html" title="双全纯映射">局部全纯逆</a>取两支，<span class="mx">$x$</span> 是局部坐标。在 <span class="mx">$a_i$</span> 处 <span class="mx">$P'(a_i)\ne0$</span>，故 <span class="mx">$P$</span> 在 <span class="mx">$a_i$</span> 附近有局部全纯逆 <span class="mx">$h$</span>。映射 <span class="mx">$y\mapsto(h(y^2),y)$</span> 与取第二坐标互逆，所以可用 <span class="mx">$y$</span> 作坐标。取靶坐标 <span class="mx">$P(x)$</span> 时投影为 <span class="mx">$y\mapsto y^2$</span>。这里非零<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复导数</a>给出可逆实微分，<a class="pn-xlink" data-xlink="thm.inverse-function" href="thm.inverse-function.html" title="逆映射定理">逆映射定理</a> 所得局部逆的微分复线性，故逆全纯。在两类图的交叠处，换图分别由 <span class="mx">$x=h(y^2)$</span> 和 <span class="mx">$y$</span> 的局部平方根表达式给出，因而<a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.html" title="双全纯映射">双全纯</a>。</p><p><strong>无穷远。</strong> 用 <span class="mx">$t=1/x$</span>、<span class="mx">$v=yt^{g+1}$</span> 粘合第二张方程</p><div class="mx mx-d">$$v^2=\prod_i(1-a_it).$$</div><p>在 <span class="mx">$t=0$</span> 得 <span class="mx">$v=\pm1$</span>，两点都以 <span class="mx">$t$</span> 为局部坐标。靶空间用 <a class="pn-xlink" data-xlink="def.riemann-sphere" href="def.riemann-sphere.html" title="扩充复平面与球极投影">扩充复平面与球极投影</a> 的两张坐标卡。两片按给定双全纯变换粘合，异纤维可由底空间分离，同一纤维的不同点都落在同一张仿射方程所在的豪斯多夫空间中，故也可分离，两片的可数基合给可数基。<span class="mx">$|x|\le1$</span> 和 <span class="mx">$|t|\le1$</span> 的原像各自在对应方程中闭且有界，由 <a class="pn-xlink" data-xlink="cor.heine-borel" href="cor.heine-borel.html" title="有界闭 ⟺ 紧（ℝⁿ）">有界闭 ⟺ 紧（ℝⁿ）</a>，两紧集覆盖整个曲面。</p><p>曲面<a class="pn-xlink" data-xlink="def.locally-path-connected" href="def.locally-path-connected.html" title="局部道路连通">局部道路连通</a>，故每个<a class="pn-xlink" data-xlink="prop.connected-components" href="prop.connected-components.html" title="连通分量的极大性与划分">连通分支</a>开且闭，投影由局部模型可知是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>，由 <a class="pn-xlink" data-xlink="prop.compact-hausdorff-closed-map" href="prop.compact-hausdorff-closed-map.html" title="紧空间到 Hausdorff 空间的闭映射">紧空间到 Hausdorff 空间的闭映射</a> 它也是<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>，每个分支的像既开又闭，必为整个球面。<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">分支值</a> <span class="mx">$a_1$</span> 上只有一个点，所以曲面连通。复平面上的非分支值各有两个原像，故<a class="pn-xlink" data-xlink="def.branched-cover" href="def.branched-cover.html" title="分支覆盖">次数</a>为二。每个 <span class="mx">$a_i$</span> 上有一个<a class="pn-xlink" data-xlink="def.ramification-index" href="def.ramification-index.html" title="分歧指数">分歧指数</a>为二的点，其他点的指数都是一，<a class="pn-xlink" data-xlink="thm.riemann-hurwitz" href="thm.riemann-hurwitz.html" title="Riemann–Hurwitz 公式">总分歧度</a>为 <span class="mx">$2g+2$</span>。由 <a class="pn-xlink" data-xlink="prop.stereographic-homeomorphism" href="prop.stereographic-homeomorphism.html" title="球极投影是同胚">球极投影是同胚</a>，靶空间与二维球面同胚。同胚及其逆诱导互逆的一阶同调映射，故两者的<a class="pn-xlink" data-xlink="def.genus" href="def.genus.html" title="亏格">亏格</a>相同，由 <a class="pn-xlink" data-xlink="ex.sphere" href="ex.sphere.html" title="球面 S²">球面 S²</a> 知其亏格为零。代入 <a class="pn-xlink" data-xlink="thm.riemann-hurwitz" href="thm.riemann-hurwitz.html" title="Riemann–Hurwitz 公式">Riemann–Hurwitz 公式</a>，<span class="mx">$2g_Y-2=2(-2)+(2g+2)=2g-2$</span>，故 <span class="mx">$g_Y=g$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">22</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.riemann-sphere-for-sphere-automorphisms">
+  <div class="edge-line"><span class="edge-head"><a href="thm.sphere-automorphisms.html">Riemann 球面的全纯自同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把无穷远点纳入定义域和像域，分式的极点由此也有确定的像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemann-sphere-to-residue-sum-sphere">
+  <div class="edge-line"><span class="edge-head"><a href="prop.residue-sum-sphere.html">有限点与无穷远点的留数和</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>补上无穷远点后，大圆外部也可用倒数坐标作为一个点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>来处理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemann-sphere-to-sphere-meromorphic-rational">
+  <div class="edge-line"><span class="edge-head"><a href="prop.sphere-meromorphic-rational.html">Riemann 球面上的亚纯函数恰为有理函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在球面的无穷远点改用倒数坐标判断函数的奇性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-to-montel-omitted-values">
+  <div class="edge-line"><span class="edge-head"><a href="thm.montel-omitted-values.html">Montel 漏值判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一致趋于无穷远要求函数值在给定紧集上最终全部落入无穷远点的任意指定<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-circle-three-points">
+  <div class="edge-line"><span class="edge-head"><a href="prop.generalized-circle-three-points.html">三点决定广义圆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>三点取自扩充复平面，其中一点可以是无穷远点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mobius-biholomorphic-sphere">
+  <div class="edge-line"><span class="edge-head"><a href="prop.mobius-biholomorphic.html">分式线性变换的球面全纯性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>无穷远点附近的全纯性、导数和夹角都用坐标 <span class="mx">$1/z$</span> 表示。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-to-cross-ratio-real">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>四点取自扩充复平面，其中一点可以是无穷远点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-to-mobius-classification">
+  <div class="edge-line"><span class="edge-head"><a href="prop.mobius-classification.html">分式线性变换的分类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在扩充复平面上统计不动点，无穷远点也可能是不动点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemann-sphere-for-generalized-circle">
+  <div class="edge-line"><span class="edge-head"><a href="def.generalized-circle.html">广义圆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>普通直线在球面上补入同一个无穷远点后成为闭合的圆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemann-sphere-to-mobius-three-points">
+  <div class="edge-line"><span class="edge-head"><a href="prop.mobius-three-points.html">三点决定分式线性变换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两组三点都允许含无穷远点，归一化时可把其中一点送到它。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemann-sphere-to-mobius-circle">
+  <div class="edge-line"><span class="edge-head"><a href="prop.mobius-circle.html">保圆性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用球面解释极点的像，<a class="pn-xlink" data-xlink="def.generalized-circle" href="def.generalized-circle.html" title="广义圆">广义圆</a>在该处也有确定的像点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemann-sphere-to-symmetric-point">
+  <div class="edge-line"><span class="edge-head"><a href="def.symmetric-point.html">关于圆的对称点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>关于普通圆反演时，圆心与无穷远点互为对称点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemann-sphere-to-stereographic-circle">
+  <div class="edge-line"><span class="edge-head"><a href="prop.stereographic-circle.html">球极投影保圆且共形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>北极的投影是无穷远点，故过北极的截圆投影为扩充直线。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemann-sphere-to-extended-plane-compact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.extended-plane-compact.html">扩充复平面是紧的</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>无穷远点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>由大圆外部加该点组成，据此判定序列趋于无穷。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-prime-end">
+  <div class="edge-line"><span class="edge-head"><a href="def.prime-end.html">素端</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>横截弧的闭包和直径在球面上计算，从而允许无界区域的边界经过无穷远点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-crossratio">
+  <div class="edge-line"><span class="edge-head"><a href="def.cross-ratio.html">交比</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>四点中若有无穷远点，交比按有限点趋向它时的极限解释。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-invariance">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cross-ratio-invariant.html">交比的完全不变性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把三点归一化为零、一和无穷远点后，剩余一点记录四点组的信息。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-orthogonality">
+  <div class="edge-line"><span class="edge-head"><a href="prop.symmetric-orthogonality.html">对称点的正交判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>过无穷远点的<a class="pn-xlink" data-xlink="def.generalized-circle" href="def.generalized-circle.html" title="广义圆">广义圆</a>是直线，判据也要包含这一情形。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-mobius-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.mobius-group.html">分式线性变换成群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把极点与无穷远点纳入定义域，群元素才是整个球面的自双射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sphere-to-stereographic-homeomorphism">
+  <div class="edge-line"><span class="edge-head"><a href="prop.stereographic-homeomorphism.html">球极投影是同胚</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较无穷远点的外部<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>和球面北极的邻域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e108.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.mobius.html">分式线性变换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分式线性变换的完整定义域是 <span class="mx">$\widehat{\mathbb{C}}$</span>。当 <span class="mx">$c\ne0$</span> 时，<span class="mx">$z=-d/c$</span> 映到 <span class="mx">$\infty$</span>，而 <span class="mx">$\infty$</span> 映到 <span class="mx">$a/c$</span>。当 <span class="mx">$c=0$</span> 时，<span class="mx">$\infty$</span> 是不动点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemann-sphere-hyperelliptic">
+  <div class="edge-line"><span class="edge-head"><a href="ex.hyperelliptic-genus.html">超椭圆曲线的亏格</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>横坐标取值于添上无穷远点的复平面。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.complex-to-riemann-sphere">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>球极坐标的两个平面坐标分别对应<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>的实部与虚部。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.base-to-riemann-sphere">
+  <div class="edge-line"><span class="edge-head"><a href="def.neighborhood-basis.html">邻域与邻域基</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限点取通常<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>，无穷远点取集合 <span class="mx">$U_R$</span> 组成的邻域基，由此指定拓扑。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>C. Teleman, Riemann Surfaces (2003), Lecture 2, Example 2.8, p. 7</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">40 个</span></h2><ul class="sibs"><li><a href="def.mobius.html">分式线性变换</a><span class="lay">layer 21</span></li><li><a href="prop.stereographic-homeomorphism.html">球极投影是同胚</a><span class="lay">layer 21</span></li><li><a href="prop.stereographic-circle.html">球极投影保圆且共形</a><span class="lay">layer 22</span></li><li><a href="def.contour-integral.html">复围道积分</a><span class="lay">layer 23</span></li><li><a href="def.holomorphic.html">全纯函数</a><span class="lay">layer 24</span></li><li><a href="def.isolated-singularity.html">孤立奇点及其分类</a><span class="lay">layer 24</span></li><li><a href="def.biholomorphic.html">双全纯映射</a><span class="lay">layer 25</span></li><li><a href="def.branch.html">多值函数与分支</a><span class="lay">layer 25</span></li><li><a href="def.holomorphic-logarithm.html">全纯对数</a><span class="lay">layer 25</span></li><li><a href="def.holomorphic-primitive.html">复原函数</a><span class="lay">layer 25</span></li><li><a href="def.winding-number.html">绕数</a><span class="lay">layer 25</span></li><li><a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a><span class="lay">layer 25</span></li><li><a href="prop.complex-triangle.html">模长的三角不等式</a><span class="lay">layer 25</span></li><li><a href="def.complex-partial.html">复偏导数</a><span class="lay">layer 26</span></li><li><a href="def.logarithm-branch.html">对数与幂的分支</a><span class="lay">layer 26</span></li><li><a href="def.riemann-surface.html">Riemann 曲面</a><span class="lay">layer 26</span></li><li><a href="def.complex-elementary.html">复数初等函数</a><span class="lay">layer 27</span></li><li><a href="prop.wirtinger-expansion.html">Wirtinger 导数与实微分</a><span class="lay">layer 27</span></li><li><a href="prop.complex-partial-rules.html">复偏导数的运算法则</a><span class="lay">layer 28</span></li><li><a href="thm.cauchy-riemann.html">Cauchy–Riemann 方程</a><span class="lay">layer 28</span></li><li><a href="prop.conformal-iff.html">保角性</a><span class="lay">layer 29</span></li><li><a href="prop.extended-plane-compact.html">扩充复平面是紧的</a><span class="lay">layer 29</span></li><li><a href="prop.holomorphic-real-jacobian.html">复可微映射的实 Jacobi 行列式</a><span class="lay">layer 29</span></li><li><a href="prop.contour-length-estimate.html">围道积分长度估计</a><span class="lay">layer 31</span></li><li><a href="prop.contour-sum-estimate.html">围道积分的分割和与长度估计</a><span class="lay">layer 32</span></li><li><a href="prop.holomorphic-primitive-criterion.html">复原函数存在判据</a><span class="lay">layer 32</span></li><li><a href="ex.contour-1-over-z.html">∮dz/z</a><span class="lay">layer 33</span></li><li><a href="prop.complex-exp-polar.html">复指数的极坐标表示与周期</a><span class="lay">layer 36</span></li><li><a href="prop.complex-power-global-branch.html">复幂的全局分支</a><span class="lay">layer 37</span></li><li><a href="prop.exp-local-inverse.html">指数函数的局部逆</a><span class="lay">layer 37</span></li><li><a href="lem.cauchy-green.html">Cauchy–Green 恒等式</a><span class="lay">layer 38</span></li><li><a href="prop.continuous-log-holomorphic.html">连续对数的全纯性</a><span class="lay">layer 38</span></li><li><a href="prop.winding-integral.html">绕数的积分表示</a><span class="lay">layer 38</span></li><li><a href="prop.complex-root-branches-on-log-domain.html">具有对数区域的 n 次根分支</a><span class="lay">layer 39</span></li><li><a href="thm.winding-homotopy.html">绕数的同伦不变性</a><span class="lay">layer 40</span></li><li><a href="prop.winding-components.html">绕数在补集分支上恒定</a><span class="lay">layer 41</span></li><li><a href="prop.holomorphic-log-criterion.html">全纯对数存在判据</a><span class="lay">layer 42</span></li><li><a href="prop.single-valued-branch.html">单值支的存在判据</a><span class="lay">layer 43</span></li><li><a href="prop.univalent-inverse.html">全纯单射到像上双全纯</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.riemann-sphere">在星图里打开「扩充复平面与球极投影」</a>　·　
+      <a href="../browse/analysis.complex.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.riemann-sphere.md">Markdown 原文</a>　·　
+      <a href="def.riemann-sphere.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.riemann-sphere</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

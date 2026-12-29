@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交替删点算子的平方为零 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：边缘算子 + 链群 + 单纯复形 ⟹ 单纯边缘的平方为零。单纯复形对取面封闭，从正维单形删去一个顶点后仍得到复形中的面。链群以单形为自由生成元，因此交替删点公式唯一地线性延拓为群同态，验证平方为零也只需在生成元上进行。 p≤1 时直接用 ∂0=0 。若 p≥2 ，固定要删的两个原顶…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.simplicial-boundary-square.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.homology.html#proofs">同调群</a><span class="sep">›</span><span aria-current="page">imp.simplicial-boundary-square</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.simplicial-boundary-square</code></p>
+  <h1>交替删点算子的平方为零</h1>
+  <p class="pf-rel big"><a href="../nodes/def.simplicial-boundary.html">边缘算子</a> <span class="op">+</span> <a href="../nodes/def.chain-group.html">链群</a> <span class="op">+</span> <a href="../nodes/def.simplicial-complex.html">单纯复形</a> <span class="op">⟹</span> <a href="../nodes/prop.simplicial-boundary-square.html">单纯边缘的平方为零</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.simplicial-boundary.html">边缘算子</a> <span class="an-en" lang="en">Simplicial boundary operator</span> <code>def.simplicial-boundary</code>
+  <div class="an-stm"><p>取 <span class="mx">$p\ge1$</span>，设 <a class="pn-xlink" data-xlink="def.simplicial-complex" href="../nodes/def.simplicial-complex.html" title="单纯复形"><span class="mx">$\sigma = [v_{0}, \ldots, v_{p}]$</span></a> 是有序 <span class="mx">$p$</span>-单纯形（<span class="mx">$v_{0} &lt; \cdots &lt; v_{p}$</span>）。它的<strong>边缘</strong>定义为</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chain-group.html">链群</a> <span class="an-en" lang="en">Chain group</span> <code>def.chain-group</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.simplicial-complex" href="../nodes/def.simplicial-complex.html" title="单纯复形">单纯复形</a>，记 <span class="mx">$K_{p}$</span> 为它全体 <span class="mx">$p$</span>-单纯形之集（<span class="mx">$K$</span> <strong>有限</strong>时它是有限集；一般情形可以无限，下面的「有限支撑」条件就是为此设的）。<strong><span class="mx">$p$</span>-链群</strong> <span class="mx">$C_{p}(K)$</span> 是<strong>以 <span class="mx">$K_{p}$</span> 为基的<a class="pn-xlink" data-xlink="def.free-abelian-group" href="../nodes/def.free-abelian-group.html" title="自由阿贝尔群">自由阿贝尔群</a></strong>，它的具体构造是</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.simplicial-complex.html">单纯复形</a> <span class="an-en" lang="en">Simplicial complex</span> <code>def.simplicial-complex</code>
+  <div class="an-stm"><p>集合 <span class="mx">$V$</span> 上的<strong>抽象单纯复形</strong>是由非空有限<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>组成的族 <span class="mx">$K$</span>，满足</p><div class="mx mx-d">$$\sigma\in K,\quad\emptyset\ne\tau\subseteq\sigma\quad\Longrightarrow\quad\tau\in K.$$</div><p>每个成员称为<strong>单纯形</strong>。顶点集为 <span class="mx">$\bigcup_{\sigma\in K}\sigma$</span>，通常就取它作为 <span class="mx">$V$</span>。单纯形的维数为 <span class="mx">$\dim\sigma=\#\sigma-1$</span>。零、一、二维单纯形分别是顶点、棱和三角形。非空复形的维数为 <span class="mx">$\sup_{\sigma\in K}\dim\sigma$</span>，可以是正无穷。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.simplicial-boundary-square.html">单纯边缘的平方为零</a> <span class="an-en" lang="en">Applying the boundary operator on simplicial chains twice gives zero</span> <code>prop.simplicial-boundary-square</code>
+  <div class="an-stm"><div data-conclusion="prop.simplicial-boundary-square"><div lang="zh-CN"><p>对<a class="pn-xlink" data-xlink="def.simplicial-complex" href="../nodes/def.simplicial-complex.html" title="单纯复形">单纯复形</a> <span class="mx">$K$</span> 和每个<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$p$</span>，有 <a class="pn-xlink" data-xlink="def.simplicial-boundary" href="../nodes/def.simplicial-boundary.html" title="边缘算子"><span class="mx">$\partial_{p-1}\partial_p=0$</span></a>。因此 <span class="mx">$B_p(K)\subseteq Z_p(K)$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.simplicial-boundary-square"><strong>Conclusion</strong><div lang="en"><p>For a simplicial complex <span class="mx">$K$</span> and every integer <span class="mx">$p$</span>, we have <a class="pn-xlink" data-xlink="def.simplicial-boundary" href="../nodes/def.simplicial-boundary.en.html" title="simplicial boundary operator"><span class="mx">$\partial_{p-1}\partial_p=0$</span></a>. Thus <span class="mx">$B_p(K)\subseteq Z_p(K)$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>The alternating vertex-deletion operator squares to zero</h3><div class="proof" lang="en"><p>A simplicial complex is closed under faces. Deleting a vertex from a positive-dimensional simplex yields another simplex of the complex. Because the chain groups are freely generated by simplices, alternating deletion extends uniquely to a homomorphism and square zero need only be checked on generators.</p><p>For <span class="mx">$p\le1$</span> use <a class="pn-xlink" data-xlink="def.simplicial-boundary" href="../nodes/def.simplicial-boundary.en.html" title="simplicial boundary operator"><span class="mx">$\partial_0=0$</span></a> directly. If <span class="mx">$p\ge2$</span>, fix two vertices to delete, <span class="mx">$v_i,v_j$</span> with <span class="mx">$i&lt;j$</span>. Deleting <span class="mx">$v_i$</span> first changes the index of <span class="mx">$v_j$</span> to <span class="mx">$j-1$</span>, giving total sign <span class="mx">$(-1)^{i+j-1}$</span>. Deleting <span class="mx">$v_j$</span> first leaves <span class="mx">$v_i$</span> at index <span class="mx">$i$</span> with sign <span class="mx">$(-1)^{i+j}$</span>. The resulting ordered face is the same, i.e. <span class="mx">$d_{j-1}d_i=d_i d_j$</span>. These terms cancel, and each term occurs in such a pair. Hence <a class="pn-xlink" data-xlink="def.simplicial-boundary" href="../nodes/def.simplicial-boundary.en.html" title="simplicial boundary operator"><span class="mx">$\partial_{p-1}\partial_p =0$</span></a>. Substituting degree <span class="mx">$p+1$</span> gives inclusion of the image in the kernel.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="def.simplicial-complex" href="../nodes/def.simplicial-complex.html" title="单纯复形">单纯复形</a>对取面封闭，从正维单形删去一个顶点后仍得到复形中的面。<a class="pn-xlink" data-xlink="def.chain-group" href="../nodes/def.chain-group.html" title="链群">链群</a>以单形为自由生成元，因此交替删点公式唯一地线性延拓为<a class="pn-xlink" data-xlink="def.group-hom" href="../nodes/def.group-hom.html" title="群同态">群同态</a>，验证平方为零也只需在生成元上进行。</p><p><span class="mx">$p\le1$</span> 时直接用 <a class="pn-xlink" data-xlink="def.simplicial-boundary" href="../nodes/def.simplicial-boundary.html" title="边缘算子"><span class="mx">$\partial_0=0$</span></a>。若 <span class="mx">$p\ge2$</span>，固定要删的两个原顶点 <span class="mx">$v_i,v_j$</span>，其中 <span class="mx">$i&lt;j$</span>。先删 <span class="mx">$v_i$</span>，则 <span class="mx">$v_j$</span> 的新编号为 <span class="mx">$j-1$</span>，总符号为 <span class="mx">$(-1)^{i+j-1}$</span>。先删 <span class="mx">$v_j$</span>，则 <span class="mx">$v_i$</span> 仍为第 <span class="mx">$i$</span> 个，总符号为 <span class="mx">$(-1)^{i+j}$</span>。两次所得的有序面相同，即删面映射满足 <span class="mx">$d_{j-1}d_i=d_i d_j$</span>。两项相消，每项恰属于这样的一对，故 <a class="pn-xlink" data-xlink="def.simplicial-boundary" href="../nodes/def.simplicial-boundary.html" title="边缘算子"><span class="mx">$\partial_{p-1}\partial_p =0$</span></a>。把次数换成 <span class="mx">$p+1$</span> 即得像包含在核中。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.simplicial-boundary-square">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.simplicial-boundary-square.html#e-imp.simplicial-boundary-square">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.homology.html#proofs">同调群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.simplicial-boundary-square.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

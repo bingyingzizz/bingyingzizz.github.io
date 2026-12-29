@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全纯函数与复导数（Holomorphic Function） · 数学星图 MathGalaxy</title>
+<meta name="description" content="复可微要求差商沿复平面中任意趋近方式都收敛到同一个复数。 设 Ω 是复平面开集， f: Ω → ℂ ， z0 ∈ Ω 。若极限 f'(z0) := limh → 0 (f(z0 + h) - f(z0))/(h) (h ∈ ℂ, h ≠ 0, z0 + h ∈ Ω) 存在，称 f 在 z0 复可微， f'(z0)… · English: Holomorphic Function">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.holomorphic.html">
+<link rel="alternate" type="text/markdown" href="def.holomorphic.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.holomorphic.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.holomorphic.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.holomorphic.html">
+<link rel="alternate" hreflang="x-default" href="def.holomorphic.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="全纯函数与复导数（Holomorphic Function） · 数学星图 MathGalaxy">
+<meta property="og:description" content="复可微要求差商沿复平面中任意趋近方式都收敛到同一个复数。 设 Ω 是复平面开集， f: Ω → ℂ ， z0 ∈ Ω 。若极限 f'(z0) := limh → 0 (f(z0 + h) - f(z0))/(h) (h ∈ ℂ, h ≠ 0, z0 + h ∈ Ω) 存在，称 f 在 z0 复可微， f'(z0)… · English: Holomorphic Function">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.holomorphic.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3E7FB8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.holomorphic.html#concept","name":"全纯函数","alternateName":"Holomorphic Function","description":"复可微要求差商沿复平面中任意趋近方式都收敛到同一个复数。 设 Ω 是复平面开集， f: Ω → ℂ ， z0 ∈ Ω 。若极限 f'(z0) := limh → 0 (f(z0 + h) - f(z0))/(h) (h ∈ ℂ, h ≠ 0, z0 + h ∈ Ω) 存在，称 f 在 z0 复可微， f'(z0)…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.holomorphic.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.holomorphic","keywords":"定义, 全纯, 复可微, 复变函数","abstract":"Complex differentiability requires that the difference quotient converge to the same complex number for any manner of approach in the complex plane.\n\nLet $\\Omega$ be an open subset of the complex plane, with $f: \\Omega \\to \\mathbb{C}$ and $z_0 \\in \\Omega$. If the limit\n\n$$f'(z_0) := \\lim_{h \\to 0} \\frac{f(z_0 + h) - f(z_0)}{h} \\qquad (h \\in \\mathbb{C},\\ h \\ne 0,\\ z_0 + h \\in \\Omega)$$\n\nexists, then $f$ is **complex differentiable** at $z_0$, and $f'(z_0)$ is the **complex derivative** of $f$ at $z_0$. If $f$ is complex differentiable at every point of $\\Omega$, then $f$ is **holomorphic** on $\\Omega$.\nThe complex difference quotient must have the same limit as $h$ approaches zero in any manner. For $f(z)=\\bar z$, along the real axis choose $h=t$ to obtain the difference quotient $1$, whereas along the imaginary axis choose $h=it$ to obtain $-1$. It is real differentiable everywhere and complex differentiable nowhere.\n\nSee `thm.cauchy-riemann` for the real differentiability criterion and `thm.taylor-complex` for representation by a local power series. When both a map and its inverse are holomorphic, see `def.biholomorphic`.\n\nThe definition `def.complex-analytic` uses local power series. See `prop.holomorphic-analytic-equivalence` for its equivalence with the present definition."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"复变函数基础","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html"},{"@type":"ListItem","position":4,"name":"全纯函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.holomorphic.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3E7FB8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html">复变函数基础</a><span class="sep">›</span><span aria-current="page">全纯函数</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.holomorphic.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>全纯函数<span class="en" lang="en">Holomorphic Function</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.holomorphic">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.holomorphic.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">全纯函数与复导数</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 24</li><li>复变函数</li><li>复变函数基础</li></ul>
+    <p class="idline"><code>def.holomorphic</code> · 定义 · 全纯 · 复可微 · 复变函数</p>
+    <p class="aka"><span class="aka-k">又称</span>解析函数<span class="aka-s">·</span>analytic function<span class="aka-s">·</span>正则函数</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>复可微要求差商沿复平面中任意趋近方式都收敛到同一个<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>。</p><p>设 <span class="mx">$\Omega$</span> 是复平面<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，<span class="mx">$f: \Omega \to \mathbb{C}$</span>，<span class="mx">$z_0 \in \Omega$</span>。若极限</p><div class="mx mx-d">$$f'(z_0) := \lim_{h \to 0} \frac{f(z_0 + h) - f(z_0)}{h} \qquad (h \in \mathbb{C},\ h \ne 0,\ z_0 + h \in \Omega)$$</div><p>存在，称 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> <strong>复可微</strong>，<span class="mx">$f'(z_0)$</span> 称为 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 处的<strong>复导数</strong>。若 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 的每一点都复可微，称 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上<strong>全纯</strong>（holomorphic）。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a> · <a href="prop.holomorphic-analytic-equivalence.html">全纯与解析等价</a> · <a href="prop.holomorphic-real-jacobian.html">复可微映射的实 Jacobi 行列式</a> · <a href="prop.zero-isolated.html">零点的孤立性与阶</a></section>
+<section class="sec notes"><h2>说明</h2><p>复差商必须在 <span class="mx">$h$</span> 沿任意方式趋于零时有同一极限。对 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$f(z)=\bar z$</span></a>，沿实轴取 <span class="mx">$h=t$</span> 得差商 <span class="mx">$1$</span>，沿虚轴取 <span class="mx">$h=it$</span> 得 <span class="mx">$-1$</span>。它处处<a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">实可微</a>，处处不复可微。</p><p><a class="pn-xlink" data-xlink="thm.cauchy-riemann" href="thm.cauchy-riemann.html" title="Cauchy–Riemann 方程">实微分判据</a>见 <a class="pn-xlink" data-xlink="thm.cauchy-riemann" href="thm.cauchy-riemann.html" title="Cauchy–Riemann 方程">Cauchy–Riemann 方程</a>，<a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.html" title="全纯函数的 Taylor 展开">局部幂级数表示</a>见 <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.html" title="全纯函数的 Taylor 展开">全纯函数的 Taylor 展开</a>。当映射与<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">逆映射</a>都全纯时，见 <a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.html" title="双全纯映射">双全纯映射</a>。</p><p>定义 <a class="pn-xlink" data-xlink="def.complex-analytic" href="def.complex-analytic.html" title="解析函数">解析函数</a> 使用局部幂级数。与本定义的等价性见 <a class="pn-xlink" data-xlink="prop.holomorphic-analytic-equivalence" href="prop.holomorphic-analytic-equivalence.html" title="全纯与解析等价">全纯与解析等价</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Complex differentiability requires that the difference quotient converge to the same complex number for any manner of approach in the complex plane.</p><p>Let <span class="mx">$\Omega$</span> be an open <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of the complex plane, with <span class="mx">$f: \Omega \to \mathbb{C}$</span> and <span class="mx">$z_0 \in \Omega$</span>. If the limit</p><div class="mx mx-d">$$f'(z_0) := \lim_{h \to 0} \frac{f(z_0 + h) - f(z_0)}{h} \qquad (h \in \mathbb{C},\ h \ne 0,\ z_0 + h \in \Omega)$$</div><p>exists, then <span class="mx">$f$</span> is <strong>complex differentiable</strong> at <span class="mx">$z_0$</span>, and <span class="mx">$f'(z_0)$</span> is the <strong>complex derivative</strong> of <span class="mx">$f$</span> at <span class="mx">$z_0$</span>. If <span class="mx">$f$</span> is complex differentiable at every point of <span class="mx">$\Omega$</span>, then <span class="mx">$f$</span> is <strong>holomorphic</strong> on <span class="mx">$\Omega$</span>. The complex difference quotient must have the same limit as <span class="mx">$h$</span> approaches zero in any manner. For <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers"><span class="mx">$f(z)=\bar z$</span></a>, along the real axis choose <span class="mx">$h=t$</span> to obtain the difference quotient <span class="mx">$1$</span>, whereas along the imaginary axis choose <span class="mx">$h=it$</span> to obtain <span class="mx">$-1$</span>. It is <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differentiable</a> everywhere and complex differentiable nowhere.</p><p>See <a class="pn-xlink" data-xlink="thm.cauchy-riemann" href="thm.cauchy-riemann.en.html" title="Cauchy–Riemann Equations">Cauchy–Riemann Equations</a> for the <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differentiability</a> criterion and <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.en.html" title="Taylor Expansion">Taylor Expansion</a> for <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.en.html" title="Taylor Expansion">representation by a local power series</a>. When both a map and its inverse are holomorphic, see <a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.en.html" title="Biholomorphic map">Biholomorphic map</a>.</p><p>The definition <a class="pn-xlink" data-xlink="def.complex-analytic" href="def.complex-analytic.en.html" title="Complex analytic function">Complex analytic function</a> uses local power series. See <a class="pn-xlink" data-xlink="prop.holomorphic-analytic-equivalence" href="prop.holomorphic-analytic-equivalence.en.html" title="Equivalence of holomorphy and analyticity">Equivalence of holomorphy and analyticity</a> for its equivalence with the present definition.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Complex differentiability requires that difference quotients converge to the same complex number along every possible approach in the complex plane.</p><p>Let <span class="mx">$\Omega$</span> be an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> in the complex plane, <span class="mx">$f: \Omega \to \mathbb{C}$</span>, <span class="mx">$z_0 \in \Omega$</span>. If the limit</p><div class="mx mx-d">$$f'(z_0) := \lim_{h \to 0} \frac{f(z_0 + h) - f(z_0)}{h} \qquad (h \in \mathbb{C},\ h \ne 0,\ z_0 + h \in \Omega)$$</div><p>exists, <span class="mx">$f$</span> is <strong>complex differentiable</strong> at <span class="mx">$z_0$</span>, and <span class="mx">$f'(z_0)$</span> is the <strong>complex derivative</strong> of <span class="mx">$f$</span> at <span class="mx">$z_0$</span>. If <span class="mx">$f$</span> is complex differentiable at each point of <span class="mx">$\Omega$</span>, then <span class="mx">$f$</span> is <strong>holomorphic</strong> on <span class="mx">$\Omega$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The complex difference quotient must have the same limit as <span class="mx">$h$</span> approaches zero in any manner. For <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers"><span class="mx">$f(z)=\bar z$</span></a>, along the real axis choose <span class="mx">$h=t$</span> to obtain the difference quotient <span class="mx">$1$</span>, whereas along the imaginary axis choose <span class="mx">$h=it$</span> to obtain <span class="mx">$-1$</span>. It is <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differentiable</a> everywhere and complex differentiable nowhere.</p><p>See <a class="pn-xlink" data-xlink="thm.cauchy-riemann" href="thm.cauchy-riemann.en.html" title="Cauchy–Riemann Equations">Cauchy–Riemann Equations</a> for the <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.en.html" title="Total Differential">real differentiability</a> criterion and <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.en.html" title="Taylor Expansion">Taylor Expansion</a> for <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.en.html" title="Taylor Expansion">representation by a local power series</a>. When both a map and its inverse are holomorphic, see <a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.en.html" title="Biholomorphic map">Biholomorphic map</a>.</p><p>The definition <a class="pn-xlink" data-xlink="def.complex-analytic" href="def.complex-analytic.en.html" title="Complex analytic function">Complex analytic function</a> uses local power series. See <a class="pn-xlink" data-xlink="prop.holomorphic-analytic-equivalence" href="prop.holomorphic-analytic-equivalence.en.html" title="Equivalence of holomorphy and analyticity">Equivalence of holomorphy and analyticity</a> for its equivalence with the present definition.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">11</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.complex-power-series-derivative">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.power-series-calculus-radius.html">幂级数逐项微分与积分的半径不变性</a> <span class="plus">+</span> <a href="thm.convergence-radius.html">收敛半径</a> <span class="plus">+</span> <a href="prop.complex-field.html">复数域与模的乘法性</a> <span class="plus">+</span> <a href="prop.complex-triangle.html">模长的三角不等式</a> <span class="plus">+</span> <a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="arrow">⟹</span> <a href="thm.complex-power-series-derivative.html">复幂级数的逐项求导</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.complex-power-series-derivative.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用二次形式导数的绝对值级数估计复差商</div>
+<div data-conclusion="thm.complex-power-series-derivative"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$a_n,z_0\in\mathbb C$</span></a>，<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a> <a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数"><span class="mx">$F(z)=\sum_{n\ge0}a_n(z-z_0)^n$</span></a> 的<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a>为 <span class="mx">$R&gt;0$</span>。则 <span class="mx">$F$</span> 在 <span class="mx">$|z-z_0|&lt;R$</span> 内<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>，且</p><div class="mx mx-d" data-mg-linked-tex="\href{def.holomorphic.html}{F'(z)}=\href{def.power-series.html}{\sum_{n\ge1}n a_n(z-z_0)^{n-1}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.holomorphic.html&quot;,&quot;target&quot;:&quot;def.holomorphic&quot;},{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;}]">$$F'(z)=\sum_{n\ge1}n a_n(z-z_0)^{n-1}.$$</div><p>导数级数的收敛半径仍为 <span class="mx">$R$</span>。</p></div></div>
+  <div class="proof"><p>令 <span class="mx">$w=z-z_0$</span>，选 <span class="mx">$|w|&lt;r&lt;R$</span>。由 <a class="pn-xlink" data-xlink="lem.power-series-calculus-radius" href="lem.power-series-calculus-radius.html" title="幂级数逐项微分与积分的半径不变性">幂级数逐项微分与积分的半径不变性</a> 连用两次，逐项微分一次、两次后的级数半径均为 <span class="mx">$R$</span>。由 <a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a> 和<a class="pn-xlink" data-xlink="thm.absolute-implies-convergent" href="thm.absolute-implies-convergent.html" title="绝对收敛 ⟹ 收敛">绝对收敛蕴含收敛</a>，原级数与导数级数在开圆盘内均有和，且</p><div class="mx mx-d">$$C=\frac12\sum_{n\ge2}n(n-1)|a_n|r^{n-2}&lt;\infty.$$</div><p>取 <span class="mx">$0&lt;|h|&lt;r-|w|$</span>，令 <span class="mx">$v=w+h$</span>，则 <span class="mx">$|v|&lt;r$</span>。对 <span class="mx">$n\ge2$</span> 两次作幂差分解，得</p><div class="mx mx-d">$$\frac{v^n-w^n}{h}-nw^{n-1}=\sum_{k=1}^{n-1}w^{n-1-k}\sum_{j=0}^{k-1}v^j w^{k-1-j}h.$$</div><p>右端有 <span class="mx">$n(n-1)/2$</span> 项，由<a class="pn-xlink" data-xlink="prop.complex-field" href="prop.complex-field.html" title="复数域与模的乘法性">模的乘法性</a>，每一项的模至多为 <span class="mx">$r^{n-2}|h|$</span>。常数项和一次项的差商误差均为零。对有限<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a>用<a class="pn-xlink" data-xlink="prop.complex-triangle" href="prop.complex-triangle.html" title="模长的三角不等式">模长的三角不等式</a>，再固定 <span class="mx">$h$</span> 令截断次数趋于无穷。由于分子两项与导数级数均收敛，且模的变化不超过差的模，得到</p><div class="mx mx-d">$$\left|\frac{F(z+h)-F(z)}h-\sum_{n\ge1}n a_n w^{n-1}\right|\le C|h|.$$</div><p>当复增量 <span class="mx">$h$</span> 趋于零时，右端趋于零。由<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>的定义，结论成立。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.exp-series-properties">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.exp-function.html">指数函数</a> <span class="plus">+</span> <a href="prop.exp-convergence.html">指数级数在全平面绝对收敛</a> <span class="plus">+</span> <a href="thm.series-product.html">Cauchy 乘积</a> <span class="plus">+</span> <a href="thm.binomial.html">二项式定理</a> <span class="plus">+</span> <a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="plus">+</span> <a href="def.binomial-coefficient.html">二项式系数</a> <span class="plus">+</span> <a href="def.factorial.html">阶乘</a> <span class="plus">+</span> <a href="prop.complex-field.html">复数域与模的乘法性</a> <span class="arrow">⟹</span> <a href="prop.exp-properties.html">指数函数的加法公式与复导数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.exp-series-properties.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Cauchy 乘积与原点处的差商</div>
+<div data-conclusion="prop.exp-properties"><strong>结论</strong><div lang="zh-CN"><p>对任意 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$z,w\in\mathbb C$</span></a>，<span class="mx">$\exp(z+w)=\exp z\exp w$</span>，<span class="mx">$\exp 0=1$</span>，<span class="mx">$\exp z\ne0$</span>，且 <a class="pn-xlink" data-xlink="def.exp-function" href="def.exp-function.html" title="指数函数"><span class="mx">$\exp$</span></a> 在全平面<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>，<span class="mx">$(\exp z)'=\exp z$</span>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>级数的 <a class="pn-xlink" data-xlink="thm.series-product" href="thm.series-product.html" title="Cauchy 乘积">Cauchy 乘积定理</a>和<a class="pn-xlink" data-xlink="thm.binomial" href="thm.binomial.html" title="二项式定理">二项式定理</a>，<a class="pn-xlink" data-xlink="def.exp-function" href="def.exp-function.html" title="指数函数"><span class="mx">$\exp z\cdot\exp w$</span></a> 的第 <span class="mx">$n$</span> 个卷积系数为</p><div class="mx mx-d" data-mg-linked-tex="\sum_{k=0}^n\frac{z^k w^{n-k}}{\href{def.factorial.html}{k!}\href{def.factorial.html}{(n-k)!}}=\frac{(z+w)^n}{\href{def.factorial.html}{n!}}," data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$\sum_{k=0}^n\frac{z^k w^{n-k}}{k!(n-k)!}=\frac{(z+w)^n}{n!},$$</div><p>故乘积等于 <a class="pn-xlink" data-xlink="def.exp-function" href="def.exp-function.html" title="指数函数"><span class="mx">$\exp(z+w)$</span></a>。由级数 <a class="pn-xlink" data-xlink="def.exp-function" href="def.exp-function.html" title="指数函数"><span class="mx">$\exp 0=1$</span></a>，取 <span class="mx">$w=-z$</span> 得 <span class="mx">$\exp z\exp(-z)=1$</span>，故无零点。当 <span class="mx">$0&lt;|h|\le1$</span> 时，</p><div class="mx mx-d" data-mg-linked-tex="\left|\frac{\exp h-1}{h}-1\right|\le |h|\sum_{n=2}^\infty\frac1{\href{def.factorial.html}{n!}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$\left|\frac{\exp h-1}{h}-1\right|\le |h|\sum_{n=2}^\infty\frac1{n!}.$$</div><p>这里先以绝对收敛级数的模估计控制余项，再用 <span class="mx">$|h|^{n-1}\le |h|$</span>（<span class="mx">$n\ge2$</span>）。取 <span class="mx">$z=1$</span> 的指数级数可知右端的常数因子有限，故右端趋于零。由加法公式，<a class="pn-xlink" data-xlink="def.exp-function" href="def.exp-function.html" title="指数函数"><span class="mx">$\exp$</span></a> 在 <span class="mx">$z$</span> 的差商等于 <a class="pn-xlink" data-xlink="def.exp-function" href="def.exp-function.html" title="指数函数"><span class="mx">$\exp z$</span></a> 乘以 <span class="mx">$(\exp h-1)/h$</span>，故<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复导数</a>为 <span class="mx">$\exp z$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.elementary-derivatives">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.power.html">整数幂</a> <span class="plus">+</span> <a href="prop.power-rules.html">指数律与幂的单调性</a> <span class="plus">+</span> <a href="def.derivative.html">导数</a> <span class="plus">+</span> <a href="thm.derivative-rules.html">求导法则</a> <span class="plus">+</span> <a href="prop.exp-properties.html">指数函数的加法公式与复导数</a> <span class="plus">+</span> <a href="prop.trig-derivatives.html">正弦与余弦的复导数</a> <span class="plus">+</span> <a href="prop.log-properties.html">实对数的乘积公式与导数</a> <span class="plus">+</span> <a href="thm.nth-root.html">n 次方根</a> <span class="plus">+</span> <a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="arrow">⟹</span> <a href="thm.elementary-derivatives.html">初等函数的导数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">11 前提</span><a class="edge-perma" href="../proofs/imp.elementary-derivatives.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">整数幂归纳、平方根有理化与复导数在实轴上的限制</div>
+<div data-conclusion="thm.elementary-derivatives"><strong>结论</strong><div lang="zh-CN"><p>在各自的定义域内有下列公式。幂函数中零次幂取常数一，其<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>处处为零，不在原点代入含负指数的形式。</p><div class="mx mx-d" data-mg-linked-tex="(\href{def.power.html}{x^{n}})' = n x^{n-1} \quad (n \in \mathbb{Z}), \qquad (\href{thm.nth-root.html}{\sqrt{x}})' = \frac{1}{2\sqrt{x}} \quad (x &gt; 0)," data-mg-part-links="[{&quot;href&quot;:&quot;def.power.html&quot;,&quot;target&quot;:&quot;def.power&quot;},{&quot;href&quot;:&quot;thm.nth-root.html&quot;,&quot;target&quot;:&quot;thm.nth-root&quot;}]">$$(x^{n})' = n x^{n-1} \quad (n \in \mathbb{Z}), \qquad (\sqrt{x})' = \frac{1}{2\sqrt{x}} \quad (x &gt; 0),$$</div><a class="pn-xlink" data-xlink="prop.trig-derivatives" href="prop.trig-derivatives.html" title="正弦与余弦的复导数"><div class="mx mx-d">$$(\sin x)' = \cos x, \qquad (\cos x)' = -\sin x,$$</div></a><div class="mx mx-d" data-mg-linked-tex="\href{prop.exp-properties.html}{(\exp x)'} = \exp x, \qquad \href{prop.log-properties.html}{(\ln x)'} = \frac{1}{x} \quad (x &gt; 0)." data-mg-part-links="[{&quot;href&quot;:&quot;prop.exp-properties.html&quot;,&quot;target&quot;:&quot;prop.exp-properties&quot;},{&quot;href&quot;:&quot;prop.log-properties.html&quot;,&quot;target&quot;:&quot;prop.log-properties&quot;}]">$$(\exp x)' = \exp x, \qquad (\ln x)' = \frac{1}{x} \quad (x &gt; 0).$$</div></div></div>
+  <div class="proof"><p>常函数的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>为零，恒等函数的导数为一。对<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n\ge1$</span>，若 <span class="mx">$(x^n)'=nx^{n-1}$</span>，用<a class="pn-xlink" data-xlink="thm.derivative-rules" href="thm.derivative-rules.html" title="求导法则">乘积法则</a>得 <span class="mx">$(x^{n+1})'=nx^{n-1}x+x^n=(n+1)x^n$</span>。若 <span class="mx">$n=-m&lt;0$</span> 且 <span class="mx">$x\ne0$</span>，由<a class="pn-xlink" data-xlink="thm.derivative-rules" href="thm.derivative-rules.html" title="求导法则">商法则</a>得 <span class="mx">$(1/x^m)'=-mx^{m-1}/x^{2m}=nx^{n-1}$</span>。 固定 <span class="mx">$x&gt;0$</span>。当 <span class="mx">$0&lt;|h|&lt;x$</span> 时，<a class="pn-xlink" data-xlink="thm.nth-root" href="thm.nth-root.html" title="n 次方根">正平方根</a>存在，且 <span class="mx">$\left|\sqrt{x+h}-\sqrt{x}\right|=|h|/(\sqrt{x+h}+\sqrt x)\le |h|/\sqrt x$</span>。 故 <span class="mx">$\sqrt{x+h}\to\sqrt x$</span>，<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">差商</a> <span class="mx">$1/(\sqrt{x+h}+\sqrt x)$</span> 趋于 <span class="mx">$1/(2\sqrt x)$</span>。 对<a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.html" title="正弦与余弦">正弦</a>、<a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.html" title="正弦与余弦">余弦</a>及指数，复差商在任意方向均趋于对应<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复导数</a>，特别地可限制为实增量。对数一项直接用<a class="pn-xlink" data-xlink="def.log-function" href="def.log-function.html" title="对数函数与 e">自然对数</a>的求导公式。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p>在各自的定义域内有下列公式。幂函数中零次幂取常数一，其<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>处处为零，不在原点代入含负指数的形式。</p><div class="mx mx-d" data-mg-linked-tex="(\href{def.power.html}{x^{n}})' = n x^{n-1} \quad (n \in \mathbb{Z}), \qquad (\href{thm.nth-root.html}{\sqrt{x}})' = \frac{1}{2\sqrt{x}} \quad (x &gt; 0)," data-mg-part-links="[{&quot;href&quot;:&quot;def.power.html&quot;,&quot;target&quot;:&quot;def.power&quot;},{&quot;href&quot;:&quot;thm.nth-root.html&quot;,&quot;target&quot;:&quot;thm.nth-root&quot;}]">$$(x^{n})' = n x^{n-1} \quad (n \in \mathbb{Z}), \qquad (\sqrt{x})' = \frac{1}{2\sqrt{x}} \quad (x &gt; 0),$$</div><a class="pn-xlink" data-xlink="prop.trig-derivatives" href="prop.trig-derivatives.html" title="正弦与余弦的复导数"><div class="mx mx-d">$$(\sin x)' = \cos x, \qquad (\cos x)' = -\sin x,$$</div></a><div class="mx mx-d" data-mg-linked-tex="\href{prop.exp-properties.html}{(\exp x)'} = \exp x, \qquad \href{prop.log-properties.html}{(\ln x)'} = \frac{1}{x} \quad (x &gt; 0)." data-mg-part-links="[{&quot;href&quot;:&quot;prop.exp-properties.html&quot;,&quot;target&quot;:&quot;prop.exp-properties&quot;},{&quot;href&quot;:&quot;prop.log-properties.html&quot;,&quot;target&quot;:&quot;prop.log-properties&quot;}]">$$(\exp x)' = \exp x, \qquad (\ln x)' = \frac{1}{x} \quad (x &gt; 0).$$</div></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.complex-differentiable-continuous">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.metric-continuity.html">度量空间的连续</a> <span class="arrow">⟹</span> <a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.complex-differentiable-continuous.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用差商的局部有界性估计增量</div>
+<div data-conclusion="prop.complex-differentiable-continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内有定义，在 <span class="mx">$z_0$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>，则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$M=|f'(z_0)|+1$</span>，由<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">差商</a>收敛，存在 <span class="mx">$r&gt;0$</span> 使 <span class="mx">$0&lt;|h|&lt;r$</span> 时 <span class="mx">$|f(z_0+h)-f(z_0)|\le M|h|$</span>。给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$\delta=\min(r,\varepsilon/M)$</span> 即得<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续性</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.cauchy-riemann">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.complex-partial.html">复偏导数</a> <span class="plus">+</span> <a href="prop.wirtinger-expansion.html">Wirtinger 导数与实微分</a> <span class="arrow">⟹</span> <a href="thm.cauchy-riemann.html">Cauchy–Riemann 方程</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.cauchy-riemann.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">全纯的定义 + 复偏导数 <span class="mx">$\implies$</span> Cauchy–Riemann 方程</div>
+<div data-conclusion="thm.cauchy-riemann"><strong>结论</strong><div lang="zh-CN"><p><span class="mx">$f = u + iv$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>，当且仅当它<a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">实可微</a>、且两个<a class="pn-xlink" data-xlink="def.partial-derivative" href="def.partial-derivative.html" title="偏导数">偏导</a>满足一对很具体的方程 —— 已知实可微后，只需检验这两个等式。</p><p>设 <span class="mx">$\Omega$</span> 是平面区域，<span class="mx">$f = u + iv: \Omega \to \mathbb{C}$</span>，<span class="mx">$z_0 \in \Omega$</span>。以下三条等价：</p><p><strong>(i)</strong> <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 复可微；</p><p><strong>(ii)</strong> <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 实可微，且</p><div class="mx mx-d">$$\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \qquad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x};$$</div><p><strong>(iii)</strong> <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 实可微，且 <a class="pn-xlink" data-xlink="def.complex-partial" href="def.complex-partial.html" title="复偏导数"><span class="mx">$\dfrac{\partial f}{\partial \bar z}(z_0) = 0$</span></a>。</p><p>三者成立时 <span class="mx">$f'(z_0) = \dfrac{\partial f}{\partial z}(z_0) = \dfrac{\partial u}{\partial x}(z_0) + i\,\dfrac{\partial v}{\partial x}(z_0)$</span>。</p></div></div>
+  <div class="proof"><p><strong>(i) 推出 (iii)。</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>，<span class="mx">$A = f'(z_0)$</span>。复可微的定义就是</p><div class="mx mx-d">$$f(z_0 + \Delta z) - f(z_0) = A\,\Delta z + o(\Delta z).$$</div><p>因为乘以 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">实线性映射</a>，所以这个展开先给出<a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">实可微</a>性。现在可以使用 <a class="pn-xlink" data-xlink="prop.wirtinger-expansion" href="prop.wirtinger-expansion.html" title="Wirtinger 导数与实微分">Wirtinger 展开</a>。这是一个形如 <span class="mx">$A\Delta z + B\overline{\Delta z} + o(\Delta z)$</span> 的展开，其中 <span class="mx">$B = 0$</span>。</p><p>比较两个表示的系数（分别取 <span class="mx">$\Delta z = t$</span> 与 <span class="mx">$\Delta z = it$</span>，令<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$t \to 0$</span>）得 <a class="pn-xlink" data-xlink="def.complex-partial" href="def.complex-partial.html" title="复偏导数"><span class="mx">$\partial f/\partial z(z_0) = A$</span></a>、<a class="pn-xlink" data-xlink="def.complex-partial" href="def.complex-partial.html" title="复偏导数"><span class="mx">$\partial f/\partial \bar z(z_0) = 0$</span></a>。</p><p><strong>(iii) 与 (ii) 等价。</strong> 把定义逐项算出来：</p><div class="mx mx-d">$$\frac{\partial f}{\partial \bar z} = \frac{1}{2}\left[ (u_x + i v_x) + i(u_y + i v_y) \right] = \frac{1}{2}\left[ (u_x - v_y) + i(v_x + u_y) \right].$$</div><p>故 <a class="pn-xlink" data-xlink="def.complex-partial" href="def.complex-partial.html" title="复偏导数"><span class="mx">$\partial f/\partial \bar z = 0$</span></a> 等价于 <span class="mx">$u_x = v_y$</span> 且 <span class="mx">$v_x = -u_y$</span> —— 正是 Cauchy–Riemann 方程。</p><p><strong>(iii) 推出 (i)。</strong> 若 <span class="mx">$\partial f/\partial \bar z(z_0) = 0$</span>，则增量展开退化为 <span class="mx">$\Delta f = f_z(z_0)\,\Delta z + o(\Delta z)$</span>，两边除以 <span class="mx">$\Delta z$</span> 并令 <span class="mx">$\Delta z \to 0$</span>，得差商极限存在，即 <span class="mx">$f'(z_0) = f_z(z_0)$</span>。</p><p><strong>导数的分量形式。</strong> 同一次计算给出</p><div class="mx mx-d">$$\frac{\partial f}{\partial z} = \frac{1}{2}\left[ (u_x + i v_x) - i(u_y + i v_y) \right] = \frac{1}{2}\left[ (u_x + v_y) + i(v_x - u_y) \right] = u_x + i v_x,$$</div><p>最后一步用了 CR 方程。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.conformal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="arrow">⟹</span> <a href="prop.conformal-iff.html">保角性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.conformal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Cauchy–Riemann 方程 <span class="mx">$\implies$</span> 保角性即全纯且导数非零</div>
+<div data-conclusion="prop.conformal-iff"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>在导数不为零的地方「保角」—— 两条曲线在那里相交的角度，像里还是同样的角度；反过来，处处<a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">实可微</a>且保持有向角的映射一定<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>。</p><p><strong>(i)</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内全纯且 <span class="mx">$f'(z_0) \ne 0$</span>。则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 处<strong>保角</strong>：任意两条过 <span class="mx">$z_0$</span> 且<strong>在 <span class="mx">$z_0$</span> 处速度非零</strong>的光滑曲线，其像曲线在 <span class="mx">$f(z_0)$</span> 处的夹角与原来<strong>大小相同、方向相同</strong>。（⚠「速度非零」不能省：<span class="mx">$\gamma_{1}(t) = t^{2}$</span>、<span class="mx">$\gamma_{2}(t) = i t^{2}$</span> 在 <span class="mx">$t = 0$</span> 处速度都为零，不能用速度向量定义夹角。）</p><p><strong>(ii)</strong> 反之，若 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 实可微、在 <span class="mx">$z_0$</span> 处保角（保向），则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 满足 <a class="pn-xlink" data-xlink="thm.cauchy-riemann" href="thm.cauchy-riemann.html" title="Cauchy–Riemann 方程">Cauchy–Riemann 方程</a>，从而<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>。</p><p>因此<strong>共形映射 = 全纯且导数处处非零</strong>。</p></div></div>
+  <div class="proof"><p><strong>(i) <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a> + 导数非零推出保角。</strong> 设 <span class="mx">$\gamma_1, \gamma_2$</span> 是过 <span class="mx">$z_0$</span> 的两条光滑曲线，切向量 <span class="mx">$\gamma_1'(0), \gamma_2'(0)$</span> 都非零。由<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>，</p><div class="mx mx-d">$$(f \circ \gamma_j)'(0) = f'(z_0)\,\gamma_j'(0).$$</div><p>两式相除（<span class="mx">$f'(z_0) \ne 0$</span>）：</p><div class="mx mx-d">$$\frac{(f \circ \gamma_1)'(0)}{(f \circ \gamma_2)'(0)} = \frac{\gamma_1'(0)}{\gamma_2'(0)}.$$</div><p>上式两端是同一个<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>，而商 <span class="mx">$w_1/w_2$</span> 的辐角就是从 <span class="mx">$w_2$</span> 到 <span class="mx">$w_1$</span> 的有向夹角。所以像曲线的夹角与原来<strong>大小和方向都相同</strong> —— 保角。</p><p><strong>(ii) 保角推出 CR。</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> <a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">实可微</a>，一阶线性部分可唯一写为 <span class="mx">$T(\Delta z) = A\Delta z + B\overline{\Delta z}$</span>，因为代入实基 <span class="mx">$1,i$</span> 即可唯一解出两个系数。</p><p>保角（保向）意味着 <span class="mx">$T$</span> 把非零向量映成非零向量，并保持有向夹角：对非零 <span class="mx">$u, v$</span>，<span class="mx">$Tv/Tu \in (v/u)\cdot(0,\infty)$</span>。取 <span class="mx">$u = 1$</span>、<span class="mx">$v = e^{i\theta}$</span>，得 <span class="mx">$(A + Be^{-2i\theta})/(A + B)$</span> 对一切 <span class="mx">$\theta$</span> 是正<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>。</p><p>若 <span class="mx">$B \ne 0$</span>，当 <span class="mx">$\theta$</span> 变动时 <span class="mx">$A + Be^{-2i\theta}$</span> 画出以 <span class="mx">$A$</span> 为圆心、<span class="mx">$|B|$</span> 为半径的整个圆周，不可能含于一条从原点出发的射线，矛盾。故 <span class="mx">$B = 0$</span>，<span class="mx">$T(\Delta z) = A\Delta z$</span>，并且 <span class="mx">$A = T(1) \ne 0$</span>。</p><p>而 <span class="mx">$B = \partial f/\partial \bar z(z_0) = 0$</span> 正是 <a class="pn-xlink" data-xlink="thm.cauchy-riemann" href="thm.cauchy-riemann.html" title="Cauchy–Riemann 方程">CR 方程</a>；<span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 复可微且 <span class="mx">$f'(z_0) = A \ne 0$</span>。</p><p><strong>(iii) 反例。</strong> <span class="mx">$f(z) = z^2$</span> 在 <span class="mx">$0$</span> 处：<span class="mx">$f'(0) = 0$</span>，取过 <span class="mx">$0$</span> 的两条射线 <span class="mx">$\arg z = 0$</span> 与 <span class="mx">$\arg z = \pi/4$</span>，像的辐角变成 <span class="mx">$0$</span> 与 <span class="mx">$\pi/2$</span> —— 夹角从 <span class="mx">$\pi/4$</span> 变成 <span class="mx">$\pi/2$</span>，<strong>加倍</strong>。这里比较的是像射线本身的方向，原参数化下像曲线在顶点的速度为零，已不符合保角要求。</p><p><a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$f(z) = \bar z$</span></a> 保角但把定向翻过来（<span class="mx">$\partial f/\partial \bar z = 1 \ne 0$</span>），所以不在「保向」含义的保角范围内。</p><p><span class="mx">$\blacksquare$</span></p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.q22-holomorphic-analytic">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.complex-analytic.html">解析函数</a> <span class="plus">+</span> <a href="thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <span class="plus">+</span> <a href="thm.complex-power-series-derivative.html">复幂级数的逐项求导</a> <span class="arrow">⟹</span> <a href="prop.holomorphic-analytic-equivalence.html">全纯与解析等价</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.q22-holomorphic-analytic.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Taylor 级数与逐项求导两向判据</div>
+<div data-conclusion="prop.holomorphic-analytic-equivalence"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U\subset\mathbb C$</span> 为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。<span class="mx">$f:U\to\mathbb C$</span> 在 <span class="mx">$U$</span> 上<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>，当且仅当它在 <span class="mx">$U$</span> 上<a class="pn-xlink" data-xlink="def.complex-analytic" href="def.complex-analytic.html" title="解析函数">解析</a>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$f$</span> 在<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>，则每一点 <span class="mx">$a$</span> 有一个完全包含于开集的圆盘，在该圆盘上 <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.html" title="全纯函数的 Taylor 展开">全纯函数的 Taylor 展开</a> 给出收敛且等于 <span class="mx">$f$</span> 的 <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.html" title="全纯函数的 Taylor 展开">Taylor 级数</a>，满足 <a class="pn-xlink" data-xlink="def.complex-analytic" href="def.complex-analytic.html" title="解析函数">解析函数</a>。反之，若在开集的每一点附近函数都等于以该点为中心的收敛<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>，由 <a class="pn-xlink" data-xlink="thm.complex-power-series-derivative" href="thm.complex-power-series-derivative.html" title="复幂级数的逐项求导">复幂级数的逐项求导</a> 可在收敛圆盘内部逐项求导，它在每一点都<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>，因而满足 <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.goursat-triangle-proof">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="plus">+</span> <a href="prop.compact-fip.html">紧性的有限交判据</a> <span class="plus">+</span> <a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a> <span class="plus">+</span> <a href="thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <span class="plus">+</span> <a href="prop.contour-sum-estimate.html">围道积分的分割和与长度估计</a> <span class="plus">+</span> <a href="def.contour-integral.html">复围道积分</a> <span class="arrow">⟹</span> <a href="lem.goursat-triangle.html">Goursat 三角形引理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.goursat-triangle-proof.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">全纯 + 围道积分 <span class="mx">$\implies$</span> 三角形上的积分为零</div>
+<div data-conclusion="lem.goursat-triangle"><strong>结论</strong><div lang="zh-CN"><p>证明只使用<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>性，无需事先假设导数连续。</p><p>设 <span class="mx">$T$</span> 是闭三角形，<span class="mx">$f$</span> 在包含 <span class="mx">$T$</span> 的某个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>。则</p><div class="mx mx-d">$$\int_{\partial T} f(z)\,\mathrm{d}z = 0.$$</div></div></div>
+  <div class="proof"><p>设 <span class="mx">$T$</span> 是 <span class="mx">$\Omega$</span> 内的闭三角形，<span class="mx">$\eta=\oint_{\partial T} f\,\mathrm{d}z$</span>。把 <span class="mx">$T$</span> 的三条边中点连起来，分成四个全等的小三角形 <span class="mx">$T_1,\ldots,T_4$</span>；沿内部边界的积分两两抵消，故</p><div class="mx mx-d">$$\eta=\sum_{j=1}^{4}\eta_j,\qquad \eta_j=\oint_{\partial T_j}f\,\mathrm{d}z.$$</div><p>于是有某个 <span class="mx">$j$</span> 使 <span class="mx">$|\eta_j|\ge|\eta|/4$</span>。取 <span class="mx">$T^{(1)}=T_j$</span>，重复这一分法，得到嵌套的闭三角形 <span class="mx">$T\supset T^{(1)}\supset T^{(2)}\supset\cdots$</span>，满足</p><div class="mx mx-d">$$|\eta|\le 4^{n}\,|\eta_n|,\qquad \eta_n=\oint_{\partial T^{(n)}}f\,\mathrm{d}z.$$</div><p>由 <a class="pn-xlink" data-xlink="cor.heine-borel" href="cor.heine-borel.html" title="有界闭 ⟺ 紧（ℝⁿ）">有界闭 ⟺ 紧（ℝⁿ）</a>，原三角形紧。嵌套的非空闭<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>有<a class="pn-xlink" data-xlink="prop.compact-fip" href="prop.compact-fip.html" title="紧性的有限交判据">有限交性质</a>，故由 <a class="pn-xlink" data-xlink="prop.compact-fip" href="prop.compact-fip.html" title="紧性的有限交判据">紧性的有限交判据</a>，<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>非空。它们的直径按 <span class="mx">$2^{-n}$</span> 收缩，故交集是唯一一点 <span class="mx">$z_0\in T$</span>。<span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>：对任意 <span class="mx">$\varepsilon&gt;0$</span>，当 <span class="mx">$|z-z_0|$</span> 足够小时</p><div class="mx mx-d">$$f(z)=f(z_0)+f'(z_0)(z-z_0)+\rho(z),\qquad |\rho(z)|\le\varepsilon\,|z-z_0|.$$</div><p>线性函数 <span class="mx">$f(z_0)+f'(z_0)(z-z_0)$</span> 的原函数为 <span class="mx">$f(z_0)(z-z_0)+f^\prime(z_0)(z-z_0)^2/2$</span>。沿每条边参数化，再对<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">实部</a>和<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">虚部</a>分别用 <a class="pn-xlink" data-xlink="thm.ftc-riemann-part2" href="thm.ftc-riemann-part2.html" title="Newton–Leibniz 公式">Newton–Leibniz 公式</a>，端点值沿闭路相消，因此</p><div class="mx mx-d">$$\eta_n=\oint_{\partial T^{(n)}}\rho(z)\,\mathrm{d}z.$$</div><p>在 <span class="mx">$\partial T^{(n)}$</span> 上 <span class="mx">$|z-z_0|\le \operatorname{diam}T^{(n)}=2^{-n}\operatorname{diam}T$</span>，且周长 <span class="mx">$\le 2^{-n}\operatorname{perim}T$</span>，因此当下标充分大时，由 <a class="pn-xlink" data-xlink="prop.contour-sum-estimate" href="prop.contour-sum-estimate.html" title="围道积分的分割和与长度估计">围道积分的分割和与长度估计</a> 的<a class="pn-xlink" data-xlink="prop.contour-sum-estimate" href="prop.contour-sum-estimate.html" title="围道积分的分割和与长度估计">长度估计</a></p><div class="mx mx-d">$$|\eta_n|\le \varepsilon\cdot 2^{-n}\operatorname{diam}T\cdot 2^{-n}\operatorname{perim}T.$$</div><p>代回得 <span class="mx">$|\eta|\le 4^{n}\cdot\varepsilon\,4^{-n}\operatorname{diam}T\operatorname{perim}T=\varepsilon\operatorname{diam}T\operatorname{perim}T$</span>。</p><p><span class="mx">$\varepsilon$</span> 任意，故 <span class="mx">$\eta=0$</span>。</p><p>∎</p></div>
+  <div class="edge-note"><p>中点四分法只用「<span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>」，不需要 <span class="mx">$f'$</span> 连续 —— 这正是 Goursat 对 Cauchy 的改进。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.schwarz">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.max-modulus.html">最大模原理</a> <span class="plus">+</span> <a href="thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <span class="arrow">⟹</span> <a href="lem.schwarz.html">Schwarz 引理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.schwarz.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">全纯 + 最大模原理 <span class="mx">$\implies$</span> Schwarz 引理</div>
+<div data-conclusion="lem.schwarz"><strong>结论</strong><div lang="zh-CN"><p>单位圆盘的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>自映射如果固定原点，就不会增大任何点到原点的距离。只要有一个非零点到原点的距离保持不变，整个映射就是旋转。</p><p>设 <span class="mx">$\mathbb{D} = \{\, z : |z| &lt; 1 \,\}$</span>，<span class="mx">$f: \mathbb{D} \to \mathbb{D}$</span> 全纯且 <span class="mx">$f(0) = 0$</span>。则</p><p>(1) <span class="mx">$|f(z)| \le |z|$</span> 对一切 <span class="mx">$z \in \mathbb{D}$</span> 成立；</p><p>(2) <span class="mx">$|f'(0)| \le 1$</span>；</p><p>(3) 若存在 <span class="mx">$z_0 \ne 0$</span> 使 <span class="mx">$|f(z_0)| = |z_0|$</span>，或者 <span class="mx">$|f'(0)| = 1$</span>，则 <span class="mx">$f$</span> 是旋转 <span class="mx">$f(z) = e^{i\theta} z$</span>。</p></div></div>
+  <div class="proof"><p><strong>第一步：把因子 <span class="mx">$z$</span> 剥掉。</strong> <span class="mx">$f(0) = 0$</span> 且 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>，故 <span class="mx">$f$</span> 的 <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.html" title="全纯函数的 Taylor 展开">Taylor 展开</a>没有常数项，<span class="mx">$f(z) = z\,g(z)$</span>，其中</p><div class="mx mx-d">$$g(z) := \begin{cases} \dfrac{f(z)}{z}, &amp; z \ne 0, \\ f'(0), &amp; z = 0 \end{cases}$$</div><p>在 <span class="mx">$\mathbb{D}$</span> 上全纯（<span class="mx">$0$</span> 处是<strong><a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">可去</a></strong>奇点，补上 <span class="mx">$f'(0)$</span> 即可）。</p><p><strong>第二步：在圆周 <span class="mx">$|z| = r$</span> 上用<a class="pn-xlink" data-xlink="thm.max-modulus" href="thm.max-modulus.html" title="最大模原理">最大模原理</a>。</strong> 对 <span class="mx">$0 &lt; r &lt; 1$</span>，<span class="mx">$|z| = r$</span> 时 <span class="mx">$|g(z)| = |f(z)|/r \le 1/r$</span>（因为 <span class="mx">$|f| \le 1$</span>）。最大模原理给出</p><div class="mx mx-d">$$|g(z)| \le \frac{1}{r} \qquad (|z| \le r).$$</div><p><strong>第三步：令 <span class="mx">$r \to 1$</span>。</strong> 固定 <span class="mx">$z \in \mathbb{D}$</span>，取 <span class="mx">$r &gt; |z|$</span> 并令 <span class="mx">$r \to 1$</span>，得 <span class="mx">$|g(z)| \le 1$</span>，即</p><div class="mx mx-d">$$|f(z)| \le |z| \qquad (z \in \mathbb{D}), \qquad |f'(0)| = |g(0)| \le 1.$$</div><p><strong>第四步：等号。</strong> 若存在 <span class="mx">$z_0 \in \mathbb{D}$</span> 使 <span class="mx">$|g(z_0)| = 1$</span>（<span class="mx">$z_0\ne0$</span> 且 <span class="mx">$|f(z_0)| = |z_0|$</span> 时），或 <span class="mx">$|g(0)| = 1$</span>（<span class="mx">$|f'(0)| = 1$</span> 时），最大模原理说 <span class="mx">$g$</span> 是常数 <span class="mx">$c$</span> 且 <span class="mx">$|c| = 1$</span>，即 <span class="mx">$f(z) = e^{i\theta} z$</span>。</p><p>∎</p></div>
+  <div class="edge-note"><p>条件 <span class="mx">$f(0)=0$</span> 保证 Taylor 级数的常数项为零。因此除以 <span class="mx">$z$</span> 后仍得到<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a>，商在原点可<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>延拓。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-e104.implication">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.complex-exp-polar.html">复指数的极坐标表示与周期</a> <span class="arrow">⟹</span> <a href="prop.joukowski.html">Joukowski 映射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/e104.implication.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">椭圆参数方程与倒数成对的原像</div>
+<div data-conclusion="prop.joukowski"><strong>结论</strong><div lang="zh-CN"><p>Joukowski 映射 <span class="mx">$J(z)=\tfrac12(z+1/z)$</span> 定义在 <span class="mx">$\mathbb C\setminus\{0\}$</span> 上。</p><ol><li value="1">单位圆映到线段 <span class="mx">$[-1,1]$</span>，线段内点各有两个<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>，端点各有一个。</li><li value="2">圆 <span class="mx">$|z|=r&gt;1$</span> 映到以 <span class="mx">$\pm1$</span> 为焦点的椭圆。</li><li value="3">限制在 <span class="mx">$|z|&gt;1$</span> 时，<span class="mx">$J$</span> <a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.html" title="双全纯映射">双全纯</a>地映到 <span class="mx">$\mathbb C\setminus[-1,1]$</span>。</li></ol></div></div>
+  <div class="proof"><p>令 <a class="pn-xlink" data-xlink="def.complex-elementary" href="def.complex-elementary.html" title="复数初等函数"><span class="mx">$z=re^{i\theta}$</span></a>，则</p><div class="mx mx-d">$$J(z)=\tfrac12(r+r^{-1})\cos\theta+\frac{i}{2}(r-r^{-1})\sin\theta.$$</div><p>当 <span class="mx">$r=1$</span> 时像为 <span class="mx">$\cos\theta$</span>，故内点有两个<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>，端点只有一个。当 <span class="mx">$r&gt;1$</span> 时，两个半轴 <span class="mx">$a=(r+r^{-1})/2$</span>、<span class="mx">$b=(r-r^{-1})/2$</span> 满足 <span class="mx">$a^2-b^2=1$</span>，故焦点是 <span class="mx">$\pm1$</span>。</p><p>方程 <span class="mx">$J(z)=w$</span> 等价于 <span class="mx">$z^2-2wz+1=0$</span>。若 <span class="mx">$w\notin[-1,1]$</span>，两根互异、乘积为一，且都不在单位圆上，故恰有一根在圆外。若 <span class="mx">$w\in[-1,1]$</span>，两根均在单位圆上，按重数计。由此得到所述<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。</p><p><span class="mx">$J$</span> 在圆外<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>。设 <span class="mx">$z,z'$</span> 分别为 <span class="mx">$w,w'$</span> 的圆外原像，则</p><div class="mx mx-d">$$w'-w=\tfrac12(z'-z)(1-1/(zz')).$$</div><p>固定 <span class="mx">$z$</span> 时最后一个因子的模至少为 <span class="mx">$1-1/|z|&gt;0$</span>，故 <span class="mx">$w'\to w$</span> 时 <span class="mx">$z'\to z$</span>。取差商得<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">逆映射</a>的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复导数</a>为 <span class="mx">$2/(1-z^{-2})$</span>，故逆也全纯。</p></div>
+  <div class="edge-note"><p>线段内点的两个<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>互为倒数，在端点处合并。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.newman-contour">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="plus">+</span> <a href="thm.dct.html">控制收敛定理</a> <span class="plus">+</span> <a href="thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="plus">+</span> <a href="thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="plus">+</span> <a href="def.contour-integral.html">复围道积分</a> <span class="plus">+</span> <a href="def.analytic-continuation.html">解析延拓</a> <span class="arrow">⟹</span> <a href="lem.newman-tauberian.html">Newman 解析定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.newman-contour.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对核 <span class="mx">$F=e^{zT}(1+z^{2}/R^{2})$</span> 用 Cauchy 积分公式，再分段估计围道</div>
+<div data-conclusion="lem.newman-tauberian"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:[0,\infty)\to\mathbb{C}$</span> 有界、<a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积">局部可积</a>，且其 <a class="pn-xlink" data-xlink="def.laplace-transform" href="def.laplace-transform.html" title="Laplace 变换">Laplace 变换</a></p><a class="pn-xlink" data-xlink="def.laplace-transform" href="def.laplace-transform.html" title="Laplace 变换"><div class="mx mx-d">$$g(z)=\int_{0}^{\infty}f(t)\,e^{-zt}\,\mathrm{d}t\qquad(\operatorname{Re}z&gt;0)$$</div></a><p><a class="pn-xlink" data-xlink="def.analytic-continuation" href="def.analytic-continuation.html" title="解析延拓">解析延拓</a>到包含闭半平面 <span class="mx">$\{\operatorname{Re}z\ge0\}$</span> 的某个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上。则<a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分">反常积分</a> <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分"><span class="mx">$\int_{0}^{\infty}f(t)\,\mathrm{d}t$</span></a> 收敛，且等于 <span class="mx">$g(0)$</span>。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$B=\sup_{t\ge0}|f(t)|$</span>。对 <span class="mx">$T&gt;0$</span> 令 <span class="mx">$g_{T}(z)=\int_{0}^{T}f(t)e^{-zt}\,\mathrm{d}t$</span>；在 <span class="mx">$|z|\le R$</span> 上，被积函数关于 <span class="mx">$z$</span> 的差商（增量模至多 <span class="mx">$1$</span>）由 <span class="mx">$BT e^{(R+1)T}$</span> 控制，故由<a class="pn-xlink" data-xlink="thm.dct" href="thm.dct.html" title="控制收敛定理">控制收敛</a>可在积分号下求<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复导数</a>，它是<a class="pn-xlink" data-xlink="def.entire-meromorphic" href="def.entire-meromorphic.html" title="整函数与亚纯函数">整函数</a>，对 <span class="mx">$\operatorname{Re}z&gt;0$</span> 有</p><div class="mx mx-d">$$|g(z)-g_{T}(z)|\le B\,\frac{e^{-T\operatorname{Re}z}}{\operatorname{Re}z}.\tag{1}$$</div><p>固定 <span class="mx">$R&gt;0$</span>。由<a class="pn-xlink" data-xlink="def.analytic-continuation" href="def.analytic-continuation.html" title="解析延拓">解析延拓</a>假设，<span class="mx">$g$</span> 在闭半平面 <span class="mx">$\{\operatorname{Re}z\ge0\}$</span> 的某<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>上<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>；由 <a class="pn-xlink" data-xlink="cor.heine-borel" href="cor.heine-borel.html" title="有界闭 ⟺ 紧（ℝⁿ）">有界闭 ⟺ 紧（ℝⁿ）</a>，闭半圆盘 <span class="mx">$K=\{|z|\le R,\operatorname{Re}z\ge0\}$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>。在每点取<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a>使同心二倍球仍在该开邻域中，选有限个原球覆盖 <span class="mx">$K$</span>。取小于这有限个半径且小于 <span class="mx">$R$</span> 的正数 <span class="mx">$\delta$</span>。把<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">实部</a>介于 <span class="mx">$-\delta$</span> 与零之间的盘内点投影到虚轴，投影点在 <span class="mx">$K$</span> 中，投影前的点位于相应二倍球中。因此 <span class="mx">$g$</span> 在 <span class="mx">$D=\{|z|\le R,\operatorname{Re}z\ge-\delta\}$</span> 上全纯。令 <span class="mx">$C=\partial D$</span>（正向），<span class="mx">$F(z)=e^{zT}(1+z^{2}/R^{2})$</span>（整，<span class="mx">$F(0)=1$</span>）。<span class="mx">$(g-g_{T})F$</span> 在 <span class="mx">$D$</span> 的某个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>上全纯，在原点取值 <span class="mx">$g(0)-g_{T}(0)$</span>。由 <a class="pn-xlink" data-xlink="thm.cauchy-integral-formula" href="thm.cauchy-integral-formula.html" title="Cauchy 积分公式">Cauchy 积分公式</a>，</p><div class="mx mx-d">$$g(0)-g_{T}(0)=\frac{1}{2\pi i}\oint_{C}\bigl(g-g_{T}\bigr)(z)\,F(z)\,\frac{\mathrm{d}z}{z}.\tag{2}$$</div><p>令 <span class="mx">$C_{+}=C\cap\{\operatorname{Re}z&gt;0\}$</span>、<span class="mx">$C_{-}=C\cap\{\operatorname{Re}z\le0\}$</span>，把 (2) 拆成三段 <span class="mx">$I_{1}+I_{2}+I_{3}$</span>：<span class="mx">$I_{1}$</span> 在 <span class="mx">$C_{+}$</span> 上用 <span class="mx">$g-g_{T}=\int_{T}^{\infty}fe^{-zt}\,\mathrm{d}t$</span>，<span class="mx">$I_{2}$</span> 在 <span class="mx">$C_{-}$</span> 上用 <span class="mx">$-g_{T}=-\int_{0}^{T}fe^{-zt}\,\mathrm{d}t$</span>，<span class="mx">$I_{3}$</span> 是 <span class="mx">$g$</span> 在 <span class="mx">$C_{-}$</span> 上的部分。</p><p>在 <span class="mx">$|z|=R$</span> 上，<span class="mx">$R^{2}+z^{2}=2z\operatorname{Re}z$</span>，故</p><div class="mx mx-d">$$\left|1+\frac{z^{2}}{R^{2}}\right|=\frac{2|\operatorname{Re}z|}{R},\qquad |F(z)|=e^{T\operatorname{Re}z}\,\frac{2|\operatorname{Re}z|}{R}.\tag{3}$$</div><p><strong><span class="mx">$|I_{1}|\le B/R$</span></strong>：在 <span class="mx">$C_{+}$</span> 上 <span class="mx">$x=\operatorname{Re}z&gt;0$</span>，由 (1)(3)，<span class="mx">$\bigl|\int_{T}^{\infty}fe^{-tz}\mathrm{d}t\bigr||F|\le B e^{-Tx}/x\cdot e^{Tx}\cdot2x/R=2B/R$</span>；再乘 <span class="mx">$|\mathrm{d}z|/|z|=|\mathrm{d}z|/R$</span>、沿长度 <span class="mx">$\pi R$</span> 积分，得 <span class="mx">$|I_{1}|\le B/R$</span>。</p><p><strong><span class="mx">$|I_{2}|\le B/R$</span></strong>：<span class="mx">$h(z)=\int_{0}^{T}fe^{-tz}\mathrm{d}t$</span> 整，<span class="mx">$hF/z$</span> 在弦与左侧外弧围成的闭弓形邻域上全纯（该弓形满足 <span class="mx">$\operatorname{Re}z\le-\delta$</span>，不含 <span class="mx">$0$</span>）；由 <a class="pn-xlink" data-xlink="thm.cauchy-goursat" href="thm.cauchy-goursat.html" title="Cauchy–Goursat 积分定理">Cauchy 定理</a>把 <span class="mx">$C_{-}$</span> 变形为左半圆 <span class="mx">$L=\{|z|=R,\operatorname{Re}z\le0\}$</span>。在 <span class="mx">$L$</span> 上除端点外有 <span class="mx">$x&lt;0$</span>，<span class="mx">$|h|\le B(e^{-Tx}-1)/(-x)\le Be^{-Tx}/(-x)$</span>，于是 <span class="mx">$|hF|\le Be^{-Tx}/(-x)\cdot e^{Tx}\cdot2(-x)/R=2B/R$</span>，同得 <span class="mx">$|I_{2}|\le B/R$</span>。</p><p><strong><span class="mx">$I_{3}\to0$</span></strong>：在 <span class="mx">$C_{-}$</span> 上 <span class="mx">$x\le0$</span>；弦 <span class="mx">$x=-\delta$</span> 上 <span class="mx">$|F|\le2e^{-\delta T}$</span>；圆弧上 <span class="mx">$|F|=e^{xT}2|x|/R$</span>。圆弧上给定 <span class="mx">$\varepsilon&gt;0$</span>：<span class="mx">$|x|\le\varepsilon R/2$</span> 处 <span class="mx">$|F|\le\varepsilon$</span>，其余 <span class="mx">$x\le-\varepsilon R/2$</span> 处 <span class="mx">$|F|\le2e^{-\varepsilon RT/2}$</span>，故 <span class="mx">$F$</span> 在紧集 <span class="mx">$C_{-}$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致趋于</a> <span class="mx">$0$</span>；<span class="mx">$g$</span> 有界、<span class="mx">$|z|\ge\delta$</span>，故 <span class="mx">$I_{3}\to0$</span>（<span class="mx">$T\to\infty$</span>）。</p><p>于是对每个固定 <span class="mx">$R$</span>，<span class="mx">$|g(0)-g_{T}(0)|\le2B/R+o(1)$</span>（<span class="mx">$T\to\infty$</span>）。先令 <span class="mx">$T\to\infty$</span> 再令 <span class="mx">$R\to\infty$</span>，得 <span class="mx">$g_{T}(0)=\int_{0}^{T}f\to g(0)$</span>，即 <span class="mx">$\int_{0}^{\infty}f=g(0)$</span>。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">64</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.u36-holomorphic-complex-power-series-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="thm.complex-power-series-derivative.html">复幂级数的逐项求导</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>差商的增量可取任意趋零的非零<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-exp-properties">
+  <div class="edge-line"><span class="edge-head"><a href="prop.exp-properties.html">指数函数的加法公式与复导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全纯性要求复差商在每个<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>处都有极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-trig-derivatives">
+  <div class="edge-line"><span class="edge-head"><a href="prop.trig-derivatives.html">正弦与余弦的复导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>导数在整个复平面上存在，差商可以沿任意复方向趋近。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-for-univalent-inverse">
+  <div class="edge-line"><span class="edge-head"><a href="prop.univalent-inverse.html">全纯单射到像上双全纯</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从单射在区域内全纯出发，需证明它的导数不可能为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-for-biholomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="def.biholomorphic.html">双全纯映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>不仅原映射要处处<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>，逆映射也须满足同一要求。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-for-disk-half-plane">
+  <div class="edge-line"><span class="edge-head"><a href="cor.disk-half-plane.html">圆盘与半平面的分式线性等价</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>构造的分式及其逆在各自所用区域中分母不为零，因而都全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-for-sphere-automorphisms">
+  <div class="edge-line"><span class="edge-head"><a href="thm.sphere-automorphisms.html">Riemann 球面的全纯自同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在源点与像点附近选取局部坐标，用<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>性判断球面映射是否全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-laurent-singularity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.laurent-singularity.html">Laurent 主部判别孤立奇点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只在去心圆盘内要求全纯，中心的行为留给主部判别。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-residue-primitive">
+  <div class="edge-line"><span class="edge-head"><a href="prop.residue-primitive.html">去心圆盘上的原函数判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原函数须在整个去心圆盘上单值全纯，且导数等于给定函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-residue-sum-sphere">
+  <div class="edge-line"><span class="edge-head"><a href="prop.residue-sum-sphere.html">有限点与无穷远点的留数和</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>除列出的有限个点外处处全纯，故大圆之外没有其他有限奇点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-cauchy-goursat">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被积函数在区域内每点<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>，无须另设导数连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-cauchy-integral-formula">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>边界公式要求函数在闭区域的一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-cauchy-higher-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cauchy-higher-derivative.html">高阶导数公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只假定局部全纯，却能由积分表示取得任意阶<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复导数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-cauchy-inequality">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数须在估计所用圆周及其内部全纯，才能由圆周上界控制中心导数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-taylor-complex">
+  <div class="edge-line"><span class="edge-head"><a href="thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>由圆盘内处处<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>推出函数可用中心处各阶导数展开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-laurent">
+  <div class="edge-line"><span class="edge-head"><a href="thm.laurent.html">Laurent 展开定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只需在环域内全纯，内圆以内的函数值不参与假设。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-riemann-removable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riemann-removable.html">Riemann 可去奇点定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标是在中心补入一个值，使原来只在<a class="pn-xlink" data-xlink="def.punctured-neighborhood" href="def.punctured-neighborhood.html" title="去心邻域">去心邻域</a>全纯的函数整体全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-morera">
+  <div class="edge-line"><span class="edge-head"><a href="thm.morera.html">Morera 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭三角形上的积分检验用来推出区域内处处<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-zero-isolated">
+  <div class="edge-line"><span class="edge-head"><a href="prop.zero-isolated.html">零点的孤立性与阶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>非恒零的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>在零点附近可分出有限阶的幂因子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-identity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.identity.html">唯一性定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个函数都须全纯，才能把相等点视为全纯差函数的零点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-complex-differentiable-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只使用给定点处复差商存在有限极限这一条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-conformal-iff">
+  <div class="edge-line"><span class="edge-head"><a href="prop.conformal-iff.html">保角性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正向结论要求全纯且导数非零，反向结论从保角性恢复<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-residue">
+  <div class="edge-line"><span class="edge-head"><a href="def.residue.html">留数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>中心之外的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内须全纯，才能在那里进行 Laurent 展开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-residue-theorem">
+  <div class="edge-line"><span class="edge-head"><a href="thm.residue.html">留数定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被积函数除列出的孤立奇点外须在闭区域的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>上全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.cr-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>等价于实可微且分量满足 Cauchy–Riemann 方程。只知道某一点的偏导数满足方程还不够。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.goursat-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="lem.goursat-triangle.html">Goursat 三角形引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全纯性保证每条边上连续，因而围道积分有定义；在嵌套三角形的公共点处则给出复微分的一阶近似。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q22q23-analytic-eq-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.holomorphic-analytic-equivalence.html">全纯与解析等价</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件一是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上的全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q23-complex-jacobian-holo">
+  <div class="edge-line"><span class="edge-head"><a href="prop.holomorphic-real-jacobian.html">复可微映射的实 Jacobi 行列式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只需在给定点<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-meromorphic-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="prop.meromorphic-quotient.html">亚纯函数的局部商表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部分子和分母须全纯，分母在相应<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>上不能恒为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-max-modulus">
+  <div class="edge-line"><span class="edge-head"><a href="thm.max-modulus.html">最大模原理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>最大模原理要求函数在内点的整个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>上<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-schwarz">
+  <div class="edge-line"><span class="edge-head"><a href="lem.schwarz.html">Schwarz 引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>圆盘自映射须全纯，固定原点时可除去原点的一阶因子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-schwarz-pick">
+  <div class="edge-line"><span class="edge-head"><a href="thm.schwarz-pick.html">Schwarz–Pick 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>估计适用于单位圆盘到自身的任意全纯映射，微分形式使用它的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复导数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.branch-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="def.branch.html">多值函数与分支</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「全纯分支」的「全纯」就是这里的全纯 —— 分支本身是区域上的单值复值函数，所以能直接问它是否<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-harmonic-conjugate">
+  <div class="edge-line"><span class="edge-head"><a href="thm.harmonic-conjugate.html">调和函数的共轭</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>构造共轭函数的目标是使给定<a class="pn-xlink" data-xlink="def.harmonic" href="def.harmonic.html" title="调和函数">调和函数</a>成为<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>的实部。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-hurwitz">
+  <div class="edge-line"><span class="edge-head"><a href="thm.hurwitz.html">Hurwitz 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>序列各项全纯，才能利用零点的局部结构比较极限与近似函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-rouche">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rouche.html">Rouché 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所比较的函数在曲线及内部全纯，因此计数时不出现极点项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.entire-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="def.entire-meromorphic.html">整函数与亚纯函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>整函数就是「在 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb{C}$</span></a> 上处处全纯」；亚纯函数是「除掉孤立极点后全纯」。两者都是全纯概念的加限定版，所以必须先有全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q22q23-conjugate-holo">
+  <div class="edge-line"><span class="edge-head"><a href="def.harmonic-conjugate.html">共轭调和函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全纯复合函数给出共轭的定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-single-valued-branch">
+  <div class="edge-line"><span class="edge-head"><a href="prop.single-valued-branch.html">单值支的存在判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所选的对数支必须在整个区域上全纯，局部选值还须能拼接。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.disk-fixed-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="cor.holomorphic-disk-fixed-point.html">全纯自映射的闭圆盘不动点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>圆盘内部要求全纯，以便用复分析方法寻找不动点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-winding-homotopy">
+  <div class="edge-line"><span class="edge-head"><a href="thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分不变的推论要求函数在包含整个变形过程的区域内全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-montel">
+  <div class="edge-line"><span class="edge-head"><a href="thm.montel.html">Montel 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>考察由<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>组成的族，极限仍须在原区域内全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-open-mapping">
+  <div class="edge-line"><span class="edge-head"><a href="thm.open-mapping.html">开映射定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只有非常值的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>才把区域内的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>映成开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-riemann-mapping">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riemann-mapping.html">Riemann 映射定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>归一化要求选取的全纯映射在指定基点的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复导数</a>为正<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-exp-local-inverse">
+  <div class="edge-line"><span class="edge-head"><a href="prop.exp-local-inverse.html">指数函数的局部逆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在选定<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>上，指数和对应的局部逆都须<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.weierstrass-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Weierstrass 收敛定理的对象是<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>列。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q22-primitive-holo">
+  <div class="edge-line"><span class="edge-head"><a href="def.holomorphic-primitive.html">复原函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原函数要求全纯并满足导数等式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q22-log-holo">
+  <div class="edge-line"><span class="edge-head"><a href="def.holomorphic-logarithm.html">全纯对数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>h 与所选全纯对数均全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-montel-omitted-values">
+  <div class="edge-line"><span class="edge-head"><a href="thm.montel-omitted-values.html">Montel 漏值判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数列各项在同一区域内全纯，有限的子列极限也要求全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-picard-great">
+  <div class="edge-line"><span class="edge-head"><a href="thm.picard-great.html">Picard 大定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数只须在删去奇点的圆盘内全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-analytic-continuation">
+  <div class="edge-line"><span class="edge-head"><a href="def.analytic-continuation.html">解析延拓</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数元素由一个开圆盘和其上的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-monodromy">
+  <div class="edge-line"><span class="edge-head"><a href="thm.monodromy.html">单值性定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>延拓所得各局部函数须拼成整个区域上的单值<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-runge">
+  <div class="edge-line"><span class="edge-head"><a href="thm.runge.html">Runge 逼近定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求待逼近函数在包含紧集的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>内全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-to-jensen">
+  <div class="edge-line"><span class="edge-head"><a href="prop.jensen.html">Jensen 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数在闭圆盘的一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内全纯，且在圆心处不为零，故闭圆盘内只有有限个零点，可按重数逐个除去零点因子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q22q23-element-holo">
+  <div class="edge-line"><span class="edge-head"><a href="def.analytic-function-element.html">全纯函数元素</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>元素的函数在圆盘上全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q23-runge-domain-holo">
+  <div class="edge-line"><span class="edge-head"><a href="prop.runge-domain-rational-approximation.html">区域外极点的有理逼近</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被逼近函数在紧集邻域全纯，逼近项在<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-mean-value-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.holomorphic-mean-value.html">全纯函数的平均值公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数须在包含闭圆盘的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.normal-family-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="def.normal-family.html">正规族</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数族的成员都在同一区域上全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.newman-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="lem.newman-tauberian.html">Newman 解析定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设要求延拓后的 <span class="mx">$g$</span> 在一个包含虚轴的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-harmonic-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.holomorphic-harmonic.html">全纯函数的实部与虚部调和</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里假设复值函数在整个区域上全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zeta-log-holomorphic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.zeta-log-derivative.html">ζ 的对数分支与 von Mangoldt 级数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所选的对数 <span class="mx">$H$</span> 在整个半平面上全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zeta-holo">
+  <div class="edge-line"><span class="edge-head"><a href="prop.zeta-series-holomorphic.html">ζ 级数的收敛、全纯性与逐项求导</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全纯性指在开半平面内处处<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-branchedcover">
+  <div class="edge-line"><span class="edge-head"><a href="def.branched-cover.html">分支覆盖</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在源、目标的复坐标中要求映射全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.holomorphic-ramification">
+  <div class="edge-line"><span class="edge-head"><a href="def.ramification-index.html">分歧指数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分歧指数是「非常数全纯映射」的局部不变量。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.holomorphic-complex">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复可微的差商取值在 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb{C}$</span></a> 里，<span class="mx">$|h| \to 0$</span> 是<strong>二维</strong>的趋近 —— 这正是它与实可微的分水岭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.holomorphic-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.derivative.html">导数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>式子与实<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>的差商一模一样，区别只在 <span class="mx">$h$</span> 取<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>值：实情形 <span class="mx">$h \to 0$</span> 只有两个方向，复情形有无穷多个。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>王晓光《复变函数》，高等教育出版社，2025，§4.1</li><li>Ahlfors, Complex Analysis, Ch. 2 · Complex Functions</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">为什么复变函数一次可导就无穷次可导</span><span class="also">也看 <a href="thm.cauchy-higher-derivative.html">高阶导数公式</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">40 个</span></h2><ul class="sibs"><li><a href="def.riemann-sphere.html">扩充复平面与球极投影</a><span class="lay">layer 20</span></li><li><a href="def.mobius.html">分式线性变换</a><span class="lay">layer 21</span></li><li><a href="prop.stereographic-homeomorphism.html">球极投影是同胚</a><span class="lay">layer 21</span></li><li><a href="prop.stereographic-circle.html">球极投影保圆且共形</a><span class="lay">layer 22</span></li><li><a href="def.contour-integral.html">复围道积分</a><span class="lay">layer 23</span></li><li><a href="def.isolated-singularity.html">孤立奇点及其分类</a><span class="lay">layer 24</span></li><li><a href="def.biholomorphic.html">双全纯映射</a><span class="lay">layer 25</span></li><li><a href="def.branch.html">多值函数与分支</a><span class="lay">layer 25</span></li><li><a href="def.holomorphic-logarithm.html">全纯对数</a><span class="lay">layer 25</span></li><li><a href="def.holomorphic-primitive.html">复原函数</a><span class="lay">layer 25</span></li><li><a href="def.winding-number.html">绕数</a><span class="lay">layer 25</span></li><li><a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a><span class="lay">layer 25</span></li><li><a href="prop.complex-triangle.html">模长的三角不等式</a><span class="lay">layer 25</span></li><li><a href="def.complex-partial.html">复偏导数</a><span class="lay">layer 26</span></li><li><a href="def.logarithm-branch.html">对数与幂的分支</a><span class="lay">layer 26</span></li><li><a href="def.riemann-surface.html">Riemann 曲面</a><span class="lay">layer 26</span></li><li><a href="def.complex-elementary.html">复数初等函数</a><span class="lay">layer 27</span></li><li><a href="prop.wirtinger-expansion.html">Wirtinger 导数与实微分</a><span class="lay">layer 27</span></li><li><a href="prop.complex-partial-rules.html">复偏导数的运算法则</a><span class="lay">layer 28</span></li><li><a href="thm.cauchy-riemann.html">Cauchy–Riemann 方程</a><span class="lay">layer 28</span></li><li><a href="prop.conformal-iff.html">保角性</a><span class="lay">layer 29</span></li><li><a href="prop.extended-plane-compact.html">扩充复平面是紧的</a><span class="lay">layer 29</span></li><li><a href="prop.holomorphic-real-jacobian.html">复可微映射的实 Jacobi 行列式</a><span class="lay">layer 29</span></li><li><a href="prop.contour-length-estimate.html">围道积分长度估计</a><span class="lay">layer 31</span></li><li><a href="prop.contour-sum-estimate.html">围道积分的分割和与长度估计</a><span class="lay">layer 32</span></li><li><a href="prop.holomorphic-primitive-criterion.html">复原函数存在判据</a><span class="lay">layer 32</span></li><li><a href="ex.contour-1-over-z.html">∮dz/z</a><span class="lay">layer 33</span></li><li><a href="prop.complex-exp-polar.html">复指数的极坐标表示与周期</a><span class="lay">layer 36</span></li><li><a href="prop.complex-power-global-branch.html">复幂的全局分支</a><span class="lay">layer 37</span></li><li><a href="prop.exp-local-inverse.html">指数函数的局部逆</a><span class="lay">layer 37</span></li><li><a href="lem.cauchy-green.html">Cauchy–Green 恒等式</a><span class="lay">layer 38</span></li><li><a href="prop.continuous-log-holomorphic.html">连续对数的全纯性</a><span class="lay">layer 38</span></li><li><a href="prop.winding-integral.html">绕数的积分表示</a><span class="lay">layer 38</span></li><li><a href="prop.complex-root-branches-on-log-domain.html">具有对数区域的 n 次根分支</a><span class="lay">layer 39</span></li><li><a href="thm.winding-homotopy.html">绕数的同伦不变性</a><span class="lay">layer 40</span></li><li><a href="prop.winding-components.html">绕数在补集分支上恒定</a><span class="lay">layer 41</span></li><li><a href="prop.holomorphic-log-criterion.html">全纯对数存在判据</a><span class="lay">layer 42</span></li><li><a href="prop.single-valued-branch.html">单值支的存在判据</a><span class="lay">layer 43</span></li><li><a href="prop.univalent-inverse.html">全纯单射到像上双全纯</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.holomorphic">在星图里打开「全纯函数」</a>　·　
+      <a href="../browse/analysis.complex.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.holomorphic.md">Markdown 原文</a>　·　
+      <a href="def.holomorphic.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.holomorphic</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

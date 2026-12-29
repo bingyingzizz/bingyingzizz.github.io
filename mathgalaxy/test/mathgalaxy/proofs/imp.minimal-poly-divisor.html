@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先证整除，再把零化关系作用于特征向量 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cayley–Hamilton 定理 + 算子极小多项式的存在唯一性与整除判据 + 特征多项式的系数与根 ⟹ 极小多项式整除特征多项式。由 Cayley–Hamilton 定理和算子极小多项式的整除判据， μTmidχT 。特征多项式首一且次数为 n ，故得到次数界。整除关系在任意…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.minimal-poly-divisor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.minimal-poly-divisor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.minimal-poly-divisor</code></p>
+  <h1>先证整除，再把零化关系作用于特征向量</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cayley-hamilton.html">Cayley–Hamilton 定理</a> <span class="op">+</span> <a href="../nodes/prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a> <span class="op">+</span> <a href="../nodes/prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="op">⟹</span> <a href="../nodes/thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cayley-hamilton.html">Cayley–Hamilton 定理</a> <span class="an-en" lang="en">Cayley–Hamilton theorem</span> <code>thm.cayley-hamilton</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 是有限维 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a>上的<a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.html" title="线性映射">线性映射</a>，<span class="mx">$\chi_T$</span> 是它的<a class="pn-xlink" data-xlink="def.char-poly" href="../nodes/def.char-poly.html" title="特征多项式">特征多项式</a>。把 <span class="mx">$\chi_T$</span> 里出现的 <span class="mx">$x$</span> 换成 <span class="mx">$T$</span>（常数项乘 <span class="mx">$I$</span>），得到算子 <span class="mx">$\chi_T(T)$</span>。则</p><div class="mx mx-d">$$\chi_T(T) = 0$$</div><p>右边是<strong>零算子</strong>。</p><p>矩阵形式：对 <span class="mx">$A \in M_n(K)$</span> 有 <span class="mx">$\chi_A(A) = 0$</span>（零矩阵）。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a> <span class="an-en" lang="en">Existence, uniqueness and divisibility criterion for the minimal polynomial of an operator</span> <code>prop.operator-minimal-polynomial</code>
+  <div class="an-stm"><p>有限维线性算子 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.minimal-poly" href="../nodes/def.minimal-poly.html" title="极小多项式">极小多项式</a>存在且唯一。其零化<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">理想</a>满足</p><div class="mx mx-d">$$I_T=\{f\in K[x]:f(T)=0\}=(\mu_T).$$</div><p>特别地，<span class="mx">$f(T)=0$</span> 当且仅当 <span class="mx">$\mu_T\mid f$</span>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="an-en" lang="en">Coefficients and roots of the characteristic polynomial</span> <code>prop.char-poly-basic</code>
+  <div class="an-stm"><p>设 <span class="mx">$T$</span> 是<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a> <span class="mx">$K$</span> 上 <span class="mx">$n$</span> 维空间的<a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.html" title="线性映射">自同态</a>。<a class="pn-xlink" data-xlink="def.char-poly" href="../nodes/def.char-poly.html" title="特征多项式"><span class="mx">$\chi_T$</span></a> 与基无关，是首一的 <span class="mx">$n$</span> 次多项式，常数项为 <a class="pn-xlink" data-xlink="def.determinant" href="../nodes/def.determinant.html" title="行列式"><span class="mx">$(-1)^n\det T$</span></a>。若 <span class="mx">$n&gt;0$</span>，次高次项系数是 <a class="pn-xlink" data-xlink="def.trace" href="../nodes/def.trace.html" title="迹"><span class="mx">$-\operatorname{tr} T$</span></a>。它在 <span class="mx">$K$</span> 中的根恰为 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a> <span class="an-en" lang="en">The minimal polynomial divides the characteristic polynomial</span> <code>thm.minimal-poly-divisor</code>
+  <div class="an-stm"><div data-conclusion="thm.minimal-poly-divisor"><div lang="zh-CN"><p>设 <span class="mx">$T$</span> 为 <span class="mx">$n$</span> 维 <span class="mx">$K$</span> 空间上的线性算子。则 <span class="mx">$\mu_T\mid\chi_T$</span>，特别地 <span class="mx">$\deg\mu_T\le n$</span>。二者在任一扩域中的根集合都相同，重数可以不同。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.minimal-poly-divisor"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$T$</span> be a linear operator on an <span class="mx">$n$</span>-dimensional <span class="mx">$K$</span>-space. Then <span class="mx">$\mu_T\mid\chi_T$</span>; in particular <span class="mx">$\deg\mu_T\le n$</span>. The two polynomials have the same set of roots in any extension field, but their multiplicities may differ.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Prove divisibility first, then apply the annihilating relation to eigenvectors</h3><div class="proof" lang="en"><p>By Cayley–Hamilton and the divisibility criterion for the operator&#39;s minimal polynomial, <span class="mx">$\mu_T\mid\chi_T$</span>. The characteristic polynomial is monic of degree <span class="mx">$n$</span>, giving the degree bound. Divisibility persists over any extension field, so every root of <span class="mx">$\mu_T$</span> is a root of <a class="pn-xlink" data-xlink="def.char-poly" href="../nodes/def.char-poly.en.html" title="characteristic polynomial"><span class="mx">$\chi_T$</span></a>.</p><p>Conversely take a matrix <span class="mx">$A$</span> representing <span class="mx">$T$</span> and view it over an extension field containing a root <span class="mx">$\lambda$</span>. The determinant permutation formula gives the same characteristic polynomial. By its root criterion, there is an eigenvector <span class="mx">$v$</span> satisfying <span class="mx">$Av=\lambda v$</span>. The matrix identity <span class="mx">$\mu_T(A)=0$</span> still holds after scalar extension, so <span class="mx">$0=\mu_T(A)v=\mu_T(\lambda)v$</span>, whence <span class="mx">$\mu_T(\lambda)=0$</span>.</p></div><div class="proof" lang="en"><p>Divisibility gives one inclusion of root sets; the reverse follows by applying the annihilating relation to eigenvectors after scalar extension.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.cayley-hamilton" href="../nodes/thm.cayley-hamilton.html" title="Cayley–Hamilton 定理">Cayley–Hamilton 定理</a>和<a class="pn-xlink" data-xlink="prop.operator-minimal-polynomial" href="../nodes/prop.operator-minimal-polynomial.html" title="算子极小多项式的存在唯一性与整除判据">算子极小多项式的整除判据</a>，<span class="mx">$\mu_T\mid\chi_T$</span>。<a class="pn-xlink" data-xlink="def.char-poly" href="../nodes/def.char-poly.html" title="特征多项式">特征多项式</a>首一且次数为 <span class="mx">$n$</span>，故得到次数界。整除关系在任意扩域中仍成立，所以 <span class="mx">$\mu_T$</span> 的根都是 <a class="pn-xlink" data-xlink="def.char-poly" href="../nodes/def.char-poly.html" title="特征多项式"><span class="mx">$\chi_T$</span></a> 的根。</p><p>反过来，取矩阵 <span class="mx">$A$</span> 表示 <span class="mx">$T$</span>，在含根 <span class="mx">$\lambda$</span> 的扩域上看同一矩阵。行列式的置换公式仍给出原来的特征多项式。由<a class="pn-xlink" data-xlink="prop.char-poly-basic" href="../nodes/prop.char-poly-basic.html" title="特征多项式的系数与根">特征多项式的根判据</a>，存在<a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.html" title="特征值与特征向量">特征向量</a> <span class="mx">$v$</span> 满足 <span class="mx">$Av=\lambda v$</span>。矩阵等式 <span class="mx">$\mu_T(A)=0$</span> 扩域后仍成立，故 <span class="mx">$0=\mu_T(A)v=\mu_T(\lambda)v$</span>，从而 <span class="mx">$\mu_T(\lambda)=0$</span>。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整除关系给出根集的一侧包含，反向则把零化关系作用到扩域后的<a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.html" title="特征值与特征向量">特征向量</a>上。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.minimal-poly-divisor">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.minimal-poly-divisor.html#e-imp.minimal-poly-divisor">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.minimal-poly-divisor.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

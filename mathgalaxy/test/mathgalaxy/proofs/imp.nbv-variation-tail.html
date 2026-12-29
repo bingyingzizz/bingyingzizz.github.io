@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用分割的首段估计两端极限 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：全变差的区间可加性 ⟹ 全变差的规范有界变差性质。固定 x ，取以 x 为终点、变差和大于 TF(x)-ε 的分割，记起点为 a 。任意以 a 为终点的分割可接在其前，故 TF(y)≤ TF(a)≤ε 对 y≤ a 成立。于是 TF(-∞)=0 。 若 F 右连续，取 bx 充分近…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.nbv-variation-tail.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">imp.nbv-variation-tail</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nbv-variation-tail</code></p>
+  <h1>用分割的首段估计两端极限</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.variation-additive.html">全变差的区间可加性</a> <span class="op">⟹</span> <a href="../nodes/lem.nbv-variation.html">全变差的规范有界变差性质</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.variation-additive.html">全变差的区间可加性</a> <span class="an-en" lang="en">Additivity of total variation over adjacent intervals</span> <code>prop.variation-additive</code>
+  <div class="an-stm"><p>设 <span class="mx">$F:\mathbb R\to\mathbb C$</span>，<span class="mx">$a\le b$</span> 为有限<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>。则 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(b)=T_F(a)+\operatorname{Var}_{[a,b]}(F)$</span></a>，特别地 <span class="mx">$T_F$</span> 非减。若 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(a)&lt;\infty$</span></a>，区间变差等于 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(b)-T_F(a)$</span></a>；若 <span class="mx">$T_F(a)=+\infty$</span>，则右侧成为无意义的无穷减无穷。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.nbv-variation.html">全变差的规范有界变差性质</a> <span class="an-en" lang="en">Properties of the total variation function</span> <code>lem.nbv-variation</code>
+  <div class="an-stm"><div data-conclusion="lem.nbv-variation"><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$F \in BV$</span></a>。则</p><ul><li><a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(-\infty) = 0$</span></a>；</li><li>若 <span class="mx">$F$</span> <strong><a class="pn-xlink" data-xlink="def.nbv" href="../nodes/def.nbv.html" title="规范有界变差函数">右连续</a></strong>，则 <span class="mx">$T_F$</span> 也右连续，因而 <a class="pn-xlink" data-xlink="def.nbv" href="../nodes/def.nbv.html" title="规范有界变差函数"><span class="mx">$T_F\in NBV$</span></a>。</li></ul></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.nbv-variation"><strong>Conclusion</strong><div lang="en"><p>Suppose <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$F \in BV$</span></a>. Then</p><ul><li><a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F(-\infty) = 0$</span></a>;</li><li>If <span class="mx">$F$</span> is <strong><a class="pn-xlink" data-xlink="def.nbv" href="../nodes/def.nbv.en.html" title="normalised function of bounded variation">right-continuous</a></strong>, then <span class="mx">$T_F$</span> is also right-continuous, and hence <a class="pn-xlink" data-xlink="def.nbv" href="../nodes/def.nbv.en.html" title="normalised function of bounded variation"><span class="mx">$T_F\in NBV$</span></a>.</li></ul></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Estimating limits at both ends using the first segment of a partition</h3><div class="proof" lang="en"><p>Fix <span class="mx">$x$</span> and choose a partition ending at <span class="mx">$x$</span> whose sum of absolute increments exceeds <span class="mx">$T_F(x)-\varepsilon$</span>. Write <span class="mx">$a$</span> for its starting point. We can prepend any partition ending at <span class="mx">$a$</span>, so <span class="mx">$T_F(y)\le T_F(a)\le\varepsilon$</span> for <span class="mx">$y\le a$</span>. Thus <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F(-\infty)=0$</span></a>.</p><p>If <span class="mx">$F$</span> is right-continuous, choose <span class="mx">$b&gt;x$</span> close enough that <span class="mx">$|F(t)-F(x)|&lt;\varepsilon$</span> for <span class="mx">$x&lt;t\le b$</span>. Write <span class="mx">$t$</span> for the right endpoint of the first subinterval of any partition of <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.en.html" title="interval"><span class="mx">$[x,b]$</span></a>. The first absolute increment is less than <span class="mx">$\varepsilon$</span> and the remaining ones sum to at most <span class="mx">$T_F(b)-T_F(t)\le T_F(b)-T_F(x+)$</span>. Taking the supremum gives <span class="mx">$T_F(b)-T_F(x)\le\varepsilon+T_F(b)-T_F(x+)$</span>. Cancel <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F(b)$</span></a> and let <span class="mx">$\varepsilon\downarrow0$</span> to obtain right continuity.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>固定 <span class="mx">$x$</span>，取以 <span class="mx">$x$</span> 为终点、变差和大于 <span class="mx">$T_F(x)-\varepsilon$</span> 的分割，记起点为 <span class="mx">$a$</span>。任意以 <span class="mx">$a$</span> 为终点的分割可接在其前，故 <span class="mx">$T_F(y)\le T_F(a)\le\varepsilon$</span> 对 <span class="mx">$y\le a$</span> 成立。于是 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(-\infty)=0$</span></a>。</p><p>若 <span class="mx">$F$</span> 右连续，取 <span class="mx">$b&gt;x$</span> 充分近使 <span class="mx">$|F(t)-F(x)|&lt;\varepsilon$</span> 对 <span class="mx">$x&lt;t\le b$</span> 成立。任一 <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间"><span class="mx">$[x,b]$</span></a> 分割的首段终点记为 <span class="mx">$t$</span>。首段变差小于 <span class="mx">$\varepsilon$</span>，余下的变差和不超过 <span class="mx">$T_F(b)-T_F(t)\le T_F(b)-T_F(x+)$</span>。取<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上确界</a>得 <span class="mx">$T_F(b)-T_F(x)\le\varepsilon+T_F(b)-T_F(x+)$</span>。消去 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(b)$</span></a> 并令 <span class="mx">$\varepsilon\downarrow0$</span>，即得右连续。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nbv-variation-tail">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.nbv-variation.html#e-imp.nbv-variation-tail">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nbv-variation-tail.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

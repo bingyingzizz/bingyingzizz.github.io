@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>域 F（field） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 F 是一个集合， + 与 · 是 F 上的两个二元运算（即两个函数 F × F → F ）。称 (F, +, ·) 是一个域，当且仅当： (F, +) 是阿贝尔群； (F ∖ {0}, ·) 是阿贝尔群（这里 0 是加法群的单位元）； 分配律 a (b + c) = ab + ac 和 (a+b)c=ac+b… · English: field">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.field.html">
+<link rel="alternate" type="text/markdown" href="def.field.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.field.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.field.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.field.html">
+<link rel="alternate" hreflang="x-default" href="def.field.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="域 F（field） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 F 是一个集合， + 与 · 是 F 上的两个二元运算（即两个函数 F × F → F ）。称 (F, +, ·) 是一个域，当且仅当： (F, +) 是阿贝尔群； (F ∖ {0}, ·) 是阿贝尔群（这里 0 是加法群的单位元）； 分配律 a (b + c) = ab + ac 和 (a+b)c=ac+b… · English: field">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.field.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.field.html#concept","name":"域","alternateName":"field","description":"设 F 是一个集合， + 与 · 是 F 上的两个二元运算（即两个函数 F × F → F ）。称 (F, +, ·) 是一个域，当且仅当： (F, +) 是阿贝尔群； (F ∖ {0}, ·) 是阿贝尔群（这里 0 是加法群的单位元）； 分配律 a (b + c) = ab + ac 和 (a+b)c=ac+b…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.field.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.field","keywords":"定义, 代数, 域"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"环、理想与局部化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html"},{"@type":"ListItem","position":4,"name":"域","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.field.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html">环、理想与局部化</a><span class="sep">›</span><span aria-current="page">域</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.field.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>域<span class="en" lang="en">field</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.field">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.field.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">域 <span class="mx">$F$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 7</li><li>抽象代数</li><li>环、理想与局部化</li></ul>
+    <p class="idline"><code>def.field</code> · 定义 · 代数 · 域</p>
+    <p class="aka"><span class="aka-k">又称</span>域<span class="aka-s">·</span>field<span class="aka-s">·</span>数域</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$F$</span> 是一个<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$F$</span> 上的两个<strong><a class="pn-xlink" data-xlink="def.binary-operation" href="def.binary-operation.html" title="二元运算">二元运算</a></strong>（即两个函数 <span class="mx">$F \times F \to F$</span>）。称 <span class="mx">$(F, +, \cdot)$</span> 是一个<strong>域</strong>，当且仅当：</p><ul><li><span class="mx">$(F, +)$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>；</li><li><span class="mx">$(F \setminus \{0\}, \cdot)$</span> 是<strong>阿贝尔群</strong>（这里 <span class="mx">$0$</span> 是加法群的单位元）；</li><li><strong>分配律</strong> <span class="mx">$a (b + c) = ab + ac$</span> 和 <span class="mx">$(a+b)c=ac+bc$</span> 对一切 <span class="mx">$a, b, c \in F$</span> 成立。</li></ul>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.division-ring.html">除环</a></section><section class="sec"><h2>特例</h2><a href="def.finite-field.html">有限域</a> · <a href="def.perfect-field.html">完全域</a></section><section class="sec"><h2>进一步的特例</h2><a href="ex.finite-field.html">四元域</a> · <a href="def.perfect-positive-char.html">正特征完全域</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.field-domain.html">域是整环</a> · <a href="lem.field-hom-injective.html">保单位域同态为单射</a> · <a href="prop.field-iff-trivial-ideals.html">域的理想判据</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 与 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a> 都是域。在<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>环中，<span class="mx">$2$</span> 没有乘法逆元。要求每个非零元可逆的作用见 <a class="pn-xlink" data-xlink="prop.field-domain" href="prop.field-domain.html" title="域是整环">域是整环</a>；有限整环的逆命题见 <a class="pn-xlink" data-xlink="lem.finite-domain-field" href="lem.finite-domain-field.html" title="有限整环是域">有限整环是域</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F$</span> be a <strong>set</strong> and let <span class="mx">$+$</span> and <span class="mx">$\cdot$</span> be two <strong><a class="pn-xlink" data-xlink="def.binary-operation" href="def.binary-operation.en.html" title="binary operation">binary operations</a></strong> on <span class="mx">$F$</span> (that is, two functions <span class="mx">$F \times F \to F$</span>). Then <span class="mx">$(F, +, \cdot)$</span> is a <strong>field</strong> if and only if:</p><ul><li><span class="mx">$(F, +)$</span> is an <strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a></strong>;</li><li><span class="mx">$(F \setminus \{0\}, \cdot)$</span> is an <strong>abelian group</strong> (here <span class="mx">$0$</span> is the identity of the additive group);</li><li>the <strong>distributive laws</strong> <span class="mx">$a (b + c) = ab + ac$</span> and <span class="mx">$(a+b)c=ac+bc$</span> hold for all <span class="mx">$a, b, c \in F$</span>.</li></ul><h3>Notes <span class="abs-state">draft</span></h3><p>Both <a class="pn-xlink" data-xlink="def.rat" href="def.rat.en.html" title="rationals"><span class="mx">$\mathbb Q$</span></a> and <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers"><span class="mx">$\mathbb R$</span></a> are fields. In the ring of integers, <span class="mx">$2$</span> has no multiplicative inverse. For the role of the requirement that every nonzero element be invertible, see <a class="pn-xlink" data-xlink="prop.field-domain" href="prop.field-domain.en.html" title="Every field is an integral domain">Every field is an integral domain</a>; for the converse in the case of finite <a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.en.html" title="integral domain">integral domains</a>, see <a class="pn-xlink" data-xlink="lem.finite-domain-field" href="lem.finite-domain-field.en.html" title="Finite integral domains are fields">Finite integral domains are fields</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">10</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.field-domain">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.int-domain.html">整环</a> <span class="arrow">⟹</span> <a href="prop.field-domain.html">域是整环</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.field-domain.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用分配律补齐零元的运算</div>
+<div data-conclusion="prop.field-domain"><strong>结论</strong><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>都是<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>。特别地，域中非零元的乘积仍非零。</p></div></div>
+  <div class="proof"><p>先由 <span class="mx">$a0=a(0+0)=a0+a0$</span> 在加法群中消去一项，得 <span class="mx">$a0=0$</span>。同理 <span class="mx">$0a=0$</span>。非零元在乘法下构成<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>，故其中有单位 <span class="mx">$1\ne0$</span>，且任意两个非零元的乘积非零。乘法的结合律与交换律在所有因子非零时由群公理给出，至少一个因子等于零时两侧同为零。又 <span class="mx">$1\cdot0=0$</span>，故 <span class="mx">$1$</span> 是整个域的乘法单位元。合并加法群公理和分配律便得到<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>的全部条件。</p></div>
+  <div class="edge-note"><p>每个域都是<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>，因而两个非零元的乘积非零。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fraction-field-universal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a> <span class="plus">+</span> <a href="def.int-domain.html">整环</a> <span class="plus">+</span> <a href="def.multiplicative-subset.html">乘性子集</a> <span class="arrow">⟹</span> <a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.fraction-field-universal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用整环的消去律化简局部化</div>
+<div data-conclusion="prop.fraction-field-universal"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a> <span class="mx">$A$</span> 的分式满足 <span class="mx">$a/s=b/t$</span> 当且仅当 <span class="mx">$at=bs$</span>。它们构成域，<span class="mx">$a\mapsto a/1$</span> 嵌入 <span class="mx">$A$</span>。对任一域 <span class="mx">$K$</span> 和<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a> <span class="mx">$\varphi:A\to K$</span>，存在唯一延拓</p><div class="mx mx-d" data-mg-linked-tex="\bar\varphi:\href{def.field-of-fractions.html}{\operatorname{Frac}(A)}\to K,\qquad a/s\longmapsto\varphi(a)\varphi(s)^{-1}." data-mg-part-links="[{&quot;href&quot;:&quot;def.field-of-fractions.html&quot;,&quot;target&quot;:&quot;def.field-of-fractions&quot;}]">$$\bar\varphi:\operatorname{Frac}(A)\to K,\qquad a/s\longmapsto\varphi(a)\varphi(s)^{-1}.$$</div><p>它是域嵌入。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>中非零元之积仍非零，故 <a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.html" title="乘性子集"><span class="mx">$S=A\setminus\{0\}$</span></a> 是<a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.html" title="乘性子集">乘性子集</a>。由<a class="pn-xlink" data-xlink="prop.commutative-ring-localization" href="prop.commutative-ring-localization.html" title="环局部化的良定义与泛性质">交换环局部化定理</a>，分式构成交换环，运算为</p><div class="mx mx-d" data-mg-linked-tex="\frac a s+\frac b t=\href{def.ring-localization.html}{\frac{at+bs}{st}},\qquad \frac a s\frac b t=\href{def.ring-localization.html}{\frac{ab}{st}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.ring-localization.html&quot;,&quot;target&quot;:&quot;def.ring-localization&quot;},{&quot;href&quot;:&quot;def.ring-localization.html&quot;,&quot;target&quot;:&quot;def.ring-localization&quot;}]">$$\frac a s+\frac b t=\frac{at+bs}{st},\qquad \frac a s\frac b t=\frac{ab}{st}.$$</div><p>相等条件是存在 <span class="mx">$u\in S$</span> 使 <span class="mx">$u(at-bs)=0$</span>。消去非零的 <span class="mx">$u$</span> 即得交叉相乘的判据。特别地 <span class="mx">$a/1=b/1$</span> 强制 <span class="mx">$a=b$</span>，于是自然映射是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，且 <span class="mx">$1/1\ne0/1$</span>。每个非零分式 <span class="mx">$a/s$</span> 都有 <span class="mx">$a\ne0$</span>，故有逆 <span class="mx">$s/a$</span>。</p><p>由于 <span class="mx">$\varphi$</span> 单射，<span class="mx">$S$</span> 的像在 <span class="mx">$K$</span> 中都可逆。<a class="pn-xlink" data-xlink="prop.commutative-ring-localization" href="prop.commutative-ring-localization.html" title="环局部化的良定义与泛性质">局部化的泛性质</a>给出唯一延拓。由 <span class="mx">$a/s=(a/1)(s/1)^{-1}$</span> 得到所列公式，且其值为零只可能有 <span class="mx">$a=0$</span>，故延拓也是单射。</p></div>
+  <div class="edge-note"><p>对<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a> <span class="mx">$A$</span>，非零分母的分式满足 <span class="mx">$a/s=b/t\iff at=bs$</span>，构成域 <a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域"><span class="mx">$\operatorname{Frac}(A)$</span></a>，且 <span class="mx">$a\mapsto a/1$</span> 是嵌入。到域 <span class="mx">$K$</span> 的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a><a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a> <span class="mx">$\varphi:A\to K$</span> 唯一延拓为域嵌入 <span class="mx">$a/s\mapsto\varphi(a)\varphi(s)^{-1}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.division-algorithm">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.polynomial.html">一元多项式</a> <span class="plus">+</span> <a href="prop.polynomial-ring-domain.html">域上多项式环的整环性质与乘积次数</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="arrow">⟹</span> <a href="thm.division-algorithm.html">带余除法</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.division-algorithm.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐次消去最高次项并比较次数</div>
+<div data-conclusion="thm.division-algorithm"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<span class="mx" data-mg-linked-tex="f,g\in \href{def.polynomial-ring.html}{K[x]}" data-mg-part-links="[{&quot;href&quot;:&quot;def.polynomial-ring.html&quot;,&quot;target&quot;:&quot;def.polynomial-ring&quot;}]">$f,g\in K[x]$</span> 且 <span class="mx">$g\ne0$</span>。则存在唯一的商 <span class="mx" data-mg-linked-tex="q\in \href{def.polynomial-ring.html}{K[x]}" data-mg-part-links="[{&quot;href&quot;:&quot;def.polynomial-ring.html&quot;,&quot;target&quot;:&quot;def.polynomial-ring&quot;}]">$q\in K[x]$</span> 和余式 <span class="mx" data-mg-linked-tex="r\in \href{def.polynomial-ring.html}{K[x]}" data-mg-part-links="[{&quot;href&quot;:&quot;def.polynomial-ring.html&quot;,&quot;target&quot;:&quot;def.polynomial-ring&quot;}]">$r\in K[x]$</span>，满足</p><div class="mx mx-d">$$f=qg+r,$$</div><p>其中 <span class="mx">$r=0$</span>，或 <span class="mx">$r\ne0$</span> 且 <span class="mx">$\deg r&lt;\deg g$</span>。 因此 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$K[x]$</span></a> 是 <strong><a class="pn-xlink" data-xlink="def.euclidean-domain" href="def.euclidean-domain.html" title="Euclid 整环">Euclid 整环</a></strong>，以非零多项式的次数为 <a class="pn-xlink" data-xlink="def.euclidean-domain" href="def.euclidean-domain.html" title="Euclid 整环">Euclid 函数</a>。</p></div></div>
+  <div class="proof"><p><strong>存在性。</strong> 令 <span class="mx">$n=\deg g$</span>。若 <span class="mx">$f=0$</span>，取 <span class="mx">$q=r=0$</span>。对非零 <span class="mx">$f$</span> 的次数作强归纳，即对次数上界应用<a class="pn-xlink" data-xlink="thm.induction" href="thm.induction.html" title="归纳原理与递推定义">归纳原理</a>。若 <span class="mx">$\deg f&lt;\deg g$</span>，取 <span class="mx">$q=0$</span>、<span class="mx">$r=f$</span>。否则记 <span class="mx">$m=\deg f$</span>，两者的<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">首项系数</a>分别为 <span class="mx">$a_m,b_n$</span>。因 <span class="mx">$K$</span> 是域且 <span class="mx">$b_n\ne0$</span>，可以令</p><div class="mx mx-d">$$c=a_m b_n^{-1},\qquad f_1=f-cx^{m-n}g.$$</div><p>右侧两项的最高次项抵消。若 <span class="mx">$f_1=0$</span>，取 <span class="mx">$q=cx^{m-n}$</span>、<span class="mx">$r=0$</span> 即可，这也涵盖两个非零常数相除的情形。否则 <span class="mx">$\deg f_1&lt;m$</span>，归纳给出 <span class="mx">$f_1=q_1g+r$</span>，其中 <span class="mx">$r=0$</span> 或 <span class="mx">$\deg r&lt;n$</span>。于是 <span class="mx">$f=(cx^{m-n}+q_1)g+r$</span>。</p><p><strong>唯一性。</strong> 若 <span class="mx">$qg+r=q'g+r'$</span>，则 <span class="mx">$(q-q')g=r'-r$</span>。假设 <span class="mx">$q\ne q'$</span>，由<a class="pn-xlink" data-xlink="prop.polynomial-ring-domain" href="prop.polynomial-ring-domain.html" title="域上多项式环的整环性质与乘积次数">乘积次数公式</a>，左端非零且次数至少为 <span class="mx">$n$</span>。右端所有次数不低于 <span class="mx">$n$</span> 的系数都为零，矛盾。故 <span class="mx">$q=q'$</span>，进而 <span class="mx">$r=r'$</span>。结合 <span class="mx">$K[x]$</span> 是整环，这正给出以次数为 <a class="pn-xlink" data-xlink="def.euclidean-domain" href="def.euclidean-domain.html" title="Euclid 整环">Euclid 函数</a>的带余除法。</p></div>
+  <div class="edge-note"><p>目标是商与低次余式的存在和唯一。存在性证明利用域中非零<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">首项系数</a>的逆 <span class="mx">$b_n^{-1}$</span>。唯一性证明用到整环上非零多项式乘积的次数可加性。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fg-ideal-test-not-injective">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.injective-module.html">内射模</a> <span class="plus">+</span> <a href="def.finitely-generated-ideal.html">有限生成理想</a> <span class="arrow">⟹</span> <a href="ex.fg-ideal-test-not-injective.html">有限生成理想检验不足以判定内射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.fg-ideal-test-not-injective.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用支集的示性序列生成理想，再逐坐标检验恒等映射</div>
+<div data-conclusion="ex.fg-ideal-test-not-injective"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$k$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<span class="mx">$R=k^{\mathbb N}$</span> 按坐标相加和相乘，<span class="mx">$I$</span> 是只有有限个非零坐标的序列组成的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。</p><ol><li value="1">对 <span class="mx">$R$</span> 的每个<a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想">有限生成理想</a> <span class="mx">$J$</span> 与每个 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a> <span class="mx">$f:J\to I$</span>，存在 <span class="mx">$x\in I$</span> 使 <span class="mx">$f(a)=ax$</span> 对所有 <span class="mx">$a\in J$</span> 成立。</li><li value="2"><span class="mx">$I$</span> 不是<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a> <span class="mx">$R$</span>-模。</li></ol></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想">有限生成理想</a>由一个示性序列生成。</strong> 设 <span class="mx">$J=(a_1,\ldots,a_n)$</span>，<span class="mx">$T$</span> 是各 <span class="mx">$a_i$</span> 的非零坐标位置之并。令 <span class="mx">$e\in R$</span> 在 <span class="mx">$T$</span> 上取一，在其余坐标取零。每个 <span class="mx">$a_i=a_ie$</span>，故 <span class="mx">$J\subseteq(e)$</span>。反过来，对 <span class="mx">$m\in T$</span>，取最小的 <span class="mx">$i$</span> 使 <span class="mx">$a_i(m)\ne0$</span>，令 <span class="mx">$c_i(m)=a_i(m)^{-1}$</span>，其余的 <span class="mx">$c_j(m)$</span> 取零。对 <span class="mx">$m\notin T$</span>，令所有 <span class="mx">$c_j(m)=0$</span>。这样得到序列 <span class="mx">$c_1,\ldots,c_n\in R$</span>，且 <span class="mx">$\sum_i c_ia_i=e$</span>。所以 <a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想"><span class="mx">$J=(e)$</span></a>。零<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>对应 <span class="mx">$T=\emptyset$</span>。</p><p><strong>通过检验。</strong> 设 <span class="mx">$f:J\to I$</span> 是 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a>，取 <span class="mx">$x=f(e)\in I$</span>。对 <span class="mx">$a\in J=(e)$</span> 有 <span class="mx">$a=ae$</span>，故 <span class="mx">$f(a)=f(ae)=a f(e)=ax$</span>。</p><p><strong>不<a class="pn-xlink" data-xlink="def.injective-module" href="def.injective-module.html" title="内射模">内射</a>。</strong> 若 <span class="mx">$I$</span> 内射，恒等映射 <span class="mx">$I\to I$</span> 可延拓为 <span class="mx">$g:R\to I$</span>。令 <span class="mx">$x=g(1)\in I$</span>，则对每个 <span class="mx">$a\in I$</span> 有 <span class="mx">$a=g(a)=ax$</span>。取 <span class="mx">$a$</span> 为只在第 <span class="mx">$m$</span> 个坐标等于一、其余坐标为零的序列，比较第 <span class="mx">$m$</span> 个坐标得 <span class="mx">$x(m)=1$</span>。这对每个 <span class="mx">$m$</span> 都成立，与 <span class="mx">$x$</span> 只有有限个非零坐标矛盾。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.valued-field-completion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.absolute-value.html">域上的绝对值</a> <span class="plus">+</span> <a href="thm.metric-completion.html">度量完备化定理</a> <span class="plus">+</span> <a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="plus">+</span> <a href="def.nonarch-absolute-value.html">非 Archimedes 绝对值</a> <span class="arrow">⟹</span> <a href="thm.valued-field-completion.html">绝对值域的完备化</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.valued-field-completion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在 Cauchy 等价类上逐项延拓域运算</div>
+<div data-conclusion="thm.valued-field-completion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F$</span> 是带<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">实值绝对值</a> <a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值"><span class="mx">$|\cdot|$</span></a> 的域，给它赋予<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离</a> <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间"><span class="mx">$d(x,y)=|x-y|$</span></a>。对任一<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">度量完备化</a> <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化"><span class="mx">$(\widehat F,\widehat d,i)$</span></a>，存在唯一使 <span class="mx">$i$</span> 成为<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域嵌入</a>、且加法、乘法和非零元的取逆连续的域结构。延拓的<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">绝对值</a>由</p><div class="mx mx-d" data-mg-linked-tex="\href{def.absolute-value.html}{|x|_{\widehat F}}=\href{def.metric-completion.html}{\widehat d(x,0)},\qquad \href{def.metric-completion.html}{\widehat d(x,y)}=\href{def.absolute-value.html}{|x-y|_{\widehat F}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.absolute-value.html&quot;,&quot;target&quot;:&quot;def.absolute-value&quot;},{&quot;href&quot;:&quot;def.metric-completion.html&quot;,&quot;target&quot;:&quot;def.metric-completion&quot;},{&quot;href&quot;:&quot;def.metric-completion.html&quot;,&quot;target&quot;:&quot;def.metric-completion&quot;},{&quot;href&quot;:&quot;def.absolute-value.html&quot;,&quot;target&quot;:&quot;def.absolute-value&quot;}]">$$|x|_{\widehat F}=\widehat d(x,0),\qquad \widehat d(x,y)=|x-y|_{\widehat F}$$</div><p>唯一给出。若原绝对值为<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">非 Archimedes 绝对值</a>，延拓也具有此性质。在相容于原嵌入的等距域同构意义下，所得完备绝对值域唯一。</p></div></div>
+  <div class="proof"><p><strong>度量模型。</strong> 由<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">绝对值</a>的正定性、<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">乘法性</a>和<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">三角不等式</a>，有 <span class="mx">$|1|=|-1|=1$</span>，故 <span class="mx">$d(x,y)=|x-y|$</span> 是<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离</a>。根据<a class="pn-xlink" data-xlink="thm.metric-completion" href="thm.metric-completion.html" title="度量完备化定理">度量完备化定理</a>，可先将 <span class="mx">$\widehat F$</span> 取为 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>的<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>，嵌入 <a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化"><span class="mx">$i:F\to\widehat F$</span></a> 取常值列的类。令零元为 <span class="mx">$i(0)$</span>，并定义</p><div class="mx mx-d">$$|[a_n]|_{\widehat F}=\widehat d([a_n],0)=\lim_{n\to\infty}|a_n|.$$</div><p>此值由距离给出，故良定义，并且仅在等价类为零时为零。常值列的绝对值不变。</p><p><strong><a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域运算</a>。</strong> 加法、取负逐项定义，保持 Cauchy 性及等价关系。相乘也逐项定义：Cauchy 列有界，因为尾部在某个单位球中，余下仅有限项；由三角不等式，</p><div class="mx mx-d">$$|a_nb_n-a_mb_m|\le |a_n|\,|b_n-b_m|+|b_m|\,|a_n-a_m|.$$</div><p>故逐项乘积是 Cauchy 列。同理若 <span class="mx">$(a'_n),(b'_n)$</span> 分别与原列等价，</p><div class="mx mx-d">$$|a_nb_n-a'_nb'_n|\le |a_n|\,|b_n-b'_n|+|b'_n|\,|a_n-a'_n|\longrightarrow0,$$</div><p>所以乘法良定义。各环公理逐项继承自 <span class="mx">$F$</span>。</p><p>由距离定义和<a class="pn-xlink" data-xlink="prop.limit-arithmetic" href="prop.limit-arithmetic.html" title="极限的四则运算与保序性">实数极限四则运算</a>，<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值"><span class="mx">$|xy|_{\widehat F}=|x|_{\widehat F}|y|_{\widehat F}$</span></a>，且 <span class="mx">$\widehat d(x,y)=|x-y|_{\widehat F}$</span>。从原三角不等式取极限得延拓后的三角不等式；若原来满足<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">强三角不等式</a>，对 <span class="mx">$\max(|a_n|,|b_n|)$</span> 取极限（<span class="mx">$\max$</span> 为连续函数）也得延拓后的强三角不等式。</p><p>若 <span class="mx">$x=[a_n]\ne0$</span>，则充分大时 <span class="mx">$|a_n|\ge|x|_{\widehat F}/2&gt;0$</span>。由</p><div class="mx mx-d">$$|a_n^{-1}-a_m^{-1}|=\frac{|a_n-a_m|}{|a_n|\,|a_m|}$$</div><p>知最终逐项取逆仍为 Cauchy 列（前面有限项任选非零值），与原列的乘积最终等于 <span class="mx">$1$</span>，故其等价类是 <span class="mx">$x$</span> 的逆元。于是完备化具有<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域结构</a>。</p><p><strong>连续与唯一。</strong> 上述加法、乘法估计在延拓后仍成立：在任意点附近绝对值有界，所以二元运算连续；非零点附近绝对值另有正下界，逆元估计给出取逆连续性。由于 <span class="mx">$F$</span> 在完备化中<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>，任意 <span class="mx">$x,y$</span> 都可由 <span class="mx">$F$</span> 中的序列逼近，连续延拓的和与积只能是这些序列对应和与积的极限，故域结构唯一。与距离相容的绝对值只能是到零的距离。</p><p>对于任一其他给定的<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">度量完备化</a>，度量完备化定理给出唯一与嵌入相容的<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">满射等距映射</a>。沿其传递上述域运算及绝对值，可得同样的性质；稠密性与连续性保证该映射为<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a>，且唯一。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.zmodn-field">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.zmodn-units.html">剩余类环的单位群</a> <span class="plus">+</span> <a href="def.prime.html">素数</a> <span class="arrow">⟹</span> <a href="prop.zmodn-field.html">剩余类环的域判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.zmodn-field.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按模数的正因数判别非零类是否可逆</div>
+<div data-conclusion="prop.zmodn-field"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$n$</span> 是正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。<a class="pn-xlink" data-xlink="def.zmodn" href="def.zmodn.html" title="剩余类环">剩余类环</a> <a class="pn-xlink" data-xlink="def.zmodn" href="def.zmodn.html" title="剩余类环"><span class="mx">$\mathbb Z/n\mathbb Z$</span></a> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>当且仅当 <span class="mx">$n$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>。模素数 <span class="mx">$p$</span> 所得的域记为 <span class="mx">$\mathbb F_p$</span>。</p></div></div>
+  <div class="proof"><p>模 <span class="mx">$1$</span> 时零与单位元重合，故不是域。若 <span class="mx">$n$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>，每个非零类的<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">代表元</a>都不被 <span class="mx">$n$</span> <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a>，故与 <span class="mx">$n$</span> <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数">互素</a>而<a class="pn-xlink" data-xlink="prop.zmodn-units" href="prop.zmodn-units.html" title="剩余类环的单位群">可逆</a>，所得非零<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换环</a>是域。若 <span class="mx">$n$</span> 为<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">合数</a>，取<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">正因数</a> <span class="mx">$a$</span> 满足 <span class="mx">$1&lt;a&lt;n$</span>。则 <a class="pn-xlink" data-xlink="def.zmodn" href="def.zmodn.html" title="剩余类环"><span class="mx">$[a]$</span></a> 非零而 <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数"><span class="mx">$\gcd(a,n)=a&gt;1$</span></a>，所以它<a class="pn-xlink" data-xlink="prop.zmodn-units" href="prop.zmodn-units.html" title="剩余类环的单位群">不可逆</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.mg4h1-finite-domain-field">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.int-domain.html">整环</a> <span class="arrow">⟹</span> <a href="lem.finite-domain-field.html">有限整环是域</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.mg4h1-finite-domain-field.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限集上的非零元乘法单射即满射</div>
+<div data-conclusion="lem.finite-domain-field"><strong>结论</strong><div lang="zh-CN"><p>任意<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">有限整环</a>均为<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$a\ne0$</span>。乘法映射 <span class="mx">$R\to R,\ x\mapsto ax$</span> 因无零因子而<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。有限集合上的单射为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，故存在 <span class="mx">$b\in R$</span> 使 <span class="mx">$ab=1$</span>。所以每个非零元素<a class="pn-xlink" data-xlink="def.ring-unit" href="def.ring-unit.html" title="环的可逆元">可逆</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.mg4h1-field-hom-injective">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.group-hom-injective.html">群同态的单射判据</a> <span class="plus">+</span> <a href="def.ring-hom.html">环同态</a> <span class="arrow">⟹</span> <a href="lem.field-hom-injective.html">保单位域同态为单射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.mg4h1-field-hom-injective.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用逆元排除核中的非零元</div>
+<div data-conclusion="lem.field-hom-injective"><strong>结论</strong><div lang="zh-CN"><p>任意保单位<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同态</a> <span class="mx">$\varphi:F\to K$</span> 均为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$a\ne0$</span>，则 <span class="mx">$\varphi(a)\varphi(a^{-1})=\varphi(1)=1$</span>，从而 <span class="mx">$\varphi(a)\ne0$</span>。因此核为零，由<a class="pn-xlink" data-xlink="lem.group-hom-injective" href="lem.group-hom-injective.html" title="群同态的单射判据">加法群同态的单射判据</a>可知 <span class="mx">$\varphi$</span> 单射。</p></div>
+  <div class="edge-note"><p>任意保单位域同态都是单射。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.field-iff-trivial-ideals">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="plus">+</span> <a href="def.principal-ideal.html">主理想</a> <span class="plus">+</span> <a href="def.ring.html">环</a> <span class="arrow">⟹</span> <a href="prop.field-iff-trivial-ideals.html">域的理想判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.field-iff-trivial-ideals.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">考察非零元生成的主理想</div>
+<div data-conclusion="prop.field-iff-trivial-ideals"><strong>结论</strong><div lang="zh-CN"><p>非零<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a> <span class="mx">$R$</span> 为域，当且仅当其仅有<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$(0)$</span> 和 <span class="mx">$R$</span>。</p></div></div>
+  <div class="proof"><p>若为域，任一非零<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>含非零元 <span class="mx">$a$</span>，也含 <span class="mx">$a^{-1}a=1$</span>，故为全环。反之，任取非零 <span class="mx">$a\in R$</span>，其<a class="pn-xlink" data-xlink="def.principal-ideal" href="def.principal-ideal.html" title="主理想">主理想</a> <span class="mx">$(a)$</span> 非零，故等于 <span class="mx">$R$</span>。于是 <span class="mx">$1=ab$</span> 对某个 <span class="mx">$b\in R$</span> 成立，故 <span class="mx">$a$</span> 可逆。由 <span class="mx">$R\ne0$</span> 和<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>公理知 <span class="mx">$R$</span> 为域。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.center-simple-ring-field">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.simple-ring.html">单环</a> <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="plus">+</span> <a href="prop.ring-center-subring.html">环的中心是交换子环</a> <span class="plus">+</span> <a href="def.ring-center.html">环的中心</a> <span class="arrow">⟹</span> <a href="lem.center-simple-ring-field.html">单环的中心是域</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.center-simple-ring-field.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由单性构造非零中心元的逆</div>
+<div data-conclusion="lem.center-simple-ring-field"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.simple-ring" href="def.simple-ring.html" title="单环">单环</a> <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心">中心</a> <a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心"><span class="mx">$Z(R)$</span></a> <a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">是域</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.ring-center-subring" href="prop.ring-center-subring.html" title="环的中心是交换子环">环的中心是交换子环</a>，<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心"><span class="mx">$Z(R)$</span></a> 含与 <span class="mx">$R$</span> 相同的单位元 <span class="mx">$1\ne0$</span>。取非零 <a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心"><span class="mx">$z\in Z(R)$</span></a>。由<a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心">中心的定义</a>，<span class="mx">$z$</span> 与每个环元交换，故 <span class="mx">$Rz$</span> 是非零<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">双边理想</a>，由<a class="pn-xlink" data-xlink="def.simple-ring" href="def.simple-ring.html" title="单环">单性</a> <span class="mx">$Rz=R$</span>，存在 <span class="mx">$x$</span> 使 <span class="mx">$xz=1=zx$</span>。</p><p>对任意 <span class="mx">$r\in R$</span>，由 <span class="mx">$zr=rz$</span> 左右同乘 <span class="mx">$x$</span> 得 <span class="mx">$rx=xr$</span>，所以 <a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心"><span class="mx">$x\in Z(R)$</span></a>。 ∎</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.simple-ring" href="def.simple-ring.html" title="单环">单环</a> <span class="mx">$R$</span> 的环中心 <a class="pn-xlink" data-xlink="def.ring-center" href="def.ring-center.html" title="环的中心"><span class="mx">$Z(R)$</span></a> 是域，每个非零中心元的逆仍在中心。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">72</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.field-to-complex-field">
+  <div class="edge-line"><span class="edge-head"><a href="prop.complex-field.html">复数域与模的乘法性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>验证非零<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>都有乘法逆元，连同加法、乘法及分配律得到域结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-field-domain">
+  <div class="edge-line"><span class="edge-head"><a href="prop.field-domain.html">域是整环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>非零因子可乘以逆元，从零乘积中消去这个因子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-ordered">
+  <div class="edge-line"><span class="edge-head"><a href="def.ordered-field.html">有序域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有序域 = <strong>域</strong> + 一条与运算相容的全序：先有域，再加上序。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.vs.html">代数基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「设 <span class="mx">$K$</span> 是域，<span class="mx">$V$</span> 是 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>」—— 向量空间的<strong>系数</strong>取自一个域。（取 <span class="mx">$K = \mathbb{R}$</span> 就是最常用的实向量空间。）</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-dedekind-independence">
+  <div class="edge-line"><span class="edge-head"><a href="lem.dedekind-independence.html">Dedekind 特征标线性无关定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>域的非零元构成特征标的乘法目标群，同一域还提供线性关系的系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-prop-frobenius-endomorphism">
+  <div class="edge-line"><span class="edge-head"><a href="prop.frobenius-endomorphism.html">Frobenius 同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单射结论专门针对域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-prop-prime-subfield">
+  <div class="edge-line"><span class="edge-head"><a href="prop.prime-subfield.html">域的特征与素域分类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分类的对象是任意域中的最小子域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-fraction-field-universal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>非零分式应有逆元，且目标域中非零分母的像也可以取逆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fractions-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.field-of-fractions.html">分式域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>域的公理给出分式运算所需满足的条件，验证见 <a class="pn-xlink" data-xlink="prop.fraction-field-universal" href="prop.fraction-field-universal.html" title="分式域的构造与泛性质">分式域的构造与泛性质</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-linear-hom-operations">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-hom-operations.html">线性映射的运算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标量来自<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span>，逐点数乘的封闭性用到标量乘法的交换律。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-isomorphism-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.isomorphism-dimension.html">同构的维数判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两端共用一个<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>保持该域的标量作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-linear-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-map.html">线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>数乘相容性要求对<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">标量域</a>中的每个元素成立。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-dual-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.dual-space.html">对偶空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>泛函的值是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">标量域</a>中的元素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-linear-extension-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义域与陪域的数乘都取自同一<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">标量域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-dual-map-transpose">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两端的<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">坐标</a>与<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>元素属于同一<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">标量域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-evaluation-bidual">
+  <div class="edge-line"><span class="edge-head"><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>求值结果是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">标量域</a>中的元素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-kernel-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.kernel-image-vs.html">线性映射的核</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>数乘的标量取自给定的<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，用来刻画映射的线性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-image-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.image-vs.html">线性映射的像</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同一<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>上的标量作用使像对数乘封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-field-rank">
+  <div class="edge-line"><span class="edge-head"><a href="def.rank.html">秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>秩取决于所用的<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">标量域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.matrix17-field-elementary-factorization">
+  <div class="edge-line"><span class="edge-head"><a href="prop.elementary-factorization.html">可逆矩阵的初等分解与消元求逆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>消元分解的正向结论以<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>为系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.matrix17-field-echelon-row-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.echelon-row-basis.html">阶梯形的非零行给出行空间的基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.row-space" href="def.row-space.html" title="行空间">行空间</a>及其基均在指定<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-matrix-invertibility">
+  <div class="edge-line"><span class="edge-head"><a href="prop.matrix-invertibility.html">方阵可逆的秩与核判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数取自域，才能在 <span class="mx">$K^n$</span> 上使用有限维<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的秩判据。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-matrix">
+  <div class="edge-line"><span class="edge-head"><a href="thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>表示的定理针对域上的有限维<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>及有序基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.polynomial-ring-domain-field">
+  <div class="edge-line"><span class="edge-head"><a href="prop.polynomial-ring-domain.html">域上多项式环的整环性质与乘积次数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数取自域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-as-coefficient-of-polyring">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial-ring.html">多项式环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>此特例的输入系数对象 <span class="mx">$K$</span> 是域；逐项相加与卷积相乘本身不要求系数环是域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.maximal-field-test">
+  <div class="edge-line"><span class="edge-head"><a href="prop.prime-ideal.html">素理想与极大理想</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极大性由<a class="pn-xlink" data-xlink="def.quotient-ring" href="def.quotient-ring.html" title="商环">商环</a>是否为域判定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adic75-field-to-valuation-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.valuation-ring.html">赋值环</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>赋值环是域 K 的含幺子环。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fgtest-field">
+  <div class="edge-line"><span class="edge-head"><a href="ex.fg-ideal-test-not-injective.html">有限生成理想检验不足以判定内射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个坐标取自域，非零坐标可以逐个取逆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.polynomial-residue-pd-field">
+  <div class="edge-line"><span class="edge-head"><a href="ex.polynomial-residue-pd.html">二元多项式环的剩余域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数域 <span class="mx">$k$</span> 也是在原点取值的目标域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.107-field-valued-completion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.valued-field-completion.html">绝对值域的完备化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在原域的<a class="pn-xlink" data-xlink="def.metric-completion" href="def.metric-completion.html" title="度量完备化">度量完备化</a>上延拓加法、乘法和非零元取逆，所得仍为域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zmodn-field-field">
+  <div class="edge-line"><span class="edge-head"><a href="prop.zmodn-field.html">剩余类环的域判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>域要求 <span class="mx">$1\ne0$</span> 且每个非零元可逆，第一项排除了模 <span class="mx">$1$</span> 的情形。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.r104-field-for-finite-domain-field">
+  <div class="edge-line"><span class="edge-head"><a href="lem.finite-domain-field.html">有限整环是域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论为域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.numeric20-35-lu-decomposition-field">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lu-decomposition.html">LU 分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>允许任意域，不限定实复。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.numeric20-45-triangular-matrix-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.triangular-matrix.html">三角矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数取任意域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.numeric20-47-permutation-matrix-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.permutation-matrix.html">置换矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数取任意域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.characteristic.html">域的特征</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征是对<strong>域</strong>说的（更一般地对整环也能定义）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-vectorspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>向量空间的标量来自域 <span class="mx">$K$</span>。非零数乘的逆见 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-fieldext">
+  <div class="edge-line"><span class="edge-head"><a href="def.field-extension.html">域扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>扩张两端都是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，较小者的加法和乘法由较大者限制而来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fixedfield-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.fixed-field.html">不动域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>不动域是扩域的子域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-algebraic-closure-exists">
+  <div class="edge-line"><span class="edge-head"><a href="thm.algebraic-closure-exists.html">代数闭包的存在性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>无论基域的特征和基数如何，都可以在它上面构造一个<a class="pn-xlink" data-xlink="def.algebraic-closure" href="def.algebraic-closure.html" title="代数闭包">代数闭包</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-roots-of-unity">
+  <div class="edge-line"><span class="edge-head"><a href="def.roots-of-unity.html">单位根</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>方程 <span class="mx">$x^n=1$</span> 的解都非零，因而可在域的乘法群中考察。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-algclosed">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebraically-closed.html">代数闭域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所考察的<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 既提供多项式的系数，也要包含分解所需的全部根。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ff-field">
+  <div class="edge-line"><span class="edge-head"><a href="ex.finite-field.html">四元域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>四元域按<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域公理</a>有交换乘法，非零元均可逆。底域 <span class="mx">$\mathbb F_2$</span> 是模素数 <span class="mx">$2$</span> 的<a class="pn-xlink" data-xlink="prop.zmodn-field" href="prop.zmodn-field.html" title="剩余类环的域判据">剩余类域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-field-def-group-character">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-character.html">群特征标</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限维表示的迹取值于系数域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-field-def-class-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.class-function.html">类函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>类函数取值于给定域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-field-def-character-inner-product">
+  <div class="edge-line"><span class="edge-head"><a href="def.character-inner-product.html">特征标配对</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>双线性配对取值于域，且群阶的像可逆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-field-prop-induced-character-formula">
+  <div class="edge-line"><span class="edge-head"><a href="prop.induced-character-formula.html">诱导表示的特征标公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数域任意，除以<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>阶须其在域中非零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-01">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-representation.html">有限群表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示的系数 F 是域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-ind-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.induction-restriction-representation.html">诱导表示与限制表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所有表示以同一域为系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.div-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.division-algebra.html">除法代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基域 <span class="mx">$F$</span> 的标量通过单位元作用于代数，且与代数中所有元素交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-atlas.dep.field-fieldcat">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-fields.html">域范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mathbf{Field}$</span> 的对象就是域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.finite-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.finite-field.html">有限域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限域满足域公理，且底集有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-c493b28ac15ce94218b6">
+  <div class="edge-line"><span class="edge-head"><a href="def.perfect-positive-char.html">正特征完全域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里把基域 <span class="mx">$F$</span> 限制为具有正特征的域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-6e320730124b9ecad519">
+  <div class="edge-line"><span class="edge-head"><a href="def.absolute-value.html">域上的绝对值</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>绝对值定义在域的元素上，乘法性与三角不等式分别涉及域的乘法与加法。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-e000f0f068696ff811c8">
+  <div class="edge-line"><span class="edge-head"><a href="lem.field-hom-injective.html">保单位域同态为单射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>源域中非零元有逆，目标域的单位元非零，故非零元不能映到零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-p-adic-completion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐项运算须满足域公理，特别是每个非零类都有乘法逆元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-poly-quotient-field-iff-irreducible">
+  <div class="edge-line"><span class="edge-head"><a href="prop.poly-quotient-field-iff-irreducible.html">不可约与商环成域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>除要求系数取自域 <span class="mx">$K$</span> 外，还要判定模 <span class="mx">$f$</span> 的每个非零剩余类是否有乘法逆元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-finite-multiplicative-subgroup-cyclic">
+  <div class="edge-line"><span class="edge-head"><a href="thm.finite-multiplicative-subgroup-cyclic.html">域的乘法群的有限子群是循环群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>取自域的非零元素组成的乘法群，因而可在域中用多项式的根数上界估计幂方程的解数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-perfect-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.perfect-field.html">完全域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对域 <span class="mx">$F$</span> 施加的条件涉及它的全部<a class="pn-xlink" data-xlink="def.algebraic-extension" href="def.algebraic-extension.html" title="代数扩张">代数扩张</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-field-iff-trivial-ideals">
+  <div class="edge-line"><span class="edge-head"><a href="prop.field-iff-trivial-ideals.html">域的理想判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>域中每个非零元有逆，故含有非零元的<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>必含单位元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-local-valued-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.local-valued-field.html">局部域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底层代数结构是域，<a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧</a>性则取决于给它选定的绝对值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-infinite-field-finite-subspace-union">
+  <div class="edge-line"><span class="edge-head"><a href="lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标量域须有无限多个元素，有限域上结论可以不成立。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-center-simple-ring-field">
+  <div class="edge-line"><span class="edge-head"><a href="lem.center-simple-ring-field.html">单环的中心是域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>中心已交换，还要验证每个非零中心元的乘法逆元仍在中心内。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-central-simple-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="def.central-simple-algebra.html">中心单代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把基域通过标量乘单位元嵌入代数，要求其像恰好填满中心。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-cyclotomic-five-irreducibility">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclotomic-five-irreducibility.html">第五分圆多项式在素域上的不可约性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>不可约性是在有指定<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>个元素的域上检验的，因式分解也只允许使用该域的系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-quaternion-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="def.quaternion-algebra.html">广义四元数代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个生成元的平方取自同一基域的非零元素，四个基元的系数也在该域中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-radical-step-115">
+  <div class="edge-line"><span class="edge-head"><a href="def.radical-step.html">根式步</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>幂条件要求生成元的某次正整数幂属于给定的域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-radical-tower-115">
+  <div class="edge-line"><span class="edge-head"><a href="def.radical-tower.html">根式塔</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>塔的起点是给定的域，后续每一步都以上一层为底。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-radical-expression-115">
+  <div class="edge-line"><span class="edge-head"><a href="def.radical-expression.html">可用根式表示的代数元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判断一个代数元能否用根式表示，须指定允许取系数的域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-solvable-by-radicals-115">
+  <div class="edge-line"><span class="edge-head"><a href="def.solvable-by-radicals.html">多项式的根式可解性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>多项式的系数和表示各根所用的<a class="pn-xlink" data-xlink="def.radical-tower" href="def.radical-tower.html" title="根式塔">根式塔</a>都以同一个域为起点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-cyclotomic-extension-115">
+  <div class="edge-line"><span class="edge-head"><a href="def.cyclotomic-extension.html">分圆扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征条件和添入单位根的操作都相对于给定的域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-radical-common-tower-115">
+  <div class="edge-line"><span class="edge-head"><a href="lem.radical-common-tower.html">各根的根式塔可以合并</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>此等价对任意域成立，两种表示都从同一底域出发。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.function-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.binary-operation.html">二元运算</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>加法与乘法都是底集合上的<a class="pn-xlink" data-xlink="def.binary-operation" href="def.binary-operation.html" title="二元运算">二元运算</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.field-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.abelian-group.html">阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>域的加法在全体元素上、乘法在非零元素上分别给出<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>，两种运算由分配律联系。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Dummit &amp; Foote, Abstract Algebra, 3rd ed., §7.1（域与除环），§13.1（域扩张）</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">4 条</span></h2><ul class="hooks"><li><span class="q">除以零</span><span class="also">也看 <a href="def.ring.html">环</a></span></li><li><span class="q">为什么不能除以零</span><span class="also">也看 <a href="def.ring.html">环</a></span></li><li><span class="q">域和有序域是什么</span><span class="also">也看 <a href="def.ordered-field.html">有序域</a></span></li><li><span class="q">什么是环</span><span class="also">也看 <a href="def.ring.html">环</a>、<a href="def.ideal.html">理想</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">44 个</span></h2><ul class="sibs"><li><a href="def.ring.html">环</a><span class="lay">layer 7</span></li><li><a href="def.characteristic.html">域的特征</a><span class="lay">layer 8</span></li><li><a href="def.ideal.html">理想</a><span class="lay">layer 8</span></li><li><a href="def.multiplicative-subset.html">乘性子集</a><span class="lay">layer 8</span></li><li><a href="def.opposite-ring.html">反环</a><span class="lay">layer 8</span></li><li><a href="def.ordered-field.html">有序域</a><span class="lay">layer 8</span></li><li><a href="def.ring-center.html">环的中心</a><span class="lay">layer 8</span></li><li><a href="def.ring-hom.html">环同态</a><span class="lay">layer 8</span></li><li><a href="def.division-ring.html">除环</a><span class="lay">layer 9</span></li><li><a href="def.finitely-generated-ideal.html">有限生成理想</a><span class="lay">layer 9</span></li><li><a href="def.ideal-extension-contraction.html">理想的扩张与收缩</a><span class="lay">layer 9</span></li><li><a href="def.ideal-sum-product.html">理想的和与积</a><span class="lay">layer 9</span></li><li><a href="def.local-ring.html">局部环</a><span class="lay">layer 9</span></li><li><a href="def.maximal-ideal.html">极大理想</a><span class="lay">layer 9</span></li><li><a href="def.prime-ideal.html">素理想</a><span class="lay">layer 9</span></li><li><a href="def.principal-ideal.html">主理想</a><span class="lay">layer 9</span></li><li><a href="def.simple-ring.html">单环</a><span class="lay">layer 9</span></li><li><a href="prop.field-domain.html">域是整环</a><span class="lay">layer 9</span></li><li><a href="prop.ring-center-subring.html">环的中心是交换子环</a><span class="lay">layer 9</span></li><li><a href="prop.ring-kernel-image.html">环同态的核与像</a><span class="lay">layer 9</span></li><li><a href="lem.center-simple-ring-field.html">单环的中心是域</a><span class="lay">layer 10</span></li><li><a href="prop.end-regular-left.html">左正则模的自同态环</a><span class="lay">layer 10</span></li><li><a href="prop.ideal-basic.html">理想的交、和、积</a><span class="lay">layer 10</span></li><li><a href="thm.maximal-ideal-existence.html">极大理想存在定理</a><span class="lay">layer 10</span></li><li><a href="lem.semisimple-ring-finite-left-ideals.html">半单环分解为有限个极小左理想</a><span class="lay">layer 12</span></li><li><a href="thm.matrix-ring-two-sided-ideals.html">矩阵环的双边理想</a><span class="lay">layer 12</span></li><li><a href="def.ring-localization.html">交换环的局部化</a><span class="lay">layer 15</span></li><li><a href="def.field-of-fractions.html">分式域</a><span class="lay">layer 16</span></li><li><a href="def.quotient-ring.html">商环</a><span class="lay">layer 16</span></li><li><a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a><span class="lay">layer 16</span></li><li><a href="prop.ring-unitization.html">非含幺环的单位化</a><span class="lay">layer 16</span></li><li><a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a><span class="lay">layer 17</span></li><li><a href="prop.ring-localization.html">交换环局部化的单对象范畴解释</a><span class="lay">layer 17</span></li><li><a href="lem.field-hom-injective.html">保单位域同态为单射</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-ring-construction.html">商环的运算与自然投影</a><span class="lay">layer 20</span></li><li><a href="prop.prime-subfield.html">域的特征与素域分类</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ideal-correspondence.html">商环的理想对应</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ring-universal.html">商环的泛性质</a><span class="lay">layer 21</span></li><li><a href="prop.frobenius-endomorphism.html">Frobenius 同态</a><span class="lay">layer 22</span></li><li><a href="prop.prime-ideal.html">素理想与极大理想</a><span class="lay">layer 22</span></li><li><a href="prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a><span class="lay">layer 22</span></li><li><a href="prop.two-sided-maximal-simple-quotient.html">双边极大理想与单商环</a><span class="lay">layer 22</span></li><li><a href="thm.ring-first-isomorphism.html">环的第一同构定理</a><span class="lay">layer 22</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.field">在星图里打开「域」</a>　·　
+      <a href="../browse/algebra.ring-structure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.field.md">Markdown 原文</a>　·　
+      <a href="def.field.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.field</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

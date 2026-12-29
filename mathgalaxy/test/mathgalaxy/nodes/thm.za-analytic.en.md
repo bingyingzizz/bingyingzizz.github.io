@@ -1,0 +1,14 @@
+# analytic rings from finitely generated algebras　`thm.za-analytic`
+English entry · root `../`
+[in graph](../#n=thm.za-analytic)　·　[Chinese page (authoritative)](./thm.za-analytic.md)
+
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+
+layer 62 · theorem · cluster Analytic Rings and Solid Modules (`cond.analytic`) · Condensed Mathematics
+
+## Abstract · **draft**
+Let $A$ be a finitely generated commutative $\mathbb{Z}$-algebra, and let $A_\blacksquare$ be the pre-analytic ring with specified family of modules
+
+$$A_\blacksquare[S] := \varprojlim_i A[S_i] \qquad (S = \varprojlim_i S_i)$$
+
+> continued in nodes/thm.za-analytic.en.2.md

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>连通和 M \# N（挖球再沿边界粘）（connected sum） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 M,N 是同维连通无边界拓扑流形，维数 n≥1 。在两者的图卡内各选一个闭坐标球 BM,BN ，使略大的同心闭球仍落在相应坐标域内。挖去球的内部，得带边界流形 M^∘,N^∘ ，边界均同胚于 S^n-1 。 给定边界同胚 h:∂ M^∘→∂ N^∘ ，相应的连通和是商空间 M#h N=(M^∘⊔ N^∘)/(… · English: connected sum">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.connected-sum.html">
+<link rel="alternate" type="text/markdown" href="def.connected-sum.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.connected-sum.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.connected-sum.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.connected-sum.html">
+<link rel="alternate" hreflang="x-default" href="def.connected-sum.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="连通和 M \# N（挖球再沿边界粘）（connected sum） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 M,N 是同维连通无边界拓扑流形，维数 n≥1 。在两者的图卡内各选一个闭坐标球 BM,BN ，使略大的同心闭球仍落在相应坐标域内。挖去球的内部，得带边界流形 M^∘,N^∘ ，边界均同胚于 S^n-1 。 给定边界同胚 h:∂ M^∘→∂ N^∘ ，相应的连通和是商空间 M#h N=(M^∘⊔ N^∘)/(… · English: connected sum">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.connected-sum.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.connected-sum.html#concept","name":"连通和","alternateName":"connected sum","description":"设 M,N 是同维连通无边界拓扑流形，维数 n≥1 。在两者的图卡内各选一个闭坐标球 BM,BN ，使略大的同心闭球仍落在相应坐标域内。挖去球的内部，得带边界流形 M^∘,N^∘ ，边界均同胚于 S^n-1 。 给定边界同胚 h:∂ M^∘→∂ N^∘ ，相应的连通和是商空间 M#h N=(M^∘⊔ N^∘)/(…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.connected-sum.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.connected-sum","keywords":"定义, 拓扑, 曲面"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"曲面的地形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html"},{"@type":"ListItem","position":4,"name":"连通和","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.connected-sum.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.surfaces.html">曲面的地形</a><span class="sep">›</span><span aria-current="page">连通和</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.connected-sum.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>连通和<span class="en" lang="en">connected sum</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.connected-sum">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.connected-sum.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">连通和 <span class="mx">$M \# N$</span>（挖球再沿边界粘）</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 30</li><li>拓扑学</li><li>曲面的地形</li></ul>
+    <p class="idline"><code>def.connected-sum</code> · 定义 · 拓扑 · 曲面</p>
+    <p class="aka"><span class="aka-k">又称</span>连通和<span class="aka-s">·</span>connect sum<span class="aka-s">·</span>M#N</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$M,N$</span> 是同维<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>无边界<a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a>，维数 <span class="mx">$n\ge1$</span>。在两者的图卡内各选一个闭坐标球 <span class="mx">$B_M,B_N$</span>，使略大的同心闭球仍落在相应坐标域内。挖去球的内部，得<a class="pn-xlink" data-xlink="def.topological-manifold-with-boundary" href="def.topological-manifold-with-boundary.html" title="带边拓扑流形">带边界流形</a> <span class="mx">$M^\circ,N^\circ$</span>，边界均同胚于 <span class="mx">$S^{n-1}$</span>。</p><p>给定<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">边界同胚</a> <span class="mx">$h:\partial M^\circ\to\partial N^\circ$</span>，相应的<strong>连通和</strong>是<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商空间</a></p><div class="mx mx-d">$$M\#_h N=(M^\circ\sqcup N^\circ)/(x\sim h(x),\ x\in\partial M^\circ).$$</div><p>若两流形已定向且要保留两边的定向，规定 <span class="mx">$h$</span> 反转诱导的<a class="pn-xlink" data-xlink="def.boundary-orientation" href="def.boundary-orientation.html" title="边界的诱导定向">边界定向</a>（仅在标准坐标球及其外侧环带模型中使用通常光滑结构，方向由原流形局部定向决定；在挖球部分按外向向量在前规定边界定向。一维时两端点符号相反。不要求整个拓扑流形具有光滑结构）。选择明确时简记 <span class="mx">$M\# N$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.surface-surgery-sum.html">加柄与加交叉帽的连通和模型</a> · <a href="prop.connected-sum-seam.html">连通和的接缝邻域</a></section>
+<section class="sec notes"><h2>说明</h2><p>接缝的局部模型见 <a class="pn-xlink" data-xlink="prop.connected-sum-seam" href="prop.connected-sum-seam.html" title="连通和的接缝邻域">连通和的接缝邻域</a>。任意同胚于开球的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>未必有这种边界，例如圆周去一点后是开区间，其在圆周中的边界却只有一点。</p><p>这里保留所选粘合数据。非紧一维时结果甚至可能不<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>，例如两份实直线各去掉一个开区间再配对端点，得到两份互不相交的实直线。曲面上的加柄和加交叉帽见 <a class="pn-xlink" data-xlink="prop.surface-surgery-sum" href="prop.surface-surgery-sum.html" title="加柄与加交叉帽的连通和模型">加柄与加交叉帽的连通和模型</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$M,N$</span> be connected topological manifolds without boundary of the same dimension <span class="mx">$n\ge1$</span>. In a chart of each, choose a closed coordinate ball <span class="mx">$B_M,B_N$</span> such that a slightly larger concentric closed ball still lies in the corresponding coordinate domain. Removing the interiors of the balls gives manifolds with boundary <span class="mx">$M^\circ,N^\circ$</span>, whose boundaries are both homeomorphic to <span class="mx">$S^{n-1}$</span>.</p><p>Given a boundary homeomorphism <span class="mx">$h:\partial M^\circ\to\partial N^\circ$</span>, the corresponding <strong>connected sum</strong> is the quotient space</p><div class="mx mx-d">$$M\#_h N=(M^\circ\sqcup N^\circ)/(x\sim h(x),\ x\in\partial M^\circ).$$</div><p>If the manifolds are oriented and their orientations are to be preserved on both sides, require <span class="mx">$h$</span> to reverse the induced boundary orientations (using the usual smooth structures only on the standard coordinate balls and their outer annular models, with orientations determined by the local orientations of the original manifolds; the boundary orientation on the punctured pieces is determined by the outward-vector-first convention. In dimension one, the two endpoints have opposite signs. No smooth structure on the whole topological manifold is required). When the choices are understood, write simply <span class="mx">$M\# N$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>See <a class="pn-xlink" data-xlink="prop.connected-sum-seam" href="prop.connected-sum-seam.en.html" title="Seam neighborhood of a connected sum">Seam neighborhood of a connected sum</a> for the local model of the seam. An arbitrary <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> homeomorphic to an open ball need not have such a boundary: removing a point from a circle gives an open interval, but its boundary in the circle is only a single point.</p><p>The chosen gluing data are retained here. For noncompact one-dimensional manifolds, the result may even be disconnected: for instance, removing an open interval from each of two copies of the real line and pairing the endpoints gives two disjoint copies of the real line. See <a class="pn-xlink" data-xlink="prop.surface-surgery-sum" href="prop.surface-surgery-sum.en.html" title="Connected sum models for adding a handle or a crosscap">Connected sum models for adding a handle or a crosscap</a> for adding handles and crosscaps to surfaces.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.connected-sum-seam">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quotient-topology.html">商拓扑</a> <span class="plus">+</span> <a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a> <span class="arrow">⟹</span> <a href="prop.connected-sum-seam.html">连通和的接缝邻域</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.connected-sum-seam.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">沿球面坐标对齐两个半领口</div>
+<div data-conclusion="prop.connected-sum-seam"><strong>结论</strong><div lang="zh-CN"><p>在<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a> <a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和"><span class="mx">$M\#_h N$</span></a> 中，粘合球面有一个同胚于 <span class="mx">$S^{n-1}\times(-1,1)$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>，粘合球面对应 <span class="mx">$S^{n-1}\times\{0\}$</span>，这里取<a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">乘积拓扑</a>。</p></div></div>
+  <div class="proof"><p>用坐标球外侧的径向距离作参数，缩放到 <span class="mx">$[0,1)$</span>，得到两侧开领口。以第一侧边界为 <span class="mx">$S^{n-1}$</span>，把第一侧 <span class="mx">$(u,t)$</span> 送到 <span class="mx">$(u,-t)$</span>，第二侧 <span class="mx">$(v,t)$</span> 送到 <span class="mx">$(h^{-1}(v),t)$</span>。两映射在粘合点取值相同。两领口之并开且饱和，<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>限制到这里仍为商映射，故得到从接缝<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>到整条乘积带的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">连续双射</a>。逆映射在两条闭半带上分别由领口坐标和商映射复合给出，在零截面重合，故由<a class="pn-xlink" data-xlink="prop.pasting-closed-cover" href="prop.pasting-closed-cover.html" title="有限闭覆盖的粘贴引理">有限闭覆盖的粘贴引理</a>，逆映射连续。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-dep.eulercharnonor-klein">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="ex.klein-bottle.html">克莱因瓶</a> <span class="plus">+</span> <a href="def.mobius-band.html">莫比乌斯带</a> <span class="plus">+</span> <a href="prop.surface-connected-sum-homology.html">连通和的定向性与一阶同调秩</a> <span class="plus">+</span> <a href="prop.eulerchar-nonorientable.html">Euler 示性数与不可定向亏格</a> <span class="plus">+</span> <a href="thm.classification-surfaces.html">闭曲面分类定理</a> <span class="plus">+</span> <a href="prop.rp2-mobius-complement.html">实射影平面去盘的莫比乌斯带模型</a> <span class="plus">+</span> <a href="prop.rp2-orientation.html">实射影平面的闭性与定向性</a> <span class="arrow">⟹</span> <a href="prop.klein-bottle-decomposition.html">克莱因瓶的连通和分解</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/dep.eulercharnonor-klein.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把反射粘合的圆柱分成两个莫比乌斯带</div>
+<div data-conclusion="prop.klein-bottle-decomposition"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="ex.klein-bottle" href="ex.klein-bottle.html" title="克莱因瓶">克莱因瓶</a> <span class="mx" data-mg-linked-tex="\href{ex.klein-bottle.html}{K}" data-mg-part-links="[{&quot;href&quot;:&quot;ex.klein-bottle.html&quot;,&quot;target&quot;:&quot;ex.klein-bottle&quot;}]">$K$</span> 可分成两个沿公共边界圆粘合的<a class="pn-xlink" data-xlink="def.mobius-band" href="def.mobius-band.html" title="莫比乌斯带">莫比乌斯带</a>。任取两份<a class="pn-xlink" data-xlink="ex.projective-plane" href="ex.projective-plane.html" title="射影平面 RP²">实射影平面</a>的<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">闭坐标盘</a>及<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">边界同胚</a>作<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>，均有 <span class="mx" data-mg-linked-tex="\href{ex.klein-bottle.html}{K}\href{def.homeomorphism.html}{\cong}\href{ex.projective-plane.html}{\mathbb{RP}^{2}}\href{def.connected-sum.html}{\#}\href{ex.projective-plane.html}{\mathbb{RP}^{2}}." data-mg-part-links="[{&quot;href&quot;:&quot;ex.klein-bottle.html&quot;,&quot;target&quot;:&quot;ex.klein-bottle&quot;},{&quot;href&quot;:&quot;def.homeomorphism.html&quot;,&quot;target&quot;:&quot;def.homeomorphism&quot;},{&quot;href&quot;:&quot;ex.projective-plane.html&quot;,&quot;target&quot;:&quot;ex.projective-plane&quot;},{&quot;href&quot;:&quot;def.connected-sum.html&quot;,&quot;target&quot;:&quot;def.connected-sum&quot;},{&quot;href&quot;:&quot;ex.projective-plane.html&quot;,&quot;target&quot;:&quot;ex.projective-plane&quot;}]">$K\cong\mathbb{RP}^{2}\#\mathbb{RP}^{2}.$</span></p></div></div>
+  <div class="proof"><p><strong>具体粘合。</strong> 先把正方形的上下边按平移粘合，纵坐标成为 <span class="mx" data-mg-linked-tex="\href{prop.circle-group-quotient.html}{\mathbb R/\mathbb Z}" data-mg-part-links="[{&quot;href&quot;:&quot;prop.circle-group-quotient.html&quot;,&quot;target&quot;:&quot;prop.circle-group-quotient&quot;}]">$\mathbb R/\mathbb Z$</span> 中的 <span class="mx">$t$</span>。再用左、右边的反向粘合，得到 <span class="mx" data-mg-linked-tex="([0,1]\times(\href{prop.circle-group-quotient.html}{\mathbb R/\mathbb Z}))/((0,t)\href{def.equivalence-relation.html}{\sim}(1,-t))." data-mg-part-links="[{&quot;href&quot;:&quot;prop.circle-group-quotient.html&quot;,&quot;target&quot;:&quot;prop.circle-group-quotient&quot;},{&quot;href&quot;:&quot;def.equivalence-relation.html&quot;,&quot;target&quot;:&quot;def.equivalence-relation&quot;}]">$([0,1]\times(\mathbb R/\mathbb Z))/((0,t)\sim(1,-t)).$</span> 反射 <span class="mx">$t\mapsto-t$</span> 分别保持两个闭半圆 <span class="mx">$[-1/4,1/4]$</span> 和 <span class="mx">$[1/4,3/4]$</span>（模<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>），并在各段内交换端点。以各半圆中点为原点取线性坐标 <span class="mx">$u\in[-1,1]$</span>，反射便为 <span class="mx">$u\mapsto-u$</span>。两块分别按 <a class="pn-xlink" data-xlink="def.mobius-band" href="def.mobius-band.html" title="莫比乌斯带">莫比乌斯带</a> 的矩形模型构成<a class="pn-xlink" data-xlink="def.mobius-band" href="def.mobius-band.html" title="莫比乌斯带">莫比乌斯带</a>。两半圆的共同端点扫出的两段经首尾交叉粘合成为同一个边界圆。先在两块内部作反射识别、再沿公共边界粘合，与原来商构造生成相同<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>并有相同<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>。由 <a class="pn-xlink" data-xlink="prop.rp2-mobius-complement" href="prop.rp2-mobius-complement.html" title="实射影平面去盘的莫比乌斯带模型">实射影平面去盘的莫比乌斯带模型</a>，每块莫比乌斯带可以由<a class="pn-xlink" data-xlink="ex.projective-plane" href="ex.projective-plane.html" title="射影平面 RP²">实射影平面</a>的对径圆盘模型挖去同心小开盘得到，其边界对应内圆。按 <a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>，沿公共边界粘合两块便将 <span class="mx" data-mg-linked-tex="\href{ex.klein-bottle.html}{K}" data-mg-part-links="[{&quot;href&quot;:&quot;ex.klein-bottle.html&quot;,&quot;target&quot;:&quot;ex.klein-bottle&quot;}]">$K$</span> 表示成两份实射影平面的一个<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>。</p><p><strong>任意粘合。</strong> 设 <span class="mx">$X$</span> 是两份实射影平面任选闭坐标盘和边界<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>所得的连通和。由 <a class="pn-xlink" data-xlink="prop.rp2-orientation" href="prop.rp2-orientation.html" title="实射影平面的闭性与定向性">实射影平面的闭性与定向性</a>，两因子都是<a class="pn-xlink" data-xlink="def.closed-surface" href="def.closed-surface.html" title="闭曲面">闭曲面</a>且<a class="pn-xlink" data-xlink="def.topological-orientability" href="def.topological-orientability.html" title="拓扑可定向性">不可定向</a>；由 <a class="pn-xlink" data-xlink="prop.surface-connected-sum-homology" href="prop.surface-connected-sum-homology.html" title="连通和的定向性与一阶同调秩">连通和的定向性与一阶同调秩</a>，<span class="mx">$X$</span> 为闭曲面且不可定向，刚才构造的 <span class="mx" data-mg-linked-tex="\href{ex.klein-bottle.html}{K}" data-mg-part-links="[{&quot;href&quot;:&quot;ex.klein-bottle.html&quot;,&quot;target&quot;:&quot;ex.klein-bottle&quot;}]">$K$</span> 也如此。二者均已表示为两个实射影平面的连通和，由 <a class="pn-xlink" data-xlink="prop.eulerchar-nonorientable" href="prop.eulerchar-nonorientable.html" title="Euler 示性数与不可定向亏格">Euler 示性数与不可定向亏格</a>，二者的 <a class="pn-xlink" data-xlink="thm.euler-characteristic" href="thm.euler-characteristic.html" title="Euler 示性数">Euler 示性数</a>同为 <span class="mx">$2-2=0$</span>。由 <a class="pn-xlink" data-xlink="thm.classification-surfaces" href="thm.classification-surfaces.html" title="闭曲面分类定理">闭曲面分类定理</a> 的同胚判据，<span class="mx" data-mg-linked-tex="X\href{def.homeomorphism.html}{\cong} K" data-mg-part-links="[{&quot;href&quot;:&quot;def.homeomorphism.html&quot;,&quot;target&quot;:&quot;def.homeomorphism&quot;}]">$X\cong K$</span>。</p></div>
+  <div class="edge-note"><p>具体模型的分解与任意坐标盘、边界<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>的比较是两个步骤；后者用 <a class="pn-xlink" data-xlink="thm.classification-surfaces" href="thm.classification-surfaces.html" title="闭曲面分类定理">闭曲面分类定理</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.sphere2-sum-unit">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.sphere2-closed.html">二维球面是闭曲面</a> <span class="plus">+</span> <a href="prop.sphere2-disk-complement.html">球面挖盘后是闭圆盘</a> <span class="arrow">⟹</span> <a href="prop.sphere2-sum-unit.html">球面是曲面连通和的单位元</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.sphere2-sum-unit.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">径向延拓边界同胚后拼回坐标盘</div>
+<div data-conclusion="prop.sphere2-sum-unit"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.closed-surface" href="def.closed-surface.html" title="闭曲面">闭曲面</a>。在 <a class="pn-xlink" data-xlink="ex.sphere" href="ex.sphere.html" title="球面 S²"><span class="mx">$S^2$</span></a> 和 <span class="mx">$M$</span> 上各取任意闭坐标盘，挖去内部后沿任意边界同胚作<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>，都有 <span class="mx">$S^2\#M\cong M$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.sphere2-closed" href="prop.sphere2-closed.html" title="二维球面是闭曲面">二维球面是闭曲面</a>，球面可与 <span class="mx">$M$</span> 按 <a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a> 作<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>。按 <a class="pn-xlink" data-xlink="prop.sphere2-disk-complement" href="prop.sphere2-disk-complement.html" title="球面挖盘后是闭圆盘">球面挖盘后是闭圆盘</a>，球面去盘后余下一个闭盘。把它与 <span class="mx">$M$</span> 中选定的闭坐标盘分别用单位闭圆盘参数化，边界粘合就写成圆周<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a> <span class="mx">$h$</span>。令 <span class="mx">$ru\mapsto rh(u)$</span>，其中 <span class="mx">$0\le r\le1$</span>，<span class="mx">$|u|=1$</span>。此映射在原点也连续，逆由 <span class="mx">$h^{-1}$</span> 同法得到。将这一延拓与 <span class="mx">$M$</span> 剩余部分上的恒等映射沿边界拼合，所得同胚就把连通和送回 <span class="mx">$M$</span>。两片在商的粘合处取值一致，故给出<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>；逆映射由两闭片上相容的逆映射拼成，也连续。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">10</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.nongenus-connsum">
+  <div class="edge-line"><span class="edge-head"><a href="def.nonorientable-genus.html">不可定向亏格</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义用射影平面的<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.surf102-connected-sum-surface-surgery-sum">
+  <div class="edge-line"><span class="edge-head"><a href="prop.surface-surgery-sum.html">加柄与加交叉帽的连通和模型</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个局部模型分别与相应标准曲面的<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>对应。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.surf102-connected-sum-connected-sum-seam">
+  <div class="edge-line"><span class="edge-head"><a href="prop.connected-sum-seam.html">连通和的接缝邻域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>粘合边界按给定同胚对齐。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connected-sum-sum-homology">
+  <div class="edge-line"><span class="edge-head"><a href="prop.surface-connected-sum-homology.html">连通和的定向性与一阶同调秩</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公式允许任意选取两侧的闭坐标盘和边界粘合映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connected-sum-standard-polygon-homology">
+  <div class="edge-line"><span class="edge-head"><a href="prop.standard-polygon-homology.html">标准配边多边形的同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把两块的内部各挖去一个小圆盘，再粘合新出现的边界圆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connectedsum-classification">
+  <div class="edge-line"><span class="edge-head"><a href="thm.classification-surfaces.html">闭曲面分类定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两族非球面标准形由环面或实射影平面作<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>得到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connected-sum-eulerchar-nonorientable">
+  <div class="edge-line"><span class="edge-head"><a href="prop.eulerchar-nonorientable.html">Euler 示性数与不可定向亏格</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从给定的实射影平面<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>出发。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sum-connected-sum">
+  <div class="edge-line"><span class="edge-head"><a href="prop.eulerchar-connected-sum.html">连通和的 Euler 示性数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>沿所挖坐标盘的边界圆粘合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connectedsum-klein">
+  <div class="edge-line"><span class="edge-head"><a href="prop.klein-bottle-decomposition.html">克莱因瓶的连通和分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对两份实射影平面选坐标盘和边界<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，形成<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>模型。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connectedsum-sphere">
+  <div class="edge-line"><span class="edge-head"><a href="prop.sphere2-sum-unit.html">球面是曲面连通和的单位元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>作<a class="pn-xlink" data-xlink="def.connected-sum" href="def.connected-sum.html" title="连通和">连通和</a>时，球面挖盘后的部分可补回另一曲面所挖的盘。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.surf102-boundary-orientation-connected-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.boundary-orientation.html">边界的诱导定向</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>仅在坐标球外侧标准局部光滑模型中，按外向向量在前确定<a class="pn-xlink" data-xlink="def.boundary-orientation" href="def.boundary-orientation.html" title="边界的诱导定向">边界定向</a>，供保向连通和的反向粘合使用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotientset-connectedsum">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-topology.html">商拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>粘合这一步<strong>就是商空间</strong>：不交并之后按 <span class="mx">$x \sim h(x)$</span> 取<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.smoothmanifold-connectedsum">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-manifold.html">拓扑流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭坐标球及其外侧领口取自<a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a>的局部欧氏坐标。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.surf102-topological-manifold-with-boundary-connected-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-manifold-with-boundary.html">带边拓扑流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>挖去闭坐标球内部后所得两部分按半空间图卡是<a class="pn-xlink" data-xlink="def.topological-manifold-with-boundary" href="def.topological-manifold-with-boundary.html" title="带边拓扑流形">带边拓扑流形</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Munkres, Topology, Ch. 12（分类定理前的准备）</li><li>Hatcher, Algebraic Topology, Ch. 0</li><li>J. M. Lee, Introduction to Smooth Manifolds, 2nd ed. (2013), Example 9.31, pp. 225–226（光滑流形的坐标球挖去及球面粘合；本条拓扑版本直接用商构造）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">52 个</span></h2><ul class="sibs"><li><a href="def.mobius-band.html">莫比乌斯带</a><span class="lay">layer 6</span></li><li><a href="def.closed-surface.html">闭曲面</a><span class="lay">layer 20</span></li><li><a href="def.crosscap.html">交叉帽</a><span class="lay">layer 21</span></li><li><a href="def.polygon-representation.html">多边形表示</a><span class="lay">layer 21</span></li><li><a href="def.triangulation.html">三角剖分</a><span class="lay">layer 22</span></li><li><a href="ex.klein-bottle.html">克莱因瓶</a><span class="lay">layer 22</span></li><li><a href="def.real-projective-space.html">n 维实射影空间</a><span class="lay">layer 24</span></li><li><a href="def.topological-orientability.html">拓扑可定向性</a><span class="lay">layer 24</span></li><li><a href="ex.sphere.html">球面 S²</a><span class="lay">layer 24</span></li><li><a href="def.genus.html">亏格</a><span class="lay">layer 25</span></li><li><a href="def.branched-cover.html">分支覆盖</a><span class="lay">layer 27</span></li><li><a href="def.ramification-index.html">分歧指数</a><span class="lay">layer 28</span></li><li><a href="def.handle.html">环柄</a><span class="lay">layer 30</span></li><li><a href="def.nonorientable-genus.html">不可定向亏格</a><span class="lay">layer 31</span></li><li><a href="lem.biholomorphic-orientation.html">双全纯换图保持局部定向</a><span class="lay">layer 31</span></li><li><a href="prop.connected-sum-seam.html">连通和的接缝邻域</a><span class="lay">layer 31</span></li><li><a href="ex.projective-plane.html">射影平面 RP²</a><span class="lay">layer 32</span></li><li><a href="prop.orientation-double-cover.html">定向双覆盖</a><span class="lay">layer 32</span></li><li><a href="prop.sphere2-euler.html">二维球面的 Euler 示性数</a><span class="lay">layer 32</span></li><li><a href="lem.triangulated-surface-local.html">剖分曲面的局部结构</a><span class="lay">layer 33</span></li><li><a href="prop.mobius-band-manifold-boundary.html">莫比乌斯带的流形结构与边界</a><span class="lay">layer 33</span></li><li><a href="prop.rp2-disk-model.html">实射影平面的圆盘模型</a><span class="lay">layer 33</span></li><li><a href="prop.sphere2-disk-complement.html">球面挖盘后是闭圆盘</a><span class="lay">layer 33</span></li><li><a href="thm.rado.html">Radó 定理</a><span class="lay">layer 33</span></li><li><a href="prop.eulerchar-connected-sum.html">连通和的 Euler 示性数</a><span class="lay">layer 34</span></li><li><a href="prop.eulerchar-genus.html">Euler 示性数与亏格</a><span class="lay">layer 34</span></li><li><a href="prop.mobius-band-nonorientable.html">莫比乌斯带的不可定向性</a><span class="lay">layer 34</span></li><li><a href="prop.polygon-surface-orientation.html">配边商的局部模型与定向判据</a><span class="lay">layer 34</span></li><li><a href="prop.rp2-mobius-complement.html">实射影平面去盘的莫比乌斯带模型</a><span class="lay">layer 34</span></li><li><a href="lem.combinatorial-classification-surfaces.html">曲面的组合分类引理</a><span class="lay">layer 35</span></li><li><a href="prop.eulerchar-nonorientable.html">Euler 示性数与不可定向亏格</a><span class="lay">layer 35</span></li><li><a href="prop.klein-bottle-orientation.html">克莱因瓶的闭性与定向性</a><span class="lay">layer 35</span></li><li><a href="prop.rp2-orientation.html">实射影平面的闭性与定向性</a><span class="lay">layer 35</span></li><li><a href="prop.standard-polygon-homology.html">标准配边多边形的同调</a><span class="lay">layer 35</span></li><li><a href="prop.surface-connected-sum-homology.html">连通和的定向性与一阶同调秩</a><span class="lay">layer 35</span></li><li><a href="ex.torus.html">环面 T²</a><span class="lay">layer 36</span></li><li><a href="prop.surface-surgery-sum.html">加柄与加交叉帽的连通和模型</a><span class="lay">layer 37</span></li><li><a href="prop.sphere2-closed.html">二维球面是闭曲面</a><span class="lay">layer 38</span></li><li><a href="prop.sphere2-orientable.html">二维球面可定向</a><span class="lay">layer 38</span></li><li><a href="prop.sphere2-genus.html">二维球面的亏格</a><span class="lay">layer 39</span></li><li><a href="prop.sphere2-sum-unit.html">球面是曲面连通和的单位元</a><span class="lay">layer 39</span></li><li><a href="thm.classification-surfaces.html">闭曲面分类定理</a><span class="lay">layer 40</span></li><li><a href="prop.klein-bottle-decomposition.html">克莱因瓶的连通和分解</a><span class="lay">layer 41</span></li><li><a href="prop.nonorientable-closed-surface-no-embedding-r3.html">闭不可定向曲面不能嵌入三维空间</a><span class="lay">layer 41</span></li><li><a href="prop.klein-bottle-euler-genus.html">克莱因瓶的 Euler 示性数与亏格</a><span class="lay">layer 42</span></li><li><a href="prop.klein-bottle-homology.html">克莱因瓶的整同调</a><span class="lay">layer 42</span></li><li><a href="prop.ramification-local-form.html">分歧指数的局部标准形</a><span class="lay">layer 44</span></li><li><a href="prop.branched-cover-degree.html">分支覆盖的次数与纤维重数</a><span class="lay">layer 45</span></li><li><a href="prop.branched-cover-triangulation.html">分支覆盖下的适配剖分</a><span class="lay">layer 46</span></li><li><a href="thm.riemann-hurwitz.html">Riemann–Hurwitz 公式</a><span class="lay">layer 47</span></li><li><a href="ex.hyperelliptic-genus.html">超椭圆曲线的亏格</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.connected-sum">在星图里打开「连通和」</a>　·　
+      <a href="../browse/topology.surfaces.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.connected-sum.md">Markdown 原文</a>　·　
+      <a href="def.connected-sum.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.connected-sum</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

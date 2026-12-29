@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分别从基元中选点和选取覆盖成员 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：第二可数空间 + 可分空间 + Lindelöf 空间 + 可数选择公理 ⟹ 第二可数空间的可分性与 Lindelöf 性。取一组至多可数基，从每个非空基元中选一点。每个非空开集包含非空基元，故所得至多可数集稠密。另给定任意开覆盖，对每个被某个覆盖成员包含的基元，选取一个包含它的覆…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.second-countable-consequences.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.convergence.html#proofs">收敛与紧性</a><span class="sep">›</span><span aria-current="page">imp.second-countable-consequences</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.second-countable-consequences</code></p>
+  <h1>分别从基元中选点和选取覆盖成员</h1>
+  <p class="pf-rel big"><a href="../nodes/def.second-countable.html">第二可数空间</a> <span class="op">+</span> <a href="../nodes/def.separable-space.html">可分空间</a> <span class="op">+</span> <a href="../nodes/def.lindelof-space.html">Lindelöf 空间</a> <span class="op">+</span> <a href="../nodes/def.countable-choice.html">可数选择公理</a> <span class="op">⟹</span> <a href="../nodes/prop.second-countable-consequences.html">第二可数空间的可分性与 Lindelöf 性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.second-countable.html">第二可数空间</a> <span class="an-en" lang="en">Second countable space</span> <code>def.second-countable</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 叫<strong>第二可数的</strong>，如果它的拓扑有一组<strong><a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.html" title="可数与不可数">至多可数</a><a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.html" title="基与子基">基</a></strong>，即存在至多可数的开集族 <a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.html" title="基与子基"><span class="mx">$\mathcal{B}$</span></a>，使每个开集都是 <span class="mx">$\mathcal{B}$</span> 中若干成员之并。至多可数基也简称<strong>可数基</strong>，有限的基包括在内。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.separable-space.html">可分空间</a> <span class="an-en" lang="en">Separable space</span> <code>def.separable-space</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>（特别地<a class="pn-xlink" data-xlink="def.normed-space" href="../nodes/def.normed-space.html" title="赋范空间">赋范空间</a>）<span class="mx">$E$</span> 叫<strong>可分</strong>，若它含一个<a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.html" title="可数与不可数">至多可数</a><a class="pn-xlink" data-xlink="def.dense-subset" href="../nodes/def.dense-subset.html" title="拓扑稠密性">稠密</a><a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lindelof-space.html">Lindelöf 空间</a> <span class="an-en" lang="en">Spaces in which every open cover admits an at most countable subcover</span> <code>def.lindelof-space</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 称为 <strong>Lindelöf 空间</strong>，如果它的每个<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>都有<a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.html" title="可数与不可数">至多可数</a>的子覆盖。这一性质也叫 <strong>Lindelöf 性</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.countable-choice.html">可数选择公理</a> <span class="an-en" lang="en">The axiom of countable choice $\mathsf{AC}_\omega$</span> <code>def.countable-choice</code>
+  <div class="an-stm"><p><strong>可数选择公理</strong>断言，若 <span class="mx">$(A_n)_{n\in\mathbb N}$</span> 是一列非空集合，则存在定义域为 <a class="pn-xlink" data-xlink="def.omega" href="../nodes/def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> 的<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">函数</a> <span class="mx">$f$</span>，使每个 <span class="mx">$n$</span> 都满足 <span class="mx">$f(n)\in A_n$</span>。这一公理记作 <span class="mx">$\mathsf{AC}_\omega$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.second-countable-consequences.html">第二可数空间的可分性与 Lindelöf 性</a> <span class="an-en" lang="en">Separability and Lindelöf property of second countable spaces</span> <code>prop.second-countable-consequences</code>
+  <div class="an-stm"><div data-conclusion="prop.second-countable-consequences"><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.second-countable" href="../nodes/def.second-countable.html" title="第二可数空间">第二可数空间</a>都<a class="pn-xlink" data-xlink="def.separable-space" href="../nodes/def.separable-space.html" title="可分空间">可分</a>且具有 <a class="pn-xlink" data-xlink="def.lindelof-space" href="../nodes/def.lindelof-space.html" title="Lindelöf 空间">Lindelöf 性</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.second-countable-consequences"><strong>Conclusion</strong><div lang="en"><p>Every second countable space is separable and Lindelöf.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Use the basis to choose points for a dense set and cover members for a subcover</h3><div class="proof" lang="en"><p>Take an <a class="pn-xlink" data-xlink="def.second-countable" href="../nodes/def.second-countable.en.html" title="second countable space">at most countable basis</a> and choose a point from every nonempty <a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.en.html" title="base and subbase">basis element</a>. Every nonempty <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open set</a> contains a nonempty basis element, so the resulting <a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.en.html" title="countable">at most countable</a> set is dense. Given any <a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.en.html" title="Covers and subcovers">open cover</a>, for each basis element contained in a member of the cover, choose one member containing it. A cover member containing a point contains a basis element containing that point, so the selected at most countably many members still cover the whole space. Both selections use only <a class="pn-xlink" data-xlink="def.countable-choice" href="../nodes/def.countable-choice.en.html" title="axiom of countable choice">countable choice</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取一组<a class="pn-xlink" data-xlink="def.second-countable" href="../nodes/def.second-countable.html" title="第二可数空间">至多可数基</a>，从每个非空<a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.html" title="基与子基">基元</a>中选一点。每个非空<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>包含非空基元，故所得<a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.html" title="可数与不可数">至多可数</a>集<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">稠密</a>。另给定任意<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>，对每个被某个覆盖成员包含的基元，选取一个包含它的覆盖成员。每点所在的某个覆盖成员中都有含该点的基元，所以选出的至多可数个成员仍覆盖全空间。两次选取都只用<a class="pn-xlink" data-xlink="def.countable-choice" href="../nodes/def.countable-choice.html" title="可数选择公理">可数选择</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.second-countable-consequences">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.second-countable-consequences.html#e-imp.second-countable-consequences">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.convergence.html#proofs">收敛与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.second-countable-consequences.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

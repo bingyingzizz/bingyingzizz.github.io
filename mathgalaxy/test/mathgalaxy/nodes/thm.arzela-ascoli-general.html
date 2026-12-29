@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.arzela-ascoli-general">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>广义 Arzelà–Ascoli：全有界 \iff 等度连续 + 逐点全有界（general Arzela-Ascoli theorem） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K 为紧拓扑空间， (E, d) 为度量空间， H ⊆ C(K, E) 。则下列等价： H 在 (C(K,E), Δ) 中全有界； (a) H 等度连续；(b) H(x) := {f(x) : f ∈ H} 对每个 x ∈ K 全有界。 · English: general Arzela-Ascoli theorem">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.arzela-ascoli-general.html">
+<link rel="alternate" type="text/markdown" href="thm.arzela-ascoli-general.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.arzela-ascoli-general.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.arzela-ascoli-general.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.arzela-ascoli-general.html">
+<link rel="alternate" hreflang="x-default" href="thm.arzela-ascoli-general.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="广义 Arzelà–Ascoli：全有界 \iff 等度连续 + 逐点全有界（general Arzela-Ascoli theorem） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K 为紧拓扑空间， (E, d) 为度量空间， H ⊆ C(K, E) 。则下列等价： H 在 (C(K,E), Δ) 中全有界； (a) H 等度连续；(b) H(x) := {f(x) : f ∈ H} 对每个 x ∈ K 全有界。 · English: general Arzela-Ascoli theorem">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.arzela-ascoli-general.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.arzela-ascoli-general.html#concept","name":"广义 Arzelà–Ascoli","alternateName":"general Arzela-Ascoli theorem","description":"设 K 为紧拓扑空间， (E, d) 为度量空间， H ⊆ C(K, E) 。则下列等价： H 在 (C(K,E), Δ) 中全有界； (a) H 等度连续；(b) H(x) := {f(x) : f ∈ H} 对每个 x ∈ K 全有界。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.arzela-ascoli-general.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"泛函分析, 紧性, 等度连续"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"C(K) 与 Stone–Weierstrass","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.ck.html"},{"@type":"ListItem","position":4,"name":"广义 Arzelà–Ascoli","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.arzela-ascoli-general.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.ck.html">C(K) 与 Stone–Weierstrass</a><span class="sep">›</span><span aria-current="page">广义 Arzelà–Ascoli</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.arzela-ascoli-general.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>广义 Arzelà–Ascoli<span class="en" lang="en">general Arzela-Ascoli theorem</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.arzela-ascoli-general">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.arzela-ascoli-general.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">广义 Arzelà–Ascoli：全有界 <span class="mx">$\iff$</span> 等度连续 + 逐点全有界</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 24</li><li>泛函分析</li><li>C(K) 与 Stone–Weierstrass</li></ul>
+    <p class="idline"><code>thm.arzela-ascoli-general</code> · 泛函分析 · 紧性 · 等度连续</p>
+    <p class="aka"><span class="aka-k">又称</span>广义 Arzela-Ascoli<span class="aka-s">·</span>阿尔泽拉-阿斯科利<span class="aka-s">·</span>Arzela-Ascoli（一般版）</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$K$</span> 为紧<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$(E, d)$</span> 为<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$\mathcal{H} \subseteq C(K, E)$</span>。则下列<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$\mathcal{H}$</span> 在 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$(C(K,E), \Delta)$</span></a> 中<strong><a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.html" title="全有界">全有界</a></strong>；</li><li value="2">(a) <span class="mx">$\mathcal{H}$</span> <a class="pn-xlink" data-xlink="def.equicontinuous" href="def.equicontinuous.html" title="等度连续">等度连续</a>；(b) <span class="mx">$\mathcal{H}(x) := \{f(x) : f \in \mathcal{H}\}$</span> 对每个 <span class="mx">$x \in K$</span> <strong>全有界</strong>。</li></ol>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.html" title="全有界">全有界</a>性的刻画不要求值域<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>。要使全有界族相对紧，充要条件是它的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>完备；整个环境完备是充分条件。例如在单点空间上取有理值<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续函数</a>，取值映射将函数空间等距识别为 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a>。取值在 <span class="mx">$[0,1]\cap\mathbb Q$</span> 中的函数族全有界且闭，但逼近无理数的<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>列在此族中没有收敛子列。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$K$</span> be a compact <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a>, <span class="mx">$(E, d)$</span> a <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">metric space</a>, and <span class="mx">$\mathcal{H} \subseteq C(K, E)$</span>. The following are <strong>equivalent</strong>:</p><ol><li value="1"><span class="mx">$\mathcal{H}$</span> is <strong><a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.en.html" title="totally bounded">totally bounded</a></strong> in <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.en.html" title="the space of continuous functions with the uniform metric"><span class="mx">$(C(K,E), \Delta)$</span></a>.</li><li value="2">(a) <span class="mx">$\mathcal{H}$</span> is <a class="pn-xlink" data-xlink="def.equicontinuous" href="def.equicontinuous.en.html" title="equicontinuity">equicontinuous</a>; (b) <span class="mx">$\mathcal{H}(x) := \{f(x) : f \in \mathcal{H}\}$</span> is <strong>totally bounded</strong> for every <span class="mx">$x \in K$</span>.</li></ol><h3>Notes <span class="abs-state">draft</span></h3><p>The characterization of <a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.en.html" title="totally bounded">total boundedness</a> does not require <a class="pn-xlink" data-xlink="def.complete" href="def.complete.en.html" title="complete">completeness</a> of the codomain. For a <a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.en.html" title="totally bounded">totally bounded</a> family to be relatively compact, it is necessary and sufficient that its <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closure</a> be <a class="pn-xlink" data-xlink="def.complete" href="def.complete.en.html" title="complete">complete</a>; completeness of the ambient space is sufficient. For example, on a singleton take rational-valued <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous functions</a>. Evaluation identifies the function space isometrically with <a class="pn-xlink" data-xlink="def.rat" href="def.rat.en.html" title="rationals"><span class="mx">$\mathbb Q$</span></a>. The family of functions taking values in <span class="mx">$[0,1]\cap\mathbb Q$</span> is totally bounded and <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed</a>, but a sequence of rationals approaching an irrational number has no convergent subsequence in this family.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fa-ascoli">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact.html">紧</a>、<a href="def.equicontinuous.html">等度连续</a>、<a href="def.totally-bounded.html">全有界</a>、<a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.fa-ascoli.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限开覆盖与取值模式刻画一致全有界性</div>
+<div data-conclusion="thm.arzela-ascoli-general"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 为紧<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$(E, d)$</span> 为<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$\mathcal{H} \subseteq C(K, E)$</span>。则下列<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$\mathcal{H}$</span> 在 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$(C(K,E), \Delta)$</span></a> 中<strong><a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.html" title="全有界">全有界</a></strong>；</li><li value="2">(a) <span class="mx">$\mathcal{H}$</span> <a class="pn-xlink" data-xlink="def.equicontinuous" href="def.equicontinuous.html" title="等度连续">等度连续</a>；(b) <span class="mx">$\mathcal{H}(x) := \{f(x) : f \in \mathcal{H}\}$</span> 对每个 <span class="mx">$x \in K$</span> <strong>全有界</strong>。</li></ol></div></div>
+  <div class="proof"><p>若函数族为空或定义域为空，则函数族至多含一个函数，结论显然。设 <span class="mx">$\varepsilon&gt;0$</span>。</p><p>先设 <span class="mx">$\mathcal H$</span> <a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.html" title="全有界">全有界</a>。取该族中有限个函数组成一致距离下的 <span class="mx">$\varepsilon/4$</span> 网。在任意 <span class="mx">$x\in K$</span> 取值不会增大距离，故像族逐点全有界。由网中各函数的连续性，存在 <span class="mx">$x$</span> 的共同<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>，使每个网中函数在<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内的值与在 <span class="mx">$x$</span> 处的值相距小于 <span class="mx">$\varepsilon/4$</span>。任取 <span class="mx">$f\in\mathcal H$</span>，在两点分别用同一个网中函数逼近，三角不等式给出距离小于 <span class="mx">$3\varepsilon/4$</span>，即<a class="pn-xlink" data-xlink="def.equicontinuous" href="def.equicontinuous.html" title="等度连续">等度连续</a>。</p><p>反之，设函数族等度连续且逐点全有界。对每个 <span class="mx">$x$</span> 取开邻域 <span class="mx">$U_x$</span>，使所有 <span class="mx">$f\in\mathcal H$</span> 在 <span class="mx">$y\in U_x$</span> 时满足 <span class="mx">$d(f(y),f(x))&lt;\varepsilon/5$</span>。取<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a> <span class="mx">$U_{x_1},\ldots,U_{x_m}$</span>。对每个 <span class="mx">$i$</span> 取 <span class="mx">$\mathcal H(x_i)$</span> 的有限 <span class="mx">$\varepsilon/5$</span> 网，依次记录每个 <span class="mx">$f(x_i)$</span> 可用的第一个网点。记录只有有限种，从每个非空类别取一个代表函数 <span class="mx">$g$</span>。</p><p>同类中 <span class="mx">$d(f(x_i),g(x_i))&lt;2\varepsilon/5$</span>。对 <span class="mx">$y\in U_{x_i}$</span>，经 <span class="mx">$f(x_i)$</span> 和 <span class="mx">$g(x_i)$</span> 作三角估计，得 <span class="mx">$d(f(y),g(y))&lt;4\varepsilon/5$</span>。故 <span class="mx">$\Delta(f,g)\le4\varepsilon/5&lt;\varepsilon$</span>，代表函数构成<a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.html" title="全有界">有限网</a>。</p></div>
+  <div class="edge-note"><p>每个代表都从原函数族中选取，不需要在定义域上引入距离，也不需要把有限个函数值延拓为<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续函数</a>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.thm.arzela-ascoli-general-compact">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact.html">紧</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义域要求紧。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-equi-ascoli">
+  <div class="edge-line"><span class="edge-head"><a href="def.equicontinuous.html">等度连续</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在每一点附近，同一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>须同时控制全体函数相对于该点的误差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-totbdd-ascoli">
+  <div class="edge-line"><span class="edge-head"><a href="def.totally-bounded.html">全有界</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数族在一致度量下取有限网，各点的取值集则在值域的度量下分别取有限网。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.arzela-ascoli-general-uses-ck-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.ck-space.html">C(K,E)</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里用一致距离衡量<a class="pn-xlink" data-xlink="def.totally-bounded" href="def.totally-bounded.html" title="全有界">全有界</a>性。定义域只需紧，因为两个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>的逐点距离是连续实函数，在紧空间上有界。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. R. Munkres, Topology, 2nd ed., §45, Lemmas 45.2–45.3, pp. 277–278（原书反向取紧值域，这里改用各取值集的有限网）</li><li>H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations (2011), §4.5, Theorem 4.25, p. 111（紧度量定义域上的有界实值函数族，一致等度连续推出相对紧）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">14 个</span></h2><ul class="sibs"><li><a href="def.ck-space.html">C(K,E)</a><span class="lay">layer 22</span></li><li><a href="def.equicontinuous.html">等度连续</a><span class="lay">layer 23</span></li><li><a href="def.subalgebra-separating.html">子代数与分离点</a><span class="lay">layer 23</span></li><li><a href="def.uniformly-equicontinuous.html">一致等度连续</a><span class="lay">layer 23</span></li><li><a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a><span class="lay">layer 23</span></li><li><a href="prop.uniform-equicontinuity-pointwise.html">一致等度连续蕴含等度连续</a><span class="lay">layer 24</span></li><li><a href="thm.ck-complete.html">C(K,E) 完备</a><span class="lay">layer 24</span></li><li><a href="thm.equicontinuous-uniform.html">等度连续与一致等度连续</a><span class="lay">layer 24</span></li><li><a href="thm.bernstein-approximation.html">Bernstein 多项式逼近</a><span class="lay">layer 30</span></li><li><a href="lem.closed-subalgebra-lattice.html">闭子代数是格</a><span class="lay">layer 31</span></li><li><a href="thm.weierstrass-polynomial-approximation.html">Weierstrass 多项式逼近定理</a><span class="lay">layer 31</span></li><li><a href="thm.stone-weierstrass.html">Stone–Weierstrass 定理</a><span class="lay">layer 32</span></li><li><a href="thm.stone-weierstrass-complex.html">Stone–Weierstrass（复情形）</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.arzela-ascoli-general">在星图里打开「广义 Arzelà–Ascoli」</a>　·　
+      <a href="../browse/fa.ck.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.arzela-ascoli-general.md">Markdown 原文</a>　·　
+      <a href="thm.arzela-ascoli-general.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.arzela-ascoli-general</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

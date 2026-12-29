@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="prop.fitting-decomposition">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fitting 分解（Fitting Decomposition） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A 为域 F 上的含幺结合代数， V 为它的有限维表示， f∈EndA(V) 。则 V=im(f^∞)⊕ker(f^∞) ，其中 im(f^∞)=⋂nim(f^n) ， ker(f^∞)=⋃nker(f^n) ； f 在 im(f^∞) 上是自同构，在 ker(f^∞) 上幂零。 · English: Fitting Decomposition">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fitting-decomposition.html">
+<link rel="alternate" type="text/markdown" href="prop.fitting-decomposition.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.fitting-decomposition.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.fitting-decomposition.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.fitting-decomposition.html">
+<link rel="alternate" hreflang="x-default" href="prop.fitting-decomposition.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Fitting 分解（Fitting Decomposition） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A 为域 F 上的含幺结合代数， V 为它的有限维表示， f∈EndA(V) 。则 V=im(f^∞)⊕ker(f^∞) ，其中 im(f^∞)=⋂nim(f^n) ， ker(f^∞)=⋃nker(f^n) ； f 在 im(f^∞) 上是自同构，在 ker(f^∞) 上幂零。 · English: Fitting Decomposition">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fitting-decomposition.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fitting-decomposition.html#concept","name":"Fitting 分解","alternateName":"Fitting Decomposition","description":"设 A 为域 F 上的含幺结合代数， V 为它的有限维表示， f∈EndA(V) 。则 V=im(f^∞)⊕ker(f^∞) ，其中 im(f^∞)=⋂nim(f^n) ， ker(f^∞)=⋃nker(f^n) ； f 在 im(f^∞) 上是自同构，在 ker(f^∞) 上幂零。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fitting-decomposition.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"表示论, 抽象代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"代数表示与结构分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.algebra-representations.html"},{"@type":"ListItem","position":4,"name":"Fitting 分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fitting-decomposition.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.algebra-representations.html">代数表示与结构分解</a><span class="sep">›</span><span aria-current="page">Fitting 分解</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.fitting-decomposition.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Fitting 分解<span class="en" lang="en">Fitting Decomposition</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.fitting-decomposition">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.fitting-decomposition.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 26</li><li>抽象代数</li><li>代数表示与结构分解</li></ul>
+    <p class="idline"><code>prop.fitting-decomposition</code> · 表示论 · 抽象代数</p>
+    <p class="aka"><span class="aka-k">又称</span>Fitting 分解<span class="aka-s">·</span>菲廷分解<span class="aka-s">·</span>Fitting lemma</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A$</span> 为域 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">含幺结合代数</a>，<span class="mx">$V$</span> 为它的有限维表示，<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态"><span class="mx">$f\in\operatorname{End}_A(V)$</span></a>。则 <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.html" title="表示的直和"><span class="mx">$V=\operatorname{im}(f^\infty)\oplus\ker(f^\infty)$</span></a>，其中 <span class="mx" data-mg-linked-tex="\operatorname{im}(f^\infty)=\bigcap_n\href{def.image-vs.html}{\operatorname{im}(f^n)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.image-vs.html&quot;,&quot;target&quot;:&quot;def.image-vs&quot;}]">$\operatorname{im}(f^\infty)=\bigcap_n\operatorname{im}(f^n)$</span>，<span class="mx" data-mg-linked-tex="\ker(f^\infty)=\bigcup_n\href{def.kernel-image-vs.html}{\ker(f^n)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$\ker(f^\infty)=\bigcup_n\ker(f^n)$</span>；<span class="mx">$f$</span> 在 <span class="mx">$\operatorname{im}(f^\infty)$</span> 上是<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">自同构</a>，在 <span class="mx">$\ker(f^\infty)$</span> 上<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>稳定像记录可逆部分，稳定核记录<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>部分。若映射与代数作用交换，这两个子空间都是<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A$</span> be a <a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.en.html" title="Algebra over ring">unital associative algebra</a> over a field <span class="mx">$F$</span>, let <span class="mx">$V$</span> be a finite-dimensional representation of it, and let <a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.en.html" title="Intertwiner"><span class="mx">$f\in\operatorname{End}_A(V)$</span></a>. Then <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.en.html" title="Direct sum rep"><span class="mx">$V=\operatorname{im}(f^\infty)\oplus\ker(f^\infty)$</span></a>, where <span class="mx" data-mg-linked-tex="\operatorname{im}(f^\infty)=\bigcap_n\href{def.image-vs.en.html}{\operatorname{im}(f^n)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.image-vs.en.html&quot;,&quot;target&quot;:&quot;def.image-vs&quot;}]">$\operatorname{im}(f^\infty)=\bigcap_n\operatorname{im}(f^n)$</span> and <span class="mx" data-mg-linked-tex="\ker(f^\infty)=\bigcup_n\href{def.kernel-image-vs.en.html}{\ker(f^n)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.en.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$\ker(f^\infty)=\bigcup_n\ker(f^n)$</span>. The map <span class="mx">$f$</span> is an <a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.en.html" title="Intertwiner">automorphism</a> on <span class="mx">$\operatorname{im}(f^\infty)$</span> and is nilpotent on <span class="mx">$\ker(f^\infty)$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The stable image captures the invertible part and the stable kernel the nilpotent part. Both are subrepresentations if the map commutes with the algebra action.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.generalized-multiplicity">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.generalized-eigenvector.html">广义特征向量</a> <span class="plus">+</span> <a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a> <span class="plus">+</span> <a href="prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="plus">+</span> <a href="prop.det-block-triangular.html">分块三角矩阵的行列式</a> <span class="arrow">⟹</span> <a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.generalized-multiplicity.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把稳定核和稳定像分开计算特征多项式</div>
+<div data-conclusion="prop.generalized-multiplicity"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\lambda\in K$</span> 是 <span class="mx">$n$</span> 维空间上算子 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">代数重数</a>为 <span class="mx">$m$</span>。令 <span class="mx">$N=T-\lambda I$</span>，记对应的<a class="pn-xlink" data-xlink="def.generalized-eigenvector" href="def.generalized-eigenvector.html" title="广义特征向量">广义特征子空间</a>为 <a class="pn-xlink" data-xlink="def.generalized-eigenvector" href="def.generalized-eigenvector.html" title="广义特征向量"><span class="mx">$G_\lambda$</span></a>。则 <span class="mx">$G_\lambda$</span> 正是 <span class="mx">$N^m$</span> 的核 <a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核"><span class="mx">$\ker N^m$</span></a>，且维数等于代数重数，即</p><div class="mx mx-d">$$G_\lambda=\ker N^m,\qquad\dim G_\lambda=m.$$</div><p>它对 <span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.invariant-subspace" href="def.invariant-subspace.html" title="不变子空间">不变</a>，且 <span class="mx">$N$</span> 在其上<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>。其他特征根不必属于 <span class="mx">$K$</span>。</p></div></div>
+  <div class="proof"><p>把底域 <span class="mx">$K$</span> 看成自身上的代数，以数乘作用在 <span class="mx">$V$</span> 上。<span class="mx">$N=T-\lambda I$</span> 与数乘交换，故可用 <a class="pn-xlink" data-xlink="prop.fitting-decomposition" href="prop.fitting-decomposition.html" title="Fitting 分解">Fitting 分解</a>。由<a class="pn-xlink" data-xlink="def.generalized-eigenvector" href="def.generalized-eigenvector.html" title="广义特征向量">广义特征子空间</a>的定义，<a class="pn-xlink" data-xlink="prop.fitting-decomposition" href="prop.fitting-decomposition.html" title="Fitting 分解">稳定核</a> <a class="pn-xlink" data-xlink="def.generalized-eigenvector" href="def.generalized-eigenvector.html" title="广义特征向量"><span class="mx">$\bigcup_{j\ge1}\ker N^j$</span></a> 就是 <a class="pn-xlink" data-xlink="def.generalized-eigenvector" href="def.generalized-eigenvector.html" title="广义特征向量"><span class="mx">$G_\lambda$</span></a>。记<a class="pn-xlink" data-xlink="prop.fitting-decomposition" href="prop.fitting-decomposition.html" title="Fitting 分解">稳定像</a>为 <span class="mx">$H$</span>，则 <span class="mx">$V=G_\lambda\oplus H$</span>，<span class="mx">$N$</span> 在第一项上<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>，在第二项上可逆。两项都对 <span class="mx">$N$</span> 和 <span class="mx">$T=N+\lambda I$</span> 不变。</p><p>设 <span class="mx">$d=\dim G_\lambda$</span>。因 <span class="mx">$\lambda$</span> 是<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，<span class="mx">$d\ge1$</span>。由<a class="pn-xlink" data-xlink="prop.nilpotent-criteria" href="prop.nilpotent-criteria.html" title="幂零算子的特征多项式判据">幂零算子的特征多项式判据</a>，<span class="mx">$N$</span> 在第一项上的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>为 <span class="mx">$x^d$</span>，故 <span class="mx">$T$</span> 在其上的特征多项式为 <span class="mx">$(x-\lambda)^d$</span>。若 <span class="mx">$H$</span> 非零，由<a class="pn-xlink" data-xlink="prop.char-poly-basic" href="prop.char-poly-basic.html" title="特征多项式的系数与根">特征多项式的根判据</a>，<span class="mx">$T$</span> 在 <span class="mx">$H$</span> 上的特征多项式在 <span class="mx">$\lambda$</span> 处非零。按<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">直和</a>取基，由<a class="pn-xlink" data-xlink="prop.det-block-triangular" href="prop.det-block-triangular.html" title="分块三角矩阵的行列式">分块三角矩阵的行列式公式</a>，特征多项式是两块的乘积。若 <span class="mx">$H=0$</span>，则只取第一块。因此 <span class="mx">$m=d$</span>。再用<a class="pn-xlink" data-xlink="prop.nilpotent-criteria" href="prop.nilpotent-criteria.html" title="幂零算子的特征多项式判据">幂零判据</a>知 <span class="mx">$N^m$</span> 在 <span class="mx">$G_\lambda$</span> 上为零，故 <a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核"><span class="mx">$G_\lambda\subseteq\ker N^m$</span></a>，反向包含由定义成立。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.indec-end">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.indecomposable-representation.html">不可分解表示</a> <span class="arrow">⟹</span> <a href="cor.indecomposable-endomorphism.html">不可分解表示的自同态</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.indec-end.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由 Fitting 分解得二分</div>
+<div data-conclusion="cor.indecomposable-endomorphism"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 是有限维<a class="pn-xlink" data-xlink="def.indecomposable-representation" href="def.indecomposable-representation.html" title="不可分解表示">不可分解表示</a>。则每个 <a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态"><span class="mx">$f\in\operatorname{End}_A(V)$</span></a> 要么是<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">自同构</a>，要么<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.fitting-decomposition" href="prop.fitting-decomposition.html" title="Fitting 分解">Fitting 分解</a>，<span class="mx">$V$</span> 是稳定像和稳定核这两个子表示的直和。由于 <span class="mx">$V$</span> 非零且<a class="pn-xlink" data-xlink="def.indecomposable-representation" href="def.indecomposable-representation.html" title="不可分解表示">不可分解</a>，其中恰有一项为零。若稳定核为零，则 <span class="mx">$V$</span> 就是稳定像，<span class="mx">$f$</span> 可逆。若稳定像为零，<span class="mx">$V$</span> 就是稳定核，故 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>。</p></div>
+  <div class="edge-note"><p>结论：有限维<a class="pn-xlink" data-xlink="def.indecomposable-representation" href="def.indecomposable-representation.html" title="不可分解表示">不可分解表示</a>的每个自同态或为自同构，或<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fitting">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rank-nullity.html">秩-零化度定理</a>、<a href="cor.linear-full-rank.html">秩与单满射判据</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.fitting.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在稳定像上可逆，在稳定核上幂零</div>
+<div data-conclusion="prop.fitting-decomposition"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$A$</span> 为域 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">含幺结合代数</a>，<span class="mx">$V$</span> 为它的有限维表示，<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态"><span class="mx">$f\in\operatorname{End}_A(V)$</span></a>。则 <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.html" title="表示的直和"><span class="mx">$V=\operatorname{im}(f^\infty)\oplus\ker(f^\infty)$</span></a>，其中 <span class="mx" data-mg-linked-tex="\operatorname{im}(f^\infty)=\bigcap_n\href{def.image-vs.html}{\operatorname{im}(f^n)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.image-vs.html&quot;,&quot;target&quot;:&quot;def.image-vs&quot;}]">$\operatorname{im}(f^\infty)=\bigcap_n\operatorname{im}(f^n)$</span>，<span class="mx" data-mg-linked-tex="\ker(f^\infty)=\bigcup_n\href{def.kernel-image-vs.html}{\ker(f^n)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$\ker(f^\infty)=\bigcup_n\ker(f^n)$</span>；<span class="mx">$f$</span> 在 <span class="mx">$\operatorname{im}(f^\infty)$</span> 上是<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">自同构</a>，在 <span class="mx">$\ker(f^\infty)$</span> 上<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">像</a> <span class="mx">$\operatorname{im}f^k$</span> 递减，<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a> <span class="mx">$\ker f^k$</span> 递增。维数有限，两列维数最终不变；有包含关系且等维的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>相等。取 <span class="mx">$n\ge1$</span> 使两列从第 <span class="mx">$n$</span> 项起都稳定，记 <span class="mx">$U=\operatorname{im}f^n$</span>、<span class="mx">$K=\ker f^n$</span>。由于两列已经稳定，<span class="mx">$U$</span> 就是所有像的交，<span class="mx">$K$</span> 就是所有核的并。记号中的 <span class="mx">$\infty$</span> 仅表示稳定值。因为 <span class="mx">$f^n(av)=af^n(v)$</span>，两者都是<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>。</p><p>有 <span class="mx">$f(U)=\operatorname{im}f^{n+1}=U$</span>。由<a class="pn-xlink" data-xlink="cor.linear-full-rank" href="cor.linear-full-rank.html" title="秩与单满射判据">有限维单满射判据</a>，<span class="mx">$f|_U$</span> 可逆，其逆也与代数作用交换，因为对 <span class="mx">$u=f(v)$</span>、<span class="mx">$v\in U$</span> 有 <span class="mx">$f(av)=au$</span>，故 <span class="mx">$(f|_U)^{-1}(au)=av$</span>。又 <span class="mx">$f(K)\subseteq K$</span> 且 <span class="mx">$f^n|_K=0$</span>。若 <span class="mx">$x$</span> 同时属于两者，则 <span class="mx">$f^nx=0$</span>，但 <span class="mx">$f^n|_U$</span> 单射，故 <span class="mx">$x=0$</span>。</p><p>对 <span class="mx">$f^n$</span> 用<a class="pn-xlink" data-xlink="thm.rank-nullity" href="thm.rank-nullity.html" title="秩-零化度定理">秩与零化度定理</a>得 <span class="mx">$\dim U+\dim K=\dim V$</span>。因此 <span class="mx">$V=U\oplus K$</span>。</p></div>
+  <div class="edge-note"><p>结论：<span class="mx">$n$</span> 充分大时，<span class="mx">$V=\operatorname{im}f^n\oplus\ker f^n$</span> 是<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>的直和，<span class="mx">$f$</span> 在前一项上可逆，在后一项上<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.image-vs-for-fitting-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.image-vs.html">线性映射的像</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$f^n$</span> 的<a class="pn-xlink" data-xlink="def.image-vs" href="def.image-vs.html" title="线性映射的像">像</a>，再对这些像取交，得到稳定像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-for-fitting-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.kernel-image-vs.html">线性映射的核</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$f^n$</span> 的<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>，再对这些核取并，得到稳定核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.nilpotent-for-fitting-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.nilpotent.html">幂零</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在稳定核上自同态的限制<a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-representation-for-fitting-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.direct-sum-representation.html">表示的直和</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>稳定核与稳定像给出<a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.html" title="表示的直和">表示的直和</a>分解。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.representation-morphism-for-fitting-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="def.representation-morphism.html">表示同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>反复复合的是保持代数作用的自映射。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Henning Krause, Krull–Schmidt categories and projective covers, arXiv:1410.2822v1, Lemma 5.3, p. 11（有限维情形）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">45 个</span></h2><ul class="sibs"><li><a href="def.algebra-over-ring.html">环上的代数</a><span class="lay">layer 10</span></li><li><a href="lem.dedekind-independence.html">Dedekind 特征标线性无关定理</a><span class="lay">layer 10</span></li><li><a href="def.algebra-representation.html">代数的线性表示</a><span class="lay">layer 11</span></li><li><a href="def.division-algebra.html">除法代数</a><span class="lay">layer 11</span></li><li><a href="def.quaternion-algebra.html">广义四元数代数</a><span class="lay">layer 11</span></li><li><a href="def.simple-algebra.html">单代数</a><span class="lay">layer 11</span></li><li><a href="cor.division-algebra-algebraically-closed.html">代数闭域上的有限维除代数</a><span class="lay">layer 12</span></li><li><a href="def.central-simple-algebra.html">中心单代数</a><span class="lay">layer 12</span></li><li><a href="def.representation-annihilator.html">模与表示的零化子</a><span class="lay">layer 12</span></li><li><a href="def.semisimple-algebra.html">半单代数</a><span class="lay">layer 12</span></li><li><a href="lem.finite-dimensional-simple-algebra-semisimple.html">有限维单代数是半单的</a><span class="lay">layer 12</span></li><li><a href="prop.quaternion-inverse.html">四元数的可逆判据</a><span class="lay">layer 12</span></li><li><a href="cor.finite-dimensional-simple-central-over-center.html">单代数在中心上中心单</a><span class="lay">layer 13</span></li><li><a href="def.jacobson-radical.html">Jacobson 根</a><span class="lay">layer 13</span></li><li><a href="prop.quaternion-central-simple.html">四元数代数是中心单代数</a><span class="lay">layer 13</span></li><li><a href="prop.unital-representation-module.html">含幺表示与左模的对应</a><span class="lay">layer 13</span></li><li><a href="thm.semisimple-ring-structure.html">半单环的结构与左右对称性</a><span class="lay">layer 13</span></li><li><a href="def.indecomposable-representation.html">不可分解表示</a><span class="lay">layer 14</span></li><li><a href="prop.annihilator-two-sided.html">零化子是双边理想</a><span class="lay">layer 14</span></li><li><a href="thm.schur-lemma.html">Schur 引理</a><span class="lay">layer 14</span></li><li><a href="lem.iso-factorization.html">同构因子引理</a><span class="lay">layer 15</span></li><li><a href="prop.irreducible-indecomposable.html">不可约表示不可分解</a><span class="lay">layer 15</span></li><li><a href="prop.jacobson-maximal.html">Jacobson 根的左右极大理想刻画</a><span class="lay">layer 15</span></li><li><a href="prop.wedderburn-simple-uniqueness.html">Wedderburn 分解的唯一性</a><span class="lay">layer 15</span></li><li><a href="thm.burnside-surjectivity.html">半单表示的双中心化子定理</a><span class="lay">layer 16</span></li><li><a href="def.quotient-ralgebra.html">商代数</a><span class="lay">layer 17</span></li><li><a href="prop.partition-of-unity.html">不可约表示的坐标投影</a><span class="lay">layer 17</span></li><li><a href="thm.first-iso-ralgebra.html">代数的第一同构定理</a><span class="lay">layer 18</span></li><li><a href="prop.quaternion-model.html">四元数代数的构造与唯一性</a><span class="lay">layer 22</span></li><li><a href="prop.quotient-ralgebra-universal.html">商代数的良定义与泛性质</a><span class="lay">layer 22</span></li><li><a href="prop.quaternion-algebra-invariance.html">四元数代数的参数变换</a><span class="lay">layer 23</span></li><li><a href="thm.jacobson-criterion.html">Jacobson 根判定半单</a><span class="lay">layer 24</span></li><li><a href="thm.wedderburn-artin.html">Wedderburn–Artin 定理</a><span class="lay">layer 24</span></li><li><a href="cor.jacobson-quotient.html">除去 Jacobson 根得到半单代数</a><span class="lay">layer 25</span></li><li><a href="cor.indecomposable-endomorphism.html">不可分解表示的自同态</a><span class="lay">layer 27</span></li><li><a href="lem.endomorphism-local.html">自同态环是局部环</a><span class="lay">layer 28</span></li><li><a href="cor.schur-scalar.html">代数闭域上的 Schur 推论</a><span class="lay">layer 29</span></li><li><a href="lem.nilpotent-sum.html">幂零自同态之和</a><span class="lay">layer 29</span></li><li><a href="thm.krull-schmidt.html">Krull–Schmidt 定理</a><span class="lay">layer 29</span></li><li><a href="thm.wedderburn-simple.html">单代数的 Wedderburn 结构定理</a><span class="lay">layer 30</span></li><li><a href="cor.central-simple-wedderburn.html">中心单代数的矩阵形式</a><span class="lay">layer 31</span></li><li><a href="thm.character-determines-semisimple.html">特征标决定半单表示</a><span class="lay">layer 32</span></li><li><a href="thm.quaternion-splitting-criteria.html">四元数代数分裂的判据</a><span class="lay">layer 32</span></li><li><a href="thm.dixmier-countable-schur.html">可数维单模的 Schur 引理</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.fitting-decomposition">在星图里打开「Fitting 分解」</a>　·　
+      <a href="../browse/algebra.algebra-representations.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.fitting-decomposition.md">Markdown 原文</a>　·　
+      <a href="prop.fitting-decomposition.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.fitting-decomposition</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>由图卡内线段和赤道点连接 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：球面的球极图册 + 道路分支与连通分量 ⟹ 单位球面的连通性。按 prop.sphere-atlas，每个去极开集内的两点都可用坐标线段的逆像连接。 n≥1 时赤道点 (1,0,…,0) 同属两卡，经此点拼接两条道路即连接任意两点。由 prop.path-components-vs…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.sphere-connected.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">imp.sphere-connected</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sphere-connected</code></p>
+  <h1>由图卡内线段和赤道点连接</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.sphere-atlas.html">球面的球极图册</a> <span class="op">+</span> <a href="../nodes/prop.path-components-vs-connected.html">道路分支与连通分量</a> <span class="op">⟹</span> <a href="../nodes/prop.sphere-connected.html">单位球面的连通性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sphere-atlas.html">球面的球极图册</a> <span class="an-en" lang="en">Stereographic atlas</span> <code>prop.sphere-atlas</code>
+  <div class="an-stm"><p>设 <span class="mx">$n\ge0$</span> 为<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>，<span class="mx">$N=(0,1)$</span>，<span class="mx">$S=(0,-1)$</span>，其中首分量是 <span class="mx">$\mathbb R^n$</span> 中的零向量。对 <span class="mx" data-mg-linked-tex="(y,t)\in \href{../nodes/def.unit-sphere.html}{S^n}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.unit-sphere.html&quot;,&quot;target&quot;:&quot;def.unit-sphere&quot;}]">$(y,t)\in S^n$</span>，下列两张<a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.html" title="图卡">图卡</a>组成<a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.html" title="图卡">光滑图册</a>。</p><div class="mx mx-d">$$\varphi_N:S^n\setminus\{N\}\to\mathbb R^n,\quad (y,t)\mapsto y/(1-t),$$</div><div class="mx mx-d">$$\varphi_S:S^n\setminus\{S\}\to\mathbb R^n,\quad (y,t)\mapsto y/(1+t).$$</div><p>交叠处的<a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.html" title="图卡">转移映射</a>是 <span class="mx">$u\mapsto u/\|u\|^2$</span>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.path-components-vs-connected.html">道路分支与连通分量</a> <span class="an-en" lang="en">Path components and connected components of locally path-connected spaces</span> <code>prop.path-components-vs-connected</code>
+  <div class="an-stm"><p>每个<a class="pn-xlink" data-xlink="def.path-connected" href="../nodes/def.path-connected.html" title="道路连通">道路连通分支</a>都包含在唯一的<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">连通分量</a>中。若空间<a class="pn-xlink" data-xlink="def.locally-path-connected" href="../nodes/def.locally-path-connected.html" title="局部道路连通">局部道路连通</a>，则经过同一点的道路连通分支和连通分量相等，且都是<a class="pn-xlink" data-xlink="def.clopen" href="../nodes/def.clopen.html" title="闭开集">开闭集</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sphere-connected.html">单位球面的连通性</a> <span class="an-en" lang="en">Connectedness of spheres</span> <code>prop.sphere-connected</code>
+  <div class="an-stm"><div data-conclusion="prop.sphere-connected"><div lang="zh-CN"><p><span class="mx">$n\ge1$</span> 时 <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面"><span class="mx">$S^n$</span></a> <a class="pn-xlink" data-xlink="def.path-connected" href="../nodes/def.path-connected.html" title="道路连通">道路连通</a>，因而连通。<a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面"><span class="mx">$S^0$</span></a> 是两个孤立点组成的离散空间，<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">不连通</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.sphere-connected"><strong>Conclusion</strong><div lang="en"><p>When <span class="mx">$n\ge1$</span>, <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.en.html" title="unit n-sphere"><span class="mx">$S^n$</span></a> is path-connected and hence connected. <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.en.html" title="unit n-sphere"><span class="mx">$S^0$</span></a> is a discrete space of two isolated points and is disconnected.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Using line segments in charts and an equatorial point to connect points</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="prop.sphere-atlas" href="../nodes/prop.sphere-atlas.en.html" title="Stereographic atlas">Stereographic atlas</a>, two points in each pole-complement chart can be joined by the inverse image of a line segment in coordinates. When <span class="mx">$n\ge1$</span>, the equatorial point <span class="mx">$(1,0,\ldots,0)$</span> lies in both charts; concatenating two paths through this point joins any pair of points. By <a class="pn-xlink" data-xlink="prop.path-components-vs-connected" href="../nodes/prop.path-components-vs-connected.en.html" title="Path components and connected components">Path components and connected components</a> the sphere is connected. In dimension zero the two charts are nonempty open singletons and give a separation.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按 <a class="pn-xlink" data-xlink="prop.sphere-atlas" href="../nodes/prop.sphere-atlas.html" title="球面的球极图册">球面的球极图册</a>，每个去极<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>内的两点都可用坐标线段的逆像连接。<span class="mx">$n\ge1$</span> 时赤道点 <span class="mx">$(1,0,\ldots,0)$</span> 同属两卡，经此点拼接两条道路即连接任意两点。由 <a class="pn-xlink" data-xlink="prop.path-components-vs-connected" href="../nodes/prop.path-components-vs-connected.html" title="道路分支与连通分量">道路分支与连通分量</a> 得连通。零维时两卡分别是两个非空开单点，给出分离。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sphere-connected">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.sphere-connected.html#e-imp.sphere-connected">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sphere-connected.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

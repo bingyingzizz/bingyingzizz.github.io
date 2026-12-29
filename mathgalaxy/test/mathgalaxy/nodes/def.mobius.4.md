@@ -1,0 +1,14 @@
+# 分式线性变换　`def.mobius`　·　续页（第 4 页）
+[在星图里打开](../#n=def.mobius)　·　第 1 页 [nodes/def.mobius.md](./def.mobius.md)　·　上一页 [nodes/def.mobius.3.md](./def.mobius.3.md)
+
+## 它能推出什么 / 谁在用它（续）
+- 被 [`prop.real-mobius-half-plane`](../nodes/prop.real-mobius-half-plane.md) 实分式线性变换与上半平面 用
+- 被 [`cor.disk-half-plane`](../nodes/cor.disk-half-plane.md) 圆盘与半平面的分式线性等价 用
+- 被 [`thm.sphere-automorphisms`](../nodes/thm.sphere-automorphisms.md) Riemann 球面的全纯自同构 用
+- 被 [`thm.schwarz-pick`](../nodes/thm.schwarz-pick.md) Schwarz–Pick 定理 用
+- 被 [`prop.mobius-biholomorphic`](../nodes/prop.mobius-biholomorphic.md) 分式线性变换的球面全纯性 用
+- 被 [`prop.mobius-three-points`](../nodes/prop.mobius-three-points.md) 三点决定分式线性变换 用
+- 被 [`prop.mobius-circle`](../nodes/prop.mobius-circle.md) 保圆性 用
+- 被 [`prop.mobius-symmetry`](../nodes/prop.mobius-symmetry.md) 分式线性变换保对称点 用
+
+> 续见 [nodes/def.mobius.5.md](./def.mobius.5.md)

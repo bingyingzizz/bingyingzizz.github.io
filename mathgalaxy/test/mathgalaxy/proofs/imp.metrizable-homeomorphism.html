@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沿同胚拉回距离 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可度量化空间 + 同胚 + 距离空间 ⟹ 可度量化的同胚判据。若有相容度量，取恒等映射即可。反之，给定同胚 h:X→(Y,d) ，令 r(x,y)=d(h(x),h(y)) 。由 h 单射得正定性，其余度量公理由 d 直接继承。每个 r 球是对应 d 球的原像；由 h 是同胚，这些…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.metrizable-homeomorphism.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metrizable.html#proofs">可度量化</a><span class="sep">›</span><span aria-current="page">imp.metrizable-homeomorphism</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.metrizable-homeomorphism</code></p>
+  <h1>沿同胚拉回距离</h1>
+  <p class="pf-rel big"><a href="../nodes/def.metrizable.html">可度量化空间</a> <span class="op">+</span> <a href="../nodes/def.homeomorphism.html">同胚</a> <span class="op">+</span> <a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/prop.metrizable-homeomorphism.html">可度量化的同胚判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metrizable.html">可度量化空间</a> <span class="an-en" lang="en">Metrizable Space</span> <code>def.metrizable</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$(X, \mathcal{T})$</span></a> 叫<strong>可度量化的</strong>，如果存在 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">距离</a> <span class="mx">$d$</span>，使 <span class="mx">$d$</span> <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">诱导的拓扑</a>恰是 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$\mathcal{T}$</span></a>：</p><div class="mx mx-d" data-mg-linked-tex="\mathcal{T}_{d} = \mathcal{T},\qquad \mathcal{T}_{d} := \{\, U \subseteq X : \forall x \in U\ \exists r &gt; 0,\ \href{../nodes/def.metric-space.html}{B_{d}(x, r)} \subseteq U \,\}." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.metric-space.html&quot;,&quot;target&quot;:&quot;def.metric-space&quot;}]">$$\mathcal{T}_{d} = \mathcal{T},\qquad \mathcal{T}_{d} := \{\, U \subseteq X : \forall x \in U\ \exists r &gt; 0,\ B_{d}(x, r) \subseteq U \,\}.$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.homeomorphism.html">同胚</a> <span class="an-en" lang="en">Homeomorphism</span> <code>def.homeomorphism</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>。<span class="mx">$f : X \to Y$</span> 是<strong>同胚</strong>，当且仅当</p><ul><li><span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a>；</li><li><span class="mx">$f$</span> 与 <span class="mx">$f^{-1}$</span> 都连续。</li></ul><p>此时记 <span class="mx">$X \cong Y$</span>，称两个空间<strong>同胚</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-space.html">距离空间</a> <span class="an-en" lang="en">Metric space</span> <code>def.metric-space</code>
+  <div class="an-stm"><p><strong>距离空间</strong>是一对 <span class="mx">$(X,d)$</span>：<span class="mx">$X$</span> 是集合，<span class="mx">$d : X \times X \to [0, +\infty )$</span> 是 <span class="mx">$X$</span> 上的<strong>距离</strong>，满足</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.metrizable-homeomorphism.html">可度量化的同胚判据</a> <span class="an-en" lang="en">Metrizability via homeomorphism to a metric space</span> <code>prop.metrizable-homeomorphism</code>
+  <div class="an-stm"><div data-conclusion="prop.metrizable-homeomorphism"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.metrizable" href="../nodes/def.metrizable.html" title="可度量化空间">可度量化</a>当且仅当它与某个<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a><a class="pn-xlink" data-xlink="def.homeomorphism" href="../nodes/def.homeomorphism.html" title="同胚">同胚</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.metrizable-homeomorphism"><strong>Conclusion</strong><div lang="en"><p>A <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">topological space</a> <span class="mx">$X$</span> is <a class="pn-xlink" data-xlink="def.metrizable" href="../nodes/def.metrizable.en.html" title="Metrizable Space">metrizable</a> if and only if it is homeomorphic to some <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space">metric space</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Pull back a metric along a homeomorphism</h3><div class="proof" lang="en"><p>If a <a class="pn-xlink" data-xlink="def.metrizable" href="../nodes/def.metrizable.en.html" title="Metrizable Space">compatible metric</a> exists, take the identity map. Conversely, given a <a class="pn-xlink" data-xlink="def.homeomorphism" href="../nodes/def.homeomorphism.en.html" title="homeomorphism">homeomorphism</a> <span class="mx">$h:X\to(Y,d)$</span>, define <span class="mx">$r(x,y)=d(h(x),h(y))$</span>. <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">Injectivity</a> of <span class="mx">$h$</span> gives <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space">positive definiteness</a>, while the other <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space">metric axioms</a> are inherited directly from <span class="mx">$d$</span>. Each <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space">ball</a> for <span class="mx">$r$</span> is the <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage">inverse image</a> of a corresponding ball for <span class="mx">$d$</span>. Since <span class="mx">$h$</span> is a homeomorphism, these <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage">inverse images</a> form a <a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.en.html" title="base and subbase">base</a> for the original topology of <span class="mx">$X$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若有<a class="pn-xlink" data-xlink="def.metrizable" href="../nodes/def.metrizable.html" title="可度量化空间">相容度量</a>，取恒等映射即可。反之，给定<a class="pn-xlink" data-xlink="def.homeomorphism" href="../nodes/def.homeomorphism.html" title="同胚">同胚</a> <span class="mx">$h:X\to(Y,d)$</span>，令 <span class="mx">$r(x,y)=d(h(x),h(y))$</span>。由 <span class="mx">$h$</span> <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>得<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">正定性</a>，其余<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量公理</a>由 <span class="mx">$d$</span> 直接继承。每个 <span class="mx">$r$</span> 球是对应 <span class="mx">$d$</span> 球的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>；由 <span class="mx">$h$</span> 是同胚，这些原像构成 <span class="mx">$X$</span> 原拓扑的一组基。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.metrizable-homeomorphism">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.metrizable-homeomorphism.html#e-imp.metrizable-homeomorphism">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metrizable.html#proofs">可度量化 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.metrizable-homeomorphism.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

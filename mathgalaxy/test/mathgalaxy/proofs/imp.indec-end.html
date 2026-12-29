@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>由 Fitting 分解得二分 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Fitting 分解 + 不可分解表示 ⟹ 不可分解表示的自同态。由 Fitting 分解， V 是稳定像和稳定核这两个子表示的直和。由于 V 非零且不可分解，其中恰有一项为零。若稳定核为零，则 V 就是稳定像， f 可逆。若稳定像为零， V 就是稳定核，故 f 幂零。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.indec-end.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.algebra-representations.html#proofs">代数表示与结构分解</a><span class="sep">›</span><span aria-current="page">imp.indec-end</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.indec-end</code></p>
+  <h1>由 Fitting 分解得二分</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> <span class="op">+</span> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="op">⟹</span> <a href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> <span class="an-en" lang="en">Fitting Decomposition</span> <code>prop.fitting-decomposition</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 为域 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="../nodes/def.algebra-over-ring.html" title="环上的代数">含幺结合代数</a>，<span class="mx">$V$</span> 为它的有限维表示，<a class="pn-xlink" data-xlink="def.representation-morphism" href="../nodes/def.representation-morphism.html" title="表示同态"><span class="mx">$f\in\operatorname{End}_A(V)$</span></a>。则 <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="../nodes/def.direct-sum-representation.html" title="表示的直和"><span class="mx">$V=\operatorname{im}(f^\infty)\oplus\ker(f^\infty)$</span></a>，其中 <span class="mx" data-mg-linked-tex="\operatorname{im}(f^\infty)=\bigcap_n\href{../nodes/def.image-vs.html}{\operatorname{im}(f^n)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.image-vs.html&quot;,&quot;target&quot;:&quot;def.image-vs&quot;}]">$\operatorname{im}(f^\infty)=\bigcap_n\operatorname{im}(f^n)$</span>，<span class="mx" data-mg-linked-tex="\ker(f^\infty)=\bigcup_n\href{../nodes/def.kernel-image-vs.html}{\ker(f^n)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$\ker(f^\infty)=\bigcup_n\ker(f^n)$</span>；<span class="mx">$f$</span> 在 <span class="mx">$\operatorname{im}(f^\infty)$</span> 上是<a class="pn-xlink" data-xlink="def.representation-morphism" href="../nodes/def.representation-morphism.html" title="表示同态">自同构</a>，在 <span class="mx">$\ker(f^\infty)$</span> 上<a class="pn-xlink" data-xlink="def.nilpotent" href="../nodes/def.nilpotent.html" title="幂零">幂零</a>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="an-en" lang="en">Indecomposable Representation</span> <code>def.indecomposable-representation</code>
+  <div class="an-stm"><p>非零表示 <span class="mx">$V$</span> 称为不可分解，若由<a class="pn-xlink" data-xlink="def.subrepresentation" href="../nodes/def.subrepresentation.html" title="子表示">子表示</a>写成 <a class="pn-xlink" data-xlink="def.direct-sum-representation" href="../nodes/def.direct-sum-representation.html" title="表示的直和"><span class="mx">$V=W_1\oplus W_2$</span></a> 时必有 <span class="mx">$W_1=0$</span> 或 <span class="mx">$W_2=0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a> <span class="an-en" lang="en">Endomorphisms of an Indecomposable Representation</span> <code>cor.indecomposable-endomorphism</code>
+  <div class="an-stm"><div data-conclusion="cor.indecomposable-endomorphism"><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 是有限维<a class="pn-xlink" data-xlink="def.indecomposable-representation" href="../nodes/def.indecomposable-representation.html" title="不可分解表示">不可分解表示</a>。则每个 <a class="pn-xlink" data-xlink="def.representation-morphism" href="../nodes/def.representation-morphism.html" title="表示同态"><span class="mx">$f\in\operatorname{End}_A(V)$</span></a> 要么是<a class="pn-xlink" data-xlink="def.representation-morphism" href="../nodes/def.representation-morphism.html" title="表示同态">自同构</a>，要么<a class="pn-xlink" data-xlink="def.nilpotent" href="../nodes/def.nilpotent.html" title="幂零">幂零</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="cor.indecomposable-endomorphism"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$V$</span> be a finite-dimensional indecomposable representation. Then every <a class="pn-xlink" data-xlink="def.representation-morphism" href="../nodes/def.representation-morphism.en.html" title="Intertwiner"><span class="mx">$f\in\operatorname{End}_A(V)$</span></a> is either an automorphism or nilpotent.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>The dichotomy from the Fitting decomposition</h3><div class="proof" lang="en"><p>By the <a class="pn-xlink" data-xlink="prop.fitting-decomposition" href="../nodes/prop.fitting-decomposition.en.html" title="Fitting decompos.">Fitting decomposition</a>, <span class="mx">$V$</span> is the direct sum of two subrepresentations, the stable image and the stable kernel. Since <span class="mx">$V$</span> is nonzero and <a class="pn-xlink" data-xlink="def.indecomposable-representation" href="../nodes/def.indecomposable-representation.en.html" title="Indecomposable">indecomposable</a>, exactly one of the two is zero. If the stable kernel is zero, <span class="mx">$V$</span> is the stable image and <span class="mx">$f$</span> is invertible. If the stable image is zero, <span class="mx">$V$</span> is the stable kernel, so <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.nilpotent" href="../nodes/def.nilpotent.en.html" title="Nilpotent Operator">nilpotent</a>.</p></div><div class="proof" lang="en"><p>Every endomorphism of a finite-dimensional <a class="pn-xlink" data-xlink="def.indecomposable-representation" href="../nodes/def.indecomposable-representation.en.html" title="Indecomposable">indecomposable representation</a> is either an automorphism or <a class="pn-xlink" data-xlink="def.nilpotent" href="../nodes/def.nilpotent.en.html" title="Nilpotent Operator">nilpotent</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.fitting-decomposition" href="../nodes/prop.fitting-decomposition.html" title="Fitting 分解">Fitting 分解</a>，<span class="mx">$V$</span> 是稳定像和稳定核这两个子表示的直和。由于 <span class="mx">$V$</span> 非零且<a class="pn-xlink" data-xlink="def.indecomposable-representation" href="../nodes/def.indecomposable-representation.html" title="不可分解表示">不可分解</a>，其中恰有一项为零。若稳定核为零，则 <span class="mx">$V$</span> 就是稳定像，<span class="mx">$f$</span> 可逆。若稳定像为零，<span class="mx">$V$</span> 就是稳定核，故 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.nilpotent" href="../nodes/def.nilpotent.html" title="幂零">幂零</a>。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>结论：有限维<a class="pn-xlink" data-xlink="def.indecomposable-representation" href="../nodes/def.indecomposable-representation.html" title="不可分解表示">不可分解表示</a>的每个自同态或为自同构，或<a class="pn-xlink" data-xlink="def.nilpotent" href="../nodes/def.nilpotent.html" title="幂零">幂零</a>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.indec-end">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.indecomposable-endomorphism.html#e-imp.indec-end">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.algebra-representations.html#proofs">代数表示与结构分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.indec-end.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

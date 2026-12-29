@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Möbius 函数 \mu：按素因子个数取符号（Möbius function） · 数学星图 MathGalaxy</title>
+<meta name="description" content="定义 μ : ℕ^+ → ℤ 按 n 的素因子结构定义： n = 1 时 μ(1) = 1 ； n 是 r 个互不相同素数之积（ n = p1p2⋯ pr ）时 μ(n) = (-1)^r ； n 含平方因子（存在素数 p 使 p^2 mid n ）时 μ(n) = 0 。 · English: Möbius function">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.mobius-function.html">
+<link rel="alternate" type="text/markdown" href="def.mobius-function.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.mobius-function.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.mobius-function.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.mobius-function.html">
+<link rel="alternate" hreflang="x-default" href="def.mobius-function.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Möbius 函数 \mu：按素因子个数取符号（Möbius function） · 数学星图 MathGalaxy">
+<meta property="og:description" content="定义 μ : ℕ^+ → ℤ 按 n 的素因子结构定义： n = 1 时 μ(1) = 1 ； n 是 r 个互不相同素数之积（ n = p1p2⋯ pr ）时 μ(n) = (-1)^r ； n 含平方因子（存在素数 p 使 p^2 mid n ）时 μ(n) = 0 。 · English: Möbius function">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.mobius-function.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#6E8B3D">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.mobius-function.html#concept","name":"Möbius 函数","alternateName":"Möbius function","description":"定义 μ : ℕ^+ → ℤ 按 n 的素因子结构定义： n = 1 时 μ(1) = 1 ； n 是 r 个互不相同素数之积（ n = p1p2⋯ pr ）时 μ(n) = (-1)^r ； n 含平方因子（存在素数 p 使 p^2 mid n ）时 μ(n) = 0 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.mobius-function.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.mobius-function","keywords":"数论, 数论函数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number"},{"@type":"ListItem","position":3,"name":"数论函数与素数分布","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.functions.html"},{"@type":"ListItem","position":4,"name":"Möbius 函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.mobius-function.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#6E8B3D">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number">数论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.functions.html">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">Möbius 函数</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.mobius-function.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Möbius 函数<span class="en" lang="en">Möbius function</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.mobius-function">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.mobius-function.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Möbius 函数 <span class="mx">$\mu$</span>：按素因子个数取符号</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 18</li><li>数论</li><li>数论函数与素数分布</li></ul>
+    <p class="idline"><code>def.mobius-function</code> · 数论 · 数论函数</p>
+    <p class="aka"><span class="aka-k">又称</span>莫比乌斯函数<span class="aka-s">·</span>μ 函数</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>定义</p><p><span class="mx">$\mu : \mathbb{N}^{+} \to \mathbb{Z}$</span> 按 <span class="mx">$n$</span> 的<a class="pn-xlink" data-xlink="thm.fundamental-arithmetic" href="thm.fundamental-arithmetic.html" title="算术基本定理">素因子结构</a>定义：</p><ul><li><span class="mx">$n = 1$</span> 时 <span class="mx">$\mu(1) = 1$</span>；</li><li><span class="mx">$n$</span> 是 <span class="mx">$r$</span> 个<strong>互不相同</strong><a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>之积（<span class="mx">$n = p_{1}p_{2}\cdots p_{r}$</span>）时 <span class="mx">$\mu(n) = (-1)^{r}$</span>；</li><li><span class="mx">$n$</span> <strong>含平方因子</strong>（存在素数 <span class="mx">$p$</span> 使 <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$p^{2} \mid n$</span></a>）时 <span class="mx">$\mu(n) = 0$</span>。</li></ul>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="thm.mu-sum.html">Möbius 和的恒等式</a></section>
+<section class="sec notes"><h2>说明</h2><p>在<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>幂上，<span class="mx">$\mu(p)=-1$</span>，<span class="mx">$e\ge2$</span> 时 <span class="mx">$\mu(p^e)=0$</span>。<a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数">积性</a>与<a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积">卷积</a>逆见 <a class="pn-xlink" data-xlink="thm.mu-sum" href="thm.mu-sum.html" title="Möbius 和的恒等式">Möbius 和的恒等式</a>，用它还原因数和见 <a class="pn-xlink" data-xlink="thm.mobius-inversion" href="thm.mobius-inversion.html" title="Möbius 反演">Möbius 反演</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Define</p><p><span class="mx">$\mu : \mathbb{N}^{+} \to \mathbb{Z}$</span> in terms of the <a class="pn-xlink" data-xlink="def.prime" href="def.prime.en.html" title="prime number">prime</a> factorization of <span class="mx">$n$</span> as follows:</p><ul><li>If <span class="mx">$n = 1$</span>, then <span class="mx">$\mu(1) = 1$</span>.</li><li>If <span class="mx">$n$</span> is the product of <span class="mx">$r$</span> <strong>distinct</strong> <a class="pn-xlink" data-xlink="def.prime" href="def.prime.en.html" title="prime number">primes</a> (<span class="mx">$n = p_{1}p_{2}\cdots p_{r}$</span>), then <span class="mx">$\mu(n) = (-1)^{r}$</span>.</li><li>If <span class="mx">$n$</span> <strong>has a square factor</strong>, that is, there is a prime <span class="mx">$p$</span> such that <a class="pn-xlink" data-xlink="def.divides" href="def.divides.en.html" title="divisibility"><span class="mx">$p^{2} \mid n$</span></a>, then <span class="mx">$\mu(n) = 0$</span>.</li></ul><h3>Notes <span class="abs-state">draft</span></h3><p>On <a class="pn-xlink" data-xlink="def.prime" href="def.prime.en.html" title="prime number">prime</a> powers, <span class="mx">$\mu(p)=-1$</span> and, for <span class="mx">$e\ge2$</span>, <span class="mx">$\mu(p^e)=0$</span>. For multiplicativity and the convolution inverse, see <a class="pn-xlink" data-xlink="thm.mu-sum" href="thm.mu-sum.en.html" title="sum of the Möbius function over divisors">sum of the Möbius function over divisors</a>; for inversion of divisor sums, see <a class="pn-xlink" data-xlink="thm.mobius-inversion" href="thm.mobius-inversion.en.html" title="Möbius inversion">Möbius inversion</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.nt-mu-sum">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.binomial.html">二项式定理</a> <span class="plus">+</span> <a href="def.dirichlet-convolution.html">Dirichlet 卷积</a> <span class="plus">+</span> <a href="def.multiplicative-function.html">积性函数</a> <span class="plus">+</span> <a href="thm.fundamental-arithmetic.html">算术基本定理</a> <span class="plus">+</span> <a href="prop.binomial-coefficient-laws.html">二项式系数的基本性质</a> <span class="arrow">⟹</span> <a href="thm.mu-sum.html">Möbius 和的恒等式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.nt-mu-sum.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title"><span class="mx">$\sum_{d\mid n}\mu(d) = [n=1]$</span>：二项式展开</div>
+<div data-conclusion="thm.mu-sum"><strong>结论</strong><div lang="zh-CN"><p>对 <span class="mx">$n \ge 1$</span>，</p><div class="mx mx-d" data-mg-linked-tex="\sum_{\href{def.divides.html}{d \mid n}} \href{def.mobius-function.html}{\mu(d)} = \begin{cases} 1, &amp; n = 1, \\ 0, &amp; n &gt; 1 . \end{cases}" data-mg-part-links="[{&quot;href&quot;:&quot;def.divides.html&quot;,&quot;target&quot;:&quot;def.divides&quot;},{&quot;href&quot;:&quot;def.mobius-function.html&quot;,&quot;target&quot;:&quot;def.mobius-function&quot;}]">$$\sum_{d \mid n} \mu(d) = \begin{cases} 1, &amp; n = 1, \\ 0, &amp; n &gt; 1 . \end{cases}$$</div><p>此外，<a class="pn-xlink" data-xlink="def.mobius-function" href="def.mobius-function.html" title="Möbius 函数"><span class="mx">$\mu$</span></a> <a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数">积性</a>但非<a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数">完全积性</a>。上式即 <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积"><span class="mx">$\mu*\mathbf1=\varepsilon$</span></a>，其中<a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积">卷积</a>见 <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积">Dirichlet 卷积</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数">互素</a>两数的<a class="pn-xlink" data-xlink="thm.fundamental-arithmetic" href="thm.fundamental-arithmetic.html" title="算术基本定理">素因子集合</a>不交。若其一有<a class="pn-xlink" data-xlink="def.mobius-function" href="def.mobius-function.html" title="Möbius 函数">平方因子</a>，乘积的函数值与两个函数值之积都为零。若两者均无平方因子，乘积的不同<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素因子</a>个数为二者之和，符号相乘。因此 <a class="pn-xlink" data-xlink="def.mobius-function" href="def.mobius-function.html" title="Möbius 函数"><span class="mx">$\mu$</span></a> <a class="pn-xlink" data-xlink="def.multiplicative-function" href="def.multiplicative-function.html" title="积性函数">积性</a>，但 <a class="pn-xlink" data-xlink="def.mobius-function" href="def.mobius-function.html" title="Möbius 函数"><span class="mx">$\mu(4)=0\ne\mu(2)^2$</span></a>。按<a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积">卷积定义</a>，所求和即 <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积"><span class="mx">$(\mu*\mathbf1)(n)$</span></a>。</p><p><span class="mx">$n = 1$</span>：只有 <span class="mx">$d = 1$</span>，和为 <span class="mx">$1$</span>。</p><p><span class="mx">$n &gt; 1$</span>：由<a class="pn-xlink" data-xlink="thm.fundamental-arithmetic" href="thm.fundamental-arithmetic.html" title="算术基本定理">算术基本定理</a>写出唯一<a class="pn-xlink" data-xlink="thm.fundamental-arithmetic" href="thm.fundamental-arithmetic.html" title="算术基本定理">素因子分解</a> <span class="mx">$n = p_{1}^{e_{1}}\cdots p_{r}^{e_{r}}$</span>，<span class="mx">$r \ge 1$</span>。<a class="pn-xlink" data-xlink="def.mobius-function" href="def.mobius-function.html" title="Möbius 函数"><span class="mx">$\mu(d) \ne 0$</span></a> 只当 <span class="mx">$d$</span> 由<strong>互异</strong>素因子组成，故</p><div class="mx mx-d" data-mg-linked-tex="\sum_{d \mid n}\mu(d) = \sum_{S \subseteq \{1,\cdots,r\}} (-1)^{\#S} = \sum_{k=0}^{r}\href{def.binomial-coefficient.html}{\binom{r}{k}}(-1)^{k} = (1-1)^{r} = 0 ." data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$$\sum_{d \mid n}\mu(d) = \sum_{S \subseteq \{1,\cdots,r\}} (-1)^{\#S} = \sum_{k=0}^{r}\binom{r}{k}(-1)^{k} = (1-1)^{r} = 0 .$$</div><p>也可以固定一个素因子 <span class="mx">$p_1$</span>，把每个不含 <span class="mx">$p_1$</span> 的无平方因子<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">约数</a> <span class="mx">$d$</span> 与 <span class="mx">$p_1d$</span> 配对。每对的两个贡献互为相反数。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.thm-mobius-inversion-mobius-function">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mobius-inversion.html">Möbius 反演</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>恢复原函数时，以 <a class="pn-xlink" data-xlink="def.mobius-function" href="def.mobius-function.html" title="Möbius 函数">Möbius 函数</a>在各个正因数上的取值为权。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e147.definition">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mu-sum.html">Möbius 和的恒等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这条恒等式是 <span class="mx">$\mu$</span> 的定义直接算出来的（按「由互异素因子组成的因数」求和）。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.def-mobius-function-prime">
+  <div class="edge-line"><span class="edge-head"><a href="def.prime.html">素数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取值取决于不同素因子的个数以及是否含有<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>的平方因子。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>华罗庚《数论导引》第六章</li><li>T. M. Apostol, Introduction to Analytic Number Theory, Ch. 2</li><li>F. Al-Faisal, PMATH 340 Elementary Number Theory (2026-09-14), Definition 16.1, p. 86, https://www.math.uwaterloo.ca/~f2alfais/notes/pm340-notes.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">36 个</span></h2><ul class="sibs"><li><a href="def.divisor-function.html">除数函数 τ 与 σ</a><span class="lay">layer 17</span></li><li><a href="def.dirichlet-character.html">Dirichlet 特征标</a><span class="lay">layer 19</span></li><li><a href="def.dirichlet-convolution.html">Dirichlet 卷积</a><span class="lay">layer 20</span></li><li><a href="def.multiplicative-function.html">积性函数</a><span class="lay">layer 20</span></li><li><a href="prop.dirichlet-convolution-laws.html">Dirichlet 卷积的运算律与积性</a><span class="lay">layer 21</span></li><li><a href="prop.dirichlet-multiplicative.html">Dirichlet 特征标的完全积性</a><span class="lay">layer 21</span></li><li><a href="prop.multiplicative-prime-powers.html">积性函数的素数幂取值</a><span class="lay">layer 21</span></li><li><a href="thm.divisor-formula.html">τ 与 σ 的乘积公式</a><span class="lay">layer 21</span></li><li><a href="thm.mu-sum.html">Möbius 和的恒等式</a><span class="lay">layer 21</span></li><li><a href="prop.legendre-factorial.html">阶乘的素因子指数公式</a><span class="lay">layer 22</span></li><li><a href="thm.mobius-inversion.html">Möbius 反演</a><span class="lay">layer 22</span></li><li><a href="lem.central-binomial-valuation.html">中央二项式系数的素因子</a><span class="lay">layer 23</span></li><li><a href="def.dirichlet-l-function.html">Dirichlet L 函数</a><span class="lay">layer 24</span></li><li><a href="def.riemann-zeta.html">Riemann ζ 函数</a><span class="lay">layer 24</span></li><li><a href="def.von-mangoldt.html">von Mangoldt 函数</a><span class="lay">layer 25</span></li><li><a href="def.prime-counting.html">素数计数函数</a><span class="lay">layer 26</span></li><li><a href="lem.primorial-bound.html">素数乘积的上界</a><span class="lay">layer 27</span></li><li><a href="lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a><span class="lay">layer 27</span></li><li><a href="prop.mangoldt-divisor-sum.html">von Mangoldt 函数的因数和与阶乘</a><span class="lay">layer 27</span></li><li><a href="def.laplace-transform.html">Laplace 变换</a><span class="lay">layer 28</span></li><li><a href="lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a><span class="lay">layer 28</span></li><li><a href="prop.dirichlet-euler-product.html">Dirichlet L 函数的 Euler 乘积</a><span class="lay">layer 31</span></li><li><a href="thm.bertrand.html">Bertrand 假设</a><span class="lay">layer 31</span></li><li><a href="thm.chebyshev-estimate.html">Чебышёв 估计</a><span class="lay">layer 31</span></li><li><a href="lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a><span class="lay">layer 32</span></li><li><a href="thm.euler-product.html">Euler 乘积</a><span class="lay">layer 32</span></li><li><a href="cor.dirichlet-principal-euler-product.html">主特征标的 L 函数</a><span class="lay">layer 33</span></li><li><a href="lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a><span class="lay">layer 33</span></li><li><a href="cor.dirichlet-orthogonality.html">Dirichlet 特征标的正交性</a><span class="lay">layer 38</span></li><li><a href="lem.newman-tauberian.html">Newman 解析定理</a><span class="lay">layer 41</span></li><li><a href="prop.zeta-series-holomorphic.html">ζ 级数的收敛、全纯性与逐项求导</a><span class="lay">layer 45</span></li><li><a href="prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a><span class="lay">layer 46</span></li><li><a href="prop.zeta-log-derivative.html">ζ 的对数分支与 von Mangoldt 级数</a><span class="lay">layer 46</span></li><li><a href="thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a><span class="lay">layer 47</span></li><li><a href="thm.prime-number-theorem.html">素数定理</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.mobius-function">在星图里打开「Möbius 函数」</a>　·　
+      <a href="../browse/number.functions.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.mobius-function.md">Markdown 原文</a>　·　
+      <a href="def.mobius-function.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.mobius-function</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

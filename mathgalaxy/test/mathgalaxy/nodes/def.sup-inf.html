@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>偏序集的最小上界与最大下界（Least upper bounds and greatest lower bounds in a partially ordered set） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (P,≼) 是偏序集， S⊆ P 。若 u∈ P 是 S 的上界，且对 S 的每个上界 v 都有 u≼ v ，就称 u 为 S 的上确界，记为 sup S 。即上界集合的最小元。 若 l∈ P 是 S 的下界，且对 S 的每个下界 v 都有 v≼ l ，就称 l 为 S 的下确界，记为 inf S 。即下界集… · English: Least upper bounds and greatest lower bounds in a partially ordered set">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.sup-inf.html">
+<link rel="alternate" type="text/markdown" href="def.sup-inf.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.sup-inf.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.sup-inf.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.sup-inf.html">
+<link rel="alternate" hreflang="x-default" href="def.sup-inf.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="偏序集的最小上界与最大下界（Least upper bounds and greatest lower bounds in a partially ordered set） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (P,≼) 是偏序集， S⊆ P 。若 u∈ P 是 S 的上界，且对 S 的每个上界 v 都有 u≼ v ，就称 u 为 S 的上确界，记为 sup S 。即上界集合的最小元。 若 l∈ P 是 S 的下界，且对 S 的每个下界 v 都有 v≼ l ，就称 l 为 S 的下确界，记为 inf S 。即下界集… · English: Least upper bounds and greatest lower bounds in a partially ordered set">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.sup-inf.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2FA96B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.sup-inf.html#concept","name":"确界","alternateName":"Least upper bounds and greatest lower bounds in a partially ordered set","description":"设 (P,≼) 是偏序集， S⊆ P 。若 u∈ P 是 S 的上界，且对 S 的每个上界 v 都有 u≼ v ，就称 u 为 S 的上确界，记为 sup S 。即上界集合的最小元。 若 l∈ P 是 S 的下界，且对 S 的每个下界 v 都有 v≼ l ，就称 l 为 S 的下确界，记为 inf S 。即下界集…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.sup-inf.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.sup-inf","keywords":"上确界, 下确界, 确界, sup, inf"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"序理论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#order-theory"},{"@type":"ListItem","position":3,"name":"序结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/order.structure.html"},{"@type":"ListItem","position":4,"name":"确界","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.sup-inf.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#2FA96B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#order-theory">序理论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/order.structure.html">序结构</a><span class="sep">›</span><span aria-current="page">确界</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.sup-inf.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>确界<span class="en" lang="en">Least upper bounds and greatest lower bounds in a partially ordered set</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.sup-inf">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.sup-inf.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">偏序集的最小上界与最大下界</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 6</li><li>序理论</li><li>序结构</li></ul>
+    <p class="idline"><code>def.sup-inf</code> · 上确界 · 下确界 · 确界 · sup · inf</p>
+    <p class="aka"><span class="aka-k">又称</span>上确界<span class="aka-s">·</span>下确界<span class="aka-s">·</span>确界<span class="aka-s">·</span>sup<span class="aka-s">·</span>inf<span class="aka-s">·</span>least upper bound<span class="aka-s">·</span>greatest lower bound<span class="aka-s">·</span>supremum<span class="aka-s">·</span>infimum</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$(P,\preceq)$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="def.poset.html" title="偏序集">偏序集</a>，<span class="mx" data-mg-linked-tex="S\href{def.subset.html}{\subseteq} P" data-mg-part-links="[{&quot;href&quot;:&quot;def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$S\subseteq P$</span>。若 <span class="mx">$u\in P$</span> 是 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a>，且对 <span class="mx">$S$</span> 的每个上界 <span class="mx">$v$</span> 都有 <span class="mx">$u\preceq v$</span>，就称 <span class="mx">$u$</span> 为 <span class="mx">$S$</span> 的<strong>上确界</strong>，记为 <span class="mx">$\sup S$</span>。即上界集合的<a class="pn-xlink" data-xlink="def.extremal-element" href="def.extremal-element.html" title="极大元、极小元与最大元、最小元">最小元</a>。</p><p>若 <span class="mx">$l\in P$</span> 是 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">下界</a>，且对 <span class="mx">$S$</span> 的每个下界 <span class="mx">$v$</span> 都有 <span class="mx">$v\preceq l$</span>，就称 <span class="mx">$l$</span> 为 <span class="mx">$S$</span> 的<strong>下确界</strong>，记为 <span class="mx">$\inf S$</span>。即下界集合的<a class="pn-xlink" data-xlink="def.extremal-element" href="def.extremal-element.html" title="极大元、极小元与最大元、最小元">最大元</a>。</p><p>上下界的含义见 <a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">界与确界</a>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.bound.html">界与确界</a></section>
+<section class="sec notes"><h2>说明</h2><p>确界不必属于 <span class="mx">$S$</span>；例如在<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>中 <span class="mx">$\sup(0,1)=1$</span>。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>的上确界若存在，就是 <span class="mx">$P$</span> 的<a class="pn-xlink" data-xlink="def.extremal-element" href="def.extremal-element.html" title="极大元、极小元与最大元、最小元">最小元</a>；下确界若存在，就是 <span class="mx">$P$</span> 的<a class="pn-xlink" data-xlink="def.extremal-element" href="def.extremal-element.html" title="极大元、极小元与最大元、最小元">最大元</a>。上下确界的唯一性及何时为原集合的最大元、最小元见 <a class="pn-xlink" data-xlink="prop.bound-laws" href="prop.bound-laws.html" title="确界的唯一性与极大元判据">确界的唯一性与极大元判据</a>；相关序极值概念见 <a class="pn-xlink" data-xlink="def.extremal-element" href="def.extremal-element.html" title="极大元、极小元与最大元、最小元">极大元、极小元与最大元、最小元</a>。</p><p>在<a class="pn-xlink" data-xlink="def.complete-ordered-field" href="def.complete-ordered-field.html" title="完备有序域">完备有序域</a>中，每个非空且有<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a>的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>都有上确界，这称<a class="pn-xlink" data-xlink="def.complete-ordered-field" href="def.complete-ordered-field.html" title="完备有序域">确界原理</a>（实数的完备性见 <a class="pn-xlink" data-xlink="thm.real-ordered-field" href="thm.real-ordered-field.html" title="ℝ 是完备有序域">ℝ 是完备有序域</a>，一般完备有序域的性质见 <a class="pn-xlink" data-xlink="thm.real-unique" href="thm.real-unique.html" title="完备有序域的唯一性">完备有序域的唯一性</a>）。实数确界的逼近判据另见 <a class="pn-xlink" data-xlink="prop.real-sup-approximation" href="prop.real-sup-approximation.html" title="实数上确界的逼近判据">实数上确界的逼近判据</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$(P,\preceq)$</span> be a <a class="pn-xlink" data-xlink="def.poset" href="def.poset.en.html" title="partial order">partially ordered set</a> and <span class="mx" data-mg-linked-tex="S\href{def.subset.en.html}{\subseteq} P" data-mg-part-links="[{&quot;href&quot;:&quot;def.subset.en.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$S\subseteq P$</span>. If <span class="mx">$u\in P$</span> is an upper bound of <span class="mx">$S$</span>, and for every upper bound of <span class="mx">$S$</span>, say <span class="mx">$v$</span>, we have <span class="mx">$u\preceq v$</span>, then <span class="mx">$u$</span> is called the <strong>supremum</strong> of <span class="mx">$S$</span>, denoted <span class="mx">$\sup S$</span>. It is the least element of the set of upper bounds.</p><p>If <span class="mx">$l\in P$</span> is a lower bound of <span class="mx">$S$</span>, and for every lower bound of <span class="mx">$S$</span>, say <span class="mx">$v$</span>, we have <span class="mx">$v\preceq l$</span>, then <span class="mx">$l$</span> is called the <strong>infimum</strong> of <span class="mx">$S$</span>, denoted <span class="mx">$\inf S$</span>. It is the greatest element of the set of lower bounds.</p><p>For upper and lower bounds, see <a class="pn-xlink" data-xlink="def.bound" href="def.bound.en.html" title="least upper bound">least upper bound</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>A supremum or infimum need not belong to <span class="mx">$S$</span>; for example, in the <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real numbers</a>, <span class="mx">$\sup(0,1)=1$</span>. The supremum of the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a>, if it exists, is the least element of <span class="mx">$P$</span>; its infimum, if it exists, is the greatest element of <span class="mx">$P$</span>. See <a class="pn-xlink" data-xlink="prop.bound-laws" href="prop.bound-laws.en.html" title="Uniqueness of suprema and infima, and extremal-element criteria">Uniqueness of suprema and infima, and extremal-element criteria</a> for uniqueness of suprema and infima and when they are greatest and least elements of the original set, and <a class="pn-xlink" data-xlink="def.extremal-element" href="def.extremal-element.en.html" title="Maximal, minimal, greatest and least elements">Maximal, minimal, greatest and least elements</a> for the related order-extremum notions.</p><p>In a <a class="pn-xlink" data-xlink="def.complete-ordered-field" href="def.complete-ordered-field.en.html" title="Complete ordered field">complete ordered field</a>, every nonempty <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> bounded above has a supremum. This is the <a class="pn-xlink" data-xlink="def.complete-ordered-field" href="def.complete-ordered-field.en.html" title="Complete ordered field">least-upper-bound property</a> (see <a class="pn-xlink" data-xlink="thm.real-ordered-field" href="thm.real-ordered-field.en.html" title="least upper bound property">least upper bound property</a> for completeness of the real numbers and <a class="pn-xlink" data-xlink="thm.real-unique" href="thm.real-unique.en.html" title="uniqueness of the complete ordered field">uniqueness of the complete ordered field</a> for properties of general <a class="pn-xlink" data-xlink="def.complete-ordered-field" href="def.complete-ordered-field.en.html" title="Complete ordered field">complete ordered fields</a>). The approximation criterion for real suprema is given in <a class="pn-xlink" data-xlink="prop.real-sup-approximation" href="prop.real-sup-approximation.en.html" title="Approximation criterion for real suprema">Approximation criterion for real suprema</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.uniform-sup-criterion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.uniform-convergence.html">一致收敛</a> <span class="plus">+</span> <a href="def.uniform-cauchy.html">一致 Cauchy 列</a> <span class="arrow">⟹</span> <a href="prop.uniform-sup-criterion.html">一致收敛与一致 Cauchy 的上确界判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.uniform-sup-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先将允许误差减半，再取上确界</div>
+<div data-conclusion="prop.uniform-sup-criterion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f_n,f:X\to\mathbb R$</span>。对非负误差在<a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]">扩充实数</a>中取<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">上确界</a>，<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>上的值约定为零。则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.uniform-convergence.html}{f_n \rightrightarrows f}\iff\href{def.sup-inf.html}{\sup_{x\in X}}|f_n(x)-f(x)|\to0." data-mg-part-links="[{&quot;href&quot;:&quot;def.uniform-convergence.html&quot;,&quot;target&quot;:&quot;def.uniform-convergence&quot;},{&quot;href&quot;:&quot;def.sup-inf.html&quot;,&quot;target&quot;:&quot;def.sup-inf&quot;}]">$$f_n \rightrightarrows f\iff\sup_{x\in X}|f_n(x)-f(x)|\to0.$$</div><p>同样，<span class="mx">$(f_n)$</span> 是<a class="pn-xlink" data-xlink="def.uniform-cauchy" href="def.uniform-cauchy.html" title="一致 Cauchy 列">一致 Cauchy 列</a>当且仅当</p><div class="mx mx-d" data-mg-linked-tex="\href{def.sup-inf.html}{\sup_{x\in X}}\href{def.abs.html}{|f_m(x)-f_n(x)|}\to0\quad(m,n\to\infty)." data-mg-part-links="[{&quot;href&quot;:&quot;def.sup-inf.html&quot;,&quot;target&quot;:&quot;def.sup-inf&quot;},{&quot;href&quot;:&quot;def.abs.html&quot;,&quot;target&quot;:&quot;def.abs&quot;}]">$$\sup_{x\in X}|f_m(x)-f_n(x)|\to0\quad(m,n\to\infty).$$</div><p>这里双指标趋于零是指给定任意正误差后，两个下标都足够大时上确界就小于该误差。各函数本身不必有界。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$\varepsilon&gt;0$</span>。若<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，可取同一个 <span class="mx">$N$</span>，使 <span class="mx">$n\ge N$</span> 时每点的误差都小于 <span class="mx">$\varepsilon/2$</span>。它们的<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">上确界</a>至多为 <span class="mx">$\varepsilon/2$</span>，因而小于 <span class="mx">$\varepsilon$</span>。反之，若上确界小于 <span class="mx">$\varepsilon$</span>，则每点误差都小于 <span class="mx">$\varepsilon$</span>。将误差换成 <span class="mx">$|f_m(x)-f_n(x)|$</span>，同时要求 <span class="mx">$m,n\ge N$</span>，两步分别给出<a class="pn-xlink" data-xlink="def.uniform-cauchy" href="def.uniform-cauchy.html" title="一致 Cauchy 列">一致 Cauchy 条件</a>的必要性和充分性。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>上两个条件都自动成立。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.operator-norm">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.bounded-operator.html">有界线性算子</a> <span class="plus">+</span> <a href="prop.linear-hom-operations.html">线性映射的运算</a> <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="plus">+</span> <a href="def.bound.html">界与确界</a> <span class="plus">+</span> <a href="thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="arrow">⟹</span> <a href="prop.operator-norm.html">算子范数与最小有界常数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.operator-norm.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">归一化向量并逐点估计算子和</div>
+<div data-conclusion="prop.operator-norm"><strong>结论</strong><div lang="zh-CN"><p>在<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a> <span class="mx">$E,F$</span> 之间，<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">算子范数</a>使 <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$B(E,F)$</span></a> 成为赋范空间。它是使 <span class="mx">$\|ux\|\le C\|x\|$</span> 对所有 <span class="mx">$x\in E$</span> 成立的最小非负常数 <span class="mx">$C$</span>。若 <span class="mx">$E\ne\{0\}$</span>，则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.bounded-operator.html}{\|u\|}=\href{def.sup-inf.html}{\sup}_{\|x\|=1}\|ux\|=\href{def.sup-inf.html}{\sup}_{x\ne0}\frac{\|ux\|}{\|x\|}." data-mg-part-links="[{&quot;href&quot;:&quot;def.bounded-operator.html&quot;,&quot;target&quot;:&quot;def.bounded-operator&quot;},{&quot;href&quot;:&quot;def.sup-inf.html&quot;,&quot;target&quot;:&quot;def.sup-inf&quot;},{&quot;href&quot;:&quot;def.sup-inf.html&quot;,&quot;target&quot;:&quot;def.sup-inf&quot;}]">$$\|u\|=\sup_{\|x\|=1}\|ux\|=\sup_{x\ne0}\frac{\|ux\|}{\|x\|}.$$</div></div></div>
+  <div class="proof"><p>闭单位球含零，且任一非负<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界常数</a>都是该球上 <span class="mx">$\|ux\|$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a>，故<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">上确界</a>存在且不超过任一这样的常数。对 <span class="mx">$x\ne0$</span>，将 <span class="mx">$x/\|x\|$</span> 代入单位球可得 <span class="mx">$\|ux\|\le\|u\|\|x\|$</span>，而 <span class="mx">$x=0$</span> 时显然成立。于是<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">算子范数</a>本身可作常数，并且取值为零时算子必为零。 若 <span class="mx">$E\ne\{0\}$</span>，相同的归一化说明单位球面的上确界与所有非零向量的比值上确界相同，此数可作有界常数，又不超过闭单位球上的上确界，故三者相等。若 <span class="mx">$E=\{0\}$</span>，则仅有零算子，其<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>为零。 <a class="pn-xlink" data-xlink="prop.linear-hom-operations" href="prop.linear-hom-operations.html" title="线性映射的运算">线性映射逐点相加和数乘</a>后仍线性。对 <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$u,v\in B(E,F)$</span></a>，<span class="mx">$\|(u+v)x\|\le(\|u\|+\|v\|)\|x\|$</span>，故和有界且满足三角不等式。由 <span class="mx">$\|(\lambda u)x\|=|\lambda|\|ux\|$</span> 得数乘封闭及<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">绝对齐次性</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.almost-orthogonal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.normed-space.html">赋范空间</a> <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="def.subspace.html">子空间</a> <span class="plus">+</span> <a href="thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="plus">+</span> <a href="prop.real-sup-approximation.html">实数上确界的逼近判据</a> <span class="arrow">⟹</span> <a href="lem.almost-orthogonal.html">几乎正交引理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.almost-orthogonal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取近似最近点并归一化</div>
+<div data-conclusion="lem.almost-orthogonal"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F \subset E$</span> 是<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a> <span class="mx">$E$</span> 的<strong><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭</a></strong><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">真子空间</a>。则对每个 <span class="mx">$\varepsilon \in (0,1)$</span> 存在 <span class="mx">$e \in E$</span> 使</p><div class="mx mx-d" data-mg-linked-tex="\|e\| = 1, \qquad d(e, F) := \href{def.sup-inf.html}{\inf}_{y \in F} \|e - y\| \ge 1 - \varepsilon ." data-mg-part-links="[{&quot;href&quot;:&quot;def.sup-inf.html&quot;,&quot;target&quot;:&quot;def.sup-inf&quot;}]">$$\|e\| = 1, \qquad d(e, F) := \inf_{y \in F} \|e - y\| \ge 1 - \varepsilon .$$</div><p>这里点到<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的距离是它与子空间中各点的距离的<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">下确界</a>。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$x \notin F$</span>，<span class="mx">$F$</span> 含零，距离集合非空且以零为下界，故由<a class="pn-xlink" data-xlink="thm.real-ordered-field" href="thm.real-ordered-field.html" title="ℝ 是完备有序域">确界原理</a>有<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">下确界</a>。因 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭</a>，<span class="mx">$x$</span> 的某个正半径<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a>与 <span class="mx">$F$</span> 不交，故 <span class="mx">$d := d(x, F) &gt; 0$</span>。因 <span class="mx">$d/(1-\varepsilon)&gt;d$</span>，由<a class="pn-xlink" data-xlink="prop.real-sup-approximation" href="prop.real-sup-approximation.html" title="实数上确界的逼近判据">下确界定义</a>可取 <span class="mx">$y' \in F$</span> 使 <span class="mx">$\|x - y'\| \le d/(1 - \varepsilon)$</span>，令 <span class="mx">$e = (x - y')/\|x - y'\|$</span>。</p><p>对任意 <span class="mx">$y \in F$</span>，<span class="mx">$y' + \|x - y'\|\,y \in F$</span>，于是</p><div class="mx mx-d">$$\|e - y\| = \frac{\|x - y' - \|x - y'\| y\|}{\|x - y'\|} \ge \frac{d}{\|x - y'\|} \ge 1 - \varepsilon .$$</div></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.projection-convex">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.hilbert-space.html">Hilbert 空间</a> <span class="plus">+</span> <a href="ax.choice.html">选择公理</a> <span class="plus">+</span> <a href="def.convex-set.html">凸集</a> <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="def.inner-product.html">内积</a> <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="plus">+</span> <a href="thm.cauchy-schwarz.html">Cauchy–Schwarz 不等式</a> <span class="plus">+</span> <a href="thm.parallelogram-inner-product.html">平行四边形法则</a> <span class="arrow">⟹</span> <a href="thm.projection-convex.html">凸闭集的最近点</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.projection-convex.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">平行四边形法则与变分不等式 <span class="mx">$\implies$</span> 凸闭集投影</div>
+<div data-conclusion="thm.projection-convex"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$H$</span> 是 <a class="pn-xlink" data-xlink="def.hilbert-space" href="def.hilbert-space.html" title="Hilbert 空间">Hilbert 空间</a>，<span class="mx">$C \subseteq H$</span> 非空、<strong><a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸</a></strong>、<strong><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭</a></strong>。则</p><ol><li value="1">每个 <span class="mx">$x \in H$</span> 有<strong>唯一</strong>的 <span class="mx">$y = P_C(x) \in C$</span> 使 <span class="mx">$\|x - y\| = d(x, C)$</span>；</li><li value="2">对 <span class="mx">$y\in H$</span>：<span class="mx">$y = P_C(x)$</span> <span class="mx">$\iff$</span> <span class="mx">$y\in C$</span> 且 <span class="mx">$\operatorname{Re}\langle x - y, z - y\rangle \le 0$</span> 对一切 <span class="mx">$z \in C$</span>；</li><li value="3"><span class="mx">$\|P_C(x) - P_C(x')\| \le \|x - x'\|$</span>（非扩张）；</li><li value="4"><span class="mx">$P_C \circ P_C = P_C$</span>。</li></ol></div></div>
+  <div class="proof"><p>记 <span class="mx">$d=d(x,C)$</span>。</p><p><strong>(1) 存在与唯一。</strong> 对每个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，因 <span class="mx">$d$</span> 是所有<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a> <span class="mx">$\|x-z\|$</span>（<span class="mx">$z\in C$</span>）的<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">下确界</a>，而 <span class="mx">$\sqrt{d^2+1/n}&gt;d$</span>，故存在到 <span class="mx">$x$</span> 的距离小于该数的点。由<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>逐项选取 <span class="mx">$y_n\in C$</span> 使 <span class="mx">$\|x-y_n\|^2\le d^2+1/n$</span>。<span class="mx">$\tfrac{y_n+y_m}2\in C$</span>，由 <a class="pn-xlink" data-xlink="thm.parallelogram-inner-product" href="thm.parallelogram-inner-product.html" title="平行四边形法则">平行四边形法则</a> 的正向结论，即<a class="pn-xlink" data-xlink="thm.parallelogram-inner-product" href="thm.parallelogram-inner-product.html" title="平行四边形法则">平行四边形法则</a></p><div class="mx mx-d">$$\|y_n - y_m\|^2 = 2\|x - y_n\|^2 + 2\|x - y_m\|^2 - 4\Bigl\| x - \tfrac{y_n + y_m}{2} \Bigr\|^2 \le \frac2n+\frac2m .$$</div><p>故 <span class="mx">$(y_n)$</span> 是 <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="def.metric-cauchy-sequence.html" title="度量 Cauchy 列">Cauchy 列</a>；<span class="mx">$H$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>给出极限 <span class="mx">$y$</span>，<span class="mx">$C$</span> 闭给出 <span class="mx">$y\in C$</span>，由<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">三角不等式</a>，<span class="mx">$|\|x-y_n\|-\|x-y\||\le\|y_n-y\|$</span>，故 <span class="mx">$\|x-y\|=d$</span>。若 <span class="mx">$y,y'$</span> 都是最近点，同一恒等式给出 <span class="mx">$\|y-y'\|^2\le 4d^2-4d^2=0$</span>。</p><p><strong>(2) 变分刻画。</strong> 设 <span class="mx">$y=P_C(x)$</span>，则 <span class="mx">$y\in C$</span>。对 <span class="mx">$z\in C$</span>、<span class="mx">$t\in(0,1]$</span>，<span class="mx">$y+t(z-y)\in C$</span>，故</p><div class="mx mx-d">$$d^2\le\|x-y-t(z-y)\|^2=d^2-2t\operatorname{Re}\langle x-y,z-y\rangle+t^2\|z-y\|^2 .$$</div><p>除以 <span class="mx">$t&gt;0$</span> 得 <span class="mx">$2\operatorname{Re}\langle x-y,z-y\rangle\le t\|z-y\|^2$</span>，令 <span class="mx">$t\to0^+$</span>。反之设 <span class="mx">$y\in C$</span> 满足不等式，则对 <span class="mx">$z\in C$</span></p><div class="mx mx-d">$$\|x-z\|^2=\|x-y\|^2-2\operatorname{Re}\langle x-y,z-y\rangle+\|z-y\|^2\ge\|x-y\|^2,$$</div><p>故 <span class="mx">$y$</span> 是最近点，由唯一性 <span class="mx">$y=P_C(x)$</span>。</p><p><strong>(3) 非扩张。</strong> 记 <span class="mx">$y=P_C(x)$</span>、<span class="mx">$y'=P_C(x')$</span>。在 (2) 中分别取 <span class="mx">$z=y'$</span> 与 <span class="mx">$z=y$</span> 并相加，</p><div class="mx mx-d">$$\operatorname{Re}\langle (x-y)-(x'-y'),\,y'-y\rangle\le0,$$</div><p>即 <span class="mx">$\|y-y'\|^2\le\operatorname{Re}\langle x-x',y-y'\rangle\le\|x-x'\|\,\|y-y'\|$</span>（<a class="pn-xlink" data-xlink="thm.cauchy-schwarz" href="thm.cauchy-schwarz.html" title="Cauchy–Schwarz 不等式">Cauchy–Schwarz</a>），故 <span class="mx">$\|y-y'\|\le\|x-x'\|$</span>。</p><p><strong>(4)</strong> <span class="mx">$x\in C$</span> 时 <span class="mx">$d=0$</span>，<span class="mx">$P_C(x)=x$</span>；而 <span class="mx">$P_C$</span> 的值在 <span class="mx">$C$</span> 中。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">11</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.complete-ordered-field-sup">
+  <div class="edge-line"><span class="edge-head"><a href="def.complete-ordered-field.html">完备有序域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>确界原理所要求存在的对象就是<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">上确界</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-bound-uniform-sup-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.uniform-sup-criterion.html">一致收敛与一致 Cauchy 的上确界判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以所有点上误差的最小上界度量最坏情形。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-bound-cb-real-complete">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>取全域函数绝对值的最小上界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-bound-uniform-limit-integral">
+  <div class="edge-line"><span class="edge-head"><a href="thm.uniform-limit-integral.html">积分与极限交换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用全区间误差的上确界控制积分误差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-almost-orthogonal-bound">
+  <div class="edge-line"><span class="edge-head"><a href="lem.almost-orthogonal.html">几乎正交引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>点到<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的距离取所有逼近误差的下确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-bounded-operator-bound">
+  <div class="edge-line"><span class="edge-head"><a href="def.bounded-operator.html">有界线性算子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单位球上像向量<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>的上确界定义算子范数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-dual-banach-bound">
+  <div class="edge-line"><span class="edge-head"><a href="def.dual-banach.html">连续对偶空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以闭单位球上取值绝对值的上确界量度泛函。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-ell2-space-bound">
+  <div class="edge-line"><span class="edge-head"><a href="def.ell2-space.html">ℓ²(I)</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以所有有限指标集的截断范数的上确界规定范数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bound-to-operator-norm">
+  <div class="edge-line"><span class="edge-head"><a href="prop.operator-norm.html">算子范数与最小有界常数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单位球上像向量<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>的上确界是最小上界，正好给出最优估计常数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.o13-prop.frechet-calculus-sup-inf">
+  <div class="edge-line"><span class="edge-head"><a href="prop.frechet-calculus.html">Fréchet 导数的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>其最小上界给出统一估计常数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.notes07-radius-sup">
+  <div class="edge-line"><span class="edge-head"><a href="def.banach-spectral-radius.html">Banach 代数谱半径</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>集取谱点模的上确界定义谱半径。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.sup-inf-subset">
+  <div class="edge-line"><span class="edge-head"><a href="def.subset.html">子集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>确界相对于<a class="pn-xlink" data-xlink="def.poset" href="def.poset.html" title="偏序集">偏序集</a>中的指定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sup-inf-extremal">
+  <div class="edge-line"><span class="edge-head"><a href="def.extremal-element.html">极大元、极小元与最大元、最小元</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>上界集合的最小元给出上确界，下界集合的最大元给出下确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sup-inf-poset">
+  <div class="edge-line"><span class="edge-head"><a href="def.poset.html">偏序集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>确界相对于给定偏序关系定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sup-inf-bound">
+  <div class="edge-line"><span class="edge-head"><a href="def.bound.html">界与确界</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>上确界、下确界从上界、下界定义。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudi Weikard, Algebra: Lecture notes for MA 630/631, §§1.4.7–1.4.8, p. 12 (PDF p. 16), https://www.uab.edu/cas/mathematics/images/Documents/Weikard-algebra-notes.pdf#page=16.</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">22 个</span></h2><ul class="sibs"><li><a href="def.preorder.html">预序</a><span class="lay">layer 3</span></li><li><a href="def.strict-order.html">严格偏序</a><span class="lay">layer 3</span></li><li><a href="def.directed-preorder.html">有向预序集</a><span class="lay">layer 4</span></li><li><a href="def.order-preserving.html">保序映射</a><span class="lay">layer 4</span></li><li><a href="def.poset.html">偏序集</a><span class="lay">layer 4</span></li><li><a href="def.bound.html">界与确界</a><span class="lay">layer 5</span></li><li><a href="def.chain.html">链</a><span class="lay">layer 5</span></li><li><a href="def.extremal-element.html">极大元、极小元与最大元、最小元</a><span class="lay">layer 5</span></li><li><a href="def.order-iso.html">序同构</a><span class="lay">layer 5</span></li><li><a href="def.total-order.html">全序集</a><span class="lay">layer 5</span></li><li><a href="def.directed-poset.html">有向偏序集</a><span class="lay">layer 6</span></li><li><a href="def.finchar.html">有限特征</a><span class="lay">layer 6</span></li><li><a href="def.wellorder.html">良序集</a><span class="lay">layer 6</span></li><li><a href="prop.bound-laws.html">确界的唯一性与极大元判据</a><span class="lay">layer 6</span></li><li><a href="prop.strict-order.html">严格偏序与非严格偏序的对应</a><span class="lay">layer 6</span></li><li><a href="prop.total-order-embedding.html">全序集上的保序单射</a><span class="lay">layer 6</span></li><li><a href="def.initial-segment.html">良序初始段</a><span class="lay">layer 7</span></li><li><a href="prop.finite-character-union.html">有限特征族对取子集与链并封闭</a><span class="lay">layer 7</span></li><li><a href="prop.wellorder-descent.html">良序与严格递减序列</a><span class="lay">layer 7</span></li><li><a href="lem.wellorder-initial-segment.html">良序的初始段引理</a><span class="lay">layer 8</span></li><li><a href="prop.real-sup-approximation.html">实数上确界的逼近判据</a><span class="lay">layer 24</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.sup-inf">在星图里打开「确界」</a>　·　
+      <a href="../browse/order.structure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.sup-inf.md">Markdown 原文</a>　·　
+      <a href="def.sup-inf.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.sup-inf</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

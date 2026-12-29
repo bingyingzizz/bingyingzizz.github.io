@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在聚点判据中取整条实轴为定义域 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：函数极限的 Heine 判据 + 聚点 ⟹ 实函数连续的数列判据。在 thm.heine-function-limit 中取 D=mathbb R 。对每个 ε0 ，点 x0+ε/2 与 x0 不同且相距小于 ε ，故 x0 是 mathbb R 的聚点。又有 x0∈ D ，所以该…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.real-continuity-sequence.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real.html#proofs">实数与极限</a><span class="sep">›</span><span aria-current="page">imp.real-continuity-sequence</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.real-continuity-sequence</code></p>
+  <h1>在聚点判据中取整条实轴为定义域</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.heine-function-limit.html">函数极限的 Heine 判据</a> <span class="op">+</span> <a href="../nodes/def.limit-point.html">聚点</a> <span class="op">⟹</span> <a href="../nodes/prop.real-continuity-sequence.html">实函数连续的数列判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.heine-function-limit.html">函数极限的 Heine 判据</a> <span class="an-en" lang="en">Characterizing function limits at accumulation points by sequence limits</span> <code>thm.heine-function-limit</code>
+  <div class="an-stm"><p>设 <span class="mx">$D\subseteq\mathbb R$</span>，<span class="mx">$x_0$</span> 为 <span class="mx">$D$</span> 的<a class="pn-xlink" data-xlink="def.limit-point" href="../nodes/def.limit-point.html" title="聚点">聚点</a>，<span class="mx">$f:D\to\mathbb R$</span>，<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$L\in\mathbb R$</span></a>。则 <a class="pn-xlink" data-xlink="def.function-limit" href="../nodes/def.function-limit.html" title="函数极限"><span class="mx">$\lim_{x\to x_0}f(x)=L$</span></a> 当且仅当每个取值于 <span class="mx">$D\setminus\{x_0\}$</span> 且趋于 <span class="mx">$x_0$</span> 的数列 <span class="mx">$(x_n)$</span> 都满足 <a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$f(x_n)\to L$</span></a>。</p><p>若还有 <span class="mx">$x_0\in D$</span>，则以下三条等价。</p><ol><li value="1"><span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续</a>，其中 <span class="mx">$D$</span> 取通常距离的限制。</li><li value="2"><a class="pn-xlink" data-xlink="def.function-limit" href="../nodes/def.function-limit.html" title="函数极限"><span class="mx">$\lim_{x\to x_0}f(x)=f(x_0)$</span></a>。</li><li value="3">每个取值于 <span class="mx">$D$</span> 且趋于 <span class="mx">$x_0$</span> 的数列 <span class="mx">$(x_n)$</span> 都满足 <a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$f(x_n)\to f(x_0)$</span></a>。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.limit-point.html">聚点</a> <span class="an-en" lang="en">Limit point</span> <code>def.limit-point</code>
+  <div class="an-stm"><p>设 <span class="mx">$S \subseteq \mathbb{R}$</span>，<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$x \in \mathbb{R}$</span></a>。称 <span class="mx">$x$</span> 是 <span class="mx">$S$</span> 的<strong>聚点</strong>（也叫极限点），当且仅当 <span class="mx">$x$</span> 的每个<a class="pn-xlink" data-xlink="def.function-limit" href="../nodes/def.function-limit.html" title="函数极限">去心邻域</a>都与 <span class="mx">$S$</span> 相交：</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists s \in S :\ 0 &lt; |s - x| &lt; \varepsilon$$</div><p>数列的聚点指某个<a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限">子列的极限</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.real-continuity-sequence.html">实函数连续的数列判据</a> <span class="an-en" lang="en">Sequential criterion for continuity of real functions</span> <code>prop.real-continuity-sequence</code>
+  <div class="an-stm"><div data-conclusion="prop.real-continuity-sequence"><div lang="zh-CN"><p>设 <span class="mx">$f:\mathbb R\to\mathbb R$</span>。<span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续</a>，等价于 <a class="pn-xlink" data-xlink="def.function-limit" href="../nodes/def.function-limit.html" title="函数极限"><span class="mx">$\lim_{x\to x_0} f(x)=f(x_0)$</span></a>，也等价于对每个趋于 <span class="mx">$x_0$</span> 的<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>列 <span class="mx">$(x_n)$</span> 都有 <a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$f(x_n)\to f(x_0)$</span></a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.real-continuity-sequence"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$f:\mathbb R\to\mathbb R$</span>. Continuity of <span class="mx">$f$</span> at <span class="mx">$x_0$</span> is equivalent to <a class="pn-xlink" data-xlink="def.function-limit" href="../nodes/def.function-limit.en.html" title="limit of a function"><span class="mx">$\lim_{x\to x_0} f(x)=f(x_0)$</span></a> and also to <a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.en.html" title="limit of a sequence"><span class="mx">$f(x_n)\to f(x_0)$</span></a> for every real sequence <span class="mx">$(x_n)$</span> converging to <span class="mx">$x_0$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Take the entire real line as the domain in the accumulation-point criterion</h3><div class="proof" lang="en"><p>In <a class="pn-xlink" data-xlink="thm.heine-function-limit" href="../nodes/thm.heine-function-limit.en.html" title="Heine criterion for limits of functions">Heine criterion for limits of functions</a> take <span class="mx" data-mg-linked-tex="D=\href{../nodes/def.real.en.html}{\mathbb R}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.real.en.html&quot;,&quot;target&quot;:&quot;def.real&quot;}]">$D=\mathbb R$</span>. For every <span class="mx">$\varepsilon&gt;0$</span>, <span class="mx">$x_0+\varepsilon/2$</span> differs from <span class="mx">$x_0$</span> and lies at distance less than <span class="mx">$\varepsilon$</span>, so <span class="mx">$x_0$</span> is an <a class="pn-xlink" data-xlink="def.limit-point" href="../nodes/def.limit-point.en.html" title="limit point">accumulation point</a> of <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.en.html" title="real numbers"><span class="mx">$\mathbb R$</span></a>. Also <span class="mx">$x_0\in D$</span>, so the <a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.en.html" title="continuity between metric spaces">continuity</a> criterion of that theorem applies, and sequences taking values in <span class="mx">$D$</span> are arbitrary sequences of <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.en.html" title="real numbers">real numbers</a>. This yields the three stated equivalent conditions.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>在 <a class="pn-xlink" data-xlink="thm.heine-function-limit" href="../nodes/thm.heine-function-limit.html" title="函数极限的 Heine 判据">函数极限的 Heine 判据</a> 中取 <span class="mx">$D=\mathbb R$</span>。对每个 <span class="mx">$\varepsilon&gt;0$</span>，点 <span class="mx">$x_0+\varepsilon/2$</span> 与 <span class="mx">$x_0$</span> 不同且相距小于 <span class="mx">$\varepsilon$</span>，故 <span class="mx">$x_0$</span> 是 <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a> 的<a class="pn-xlink" data-xlink="def.limit-point" href="../nodes/def.limit-point.html" title="聚点">聚点</a>。又有 <span class="mx">$x_0\in D$</span>，所以该定理的<a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续性</a>判据适用，其中取值于 <span class="mx">$D$</span> 的数列就是任意<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>列。这就是所列的三条等价。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.real-continuity-sequence">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.real-continuity-sequence.html#e-imp.real-continuity-sequence">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real.html#proofs">实数与极限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.real-continuity-sequence.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

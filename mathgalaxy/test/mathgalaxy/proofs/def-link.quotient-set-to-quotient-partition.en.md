@@ -1,0 +1,7 @@
+# def-link.quotient-set-to-quotient-partition · definition · draft translation
+
+def.quotient-set used by prop.quotient-partition
+
+Characterize the blocks of the partition as the fibres of the canonical projection.
+
+[Chinese original](./def-link.quotient-set-to-quotient-partition.md)

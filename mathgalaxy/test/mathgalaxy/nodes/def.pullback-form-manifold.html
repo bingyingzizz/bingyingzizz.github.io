@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>流形上微分形式的拉回（Pullback of differential forms on manifolds） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 F:M→ N 是光滑映射（流形允许带边，光滑性按半空间坐标局部光滑延拓理解）， ω∈Ω^k(N) 。对 p∈ M 与 v1,…,vk∈ TpM ，拉回 F^ω 按下式逐点给出： (F^ω)p(v1,…,vk)=ωF(p)(mathrm dFpv1,…,mathrm dFpvk). 对函数 f ，约定 F^f=… · English: Pullback of differential forms on manifolds">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-form-manifold.html">
+<link rel="alternate" type="text/markdown" href="def.pullback-form-manifold.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.pullback-form-manifold.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.pullback-form-manifold.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.pullback-form-manifold.html">
+<link rel="alternate" hreflang="x-default" href="def.pullback-form-manifold.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="流形上微分形式的拉回（Pullback of differential forms on manifolds） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 F:M→ N 是光滑映射（流形允许带边，光滑性按半空间坐标局部光滑延拓理解）， ω∈Ω^k(N) 。对 p∈ M 与 v1,…,vk∈ TpM ，拉回 F^ω 按下式逐点给出： (F^ω)p(v1,…,vk)=ωF(p)(mathrm dFpv1,…,mathrm dFpvk). 对函数 f ，约定 F^f=… · English: Pullback of differential forms on manifolds">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-form-manifold.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-form-manifold.html#concept","name":"流形上微分形式的拉回","alternateName":"Pullback of differential forms on manifolds","description":"设 F:M→ N 是光滑映射（流形允许带边，光滑性按半空间坐标局部光滑延拓理解）， ω∈Ω^k(N) 。对 p∈ M 与 v1,…,vk∈ TpM ，拉回 F^ω 按下式逐点给出： (F^ω)p(v1,…,vk)=ωF(p)(mathrm dFpv1,…,mathrm dFpvk). 对函数 f ，约定 F^f=…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-form-manifold.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.pullback-form-manifold","keywords":"微分几何, 微分形式, 流形上微分形式的拉回"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"微分形式、积分与 de Rham","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.form.html"},{"@type":"ListItem","position":4,"name":"流形上微分形式的拉回","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-form-manifold.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.form.html">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">流形上微分形式的拉回</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.pullback-form-manifold.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>流形上微分形式的拉回<span class="en" lang="en">Pullback of differential forms on manifolds</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.pullback-form-manifold">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.pullback-form-manifold.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 30</li><li>微分几何</li><li>微分形式、积分与 de Rham</li></ul>
+    <p class="idline"><code>def.pullback-form-manifold</code> · 微分几何 · 微分形式 · 流形上微分形式的拉回</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$F:M\to N$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>（流形允许带边，光滑性按半空间坐标局部光滑延拓理解），<span class="mx" data-mg-linked-tex="\omega\in\href{def.form-on-manifold.html}{\Omega^k}(N)" data-mg-part-links="[{&quot;href&quot;:&quot;def.form-on-manifold.html&quot;,&quot;target&quot;:&quot;def.form-on-manifold&quot;}]">$\omega\in\Omega^k(N)$</span>。对 <span class="mx">$p\in M$</span> 与 <span class="mx">$v_1,\ldots,v_k\in T_pM$</span>，<strong>拉回</strong> <span class="mx">$F^*\omega$</span> 按下式逐点给出：</p><div class="mx mx-d" data-mg-linked-tex="(F^*\omega)_p(v_1,\ldots,v_k)=\omega_{F(p)}\bigl(\href{def.differential-map.html}{\mathrm dF_p}v_1,\ldots,\href{def.differential-map.html}{\mathrm dF_p}v_k\bigr)." data-mg-part-links="[{&quot;href&quot;:&quot;def.differential-map.html&quot;,&quot;target&quot;:&quot;def.differential-map&quot;},{&quot;href&quot;:&quot;def.differential-map.html&quot;,&quot;target&quot;:&quot;def.differential-map&quot;}]">$$(F^*\omega)_p(v_1,\ldots,v_k)=\omega_{F(p)}\bigl(\mathrm dF_pv_1,\ldots,\mathrm dF_pv_k\bigr).$$</div><p>对函数 <span class="mx">$f$</span>，约定 <span class="mx">$F^*f=f\circ F$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.pullback-form-manifold.html">拉回的光滑性与运算律</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a> <a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a> 把源点的向量送到目标点，再用目标点的形式求值。光滑性、复合律及与外微分的相容性见 <a class="pn-xlink" data-xlink="prop.pullback-form-manifold" href="prop.pullback-form-manifold.html" title="拉回的光滑性与运算律">拉回的光滑性与运算律</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F:M\to N$</span> be a <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.en.html" title="Smooth Map">smooth map</a> (the manifolds may have boundary, with smoothness understood by local smooth extension in half-space coordinates), and let <span class="mx" data-mg-linked-tex="\omega\in\href{def.form-on-manifold.en.html}{\Omega^k}(N)" data-mg-part-links="[{&quot;href&quot;:&quot;def.form-on-manifold.en.html&quot;,&quot;target&quot;:&quot;def.form-on-manifold&quot;}]">$\omega\in\Omega^k(N)$</span>. For <span class="mx">$p\in M$</span> and <span class="mx">$v_1,\ldots,v_k\in T_pM$</span>, the <strong>pullback</strong> <span class="mx">$F^*\omega$</span> is given pointwise by</p><div class="mx mx-d" data-mg-linked-tex="(F^*\omega)_p(v_1,\ldots,v_k)=\omega_{F(p)}\bigl(\href{def.differential-map.en.html}{\mathrm dF_p}v_1,\ldots,\href{def.differential-map.en.html}{\mathrm dF_p}v_k\bigr)." data-mg-part-links="[{&quot;href&quot;:&quot;def.differential-map.en.html&quot;,&quot;target&quot;:&quot;def.differential-map&quot;},{&quot;href&quot;:&quot;def.differential-map.en.html&quot;,&quot;target&quot;:&quot;def.differential-map&quot;}]">$$(F^*\omega)_p(v_1,\ldots,v_k)=\omega_{F(p)}\bigl(\mathrm dF_pv_1,\ldots,\mathrm dF_pv_k\bigr).$$</div><p>For a function <span class="mx">$f$</span>, put <span class="mx">$F^*f=f\circ F$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The <a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.en.html" title="Differential">differential</a> <a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.en.html" title="Differential">Differential</a> sends vectors at the source point to the target point, and then the form at the target point is evaluated. For smoothness, composition, and compatibility with the exterior derivative, see <a class="pn-xlink" data-xlink="prop.pullback-form-manifold" href="prop.pullback-form-manifold.en.html" title="Pullback">Pullback</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.sm-canonical">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.cotangent-bundle.html">余切丛</a> <span class="plus">+</span> <a href="prop.cotangent-bundle-smooth.html">余切丛的换卡公式</a> <span class="plus">+</span> <a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="plus">+</span> <a href="prop.exterior-derivative-manifold.html">外微分的良定性与运算律</a> <span class="arrow">⟹</span> <a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.sm-canonical.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将余向量作用于投影的微分</div>
+<div data-conclusion="prop.cotangent-symplectic"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\pi:T^*Q\to Q$</span> 为无边界<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>的<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a>。在 <span class="mx">$\xi\in T_q^*Q$</span> 处令 <a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射"><span class="mx">$\lambda_\xi(v)=\xi(\mathrm d\pi_\xi v)$</span></a>，其中 <span class="mx">$v\in T_\xi(T^*Q)$</span>。则 <span class="mx">$\lambda$</span> 是<a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.html" title="微分形式">光滑一形式</a>，<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分"><span class="mx">$\omega_{\rm can}=-\mathrm d\lambda$</span></a> 是<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>。若 <span class="mx">$\xi=\sum_i p_i\,\mathrm dq_i$</span>，则</p><div class="mx mx-d">$$\lambda=\sum_i p_i\,\mathrm dq_i,\qquad \omega_{\rm can}=\sum_i\mathrm dq_i\wedge\mathrm dp_i.$$</div><p>任一光滑一形式 <span class="mx">$\alpha:Q\to T^*Q$</span> 都满足 <a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="def.pullback-form-manifold.html" title="流形上微分形式的拉回"><span class="mx">$\alpha^*\lambda=\alpha$</span></a>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.cotangent-bundle-smooth" href="prop.cotangent-bundle-smooth.html" title="余切丛的换卡公式">余切丛的换卡公式</a>，底坐标 <span class="mx">$q_i$</span> 与余向量分量 <span class="mx">$p_i$</span> 合成<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a>的光滑坐标，<a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.html" title="微分形式">光滑一形式</a>恰为<a class="pn-xlink" data-xlink="def.bundle-section" href="def.bundle-section.html" title="丛的截面">光滑截面</a>。投影的微分保留底坐标分量，故 <span class="mx">$\lambda_\xi(v)=\sum_i p_i\,\mathrm dq_i(v)$</span>，这也证明光滑性。用<a class="pn-xlink" data-xlink="prop.exterior-derivative-manifold" href="prop.exterior-derivative-manifold.html" title="外微分的良定性与运算律">外微分乘积律</a>得所列二形式，由 <span class="mx">$\mathrm d^2=0$</span> 知其闭。与分量为 <span class="mx">$(a,b)$</span> 的切向量<a class="pn-xlink" data-xlink="def.interior-product" href="def.interior-product.html" title="内乘">内乘</a>得 <span class="mx">$\sum_i(a_i\,\mathrm dp_i-b_i\,\mathrm dq_i)$</span>，仅当 <span class="mx">$a=b=0$</span> 时为零，故<a class="pn-xlink" data-xlink="def.nondegenerate-form" href="def.nondegenerate-form.html" title="双线性型的非退化性">非退化</a>。又 <span class="mx">$\pi\circ\alpha=\mathrm{id}_Q$</span>，由<a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="def.pullback-form-manifold.html" title="流形上微分形式的拉回">拉回的定义</a>和<a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">链式法则</a>，<span class="mx">$(\alpha^*\lambda)_q(u)=\alpha_q(\mathrm d\pi_{\alpha_q}\mathrm d\alpha_q u)=\alpha_q(u)$</span>，式中 <span class="mx">$\mathrm d\alpha_q$</span> 表示截面的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.pullback-form-manifold">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="plus">+</span> <a href="prop.exterior-derivative-manifold.html">外微分的良定性与运算律</a> <span class="plus">+</span> <a href="prop.pullback-forms.html">拉回（开集间）</a> <span class="arrow">⟹</span> <a href="prop.pullback-form-manifold.html">拉回的光滑性与运算律</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.pullback-form-manifold.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由切映射的链式法则和局部坐标验证拉回运算律</div>
+<div data-conclusion="prop.pullback-form-manifold"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F:M\to N$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>，流形允许带边。由 <a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="def.pullback-form-manifold.html" title="流形上微分形式的拉回">流形上微分形式的拉回</a> 给出的<a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="def.pullback-form-manifold.html" title="流形上微分形式的拉回">拉回</a>将光滑形式送到光滑形式，并满足下列运算律。</p><ol><li value="1"><span class="mx">$F^{\ast}$</span> 是 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb{R}$</span></a>-线性的；对函数 <span class="mx">$F^{\ast}f = f\circ F$</span>；</li><li value="2"><strong>保<a class="pn-xlink" data-xlink="def.exterior-algebra" href="def.exterior-algebra.html" title="外代数">楔积</a></strong>：<span class="mx" data-mg-linked-tex="F^{\ast}(\omega\href{def.exterior-algebra.html}{\wedge}\eta) = F^{\ast}\omega\href{def.exterior-algebra.html}{\wedge} F^{\ast}\eta" data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;},{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;}]">$F^{\ast}(\omega\wedge\eta) = F^{\ast}\omega\wedge F^{\ast}\eta$</span>；</li><li value="3"><strong>与 <span class="mx">$\mathrm{d}$</span> 交换</strong>：<span class="mx">$\mathrm{d}(F^{\ast}\omega) = F^{\ast}(\mathrm{d}\omega)$</span>；</li><li value="4"><strong>保复合</strong>：<span class="mx">$(G\circ F)^{\ast} = F^{\ast}\circ G^{\ast}$</span>，<span class="mx">$(\operatorname{id})^{\ast} = \operatorname{id}$</span>。</li></ol><p>于是 <span class="mx">$F^{\ast} : \Omega^{\bullet}(N)\to\Omega^{\bullet}(M)$</span> 是<strong><a class="pn-xlink" data-xlink="def.exterior-algebra" href="def.exterior-algebra.html" title="外代数">微分分次代数</a></strong>的同态。</p></div></div>
+  <div class="proof"><p>取坐标卡 <span class="mx">$(U,x)$</span> 和 <span class="mx">$(V,y)$</span>，使 <span class="mx">$F(U)\subseteq V$</span>，写 <span class="mx">$F^i=y^i\circ F$</span>。按 <a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="def.pullback-form-manifold.html" title="流形上微分形式的拉回">流形上微分形式的拉回</a>，把 <span class="mx" data-mg-linked-tex="\href{def.differential-map.html}{\mathrm dF_p}" data-mg-part-links="[{&quot;href&quot;:&quot;def.differential-map.html&quot;,&quot;target&quot;:&quot;def.differential-map&quot;}]">$\mathrm dF_p$</span> 代入 <span class="mx">$\omega_{F(p)}$</span> 的每个变量，所得表达式在坐标中恰是欧氏<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>间的拉回。具体地，若 <span class="mx">$\omega=\sum_I a_I\,\mathrm dy^I$</span>，则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.pullback-form-manifold.html}{F^*}\omega=\sum_I(a_I\circ F)\,\mathrm dF^{i_1}\href{def.exterior-algebra.html}{\wedge}\cdots\href{def.exterior-algebra.html}{\wedge}\mathrm dF^{i_k}." data-mg-part-links="[{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;},{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;},{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;}]">$$F^*\omega=\sum_I(a_I\circ F)\,\mathrm dF^{i_1}\wedge\cdots\wedge\mathrm dF^{i_k}.$$</div><p>各项系数由光滑函数及其偏导数经有限次和、积得到，故拉回光滑。</p><p>由欧氏开集上的 <a class="pn-xlink" data-xlink="prop.pullback-forms" href="prop.pullback-forms.html" title="拉回（开集间）">拉回（开集间）</a>，线性、函数复合公式和保持楔积都在每张卡上成立，因而在整个流形上成立。特别地，<span class="mx" data-mg-linked-tex="(\href{def.pullback-form-manifold.html}{F^*}\mathrm da)_p(v)=\mathrm da_{F(p)}(\href{def.differential-map.html}{\mathrm dF_p}v)=\mathrm d(a\circ F)_p(v)" data-mg-part-links="[{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;},{&quot;href&quot;:&quot;def.differential-map.html&quot;,&quot;target&quot;:&quot;def.differential-map&quot;}]">$(F^*\mathrm da)_p(v)=\mathrm da_{F(p)}(\mathrm dF_pv)=\mathrm d(a\circ F)_p(v)$</span>。</p><p><a class="pn-xlink" data-xlink="prop.exterior-derivative-manifold" href="prop.exterior-derivative-manifold.html" title="外微分的良定性与运算律">外微分的良定性与运算律</a> 给出 <span class="mx" data-mg-linked-tex="\href{prop.exterior-derivative-manifold.html}{\mathrm d^2}F^i=0" data-mg-part-links="[{&quot;href&quot;:&quot;prop.exterior-derivative-manifold.html&quot;,&quot;target&quot;:&quot;prop.exterior-derivative-manifold&quot;}]">$\mathrm d^2F^i=0$</span>。对上式逐项用分次乘积法则，含 <span class="mx" data-mg-linked-tex="\href{prop.exterior-derivative-manifold.html}{\mathrm d^2}F^i" data-mg-part-links="[{&quot;href&quot;:&quot;prop.exterior-derivative-manifold.html&quot;,&quot;target&quot;:&quot;prop.exterior-derivative-manifold&quot;}]">$\mathrm d^2F^i$</span> 的项都消失，剩下</p><div class="mx mx-d" data-mg-linked-tex="\mathrm d(\href{def.pullback-form-manifold.html}{F^*}\omega)=\sum_I\mathrm d(a_I\circ F)\href{def.exterior-algebra.html}{\wedge} \href{def.pullback-form-manifold.html}{F^*}(\mathrm dy^I)=\href{def.pullback-form-manifold.html}{F^*}\left(\sum_I\mathrm da_I\href{def.exterior-algebra.html}{\wedge}\mathrm dy^I\right)=\href{def.pullback-form-manifold.html}{F^*}(\mathrm d\omega)." data-mg-part-links="[{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;},{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;},{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;},{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;},{&quot;href&quot;:&quot;def.exterior-algebra.html&quot;,&quot;target&quot;:&quot;def.exterior-algebra&quot;},{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;}]">$$\mathrm d(F^*\omega)=\sum_I\mathrm d(a_I\circ F)\wedge F^*(\mathrm dy^I)=F^*\left(\sum_I\mathrm da_I\wedge\mathrm dy^I\right)=F^*(\mathrm d\omega).$$</div><p>外微分的换卡相容性保证此局部计算给出全局等式。</p><p>最后，将 <a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">切映射的链式法则</a> 中的链式法则 <span class="mx" data-mg-linked-tex="\mathrm d(G\circ F)_p=\mathrm dG_{F(p)}\circ\href{def.differential-map.html}{\mathrm dF_p}" data-mg-part-links="[{&quot;href&quot;:&quot;def.differential-map.html&quot;,&quot;target&quot;:&quot;def.differential-map&quot;}]">$\mathrm d(G\circ F)_p=\mathrm dG_{F(p)}\circ\mathrm dF_p$</span> 代入各个变量就给出 <span class="mx" data-mg-linked-tex="(G\circ F)^*=\href{def.pullback-form-manifold.html}{F^*}G^*" data-mg-part-links="[{&quot;href&quot;:&quot;def.pullback-form-manifold.html&quot;,&quot;target&quot;:&quot;def.pullback-form-manifold&quot;}]">$(G\circ F)^*=F^*G^*$</span>。恒等映射的切映射为恒等，故其拉回也是恒等。</p><p>带边时在所涉各点附近取坐标函数及形式系数的光滑延拓，按相同的欧氏公式计算；即使源内点映到目标边界，外部坐标延拓的链式法则仍适用。源、目标半空间上任何两延拓的导数在边界由内部等式的连续性确定，故拉回与其运算律不依赖延拓。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">16</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.86-stokes-pullback">
+  <div class="edge-line"><span class="edge-head"><a href="thm.stokes.html">Stokes 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>边界积分中的包含映射拉回是流形上的形式拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.def-integral-form-pullback-form-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-form.html">形式的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>将顶次形式沿图卡的逆映射拉回坐标域，取标准体积元前的系数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-8-de-rham-homotopy-pullback-form-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="prop.de-rham-homotopy.html">光滑同伦公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较<a class="pn-xlink" data-xlink="def.homotopy" href="def.homotopy.html" title="同伦">同伦</a>两端的拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-3-integral-on-chain-pullback-form-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-on-chain.html">链上的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>形式沿参数方块拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-6-simplex-stokes-pullback-form-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="lem.simplex-stokes.html">光滑单形的 Stokes 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分通过单形拉回定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-form-manifold-to-de-rham">
+  <div class="edge-line"><span class="edge-head"><a href="thm.de-rham.html">de Rham 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>沿光滑奇异单形把流形上的形式拉回参数域，才能逐个单形积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-form-manifold-to-lie-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.lie-derivative.html">Lie 导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用局部流把不同时刻的微分形式拉回同一点，才能对时间求导。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-form-manifold-to-de-rham-pullback">
+  <div class="edge-line"><span class="edge-head"><a href="prop.de-rham-pullback.html">de Rham 上同调的拉回</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先把目标流形上的代表形式拉回源流形，再取它的上同调类。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-pbm-definition">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pullback-form-manifold.html">拉回的光滑性与运算律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回的光滑性与运算律均从逐点公式出发。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-pbm-covm">
+  <div class="edge-line"><span class="edge-head"><a href="thm.change-of-variables-manifold.html">流形上的换元公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>流形上的换元公式比较微分形式的积分与其拉回的积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-lieform-pullback">
+  <div class="edge-line"><span class="edge-head"><a href="def.left-invariant-form.html">左不变形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「左不变」是用左平移 <span class="mx">$L_{g}$</span> 的拉回写的：<span class="mx">$L_{g}^{\ast}\omega = \omega$</span>，而 <span class="mx">$L_{g}$</span> 是流形之间的光滑映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-form-manifold-to-darboux">
+  <div class="edge-line"><span class="edge-head"><a href="thm.darboux.html">Darboux 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部坐标使原<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>等于标准辛形式沿坐标映射的拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-form-manifold-to-hamilton-flow">
+  <div class="edge-line"><span class="edge-head"><a href="prop.hamilton-flow.html">Hamilton 方程与 Liouville 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>流保持<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>和<a class="pn-xlink" data-xlink="def.volume-form" href="def.volume-form.html" title="体积形式">体积形式</a>，指用每个时刻的局部流映射拉回后形式不变。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sm-canonical-pullback">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把一形式看成到<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切丛</a>的截面，再沿它拉回典范一形式，便得到原来的一形式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sm-pullback">
+  <div class="edge-line"><span class="edge-head"><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>半维条件之外，还要求<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>沿浸入映射的拉回恒为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-form-manifold-to-chern-weil">
+  <div class="edge-line"><span class="edge-head"><a href="thm.chern-weil.html">陈–Weil 同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>丛拉回时，曲率各项随底映射拉回，因而所得示性形式也随之拉回。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.smooth-map-to-pullback-form-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-map.html">光滑映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑性使 <span class="mx">$dF_p$</span> 可将各个切向量送到目标点，供形式逐个取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-pbm-form">
+  <div class="edge-line"><span class="edge-head"><a href="def.form-on-manifold.html">微分形式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回的两端都是流形上的形式空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-pbm-dmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.differential-map.html">切映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义式里把<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a> <span class="mx">$\mathrm{d}F_{p}$</span> 塞进形式 <span class="mx">$\omega$</span> 的槽里 —— 没有它写不出这个式子。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>L. W. Tu, An Introduction to Manifolds, 2nd ed., §18.5</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">47 个</span></h2><ul class="sibs"><li><a href="def.singular-cube.html">奇异方块</a><span class="lay">layer 21</span></li><li><a href="def.singular-chain.html">奇异方块链</a><span class="lay">layer 22</span></li><li><a href="def.boundary-operator.html">方块链边界算子</a><span class="lay">layer 23</span></li><li><a href="prop.boundary-squared-zero.html">边界算子平方为零</a><span class="lay">layer 24</span></li><li><a href="def.smooth-singular-complex.html">光滑奇异单形链</a><span class="lay">layer 26</span></li><li><a href="def.form-on-manifold.html">微分形式</a><span class="lay">layer 29</span></li><li><a href="def.form-pointwise-inner-product.html">形式的逐点内积</a><span class="lay">layer 29</span></li><li><a href="def.volume-density.html">体积密度</a><span class="lay">layer 29</span></li><li><a href="def.exterior-derivative-manifold.html">流形上的外微分</a><span class="lay">layer 30</span></li><li><a href="def.volume-form.html">体积形式</a><span class="lay">layer 30</span></li><li><a href="prop.boundary-sign-convention.html">边界的符号约定</a><span class="lay">layer 30</span></li><li><a href="def.de-rham-complex.html">de Rham 上同调</a><span class="lay">layer 31</span></li><li><a href="def.hodge-star.html">Hodge 星号</a><span class="lay">layer 31</span></li><li><a href="def.riemannian-gradient.html">黎曼梯度</a><span class="lay">layer 31</span></li><li><a href="def.submanifold-volume.html">诱导体积</a><span class="lay">layer 31</span></li><li><a href="prop.riemannian-volume-form.html">黎曼体积形式存在唯一性</a><span class="lay">layer 31</span></li><li><a href="def.closed-form.html">闭形式</a><span class="lay">layer 32</span></li><li><a href="def.codifferential.html">余微分</a><span class="lay">layer 32</span></li><li><a href="def.divergence.html">散度</a><span class="lay">layer 32</span></li><li><a href="def.exact-form.html">恰当形式</a><span class="lay">layer 32</span></li><li><a href="def.integral-on-chain.html">链上的积分</a><span class="lay">layer 32</span></li><li><a href="prop.hodge-star-formula.html">Hodge 星号的局部公式</a><span class="lay">layer 32</span></li><li><a href="prop.riemannian-gradient-well-defined.html">黎曼梯度的存在唯一性与光滑性</a><span class="lay">layer 32</span></li><li><a href="thm.de-rham-h0.html">零次上同调</a><span class="lay">layer 32</span></li><li><a href="def.hodge-laplacian.html">Hodge–de Rham Laplace 算子</a><span class="lay">layer 33</span></li><li><a href="def.laplace-beltrami.html">Laplace–Beltrami 算子</a><span class="lay">layer 33</span></li><li><a href="prop.exterior-derivative-manifold.html">外微分的良定性与运算律</a><span class="lay">layer 34</span></li><li><a href="lem.single-cube-stokes.html">方块上的 Stokes 公式</a><span class="lay">layer 37</span></li><li><a href="prop.pullback-form-manifold.html">拉回的光滑性与运算律</a><span class="lay">layer 37</span></li><li><a href="lem.simplex-stokes.html">光滑单形的 Stokes 公式</a><span class="lay">layer 38</span></li><li><a href="prop.codifferential-adjoint.html">余微分的平方与形式伴随</a><span class="lay">layer 38</span></li><li><a href="prop.de-rham-pullback.html">de Rham 上同调的拉回</a><span class="lay">layer 38</span></li><li><a href="prop.integral-chain-linear.html">链上积分的双线性</a><span class="lay">layer 38</span></li><li><a href="thm.change-of-variables-manifold.html">流形上的换元公式</a><span class="lay">layer 38</span></li><li><a href="thm.mayer-vietoris.html">Mayer–Vietoris 正合列（de Rham）</a><span class="lay">layer 38</span></li><li><a href="prop.de-rham-homotopy.html">光滑同伦公式</a><span class="lay">layer 39</span></li><li><a href="prop.volume-density-well-defined.html">密度与定向无关</a><span class="lay">layer 39</span></li><li><a href="thm.stokes-chain.html">链上的 Stokes 定理</a><span class="lay">layer 39</span></li><li><a href="lem.poincare-lemma.html">Poincaré 引理</a><span class="lay">layer 40</span></li><li><a href="thm.de-rham.html">de Rham 定理</a><span class="lay">layer 41</span></li><li><a href="thm.compact-de-rham-betti.html">紧光滑流形的 Betti 数</a><span class="lay">layer 42</span></li><li><a href="prop.divergence-calculus.html">散度的坐标式与乘积律</a><span class="lay">layer 43</span></li><li><a href="prop.hodge-laplacian-functions.html">Hodge Laplace 的零次符号</a><span class="lay">layer 44</span></li><li><a href="thm.divergence-theorem.html">散度定理</a><span class="lay">layer 44</span></li><li><a href="thm.green-first-identity.html">Green 第一公式</a><span class="lay">layer 45</span></li><li><a href="thm.green-second-identity.html">Green 第二公式</a><span class="lay">layer 46</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.pullback-form-manifold">在星图里打开「流形上微分形式的拉回」</a>　·　
+      <a href="../browse/diffgeom.form.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.pullback-form-manifold.md">Markdown 原文</a>　·　
+      <a href="def.pullback-form-manifold.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.pullback-form-manifold</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

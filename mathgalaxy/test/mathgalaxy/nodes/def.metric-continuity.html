@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>度量空间之间的连续性（\varepsilon-\delta）（continuity between metric spaces） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (X, d) 、 (Y, ρ) 是度量空间， f : X → Y ， x0 ∈ X 。 称 f 在 x0 连续，若 ∀ ε 0 ∃ δ 0: d(x, x0) &lt; δ ⟹ ρ(f(x), f(x0)) &lt; ε . 称 f 连续，若它在每点连续。 · English: continuity between metric spaces">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.metric-continuity.html">
+<link rel="alternate" type="text/markdown" href="def.metric-continuity.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.metric-continuity.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.metric-continuity.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.metric-continuity.html">
+<link rel="alternate" hreflang="x-default" href="def.metric-continuity.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="度量空间之间的连续性（\varepsilon-\delta）（continuity between metric spaces） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (X, d) 、 (Y, ρ) 是度量空间， f : X → Y ， x0 ∈ X 。 称 f 在 x0 连续，若 ∀ ε 0 ∃ δ 0: d(x, x0) &lt; δ ⟹ ρ(f(x), f(x0)) &lt; ε . 称 f 连续，若它在每点连续。 · English: continuity between metric spaces">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.metric-continuity.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.metric-continuity.html#concept","name":"度量空间的连续","alternateName":"continuity between metric spaces","description":"设 (X, d) 、 (Y, ρ) 是度量空间， f : X → Y ， x0 ∈ X 。 称 f 在 x0 连续，若 ∀ ε 0 ∃ δ 0: d(x, x0) < δ ⟹ ρ(f(x), f(x0)) < ε . 称 f 连续，若它在每点连续。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.metric-continuity.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.metric-continuity","keywords":"定义, 连续, 度量空间, ε-δ"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"度量空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.metric.html"},{"@type":"ListItem","position":4,"name":"度量空间的连续","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.metric-continuity.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.metric.html">度量空间</a><span class="sep">›</span><span aria-current="page">度量空间的连续</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.metric-continuity.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>度量空间的连续<span class="en" lang="en">continuity between metric spaces</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.metric-continuity">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.metric-continuity.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">度量空间之间的连续性（<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span>）</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 20</li><li>拓扑学</li><li>数学分析</li><li>度量空间</li></ul>
+    <p class="idline"><code>def.metric-continuity</code> · 定义 · 连续 · 度量空间 · ε-δ</p>
+    <p class="aka"><span class="aka-k">又称</span>度量连续<span class="aka-s">·</span>度量空间之间的连续<span class="aka-s">·</span>ε-δ 连续</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间"><span class="mx">$(X, d)$</span></a>、<span class="mx">$(Y, \rho)$</span> 是<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$f : X \to Y$</span>，<span class="mx">$x_0 \in X$</span>。</p><p>称 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，若</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0\ \exists \delta &gt; 0:\quad d(x, x_0) &lt; \delta \implies \rho(f(x), f(x_0)) &lt; \varepsilon .$$</div><p>称 <span class="mx">$f$</span> 连续，若它在每点连续。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.continuous-map.html">连续映射</a> <a class="case-proof" href="../proofs/imp.metric-continuity-open-preimage.html">等价性证明</a></section>
+<section class="sec notes"><h2>说明</h2><p>与<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>原像判据的等价性见 <a class="pn-xlink" data-xlink="prop.metric-continuity-equiv" href="prop.metric-continuity-equiv.html" title="度量连续与拓扑连续">度量连续与拓扑连续</a>。<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>取通常<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离</a>时得到 <a class="pn-xlink" data-xlink="def.continuous" href="def.continuous.html" title="连续（ε-δ 判据）">连续（ε-δ 判据）</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space"><span class="mx">$(X, d)$</span></a> and <span class="mx">$(Y, \rho)$</span> be metric spaces, <span class="mx">$f : X \to Y$</span>, and <span class="mx">$x_0 \in X$</span>.</p><p>The map <span class="mx">$f$</span> is <strong>continuous</strong> at <span class="mx">$x_0$</span> if</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0\ \exists \delta &gt; 0:\quad d(x, x_0) &lt; \delta \implies \rho(f(x), f(x_0)) &lt; \varepsilon .$$</div><p>The map <span class="mx">$f$</span> is continuous if it is continuous at every point.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For equivalence to the <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open-set</a> inverse-image criterion, see <a class="pn-xlink" data-xlink="prop.metric-continuity-equiv" href="prop.metric-continuity-equiv.en.html" title="Metric continuity and topological continuity">Metric continuity and topological continuity</a>. With the <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">usual metric</a> on the <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real numbers</a> this gives <a class="pn-xlink" data-xlink="def.continuous" href="def.continuous.en.html" title="continuous">continuous</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">17</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.metric-continuity-open-preimage">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.continuous-map.html">连续映射</a> <span class="plus">+</span> <a href="prop.metric-ball-basis.html">度量开球基与分离性</a> <span class="arrow">⟹</span> <a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.metric-continuity-open-preimage.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用开球相互转化两个连续性条件</div>
+<div data-conclusion="prop.metric-continuity-equiv"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间"><span class="mx">$(X,d)$</span></a> 与 <span class="mx">$(Y,\rho)$</span> 各取度量诱导的拓扑。映射 <span class="mx">$f:X\to Y$</span> 逐点满足 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 连续条件，当且仅当 <span class="mx">$Y$</span> 中每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>在 <span class="mx">$X$</span> 中开。</p></div></div>
+  <div class="proof"><p><strong>逐点条件推出<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>开。</strong> 设 <span class="mx">$f : (X,d) \to (Y,\rho)$</span> 在每点满足 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 条件，<span class="mx">$V \subseteq Y$</span> 开，<span class="mx">$x_0 \in f^{-1}(V)$</span>。由 <a class="pn-xlink" data-xlink="prop.metric-ball-basis" href="prop.metric-ball-basis.html" title="度量开球基与分离性">度量开球基与分离性</a>，有 <span class="mx">$\varepsilon &gt; 0$</span> 使 <span class="mx">$B_Y(f(x_0), \varepsilon) \subseteq V$</span>。逐点条件给出 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$f(B_X(x_0, \delta)) \subseteq B_Y(f(x_0), \varepsilon)$</span>，于是 <span class="mx">$B_X(x_0, \delta) \subseteq f^{-1}(V)$</span>。让 <span class="mx">$x_0$</span> 取遍原像中的点，便知 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$f^{-1}(V)$</span></a> 是开球之并，在 <span class="mx">$X$</span> 中开。这正是 <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> 的条件。</p><p><strong>开集原像开推出逐点条件。</strong> 给定 <span class="mx">$x_0$</span> 与 <span class="mx">$\varepsilon &gt; 0$</span>。开球 <span class="mx">$B_Y(f(x_0), \varepsilon)$</span> 是开集，故 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$f^{-1}(B_Y(f(x_0), \varepsilon))$</span></a> 开且含 <span class="mx">$x_0$</span>。再由 <a class="pn-xlink" data-xlink="prop.metric-ball-basis" href="prop.metric-ball-basis.html" title="度量开球基与分离性">度量开球基与分离性</a>，有 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$B_X(x_0, \delta)$</span> 包含于这个原像。因此 <span class="mx">$d(x,x_0)&lt;\delta$</span> 时 <span class="mx">$\rho(f(x),f(x_0))&lt;\varepsilon$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-eq.real-continuity-epsilon-delta">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> <span class="plus">+</span> <a href="def.real-metric-space.html">实数的度量</a> <span class="plus">+</span> <a href="def.continuous-map.html">连续映射</a> <span class="arrow">⟹</span> <a href="def.continuous.html">连续（ε-δ 判据）</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/eq.real-continuity-epsilon-delta.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在定义域和值域中代入实数的通常距离</div>
+<div data-conclusion="def.continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:\mathbb R\to\mathbb R$</span>，两端均取<a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">通常拓扑</a>。以下两条等价。</p><ol><li value="1">对每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$V\subseteq\mathbb R$</span>，原像 <span class="mx">$f^{-1}(V)$</span> 都是开集。</li><li value="2">对每个 <span class="mx">$x_0\in\mathbb R$</span> 和每个 <span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$\delta&gt;0$</span>，使对所有 <span class="mx">$x\in\mathbb R$</span> 都有</li></ol><div class="mx mx-d">$$|x-x_0|&lt;\delta\ \Longrightarrow\ |f(x)-f(x_0)|&lt;\varepsilon.$$</div><p>第一条说 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。第二条中若只考察一个固定的 <span class="mx">$x_0$</span>，就得到 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">在该点连续</a>的判据。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">实数的度量</a>，两端的通常拓扑均由 <span class="mx">$d(x,y)=|x-y|$</span> 诱导。固定 <span class="mx">$x_0$</span>，在 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">度量空间的连续</a> 中分别代入</p><div class="mx mx-d">$$d(x,x_0)=|x-x_0|,\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$</div><p>便得到所列的 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 条件。此时只刻画了 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 处的连续性。</p><p>令 <span class="mx">$x_0$</span> 遍历 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a>。由 <a class="pn-xlink" data-xlink="prop.metric-continuity-equiv" href="prop.metric-continuity-equiv.html" title="度量连续与拓扑连续">度量连续与拓扑连续</a>，上述条件在每一点成立，当且仅当每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像都是开集。后者正是 <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> 中的连续性。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.heine-limit-domain">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.sequence-limit.html">数列极限</a> <span class="plus">+</span> <a href="def.function-limit.html">函数极限</a> <span class="plus">+</span> <a href="lem.archimedean.html">Archimedes 性质</a> <span class="plus">+</span> <a href="def.countable-choice.html">可数选择公理</a> <span class="arrow">⟹</span> <a href="thm.heine-function-limit.html">函数极限的 Heine 判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.heine-limit-domain.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由定义直接推出，反向取逐次靠近的反例列</div>
+<div data-conclusion="thm.heine-function-limit"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$D\subseteq\mathbb R$</span>，<span class="mx">$x_0$</span> 为 <span class="mx">$D$</span> 的<a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.html" title="聚点">聚点</a>，<span class="mx">$f:D\to\mathbb R$</span>，<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$L\in\mathbb R$</span></a>。则 <a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.html" title="函数极限"><span class="mx">$\lim_{x\to x_0}f(x)=L$</span></a> 当且仅当每个取值于 <span class="mx">$D\setminus\{x_0\}$</span> 且趋于 <span class="mx">$x_0$</span> 的数列 <span class="mx">$(x_n)$</span> 都满足 <a class="pn-xlink" data-xlink="def.sequence-limit" href="def.sequence-limit.html" title="数列极限"><span class="mx">$f(x_n)\to L$</span></a>。</p><p>若还有 <span class="mx">$x_0\in D$</span>，则以下三条等价。</p><ol><li value="1"><span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>，其中 <span class="mx">$D$</span> 取通常距离的限制。</li><li value="2"><a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.html" title="函数极限"><span class="mx">$\lim_{x\to x_0}f(x)=f(x_0)$</span></a>。</li><li value="3">每个取值于 <span class="mx">$D$</span> 且趋于 <span class="mx">$x_0$</span> 的数列 <span class="mx">$(x_n)$</span> 都满足 <a class="pn-xlink" data-xlink="def.sequence-limit" href="def.sequence-limit.html" title="数列极限"><span class="mx">$f(x_n)\to f(x_0)$</span></a>。</li></ol></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.html" title="函数极限">函数极限</a>的判据。</strong> 设函数极限为 <span class="mx">$L$</span>，<span class="mx">$(x_n)$</span> 取值于 <span class="mx">$D\setminus\{x_0\}$</span> 且趋于 <span class="mx">$x_0$</span>。给定 <span class="mx">$\varepsilon&gt;0$</span>，取函数极限定义中的 <span class="mx">$\delta$</span>。由<a class="pn-xlink" data-xlink="def.sequence-limit" href="def.sequence-limit.html" title="数列极限">数列极限</a>的定义，存在 <span class="mx">$N$</span>，使 <span class="mx">$n\ge N$</span> 时 <span class="mx">$0&lt;|x_n-x_0|&lt;\delta$</span>，即 <span class="mx">$x_n$</span> 落在这个<a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.html" title="函数极限">去心邻域</a>内，于是 <span class="mx">$|f(x_n)-L|&lt;\varepsilon$</span>。故 <a class="pn-xlink" data-xlink="def.sequence-limit" href="def.sequence-limit.html" title="数列极限"><span class="mx">$f(x_n)\to L$</span></a>。</p><p>反之，设函数极限的条件对 <span class="mx">$L$</span> 不成立。否定量词，存在固定的 <span class="mx">$\varepsilon&gt;0$</span>，使每个 <span class="mx">$\delta&gt;0$</span> 都有 <span class="mx">$x\in D$</span> 满足 <span class="mx">$0&lt;|x-x_0|&lt;\delta$</span> 且 <span class="mx">$|f(x)-L|\ge\varepsilon$</span>。对每个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span> 取 <span class="mx">$\delta=1/n$</span>，选出一个这样的 <span class="mx">$x_n$</span>。这里用到 <a class="pn-xlink" data-xlink="def.countable-choice" href="def.countable-choice.html" title="可数选择公理">可数选择公理</a>。由 <a class="pn-xlink" data-xlink="lem.archimedean" href="lem.archimedean.html" title="Archimedes 性质">Archimedes 性质</a> 得 <span class="mx">$1/n\to0$</span>，故 <span class="mx">$x_n\to x_0$</span>，而 <span class="mx">$f(x_n)$</span> 不趋于 <span class="mx">$L$</span>，与数列条件矛盾。</p><p><strong>连续性的判据。</strong> 设 <span class="mx">$x_0\in D$</span>。</p><ul><li>(1) 与 (2) 等价：<span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>，指对每个 <span class="mx">$\varepsilon&gt;0$</span> 有 <span class="mx">$\delta&gt;0$</span>，使 <span class="mx">$x\in D$</span> 且 <span class="mx">$|x-x_0|&lt;\delta$</span> 时 <span class="mx">$|f(x)-f(x_0)|&lt;\varepsilon$</span>。<span class="mx">$x=x_0$</span> 时函数值之差为零，删去这一点不改变条件，得到的正是函数极限等于 <span class="mx">$f(x_0)$</span> 的条件。</li><li>(1) 推出 (3)：设 <span class="mx">$(x_n)$</span> 取值于 <span class="mx">$D$</span> 且趋于 <span class="mx">$x_0$</span>。给定 <span class="mx">$\varepsilon&gt;0$</span> 并取连续性条件中的 <span class="mx">$\delta$</span>，充分靠后的各项满足 <span class="mx">$|x_n-x_0|&lt;\delta$</span>，故 <span class="mx">$|f(x_n)-f(x_0)|&lt;\varepsilon$</span>。这里允许 <span class="mx">$x_n=x_0$</span>。</li><li>(3) 推出 (2)：(3) 特别适用于取值于 <span class="mx">$D\setminus\{x_0\}$</span> 的数列。在已证的判据中取 <span class="mx">$L=f(x_0)$</span>，即得 (2)。</li></ul></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.monotone-jumps">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="plus">+</span> <a href="lem.archimedean.html">Archimedes 性质</a> <span class="plus">+</span> <a href="prop.two-sided-limit.html">双侧极限的单侧判据</a> <span class="plus">+</span> <a href="prop.at-most-countable-criteria.html">至多可数集的判据</a> <span class="arrow">⟹</span> <a href="prop.monotone-jumps.html">单调函数的跳跃间断点至多可数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.monotone-jumps.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">单调函数的跳跃间断点至多可数</div>
+<div data-conclusion="prop.monotone-jumps"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:I\to\mathbb R$</span> 在<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a> <span class="mx">$I$</span> 上单调。每个<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部">内点</a> <span class="mx">$x$</span> 处的<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">左右极限</a>都存在且有限，<span class="mx">$f(x)$</span> 介于二者之间。内点处的间断只能是<a class="pn-xlink" data-xlink="prop.discontinuity-types" href="prop.discontinuity-types.html" title="间断点分类">跳跃间断</a>，且这样的点<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>。</p></div></div>
+  <div class="proof"><p>先设 <span class="mx">$f$</span> 非减。在<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部">内点</a> <span class="mx">$x$</span> 令 <a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界"><span class="mx">$l_x=\sup_{t&lt;x}f(t)$</span></a>、<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界"><span class="mx">$r_x=\inf_{t&gt;x}f(t)$</span></a>，其中 <span class="mx">$t\in I$</span>。两集合非空且分别以 <span class="mx">$f(x)$</span> 为<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a>、<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">下界</a>，故 <span class="mx">$l_x\le f(x)\le r_x$</span>。任给 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$s&lt;x$</span> 使 <span class="mx">$f(s)&gt;l_x-\varepsilon$</span>，则 <span class="mx">$s&lt;t&lt;x$</span> 时 <span class="mx">$l_x-\varepsilon&lt;f(t)\le l_x$</span>。同理取 <span class="mx">$u&gt;x$</span> 使 <span class="mx">$f(u)&lt;r_x+\varepsilon$</span>，便有 <span class="mx">$x&lt;t&lt;u$</span> 时 <span class="mx">$r_x\le f(t)&lt;r_x+\varepsilon$</span>。这就得到<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">左右极限</a>。由<a class="pn-xlink" data-xlink="prop.two-sided-limit" href="prop.two-sided-limit.html" title="双侧极限的单侧判据">双侧极限判据</a>，间断恰在 <span class="mx">$l_x&lt;r_x$</span> 时发生。 若 <span class="mx">$x&lt;y$</span>，则 <span class="mx">$r_x\le f((x+y)/2)\le l_y$</span>。所以各跳跃<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a> <span class="mx">$(l_x,r_x)$</span> 两两不交。按 <span class="mx">$|m|+n$</span> 递增列出所有 <span class="mx">$m/n$</span>（<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$m\in\mathbb Z,n\ge1$</span></a>，同级按 <span class="mx">$m$</span> 排序）。每个跳跃区间都含表中某项，因为可取 <span class="mx">$n(r_x-l_x)&gt;1$</span>，再取 <a class="pn-xlink" data-xlink="cor.archimedean-epsilon" href="cor.archimedean-epsilon.html" title="Archimedes 的 ε 形式与取整"><span class="mx">$m=\lfloor nl_x\rfloor+1$</span></a>。每个跳跃点对应的<a class="pn-xlink" data-xlink="prop.at-most-countable-criteria" href="prop.at-most-countable-criteria.html" title="至多可数集的判据">首个命中下标互异</a>，故<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>。非增时对 <span class="mx">$-f$</span> 应用上述论证。</p></div>
+  
+</li>
+<li class="edge" data-kind="derived" id="e-imp.uniform-lebesgue-number">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.lebesgue-number.html">Lebesgue 数引理</a> <span class="plus">+</span> <a href="def.uniform-continuity.html">一致连续</a> <span class="plus">+</span> <a href="cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="arrow">⟹</span> <a href="thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a></span><span class="kind">推论</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.uniform-lebesgue-number.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用开覆盖选取统一的尺度</div>
+<div data-conclusion="thm.uniform-continuity-compact"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$(X,d)$</span> 是紧<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$(Y,\rho)$</span> 是度量空间，<span class="mx">$f : X \to Y$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上<strong><a class="pn-xlink" data-xlink="def.uniform-continuity" href="def.uniform-continuity.html" title="一致连续">一致连续</a></strong>。</p><p>特别地：<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭区间</a> <span class="mx">$[a, b]$</span> 上的实值或复值<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续函数</a>一致连续。</p></div></div>
+  <div class="proof"><p>给定 <span class="mx">$\varepsilon&gt;0$</span>。由连续性，每个 <span class="mx">$x\in X$</span> 都有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$U_x$</span>，在其中 <span class="mx">$\rho(f(y),f(x))&lt;\varepsilon/2$</span>。对覆盖 <span class="mx">$\{U_x:x\in X\}$</span> 用<a class="pn-xlink" data-xlink="lem.lebesgue-number" href="lem.lebesgue-number.html" title="Lebesgue 数引理">Lebesgue 数引理</a>，得 <span class="mx">$\delta&gt;0$</span>。</p><p>若 <span class="mx">$d(y,z)&lt;\delta$</span>，两点集 <span class="mx">$\{y,z\}$</span> 的直径小于 <span class="mx">$\delta$</span>，故 <span class="mx">$y,z$</span> 同属某个 <span class="mx">$U_x$</span>。于是</p><div class="mx mx-d">$$\rho(f(y),f(z))\le \rho(f(y),f(x))+\rho(f(x),f(z))&lt;\varepsilon.$$</div><p>这个 <span class="mx">$\delta$</span> 在选择 <span class="mx">$y,z$</span> 之前已经确定。</p><p>由 <a class="pn-xlink" data-xlink="cor.heine-borel" href="cor.heine-borel.html" title="有界闭 ⟺ 紧（ℝⁿ）">Heine–Borel</a> 定理，闭区间 <span class="mx">$[a,b]$</span> 是紧<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>；实值或<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">复值函数</a>取 <span class="mx">$\rho(u,v)=|u-v|$</span>，即得特别情形。</p></div>
+  <div class="edge-note"><p>与主证明的差别在于统一尺度的来源：这里由 Lebesgue 数直接给出，主证明则由<a class="pn-xlink" data-xlink="def.sequentially-compact" href="def.sequentially-compact.html" title="列紧">列紧</a>性反证。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.compact-sequential-bounded">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="arrow">⟹</span> <a href="prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.compact-sequential-bounded.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由列紧性排除函数值无界的序列</div>
+<div data-conclusion="prop.continuous-bounded-on-compact"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是紧<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>（例如 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb{R}$</span></a> 中的<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭区间</a> <span class="mx">$[a, b]$</span>），<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上有界：存在 <span class="mx">$M$</span> 使 <span class="mx">$|f(x)| \le M$</span> 对一切 <span class="mx">$x \in X$</span> 成立。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$f$</span> 无界，对每个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span> 取 <span class="mx">$x_n\in X$</span> 使 <span class="mx">$|f(x_n)|&gt;n$</span>。由 <a class="pn-xlink" data-xlink="thm.metric-compact-equiv" href="thm.metric-compact-equiv.html" title="紧的三个等价刻画">紧的三个等价刻画</a>，存在子列 <span class="mx">$x_{n_k}\to x\in X$</span>。在 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">度量空间的连续</a> 中取 <span class="mx">$\varepsilon=1$</span>，得到 <span class="mx">$\delta&gt;0$</span>。当 <span class="mx">$k$</span> 足够大时，<span class="mx">$d(x_{n_k},x)&lt;\delta$</span>，故</p><div class="mx mx-d">$$n_k&lt;|f(x_{n_k})|\le |f(x)|+|f(x_{n_k})-f(x)|&lt;|f(x)|+1.$$</div><p>这与 <span class="mx">$n_k\ge k$</span> 矛盾。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.bounded-evt">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a> <span class="plus">+</span> <a href="thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="plus">+</span> <a href="thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="plus">+</span> <a href="thm.squeeze.html">夹逼定理</a> <span class="plus">+</span> <a href="prop.limit-basic.html">极限的基本性质</a> <span class="arrow">⟹</span> <a href="thm.evt.html">最值定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.bounded-evt.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">非空紧度量空间上连续实函数的有界性、确界原理与列紧性 <span class="mx">$\implies$</span> 取到最值</div>
+<div data-conclusion="thm.evt"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<strong>非空</strong>的紧<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> <strong>取到</strong>最大值与最小值：存在 <span class="mx">$x_{\min}, x_{\max} \in X$</span>，使对一切 <span class="mx">$x \in X$</span> 有</p><div class="mx mx-d">$$f(x_{\min}) \le f(x) \le f(x_{\max})$$</div></div></div>
+  <div class="proof"><p>设 <span class="mx">$X$</span> <strong>非空</strong><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>、<span class="mx">$f : X \to \mathbb{R}$</span> 连续。由 <a class="pn-xlink" data-xlink="prop.continuous-bounded-on-compact" href="prop.continuous-bounded-on-compact.html" title="紧集上连续 ⟹ 有界">紧集上连续 ⟹ 有界</a>，<span class="mx">$f(X)$</span> 有<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a>；又 <span class="mx">$X$</span> 非空，故 <span class="mx">$f(X)$</span> 非空。令</p><a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界"><div class="mx mx-d">$$M := \sup f(X) \in \mathbb{R}$$</div></a><p>（<a class="pn-xlink" data-xlink="thm.real-ordered-field" href="thm.real-ordered-field.html" title="ℝ 是完备有序域">确界原理</a>保证它存在）。</p><ol><li value="1">对每个 <span class="mx">$n \ge 1$</span>，<span class="mx">$M - 1/n$</span> 不是 <span class="mx">$f(X)$</span> 的上界，所以存在 <span class="mx">$x_n \in X$</span> 使 <span class="mx">$f(x_n) &gt; M - 1/n$</span>。</li><li value="2"><span class="mx">$X$</span> 紧 <span class="mx">$\implies$</span> <a class="pn-xlink" data-xlink="def.sequentially-compact" href="def.sequentially-compact.html" title="列紧">列紧</a>（见「<a class="pn-xlink" data-xlink="thm.metric-compact-equiv" href="thm.metric-compact-equiv.html" title="紧的三个等价刻画">紧的三个等价刻画</a>」），所以 <span class="mx">$\{x_n\}$</span> 有子列 <span class="mx">$x_{n_k} \to x^{*} \in X$</span>。</li><li value="3"><span class="mx">$f$</span> 连续 <span class="mx">$\implies$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续"><span class="mx">$f(x_{n_k}) \to f(x^{*})$</span></a>；另一方面由第 1 步 <a class="pn-xlink" data-xlink="def.sequence-limit" href="def.sequence-limit.html" title="数列极限"><span class="mx">$f(x_{n_k}) \to M$</span></a>（夹逼：<span class="mx">$M - 1/n_k &lt; f(x_{n_k}) \le M$</span>）。极限唯一，故 <span class="mx">$f(x^{*}) = M$</span>。</li><li value="4">于是 <span class="mx">$f(x^{*}) = M = \sup f(X) \ge f(x)$</span> 对一切 <span class="mx">$x \in X$</span> 成立，即 <span class="mx">$x_{\max} = x^{*}$</span>。</li></ol><p>把 <span class="mx">$f$</span> 换成 <span class="mx">$-f$</span> 得最小值。∎</p></div>
+  <div class="edge-note"><p>第 3 步用极限唯一性。连续性给出子列函数值的极限，第 1 步由 <a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界"><span class="mx">$\sup$</span></a> 定义得到的估计和夹逼原理则说明这个极限是<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>。<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧性</a>既保证<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续函数</a>有界，又在第 2 步保证存在收敛子列。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ivt">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="arrow">⟹</span> <a href="thm.ivt.html">介值定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.ivt.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用上确界和连续性排除两种严格不等式</div>
+<div data-conclusion="thm.ivt"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，<span class="mx">$c$</span> 是介于 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> 之间的<strong>任意</strong><a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>。则存在 <span class="mx">$\xi \in [a, b]$</span> 使</p><div class="mx mx-d">$$f(\xi) = c$$</div></div></div>
+  <div class="proof"><p>若 <span class="mx">$c=f(a)$</span> 或 <span class="mx">$c=f(b)$</span>，直接取相应端点。余下的情形中，若 <span class="mx">$f(a)&gt;c&gt;f(b)$</span>，就把 <span class="mx">$f,c$</span> 同时换为 <span class="mx">$-f,-c$</span>。取负保持<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续性</a>，因为增量的绝对值不变。因此只须处理 <span class="mx">$f(a)&lt;c&lt;f(b)$</span>。</p><p>令 <span class="mx">$S=\{x\in[a,b]:f(x)\le c\}$</span>。它含 <span class="mx">$a$</span> 且以 <span class="mx">$b$</span> 为<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a>，故由<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>的<a class="pn-xlink" data-xlink="thm.real-ordered-field" href="thm.real-ordered-field.html" title="ℝ 是完备有序域">确界原理</a>存在 <a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界"><span class="mx">$\xi=\sup S\in[a,b]$</span></a>。</p><p>若 <span class="mx">$f(\xi)&gt;c$</span>，取 <span class="mx">$\varepsilon=(f(\xi)-c)/2$</span>。由连续性，存在 <span class="mx">$\delta&gt;0$</span> 使<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>内距 <span class="mx">$\xi$</span> 小于 <span class="mx">$\delta$</span> 的点都满足 <span class="mx">$f(x)&gt;c$</span>。但 <span class="mx">$\xi-\delta$</span> 不是上界，故存在 <span class="mx">$s\in S$</span> 满足 <span class="mx">$\xi-\delta&lt;s\le\xi$</span>，矛盾。</p><p>于是 <span class="mx">$f(\xi)\le c$</span>，由 <span class="mx">$f(b)&gt;c$</span> 得 <span class="mx">$\xi&lt;b$</span>。若 <span class="mx">$f(\xi)&lt;c$</span>，同样用 <span class="mx">$\varepsilon=(c-f(\xi))/2$</span> 取 <span class="mx">$\delta&gt;0$</span>，则 <span class="mx">$x=\min\{\xi+\delta/2,b\}$</span> 满足 <span class="mx">$f(x)&lt;c$</span> 且 <span class="mx">$x&gt;\xi$</span>，与 <span class="mx">$\xi$</span> 是上界矛盾。故 <span class="mx">$f(\xi)=c$</span>。</p></div>
+  <div class="edge-note"><p>整个论证只对<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>内的点使用<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续性</a>，因而也适用于端点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">单侧邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.uniform-compact">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="plus">+</span> <a href="def.uniform-continuity.html">一致连续</a> <span class="plus">+</span> <a href="cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="arrow">⟹</span> <a href="thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.uniform-compact.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">两列距离趋于零的点与共同的子列极限</div>
+<div data-conclusion="thm.uniform-continuity-compact"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$(X,d)$</span> 是紧<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$(Y,\rho)$</span> 是度量空间，<span class="mx">$f : X \to Y$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上<strong><a class="pn-xlink" data-xlink="def.uniform-continuity" href="def.uniform-continuity.html" title="一致连续">一致连续</a></strong>。</p><p>特别地：<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭区间</a> <span class="mx">$[a, b]$</span> 上的实值或复值<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续函数</a>一致连续。</p></div></div>
+  <div class="proof"><p>反证。设 <span class="mx">$f$</span> 在紧<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a> <span class="mx">$X$</span> 上连续但不<a class="pn-xlink" data-xlink="def.uniform-continuity" href="def.uniform-continuity.html" title="一致连续">一致连续</a>。则存在 <span class="mx">$\varepsilon_0 &gt; 0$</span>，使对每个 <span class="mx">$\delta &gt; 0$</span> 都能找到两点距离小于 <span class="mx">$\delta$</span>、函数值却相差至少 <span class="mx">$\varepsilon_0$</span>：</p><p>即：对每个 <span class="mx">$n$</span> 都能在 <span class="mx">$X$</span> 中取到两点，同时满足下面两个条件 ——</p><div class="mx mx-d">$$d(x_n, x_n') &lt; \frac{1}{n}, \qquad \rho(f(x_n), f(x_n')) \ge \varepsilon_0$$</div><ol><li value="1"><span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a> <span class="mx">$\implies$</span> <a class="pn-xlink" data-xlink="def.sequentially-compact" href="def.sequentially-compact.html" title="列紧">列紧</a>，故 <span class="mx">$\{x_n\}$</span> 有子列 <span class="mx">$x_{n_k} \to x^{*} \in X$</span>。</li><li value="2">由 <span class="mx">$d(x_{n_k}, x_{n_k}') &lt; 1/n_k \to 0$</span> 与三角不等式，<span class="mx">$x_{n_k}' \to x^{*}$</span> 也成立。</li><li value="3"><span class="mx">$f$</span> 在 <span class="mx">$x^{*}$</span> 连续，所以 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续"><span class="mx">$f(x_{n_k}) \to f(x^{*})$</span></a> 且 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续"><span class="mx">$f(x_{n_k}') \to f(x^{*})$</span></a>。</li><li value="4">于是 <span class="mx">$\rho(f(x_{n_k}), f(x_{n_k}')) \le \rho(f(x_{n_k}), f(x^{*})) + \rho(f(x^{*}), f(x_{n_k}')) \to 0$</span>，与它恒 <span class="mx">$\ge \varepsilon_0$</span> 矛盾。</li></ol><p>由 <a class="pn-xlink" data-xlink="cor.heine-borel" href="cor.heine-borel.html" title="有界闭 ⟺ 紧（ℝⁿ）">Heine–Borel</a> 定理，闭区间 <span class="mx">$[a,b]$</span> 是紧度量空间；实值或<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">复值函数</a>取 <span class="mx">$\rho(u,v)=|u-v|$</span>，即得特别情形。∎</p></div>
+  <div class="edge-note"><p>这一证明需要紧<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>中的序列有收敛子列。值域只用到距离的三角不等式。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.dini">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.uniform-convergence.html">一致收敛</a> <span class="plus">+</span> <a href="def.pointwise-convergence.html">逐点收敛</a> <span class="plus">+</span> <a href="def.compact.html">紧</a> <span class="plus">+</span> <a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="plus">+</span> <a href="thm.triangle.html">三角不等式</a> <span class="arrow">⟹</span> <a href="thm.dini.html">Dini 定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.dini.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从局部误差估计中抽取有限子覆盖</div>
+<div data-conclusion="thm.dini"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<strong><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a></strong><a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$f_n : X \to \mathbb{R}$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>、<span class="mx">$f : X \to \mathbb{R}$</span> 连续，<span class="mx">$f_n \to f$</span> <strong>逐点</strong>收敛，且 <span class="mx">$\{f_n\}$</span> 单调（<span class="mx">$f_n \le f_{n+1}$</span> 或 <span class="mx">$f_n \ge f_{n+1}$</span> 对一切 <span class="mx">$n$</span> 成立）。则</p><a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛"><div class="mx mx-d">$$f_n \rightrightarrows f$$</div></a></div></div>
+  <div class="proof"><p>若 <span class="mx">$X=\emptyset$</span> 结论平凡；以下设 <span class="mx">$X$</span> 非空（<span class="mx">$X\ne\emptyset$</span>）。</p><p>以 <span class="mx">$f_n \uparrow f$</span> 为例（<span class="mx">$f_n \downarrow f$</span> 时对 <span class="mx">$-f_n$</span> 用同样的论证）。给定 <span class="mx">$\varepsilon &gt; 0$</span>。</p><ol><li value="1">对每个 <span class="mx">$x \in X$</span>，固定 <span class="mx">$k$</span> 后在 <span class="mx">$f_k(x)\le f_m(x)$</span>（<span class="mx">$m\ge k$</span>）中令 <span class="mx">$m\to\infty$</span>，由<a class="pn-xlink" data-xlink="prop.limit-arithmetic" href="prop.limit-arithmetic.html" title="极限的四则运算与保序性">极限保序性</a>得 <span class="mx">$f_k(x)\le f(x)$</span>。由<a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a>存在 <span class="mx">$n_x$</span> 使 <span class="mx">$0 \le f(x) - f_{n_x}(x) &lt; \varepsilon$</span>（这里用到了「<span class="mx">$f_n(x)$</span> 单调递增地收敛到 <span class="mx">$f(x)$</span>」）。</li><li value="2">由 <span class="mx">$f$</span> 与 <span class="mx">$f_{n_x}$</span> 都<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>，存在 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$U_x$</span> 使 <span class="mx">$y \in U_x$</span> 时 <span class="mx">$|f(y) - f(x)| &lt; \varepsilon$</span> 且 <span class="mx">$|f_{n_x}(y) - f_{n_x}(x)| &lt; \varepsilon$</span>。</li></ol><p>合并：<span class="mx">$y \in U_x$</span> 时 <span class="mx">$f(y) - f_{n_x}(y) &lt; 3\varepsilon$</span>。</p><ol><li value="3"><span class="mx">$\{U_x\}_{x \in X}$</span> 是<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧空间</a> <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>，取出<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a> <span class="mx">$U_{x_1}, \ldots, U_{x_k}$</span>，令 <span class="mx">$N := \max\{n_{x_1}, \ldots, n_{x_k}\}$</span>。</li><li value="4">对任意 <span class="mx">$y \in X$</span>，<span class="mx">$y$</span> 落在某个 <span class="mx">$U_{x_j}$</span> 里；由<strong>单调性</strong> <span class="mx">$n \ge N \ge n_{x_j}$</span> 时 <span class="mx">$f_{n}(y) \ge f_{n_{x_j}}(y)$</span>，于是 <span class="mx">$f(y) - f_n(y) \le f(y) - f_{n_{x_j}}(y) &lt; 3\varepsilon$</span>。</li></ol><p>故 <span class="mx">$\sup_y |f(y) - f_n(y)| \le 3\varepsilon$</span> 对一切 <span class="mx">$n \ge N$</span> 成立，即 <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛"><span class="mx">$f_n \rightrightarrows f$</span></a>。∎</p></div>
+  <div class="edge-note"><p>第 4 步用单调性把 <span class="mx">$n = n_{x_j}$</span> 时的误差估计推广到一切 <span class="mx">$n \ge N$</span>。若无单调性，<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>只给出有限多个局部有效的指标，不能据此控制此后的全部误差。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.directional-counterexample">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.directional-derivative.html">方向导数</a> <span class="arrow">⟹</span> <a href="ex.zero-directional-discontinuous.html">方向导数全为零但不连续</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.directional-counterexample.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较直线与四次曲线上的取值</div>
+<div data-conclusion="ex.zero-directional-discontinuous"><strong>结论</strong><div lang="zh-CN"><p>令 <span class="mx">$f(0,0)=0$</span>，其余点取 <span class="mx">$f(x,y)=x^4y/(x^8+y^2)$</span>。则 <span class="mx">$f$</span> 在原点的<a class="pn-xlink" data-xlink="def.directional-derivative" href="def.directional-derivative.html" title="方向导数">方向导数</a>全为零，但在原点不连续。</p></div></div>
+  <div class="proof"><p>按<a class="pn-xlink" data-xlink="def.directional-derivative" href="def.directional-derivative.html" title="方向导数">方向导数</a>的定义，固定方向 <span class="mx">$(a,b)$</span>。若 <span class="mx">$b=0$</span>，差商恒为零；否则 <span class="mx">$f(ta,tb)/t=t^2a^4b/(t^6a^8+b^2)\to0$</span>。但任意小的原点<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>中都有 <span class="mx">$(x,x^4)$</span> 满足 <span class="mx">$x\ne0$</span>，此时函数值为 <span class="mx">$1/2$</span>，故不连续。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.continuous-arithmetic">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.function-limit.html">函数极限</a> <span class="plus">+</span> <a href="def.limit-point.html">聚点</a> <span class="plus">+</span> <a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="arrow">⟹</span> <a href="prop.continuous-arithmetic.html">连续函数的运算</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.continuous-arithmetic.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">连续的定义 + 极限四则运算 <span class="mx">$\implies$</span> 连续函数的运算</div>
+<div data-conclusion="prop.continuous-arithmetic"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$D\subseteq\mathbb R$</span>，<span class="mx">$f,g:D\to\mathbb R$</span> 在 <span class="mx">$x_0\in D$</span> 连续，<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$c \in \mathbb{R}$</span></a>。则下列函数在 <span class="mx">$x_0$</span> 连续：</p><div class="mx mx-d">$$f + g, \quad f - g, \quad cf, \quad fg, \quad |f|;$$</div><p>若 <span class="mx">$g(x_0)\ne0$</span>，则定义在 <span class="mx">$\{x\in D:g(x)\ne0\}$</span> 上的 <span class="mx">$f/g$</span> 在 <span class="mx">$x_0$</span> 连续。</p><p>对于复合，设 <span class="mx">$f:D\to E$</span>、<span class="mx">$g:E\to\mathbb R$</span>，其中 <span class="mx">$E\subseteq\mathbb R$</span>。若 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 连续，<span class="mx">$g$</span> 在 <span class="mx">$f(x_0)$</span> 连续，则 <span class="mx">$g\circ f$</span> 在 <span class="mx">$x_0$</span> 连续。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$x_0$</span> 不是 <span class="mx">$D$</span> 的<a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.html" title="聚点">聚点</a>，取充分小的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>就只需比较 <span class="mx">$x_0$</span> 处的函数值，各结论都成立。否则，<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>等价于 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续"><span class="mx">$\lim_{x \to x_0} f(x) = f(x_0)$</span></a>，因为在 <span class="mx">$x_0$</span> 本身误差为零。由 <a class="pn-xlink" data-xlink="prop.limit-arithmetic" href="prop.limit-arithmetic.html" title="极限的四则运算与保序性">极限的四则运算与保序性</a> 即得和、差、数乘、积与<a class="pn-xlink" data-xlink="def.abs" href="def.abs.html" title="绝对值 |x|">绝对值</a>的结论。</p><p><strong>商。</strong> 由 <span class="mx">$g(x_0) \ne 0$</span> 与保号性，<span class="mx">$g$</span> 在 <span class="mx">$x_0$</span> 附近不为零，再用<a class="pn-xlink" data-xlink="prop.limit-arithmetic" href="prop.limit-arithmetic.html" title="极限的四则运算与保序性">极限的商法则</a>。</p><p><strong>复合。</strong> 给定 <span class="mx">$\varepsilon &gt; 0$</span>。</p><p><span class="mx">$g$</span> 在 <span class="mx">$y_0 := f(x_0)$</span> 连续，故存在 <span class="mx">$\eta &gt; 0$</span> 使 <span class="mx">$|y - y_0| &lt; \eta \implies |g(y) - g(y_0)| &lt; \varepsilon$</span>。</p><p><span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 连续，故存在 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$|x - x_0| &lt; \delta \implies |f(x) - f(x_0)| &lt; \eta$</span>。</p><p>于是 <span class="mx">$|x - x_0| &lt; \delta \implies |g(f(x)) - g(f(x_0))| &lt; \varepsilon$</span>。</p><p>∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.differentiable-continuous">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.derivative.html">导数</a> <span class="plus">+</span> <a href="prop.complex-field.html">复数域与模的乘法性</a> <span class="plus">+</span> <a href="prop.complex-triangle.html">模长的三角不等式</a> <span class="arrow">⟹</span> <a href="prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.differentiable-continuous.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">导数定义 <span class="mx">$\implies$</span> 可导蕴含连续</div>
+<div data-conclusion="prop.differentiable-implies-continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$I$</span> 为非退化实<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>，<span class="mx">$f:I\to\mathbb C$</span>。若 <span class="mx">$f$</span> 在 <span class="mx">$x_0\in I$</span> <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>，则 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>。若 <span class="mx">$x_0$</span> 是区间的端点，<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>和连续性都从区间内单侧理解。</p></div></div>
+  <div class="proof"><p>对 <span class="mx">$x \ne x_0$</span>，</p><div class="mx mx-d">$$f(x) - f(x_0) = \frac{f(x) - f(x_0)}{x - x_0}\,(x - x_0).$$</div><p>由<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>性，存在 <span class="mx">$r&gt;0$</span>，使 <span class="mx">$x\in I$</span> 且 <span class="mx">$0&lt;|x-x_0|&lt;r$</span> 时，第一个因子与 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$f'(x_0)$</span></a> 之差的模小于一。由<a class="pn-xlink" data-xlink="prop.complex-triangle" href="prop.complex-triangle.html" title="模长的三角不等式">模长的三角不等式</a>和<a class="pn-xlink" data-xlink="prop.complex-field" href="prop.complex-field.html" title="复数域与模的乘法性">模的乘法性</a>，</p><div class="mx mx-d">$$|f(x)-f(x_0)|\le (|f'(x_0)|+1)|x-x_0|.$$</div><p>在 <span class="mx">$x=x_0$</span> 时此式也成立。任给 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$\delta=\min\{r,\varepsilon/(|f'(x_0)|+1)\}$</span> 就得到 <a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.html" title="函数极限"><span class="mx">$|f(x)-f(x_0)|\to0$</span></a>，即 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续"><span class="mx">$f(x) \to f(x_0)$</span></a>。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p>设 <span class="mx">$I$</span> 为非退化实<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>，<span class="mx">$f:I\to\mathbb C$</span>。若 <span class="mx">$f$</span> 在 <span class="mx">$x_0\in I$</span> <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>，则 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>。若 <span class="mx">$x_0$</span> 是区间的端点，<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>和连续性都从区间内单侧理解。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.complex-differentiable-continuous">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.holomorphic.html">全纯函数</a> <span class="arrow">⟹</span> <a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.complex-differentiable-continuous.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用差商的局部有界性估计增量</div>
+<div data-conclusion="prop.complex-differentiable-continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内有定义，在 <span class="mx">$z_0$</span> <a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">复可微</a>，则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$M=|f'(z_0)|+1$</span>，由<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">差商</a>收敛，存在 <span class="mx">$r&gt;0$</span> 使 <span class="mx">$0&lt;|h|&lt;r$</span> 时 <span class="mx">$|f(z_0+h)-f(z_0)|\le M|h|$</span>。给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$\delta=\min(r,\varepsilon/M)$</span> 即得<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续性</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fa-lincont-bounded">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.bounded-operator.html">有界线性算子</a> <span class="plus">+</span> <a href="def.lipschitz.html">Lipschitz 映射</a> <span class="plus">+</span> <a href="def.linear-map.html">线性映射</a> <span class="arrow">⟹</span> <a href="thm.linear-continuous-bounded.html">连续 ⟺ 有界</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.fa-lincont-bounded.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">平移到零点，缩放增量得到统一界</div>
+<div data-conclusion="thm.linear-continuous-bounded"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E, F$</span> 是<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，<span class="mx">$u : E \to F$</span> <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性</a>。则下列<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$u$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>；</li><li value="2"><span class="mx">$u$</span> 在<strong>某一点</strong>连续；</li><li value="3"><span class="mx">$u$</span> 在 <span class="mx">$0$</span> 连续；</li><li value="4"><span class="mx">$u$</span> <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界</a>（即存在 <span class="mx">$C\ge0$</span> 使所有 <span class="mx">$x\in E$</span> 都满足 <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$\|u(x)\| \le C\|x\|$</span></a>）；</li><li value="5"><span class="mx">$u$</span> 是 <a class="pn-xlink" data-xlink="def.lipschitz" href="def.lipschitz.html" title="Lipschitz 映射">Lipschitz</a> 的。</li></ol></div></div>
+  <div class="proof"><p>若 <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$\|u(x)\|\le C\|x\|$</span></a>，则 <span class="mx">$\|u(x)-u(y)\|=\|u(x-y)\|\le C\|x-y\|$</span>，所以 <span class="mx">$u$</span> 是 <a class="pn-xlink" data-xlink="def.lipschitz" href="def.lipschitz.html" title="Lipschitz 映射">Lipschitz 映射</a>。反过来，若已知 <a class="pn-xlink" data-xlink="def.lipschitz" href="def.lipschitz.html" title="Lipschitz 映射">Lipschitz</a> 条件，上式最后的估计也成立。固定 <span class="mx">$y$</span> 令 <span class="mx">$x\to y$</span>，右端趋于零，故 <span class="mx">$u$</span> 处处<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>，特别在某一点连续。</p><p>若 <span class="mx">$u$</span> 在 <span class="mx">$x_0$</span> 连续，令 <span class="mx">$h\to0$</span>，则 <span class="mx">$u(h)=u(x_0+h)-u(x_0)\to0$</span>。故它在零点连续。</p><p>最后，零点连续给出 <span class="mx">$\delta&gt;0$</span>，使 <span class="mx">$\|h\|&lt;\delta$</span> 时 <span class="mx">$\|u(h)\|&lt;1$</span>。对 <span class="mx">$x\ne0$</span> 取 <span class="mx">$h=\delta x/(2\|x\|)$</span>，由<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性</a>有 <span class="mx">$\|u(x)\|&lt;2\|x\|/\delta$</span>。零向量显然也满足非严格的界，因此 <span class="mx">$u$</span> <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界</a>。</p></div>
+  <div class="edge-note"><p>平移是<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性</a>使任一点的增量都可写成零点处的增量。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.discontinuity-types">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.function-limit-onesided.html">单侧极限</a> <span class="plus">+</span> <a href="prop.two-sided-limit.html">双侧极限的单侧判据</a> <span class="arrow">⟹</span> <a href="prop.discontinuity-types.html">间断点分类</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.discontinuity-types.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按单侧极限穷尽分类</div>
+<div data-conclusion="prop.discontinuity-types"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f$</span> 是在 <span class="mx">$x_0$</span> 的某个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>上有定义的<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a>，且在 <span class="mx">$x_0$</span> 处不连续。若<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">左右极限</a>都存在且有限，则为第一类间断：两极限相等为可去间断，不相等为跳跃间断。若至少一个<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">单侧极限</a>不存在或为无穷，则为第二类间断。只有可去间断能通过改变该点的函数值消除，且新值必须取两侧极限的公共值。</p></div></div>
+  <div class="proof"><p>只改变 <span class="mx">$f(x_0)$</span> 不会改变任何一个<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">单侧极限</a>，因为单侧极限的定义只用到 <span class="mx">$x\ne x_0$</span> 处的函数值。</p><p>若<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">左右极限</a>都存在且等于有限的 <span class="mx">$L$</span>，由<a class="pn-xlink" data-xlink="prop.two-sided-limit" href="prop.two-sided-limit.html" title="双侧极限的单侧判据">双侧极限判据</a>，<a class="pn-xlink" data-xlink="def.function-limit" href="def.function-limit.html" title="函数极限"><span class="mx">$\lim_{x\to x_0} f(x)=L$</span></a>。已知原函数不连续，故 <span class="mx">$f(x_0)\ne L$</span>。改取 <span class="mx">$f(x_0)=L$</span> 后恰好满足连续的定义，并且只有这个取值可行。</p><p>反过来，若改变点值后函数连续，则两个单侧极限都必须存在且等于新的点值。故两侧极限有限但不同的跳跃间断，以及至少一侧没有有限极限的第二类间断，都不能这样消除。这三个情形互斥并穷尽所有可能。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.continuous-nowhere-differentiable-base4">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.weierstrass-m-test.html">Weierstrass 判别法</a> <span class="plus">+</span> <a href="thm.uniform-limit-continuous.html">一致收敛保连续</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="plus">+</span> <a href="def.derivative.html">导数</a> <span class="plus">+</span> <a href="thm.heine-function-limit.html">函数极限的 Heine 判据</a> <span class="plus">+</span> <a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="plus">+</span> <a href="cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a> <span class="plus">+</span> <a href="prop.continuous-arithmetic.html">连续函数的运算</a> <span class="arrow">⟹</span> <a href="ex.continuous-nowhere-differentiable-base4.html">处处不可导的连续函数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.continuous-nowhere-differentiable-base4.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">三角波级数与差商估计</div>
+<div data-conclusion="ex.continuous-nowhere-differentiable-base4"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx" data-mg-linked-tex="\tau(x)=\min_{j\in\href{def.int.html}{\mathbb Z}}\href{def.abs.html}{|x-j|}" data-mg-part-links="[{&quot;href&quot;:&quot;def.int.html&quot;,&quot;target&quot;:&quot;def.int&quot;},{&quot;href&quot;:&quot;def.abs.html&quot;,&quot;target&quot;:&quot;def.abs&quot;}]">$\tau(x)=\min_{j\in\mathbb Z}|x-j|$</span>（到最近<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>的距离）。函数 <span class="mx" data-mg-linked-tex="f(x)=\href{def.series.html}{\sum_{k=0}^{\infty}}4^{-k}\tau(4^kx)" data-mg-part-links="[{&quot;href&quot;:&quot;def.series.html&quot;,&quot;target&quot;:&quot;def.series&quot;}]">$f(x)=\sum_{k=0}^{\infty}4^{-k}\tau(4^kx)$</span> 在 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a> 上<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>，且在每一点都没有有限<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>。</p></div></div>
+  <div class="proof"><p>取 <a class="pn-xlink" data-xlink="cor.archimedean-epsilon" href="cor.archimedean-epsilon.html" title="Archimedes 的 ε 形式与取整"><span class="mx">$m=\lfloor x\rfloor$</span></a>，则最近的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>只能是 <span class="mx">$m$</span> 或 <span class="mx">$m+1$</span>，故 <span class="mx">$\tau(x)=\min\{x-m,m+1-x\}$</span>。它在相邻整数处取零，中点取 <span class="mx">$1/2$</span>，其间线性变化。因此 <span class="mx">$\tau$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>、以 <span class="mx">$1$</span> 为周期，且在每个区间 <span class="mx">$[j/2,(j+1)/2]$</span> 上是斜率为 <span class="mx">$\pm1$</span> 的仿射函数。记 <span class="mx">$f_k(x)=4^{-k}\tau(4^kx)$</span>。各项连续，且 <span class="mx">$0\le f_k\le 4^{-k}/2$</span>。由<a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a>收敛和 <a class="pn-xlink" data-xlink="prop.weierstrass-m-test" href="prop.weierstrass-m-test.html" title="Weierstrass 判别法">Weierstrass 判别法</a>，<span class="mx">$\sum f_k$</span> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，故 <span class="mx">$f$</span> 连续。</p><p>固定 <span class="mx">$x_0$</span>。令 <span class="mx" data-mg-linked-tex="j_n=\href{cor.archimedean-epsilon.html}{\lfloor 2\cdot4^nx_0\rfloor}" data-mg-part-links="[{&quot;href&quot;:&quot;cor.archimedean-epsilon.html&quot;,&quot;target&quot;:&quot;cor.archimedean-epsilon&quot;}]">$j_n=\lfloor 2\cdot4^nx_0\rfloor$</span>，<span class="mx">$I_n=[j_n/(2\cdot4^n),(j_n+1)/(2\cdot4^n)]$</span>。这些闭区间套住 <span class="mx">$x_0$</span> 且逐层嵌套。<span class="mx">$I_n$</span> 的长度是 <span class="mx">$2\cdot4^{-(n+1)}$</span>，故 <span class="mx">$x_0$</span> 到某一侧端点的距离至少为 <span class="mx">$4^{-(n+1)}$</span>，从而可取 <span class="mx">$x_n\in I_n$</span> 使 <span class="mx">$|x_n-x_0|=4^{-(n+1)}$</span>。</p><p>对 <span class="mx">$k&gt;n$</span>，位移 <span class="mx">$x_n-x_0$</span> 是 <span class="mx">$f_k$</span> 的周期 <span class="mx">$4^{-k}$</span> 的整数倍，故 <span class="mx">$f_k(x_n)=f_k(x_0)$</span>。对 <span class="mx">$0\le k\le n$</span> 有 <span class="mx">$I_n\subseteq I_k$</span>，而 <span class="mx">$f_k$</span> 在 <span class="mx">$I_k$</span> 上仿射，斜率 <span class="mx">$s_k\in\{-1,1\}$</span> 与 <span class="mx">$n$</span> 无关。因此</p><div class="mx mx-d" data-mg-linked-tex="\href{def.derivative.html}{\frac{f(x_n)-f(x_0)}{x_n-x_0}}=\sum_{k=0}^{n}s_k." data-mg-part-links="[{&quot;href&quot;:&quot;def.derivative.html&quot;,&quot;target&quot;:&quot;def.derivative&quot;}]">$$\frac{f(x_n)-f(x_0)}{x_n-x_0}=\sum_{k=0}^{n}s_k.$$</div><p>相邻两个<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">差商</a>之差是 <span class="mx">$s_{n+1}$</span>，绝对值恒为 <span class="mx">$1$</span>。若差商列收敛到有限<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>，按<a class="pn-xlink" data-xlink="prop.limit-arithmetic" href="prop.limit-arithmetic.html" title="极限的四则运算与保序性">极限的减法法则</a>，相邻差应趋于零，矛盾。由于 <span class="mx">$x_n\ne x_0$</span> 且 <span class="mx">$x_n\to x_0$</span>，由<a class="pn-xlink" data-xlink="thm.heine-function-limit" href="thm.heine-function-limit.html" title="函数极限的 Heine 判据">函数极限的 Heine 判据</a>，<span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 没有有限<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>。这里不排除无穷导数。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">54</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.metric-continuity-equiv-uses-metric-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一侧用两空间的度量写逐点连续条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-metric-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.differentiate-under-integral.html">交换极限/导数与积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>参数区间与复平面均带通常距离，连续性结论为度量连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.diff-average-joint-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="lem.average-continuous.html">平均算子联合连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>球心与半径的乘积度量下联合连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh45-05">
+  <div class="edge-line"><span class="edge-head"><a href="prop.nbv-atom.html">规范有界变差函数的跳跃与复测度的单点质量</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续等价于每点两侧极限都与函数值一致。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh45-10">
+  <div class="edge-line"><span class="edge-head"><a href="prop.bv-regularity.html">有界变差函数的正则性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论限制不连续点的数目，对复值函数取通常距离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.metric-continuity-real-continuity-sequence">
+  <div class="edge-line"><span class="edge-head"><a href="prop.real-continuity-sequence.html">实函数连续的数列判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被刻画的是函数在固定点 <span class="mx">$x_0$</span> 处的连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.mc-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous.html">连续（ε-δ 判据）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定一点后，对每个允许的函数值误差，都要找到一个相应的自变量距离界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-continuous-arithmetic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.continuous-arithmetic.html">连续函数的运算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>四则运算后的连续性要求函数值在自变量趋近给定点时趋于该点的运算结果。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.metric-continuity-heine-function-limit">
+  <div class="edge-line"><span class="edge-head"><a href="thm.heine-function-limit.html">函数极限的 Heine 判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$x_0$</span> 属于定义域时，数列条件刻画 <span class="mx">$f$</span> 在这一点的连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-to-monotone-jumps">
+  <div class="edge-line"><span class="edge-head"><a href="prop.monotone-jumps.html">单调函数的跳跃间断点至多可数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>当两个<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">单侧极限</a>都等于函数值时，该内点连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-continuous-bounded-on-compact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性使收敛子列的函数值趋于有限值，排除沿该子列无界增长。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-evt">
+  <div class="edge-line"><span class="edge-head"><a href="thm.evt.html">最值定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把逼近上确界的点列的子列极限代入函数，所得值就是上确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-ivt">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ivt.html">介值定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性排除函数从目标值的一侧直接跳到另一侧。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-zero-point">
+  <div class="edge-line"><span class="edge-head"><a href="cor.zero-point.html">零点定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在整段上连续，才能对异号的端点值应用介值性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-uniform-continuity-compact">
+  <div class="edge-line"><span class="edge-head"><a href="thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>起点是逐点连续，此时控制半径还可以依赖所选的点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-monotone-inverse">
+  <div class="edge-line"><span class="edge-head"><a href="thm.monotone-inverse.html">反函数连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原函数的连续性保证不漏中间值，反函数的连续性则在像集上检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-uniform">
+  <div class="edge-line"><span class="edge-head"><a href="def.uniform-continuity.html">一致连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较两个量词次序时，须使用同一对<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>上的连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-discontinuity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.discontinuity-types.html">间断点分类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>间断点就是「不连续的点」，分类的判据是<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">单侧极限</a>，而单侧极限的定义来自函数极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-rolle">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rolle.html">Rolle 中值定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>上的连续性保证最大值和最小值都能取到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-mvt">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mvt.html">Lagrange 中值定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>端点也要连续，才能对减去割线的辅助函数应用罗尔定理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-cauchy-mvt">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cauchy-mvt.html">Cauchy 中值定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个函数在闭<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>上连续，因而它们的线性组合也满足罗尔定理的连续性假设。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-taylor">
+  <div class="edge-line"><span class="edge-head"><a href="thm.taylor.html">Taylor 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>直到第 <span class="mx">$n$</span> 阶的导数都要在闭<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>上连续，端点按单侧理解。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-higher-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="def.higher-derivative.html">高阶导数与 C^k</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续可导类的递归从零阶即<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">函数</a>本身连续开始。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-integrable-examples">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integrable-examples.html">哪些函数可积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续情形可统一控制小段振幅，有限个间断点则可单独圈在短区间内。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-riemann-lebesgue-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在每一点检验连续性，所有失败的点组成待测集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-ftc-riemann-part1">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ftc-riemann-part1.html">变上限积分的导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在所考察点连续，短区间上的平均值才由此趋于该点的函数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-integration-substitution">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integration-substitution.html">换元积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原被积函数与换元函数的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>连续，保证换元后的乘积也连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-mean-value-integral">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mean-value-integral.html">积分中值定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性保证加权平均落在函数实际取到的值中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-metric-continuity-power-series-analytic">
+  <div class="edge-line"><span class="edge-head"><a href="thm.power-series-analytic.html">幂级数的逐项运算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>和函数在开区间内每一点连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-metric-continuity-exp-real-range">
+  <div class="edge-line"><span class="edge-head"><a href="prop.exp-real-range.html">实指数函数的单调性与值域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制在实轴上的<a class="pn-xlink" data-xlink="def.exp-function" href="def.exp-function.html" title="指数函数">指数函数</a>连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-dini">
+  <div class="edge-line"><span class="edge-head"><a href="thm.dini.html">Dini 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各项和极限都连续，误差小于指定阈值的点由此形成<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-uniform-limit-derivative">
+  <div class="edge-line"><span class="edge-head"><a href="thm.uniform-limit-derivative.html">导数与极限交换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求每项的导函数在闭区间上连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-log-properties">
+  <div class="edge-line"><span class="edge-head"><a href="prop.log-properties.html">实对数的乘积公式与导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对数在正实轴内各点连续，因而可把趋于正数的极限带入对数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-mixed-partials">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mixed-partials.html">混合偏导相等</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性条件允许交换求导次序。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-continuous-partials-differentiable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.continuous-partials-differentiable.html">偏导连续蕴含可微</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求各<a class="pn-xlink" data-xlink="def.partial-derivative" href="def.partial-derivative.html" title="偏导数">偏导数</a>在所考察的点连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-zero-directional-discontinuous">
+  <div class="edge-line"><span class="edge-head"><a href="ex.zero-directional-discontinuous.html">方向导数全为零但不连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>沿弯曲路径趋近时函数值仍可不收敛到该点的值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-differentiable-implies-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性的结论要求当 <span class="mx">$x$</span> 充分接近 <span class="mx">$x_0$</span> 时，<span class="mx">$|f(x)-f(x_0)|$</span> 可小于任给正数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-ode-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="lem.linear-ode-system.html">连续系数线性方程组的整体解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>系数矩阵的各项连续，在紧子<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">区间</a>上因而有界且可积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-morera">
+  <div class="edge-line"><span class="edge-head"><a href="thm.morera.html">Morera 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分条件之外还要求被积函数连续，以便从<a class="pn-xlink" data-xlink="def.holomorphic-primitive" href="def.holomorphic-primitive.html" title="复原函数">局部原函数</a>的差商恢复函数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-complex-differentiable-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要说明自变量趋近给定点时，函数值之差的模趋于零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-dirichlet-problem">
+  <div class="edge-line"><span class="edge-head"><a href="def.dirichlet-problem.html">Dirichlet 问题</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>边值 <span class="mx">$b$</span> 在 <span class="mx">$\partial\Omega$</span> 上连续，解 <span class="mx">$h$</span> 在 <span class="mx">$\overline\Omega$</span> 上连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-dirichlet-disk">
+  <div class="edge-line"><span class="edge-head"><a href="thm.dirichlet-disk.html">圆盘上的 Dirichlet 问题</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>边界数据 <span class="mx">$b$</span> 在圆周上连续，解 <span class="mx">$h$</span> 在整个闭圆盘上连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-mean-value-characterization">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mean-value-characterization.html">均值公式刻画调和函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对 <span class="mx">$u$</span> 只假设连续，不假设可微。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.disk-fixed-metric-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="cor.holomorphic-disk-fixed-point.html">全纯自映射的闭圆盘不动点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭圆盘上的连续性保证趋近边界时仍能把不动点等式传到极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-arzela-ascoli">
+  <div class="edge-line"><span class="edge-head"><a href="thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数族属于连续函数空间，选出的子列也要收敛到连续函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-borsuk-ulam">
+  <div class="edge-line"><span class="edge-head"><a href="thm.borsuk-ulam.html">Borsuk–Ulam 定理（二维）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>球面上的映射连续，使对跖点像之差在处处非零时可以连续归一化。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-to-brouwer-fixed-point">
+  <div class="edge-line"><span class="edge-head"><a href="thm.brouwer-fixed-point.html">Brouwer 不动点定理（圆盘）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设自映射在整个闭球上连续，包括边界上的点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-operator-algebra-metric-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.operator-algebra.html">算子乘法的范数不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个算子的增量同时足够小时，复合的增量也足够小。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-banach-product-continuous-metric-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.banach-product-continuous.html">Banach 代数的乘法连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个因子的范数距离同时足够小，就能控制乘积的范数距离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-frechet-calculus-metric-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.frechet-calculus.html">Fréchet 导数的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可微性保证函数值随自变量连续变化。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-bounded-metric">
+  <div class="edge-line"><span class="edge-head"><a href="thm.linear-continuous-bounded.html">连续 ⟺ 有界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性按两端范数诱导的距离判断，可在零点或任意指定点检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-continuity-closed-graph">
+  <div class="edge-line"><span class="edge-head"><a href="thm.closed-graph.html">闭图像定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性取两端范数诱导的距离，算子范数给出统一的距离估计。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.metric-continuity-continuous-nowhere-differentiable-base4">
+  <div class="edge-line"><span class="edge-head"><a href="ex.continuous-nowhere-differentiable-base4.html">处处不可导的连续函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>构造出的和函数在每一点都连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.metric-continuity-power-series-integral-at-convergent-endpoin">
+  <div class="edge-line"><span class="edge-head"><a href="cor.power-series-integral-at-convergent-endpoints.html">含收敛端点的幂级数逐项积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>收敛的端点也计入和函数的连续范围。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.mc-metric">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-space.html">距离空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性用两个<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>的 <span class="mx">$d$</span> 与 <span class="mx">$\rho$</span> 写。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudin, Principles of Mathematical Analysis, Ch. 4</li><li>Munkres, Topology, Ch. 2</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">连续所需的 delta</span><span class="also">也看 <a href="def.continuous.html">连续（ε-δ 判据）</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">23 个</span></h2><ul class="sibs"><li><a href="def.relatively-compact.html">相对紧</a><span class="lay">layer 9</span></li><li><a href="def.metric-space.html">距离空间</a><span class="lay">layer 19</span></li><li><a href="def.lebesgue-number.html">Lebesgue 数</a><span class="lay">layer 20</span></li><li><a href="def.lipschitz.html">Lipschitz 映射</a><span class="lay">layer 20</span></li><li><a href="def.metric-cauchy-sequence.html">度量 Cauchy 列</a><span class="lay">layer 20</span></li><li><a href="def.metric-convergence.html">度量收敛</a><span class="lay">layer 20</span></li><li><a href="def.totally-bounded.html">全有界</a><span class="lay">layer 20</span></li><li><a href="prop.metric-ball-basis.html">度量开球基与分离性</a><span class="lay">layer 20</span></li><li><a href="def.complete.html">完备</a><span class="lay">layer 21</span></li><li><a href="lem.lebesgue-number.html">Lebesgue 数引理</a><span class="lay">layer 21</span></li><li><a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a><span class="lay">layer 21</span></li><li><a href="prop.metric-convergence-equiv.html">度量收敛与拓扑收敛</a><span class="lay">layer 21</span></li><li><a href="prop.metric-subspace-topology.html">限制度量与子空间拓扑</a><span class="lay">layer 21</span></li><li><a href="def.metric-completion.html">度量完备化</a><span class="lay">layer 22</span></li><li><a href="prop.cauchy-subsequence-limit.html">Cauchy 列的子列极限</a><span class="lay">layer 22</span></li><li><a href="prop.compact-subset-closed.html">紧子集是闭的</a><span class="lay">layer 22</span></li><li><a href="prop.totally-bounded-subsequence.html">全有界的 Cauchy 子列判据</a><span class="lay">layer 22</span></li><li><a href="prop.complete-subspace.html">度量子空间的完备性与闭性</a><span class="lay">layer 23</span></li><li><a href="thm.metric-compact-equiv.html">紧的三个等价刻画</a><span class="lay">layer 23</span></li><li><a href="prop.relative-compactness-metric.html">相对紧的序列判据</a><span class="lay">layer 24</span></li><li><a href="prop.subset-compact-equiv.html">子集的紧性刻画</a><span class="lay">layer 24</span></li><li><a href="thm.metric-completion.html">度量完备化定理</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.metric-continuity">在星图里打开「度量空间的连续」</a>　·　
+      <a href="../browse/topology.metric.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.metric-continuity.md">Markdown 原文</a>　·　
+      <a href="def.metric-continuity.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.metric-continuity</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

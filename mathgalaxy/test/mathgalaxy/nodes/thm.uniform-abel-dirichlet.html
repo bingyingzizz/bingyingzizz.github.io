@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>函数项级数乘积项的 Abel 判别法（Abel and Dirichlet tests for uniform convergence） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X 为集合，实值函数列 un,vn:X→mathbb R （ n≥1 ）。对每个固定的 x∈ X ，数列 (vn(x))n 单调，单调方向可以依赖于 x 。 若 ∑ un 在 X 上一致收敛，且 (vn) 一致有界，即存在 K≥0 使 |vn(x)|≤ K 对一切 n 与 x 成立，则 ∑ unvn 在 X… · English: Abel and Dirichlet tests for uniform convergence">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.uniform-abel-dirichlet.html">
+<link rel="alternate" type="text/markdown" href="thm.uniform-abel-dirichlet.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.uniform-abel-dirichlet.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.uniform-abel-dirichlet.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.uniform-abel-dirichlet.html">
+<link rel="alternate" hreflang="x-default" href="thm.uniform-abel-dirichlet.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="函数项级数乘积项的 Abel 判别法（Abel and Dirichlet tests for uniform convergence） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X 为集合，实值函数列 un,vn:X→mathbb R （ n≥1 ）。对每个固定的 x∈ X ，数列 (vn(x))n 单调，单调方向可以依赖于 x 。 若 ∑ un 在 X 上一致收敛，且 (vn) 一致有界，即存在 K≥0 使 |vn(x)|≤ K 对一切 n 与 x 成立，则 ∑ unvn 在 X… · English: Abel and Dirichlet tests for uniform convergence">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.uniform-abel-dirichlet.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.uniform-abel-dirichlet.html#concept","name":"一致收敛的 Abel 判别法","alternateName":"Abel and Dirichlet tests for uniform convergence","description":"设 X 为集合，实值函数列 un,vn:X→mathbb R （ n≥1 ）。对每个固定的 x∈ X ，数列 (vn(x))n 单调，单调方向可以依赖于 x 。 若 ∑ un 在 X 上一致收敛，且 (vn) 一致有界，即存在 K≥0 使 |vn(x)|≤ K 对一切 n 与 x 成立，则 ∑ unvn 在 X…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.uniform-abel-dirichlet.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 一致收敛, Abel 判别法"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"函数列、幂级数与初等函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html"},{"@type":"ListItem","position":4,"name":"一致收敛的 Abel 判别法","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.uniform-abel-dirichlet.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">一致收敛的 Abel 判别法</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.uniform-abel-dirichlet.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>一致收敛的 Abel 判别法<span class="en" lang="en">Abel and Dirichlet tests for uniform convergence</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.uniform-abel-dirichlet">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.uniform-abel-dirichlet.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">函数项级数乘积项的 Abel 判别法</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 31</li><li>数学分析</li><li>函数列、幂级数与初等函数</li></ul>
+    <p class="idline"><code>thm.uniform-abel-dirichlet</code> · 定理 · 一致收敛 · Abel 判别法</p>
+    <p class="aka"><span class="aka-k">又称</span>Abel and Dirichlet tests for uniform convergence<span class="aka-s">·</span>一致收敛的 Abel 与 Dirichlet 判别法<span class="aka-s">·</span>函数项级数乘积项的 Abel 判别法与 Dirichlet 判别法<span class="aka-s">·</span>一致 Abel 判别法<span class="aka-s">·</span>Abel test for uniform convergence</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X$</span> 为集合，<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a>列 <span class="mx" data-mg-linked-tex="u_n,v_n:X\to\href{def.real.html}{\mathbb R}" data-mg-part-links="[{&quot;href&quot;:&quot;def.real.html&quot;,&quot;target&quot;:&quot;def.real&quot;}]">$u_n,v_n:X\to\mathbb R$</span>（<span class="mx">$n\ge1$</span>）。对每个固定的 <span class="mx">$x\in X$</span>，数列 <span class="mx">$(v_n(x))_n$</span> 单调，单调方向可以依赖于 <span class="mx">$x$</span>。 若 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum u_n$</span></a> 在 <span class="mx">$X$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，且 <span class="mx">$(v_n)$</span> <a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">一致有界</a>，即存在 <span class="mx">$K\ge0$</span> 使 <span class="mx" data-mg-linked-tex="\href{def.abs.html}{|v_n(x)|}\le K" data-mg-part-links="[{&quot;href&quot;:&quot;def.abs.html&quot;,&quot;target&quot;:&quot;def.abs&quot;}]">$|v_n(x)|\le K$</span> 对一切 <span class="mx">$n$</span> 与 <span class="mx">$x$</span> 成立，则 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum u_nv_n$</span></a> 在 <span class="mx">$X$</span> 上一致收敛。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>Abel 判别法中 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum u_n$</span></a> 的<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>是不可省的假设：在非空集合 <span class="mx">$X$</span> 上取 <span class="mx">$u_n=1$</span>、<span class="mx">$v_n=1$</span>，则 <span class="mx">$v_n$</span> 单调<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">一致有界</a>，而 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum u_nv_n$</span></a> 发散。</p><p>若原级数只有部分和一致有界，但单调因子一致趋零，可改用 <a class="pn-xlink" data-xlink="thm.uniform-dirichlet-test" href="thm.uniform-dirichlet-test.html" title="一致收敛的 Dirichlet 判别法">一致收敛的 Dirichlet 判别法</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a set and let <span class="mx" data-mg-linked-tex="u_n,v_n:X\to\href{def.real.en.html}{\mathbb R}" data-mg-part-links="[{&quot;href&quot;:&quot;def.real.en.html&quot;,&quot;target&quot;:&quot;def.real&quot;}]">$u_n,v_n:X\to\mathbb R$</span> for <span class="mx">$n\ge1$</span> be two sequences of <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function">real-valued functions</a>. For each fixed <span class="mx">$x\in X$</span>, suppose that <span class="mx">$(v_n(x))_n$</span> is monotone, with the direction of monotonicity allowed to depend on <span class="mx">$x$</span>. If <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><span class="mx">$\sum u_n$</span></a> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">converges uniformly</a> on <span class="mx">$X$</span> and <span class="mx">$(v_n)$</span> is <a class="pn-xlink" data-xlink="def.bound" href="def.bound.en.html" title="least upper bound">uniformly bounded</a>, meaning that some <span class="mx">$K\ge0$</span> satisfies <span class="mx" data-mg-linked-tex="\href{def.abs.en.html}{|v_n(x)|}\le K" data-mg-part-links="[{&quot;href&quot;:&quot;def.abs.en.html&quot;,&quot;target&quot;:&quot;def.abs&quot;}]">$|v_n(x)|\le K$</span> for all <span class="mx">$n$</span> and <span class="mx">$x$</span>, then <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><span class="mx">$\sum u_nv_n$</span></a> converges uniformly on <span class="mx">$X$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p><a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">Uniform convergence</a> of <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><span class="mx">$\sum u_n$</span></a> is essential in Abel&#39;s test. On a nonempty set <span class="mx">$X$</span>, take <span class="mx">$u_n=1$</span> and <span class="mx">$v_n=1$</span>. Then <span class="mx">$v_n$</span> is monotone and <a class="pn-xlink" data-xlink="def.bound" href="def.bound.en.html" title="least upper bound">uniformly bounded</a>, yet <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><span class="mx">$\sum u_nv_n$</span></a> diverges.</p><p>If only the partial sums of the original series are uniformly bounded but the monotone factors tend uniformly to zero, one can use <a class="pn-xlink" data-xlink="thm.uniform-dirichlet-test" href="thm.uniform-dirichlet-test.en.html" title="Dirichlet's test for uniform convergence">Dirichlet's test for uniform convergence</a> instead.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.power-series-uniform-on-convergence-interval">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.convergence-radius.html">收敛半径</a> <span class="plus">+</span> <a href="def.power-series.html">幂级数</a> <span class="plus">+</span> <a href="def.uniform-convergence.html">一致收敛</a> <span class="arrow">⟹</span> <a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.power-series-uniform-on-convergence-interval.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">端点处用 Abel 型估计</div>
+<div data-conclusion="thm.power-series-uniform-on-convergence-interval"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$a_n,x_0\in\mathbb R$</span>，<span class="mx" data-mg-linked-tex="I=\{x\in\href{def.real.html}{\mathbb R}:\href{def.power-series.html}{\sum_{n=0}^{\infty}a_n(x-x_0)^n}\text{ converges}\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.real.html&quot;,&quot;target&quot;:&quot;def.real&quot;},{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;}]">$I=\{x\in\mathbb R:\sum_{n=0}^{\infty}a_n(x-x_0)^n\text{ converges}\}$</span>。则该级数在任意<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭有界区间</a> <span class="mx">$[a,b]\subseteq I$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>（包括 <span class="mx">$[a,b]$</span> 含有收敛端点的情形）。</p></div></div>
+  <div class="proof"><p>对 <a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数">幂级数</a> 中以 <span class="mx">$x_0$</span> 为中心的级数，记其<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a>为 <span class="mx">$R$</span>。若 <span class="mx">$R=0$</span>，则 <span class="mx">$I=\{x_0\}$</span>，<span class="mx">$[a,b]$</span> 只能是单点，级数在该点收敛即得结论。以下 <span class="mx">$R&gt;0$</span>。</p><p>由<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径定理</a>，<span class="mx">$I$</span> 含所有 <span class="mx">$|x-x_0|&lt;R$</span> 的点且不含 <span class="mx">$|x-x_0|&gt;R$</span> 的点，故 <span class="mx">$I$</span> 是含中心 <span class="mx">$x_0$</span> 的区间（可退化为一点）。</p><p>设 <span class="mx">$b&gt;x_0$</span> 且 <span class="mx">$b\in I$</span>。令 <span class="mx">$u_n=a_n(b-x_0)^n$</span>、<span class="mx">$v_n(x)=\left((x-x_0)/(b-x_0)\right)^n$</span>（<span class="mx">$v_0=1$</span>）。常函数项级数 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum u_n$</span></a> 收敛，故在 <span class="mx">$[x_0,b]$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>；<span class="mx">$v_n$</span> 在 <span class="mx">$[x_0,b]$</span> 上以 <span class="mx">$1$</span> 为界，且对每个 <span class="mx">$x$</span> 随 <span class="mx">$n$</span> 单调不增。由 <a class="pn-xlink" data-xlink="thm.uniform-abel-dirichlet" href="thm.uniform-abel-dirichlet.html" title="一致收敛的 Abel 判别法">Abel 判别法</a>，<a class="pn-xlink" data-xlink="def.power-series" href="def.power-series.html" title="幂级数"><span class="mx">$\sum u_nv_n(x)=\sum a_n(x-x_0)^n$</span></a> 在 <span class="mx">$[x_0,b]$</span> 上一致收敛。</p><p>若某一侧端点就是 <span class="mx">$x_0$</span>，相应的子区间退化，略去即可。<span class="mx">$a&lt;x_0$</span> 时在 <span class="mx">$[a,x_0]$</span> 上用 <span class="mx">$a$</span> 代替 <span class="mx">$b$</span> 得同样结论。<span class="mx">$[a,b]$</span> 包含于这些<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭区间</a>（以及单点 <span class="mx">$\{x_0\}$</span>）的并，按 <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，给定同一个误差上界，取各区间所需起始指标的最大值即可。 ∎</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.uniform-abel-dirichlet">
+  <div class="edge-line"><span class="edge-head"><a href="lem.abel-summation.html">Abel 求和（分部求和）</a>、<a href="thm.uniform-cauchy-series.html">函数项级数一致收敛的 Cauchy 准则</a>、<a href="thm.triangle.html">三角不等式</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.uniform-abel-dirichlet.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用分部求和估计部分和尾段，再用一致 Cauchy 准则</div>
+<div data-conclusion="thm.uniform-abel-dirichlet"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 为集合，<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a>列 <span class="mx" data-mg-linked-tex="u_n,v_n:X\to\href{def.real.html}{\mathbb R}" data-mg-part-links="[{&quot;href&quot;:&quot;def.real.html&quot;,&quot;target&quot;:&quot;def.real&quot;}]">$u_n,v_n:X\to\mathbb R$</span>（<span class="mx">$n\ge1$</span>）。对每个固定的 <span class="mx">$x\in X$</span>，数列 <span class="mx">$(v_n(x))_n$</span> 单调，单调方向可以依赖于 <span class="mx">$x$</span>。 若 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum u_n$</span></a> 在 <span class="mx">$X$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，且 <span class="mx">$(v_n)$</span> <a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">一致有界</a>，即存在 <span class="mx">$K\ge0$</span> 使 <span class="mx" data-mg-linked-tex="\href{def.abs.html}{|v_n(x)|}\le K" data-mg-part-links="[{&quot;href&quot;:&quot;def.abs.html&quot;,&quot;target&quot;:&quot;def.abs&quot;}]">$|v_n(x)|\le K$</span> 对一切 <span class="mx">$n$</span> 与 <span class="mx">$x$</span> 成立，则 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum u_nv_n$</span></a> 在 <span class="mx">$X$</span> 上一致收敛。</p></div></div>
+  <div class="proof"><p>固定 <span class="mx">$n&gt;m\ge1$</span> 与 <span class="mx">$x\in X$</span>（下面省写 <span class="mx">$x$</span>），对 <span class="mx">$m\le k\le n$</span> 记 <span class="mx">$B_k=\sum_{j=m+1}^{k}u_j$</span>，<span class="mx">$B_m=0$</span>。在 <a class="pn-xlink" data-xlink="lem.abel-summation" href="lem.abel-summation.html" title="Abel 求和（分部求和）">Abel 求和（分部求和）</a> 中取 <span class="mx">$a_k=0$</span>（<span class="mx">$k\le m$</span>）、<span class="mx">$a_k=u_k$</span>（<span class="mx">$k&gt;m$</span>）、<span class="mx">$b_k=v_k$</span>，得</p><div class="mx mx-d" data-mg-linked-tex="\href{lem.abel-summation.html}{\sum_{k=m+1}^{n}u_kv_k}=B_nv_n-\sum_{k=m+1}^{n-1}B_k(v_{k+1}-v_k)." data-mg-part-links="[{&quot;href&quot;:&quot;lem.abel-summation.html&quot;,&quot;target&quot;:&quot;lem.abel-summation&quot;}]">$$\sum_{k=m+1}^{n}u_kv_k=B_nv_n-\sum_{k=m+1}^{n-1}B_k(v_{k+1}-v_k).$$</div><p>设 <span class="mx">$|B_k|\le\beta$</span>（<span class="mx">$m&lt;k\le n$</span>）。因 <span class="mx">$(v_k)$</span> 单调，各差 <span class="mx">$v_{k+1}-v_k$</span> 同号，故 <span class="mx">$\sum_{k=m+1}^{n-1}|v_{k+1}-v_k|=|v_n-v_{m+1}|$</span>。由 <a class="pn-xlink" data-xlink="thm.triangle" href="thm.triangle.html" title="三角不等式">三角不等式</a> 得</p><div class="mx mx-d">$$\Bigl|\sum_{k=m+1}^{n}u_kv_k\Bigr|\le\beta\,\bigl(|v_n|+|v_n-v_{m+1}|\bigr)\le\beta\,\bigl(2|v_n|+|v_{m+1}|\bigr).$$</div><p>给定容许误差 <span class="mx">$\eta&gt;0$</span>，取 <span class="mx">$\varepsilon=\eta/(1+3K)$</span>。由 <a class="pn-xlink" data-xlink="thm.uniform-cauchy-series" href="thm.uniform-cauchy-series.html" title="函数项级数一致收敛的 Cauchy 准则">函数项级数一致收敛的 Cauchy 准则</a>，存在 <span class="mx">$N$</span> 使 <span class="mx">$k&gt;m\ge N$</span> 时对一切 <span class="mx">$x$</span> 有 <span class="mx">$|B_k|&lt;\varepsilon$</span>。取 <span class="mx">$\beta=\varepsilon$</span>，上式右端不超过 <span class="mx">$3K\varepsilon$</span>。</p><p>远段和的绝对值不超过 <span class="mx">$3K\varepsilon&lt;\eta$</span>（包括 <span class="mx">$K=0$</span>），常数与 <span class="mx">$n,m,x$</span> 无关。再由 <a class="pn-xlink" data-xlink="thm.uniform-cauchy-series" href="thm.uniform-cauchy-series.html" title="函数项级数一致收敛的 Cauchy 准则">函数项级数一致收敛的 Cauchy 准则</a>，<span class="mx">$\sum u_nv_n$</span> 在 <span class="mx">$X$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.u36-real-uniform-abel-dirichlet">
+  <div class="edge-line"><span class="edge-head"><a href="def.real.html">实数系 ℝ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两组<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">函数</a>均取<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>值，单调性按实数次序理解。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.uniform-convergence-uniform-abel-dirichlet">
+  <div class="edge-line"><span class="edge-head"><a href="def.uniform-convergence.html">一致收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Abel 判别法的前提和结论均使用<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.series-uniform-abel-dirichlet">
+  <div class="edge-line"><span class="edge-head"><a href="def.series.html">级数收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原级数和乘积项级数均以部分和定义其收敛。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-abel-bound">
+  <div class="edge-line"><span class="edge-head"><a href="def.bound.html">界与确界</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单调因子的绝对值有共同上界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-abel-abs">
+  <div class="edge-line"><span class="edge-head"><a href="def.abs.html">绝对值 |x|</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对实值因子的绝对值统一控制。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-abel-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.number-function.html">函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从任意集合到<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>的<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">函数</a>列。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>V. A. Zorich, Mathematical Analysis II, §16.2, Proposition 3, p. 377（两组充分条件，原书允许第一因子为复值函数。这里对尾和直接作分部求和估计）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">46 个</span></h2><ul class="sibs"><li><a href="def.formal-power-series.html">形式幂级数</a><span class="lay">layer 8</span></li><li><a href="prop.formal-series-laws.html">形式幂级数的运算</a><span class="lay">layer 9</span></li><li><a href="thm.lagrange-inversion.html">Lagrange 反演公式</a><span class="lay">layer 18</span></li><li><a href="def.pointwise-convergence.html">逐点收敛</a><span class="lay">layer 21</span></li><li><a href="def.power-series.html">幂级数</a><span class="lay">layer 22</span></li><li><a href="def.uniform-convergence.html">一致收敛</a><span class="lay">layer 22</span></li><li><a href="def.absolute-uniform-convergence.html">绝对一致收敛</a><span class="lay">layer 23</span></li><li><a href="def.compact-interval-uniform-convergence.html">内闭一致收敛</a><span class="lay">layer 23</span></li><li><a href="def.exp-function.html">指数函数</a><span class="lay">layer 23</span></li><li><a href="def.trig-function.html">正弦与余弦</a><span class="lay">layer 23</span></li><li><a href="def.uniform-cauchy.html">一致 Cauchy 列</a><span class="lay">layer 23</span></li><li><a href="thm.dini.html">Dini 定理</a><span class="lay">layer 23</span></li><li><a href="thm.uniform-limit-continuous.html">一致收敛保连续</a><span class="lay">layer 23</span></li><li><a href="def.log-function.html">对数函数与 e</a><span class="lay">layer 24</span></li><li><a href="def.pi.html">圆周率 π</a><span class="lay">layer 24</span></li><li><a href="prop.uniform-sup-criterion.html">一致收敛与一致 Cauchy 的上确界判据</a><span class="lay">layer 24</span></li><li><a href="thm.uniform-limit-integral.html">积分与极限交换</a><span class="lay">layer 27</span></li><li><a href="thm.convergence-radius.html">收敛半径</a><span class="lay">layer 28</span></li><li><a href="lem.power-series-calculus-radius.html">幂级数逐项微分与积分的半径不变性</a><span class="lay">layer 29</span></li><li><a href="prop.trig-series-radius.html">正弦与余弦的收敛半径</a><span class="lay">layer 29</span></li><li><a href="prop.uniform-cauchy-criterion.html">实值函数列的一致 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.uniform-cauchy-series.html">函数项级数一致收敛的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a><span class="lay">layer 30</span></li><li><a href="prop.exp-convergence.html">指数级数在全平面绝对收敛</a><span class="lay">layer 30</span></li><li><a href="prop.weierstrass-m-test.html">Weierstrass 判别法</a><span class="lay">layer 30</span></li><li><a href="ex.continuous-nowhere-differentiable-base4.html">处处不可导的连续函数</a><span class="lay">layer 31</span></li><li><a href="lem.abel-means-bounded-partial-sums.html">Abel 平均有界时的部分和有界性</a><span class="lay">layer 31</span></li><li><a href="thm.abel-endpoint.html">Abel 第二定理</a><span class="lay">layer 31</span></li><li><a href="thm.complex-power-series-derivative.html">复幂级数的逐项求导</a><span class="lay">layer 31</span></li><li><a href="thm.euler-formula.html">Euler 公式</a><span class="lay">layer 31</span></li><li><a href="thm.radius-ratio-bounds.html">收敛半径的比值上下界</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-dirichlet-test.html">一致收敛的 Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-limit-derivative.html">导数与极限交换</a><span class="lay">layer 31</span></li><li><a href="prop.exp-properties.html">指数函数的加法公式与复导数</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-analytic.html">幂级数的逐项运算</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a><span class="lay">layer 32</span></li><li><a href="cor.power-series-integral-at-convergent-endpoints.html">含收敛端点的幂级数逐项积分</a><span class="lay">layer 33</span></li><li><a href="prop.exp-real-range.html">实指数函数的单调性与值域</a><span class="lay">layer 33</span></li><li><a href="prop.power-series-endpoint-derivative.html">导数级数在端点收敛时的单侧导数</a><span class="lay">layer 33</span></li><li><a href="prop.trig-derivatives.html">正弦与余弦的复导数</a><span class="lay">layer 33</span></li><li><a href="prop.log-properties.html">实对数的乘积公式与导数</a><span class="lay">layer 34</span></li><li><a href="prop.pi-exists.html">余弦的首个正零点</a><span class="lay">layer 34</span></li><li><a href="cor.abel-alternating-harmonic.html">交错调和级数的和</a><span class="lay">layer 35</span></li><li><a href="prop.trig-period.html">正弦、余弦的周期与 Euler 恒等式</a><span class="lay">layer 35</span></li><li><a href="prop.sine-harmonic-series-local-uniform.html">正弦调和级数的内闭一致收敛</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.uniform-abel-dirichlet">在星图里打开「一致收敛的 Abel 判别法」</a>　·　
+      <a href="../browse/analysis.uniform.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.uniform-abel-dirichlet.md">Markdown 原文</a>　·　
+      <a href="thm.uniform-abel-dirichlet.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.uniform-abel-dirichlet</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

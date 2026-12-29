@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把两个代数元放进同一个有限扩张 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有限扩张的刻画 ⟹ 代数元对四则运算封闭。因为 α,β 都在 F 上代数，由有限扩张的刻画， F(α,β)/F 是有限扩张。由同一刻画，它也是代数扩张。所列四则运算的结果都属于域 F(α,β) ，其中除法要求 β≠0 ，故它们都在 F 上代数。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mg4h1-algebraic-elements-closed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.field-extensions.html#proofs">域扩张与极小多项式</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-algebraic-elements-closed</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-algebraic-elements-closed</code></p>
+  <h1>把两个代数元放进同一个有限扩张</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a> <span class="op">⟹</span> <a href="../nodes/cor.algebraic-elements-closed.html">代数元对四则运算封闭</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a> <span class="an-en" lang="en">Characterization of finite field extensions</span> <code>thm.finite-extension-characterization</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 是<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">域扩张</a>。下列条件等价。</p><ol><li value="1"><a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$[K:F]&lt;\infty$</span></a>。</li><li value="2"><span class="mx">$K/F$</span> 是<a class="pn-xlink" data-xlink="def.algebraic-extension" href="../nodes/def.algebraic-extension.html" title="代数扩张">代数扩张</a>，且 <span class="mx">$K$</span> 作为域在 <span class="mx">$F$</span> 上<a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域">有限生成</a>。</li><li value="3">存在有限多个在 <span class="mx">$F$</span> 上<a class="pn-xlink" data-xlink="def.algebraic-element" href="../nodes/def.algebraic-element.html" title="代数元与超越元">代数的元素</a> <span class="mx">$\alpha_1,\ldots,\alpha_n$</span>，使 <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域"><span class="mx">$K=F(\alpha_1,\ldots,\alpha_n)$</span></a>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.algebraic-elements-closed.html">代数元对四则运算封闭</a> <span class="an-en" lang="en">Algebraic elements are closed under field operations</span> <code>cor.algebraic-elements-closed</code>
+  <div class="an-stm"><div data-conclusion="cor.algebraic-elements-closed"><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 为<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">域扩张</a>，<span class="mx">$\alpha,\beta\in K$</span> 在 <span class="mx">$F$</span> 上<a class="pn-xlink" data-xlink="def.algebraic-element" href="../nodes/def.algebraic-element.html" title="代数元与超越元">代数</a>。则 <span class="mx">$\alpha\pm\beta,\alpha\beta$</span> 在 <span class="mx">$F$</span> 上代数；若 <span class="mx">$\beta\ne0$</span>，则 <span class="mx">$\alpha/\beta$</span> 亦在 <span class="mx">$F$</span> 上代数。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="cor.algebraic-elements-closed"><strong>Conclusion</strong><div lang="en"><p>Let <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.en.html" title="field extension"><span class="mx">$K/F$</span></a> be a field extension and let <span class="mx">$\alpha,\beta\in K$</span> be algebraic over <span class="mx">$F$</span>. Then <span class="mx">$\alpha\pm\beta,\alpha\beta$</span> are algebraic over <span class="mx">$F$</span>; if <span class="mx">$\beta\ne0$</span>, then <span class="mx">$\alpha/\beta$</span> is also algebraic over <span class="mx">$F$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Placing two algebraic elements in a common finite extension</h3><div class="proof" lang="en"><p>Since <span class="mx">$\alpha,\beta$</span> are both <a class="pn-xlink" data-xlink="def.algebraic-element" href="../nodes/def.algebraic-element.en.html" title="algebraic element">algebraic over</a> <span class="mx">$F$</span>, the <a class="pn-xlink" data-xlink="thm.finite-extension-characterization" href="../nodes/thm.finite-extension-characterization.en.html" title="Characterization of finite field extensions">characterization of finite extensions</a> implies that <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.en.html" title="field extension"><span class="mx">$F(\alpha,\beta)/F$</span></a> is finite. By the same characterization it is algebraic. All four operations give elements of the field <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.en.html" title="Field generated by elements"><span class="mx">$F(\alpha,\beta)$</span></a>, with division requiring <span class="mx">$\beta\ne0$</span>, so their results are algebraic over <span class="mx">$F$</span>.</p></div><div class="proof" lang="en"><p>In a common extension field, the sum, difference, product and quotient (with nonzero divisor) of two elements <a class="pn-xlink" data-xlink="def.algebraic-element" href="../nodes/def.algebraic-element.en.html" title="algebraic element">algebraic over</a> <span class="mx">$F$</span> are again algebraic over <span class="mx">$F$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>因为 <span class="mx">$\alpha,\beta$</span> 都在 <span class="mx">$F$</span> 上<a class="pn-xlink" data-xlink="def.algebraic-element" href="../nodes/def.algebraic-element.html" title="代数元与超越元">代数</a>，由<a class="pn-xlink" data-xlink="thm.finite-extension-characterization" href="../nodes/thm.finite-extension-characterization.html" title="有限扩张的刻画">有限扩张的刻画</a>，<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$F(\alpha,\beta)/F$</span></a> 是<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">有限扩张</a>。由同一刻画，它也是<a class="pn-xlink" data-xlink="def.algebraic-extension" href="../nodes/def.algebraic-extension.html" title="代数扩张">代数扩张</a>。所列四则运算的结果都属于域 <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域"><span class="mx">$F(\alpha,\beta)$</span></a>，其中除法要求 <span class="mx">$\beta\ne0$</span>，故它们都在 <span class="mx">$F$</span> 上代数。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>同一扩域中，两个在 <span class="mx">$F$</span> 上<a class="pn-xlink" data-xlink="def.algebraic-element" href="../nodes/def.algebraic-element.html" title="代数元与超越元">代数</a>的元素的和、差、积与商（除数非零）仍在 <span class="mx">$F$</span> 上代数。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-algebraic-elements-closed">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.algebraic-elements-closed.html#e-imp.mg4h1-algebraic-elements-closed">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.field-extensions.html#proofs">域扩张与极小多项式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-algebraic-elements-closed.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

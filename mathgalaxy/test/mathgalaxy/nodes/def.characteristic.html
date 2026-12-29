@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>域的特征：1 加多少次回到 0（Characteristic of a Field） · 数学星图 MathGalaxy</title>
+<meta name="description" content="域 K 的特征是使 n·1K=0 的最小正整数 n 。若不存在这样的正整数，则规定特征为零。记为 charK 。由 1K 生成的最小子域称为 K 的素域。 · English: Characteristic of a Field">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.characteristic.html">
+<link rel="alternate" type="text/markdown" href="def.characteristic.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.characteristic.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.characteristic.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.characteristic.html">
+<link rel="alternate" hreflang="x-default" href="def.characteristic.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="域的特征：1 加多少次回到 0（Characteristic of a Field） · 数学星图 MathGalaxy">
+<meta property="og:description" content="域 K 的特征是使 n·1K=0 的最小正整数 n 。若不存在这样的正整数，则规定特征为零。记为 charK 。由 1K 生成的最小子域称为 K 的素域。 · English: Characteristic of a Field">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.characteristic.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.characteristic.html#concept","name":"域的特征","alternateName":"Characteristic of a Field","description":"域 K 的特征是使 n·1K=0 的最小正整数 n 。若不存在这样的正整数，则规定特征为零。记为 charK 。由 1K 生成的最小子域称为 K 的素域。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.characteristic.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.characteristic","keywords":"定义, 代数, 域, 特征, 素域"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"环、理想与局部化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html"},{"@type":"ListItem","position":4,"name":"域的特征","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.characteristic.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html">环、理想与局部化</a><span class="sep">›</span><span aria-current="page">域的特征</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.characteristic.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>域的特征<span class="en" lang="en">Characteristic of a Field</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.characteristic">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.characteristic.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">域的特征：<span class="mx">$1$</span> 加多少次回到 <span class="mx">$0$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 8</li><li>抽象代数</li><li>环、理想与局部化</li></ul>
+    <p class="idline"><code>def.characteristic</code> · 定义 · 代数 · 域 · 特征 · 素域</p>
+    <p class="aka"><span class="aka-k">又称</span>域的特征<span class="aka-s">·</span>素域<span class="aka-s">·</span>prime field</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>域 <span class="mx">$K$</span> 的<strong>特征</strong>是使 <span class="mx">$n\cdot1_K=0$</span> 的最小正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>。若不存在这样的正整数，则规定特征为零。记为 <span class="mx">$\operatorname{char}K$</span>。由 <span class="mx">$1_K$</span> 生成的最小子域称为 <span class="mx">$K$</span> 的<strong>素域</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.prime-subfield.html">域的特征与素域分类</a></section>
+<section class="sec notes"><h2>说明</h2><p>域的特征和元素个数是不同的量。例如<a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.html" title="有限域">四元域</a>的特征是二。素域的分类见 <a class="pn-xlink" data-xlink="prop.prime-subfield" href="prop.prime-subfield.html" title="域的特征与素域分类">域的特征与素域分类</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>For a field <span class="mx">$K$</span>, the <strong>characteristic</strong> is the least positive solution of <span class="mx">$n\cdot1_K=0$</span>, that is, the least such <span class="mx">$n$</span>. If there is no such positive integer, the characteristic is defined to be zero. It is denoted by <span class="mx">$\operatorname{char}K$</span>. The smallest subfield generated by <span class="mx">$1_K$</span> is called the <strong>prime field</strong> of <span class="mx">$K$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The characteristic of a field and its number of elements are different quantities. For example, the <a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.en.html" title="Finite field">field with four elements</a> has characteristic two. For the classification of prime fields, see <a class="pn-xlink" data-xlink="prop.prime-subfield" href="prop.prime-subfield.en.html" title="prime subfields">prime subfields</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.prime-subfield">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.int-division.html">整数的带余除法</a> <span class="plus">+</span> <a href="prop.zmodn-field.html">剩余类环的域判据</a> <span class="plus">+</span> <a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a> <span class="plus">+</span> <a href="prop.field-domain.html">域是整环</a> <span class="plus">+</span> <a href="def.ring-hom.html">环同态</a> <span class="arrow">⟹</span> <a href="prop.prime-subfield.html">域的特征与素域分类</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.prime-subfield.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由单位元的整数倍确定最小子域</div>
+<div data-conclusion="prop.prime-subfield"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 是域。映射 <span class="mx" data-mg-linked-tex="\iota:\href{def.int.html}{\mathbb Z}\to K,\ n\mapsto n\cdot1_K" data-mg-part-links="[{&quot;href&quot;:&quot;def.int.html&quot;,&quot;target&quot;:&quot;def.int&quot;}]">$\iota:\mathbb Z\to K,\ n\mapsto n\cdot1_K$</span> 是唯一的保幺<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>。若<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为零，核为零且<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">素域</a>同构于 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a>。否则特征必为<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>，核为 <span class="mx" data-mg-linked-tex="p\href{def.int.html}{\mathbb Z}" data-mg-part-links="[{&quot;href&quot;:&quot;def.int.html&quot;,&quot;target&quot;:&quot;def.int&quot;}]">$p\mathbb Z$</span>，素域同构于 <a class="pn-xlink" data-xlink="prop.zmodn-field" href="prop.zmodn-field.html" title="剩余类环的域判据"><span class="mx">$\mathbb F_p$</span></a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>倍的加法与分配律给出 <span class="mx">$\iota(m+n)=\iota(m)+\iota(n)$</span> 和 <span class="mx">$\iota(mn)=\iota(m)\iota(n)$</span>。保幺性指定了 <span class="mx">$1$</span> 的像，从而指定了全部整数的像。任何子域都包含这些像。</p><p>按 <a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>，若<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为零，核不含正整数，取相反数可知也不含负整数。由<a class="pn-xlink" data-xlink="prop.fraction-field-universal" href="prop.fraction-field-universal.html" title="分式域的构造与泛性质">分式域的泛性质</a>，<span class="mx">$\iota$</span> 延拓为 <span class="mx">$\mathbb Q\hookrightarrow K$</span>。其像中的每个元素都是两个整数的像之商，因而在任何子域中。</p><p>若特征为 <span class="mx">$p&gt;0$</span>，则 <span class="mx">$p&gt;1$</span>。若 <span class="mx">$p=ab$</span> 且 <span class="mx">$1&lt;a,b&lt;p$</span>，则由最小性，<span class="mx">$\iota(a),\iota(b)$</span> 非零而乘积为零，与<a class="pn-xlink" data-xlink="prop.field-domain" href="prop.field-domain.html" title="域是整环">域是整环</a>矛盾。故 <span class="mx">$p$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>。由<a class="pn-xlink" data-xlink="thm.int-division" href="thm.int-division.html" title="整数的带余除法">整数带余除法</a>，写 <a class="pn-xlink" data-xlink="thm.int-division" href="thm.int-division.html" title="整数的带余除法"><span class="mx">$m=qp+r$</span></a>，<span class="mx">$0\le r&lt;p$</span>，则 <span class="mx">$\iota(m)=\iota(r)$</span>，由最小性这恰在 <span class="mx">$r=0$</span> 时为零。因此模 <span class="mx">$p$</span> 的剩余类恰与像一一对应，由<a class="pn-xlink" data-xlink="prop.zmodn-field" href="prop.zmodn-field.html" title="剩余类环的域判据">剩余类环成域判据</a>，这个像是子域，故为<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">素域</a>。</p></div>
+  <div class="edge-note"><p>对域 <span class="mx">$K$</span>，<span class="mx">$\iota(n)=n\cdot1_K$</span> 是从<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>环到 <span class="mx">$K$</span> 的唯一保幺<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>。<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为零时核为零，<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">素域</a>同构于 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a>。特征非零时它是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>，核为 <span class="mx" data-mg-linked-tex="p\href{def.int.html}{\mathbb Z}" data-mg-part-links="[{&quot;href&quot;:&quot;def.int.html&quot;,&quot;target&quot;:&quot;def.int&quot;}]">$p\mathbb Z$</span>，素域同构于 <a class="pn-xlink" data-xlink="prop.zmodn-field" href="prop.zmodn-field.html" title="剩余类环的域判据"><span class="mx">$\mathbb F_p$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fixed-space-dimension">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="cor.idempotent-diagonal.html">幂等算子的对角形</a> <span class="plus">+</span> <a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a> <span class="plus">+</span> <a href="def.group-representation.html">有限群表示</a> <span class="plus">+</span> <a href="def.group-character.html">群特征标</a> <span class="plus">+</span> <a href="def.character-inner-product.html">特征标配对</a> <span class="plus">+</span> <a href="def.invariant-functor.html">不变量函子</a> <span class="arrow">⟹</span> <a href="lem.fixed-space-dimension.html">不动点维数与特征标</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.fixed-space-dimension.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对群作用取平均得到幂等投影</div>
+<div data-conclusion="lem.fixed-space-dimension"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">有限群</a>，<span class="mx">$F$</span> 为满足 <span class="mx">$|G|\cdot1_F\ne0$</span> 的<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<span class="mx">$(V,\rho)$</span> 是 <span class="mx">$G$</span> 在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.group-representation" href="def.group-representation.html" title="有限群表示">有限维表示</a>，记<a class="pn-xlink" data-xlink="def.group-character" href="def.group-character.html" title="群特征标">特征标</a>为 <span class="mx">$\chi_\rho$</span>，<a class="pn-xlink" data-xlink="def.invariant-functor" href="def.invariant-functor.html" title="不变量函子">不动子空间</a>为 <span class="mx" data-mg-linked-tex="\href{def.invariant-functor.html}{V^G}=\{v\in V:\rho(g)v=v\quad\forall g\in G\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.invariant-functor.html&quot;,&quot;target&quot;:&quot;def.invariant-functor&quot;}]">$V^G=\{v\in V:\rho(g)v=v\quad\forall g\in G\}$</span>，<span class="mx">$\mathbf 1$</span> 是常值函数 <span class="mx">$g\mapsto1$</span>。则在 <span class="mx">$F$</span> 中</p><div class="mx mx-d" data-mg-linked-tex="(\href{thm.dimension.html}{\dim_F V^G})\cdot 1_F=\href{def.character-inner-product.html}{\langle\chi_\rho,\mathbf 1\rangle} ." data-mg-part-links="[{&quot;href&quot;:&quot;thm.dimension.html&quot;,&quot;target&quot;:&quot;thm.dimension&quot;},{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$$(\dim_F V^G)\cdot 1_F=\langle\chi_\rho,\mathbf 1\rangle .$$</div><p>特别地，<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征"><span class="mx">$\operatorname{char}F=0$</span></a> 时 <span class="mx" data-mg-linked-tex="\dim_F \href{def.invariant-functor.html}{V^G}=\href{def.character-inner-product.html}{\langle\chi_\rho,\mathbf 1\rangle}" data-mg-part-links="[{&quot;href&quot;:&quot;def.invariant-functor.html&quot;,&quot;target&quot;:&quot;def.invariant-functor&quot;},{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$\dim_F V^G=\langle\chi_\rho,\mathbf 1\rangle$</span>。</p></div></div>
+  <div class="proof"><p>令 <span class="mx">$P=|G|^{-1}\sum_{g\in G}\rho(g)$</span>。任取 <span class="mx">$h\in G$</span>，左乘 <span class="mx">$h$</span> 置换全体求和指标，所以 <span class="mx">$\rho(h)P=|G|^{-1}\sum_g\rho(hg)=P$</span>。因此像包含在<a class="pn-xlink" data-xlink="def.invariant-functor" href="def.invariant-functor.html" title="不变量函子">不动子空间</a> <span class="mx">$V^G$</span> 中。对 <span class="mx">$v\in V^G$</span>，每项 <span class="mx">$\rho(g)v=v$</span>，故 <span class="mx">$Pv=v$</span>。这同时证明 <span class="mx" data-mg-linked-tex="\href{def.image-vs.html}{\operatorname{im}P}=\href{def.invariant-functor.html}{V^G}" data-mg-part-links="[{&quot;href&quot;:&quot;def.image-vs.html&quot;,&quot;target&quot;:&quot;def.image-vs&quot;},{&quot;href&quot;:&quot;def.invariant-functor.html&quot;,&quot;target&quot;:&quot;def.invariant-functor&quot;}]">$\operatorname{im}P=V^G$</span> 及 <span class="mx">$P^2=P$</span>。</p><p>由<a class="pn-xlink" data-xlink="cor.idempotent-diagonal" href="cor.idempotent-diagonal.html" title="幂等算子的对角形">幂等算子的对角形</a>和<a class="pn-xlink" data-xlink="prop.trace-basic" href="prop.trace-basic.html" title="迹的线性、循环性与相似不变性">迹的线性</a>，</p><div class="mx mx-d" data-mg-linked-tex="(\href{thm.dimension.html}{\dim_F V^G})\cdot1_F=\href{def.trace.html}{\operatorname{tr}P}=\frac1{|G|}\sum_{g\in G}\href{def.group-character.html}{\chi_V(g)}=\href{def.character-inner-product.html}{\langle\chi_V,\mathbf 1\rangle}." data-mg-part-links="[{&quot;href&quot;:&quot;thm.dimension.html&quot;,&quot;target&quot;:&quot;thm.dimension&quot;},{&quot;href&quot;:&quot;def.trace.html&quot;,&quot;target&quot;:&quot;def.trace&quot;},{&quot;href&quot;:&quot;def.group-character.html&quot;,&quot;target&quot;:&quot;def.group-character&quot;},{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$$(\dim_F V^G)\cdot1_F=\operatorname{tr}P=\frac1{|G|}\sum_{g\in G}\chi_V(g)=\langle\chi_V,\mathbf 1\rangle.$$</div><p><a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征零</a>时<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>到域的自然映射单射，因而可以读出整数维数。</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$G$</span> 为有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 为满足 <span class="mx">$|G|\cdot1_F\ne0$</span> 的域，<span class="mx">$(V,\rho)$</span> 是 <span class="mx">$G$</span> 在 <span class="mx">$F$</span> 上的有限维表示，记特征标为 <span class="mx">$\chi_\rho$</span>，<a class="pn-xlink" data-xlink="def.invariant-functor" href="def.invariant-functor.html" title="不变量函子">不动子空间</a>为 <span class="mx" data-mg-linked-tex="\href{def.invariant-functor.html}{V^G}=\{v\in V:\rho(g)v=v\quad\forall g\in G\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.invariant-functor.html&quot;,&quot;target&quot;:&quot;def.invariant-functor&quot;}]">$V^G=\{v\in V:\rho(g)v=v\quad\forall g\in G\}$</span>，<span class="mx">$\mathbf 1$</span> 是常值函数 <span class="mx">$g\mapsto1$</span>。则在 <span class="mx">$F$</span> 中</p><div class="mx mx-d" data-mg-linked-tex="(\href{thm.dimension.html}{\dim_F V^G})\cdot 1_F=\href{def.character-inner-product.html}{\langle\chi_\rho,\mathbf 1\rangle} ." data-mg-part-links="[{&quot;href&quot;:&quot;thm.dimension.html&quot;,&quot;target&quot;:&quot;thm.dimension&quot;},{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$$(\dim_F V^G)\cdot 1_F=\langle\chi_\rho,\mathbf 1\rangle .$$</div><p>特别地，<span class="mx">$\operatorname{char}F=0$</span> 时 <span class="mx" data-mg-linked-tex="\dim_F \href{def.invariant-functor.html}{V^G}=\href{def.character-inner-product.html}{\langle\chi_\rho,\mathbf 1\rangle}" data-mg-part-links="[{&quot;href&quot;:&quot;def.invariant-functor.html&quot;,&quot;target&quot;:&quot;def.invariant-functor&quot;},{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$\dim_F V^G=\langle\chi_\rho,\mathbf 1\rangle$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.character-multiplicity">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.character-orthogonality.html">不可约特征标的正交性</a> <span class="plus">+</span> <a href="prop.character-operations.html">特征标的运算</a> <span class="plus">+</span> <a href="def.character-inner-product.html">特征标配对</a> <span class="arrow">⟹</span> <a href="cor.character-multiplicity.html">重数与特征标配对</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.character-multiplicity.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按直和展开并用不可约特征标正交性</div>
+<div data-conclusion="cor.character-multiplicity"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 是有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 为<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<span class="mx">$|G|\cdot1_F\ne0$</span>，<span class="mx">$F$</span> 代数闭，<span class="mx">$V$</span> 是有限维<a class="pn-xlink" data-xlink="def.semisimple-representation" href="def.semisimple-representation.html" title="半单表示">半单表示</a>，<span class="mx" data-mg-linked-tex="V\cong\href{def.direct-sum-representation.html}{\bigoplus_i n_iV_i}" data-mg-part-links="[{&quot;href&quot;:&quot;def.direct-sum-representation.html&quot;,&quot;target&quot;:&quot;def.direct-sum-representation&quot;}]">$V\cong\bigoplus_i n_iV_i$</span>，其中 <span class="mx">$V_i$</span> 两两不同构<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约</a>。则在 <span class="mx">$F$</span> 中 <span class="mx" data-mg-linked-tex="n_i\cdot1_F=\href{def.character-inner-product.html}{\langle\chi_V,\chi_{V_i}\rangle}" data-mg-part-links="[{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$n_i\cdot1_F=\langle\chi_V,\chi_{V_i}\rangle$</span>；<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征"><span class="mx">$\operatorname{char}F=0$</span></a> 时即 <span class="mx" data-mg-linked-tex="n_i=\href{def.character-inner-product.html}{\langle\chi_V,\chi_{V_i}\rangle}" data-mg-part-links="[{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$n_i=\langle\chi_V,\chi_{V_i}\rangle$</span>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.character-operations" href="prop.character-operations.html" title="特征标的运算">直和的特征标公式</a>，<span class="mx">$\chi_V=\sum_j(n_j\cdot1_F)\chi_{V_j}$</span>。与 <a class="pn-xlink" data-xlink="def.group-character" href="def.group-character.html" title="群特征标"><span class="mx">$\chi_{V_i}$</span></a> <a class="pn-xlink" data-xlink="def.character-inner-product" href="def.character-inner-product.html" title="特征标配对">配对</a>，利用双线性得到</p><div class="mx mx-d">$$\langle\chi_V,\chi_{V_i}\rangle=\sum_j (n_j\cdot1_F)\langle\chi_{V_j},\chi_{V_i}\rangle.$$</div><p>由<a class="pn-xlink" data-xlink="thm.character-orthogonality" href="thm.character-orthogonality.html" title="不可约特征标的正交性">不可约特征标的正交性</a>，<span class="mx">$j\ne i$</span> 时对应项为零，<span class="mx">$j=i$</span> 时配对为一。于是右端只剩 <span class="mx">$n_i\cdot1_F$</span>。<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征零</a>时这唯一确定<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n_i$</span>。</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$G$</span> 是有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 为域，<span class="mx">$|G|\cdot1_F\ne0$</span>，<span class="mx">$F$</span> 代数闭，<span class="mx">$V$</span> 是有限维<a class="pn-xlink" data-xlink="def.semisimple-representation" href="def.semisimple-representation.html" title="半单表示">半单表示</a>，<span class="mx" data-mg-linked-tex="V\cong\href{def.direct-sum-representation.html}{\bigoplus_i n_iV_i}" data-mg-part-links="[{&quot;href&quot;:&quot;def.direct-sum-representation.html&quot;,&quot;target&quot;:&quot;def.direct-sum-representation&quot;}]">$V\cong\bigoplus_i n_iV_i$</span>，其中 <span class="mx">$V_i$</span> 两两不同构不可约。则在 <span class="mx">$F$</span> 中 <span class="mx" data-mg-linked-tex="n_i\cdot1_F=\href{def.character-inner-product.html}{\langle\chi_V,\chi_{V_i}\rangle}" data-mg-part-links="[{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$n_i\cdot1_F=\langle\chi_V,\chi_{V_i}\rangle$</span>；<span class="mx">$\operatorname{char}F=0$</span> 时即 <span class="mx" data-mg-linked-tex="n_i=\href{def.character-inner-product.html}{\langle\chi_V,\chi_{V_i}\rangle}" data-mg-part-links="[{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$n_i=\langle\chi_V,\chi_{V_i}\rangle$</span>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.field-category-limits">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.field-hom-injective.html">保单位域同态为单射</a> <span class="plus">+</span> <a href="def.product.html">积 / 余积</a> <span class="plus">+</span> <a href="def.final-initial.html">终对象 / 始对象</a> <span class="plus">+</span> <a href="def.equalizer.html">等化子</a> <span class="arrow">⟹</span> <a href="prop.field-category-limits.html">域范畴中的特征障碍与等化子</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.field-category-limits.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">域范畴中的特征障碍与等化子</div>
+<div data-conclusion="prop.field-category-limits"><strong>结论</strong><div lang="zh-CN"><p>保幺<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同态</a>保持<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>。不同特征的两个域没有<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">积</a>或<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">余积</a>，<a class="pn-xlink" data-xlink="def.category-of-fields" href="def.category-of-fields.html" title="域范畴">域范畴</a>也没有<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">始对象</a>或<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">终对象</a>。任意平行域同态 <span class="mx">$f,g:K\rightrightarrows L$</span> 的<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>为子域 <span class="mx">$\{x\in K:f(x)=g(x)\}$</span> 的含入。这里子域指沿用 <span class="mx">$K$</span> 的运算而自身构成域的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$u:K\to L$</span> 是<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同态</a>，由其<a class="pn-xlink" data-xlink="lem.field-hom-injective" href="lem.field-hom-injective.html" title="保单位域同态为单射">单射性</a>及 <span class="mx">$u(n1_K)=n1_L$</span>，两域中使 <span class="mx">$n1=0$</span> 的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>完全相同。故同态两端的<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>相同。若两域特征不同，则没有公共源域或公共靶域，连积锥或<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">余积</a>余锥都不存在。对 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 与 <span class="mx">$\mathbb F_2$</span> 应用此论证，还排除了<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">始对象</a>与<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">终对象</a>。</p><p>等值集合含 <span class="mx">$0,1$</span>，且对减法和乘法封闭。若 <span class="mx">$x$</span> 非零且 <span class="mx">$f(x)=g(x)$</span>，则二者的共同值非零，于是 <span class="mx">$f(x^{-1})=f(x)^{-1}=g(x^{-1})$</span>。故等值集合是子域，记为 <span class="mx">$E$</span>。若 <span class="mx">$h:T\to K$</span> 满足 <span class="mx">$fh=gh$</span>，则其像落在 <span class="mx">$E$</span> 中，限制陪域得到域同态 <span class="mx">$T\to E$</span>，再复合含入就得到 <span class="mx">$h$</span>。含入是单射，故这种分解唯一。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.archimedean-prime-field">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.absolute-value.html">域上的绝对值</a> <span class="plus">+</span> <a href="def.nonarch-absolute-value.html">非 Archimedes 绝对值</a> <span class="plus">+</span> <a href="thm.binomial.html">二项式定理</a> <span class="plus">+</span> <a href="thm.int-division.html">整数的带余除法</a> <span class="plus">+</span> <a href="prop.prime-subfield.html">域的特征与素域分类</a> <span class="plus">+</span> <a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="plus">+</span> <a href="thm.induction.html">归纳原理与递推定义</a> <span class="plus">+</span> <a href="thm.nth-root.html">n 次方根</a> <span class="plus">+</span> <a href="prop.real-power-laws.html">实指数幂的良定义性与加法律</a> <span class="plus">+</span> <a href="def.log-function.html">对数函数与 e</a> <span class="plus">+</span> <a href="prop.log-properties.html">实对数的乘积公式与导数</a> <span class="plus">+</span> <a href="prop.exp-real-range.html">实指数函数的单调性与值域</a> <span class="arrow">⟹</span> <a href="prop.archimedean-prime-field.html">Archimedes 绝对值在素域上的限制</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">13 前提</span><a class="edge-perma" href="../proofs/imp.archimedean-prime-field.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用二项式估计排除有界情形，再比较两种进位制</div>
+<div data-conclusion="prop.archimedean-prime-field"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F$</span> 是带<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">绝对值</a> <span class="mx">$|\cdot|$</span> 的域，且<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">强三角不等式</a>不成立。则 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为零。将其<a class="pn-xlink" data-xlink="prop.prime-subfield" href="prop.prime-subfield.html" title="域的特征与素域分类">素域</a>与 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 等同后，存在唯一 <span class="mx">$\theta\in(0,1]$</span> 使得对所有 <span class="mx">$r\in\mathbb Q$</span> 都有</p><div class="mx mx-d">$$|r|=|r|_{\mathrm{usual}}^\theta.$$</div></div></div>
+  <div class="proof"><p>假设每个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>在 <span class="mx">$F$</span> 中的像的<a class="pn-xlink" data-xlink="def.absolute-value" href="def.absolute-value.html" title="域上的绝对值">绝对值</a>都不超过 <span class="mx">$1$</span>。于是由 <a class="pn-xlink" data-xlink="thm.binomial" href="thm.binomial.html" title="二项式定理">二项式定理</a> 得到的二项式展开的每个系数也有此界，故对任意正整数 <span class="mx">$M$</span>，</p><div class="mx mx-d">$$|x+y|^M\le(M+1)\max(|x|,|y|)^M.$$</div><p>由 <a class="pn-xlink" data-xlink="thm.nth-root" href="thm.nth-root.html" title="n 次方根">n 次方根</a> 的非负根乘法性和单调性，两边开 <span class="mx">$M$</span> 次方。对每个 <span class="mx">$u&gt;1$</span>，二项式展开给 <span class="mx">$u^M\ge\binom M2(u-1)^2$</span>；故若<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列 <span class="mx">$A_M$</span> 满足 <span class="mx">$1\le A_M=O(M)$</span>，则充分大时 <span class="mx">$1\le A_M^{1/M}&lt;u$</span>。这对每个 <span class="mx">$u&gt;1$</span> 成立，所以 <span class="mx">$A_M^{1/M}\to1$</span>。此处取 <span class="mx">$A_M=M+1$</span>，令 <span class="mx">$M\to\infty$</span>，得到<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">强三角不等式</a>。依 <a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">非 Archimedes 绝对值</a>，这与绝对值是 Archimedes 型矛盾。因此存在整数 <span class="mx">$m\ge2$</span> 满足 <span class="mx">$|m|&gt;1$</span>。</p><p>这也迫使<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>为零（见 <a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>）。否则每个整数的像都属于有限<a class="pn-xlink" data-xlink="prop.prime-subfield" href="prop.prime-subfield.html" title="域的特征与素域分类">素域</a>，或等于 <span class="mx">$0$</span>，此时 <span class="mx">$|0|=0$</span>；或在有限素域的非零乘法群中，因幂序列必重复并可约去较小幂，它具有有限<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">乘法阶</a>，绝对值为 <span class="mx">$1$</span>。以下将 <a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 视为<a class="pn-xlink" data-xlink="prop.prime-subfield" href="prop.prime-subfield.html" title="域的特征与素域分类">素子域</a>。</p><p>对整数 <span class="mx">$a,b\ge2$</span>，反复应用<a class="pn-xlink" data-xlink="thm.int-division" href="thm.int-division.html" title="整数的带余除法">带余除法</a>，将 <span class="mx">$a^M$</span> 作 <span class="mx">$b$</span> 进制展开，写成 <span class="mx">$\sum_{j=0}^{s_M}c_jb^j$</span>，其中 <span class="mx">$0\le c_j&lt;b$</span>，且 <span class="mx">$b^{s_M}\le a^M$</span>。记 <span class="mx">$\log_b a=\log a/\log b$</span>；由 <a class="pn-xlink" data-xlink="def.log-function" href="def.log-function.html" title="对数函数与 e">对数函数与 e</a>、<a class="pn-xlink" data-xlink="prop.exp-real-range" href="prop.exp-real-range.html" title="实指数函数的单调性与值域">实指数函数的单调性与值域</a> 中自然对数是严格递增实指数函数的逆，以及 <a class="pn-xlink" data-xlink="prop.log-properties" href="prop.log-properties.html" title="实对数的乘积公式与导数">实对数的乘积公式与导数</a> 的乘积公式，得 <span class="mx">$s_M\le M\log_b a$</span>。由三角不等式和 <span class="mx">$|c_j|\le C_b:=\max_{0\le c&lt;b}|c|$</span> 得</p><div class="mx mx-d">$$|a|^M\le C_b(s_M+1)\max(1,|b|)^{s_M}.$$</div><p>由于 <span class="mx">$C_b\ge1$</span>（其中 <span class="mx">$c=1$</span>），<span class="mx">$1\le C_b(s_M+1)=O(M)$</span>，上面已证其 <span class="mx">$M$</span> 次根趋一。记 <span class="mx">$B=\max(1,|b|)$</span>；由 <a class="pn-xlink" data-xlink="prop.real-power-laws" href="prop.real-power-laws.html" title="实指数幂的良定义性与加法律">实指数幂的良定义性与加法律</a> 的实指数幂单调性与有理幂一致性，开 <span class="mx">$M$</span> 次方后 <span class="mx">$B^{s_M/M}\le B^{\log_b a}$</span>，于是令 <span class="mx">$M\to\infty$</span> 得 <span class="mx">$|a|\le B^{\log_b a}$</span>。先取 <span class="mx">$a=m$</span>，由左端大于一知每个 <span class="mx">$b\ge2$</span> 都满足 <span class="mx">$|b|&gt;1$</span>。对于 <span class="mx">$B&gt;1$</span>，先由对数乘积公式得 <span class="mx">$\log(B^t)=t\log B$</span> 对<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a> <span class="mx">$t$</span> 成立；再以两侧有理数逼近实数 <span class="mx">$t$</span>，由实幂及对数的单调性夹逼得同一公式对实数 <span class="mx">$t$</span> 成立。再交换 <span class="mx">$a,b$</span>，对两个方向的不等式取对数，合起来给出 <span class="mx">$\log |a|/\log a=\log |b|/\log b$</span>。故 <span class="mx">$|r|=|r|_{\mathrm{usual}}^{\theta}$</span> 对每个 <span class="mx">$r\in\mathbb Q$</span> 都成立，其中 <span class="mx">$\theta=\log|2|/\log2\in(0,1]$</span>，上界来自 <span class="mx">$|2|\le2$</span>。从正整数推广到有理数只需用乘法性和 <span class="mx">$|-1|=1$</span>。取 <span class="mx">$r=2$</span> 可知指数唯一。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">36</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.characteristic-for-equal-norm-isometry">
+  <div class="edge-line"><span class="edge-head"><a href="lem.equal-norm-isometry.html">等二次型值向量的等距变换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征不为二允许用二倍的型值构造反射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-witt-extension">
+  <div class="edge-line"><span class="edge-head"><a href="lem.witt-extension.html">Witt 延拓引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>延拓所用的对称型分解和反射构造在特征不为二的域上进行。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-witt-cancellation">
+  <div class="edge-line"><span class="edge-head"><a href="thm.witt-cancellation.html">Witt 消去定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>消去定理限定在二可逆的域上，以便使用对称型的等距延拓。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-witt-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="thm.witt-decomposition.html">Witt 分解定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征不为二时可以减去适当的半倍自配对，构造第二条迷向基向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-frobenius-endomorphism">
+  <div class="edge-line"><span class="edge-head"><a href="prop.frobenius-endomorphism.html">Frobenius 同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只在域的情形用<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>描述条件。一般交换含幺环中，直接由 <span class="mx">$p\cdot1_A=0$</span> 知所有被 <span class="mx">$p$</span> 整除的系数在 <span class="mx">$A$</span> 中为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-prime-subfield">
+  <div class="edge-line"><span class="edge-head"><a href="prop.prime-subfield.html">域的特征与素域分类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征决定自然同态的核为零理想还是 <span class="mx">$(p)$</span>，因而区分两种素域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-thm-radical-solvable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.radical-solvable.html">根式可解与 Galois 群可解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>为零，因而所有不可约多项式都可分，且添单位根时无需排除正特征。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-char-zero-splitting-galois">
+  <div class="edge-line"><span class="edge-head"><a href="cor.char-zero-splitting-galois.html">特征零的分裂域是 Galois 扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征为零保证每个不可约因子可分，即使原多项式有重因子也适用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-characteristic-zero-separable">
+  <div class="edge-line"><span class="edge-head"><a href="cor.characteristic-zero-separable.html">特征零的代数扩张可分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征为零时，正次数多项式的首项求导后系数不消失。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-characteristic-prop-square-characters">
+  <div class="edge-line"><span class="edge-head"><a href="prop.square-characters.html">对称平方与外平方的特征标</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求特征不为二以便在域中取二的倒数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-characteristic-lem-fixed-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="lem.fixed-space-dimension.html">不动点维数与特征标</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征零时维数的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>像可唯一辨认。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-16">
+  <div class="edge-line"><span class="edge-head"><a href="thm.four-dimensional-division-quaternion.html">四维中心除代数是四元数代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>排除特征二以构造二次子域和反交换生成元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-character-determines-semisimple">
+  <div class="edge-line"><span class="edge-head"><a href="thm.character-determines-semisimple.html">特征标决定半单表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征零保证不同<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>重数在系数域中仍然不同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-character-multiplicity">
+  <div class="edge-line"><span class="edge-head"><a href="cor.character-multiplicity.html">重数与特征标配对</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正特征时<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>到系数域的映射只保留重数的剩余类。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-group-determination">
+  <div class="edge-line"><span class="edge-head"><a href="cor.group-character-determines.html">群特征标决定表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征零保证群阶在域中可逆，而且不同的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>重数在域中仍可区分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-character-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.character-inner-product-hom.html">特征标配对与 Hom 维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>决定同态空间的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>维数能否从配对值唯一恢复。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-to-field-category-limits">
+  <div class="edge-line"><span class="edge-head"><a href="prop.field-category-limits.html">域范畴中的特征障碍与等化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征不同排除了连接两个域的共同源或共同靶。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ff114-10">
+  <div class="edge-line"><span class="edge-head"><a href="thm.finite-field-cardinality.html">有限域的元素个数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.html" title="有限域">有限域</a>的<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>决定素域和基数公式的底数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ff114-16">
+  <div class="edge-line"><span class="edge-head"><a href="ex.finite-field.html">四元域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>四元域<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为二，所以减一等于加一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-finite-field-unique">
+  <div class="edge-line"><span class="edge-head"><a href="thm.finite-field-unique.html">有限域的唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同阶<a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.html" title="有限域">有限域</a>的特征为同一<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>，由单位元生成的素域按<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>倍逐点识别。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-8745f5d834640bbb1188">
+  <div class="edge-line"><span class="edge-head"><a href="def.perfect-positive-char.html">正特征完全域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只考察特征为素数 <span class="mx">$p$</span> 的域，特征为零的<a class="pn-xlink" data-xlink="def.perfect-field" href="def.perfect-field.html" title="完全域">完全域</a>不在此列。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-93ae1aaf0bdd19237d2e">
+  <div class="edge-line"><span class="edge-head"><a href="thm.finite-field-subfield.html">有限域的子域判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>都是给定的素数，因而有相同的素域可作比较的基域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-4c78f803aed1fd4a3938">
+  <div class="edge-line"><span class="edge-head"><a href="thm.finite-field-existence.html">有限域的存在性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>是所构造的<a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.html" title="有限域">有限域</a>的特征，也是 Frobenius 幂次的底数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-to-prime-radical-step">
+  <div class="edge-line"><span class="edge-head"><a href="lem.prime-radical-step.html">含单位根时的素数根式步</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>不能等于开方次数 <span class="mx">$p$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-to-radical-tower-solvability">
+  <div class="edge-line"><span class="edge-head"><a href="thm.radical-tower-solvability.html">根式塔中的 Galois 扩张与可解性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>为零，因而每个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>次的单位根都可添入，且分裂域都是 <a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">Galois 扩张</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-perfect-positive-char-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.perfect-positive-char-criterion.html">正特征完全域的 Frobenius 判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基域的正特征 <span class="mx">$p$</span> 指定幂映射的指数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.characteristic-irreducible-frobenius-form">
+  <div class="edge-line"><span class="edge-head"><a href="thm.irreducible-frobenius-form.html">正特征不可约多项式的标准形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征 <span class="mx">$p$</span> 使指数为 <span class="mx">$p$</span> 的倍数的项求导后消失，因而需要从指数中提取公共的 <span class="mx">$p$</span> 幂。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.characteristic-simple-embedding-count">
+  <div class="edge-line"><span class="edge-head"><a href="lem.simple-embedding-count.html">单扩张的嵌入个数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a> <span class="mx">$p&gt;0$</span> 的计数公式中，设 <span class="mx">$m^\sigma$</span> 在 <span class="mx">$M$</span> 中<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂</a>。它的每个根 <span class="mx">$\beta$</span> 都给出 <span class="mx">$g^\sigma$</span> 的根 <span class="mx">$\beta^{p^e}$</span>。后者是单根，前者在 <span class="mx">$m^\sigma$</span> 中的<a class="pn-xlink" data-xlink="prop.root-bound" href="prop.root-bound.html" title="根的个数不超过次数">重数</a>恰为 <span class="mx">$p^e$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.characteristic-archimedean-local-field-classification">
+  <div class="edge-line"><span class="edge-head"><a href="prop.archimedean-prime-field.html">Archimedes 绝对值在素域上的限制</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论断言<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">域的特征</a>为零，因此它的素域可与<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>域等同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.characteristic-frobenius-root-multiplicity">
+  <div class="edge-line"><span class="edge-head"><a href="cor.frobenius-root-multiplicity.html">正特征下根的精确重数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正特征下将差提升到特征的幂次，混合项全部消失。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.nonsimple-extension-characteristic">
+  <div class="edge-line"><span class="edge-head"><a href="ex.nonsimple-inseparable-extension.html">没有本原元的有限扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">正特征</a>决定所取的幂次。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.characteristic-finite-field-irreducible-factorization">
+  <div class="edge-line"><span class="edge-head"><a href="cor.finite-field-irreducible-factorization.html">有限域上 Frobenius 多项式的不可约分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定的素数幂 <span class="mx">$q=p^r$</span> 中，底数 <span class="mx">$p$</span> 是系数域 <a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.html" title="有限域"><span class="mx">$\mathbb F_q$</span></a> 的<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>，因式分解在这个域上的<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环">多项式环</a>中进行。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.characteristic-kummer-cyclic-extension">
+  <div class="edge-line"><span class="edge-head"><a href="thm.kummer-cyclic-extension.html">Kummer 循环扩张定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正特征须不整除开方次数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-quaternion-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="def.quaternion-algebra.html">广义四元数代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>排除特征二使交换与反交换两个条件能够区分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-cyclotomic-extension">
+  <div class="edge-line"><span class="edge-head"><a href="def.cyclotomic-extension.html">分圆扩张</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求 <span class="mx">$n$</span> 在域中非零，排除正特征整除 <span class="mx">$n$</span> 的情况。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-cyclotomic-embedding">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclotomic-embedding.html">添入单位根的 Galois 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求在基域内 <span class="mx">$n\cdot1_F\ne0$</span>，使各<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>互异。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.char-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.field.html">域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征是对<strong>域</strong>说的（更一般地对整环也能定义）。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Fields and Galois Theory, The characteristic of a field, p. 9</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">44 个</span></h2><ul class="sibs"><li><a href="def.field.html">域</a><span class="lay">layer 7</span></li><li><a href="def.ring.html">环</a><span class="lay">layer 7</span></li><li><a href="def.ideal.html">理想</a><span class="lay">layer 8</span></li><li><a href="def.multiplicative-subset.html">乘性子集</a><span class="lay">layer 8</span></li><li><a href="def.opposite-ring.html">反环</a><span class="lay">layer 8</span></li><li><a href="def.ordered-field.html">有序域</a><span class="lay">layer 8</span></li><li><a href="def.ring-center.html">环的中心</a><span class="lay">layer 8</span></li><li><a href="def.ring-hom.html">环同态</a><span class="lay">layer 8</span></li><li><a href="def.division-ring.html">除环</a><span class="lay">layer 9</span></li><li><a href="def.finitely-generated-ideal.html">有限生成理想</a><span class="lay">layer 9</span></li><li><a href="def.ideal-extension-contraction.html">理想的扩张与收缩</a><span class="lay">layer 9</span></li><li><a href="def.ideal-sum-product.html">理想的和与积</a><span class="lay">layer 9</span></li><li><a href="def.local-ring.html">局部环</a><span class="lay">layer 9</span></li><li><a href="def.maximal-ideal.html">极大理想</a><span class="lay">layer 9</span></li><li><a href="def.prime-ideal.html">素理想</a><span class="lay">layer 9</span></li><li><a href="def.principal-ideal.html">主理想</a><span class="lay">layer 9</span></li><li><a href="def.simple-ring.html">单环</a><span class="lay">layer 9</span></li><li><a href="prop.field-domain.html">域是整环</a><span class="lay">layer 9</span></li><li><a href="prop.ring-center-subring.html">环的中心是交换子环</a><span class="lay">layer 9</span></li><li><a href="prop.ring-kernel-image.html">环同态的核与像</a><span class="lay">layer 9</span></li><li><a href="lem.center-simple-ring-field.html">单环的中心是域</a><span class="lay">layer 10</span></li><li><a href="prop.end-regular-left.html">左正则模的自同态环</a><span class="lay">layer 10</span></li><li><a href="prop.ideal-basic.html">理想的交、和、积</a><span class="lay">layer 10</span></li><li><a href="thm.maximal-ideal-existence.html">极大理想存在定理</a><span class="lay">layer 10</span></li><li><a href="lem.semisimple-ring-finite-left-ideals.html">半单环分解为有限个极小左理想</a><span class="lay">layer 12</span></li><li><a href="thm.matrix-ring-two-sided-ideals.html">矩阵环的双边理想</a><span class="lay">layer 12</span></li><li><a href="def.ring-localization.html">交换环的局部化</a><span class="lay">layer 15</span></li><li><a href="def.field-of-fractions.html">分式域</a><span class="lay">layer 16</span></li><li><a href="def.quotient-ring.html">商环</a><span class="lay">layer 16</span></li><li><a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a><span class="lay">layer 16</span></li><li><a href="prop.ring-unitization.html">非含幺环的单位化</a><span class="lay">layer 16</span></li><li><a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a><span class="lay">layer 17</span></li><li><a href="prop.ring-localization.html">交换环局部化的单对象范畴解释</a><span class="lay">layer 17</span></li><li><a href="lem.field-hom-injective.html">保单位域同态为单射</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-ring-construction.html">商环的运算与自然投影</a><span class="lay">layer 20</span></li><li><a href="prop.prime-subfield.html">域的特征与素域分类</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ideal-correspondence.html">商环的理想对应</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ring-universal.html">商环的泛性质</a><span class="lay">layer 21</span></li><li><a href="prop.frobenius-endomorphism.html">Frobenius 同态</a><span class="lay">layer 22</span></li><li><a href="prop.prime-ideal.html">素理想与极大理想</a><span class="lay">layer 22</span></li><li><a href="prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a><span class="lay">layer 22</span></li><li><a href="prop.two-sided-maximal-simple-quotient.html">双边极大理想与单商环</a><span class="lay">layer 22</span></li><li><a href="thm.ring-first-isomorphism.html">环的第一同构定理</a><span class="lay">layer 22</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.characteristic">在星图里打开「域的特征」</a>　·　
+      <a href="../browse/algebra.ring-structure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.characteristic.md">Markdown 原文</a>　·　
+      <a href="def.characteristic.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.characteristic</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

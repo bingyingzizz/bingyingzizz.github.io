@@ -1,0 +1,10 @@
+/* 画框与飞行：星图、独立页、画廊共用 */
+.pf-frame,.frame{border-style:solid;border-color:#69718f #2a3048 #141828 #40486a;box-shadow:0 0 0 1px #080a13,0 1px 0 1px #a9b6e022,0 30px 46px -20px #000d,0 8px 18px -4px #0009}
+.pf-frame::before,.frame::before{content:'';position:absolute;inset:-3px;border:2px solid;border-color:#5b4a28 #a98c50 #ecd49a #8a7040;pointer-events:none;z-index:2}
+.pf-fly{position:fixed;z-index:10002;transform-origin:0 0;pointer-events:none;contain:layout style;will-change:transform}
+.pf-frame{position:absolute;inset:calc(-1*(var(--t,14px) + var(--m,8px)));border-width:var(--t,14px);box-sizing:border-box;background:#0d111e}
+.pf-pic{position:absolute;inset:0}
+.pf-pic img{display:block;width:100%;height:100%;max-width:none}
+.pf-night{position:fixed;z-index:10000;pointer-events:none;border-radius:50%;background:radial-gradient(closest-side,#0b0e14 0 70%,#0b0e14e6 78%,#0b0e1400);will-change:transform,opacity}
+.pf-halo{position:fixed;z-index:10001;pointer-events:none;opacity:.8;background:radial-gradient(closest-side,#9fb4ff3d,#8f9dff1f 44%,#8f9dff00)}
+.pf-burst{position:fixed;z-index:10001;inset:0;width:100%;height:100%;pointer-events:none}

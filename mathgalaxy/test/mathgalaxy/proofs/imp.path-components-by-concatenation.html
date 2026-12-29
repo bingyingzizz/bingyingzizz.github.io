@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>常值、反向与拼接给出道路连通分支 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：道路拼接的算律 ⟹ 道路可达关系与分支的极大性。常值道路给出 x∼ x ，反向道路给出对称性，端点相接的两条道路拼接后仍连续，故有传递性。 若 y,z 属于同一等价类，取从 y 到 z 的道路 γ 。对每个 t∈[0,1] ，道路 s↦γ(ts) 把 y 接到 γ(t) ，故整条道…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.path-components-by-concatenation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">imp.path-components-by-concatenation</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.path-components-by-concatenation</code></p>
+  <h1>常值、反向与拼接给出道路连通分支</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.path-product.html">道路拼接的算律</a> <span class="op">⟹</span> <a href="../nodes/prop.path-components.html">道路可达关系与分支的极大性</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.path-product.html">道路拼接的算律</a> <span class="an-en" lang="en">Concatenation of paths</span> <code>lem.path-product</code>
+  <div class="an-stm"><p>按 <a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接">道路拼接</a> 的记号，<a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接"><span class="mx">$\alpha*\beta$</span></a> 表示<a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接">拼接</a>，<span class="mx">$\bar\alpha$</span> 表示<a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接">反向道路</a>，<span class="mx">$e_x$</span> 表示<a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接">常值道路</a>。设 <span class="mx">$\alpha,\alpha'$</span> 是从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x_{1}$</span> 的<a class="pn-xlink" data-xlink="def.path-homotopy" href="../nodes/def.path-homotopy.html" title="道路同伦">道路</a>，<span class="mx">$\beta,\beta'$</span> 是从 <span class="mx">$x_{1}$</span> 到 <span class="mx">$x_{2}$</span> 的道路，<span class="mx">$\gamma$</span> 是从 <span class="mx">$x_2$</span> 到 <span class="mx">$x_3$</span> 的道路。则有：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.path-components.html">道路可达关系与分支的极大性</a> <span class="an-en" lang="en">Path-reachability equivalence and maximality of path components</span> <code>prop.path-components</code>
+  <div class="an-stm"><div data-conclusion="prop.path-components"><div lang="zh-CN"><p>在<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 中，两点间存在<a class="pn-xlink" data-xlink="def.path-homotopy" href="../nodes/def.path-homotopy.html" title="道路同伦">道路</a>定义了<a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系">等价关系</a>。其<a class="pn-xlink" data-xlink="def.quotient-set" href="../nodes/def.quotient-set.html" title="商集与等价类">等价类</a>恰为非空的极大<a class="pn-xlink" data-xlink="def.path-connected" href="../nodes/def.path-connected.html" title="道路连通">道路连通</a><a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.path-components"><strong>Conclusion</strong><div lang="en"><p>In a <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">topological space</a> <span class="mx">$X$</span>, the existence of a <a class="pn-xlink" data-xlink="def.path-homotopy" href="../nodes/def.path-homotopy.en.html" title="path homotopy">path</a> between two points defines an <a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.en.html" title="Equivalence relation">equivalence relation</a>. Its <a class="pn-xlink" data-xlink="def.quotient-set" href="../nodes/def.quotient-set.en.html" title="Quotient sets and equivalence classes">equivalence classes</a> are precisely the nonempty maximal <a class="pn-xlink" data-xlink="def.path-connected" href="../nodes/def.path-connected.en.html" title="Path connectedness">path-connected</a> <a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.en.html" title="subspace topology">subspaces</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Constant paths, reversal and concatenation give the path components</h3><div class="proof" lang="en"><p>Constant paths give <span class="mx">$x\sim x$</span>, reversed paths give symmetry, and concatenation of two paths with matching endpoints is still continuous, giving transitivity.</p><p>Suppose <span class="mx">$y,z$</span> belong to the same equivalence class. Choose a path <span class="mx">$\gamma$</span> from <span class="mx">$y$</span> to <span class="mx">$z$</span>. For each <span class="mx">$t\in[0,1]$</span>, the path <span class="mx">$s\mapsto\gamma(ts)$</span> joins <span class="mx">$y$</span> to <span class="mx">$\gamma(t)$</span>, so the entire path lies in this class. It remains continuous with respect to the subspace topology on the codomain, since the inverse image of a relatively <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open set</a> is the inverse image of the corresponding ambient open set. Thus the equivalence class is path-connected. If a path-connected subspace meets this class, each of its points can be joined to a point of intersection by a path within the subspace and therefore belongs to the class. This proves maximality. Conversely, a nonempty maximal path-connected subspace is contained in the component through any one of its points and hence, by maximality, coincides with that component.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接">常值道路</a>给出 <span class="mx">$x\sim x$</span>，<a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接">反向道路</a>给出<a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系">对称性</a>，端点相接的两条<a class="pn-xlink" data-xlink="def.path-concatenation" href="../nodes/def.path-concatenation.html" title="道路拼接">道路拼接</a>后仍<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续</a>，故有<a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系">传递性</a>。</p><p>若 <span class="mx">$y,z$</span> 属于同一<a class="pn-xlink" data-xlink="def.quotient-set" href="../nodes/def.quotient-set.html" title="商集与等价类">等价类</a>，取从 <span class="mx">$y$</span> 到 <span class="mx">$z$</span> 的<a class="pn-xlink" data-xlink="def.path-homotopy" href="../nodes/def.path-homotopy.html" title="道路同伦">道路</a> <span class="mx">$\gamma$</span>。对每个 <span class="mx">$t\in[0,1]$</span>，道路 <span class="mx">$s\mapsto\gamma(ts)$</span> 把 <span class="mx">$y$</span> 接到 <span class="mx">$\gamma(t)$</span>，故整条道路都在该类中。以<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>为靶时它仍连续，因为<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">相对开集</a>的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>就是对应环境<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>的原像。因此等价类<a class="pn-xlink" data-xlink="def.path-connected" href="../nodes/def.path-connected.html" title="道路连通">道路连通</a>。任一道路连通子空间若与此类相交，其中每个点都可在子空间内连到交点，因而也属于此类。这就证明了极大性。反之，非空极大道路连通子空间包含在经过其任一点的分支中，由极大性即为该分支。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.path-components-by-concatenation">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.path-components.html#e-imp.path-components-by-concatenation">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.path-components-by-concatenation.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>反常积分：无穷区间与有限端点（Improper Integral） · 数学星图 MathGalaxy</title>
+<meta name="description" content="无穷区间：若 f 在每个 [a, R] （ Ra ）上可积，定义 ∫a^+∞ f := limR → +∞ ∫a^R f （极限存在且有限时称收敛，否则称发散）。 有限端点：设 f 定义在 [a,b) 上，可以有界也可以无界。若它在每个 [a, b - ε] （ 0&lt;ε&lt;b-a ）上可积，定义 ∫a^b f :=… · English: Improper Integral">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.improper-integral.html">
+<link rel="alternate" type="text/markdown" href="def.improper-integral.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.improper-integral.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.improper-integral.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.improper-integral.html">
+<link rel="alternate" hreflang="x-default" href="def.improper-integral.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="反常积分：无穷区间与有限端点（Improper Integral） · 数学星图 MathGalaxy">
+<meta property="og:description" content="无穷区间：若 f 在每个 [a, R] （ Ra ）上可积，定义 ∫a^+∞ f := limR → +∞ ∫a^R f （极限存在且有限时称收敛，否则称发散）。 有限端点：设 f 定义在 [a,b) 上，可以有界也可以无界。若它在每个 [a, b - ε] （ 0&lt;ε&lt;b-a ）上可积，定义 ∫a^b f :=… · English: Improper Integral">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.improper-integral.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.improper-integral.html#concept","name":"反常积分","alternateName":"Improper Integral","description":"无穷区间：若 f 在每个 [a, R] （ Ra ）上可积，定义 ∫a^+∞ f := limR → +∞ ∫a^R f （极限存在且有限时称收敛，否则称发散）。 有限端点：设 f 定义在 [a,b) 上，可以有界也可以无界。若它在每个 [a, b - ε] （ 0<ε<b-a ）上可积，定义 ∫a^b f :=…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.improper-integral.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.improper-integral","keywords":"定义, 积分"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"Riemann 积分","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.riemann.html"},{"@type":"ListItem","position":4,"name":"反常积分","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.improper-integral.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.riemann.html">Riemann 积分</a><span class="sep">›</span><span aria-current="page">反常积分</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.improper-integral.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>反常积分<span class="en" lang="en">Improper Integral</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.improper-integral">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.improper-integral.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">反常积分：无穷区间与有限端点</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 23</li><li>数学分析</li><li>Riemann 积分</li></ul>
+    <p class="idline"><code>def.improper-integral</code> · 定义 · 积分</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><strong>无穷区间</strong>：若 <span class="mx">$f$</span> 在每个 <span class="mx">$[a, R]$</span>（<span class="mx">$R&gt;a$</span>）上可积，定义</p><div class="mx mx-d">$$\int_a^{+\infty} f := \lim_{R \to +\infty} \int_a^{R} f$$</div><p>（极限存在且有限时称<strong>收敛</strong>，否则称发散）。</p><p><strong>有限端点</strong>：设 <span class="mx">$f$</span> 定义在 <span class="mx">$[a,b)$</span> 上，可以有界也可以无界。若它在每个 <span class="mx">$[a, b - \varepsilon]$</span>（<span class="mx">$0&lt;\varepsilon&lt;b-a$</span>）上可积，定义</p><div class="mx mx-d">$$\int_a^{b} f := \lim_{\varepsilon \to 0^{+}} \int_a^{b - \varepsilon} f$$</div><p>左端点同理。若 <span class="mx">$f$</span> 在每个 <span class="mx">$[R,b]$</span>（<span class="mx">$R&lt;b$</span>）上可积，定义 <span class="mx">$\int_{-\infty}^{b} f := \lim_{R \to -\infty} \int_R^{b} f$</span>。若 <span class="mx">$f$</span> 在每个 <span class="mx">$[a+\varepsilon,b]$</span>（<span class="mx">$0&lt;\varepsilon&lt;b-a$</span>）上可积，定义 <span class="mx">$\int_a^{b} f := \lim_{\varepsilon \to 0^{+}} \int_{a+\varepsilon}^{b} f$</span>。以上 <span class="mx">$R$</span> 与 <span class="mx">$\varepsilon$</span> 都在各自允许的<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>范围内取值。只沿<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>截点或某一数列截点收敛还不够。</p><p>若两端都需要取极限，就在区间内部选一点分成两段。只有两段分别收敛时，才把它们的积分之和定义为原积分。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.nonnegative-improper-lebesgue.html">非负连续函数的半轴积分</a> · <a href="prop.arctan-half-line-integral.html">反正切型半轴积分</a> · <a href="prop.gaussian-first-moment.html">高斯函数的半轴一阶矩</a> · <a href="prop.moderate-decrease-integrable.html">二次下降函数的广义积分</a></section>
+<section class="sec notes"><h2>说明</h2><p>在整条实轴上，通常的反常积分要求左右两侧分别收敛。此时即使只有条件收敛，对称截断也给出相同的值。反向未必成立，例如 <span class="mx">$f(x)=x$</span> 在每个 <span class="mx">$[-R,R]$</span> 上积分为零，故对称主值为零，但两侧反常积分都发散。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p><strong>Infinite interval:</strong> if <span class="mx">$f$</span> is integrable on each <span class="mx">$[a, R]$</span> (<span class="mx">$R&gt;a$</span>), define</p><div class="mx mx-d">$$\int_a^{+\infty} f := \lim_{R \to +\infty} \int_a^{R} f$$</div><p>(the improper integral <strong>converges</strong> if the limit exists and is finite, and diverges otherwise).</p><p><strong>Finite endpoint:</strong> let <span class="mx">$f$</span> be defined on <span class="mx">$[a,b)$</span>, bounded or unbounded. If it is integrable on every <span class="mx">$[a, b - \varepsilon]$</span> (<span class="mx">$0&lt;\varepsilon&lt;b-a$</span>), define</p><div class="mx mx-d">$$\int_a^{b} f := \lim_{\varepsilon \to 0^{+}} \int_a^{b - \varepsilon} f$$</div><p>The left endpoint is analogous. If <span class="mx">$f$</span> is integrable on every <span class="mx">$[R,b]$</span> (<span class="mx">$R&lt;b$</span>), define <span class="mx">$\int_{-\infty}^{b} f := \lim_{R \to -\infty} \int_R^{b} f$</span>. If <span class="mx">$f$</span> is integrable on every <span class="mx">$[a+\varepsilon,b]$</span> (<span class="mx">$0&lt;\varepsilon&lt;b-a$</span>), define <span class="mx">$\int_a^{b} f := \lim_{\varepsilon \to 0^{+}} \int_{a+\varepsilon}^{b} f$</span>. The cutoffs <span class="mx">$R$</span> and <span class="mx">$\varepsilon$</span> vary over their respective permitted real ranges. Convergence only along integer cutoffs or some sequence of cutoffs is not sufficient.</p><p>If both endpoints require limits, split at an interior point. Only when both integrals converge separately is their sum defined to be the original integral.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>On the whole real line, the usual improper integral requires separate convergence on the two half-lines. Symmetric truncation then gives the same value even for conditional convergence. The converse can fail. For example, <span class="mx">$f(x)=x$</span> integrates to zero over every <span class="mx">$[-R,R]$</span>, so its symmetric principal value is zero, yet both one-sided improper integrals diverge.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.improper-comparison">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="plus">+</span> <a href="prop.integral-linear.html">积分的线性与区间可加</a> <span class="plus">+</span> <a href="prop.integral-order.html">积分的保序与估计</a> <span class="plus">+</span> <a href="thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="plus">+</span> <a href="prop.real-sup-approximation.html">实数上确界的逼近判据</a> <span class="arrow">⟹</span> <a href="prop.improper-comparison.html">反常积分的比较判敛</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.improper-comparison.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">反常积分的定义 + Cauchy 准则 <span class="mx">$\implies$</span> 比较判敛</div>
+<div data-conclusion="prop.improper-comparison"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f$</span> 在避开反常端点的每个<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">闭区间</a>上 <a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.html" title="Riemann 可积">Riemann 可积</a>。若有多个反常端点，分段后分别检验。</p><ul><li><strong>比较判据</strong>：设 <span class="mx">$g$</span> 也在这样的闭区间上可积，且在每个反常端点附近都有 <span class="mx">$|f(x)| \le g(x)$</span>。若 <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分"><span class="mx">$\int g$</span></a> 收敛，则 <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分"><span class="mx">$\int f$</span></a> 收敛。</li><li><strong>绝对收敛</strong>：若 <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分"><span class="mx">$\int |f|$</span></a> 收敛，则 <span class="mx">$\int f$</span> 收敛。</li><li><strong>非负情形</strong>：若 <span class="mx">$f\ge0$</span>，则 <span class="mx">$\int f$</span> 收敛当且仅当所有截断积分的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>有限。</li></ul></div></div>
+  <div class="proof"><p>以无穷区间 <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分"><span class="mx">$\int_a^{+\infty}$</span></a> 为例（有限右端点的情形把 <span class="mx">$R \to \infty$</span> 换成 <span class="mx">$\varepsilon \to 0^{+}$</span>，逐端处理；有多个反常端点时先分段，分别检验）。记 <a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.html" title="Riemann 可积"><span class="mx">$I(R) := \int_a^{R} f$</span></a>。</p><ol><li value="1"><strong>Cauchy 准则的形式</strong>：<a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分"><span class="mx">$\int_a^{+\infty} f$</span></a> 收敛当且仅当对每个 <span class="mx">$\varepsilon &gt; 0$</span> 存在 <span class="mx">$R_0$</span>，使 <span class="mx">$R_0 &lt; p &lt; q$</span> 时 <span class="mx">$\bigl| \int_p^{q} f \bigr| &lt; \varepsilon$</span>。由<a class="pn-xlink" data-xlink="prop.integral-linear" href="prop.integral-linear.html" title="积分的线性与区间可加">区间可加性</a>，尾积分即 <span class="mx">$R \mapsto I(R)$</span> 在两截点的值之差。若极限存在，令两值与极限相差各小于误差的一半即可。反之，取趋于正无穷的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>截点，所得数列满足 Cauchy 准则，故收敛。任意充分大的实截点与更大的整数截点对应的积分之差小于半个误差，而后者距<a class="pn-xlink" data-xlink="def.sequence-limit" href="def.sequence-limit.html" title="数列极限">数列极限</a>也小于半个误差，故实截点给出同一极限。有限右端点 <span class="mx">$b$</span> 处同样先沿截点 <span class="mx">$b-1/n$</span> 得到数列极限，再把实截点 <span class="mx">$b-\varepsilon$</span> 与更靠近 <span class="mx">$b$</span> 的 <span class="mx">$b-1/n$</span> 比较。</li><li value="2"><strong>绝对收敛 <span class="mx">$\implies$</span> 收敛</strong>：若 <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分"><span class="mx">$\int |f|$</span></a> 收敛，则对 <span class="mx">$p &lt; q$</span>，<a class="pn-xlink" data-xlink="prop.integral-order" href="prop.integral-order.html" title="积分的保序与估计"><span class="mx">$\bigl| \int_p^q f \bigr| \le \int_p^q |f|$</span></a>，右端由第 1 步可以任意小，故 <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分"><span class="mx">$\int f$</span></a> 收敛。</li><li value="3"><strong>比较</strong>：设 <span class="mx">$|f| \le g$</span> 近端成立。若 <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分"><span class="mx">$\int g$</span></a> 收敛，则由第 1 步，<a class="pn-xlink" data-xlink="prop.integral-order" href="prop.integral-order.html" title="积分的保序与估计"><span class="mx">$\int_p^q |f| \le \int_p^q g$</span></a> 也可以任意小，故 <span class="mx">$\int |f|$</span> 收敛，再由第 2 步得 <span class="mx">$\int f$</span> 收敛。</li><li value="4"><strong>非负情形的单调性</strong>：<span class="mx">$f \ge 0$</span> 时 <span class="mx">$R \mapsto \int_a^R f$</span> 单调递增，故收敛当且仅当它有上界：若有上界，由<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>的<a class="pn-xlink" data-xlink="thm.real-ordered-field" href="thm.real-ordered-field.html" title="ℝ 是完备有序域">确界原理</a>，截断积分有有限<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a> <span class="mx">$s$</span>。对任意 <span class="mx">$\varepsilon&gt;0$</span>，可取 <span class="mx">$R_0$</span> 使 <span class="mx">$I(R_0)&gt;s-\varepsilon$</span>，故 <span class="mx">$R\ge R_0$</span> 时 <span class="mx">$s-\varepsilon&lt;I(R)\le s$</span>。反之若收敛，由单调性，每个截断积分都不超过极限。多个端点时，各段非负，故总截断积分一致有界与各段分别一致有界等价。∎</li></ol></div>
+  <div class="edge-note"><p>第 1 步是全部关键：<strong><a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分">反常积分</a>的收敛问题被翻译成「尾部的积分可以任意小」</strong>，从此与级数判敛的套路完全平行（级数的 Cauchy 准则也长这样）。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.nonnegative-improper-lebesgue">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.integrable-examples.html">哪些函数可积</a> <span class="plus">+</span> <a href="prop.riemann-implies-lebesgue.html">Riemann 可积蕴含 Lebesgue 可积</a> <span class="plus">+</span> <a href="thm.mct.html">单调收敛定理</a> <span class="arrow">⟹</span> <a href="prop.nonnegative-improper-lebesgue.html">非负连续函数的半轴积分</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.nonnegative-improper-lebesgue.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">非负连续函数的半轴积分</div>
+<div data-conclusion="prop.nonnegative-improper-lebesgue"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:[0,\infty)\to[0,\infty)$</span> 连续。半轴上的 Lebesgue 积分等于截断 Riemann 积分的极限，允许为正无穷：</p><div class="mx mx-d">$$\int_{[0,\infty)} f\,d x=\lim_{R\to\infty}\int_0^R f(x)\,dx.$$</div><p>因此该 Lebesgue 积分有限当且仅当<a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分">反常积分</a>收敛。</p></div></div>
+  <div class="proof"><p>有限闭区间上的<a class="pn-xlink" data-xlink="prop.integrable-examples" href="prop.integrable-examples.html" title="哪些函数可积">连续函数 Riemann 可积</a>，由 <a class="pn-xlink" data-xlink="prop.riemann-implies-lebesgue" href="prop.riemann-implies-lebesgue.html" title="Riemann 可积蕴含 Lebesgue 可积">Riemann 可积蕴含 Lebesgue 可积</a> 知两种积分相同。在半轴上取 <span class="mx">$f_n=f\mathbf1_{[0,n]}$</span>，则 <span class="mx">$0\le f_n\uparrow f$</span>。由 <a class="pn-xlink" data-xlink="thm.mct" href="thm.mct.html" title="单调收敛定理">单调收敛定理</a> 得到以正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>为截断点的等式。对<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$R$</span>，以相邻两个整数夹住它，非负性使对应积分也被夹住，故极限相同。最后用 <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分">反常积分</a> 即得。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.improper-integral-to-improper-comparison">
+  <div class="edge-line"><span class="edge-head"><a href="prop.improper-comparison.html">反常积分的比较判敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把截断端点推向反常端点，比较所得积分极限是否有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.improper-integral-to-integral-test">
+  <div class="edge-line"><span class="edge-head"><a href="thm.integral-test.html">积分判别法</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把积分上限推向正无穷，检验截断积分是否有有限极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.improper-integral-to-jensen">
+  <div class="edge-line"><span class="edge-head"><a href="prop.jensen.html">Jensen 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>圆周零点引起的对数奇性需通过分段取极限来积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.newman-improper">
+  <div class="edge-line"><span class="edge-head"><a href="lem.newman-tauberian.html">Newman 解析定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论是 <span class="mx">$f$</span> 在 <span class="mx">$[0,\infty)$</span> 上的<a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.html" title="反常积分">反常积分</a>收敛，并给出它的值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.prop.moderate-decrease-integrable-improper-integral">
+  <div class="edge-line"><span class="edge-head"><a href="prop.moderate-decrease-integrable.html">二次下降函数的广义积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论涉及整条实轴上的绝对广义可积性。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.riemannsum-improper">
+  <div class="edge-line"><span class="edge-head"><a href="def.riemann-integrable.html">Riemann 可积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>反常积分是普通 Riemann 积分取极限，所以它的定义域里每一段都要先可积。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. Lebl, Basic Analysis I, v6.3, 5.5.1, 5.5.3, 5.5.8, 5.5.10</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">37 个</span></h2><ul class="sibs"><li><a href="def.partition.html">分割</a><span class="lay">layer 20</span></li><li><a href="def.darboux-sum.html">上和与下和</a><span class="lay">layer 21</span></li><li><a href="def.riemann-sum.html">Riemann 和</a><span class="lay">layer 21</span></li><li><a href="def.riemann-integrable.html">Riemann 可积</a><span class="lay">layer 22</span></li><li><a href="prop.darboux-refinement.html">Darboux 和的夹逼与加细单调性</a><span class="lay">layer 22</span></li><li><a href="thm.darboux-criterion.html">Darboux 判据</a><span class="lay">layer 23</span></li><li><a href="def.antiderivative.html">原函数</a><span class="lay">layer 24</span></li><li><a href="thm.riemann-criterion.html">可积的振幅判据</a><span class="lay">layer 24</span></li><li><a href="prop.integral-linear.html">积分的线性与区间可加</a><span class="lay">layer 25</span></li><li><a href="prop.riemann-product.html">Riemann 可积函数的乘积仍可积</a><span class="lay">layer 25</span></li><li><a href="thm.riemann-lebesgue.html">Riemann–Lebesgue 引理</a><span class="lay">layer 25</span></li><li><a href="prop.integral-order.html">积分的保序与估计</a><span class="lay">layer 26</span></li><li><a href="thm.ftc-riemann-part1.html">变上限积分的导数</a><span class="lay">layer 27</span></li><li><a href="prop.improper-comparison.html">反常积分的比较判敛</a><span class="lay">layer 29</span></li><li><a href="thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a><span class="lay">layer 29</span></li><li><a href="prop.integrable-examples.html">哪些函数可积</a><span class="lay">layer 30</span></li><li><a href="prop.riemann-implies-lebesgue.html">Riemann 可积蕴含 Lebesgue 可积</a><span class="lay">layer 30</span></li><li><a href="prop.antiderivative-constant.html">区间上原函数只差常数</a><span class="lay">layer 31</span></li><li><a href="prop.nonnegative-improper-lebesgue.html">非负连续函数的半轴积分</a><span class="lay">layer 31</span></li><li><a href="thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a><span class="lay">layer 31</span></li><li><a href="thm.mean-value-integral.html">积分中值定理</a><span class="lay">layer 31</span></li><li><a href="prop.integration-by-parts.html">分部积分</a><span class="lay">layer 32</span></li><li><a href="prop.integration-substitution.html">换元积分</a><span class="lay">layer 32</span></li><li><a href="prop.gaussian-first-moment.html">高斯函数的半轴一阶矩</a><span class="lay">layer 33</span></li><li><a href="prop.circle-exponential-orthogonality.html">圆周指数函数的标准正交性</a><span class="lay">layer 37</span></li><li><a href="lem.sine-harmonic-partial-bound.html">正弦调和级数部分和的全局一致界</a><span class="lay">layer 38</span></li><li><a href="prop.arctan-half-line-integral.html">反正切型半轴积分</a><span class="lay">layer 38</span></li><li><a href="prop.dirichlet-kernel-partial-sum.html">Dirichlet 核与 Fourier 部分和的误差公式</a><span class="lay">layer 38</span></li><li><a href="prop.fourier-partial-sum-best-approximation.html">Fourier 部分和的最佳平方逼近</a><span class="lay">layer 38</span></li><li><a href="prop.trigonometric-polynomial-l2-density.html">三角多项式对圆周上 Riemann 可积函数的均方逼近</a><span class="lay">layer 39</span></li><li><a href="thm.fourier-series-differentiable-point.html">可导点处的 Fourier 级数收敛</a><span class="lay">layer 39</span></li><li><a href="thm.fourier-series-divergence-at-point.html">Fourier 级数在一点发散的连续函数</a><span class="lay">layer 39</span></li><li><a href="thm.fourier-series-lipschitz-point.html">Lipschitz 点处的 Fourier 收敛</a><span class="lay">layer 39</span></li><li><a href="cor.fourier-localization.html">Riemann 局部化原理</a><span class="lay">layer 40</span></li><li><a href="cor.fourier-parseval-riemann.html">Riemann 可积函数的 Parseval 等式</a><span class="lay">layer 40</span></li><li><a href="thm.isoperimetric-fourier.html">等周不等式的 Fourier 形式</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.improper-integral">在星图里打开「反常积分」</a>　·　
+      <a href="../browse/analysis.riemann.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.improper-integral.md">Markdown 原文</a>　·　
+      <a href="def.improper-integral.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.improper-integral</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

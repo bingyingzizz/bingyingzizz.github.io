@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考察以空集为源和以单点集为靶的函数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：映射 + 终对象 / 始对象 ⟹ 集合范畴的始对象与终对象。对任意集合 X ，空图像是唯一的函数 ∅→ X ，每个 x∈ X 只能映到 ，所以也恰有一个函数 X→{} 。这分别是始对象和终对象的泛性质。若存在零对象 O ，由终性和始性就分别有函数 {}→ O 与 O→∅ 。复合必须…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.set-initial-final.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.basic.html#proofs">范畴与图</a><span class="sep">›</span><span aria-current="page">imp.set-initial-final</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.set-initial-final</code></p>
+  <h1>考察以空集为源和以单点集为靶的函数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.function.html">映射</a> <span class="op">+</span> <a href="../nodes/def.final-initial.html">终对象 / 始对象</a> <span class="op">⟹</span> <a href="../nodes/prop.set-initial-final.html">集合范畴的始对象与终对象</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.function.html">映射</a> <span class="an-en" lang="en">Mapping</span> <code>def.function</code>
+  <div class="an-stm"><p>设 <span class="mx">$A,B$</span> 是集合。<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">关系</a> <span class="mx">$f\subseteq A\times B$</span> 称为从 <span class="mx">$A$</span> 到 <span class="mx">$B$</span> 的<strong>映射</strong>，记作 <span class="mx">$f:A\to B$</span>，若每个 <span class="mx">$a\in A$</span> 恰对应一个 <span class="mx">$b\in B$</span>，即</p><div class="mx mx-d">$$(\forall a\in A)(\exists! b\in B)\ (a,b)\in f.$$</div><p>记这个 <span class="mx">$b$</span> 为 <span class="mx">$f(a)$</span>。称 <span class="mx">$A$</span> 为定义域，<span class="mx">$B$</span> 为陪域。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.final-initial.html">终对象 / 始对象</a> <span class="an-en" lang="en">Terminal and Initial Objects</span> <code>def.final-initial</code>
+  <div class="an-stm"><p><span class="mx">$\mathcal{C}$</span> 的<strong>终对象</strong> <span class="mx">$\mathbf{1}_{\mathcal{C}}$</span> 是<a class="pn-xlink" data-xlink="def.commutative-diagram" href="../nodes/def.commutative-diagram.html" title="图（指标函子）">空图</a> <span class="mx">$\emptyset \to \mathcal{C}$</span> 的极限，<strong>始对象</strong> <span class="mx">$\mathbf{0}_{\mathcal{C}}$</span> 是它的<a class="pn-xlink" data-xlink="def.limit" href="../nodes/def.limit.html" title="极限/余极限">余极限</a>。用态射集来刻画：</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(X, \mathbf{1}_{\mathcal{C}}) = \{*\}, \qquad \operatorname{Hom}_{\mathcal{C}}(\mathbf{0}_{\mathcal{C}}, X) = \{*\}$$</div><p>（对每个对象 <span class="mx">$X$</span> 都恰好只有一个态射）。二者同时存在且<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a>时，叫<strong><a class="pn-xlink" data-xlink="def.zero-object" href="../nodes/def.zero-object.html" title="零对象">零对象</a></strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.set-initial-final.html">集合范畴的始对象与终对象</a> <span class="an-en" lang="en">Initial and terminal objects in the category of sets</span> <code>prop.set-initial-final</code>
+  <div class="an-stm"><div data-conclusion="prop.set-initial-final"><div lang="zh-CN"><p>在 <a class="pn-xlink" data-xlink="def.category-of-sets" href="../nodes/def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中，<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>是<a class="pn-xlink" data-xlink="def.final-initial" href="../nodes/def.final-initial.html" title="终对象 / 始对象">始对象</a>，任一单点集都是<a class="pn-xlink" data-xlink="def.final-initial" href="../nodes/def.final-initial.html" title="终对象 / 始对象">终对象</a>，不存在<a class="pn-xlink" data-xlink="def.zero-object" href="../nodes/def.zero-object.html" title="零对象">零对象</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.set-initial-final"><strong>Conclusion</strong><div lang="en"><p>In <a class="pn-xlink" data-xlink="def.category-of-sets" href="../nodes/def.category-of-sets.en.html" title="category of sets"><span class="mx">$\mathbf{Set}$</span></a> the <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set">empty set</a> is an <a class="pn-xlink" data-xlink="def.final-initial" href="../nodes/def.final-initial.en.html" title="Terminal and Initial">initial object</a> and any <a class="pn-xlink" data-xlink="ax.pair" href="../nodes/ax.pair.en.html" title="axiom of pairing">singleton</a> is a <a class="pn-xlink" data-xlink="def.final-initial" href="../nodes/def.final-initial.en.html" title="Terminal and Initial">terminal object</a>; there is no <a class="pn-xlink" data-xlink="def.zero-object" href="../nodes/def.zero-object.en.html" title="zero object and biproduct">zero object</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Consider functions from the empty set and into a singleton</h3><div class="proof" lang="en"><p>For any set <span class="mx">$X$</span> the empty graph is the unique <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.en.html" title="mapping">function</a> <span class="mx">$\emptyset\to X$</span>. Every <span class="mx">$x\in X$</span> must <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.en.html" title="mapping">map</a> to <span class="mx">$*$</span>, so there is also exactly one function <span class="mx">$X\to\{*\}$</span>. These are the respective universal properties of <a class="pn-xlink" data-xlink="def.final-initial" href="../nodes/def.final-initial.en.html" title="Terminal and Initial">initial</a> and <a class="pn-xlink" data-xlink="def.final-initial" href="../nodes/def.final-initial.en.html" title="Terminal and Initial">terminal objects</a>. If a <a class="pn-xlink" data-xlink="def.zero-object" href="../nodes/def.zero-object.en.html" title="zero object and biproduct">zero object</a> <span class="mx">$O$</span> existed, terminality and initiality would give <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.en.html" title="mapping">functions</a> <span class="mx">$\{*\}\to O$</span> and <span class="mx">$O\to\emptyset$</span>. Their composite would have to send <span class="mx">$*$</span> to some element of the <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set">empty set</a>, a contradiction.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对任意集合 <span class="mx">$X$</span>，空图像是唯一的<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">函数</a> <span class="mx">$\emptyset\to X$</span>，每个 <span class="mx">$x\in X$</span> 只能映到 <span class="mx">$*$</span>，所以也恰有一个函数 <span class="mx">$X\to\{*\}$</span>。这分别是<a class="pn-xlink" data-xlink="def.final-initial" href="../nodes/def.final-initial.html" title="终对象 / 始对象">始对象</a>和<a class="pn-xlink" data-xlink="def.final-initial" href="../nodes/def.final-initial.html" title="终对象 / 始对象">终对象</a>的泛性质。若存在<a class="pn-xlink" data-xlink="def.zero-object" href="../nodes/def.zero-object.html" title="零对象">零对象</a> <span class="mx">$O$</span>，由终性和始性就分别有函数 <span class="mx">$\{*\}\to O$</span> 与 <span class="mx">$O\to\emptyset$</span>。复合必须把 <span class="mx">$*$</span> 送到<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>的某个元素，矛盾。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.set-initial-final">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.set-initial-final.html#e-imp.set-initial-final">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.basic.html#proofs">范畴与图 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.set-initial-final.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

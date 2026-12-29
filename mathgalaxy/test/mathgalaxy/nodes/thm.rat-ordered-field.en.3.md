@@ -1,0 +1,11 @@
+# Q is an ordered field　`thm.rat-ordered-field`
+English entry · root `../`
+[in graph](../#n=thm.rat-ordered-field)　·　[Chinese page (authoritative)](./thm.rat-ordered-field.md)
+
+- [dep.ordered-rat](../proofs/dep.ordered-rat.en.md) · definition (draft)
+
+- [imp.rat-ordered-field](../proofs/imp.rat-ordered-field.en.md) · implication (draft)
+
+
+Cite: `thm.rat-ordered-field` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

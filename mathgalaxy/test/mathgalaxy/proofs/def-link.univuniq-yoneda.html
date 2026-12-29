@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双向使用万有性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：表示函子 ⟹ 万有元素唯一到唯一同构。由 (X,s) 的万有性，有唯一的 u:X→ Y 把 s 送到 t 。同理得到 v:Y→ X 把 t 送回 s 。于是 vu 和 1X 都把 s 送到自身，由同一唯一性可知 vu=1X 。交换两者得 uv=1Y ，故 u 是所求同构。∎">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/def-link.univuniq-yoneda.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.yoneda.html#proofs">预层与米田</a><span class="sep">›</span><span aria-current="page">def-link.univuniq-yoneda</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>def-link.univuniq-yoneda</code></p>
+  <h1>双向使用万有性</h1>
+  <p class="pf-rel big"><a href="../nodes/def.representable.html">表示函子</a> <span class="op">⟹</span> <a href="../nodes/prop.universal-unique-iso.html">万有元素唯一到唯一同构</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.representable.html">表示函子</a> <span class="an-en" lang="en">Representable functor</span> <code>def.representable</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal C$</span> <a class="pn-xlink" data-xlink="def.category" href="../nodes/def.category.html" title="范畴">局部小</a>，<span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 是<a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">函子</a>。</p><p><strong>（一）万有元素。</strong> 对象 <span class="mx">$X \in \mathcal{C}$</span> 连同一个元素 <span class="mx">$s \in F(X)$</span> 叫对 <span class="mx">$F$</span> <strong>万有</strong>，如果</p><div class="mx mx-d">$$\forall Y \in \mathcal{C},\ \forall t \in F(Y),\ \exists! \, f : X \to Y,\qquad F(f)(s) = t$$</div><p>这时也说 <span class="mx">$F$</span> 被 <span class="mx">$(X, s)$</span> <strong>表示</strong>。</p><p><strong>（二）可表示。</strong> 若 <a class="pn-xlink" data-xlink="def.hom-functor" href="../nodes/def.hom-functor.html" title="Hom 函子"><span class="mx">$F \cong \operatorname{Hom}_{\mathcal{C}}(X, -)$</span></a>，就说 <span class="mx">$F$</span> 被 <span class="mx">$X$</span> <strong>表示</strong>，<span class="mx">$X$</span> 叫 <span class="mx">$F$</span> 的<strong>表示对象</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.universal-unique-iso.html">万有元素唯一到唯一同构</a> <span class="an-en" lang="en">A universal element is unique up to unique isomorphism</span> <code>prop.universal-unique-iso</code>
+  <div class="an-stm"><div data-conclusion="prop.universal-unique-iso"><div lang="zh-CN"><p>设 <span class="mx">$F:\mathcal C\to\mathbf{Set}$</span>，<span class="mx">$(X,s)$</span> 和 <span class="mx">$(Y,t)$</span> 是它的两组<a class="pn-xlink" data-xlink="def.representable" href="../nodes/def.representable.html" title="表示函子">万有元素</a>。则存在唯一的<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a> <span class="mx">$u:X\to Y$</span> 使 <span class="mx">$F(u)(s)=t$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.universal-unique-iso"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$F:\mathcal C\to\mathbf{Set}$</span> be a <a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.en.html" title="functor">functor</a> and let <span class="mx">$(X,s)$</span> and <span class="mx">$(Y,t)$</span> be two universal elements for it. There is a unique isomorphism <span class="mx">$u:X\to Y$</span> such that <span class="mx">$F(u)(s)=t$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Applying the universal property in both directions</h3><div class="proof" lang="en"><p>By the universal property of <span class="mx">$(X,s)$</span> there is a unique <span class="mx">$u:X\to Y$</span> sending <span class="mx">$s$</span> to <span class="mx">$t$</span>. Similarly we obtain <span class="mx">$v:Y\to X$</span> sending <span class="mx">$t$</span> back to <span class="mx">$s$</span>. Both <span class="mx">$vu$</span> and <span class="mx">$1_X$</span> thus send <span class="mx">$s$</span> to itself, so the same uniqueness gives <span class="mx">$vu=1_X$</span>. Interchanging the two objects gives <span class="mx">$uv=1_Y$</span>, making <span class="mx">$u$</span> the required isomorphism. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <span class="mx">$(X,s)$</span> 的<a class="pn-xlink" data-xlink="def.representable" href="../nodes/def.representable.html" title="表示函子">万有性</a>，有唯一的 <span class="mx">$u:X\to Y$</span> 把 <span class="mx">$s$</span> 送到 <span class="mx">$t$</span>。同理得到 <span class="mx">$v:Y\to X$</span> 把 <span class="mx">$t$</span> 送回 <span class="mx">$s$</span>。于是 <span class="mx">$vu$</span> 和 <span class="mx">$1_X$</span> 都把 <span class="mx">$s$</span> 送到自身，由同一唯一性可知 <span class="mx">$vu=1_X$</span>。交换两者得 <span class="mx">$uv=1_Y$</span>，故 <span class="mx">$u$</span> 是所求<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=def-link.univuniq-yoneda">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.universal-unique-iso.html#e-def-link.univuniq-yoneda">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.yoneda.html#proofs">预层与米田 的全部推导 · all derivations in this cluster</a> · 
+  <a href="def-link.univuniq-yoneda.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

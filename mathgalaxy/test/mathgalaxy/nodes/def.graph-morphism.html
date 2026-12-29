@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图的态射（graph morphism） · 数学星图 MathGalaxy</title>
+<meta name="description" content="从有向图 (V, E, s, t) 到有向图 (V', E', s', t') 的态射是一对函数 φ1 : V → V', φ2 : E → E' 使得下面两个方块都交换： s' ∘ φ2 = φ1 ∘ s, t' ∘ φ2 = φ1 ∘ t 也就是说： φ1 把一条边的起点送到这条边的像的起点，把终点送到终点。 · English: graph morphism">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.graph-morphism.html">
+<link rel="alternate" type="text/markdown" href="def.graph-morphism.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.graph-morphism.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.graph-morphism.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.graph-morphism.html">
+<link rel="alternate" hreflang="x-default" href="def.graph-morphism.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="图的态射（graph morphism） · 数学星图 MathGalaxy">
+<meta property="og:description" content="从有向图 (V, E, s, t) 到有向图 (V', E', s', t') 的态射是一对函数 φ1 : V → V', φ2 : E → E' 使得下面两个方块都交换： s' ∘ φ2 = φ1 ∘ s, t' ∘ φ2 = φ1 ∘ t 也就是说： φ1 把一条边的起点送到这条边的像的起点，把终点送到终点。 · English: graph morphism">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.graph-morphism.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.graph-morphism.html#concept","name":"图的态射","alternateName":"graph morphism","description":"从有向图 (V, E, s, t) 到有向图 (V', E', s', t') 的态射是一对函数 φ1 : V → V', φ2 : E → E' 使得下面两个方块都交换： s' ∘ φ2 = φ1 ∘ s, t' ∘ φ2 = φ1 ∘ t 也就是说： φ1 把一条边的起点送到这条边的像的起点，把终点送到终点。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.graph-morphism.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.graph-morphism","keywords":"范畴论, 有向图, 交换图"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"范畴与图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.basic.html"},{"@type":"ListItem","position":4,"name":"图的态射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.graph-morphism.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.basic.html">范畴与图</a><span class="sep">›</span><span aria-current="page">图的态射</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.graph-morphism.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>图的态射<span class="en" lang="en">graph morphism</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.graph-morphism">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.graph-morphism.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 5</li><li>范畴论</li><li>范畴与图</li></ul>
+    <p class="idline"><code>def.graph-morphism</code> · 范畴论 · 有向图 · 交换图</p>
+    <p class="aka"><span class="aka-k">又称</span>图的态射<span class="aka-s">·</span>graph morphism<span class="aka-s">·</span>图的同态</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>从<a class="pn-xlink" data-xlink="def.graph" href="def.graph.html" title="图">有向图</a><span class="mx">$(V, E, s, t)$</span> 到有向图 <span class="mx">$(V', E', s', t')$</span> 的<strong>态射</strong>是一对<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">函数</a></p><div class="mx mx-d">$$\varphi_1 : V \to V', \qquad \varphi_2 : E \to E'$$</div><p>使得下面两个方块都交换：</p><div class="mx mx-d">$$s' \circ \varphi_2 = \varphi_1 \circ s, \qquad t' \circ \varphi_2 = \varphi_1 \circ t$$</div><p>也就是说：<span class="mx">$\varphi_1$</span> 把一条边的起点送到这条边的像的起点，把终点送到终点。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>图态射只要求顶点<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>、边映射与起点、终点映射相容。它可以把两个不同顶点映到同一个顶点，此时连接这两个顶点的边映成自环。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <strong>morphism</strong> from the <a class="pn-xlink" data-xlink="def.graph" href="def.graph.en.html" title="graph">directed graph</a> <span class="mx">$(V, E, s, t)$</span> to the directed graph <span class="mx">$(V', E', s', t')$</span> is a pair of <a class="pn-xlink" data-xlink="def.function" href="def.function.en.html" title="mapping">functions</a></p><div class="mx mx-d">$$\varphi_1 : V \to V', \qquad \varphi_2 : E \to E'$$</div><p>such that both squares commute:</p><div class="mx mx-d">$$s' \circ \varphi_2 = \varphi_1 \circ s, \qquad t' \circ \varphi_2 = \varphi_1 \circ t$$</div><p>That is, <span class="mx">$\varphi_1$</span> sends the source of an edge to the source of its image and the target to the target.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>A graph morphism only requires the maps on vertices and edges to respect sources and targets. It may send two distinct vertices to the same vertex, in which case an edge joining them maps to a loop.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-dep.graph-graph-morphism">
+  <div class="edge-line"><span class="edge-head"><a href="def.graph.html">图</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>源与靶都是有向图，两个方块用到它们各自的起点<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>和终点映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.function-graph-morphism">
+  <div class="edge-line"><span class="edge-head"><a href="def.function.html">映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>图的态射是一<strong>对函数</strong> <span class="mx">$(\varphi_1, \varphi_2)$</span>，再加上两条交换性等式。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>M. Barr and C. Wells, Category Theory Lecture Notes for ESSLLI (1999), §1.2, Definition 1.2.1, p. 2</li><li>S. Mac Lane, Categories for the Working Mathematician, 2nd ed. (Springer, 1998), Ch. II §7, p. 48 (graph morphisms)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">47 个</span></h2><ul class="sibs"><li><a href="def.universe.html">Grothendieck 宇宙</a><span class="lay">layer 2</span></li><li><a href="ax.grothendieck-universe.html">Grothendieck 宇宙公理</a><span class="lay">layer 3</span></li><li><a href="def.graph.html">图</a><span class="lay">layer 4</span></li><li><a href="def.category.html">范畴</a><span class="lay">layer 5</span></li><li><a href="def.category-of-monoids.html">幺半群范畴</a><span class="lay">layer 6</span></li><li><a href="def.category-of-sets.html">集合范畴 Set</a><span class="lay">layer 6</span></li><li><a href="def.isomorphism.html">同构</a><span class="lay">layer 6</span></li><li><a href="def.open-set-category.html">开集范畴</a><span class="lay">layer 6</span></li><li><a href="def.opposite-category.html">反范畴</a><span class="lay">layer 6</span></li><li><a href="def.right-calculus-of-fractions.html">右分式演算</a><span class="lay">layer 6</span></li><li><a href="def.section-retraction.html">截面与收缩</a><span class="lay">layer 6</span></li><li><a href="def.subcategory.html">子范畴</a><span class="lay">layer 6</span></li><li><a href="def.category-of-groups.html">群范畴 Grp</a><span class="lay">layer 7</span></li><li><a href="def.category-of-topological-spaces.html">拓扑空间范畴 Top</a><span class="lay">layer 7</span></li><li><a href="def.groupoid.html">群胚</a><span class="lay">layer 7</span></li><li><a href="prop.iso-unique-section.html">同构的截面与收缩唯一</a><span class="lay">layer 7</span></li><li><a href="prop.universe-closure.html">小集合的封闭性</a><span class="lay">layer 7</span></li><li><a href="def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a><span class="lay">layer 8</span></li><li><a href="def.category-of-g-sets.html">G-集范畴</a><span class="lay">layer 8</span></li><li><a href="def.localization.html">范畴的局部化</a><span class="lay">layer 8</span></li><li><a href="prop.functor-preserves-sections.html">函子保截面与收缩</a><span class="lay">layer 8</span></li><li><a href="prop.small-sets-category-size.html">集合范畴的大小</a><span class="lay">layer 8</span></li><li><a href="def.category-of-fields.html">域范畴</a><span class="lay">layer 9</span></li><li><a href="prop.calculus-of-fractions.html">分式演算下的局部化</a><span class="lay">layer 9</span></li><li><a href="prop.localization-paths.html">小范畴的局部化存在</a><span class="lay">layer 9</span></li><li><a href="def.zero-morphism.html">零态射</a><span class="lay">layer 10</span></li><li><a href="def.category-of-algebras.html">R-代数范畴</a><span class="lay">layer 11</span></li><li><a href="def.arrow-category.html">箭头范畴</a><span class="lay">layer 12</span></li><li><a href="prop.localization-hom-colim.html">局部化的 Hom 是滤过余极限</a><span class="lay">layer 13</span></li><li><a href="prop.localization-functor-exact.html">右分式局部化保有限极限</a><span class="lay">layer 14</span></li><li><a href="prop.projective-universal-epi.html">投射对象与满态射的截面</a><span class="lay">layer 14</span></li><li><a href="def.category-of-rings.html">环范畴</a><span class="lay">layer 15</span></li><li><a href="prop.preorder-as-category.html">预序集就是「Hom 至多一元」的小范畴</a><span class="lay">layer 15</span></li><li><a href="prop.set-initial-final.html">集合范畴的始对象与终对象</a><span class="lay">layer 15</span></li><li><a href="def.category-of-vector-spaces.html">向量空间范畴 Vect</a><span class="lay">layer 16</span></li><li><a href="def.mor-domain-codomain.html">态射范畴上的域与余域函子</a><span class="lay">layer 16</span></li><li><a href="prop.cat-final-initial-products.html">Cat 的终始对象与有限积</a><span class="lay">layer 17</span></li><li><a href="ex.top-no-exponential.html">有理数空间上的指数对象反例</a><span class="lay">layer 18</span></li><li><a href="prop.grp-zero.html">平凡群是群范畴的零对象</a><span class="lay">layer 18</span></li><li><a href="prop.grp-obstructions.html">群范畴既非加法范畴也非笛卡尔闭范畴</a><span class="lay">layer 19</span></li><li><a href="prop.set-power-object.html">集合范畴的子对象分类子与幂对象</a><span class="lay">layer 19</span></li><li><a href="prop.grp-kernel-image.html">群范畴中的核与像</a><span class="lay">layer 20</span></li><li><a href="prop.field-category-limits.html">域范畴中的特征障碍与等化子</a><span class="lay">layer 21</span></li><li><a href="prop.matrix-category.html">矩阵范畴</a><span class="lay">layer 21</span></li><li><a href="prop.monoid-group-completion.html">幺半群的群化</a><span class="lay">layer 21</span></li><li><a href="prop.g-sets-topos.html">群作用与拓扑斯</a><span class="lay">layer 23</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.graph-morphism">在星图里打开「图的态射」</a>　·　
+      <a href="../browse/cat.basic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.graph-morphism.md">Markdown 原文</a>　·　
+      <a href="def.graph-morphism.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.graph-morphism</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

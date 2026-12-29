@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用有限子覆盖将外点与紧集分开 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Hausdorff 空间 + 紧 + 子空间拓扑 ⟹ Hausdorff 空间的紧子集闭。固定 x∉ K 。考虑所有与 x 的某个开邻域不交的开集。由 Hausdorff 性，这些开集覆盖 K ，故限制到 K 后可取有限子覆盖。相应的有限个 x 的开邻域之交仍是开邻域，且不交于 K…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.hausdorff-compact-closed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">imp.hausdorff-compact-closed</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.hausdorff-compact-closed</code></p>
+  <h1>用有限子覆盖将外点与紧集分开</h1>
+  <p class="pf-rel big"><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="an-en" lang="en">Hausdorff</span> <code>def.hausdorff</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$\mathcal T_X$</span> 是它的开集族。若任意两个不同点都有不交的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>，就称 <span class="mx">$X$</span> 是 <strong>Hausdorff 空间</strong>，也称 <strong><span class="mx">$T_{2}$</span> 空间</strong>。写成量词形式，即</p><div class="mx mx-d" data-mg-linked-tex="\forall x,y\in X,\ x\ne y\implies\exists U,V\in\href{../nodes/def.topology.html}{\mathcal T_X}:\ x\in U,\ y\in V,\ \href{../nodes/def.union-inter.html}{U\cap V}=\emptyset." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.topology.html&quot;,&quot;target&quot;:&quot;def.topology&quot;},{&quot;href&quot;:&quot;../nodes/def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$$\forall x,y\in X,\ x\ne y\implies\exists U,V\in\mathcal T_X:\ x\in U,\ y\in V,\ U\cap V=\emptyset.$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact.html">紧</a> <span class="an-en" lang="en">Compact</span> <code>def.compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a></strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong><a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">开覆盖</a></strong>都有<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p><a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>后是紧空间。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="an-en" lang="en">Subspace topology</span> <code>def.subspace-topology</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$(X, \mathcal{T})$</span></a> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$Y \subseteq X$</span>。<span class="mx">$Y$</span> 上的<strong>子空间拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, U \cap Y : U \in \mathcal{T} \,\}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a> <span class="an-en" lang="en">Compact subsets of a Hausdorff space are closed</span> <code>prop.hausdorff-compact-closed</code>
+  <div class="an-stm"><div data-conclusion="prop.hausdorff-compact-closed"><div lang="zh-CN"><p>若 <span class="mx">$X$</span> 是 <a class="pn-xlink" data-xlink="def.hausdorff" href="../nodes/def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>，<span class="mx">$K\subseteq X$</span> 在<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>下紧，则 <span class="mx">$K$</span> 在 <span class="mx">$X$</span> 中闭。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.hausdorff-compact-closed"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx">$X$</span> is <a class="pn-xlink" data-xlink="def.hausdorff" href="../nodes/def.hausdorff.en.html" title="Hausdorff">Hausdorff</a> and <span class="mx">$K\subseteq X$</span> is <a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.en.html" title="compact">compact</a> in the <a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.en.html" title="subspace topology">subspace topology</a>, then <span class="mx">$K$</span> is <a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.en.html" title="closed set and closure">closed</a> in <span class="mx">$X$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Separate an exterior point from the compact set using a finite subcover</h3><div class="proof" lang="en"><p>Fix <span class="mx">$x\notin K$</span>. Consider all <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open sets</a> disjoint from some <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhood</a> of <span class="mx">$x$</span>. By <a class="pn-xlink" data-xlink="def.hausdorff" href="../nodes/def.hausdorff.en.html" title="Hausdorff">Hausdorffness</a>, these open sets cover <span class="mx">$K$</span>, so after restricting to <span class="mx">$K$</span> one can choose a <a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.en.html" title="Covers and subcovers">finite subcover</a>. The intersection of the corresponding finitely many <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhoods</a> of <span class="mx">$x$</span> is still an open neighborhood, disjoint from <span class="mx">$K$</span>. The complement is therefore open.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>固定 <span class="mx">$x\notin K$</span>。考虑所有与 <span class="mx">$x$</span> 的某个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>不交的<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>。由 <a class="pn-xlink" data-xlink="def.hausdorff" href="../nodes/def.hausdorff.html" title="Hausdorff 空间">Hausdorff 性</a>，这些开集覆盖 <span class="mx">$K$</span>，故限制到 <span class="mx">$K$</span> 后可取<a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>。相应的有限个 <span class="mx">$x$</span> 的开邻域之交仍是开邻域，且不交于 <span class="mx">$K$</span>。因此补集开。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.hausdorff-compact-closed">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.hausdorff-compact-closed.html#e-imp.hausdorff-compact-closed">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.hausdorff-compact-closed.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

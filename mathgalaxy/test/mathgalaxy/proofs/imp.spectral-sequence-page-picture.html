@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>读取双次数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：谱序列 ⟹ 上同调谱序列的微分方向。由上同调谱序列的定义， dr 的双次数是 (r,1-r) 。两个坐标的增量之和为 r+(1-r)=1 。代入 r=0,1,2 ，分别得到 (0,1) 、 (1,0) 、 (2,-1) 。∎">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.spectral-sequence-page-picture.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.spectral.html#proofs">过滤与谱序列</a><span class="sep">›</span><span aria-current="page">imp.spectral-sequence-page-picture</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.spectral-sequence-page-picture</code></p>
+  <h1>读取双次数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.spectral-sequence-page-picture.html">上同调谱序列的微分方向</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="an-en" lang="en">Spectral sequence</span> <code>def.spectral-sequence</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.abelian-category" href="../nodes/def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>中的<a class="pn-xlink" data-xlink="def.cohomology" href="../nodes/def.cohomology.html" title="同调">上同调</a>型谱序列由下列数据组成：</p><ol><li value="1">各页的双分次对象 <span class="mx">$E_r^{p,q}$</span>（<span class="mx">$p,q\in\mathbb Z$</span>、<span class="mx">$r\ge r_0$</span>）及满足 <span class="mx">$d_r^2=0$</span> 的微分</li></ol><div class="mx mx-d">$$d^{p,q}_{r} : E^{p,q}_{r} \longrightarrow E^{p+r,\, q-r+1}_{r}$$</div><ol><li value="2">逐页指定的<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a> <span class="mx">$E^{p,q}_{r+1}\cong\ker d^{p,q}_r/\operatorname{im}d^{p-r,q+r-1}_r$</span>。</li></ol><p>若每个固定位置的进出微分从某一页起都为零，由指定同构得到稳定值 <span class="mx">$E_\infty^{p,q}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.spectral-sequence-page-picture.html">上同调谱序列的微分方向</a> <span class="an-en" lang="en">Pages of a spectral sequence in the (p,q) plane</span> <code>prop.spectral-sequence-page-picture</code>
+  <div class="an-stm"><div data-conclusion="prop.spectral-sequence-page-picture"><div lang="zh-CN"><p>按上同调双次数约定，第 <span class="mx">$r$</span> 页的微分从 <span class="mx">$(p,q)$</span> 指向 <span class="mx">$(p+r,q-r+1)$</span>，总次数增加一。若相应页面存在，则 <span class="mx">$d_0$</span> 向上一步，<span class="mx">$d_1$</span> 向右一步，<span class="mx">$d_2$</span> 向右两步并向下一步。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.spectral-sequence-page-picture"><strong>Conclusion</strong><div lang="en"><p>With cohomological bidegrees, the differential on page <span class="mx">$r$</span> goes from <span class="mx">$(p,q)$</span> to <span class="mx">$(p+r,q-r+1)$</span>, increasing the total degree by one. When the corresponding pages exist, <span class="mx">$d_0$</span> moves one step up, <span class="mx">$d_1$</span> one step right, and <span class="mx">$d_2$</span> two steps right and one step down.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Reading off the bidegree</h3><div class="proof" lang="en"><p>By the definition of a cohomological spectral sequence, <span class="mx">$d_r$</span> has bidegree <span class="mx">$(r,1-r)$</span>. The coordinate increments sum to <span class="mx">$r+(1-r)=1$</span>. Substituting <span class="mx">$r=0,1,2$</span> gives <span class="mx">$(0,1)$</span>, <span class="mx">$(1,0)$</span> and <span class="mx">$(2,-1)$</span>, respectively. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由上同调<a class="pn-xlink" data-xlink="def.spectral-sequence" href="../nodes/def.spectral-sequence.html" title="谱序列">谱序列</a>的定义，<span class="mx">$d_r$</span> 的双次数是 <span class="mx">$(r,1-r)$</span>。两个坐标的增量之和为 <span class="mx">$r+(1-r)=1$</span>。代入 <span class="mx">$r=0,1,2$</span>，分别得到 <span class="mx">$(0,1)$</span>、<span class="mx">$(1,0)$</span>、<span class="mx">$(2,-1)$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.spectral-sequence-page-picture">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.spectral-sequence-page-picture.html#e-imp.spectral-sequence-page-picture">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.spectral.html#proofs">过滤与谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.spectral-sequence-page-picture.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

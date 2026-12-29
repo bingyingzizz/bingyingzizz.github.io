@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>乘积中相加指数，和中提出较小的素数幂 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有理数上的 p 进赋值 + 算术基本定理 ⟹ p 进赋值的基本性质。按 def.p-adic-valuation，对非零有理数写 x=p^m a/b 、 y=p^n c/d ，其中 a,b,c,d 均与 p 互素。由算术基本定理， ac 和 bd 都不被 p 整除，故 xy=p^m…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mg4h1-valuation-laws.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-valuation-laws</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-valuation-laws</code></p>
+  <h1>乘积中相加指数，和中提出较小的素数幂</h1>
+  <p class="pf-rel big"><a href="../nodes/def.p-adic-valuation.html">有理数上的 p 进赋值</a> <span class="op">+</span> <a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="op">⟹</span> <a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.p-adic-valuation.html">有理数上的 p 进赋值</a> <span class="an-en" lang="en">P-adic valuation on the rationals</span> <code>def.p-adic-valuation</code>
+  <div class="an-stm"><p>固定<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>。定义 <span class="mx">$\operatorname{ord}_p(0)=+\infty$</span>；对于非零<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a> <span class="mx">$x=p^m a/b$</span>，其中 <span class="mx">$m\in\mathbb Z$</span>，<span class="mx">$a,b\in\mathbb Z$</span> 且 <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除"><span class="mx">$p\nmid ab$</span></a>，令 <span class="mx">$\operatorname{ord}_p(x)=m$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="an-en" lang="en">Fundamental theorem of arithmetic</span> <code>thm.fundamental-arithmetic</code>
+  <div class="an-stm"><p>每个<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n &gt; 1$</span> 都能唯一地写成</p><div class="mx mx-d">$$n = p_{1}^{e_{1}} p_{2}^{e_{2}} \cdots p_{r}^{e_{r}},$$</div><p>其中 <span class="mx">$p_{1} &lt; p_{2} &lt; \cdots &lt; p_{r}$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a>，<span class="mx">$e_{i} \in \mathbb{Z}_{\ge 1}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a> <span class="an-en" lang="en">Laws of the p-adic valuation</span> <code>lem.valuation-laws</code>
+  <div class="an-stm"><div data-conclusion="lem.valuation-laws"><div lang="zh-CN"><p>对<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a> <span class="mx">$x,y$</span>，<a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(xy)=\operatorname{ord}_p(x)+\operatorname{ord}_p(y)$</span></a> 且 <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(x+y)\ge\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span></a>，采用 <span class="mx">$+\infty$</span> 的通常约定。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.valuation-laws"><strong>Conclusion</strong><div lang="en"><p>For <a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.en.html" title="rationals">rational numbers</a> <span class="mx">$x,y$</span>, we have <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.en.html" title="p-adic valuation on the rationals"><span class="mx">$\operatorname{ord}_p(xy)=\operatorname{ord}_p(x)+\operatorname{ord}_p(y)$</span></a> and <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.en.html" title="p-adic valuation on the rationals"><span class="mx">$\operatorname{ord}_p(x+y)\ge\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span></a>, with the usual conventions for <span class="mx">$+\infty$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Adding exponents in products and factoring out the smaller prime power in sums</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.en.html" title="p-adic valuation on the rationals">p-adic valuation on the rationals</a>, write the nonzero <a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.en.html" title="rationals">rational numbers</a> as <span class="mx">$x=p^m a/b$</span> and <span class="mx">$y=p^n c/d$</span>, with <span class="mx">$a,b,c,d$</span> all <a class="pn-xlink" data-xlink="def.gcd" href="../nodes/def.gcd.en.html" title="greatest common divisor">coprime</a> to <span class="mx">$p$</span>. By the <a class="pn-xlink" data-xlink="thm.fundamental-arithmetic" href="../nodes/thm.fundamental-arithmetic.en.html" title="fundamental theorem of arithmetic">fundamental theorem of arithmetic</a>, neither <span class="mx">$ac$</span> nor <span class="mx">$bd$</span> is <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.en.html" title="divisibility">divisible</a> by <span class="mx">$p$</span>; hence the valuation of <span class="mx">$xy=p^{m+n}ac/(bd)$</span> is <span class="mx">$m+n$</span>.</p><p>Without loss of generality, assume <span class="mx">$m\le n$</span>. Then</p><div class="mx mx-d">$$x+y=p^m\frac{ad+p^{n-m}bc}{bd}.$$</div><p>The denominator is not divisible by <span class="mx">$p$</span>. If the numerator is nonzero, it is an <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integer</a>, so its valuation is nonnegative, giving <span class="mx">$\operatorname{ord}_p(x+y)\ge m$</span>. If the numerator is zero, the valuation on the left is <span class="mx">$+\infty$</span>, so the inequality still holds.</p><p>If <span class="mx">$x=0$</span> or <span class="mx">$y=0$</span>, then <span class="mx">$\operatorname{ord}_p(xy)=+\infty=\operatorname{ord}_p(x)+\operatorname{ord}_p(y)$</span>, and <span class="mx">$\operatorname{ord}_p(x+y)=\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span>, including the case that both are zero.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.html" title="有理数上的 p 进赋值">有理数上的 p 进赋值</a>，对非零<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a>写 <span class="mx">$x=p^m a/b$</span>、<span class="mx">$y=p^n c/d$</span>，其中 <span class="mx">$a,b,c,d$</span> 均与 <span class="mx">$p$</span> <a class="pn-xlink" data-xlink="def.gcd" href="../nodes/def.gcd.html" title="最大公因数">互素</a>。由<a class="pn-xlink" data-xlink="thm.fundamental-arithmetic" href="../nodes/thm.fundamental-arithmetic.html" title="算术基本定理">算术基本定理</a>，<span class="mx">$ac$</span> 和 <span class="mx">$bd$</span> 都不被 <span class="mx">$p$</span> <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除">整除</a>，故 <span class="mx">$xy=p^{m+n}ac/(bd)$</span> 的赋值为 <span class="mx">$m+n$</span>。</p><p>不妨设 <span class="mx">$m\le n$</span>。于是</p><div class="mx mx-d">$$x+y=p^m\frac{ad+p^{n-m}bc}{bd}.$$</div><p>分母不被 <span class="mx">$p$</span> 整除。分子若非零，它是<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>，赋值非负，故 <span class="mx">$\operatorname{ord}_p(x+y)\ge m$</span>。分子若为零，左边的赋值为 <span class="mx">$+\infty$</span>，不等式仍成立。</p><p>若 <span class="mx">$x=0$</span> 或 <span class="mx">$y=0$</span>，则 <span class="mx">$\operatorname{ord}_p(xy)=+\infty=\operatorname{ord}_p(x)+\operatorname{ord}_p(y)$</span>，且 <span class="mx">$\operatorname{ord}_p(x+y)=\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span>，其中也包括两者都为零的情形。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-valuation-laws">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.valuation-laws.html#e-imp.mg4h1-valuation-laws">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-valuation-laws.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

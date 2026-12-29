@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用 Dirichlet 判别法证明收敛，再将余项两两配对 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Abel–Dirichlet 判别法 ⟹ 交错级数的 Leibniz 判别法。数列 cn=(-1)^n-1 的部分和只取 0 与 1 ，因而有界； (bn) 单调且趋于零。由 thm.abel-dirichlet-series 的 Dirichlet 判别法， ∑ cnbn 收敛。…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.leibniz-alternating-series.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.leibniz-alternating-series</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.leibniz-alternating-series</code></p>
+  <h1>用 Dirichlet 判别法证明收敛，再将余项两两配对</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a> <span class="op">⟹</span> <a href="../nodes/thm.leibniz-alternating-series.html">交错级数的 Leibniz 判别法</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a> <span class="an-en" lang="en">Abel–Dirichlet test</span> <code>thm.abel-dirichlet-series</code>
+  <div class="an-stm"><p><strong>(Dirichlet)</strong> 设 <span class="mx">$\{b_n\}$</span> 单调且 <span class="mx">$b_n \to 0$</span>，而 <a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> 的<strong><a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛">部分和</a>有界</strong>（存在 <span class="mx">$M$</span> 使 <a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛"><span class="mx">$\bigl| \sum_{n \le N} a_n \bigr| \le M$</span></a> 对一切 <span class="mx">$N$</span> 成立）。则 <a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛"><span class="mx">$\sum a_n b_n$</span></a> 收敛。</p><p><strong>(Abel)</strong> 设 <span class="mx">$\{b_n\}$</span> 单调<strong>有界</strong>，而 <span class="mx">$\sum a_n$</span> 收敛。则 <span class="mx">$\sum a_n b_n$</span> 收敛。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.leibniz-alternating-series.html">交错级数的 Leibniz 判别法</a> <span class="an-en" lang="en">Leibniz alternating series test</span> <code>thm.leibniz-alternating-series</code>
+  <div class="an-stm"><div data-conclusion="thm.leibniz-alternating-series"><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>列 <span class="mx">$(b_n)_{n\ge1}$</span> 单调不增且 <span class="mx">$b_n\to0$</span>。则交错<a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛">级数</a> <span class="mx">$\sum_{n=1}^{\infty}(-1)^{n-1}b_n$</span> 收敛。记其和为 <span class="mx">$S$</span>，部分和为 <span class="mx">$S_N$</span>，则对每个 <span class="mx">$N\ge1$</span> 有</p><div class="mx mx-d">$$\lvert S-S_N\rvert\le b_{N+1}.$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.leibniz-alternating-series"><strong>Conclusion</strong><div lang="en"><p>Let the real sequence <span class="mx">$(b_n)_{n\ge1}$</span> be nonincreasing with <span class="mx">$b_n\to0$</span>. Then the alternating series <span class="mx">$\sum_{n=1}^{\infty}(-1)^{n-1}b_n$</span> converges. If <span class="mx">$S$</span> denotes its sum and <span class="mx">$S_N$</span> its partial sums, then for every <span class="mx">$N\ge1$</span></p><div class="mx mx-d">$$\lvert S-S_N\rvert\le b_{N+1}.$$</div></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Prove convergence by Dirichlet&#39;s test, then pair consecutive terms of the remainder</h3><div class="proof" lang="en"><p>The partial sums of <span class="mx">$c_n=(-1)^{n-1}$</span> take only the values <span class="mx">$0$</span> and <span class="mx">$1$</span>, so they are bounded. Also <span class="mx">$(b_n)$</span> is monotone and tends to zero. The Dirichlet test in <a class="pn-xlink" data-xlink="thm.abel-dirichlet-series" href="../nodes/thm.abel-dirichlet-series.en.html" title="Abel–Dirichlet test">Abel–Dirichlet test</a> gives convergence of <span class="mx">$\sum c_nb_n$</span>.</p><p>Fix <span class="mx">$N$</span>. For <span class="mx">$m\ge1$</span> put</p><div class="mx mx-d">$$T_m=(-1)^{N}\bigl(S_{N+2m}-S_N\bigr)=\sum_{j=1}^{2m}(-1)^{j-1}b_{N+j}.$$</div><p>Pairing terms gives <span class="mx">$T_m=\sum_{i=1}^{m}\bigl(b_{N+2i-1}-b_{N+2i}\bigr)\ge0$</span>. Pairing them the other way gives</p><div class="mx mx-d">$$T_m=b_{N+1}-\sum_{i=1}^{m-1}\bigl(b_{N+2i}-b_{N+2i+1}\bigr)-b_{N+2m}\le b_{N+1},$$</div><p>since <span class="mx">$(b_n)$</span> is nonincreasing and tends to zero, so <span class="mx">$b_n\ge0$</span>. Let <span class="mx">$m\to\infty$</span> to obtain <span class="mx">$\lvert S-S_N\rvert\le b_{N+1}$</span>. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>数列 <span class="mx">$c_n=(-1)^{n-1}$</span> 的部分和只取 <span class="mx">$0$</span> 与 <span class="mx">$1$</span>，因而有界；<span class="mx">$(b_n)$</span> 单调且趋于零。由 <a class="pn-xlink" data-xlink="thm.abel-dirichlet-series" href="../nodes/thm.abel-dirichlet-series.html" title="Abel–Dirichlet 判别法">Abel–Dirichlet 判别法</a> 的 Dirichlet 判别法，<span class="mx">$\sum c_nb_n$</span> 收敛。</p><p>固定 <span class="mx">$N$</span>。对 <span class="mx">$m\ge1$</span> 令</p><div class="mx mx-d">$$T_m=(-1)^{N}\bigl(S_{N+2m}-S_N\bigr)=\sum_{j=1}^{2m}(-1)^{j-1}b_{N+j}.$$</div><p>两两分组 <span class="mx">$T_m=\sum_{i=1}^{m}\bigl(b_{N+2i-1}-b_{N+2i}\bigr)\ge0$</span>。另一种分组给出</p><div class="mx mx-d">$$T_m=b_{N+1}-\sum_{i=1}^{m-1}\bigl(b_{N+2i}-b_{N+2i+1}\bigr)-b_{N+2m}\le b_{N+1},$$</div><p>这里用到 <span class="mx">$(b_n)$</span> 单调不增且趋于零，故 <span class="mx">$b_n\ge0$</span>。令 <span class="mx">$m\to\infty$</span> 即得 <span class="mx">$\lvert S-S_N\rvert\le b_{N+1}$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.leibniz-alternating-series">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.leibniz-alternating-series.html#e-imp.leibniz-alternating-series">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.leibniz-alternating-series.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

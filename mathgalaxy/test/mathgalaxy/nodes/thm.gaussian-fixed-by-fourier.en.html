@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gaussian is its own Fourier transform · MathGalaxy</title>
+<meta name="description" content="Let f(x)=e^-π x^2 . Then f∈mathcal S(mathbb R) and for all ξ∈mathbb R , hat f(ξ)=e^-πξ^2=f(ξ), where hat f uses the normalization of def.fourier-transform…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gaussian-fixed-by-fourier.en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gaussian-fixed-by-fourier.html">
+<link rel="alternate" hreflang="en" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gaussian-fixed-by-fourier.en.html">
+<link rel="alternate" hreflang="x-default" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gaussian-fixed-by-fourier.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MathGalaxy">
+<meta property="og:title" content="Gaussian is its own Fourier transform">
+<meta property="og:description" content="Let f(x)=e^-π x^2 . Then f∈mathcal S(mathbb R) and for all ξ∈mathbb R , hat f(ξ)=e^-πξ^2=f(ξ), where hat f uses the normalization of def.fourier-transform…">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gaussian-fixed-by-fourier.en.html">
+<meta property="og:locale" content="en">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gaussian-fixed-by-fourier.en.html#concept","name":"Gaussian is its own Fourier transform","alternateName":"Gauss 函数的 Fourier 自对偶","description":"Let f(x)=e^-π x^2 . Then f∈mathcal S(mathbb R) and for all ξ∈mathbb R , hat f(ξ)=e^-πξ^2=f(ξ), where hat f uses the normalization of def.fourier-transform…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gaussian-fixed-by-fourier.en.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, Gauss 函数, Fourier 变换, 自对偶"}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path">
+  <a href="../en/">MathGalaxy</a><span class="sep">›</span>
+  <a href="../all.html">All concepts</a><span class="sep">›</span>
+  <a href="../browse/#analysis-measure">Functions of a Real Variable</a><span class="sep">›</span>
+  <a href="../browse/analysis.fourier.html">Fourier Analysis</a><span class="sep">›</span>
+  <span aria-current="page">Gaussian is its own Fourier transform</span>
+  </span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><a class="ls-item" href="thm.gaussian-fixed-by-fourier.html" hreflang="zh-CN" lang="zh-CN" data-lang-go="zh">中文</a><span class="ls-sep" aria-hidden="true">/</span><span class="ls-item" aria-current="true" lang="en">EN</span></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Gaussian is its own Fourier transform<span class="en" lang="zh-CN">Gauss 函数的 Fourier 自对偶</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.gaussian-fixed-by-fourier">Open in the map <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.gaussian-fixed-by-fourier.html" hreflang="zh-CN" lang="zh-CN">中文完整页</a>
+      <a class="np-alt" href="../en/">All English entries</a>
+    </p>
+    <ul class="facts">
+      <li>Theorem</li>
+      <li>layer 40</li>
+      <li>Functions of a Real Variable</li>
+      <li>Fourier Analysis</li>
+    </ul>
+    <p class="idline"><code>thm.gaussian-fixed-by-fourier</code></p>
+    <p class="status-note">Reviewed by a second Codex agent. The Chinese text remains authoritative.</p>
+  </header>
+
+  
+  <section class="sec statement"><h2>Statement</h2><p>Let <a class="pn-xlink" data-xlink="prop.gaussian-schwartz" href="prop.gaussian-schwartz.en.html" title="Gaussians are Schwartz functions"><span class="mx">$f(x)=e^{-\pi x^2}$</span></a>. Then <a class="pn-xlink" data-xlink="def.schwartz-space" href="def.schwartz-space.en.html" title="Schwartz space"><span class="mx">$f\in\mathcal S(\mathbb R)$</span></a> and for all <span class="mx">$\xi\in\mathbb R$</span>,</p><div class="mx mx-d">$$\hat f(\xi)=e^{-\pi\xi^2}=f(\xi),$$</div><p>where <span class="mx">$\hat f$</span> uses the normalization of <a class="pn-xlink" data-xlink="def.fourier-transform-schwartz" href="def.fourier-transform-schwartz.en.html" title="Fourier transform of a Schwartz function">Fourier transform of a Schwartz function</a>, namely <span class="mx">$\hat f(\xi)=\int f(x)e^{-2\pi ix\xi}dx$</span>.</p></section>
+  
+
+
+
+  <section class="rel-sec"><h2>Relations and proofs</h2><details class="edge" id="e-def-link.fourier-transform-schwartz-gaussian-fixed-by-fourier"><summary>definition · Fourier transform of a Schwartz function used by Gaussian is its own Fourier transform</summary><p><a href="def.fourier-transform-schwartz.en.html">Fourier transform of a Schwartz function</a> used by <a href="thm.gaussian-fixed-by-fourier.en.html">Gaussian is its own Fourier transform</a></p><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><div class="proof" lang="en"><p>For frequency phase <span class="mx">$e^{-2\pi ix\xi}$</span> the Gaussian&#39;s scale is unchanged by the transform.</p></div></details><details class="edge" id="e-def-link.schwartz-space-gaussian-fixed-by-fourier"><summary>definition · Schwartz space used by Gaussian is its own Fourier transform</summary><p><a href="def.schwartz-space.en.html">Schwartz space</a> used by <a href="thm.gaussian-fixed-by-fourier.en.html">Gaussian is its own Fourier transform</a></p><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><div class="proof" lang="en"><p>The original function satisfies all rapid decay estimates, so the transform rules for Schwartz functions apply.</p></div></details><details class="edge" id="e-imp.gaussian-fixed-by-fourier"><summary>implication · Fourier transform of a Schwartz function + Gaussians are Schwartz functions + Fourier transform rules + Gaussian integral + rules for differentiation + Addition formula and complex derivative of the exponential function + zero derivative iff constant ⇒ Gaussian is its own Fourier transform</summary><p><a href="def.fourier-transform-schwartz.en.html">Fourier transform of a Schwartz function</a> + <a href="prop.gaussian-schwartz.en.html">Gaussians are Schwartz functions</a> + <a href="prop.fourier-transform-rules.en.html">Fourier transform rules</a> + <a href="prop.gaussian-integral.en.html">Gaussian integral</a> + <a href="thm.derivative-rules.en.html">rules for differentiation</a> + <a href="prop.exp-properties.en.html">Addition formula and complex derivative of the exponential function</a> + <a href="cor.constant-iff-zero-derivative.en.html">zero derivative iff constant</a> ⇒ <a href="thm.gaussian-fixed-by-fourier.en.html">Gaussian is its own Fourier transform</a></p><div data-conclusion="thm.gaussian-fixed-by-fourier"><strong>Conclusion</strong><div lang="en"><p>Let <a class="pn-xlink" data-xlink="prop.gaussian-schwartz" href="prop.gaussian-schwartz.en.html" title="Gaussians are Schwartz functions"><span class="mx">$f(x)=e^{-\pi x^2}$</span></a>. Then <a class="pn-xlink" data-xlink="def.schwartz-space" href="def.schwartz-space.en.html" title="Schwartz space"><span class="mx">$f\in\mathcal S(\mathbb R)$</span></a> and for all <span class="mx">$\xi\in\mathbb R$</span>,</p><div class="mx mx-d">$$\hat f(\xi)=e^{-\pi\xi^2}=f(\xi),$$</div><p>where <span class="mx">$\hat f$</span> uses the normalization of <a class="pn-xlink" data-xlink="def.fourier-transform-schwartz" href="def.fourier-transform-schwartz.en.html" title="Fourier transform of a Schwartz function">Fourier transform of a Schwartz function</a>, namely <span class="mx">$\hat f(\xi)=\int f(x)e^{-2\pi ix\xi}dx$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Derive an ODE from the transform rules and determine the constant from the Gaussian integral</h3><div class="proof" lang="en"><p>Set <span class="mx">$f(x)=e^{-\pi x^2}$</span>. By <a class="pn-xlink" data-xlink="prop.gaussian-schwartz" href="prop.gaussian-schwartz.en.html" title="Gaussians are Schwartz functions">Gaussians are Schwartz functions</a>, <span class="mx">$f\in\mathcal S$</span>. By <a class="pn-xlink" data-xlink="prop.exp-properties" href="prop.exp-properties.en.html" title="Exponential addition and derivative">Exponential addition and derivative</a> and <a class="pn-xlink" data-xlink="thm.derivative-rules" href="thm.derivative-rules.en.html" title="rules for differentiation">rules for differentiation</a>, <span class="mx">$f^\prime(x)=-2\pi xf(x)$</span>. Apply the coordinate-multiplication and differentiation formulas of <a class="pn-xlink" data-xlink="prop.fourier-transform-rules" href="prop.fourier-transform-rules.en.html" title="Fourier transform rules">Fourier transform rules</a> successively to <span class="mx">$f$</span>, extracting constants using the integral definition in <a class="pn-xlink" data-xlink="def.fourier-transform-schwartz" href="def.fourier-transform-schwartz.en.html" title="Fourier transform of a Schwartz function">Fourier transform of a Schwartz function</a>, to obtain</p><div class="mx mx-d">$$\frac{d}{d\xi}\hat f(\xi)=\widehat{-2\pi ixf}(\xi)=i\widehat{f^\prime}(\xi)=i(2\pi i\xi)\hat f(\xi)=-2\pi\xi\hat f(\xi).$$</div><p><span class="mx">$u(\xi)=\hat f(\xi)e^{\pi\xi^2}$</span> is differentiable. We have <span class="mx">$u'=(\hat f'+2\pi\xi\hat f)e^{\pi\xi^2}=0$</span> (product rule on real and imaginary parts). By <a class="pn-xlink" data-xlink="cor.constant-iff-zero-derivative" href="cor.constant-iff-zero-derivative.en.html" title="zero derivative iff constant">zero derivative iff constant</a>, the two components <span class="mx">$\operatorname{Re}u,\operatorname{Im}u$</span> are constant. Thus <span class="mx">$u(\xi)=u(0)=\hat f(0)=\int_{\mathbb R}e^{-\pi x^2}dx=1$</span> (<a class="pn-xlink" data-xlink="prop.gaussian-integral" href="prop.gaussian-integral.en.html" title="Gaussian integral">Gaussian integral</a>). Hence <span class="mx">$\hat f(\xi)=e^{-\pi\xi^2}=f(\xi)$</span>. ∎</p></div><a href="../proofs/imp.gaussian-fixed-by-fourier.html#english">Proof page</a></details><details class="edge" id="e-imp.gaussian-kernel-fourier"><summary>implication · Fourier transform of a Schwartz function + Gaussians are Schwartz functions + Gaussian is its own Fourier transform + Fourier transform rules ⇒ Fourier transform of the Gauss kernel</summary><p><a href="def.fourier-transform-schwartz.en.html">Fourier transform of a Schwartz function</a> + <a href="prop.gaussian-schwartz.en.html">Gaussians are Schwartz functions</a> + <a href="thm.gaussian-fixed-by-fourier.en.html">Gaussian is its own Fourier transform</a> + <a href="prop.fourier-transform-rules.en.html">Fourier transform rules</a> ⇒ <a href="cor.gaussian-kernel-fourier.en.html">Fourier transform of the Gauss kernel</a></p><div data-conclusion="cor.gaussian-kernel-fourier"><strong>Conclusion</strong><div lang="en"><p>For <span class="mx">$\delta&gt;0$</span>, let <span class="mx">$K_\delta(x)=\delta^{-1/2}e^{-\pi x^2/\delta}$</span> (<a class="pn-xlink" data-xlink="prop.gaussian-schwartz" href="prop.gaussian-schwartz.en.html" title="Gaussians are Schwartz functions"><span class="mx">$K_\delta\in\mathcal S(\mathbb R)$</span></a>). Then</p><div class="mx mx-d">$$\widehat{K_\delta}(\xi)=e^{-\pi\delta\xi^2},\qquad \xi\in\mathbb R .$$</div></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Use the self-duality of the standard Gaussian and the scaling formula</h3><div class="proof" lang="en"><p>Put <span class="mx">$f(x)=e^{-\pi x^2}$</span> and <span class="mx">$a=\delta^{-1/2}&gt;0$</span>. By <a class="pn-xlink" data-xlink="prop.gaussian-schwartz" href="prop.gaussian-schwartz.en.html" title="Gaussians are Schwartz functions">Gaussians are Schwartz functions</a> we have <span class="mx">$K_\delta(x)=a f(ax)$</span> in <span class="mx">$\mathcal S$</span>. Pull out the constant by <a class="pn-xlink" data-xlink="def.fourier-transform-schwartz" href="def.fourier-transform-schwartz.en.html" title="Fourier transform of a Schwartz function">Fourier transform of a Schwartz function</a> and use the scaling rule in <a class="pn-xlink" data-xlink="prop.fourier-transform-rules" href="prop.fourier-transform-rules.en.html" title="Fourier transform rules">Fourier transform rules</a> together with <a class="pn-xlink" data-xlink="thm.gaussian-fixed-by-fourier" href="thm.gaussian-fixed-by-fourier.en.html" title="Gaussian is its own Fourier transform">Gaussian is its own Fourier transform</a> to obtain</p><div class="mx mx-d">$$\widehat{K_\delta}(\xi)=a\,a^{-1}\hat f(\xi/a)=f(\sqrt\delta\,\xi)=e^{-\pi\delta\xi^2}.$$</div></div><a href="../proofs/imp.gaussian-kernel-fourier.html#english">Proof page</a></details></section>
+  <section class="rel-sec sib-sec"><h2>Same cluster <span class="n">25</span></h2><ul class="sibs"><li><a href="def.schwartz-space.html" hreflang="zh-CN">Schwartz space</a></li><li><a href="def.convolution.html" hreflang="zh-CN">Convolution of Schwartz functions</a></li><li><a href="def.fourier-transform-schwartz.html" hreflang="zh-CN">Fourier transform of a Schwartz function</a></li><li><a href="prop.schwartz-closed-derivative-x.html" hreflang="zh-CN">Schwartz space is closed under differentiation and multiplication by x</a></li><li><a href="prop.schwartz-pointwise-algebra.html" hreflang="zh-CN">Schwartz space is closed under linear combinations, pointwise products and complex conjugation</a></li><li><a href="lem.schwartz-integrable-bounded.html" hreflang="zh-CN">Schwartz functions are bounded and integrable</a></li><li><a href="prop.moderate-decrease-integrable.html" hreflang="zh-CN">Integrability under quadratic decay</a></li><li><a href="prop.schwartz-closed-translation-dilation-modulation.html" hreflang="zh-CN">Schwartz space is closed under translation, dilation and modulation</a></li><li><a href="prop.schwartz-inner-product.html" hreflang="zh-CN">Inner product on the Schwartz space</a></li><li><a href="lem.integral-affine-real-line.html" hreflang="zh-CN">Affine change of variables on the real line</a></li><li><a href="lem.schwartz-integration-by-parts.html" hreflang="zh-CN">Integration by parts for Schwartz functions on the real line</a></li><li><a href="prop.convolution-well-defined.html" hreflang="zh-CN">Convolution is well defined</a></li><li><a href="prop.fourier-transform-well-defined.html" hreflang="zh-CN">Fourier integral of a Schwartz function is well defined</a></li><li><a href="prop.convolution-schwartz-closed.html" hreflang="zh-CN">Convolution of Schwartz functions is Schwartz</a></li><li><a href="prop.fourier-affine-modulation.html" hreflang="zh-CN">Combined Fourier formula for translation, dilation and modulation</a></li><li><a href="prop.schwartz-position-derivative.html" hreflang="zh-CN">A norm estimate for the position and derivative operators on Schwartz functions</a></li><li><a href="prop.gaussian-schwartz.html" hreflang="zh-CN">Gaussians are Schwartz functions</a></li><li><a href="lem.planar-divergence-c1.html" hreflang="zh-CN">Planar divergence formula for a regular C1 boundary</a></li><li><a href="prop.fourier-multiplication-formula.html" hreflang="zh-CN">Bilinear pairing formula for the Fourier transform</a></li><li><a href="prop.fourier-transform-rules.html" hreflang="zh-CN">Fourier transform rules</a></li><li><a href="thm.fourier-transform-convolution.html" hreflang="zh-CN">Fourier transform of a convolution</a></li><li><a href="prop.schwartz-periodization.html" hreflang="zh-CN">Periodization of Schwartz functions and sampling their Fourier transforms at integer frequencies</a></li><li><a href="thm.fourier-transform-schwartz-to-schwartz.html" hreflang="zh-CN">Fourier transform maps Schwartz space to itself</a></li><li><a href="prop.gaussian-integral.html" hreflang="zh-CN">Gaussian integral</a></li></ul></section>
+
+  <section class="sec jump">
+    <h2>Continue</h2>
+    <p>
+      <a href="../#n=thm.gaussian-fixed-by-fourier">Open in the map</a>　·　
+      <a href="thm.gaussian-fixed-by-fourier.html" hreflang="zh-CN">Full entry in Chinese</a>　·　
+      <a href="../all.html">All 3433 concepts</a>　·　
+      <a href="../en/">English overview</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
+     <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
+</footer>
+
+</body>
+</html>

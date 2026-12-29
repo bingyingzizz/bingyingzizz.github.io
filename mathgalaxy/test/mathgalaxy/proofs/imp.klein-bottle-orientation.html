@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>由正方形配边判定定向性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：克莱因瓶 + 配边商的局部模型与定向判据 ⟹ 克莱因瓶的闭性与定向性。从左下角起沿正方形边界逆时针走，记水平同向配对为 a ，竖边以右边向上为 b 。上边读作 a^-1 ；由于左、右边反向配对，左边向下读作 b 。因此边界字为 aba^-1b 。定义中的四条边全部逐对识别，满足 p…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.klein-bottle-orientation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.surfaces.html#proofs">曲面的地形</a><span class="sep">›</span><span aria-current="page">imp.klein-bottle-orientation</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.klein-bottle-orientation</code></p>
+  <h1>由正方形配边判定定向性</h1>
+  <p class="pf-rel big"><a href="../nodes/ex.klein-bottle.html">克莱因瓶</a> <span class="op">+</span> <a href="../nodes/prop.polygon-surface-orientation.html">配边商的局部模型与定向判据</a> <span class="op">⟹</span> <a href="../nodes/prop.klein-bottle-orientation.html">克莱因瓶的闭性与定向性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.klein-bottle.html">克莱因瓶</a> <span class="an-en" lang="en">Klein bottle</span> <code>ex.klein-bottle</code>
+  <div class="an-stm"><p>在闭正方形 <span class="mx">$[0,1]^2$</span> 上取由下列配边生成的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系">等价关系</a>： <span class="mx" data-mg-linked-tex="(s,0)\href{../nodes/def.equivalence-relation.html}{\sim}(s,1),\qquad (0,t)\href{../nodes/def.equivalence-relation.html}{\sim}(1,1-t),\qquad 0\le s,t\le 1." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.equivalence-relation.html&quot;,&quot;target&quot;:&quot;def.equivalence-relation&quot;},{&quot;href&quot;:&quot;../nodes/def.equivalence-relation.html&quot;,&quot;target&quot;:&quot;def.equivalence-relation&quot;}]">$(s,0)\sim(s,1),\qquad (0,t)\sim(1,1-t),\qquad 0\le s,t\le 1.$</span> 所得<a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.html" title="商拓扑">商空间</a> <span class="mx" data-mg-linked-tex="K=[0,1]^2\href{../nodes/def.quotient-topology.html}{/\sim}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.quotient-topology.html&quot;,&quot;target&quot;:&quot;def.quotient-topology&quot;}]">$K=[0,1]^2/\sim$</span> 配<a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.html" title="商拓扑">商拓扑</a>，称为<strong>克莱因瓶</strong>（Klein bottle）。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.polygon-surface-orientation.html">配边商的局部模型与定向判据</a> <span class="an-en" lang="en">Local models and an orientability criterion for quotients by edge identifications</span> <code>prop.polygon-surface-orientation</code>
+  <div class="an-stm"><p>按<a class="pn-xlink" data-xlink="def.polygon-representation" href="../nodes/def.polygon-representation.html" title="多边形表示">多边形表示</a>的规则配对圆盘全部边，所得商是<a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a>。它<a class="pn-xlink" data-xlink="def.topological-orientability" href="../nodes/def.topological-orientability.html" title="拓扑可定向性">可定向</a>当且仅当沿边界一致行进时每一对边都反向识别。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.klein-bottle-orientation.html">克莱因瓶的闭性与定向性</a> <span class="an-en" lang="en">Klein bottle orientability</span> <code>prop.klein-bottle-orientation</code>
+  <div class="an-stm"><div data-conclusion="prop.klein-bottle-orientation"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="ex.klein-bottle" href="../nodes/ex.klein-bottle.html" title="克莱因瓶">克莱因瓶</a> <span class="mx" data-mg-linked-tex="\href{../nodes/ex.klein-bottle.html}{K}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/ex.klein-bottle.html&quot;,&quot;target&quot;:&quot;ex.klein-bottle&quot;}]">$K$</span> 是<a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a>，且<a class="pn-xlink" data-xlink="def.topological-orientability" href="../nodes/def.topological-orientability.html" title="拓扑可定向性">不可定向</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.klein-bottle-orientation"><strong>Conclusion</strong><div lang="en"><p>The <a class="pn-xlink" data-xlink="ex.klein-bottle" href="../nodes/ex.klein-bottle.en.html" title="Klein bottle">Klein bottle</a> <span class="mx" data-mg-linked-tex="\href{../nodes/ex.klein-bottle.en.html}{K}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/ex.klein-bottle.en.html&quot;,&quot;target&quot;:&quot;ex.klein-bottle&quot;}]">$K$</span> is a closed surface and is nonorientable.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Determining orientability from square edge identifications</h3><div class="proof" lang="en"><p>Traverse the boundary of the square counterclockwise from the lower-left corner. Denote the horizontal pair of equally directed edges by <span class="mx">$a$</span> and the upward direction on the right vertical edge by <span class="mx">$b$</span>. The upper edge reads <span class="mx">$a^{-1}$</span>; since the left and right edges are paired with reversed directions, the left edge, traversed downward, reads <span class="mx">$b$</span>. Thus the <a class="pn-xlink" data-xlink="def.polygon-representation" href="../nodes/def.polygon-representation.en.html" title="polygonal representation of a surface">boundary word</a> is <span class="mx">$aba^{-1}b$</span>. All four edges in the definition are identified in pairs, satisfying the hypotheses of <a class="pn-xlink" data-xlink="prop.polygon-surface-orientation" href="../nodes/prop.polygon-surface-orientation.en.html" title="Local models and orientability of edge-pairing quotients">Local models and orientability of edge-pairing quotients</a>, so the quotient is a closed surface. Both occurrences of <span class="mx">$b$</span> have positive exponents, violating the condition that each pair be identified in opposite directions of boundary traversal. Hence <span class="mx" data-mg-linked-tex="\href{../nodes/ex.klein-bottle.en.html}{K}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/ex.klein-bottle.en.html&quot;,&quot;target&quot;:&quot;ex.klein-bottle&quot;}]">$K$</span> is nonorientable.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>从左下角起沿正方形边界逆时针走，记水平同向配对为 <span class="mx">$a$</span>，竖边以右边向上为 <span class="mx">$b$</span>。上边读作 <span class="mx">$a^{-1}$</span>；由于左、右边反向配对，左边向下读作 <span class="mx">$b$</span>。因此<a class="pn-xlink" data-xlink="def.polygon-representation" href="../nodes/def.polygon-representation.html" title="多边形表示">边界字</a>为 <span class="mx">$aba^{-1}b$</span>。定义中的四条边全部逐对识别，满足 <a class="pn-xlink" data-xlink="prop.polygon-surface-orientation" href="../nodes/prop.polygon-surface-orientation.html" title="配边商的局部模型与定向判据">配边商的局部模型与定向判据</a> 的假设，故商为<a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a>。两次出现的 <span class="mx">$b$</span> 都是正指数，不满足每对边在边界行进方向上反向识别的条件，所以 <span class="mx" data-mg-linked-tex="\href{../nodes/ex.klein-bottle.html}{K}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/ex.klein-bottle.html&quot;,&quot;target&quot;:&quot;ex.klein-bottle&quot;}]">$K$</span> <a class="pn-xlink" data-xlink="def.topological-orientability" href="../nodes/def.topological-orientability.html" title="拓扑可定向性">不可定向</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.klein-bottle-orientation">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.klein-bottle-orientation.html#e-imp.klein-bottle-orientation">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.surfaces.html#proofs">曲面的地形 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.klein-bottle-orientation.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

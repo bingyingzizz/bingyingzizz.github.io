@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>项的值与满足关系由递归规定唯一确定（The values of terms and the satisfaction relation are uniquely determined by recursive clauses） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 mathfrak A 是一阶语言 mathcal L 的结构，论域为 A 。则存在唯一的方式，对每个项 t 和赋值 s 规定值 t^mathfrak A[s]∈ A ，并对每个公式 φ 和赋值 s 规定 mathfrak A⊨φ[s] 是否成立，使 def.satisfaction 中的各条递归规定全部成立。 · English: The values of terms and the satisfaction relation are uniquely determined by recursive clauses">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.satisfaction-well-defined.html">
+<link rel="alternate" type="text/markdown" href="prop.satisfaction-well-defined.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.satisfaction-well-defined.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.satisfaction-well-defined.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.satisfaction-well-defined.html">
+<link rel="alternate" hreflang="x-default" href="prop.satisfaction-well-defined.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="项的值与满足关系由递归规定唯一确定（The values of terms and the satisfaction relation are uniquely determined by recursive clauses） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 mathfrak A 是一阶语言 mathcal L 的结构，论域为 A 。则存在唯一的方式，对每个项 t 和赋值 s 规定值 t^mathfrak A[s]∈ A ，并对每个公式 φ 和赋值 s 规定 mathfrak A⊨φ[s] 是否成立，使 def.satisfaction 中的各条递归规定全部成立。 · English: The values of terms and the satisfaction relation are uniquely determined by recursive clauses">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.satisfaction-well-defined.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#8A63E8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.satisfaction-well-defined.html#concept","name":"满足关系的存在唯一性","alternateName":"The values of terms and the satisfaction relation are uniquely determined by recursive clauses","description":"设 mathfrak A 是一阶语言 mathcal L 的结构，论域为 A 。则存在唯一的方式，对每个项 t 和赋值 s 规定值 t^mathfrak A[s]∈ A ，并对每个公式 φ 和赋值 s 规定 mathfrak A⊨φ[s] 是否成立，使 def.satisfaction 中的各条递归规定全部成立。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.satisfaction-well-defined.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"满足关系, 递归定义, 良定义"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数理逻辑","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#logic"},{"@type":"ListItem","position":3,"name":"一阶语言与公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/logic.fol.html"},{"@type":"ListItem","position":4,"name":"满足关系的存在唯一性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.satisfaction-well-defined.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#8A63E8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#logic">数理逻辑</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/logic.fol.html">一阶语言与公式</a><span class="sep">›</span><span aria-current="page">满足关系的存在唯一性</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.satisfaction-well-defined.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>满足关系的存在唯一性<span class="en" lang="en">The values of terms and the satisfaction relation are uniquely determined by recursive clauses</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.satisfaction-well-defined">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.satisfaction-well-defined.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">项的值与满足关系由递归规定唯一确定</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 8</li><li>数理逻辑</li><li>一阶语言与公式</li></ul>
+    <p class="idline"><code>prop.satisfaction-well-defined</code> · 满足关系 · 递归定义 · 良定义</p>
+    <p class="aka"><span class="aka-k">又称</span>满足关系的良定义性<span class="aka-s">·</span>真值的递归定义</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\mathfrak A$</span> 是<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a> <span class="mx">$\mathcal L$</span> 的<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>，<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">论域</a>为 <span class="mx">$A$</span>。则存在唯一的方式，对每个<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">项</a> <span class="mx">$t$</span> 和<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">赋值</a> <span class="mx">$s$</span> 规定值 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系"><span class="mx">$t^{\mathfrak A}[s]\in A$</span></a>，并对每个<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a> <span class="mx">$\varphi$</span> 和赋值 <span class="mx">$s$</span> 规定 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系"><span class="mx">$\mathfrak A\models\varphi[s]$</span></a> 是否成立，使 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">满足关系</a> 中的各条递归规定全部成立。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.satisfaction.html">满足关系</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\mathfrak A$</span> be a structure for the first-order language <span class="mx">$\mathcal L$</span> with domain <span class="mx">$A$</span>. There is a unique way to assign a value <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction"><span class="mx">$t^{\mathfrak A}[s]\in A$</span></a> to each term <span class="mx">$t$</span> and assignment <span class="mx">$s$</span>, and to determine whether <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction"><span class="mx">$\mathfrak A\models\varphi[s]$</span></a> holds for each formula <span class="mx">$\varphi$</span> and assignment <span class="mx">$s$</span>, such that all recursive clauses in <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.en.html" title="satisfaction">satisfaction</a> hold.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.satisfaction-well-defined">
+  <div class="edge-line"><span class="edge-head"><a href="lem.unique-readability.html">唯一可读性</a>、<a href="def.satisfaction.html">满足关系</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.satisfaction-well-defined.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把真值条件改写成赋值集合上的递归</div>
+<div data-conclusion="prop.satisfaction-well-defined"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathfrak A$</span> 是<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">一阶语言</a> <span class="mx">$\mathcal L$</span> 的<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">结构</a>，<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">论域</a>为 <span class="mx">$A$</span>。则存在唯一的方式，对每个<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">项</a> <span class="mx">$t$</span> 和<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">赋值</a> <span class="mx">$s$</span> 规定值 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系"><span class="mx">$t^{\mathfrak A}[s]\in A$</span></a>，并对每个<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a> <span class="mx">$\varphi$</span> 和赋值 <span class="mx">$s$</span> 规定 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系"><span class="mx">$\mathfrak A\models\varphi[s]$</span></a> 是否成立，使 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">满足关系</a> 中的各条递归规定全部成立。</p></div></div>
+  <div class="proof"><p>以 <span class="mx">$E$</span> 记从<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">变元</a>集到 <span class="mx">$A$</span> 的全体<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">赋值</a>所成的集合。</p><p><strong><a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">项</a>的值。</strong> 取 <span class="mx">$X$</span> 为从 <span class="mx">$E$</span> 到 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>全体。变元 <span class="mx">$v$</span> 对应映射 <span class="mx">$s\mapsto s(v)$</span>，<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">常元</a>对应取其解释的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">常值映射</a>。对 <span class="mx">$n$</span> 元<a class="pn-xlink" data-xlink="def.first-order-language" href="def.first-order-language.html" title="一阶语言">函数符号</a> <span class="mx">$f$</span>，令</p><div class="mx mx-d">$$G_f(h_1,\ldots,h_n)(s)=f^{\mathfrak A}(h_1(s),\ldots,h_n(s)).$$</div><p>由<a class="pn-xlink" data-xlink="lem.unique-readability" href="lem.unique-readability.html" title="唯一可读性">唯一可读性</a>中关于项的递归定义，存在唯一映射把每个项 <span class="mx">$t$</span> 送到 <span class="mx">$X$</span> 的一个元素，并满足这些等式。它在 <span class="mx">$s$</span> 处的值就是 <a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系"><span class="mx">$t^{\mathfrak A}[s]$</span></a>，这些等式正是项的值的<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">递归规定</a>。</p><p><strong><a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">满足关系</a>。</strong> 项的值已经确定。取 <span class="mx">$X$</span> 为 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.html" title="幂集 𝒫(X)">幂集</a>。令<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">原子公式</a>对应使它按规定成立的赋值的集合。对 <span class="mx">$U,W\in X$</span> 和变元 <span class="mx">$x$</span>，令</p><div class="mx mx-d">$$\begin{aligned}
+N(U)&amp;=E\setminus U,\\
+C(U,W)&amp;=U\cap W,\\
+Q_x(U)&amp;=\{s\in E:\forall a\in A,\ s[x\mapsto a]\in U\}.
+\end{aligned}$$</div><p>由唯一可读性中关于公式的递归定义，存在唯一映射 <span class="mx">$F$</span>，它取原子公式的这些值，并与 <span class="mx">$N$</span>、<span class="mx">$C$</span>、<span class="mx">$Q_x$</span> 相容。规定 <span class="mx">$\mathfrak A\models\varphi[s]$</span> 当且仅当 <span class="mx">$s\in F(\varphi)$</span>，三个递归等式便逐条化为否定、合取和全称<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>的<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">满足条件</a>，故所求关系存在。</p><p>反过来，任何满足各条规定的关系都给出映射 <span class="mx">$\varphi\mapsto\{s\in E:\mathfrak A\models\varphi[s]\}$</span>，它满足同样的递归等式，因而等于 <span class="mx">$F$</span>。故满足关系唯一。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.first-order-language-to-satisfaction-well-defined">
+  <div class="edge-line"><span class="edge-head"><a href="def.first-order-language.html">一阶语言</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结构解释给定语言的符号，要唯一确定的值先对该语言的每个项规定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.satisfaction-to-satisfaction-well-defined">
+  <div class="edge-line"><span class="edge-head"><a href="def.satisfaction.html">满足关系</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所断言存在且唯一的，正是该定义规定的项的值与<a class="pn-xlink" data-xlink="def.satisfaction" href="def.satisfaction.html" title="满足关系">满足关系</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.formula-to-satisfaction-well-defined">
+  <div class="edge-line"><span class="edge-head"><a href="def.formula.html">公式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>真值要对每个<a class="pn-xlink" data-xlink="def.formula" href="def.formula.html" title="公式">公式</a>及每个赋值作出规定。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Herbert B. Enderton, A Mathematical Introduction to Logic, 2nd ed. (Academic Press, 2001), §2.2, pp.83–84; §1.4, pp.39–40（具体构造为自证）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">16 个</span></h2><ul class="sibs"><li><a href="def.first-order-language.html">一阶语言</a><span class="lay">layer 0</span></li><li><a href="def.formula.html">公式</a><span class="lay">layer 1</span></li><li><a href="def.substitution.html">代入</a><span class="lay">layer 2</span></li><li><a href="def.provability.html">可证明性</a><span class="lay">layer 3</span></li><li><a href="def.satisfaction.html">满足关系</a><span class="lay">layer 4</span></li><li><a href="thm.deduction-theorem.html">演绎定理</a><span class="lay">layer 4</span></li><li><a href="lem.constants-to-variables.html">新常元换为变元</a><span class="lay">layer 5</span></li><li><a href="lem.unique-readability.html">唯一可读性</a><span class="lay">layer 7</span></li><li><a href="prop.formula-induction.html">公式的结构归纳</a><span class="lay">layer 7</span></li><li><a href="lem.assignment-coincidence.html">赋值在自由变元上一致</a><span class="lay">layer 8</span></li><li><a href="lem.semantic-substitution.html">代入引理</a><span class="lay">layer 9</span></li><li><a href="thm.soundness-first-order.html">可靠性定理</a><span class="lay">layer 10</span></li><li><a href="thm.completeness-first-order.html">完备性定理</a><span class="lay">layer 16</span></li><li><a href="thm.compactness.html">紧致性定理</a><span class="lay">layer 17</span></li><li><a href="cor.finiteness-not-first-order.html">有限性不能由一阶语句刻画</a><span class="lay">layer 18</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.satisfaction-well-defined">在星图里打开「满足关系的存在唯一性」</a>　·　
+      <a href="../browse/logic.fol.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.satisfaction-well-defined.md">Markdown 原文</a>　·　
+      <a href="prop.satisfaction-well-defined.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.satisfaction-well-defined</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

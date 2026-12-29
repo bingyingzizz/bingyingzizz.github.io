@@ -1,0 +1,23 @@
+# k-开、k-闭与 k-拓扑　`def.k-topology`
+$k$-开集与 $k$-化（$k$-Topology）
+layer 9 · 定义 · 紧生成空间与弱 Hausdorff · 拓扑学
+[在星图里打开](../#n=def.k-topology)　·　[节点索引](../index.md)
+
+相关性质与结果 · [kX 是紧空间的余极限](./prop.ktx-colimit.md) · [k-化与积](./prop.k-product.md)
+
+子集 $Y \subseteq X$ 叫 **$k$-开**（**$k$-闭**）的，如果对每个连续映射 $f : S \to X$（$S$ 紧 Hausdorff），$f^{-1}(Y)$ 在 $S$ 中开（闭）。
+
+全体 $k$-开集构成的拓扑叫 $X$ 上的 **$k$-拓扑**；记 $kX$ 为「同一个集合、拓扑换成 $k$-拓扑」的那个空间。
+
+## 为什么成立（入边，证明在 proofs/）
+- …另有入边，续页见 [第 2 页](./def.k-topology.2.md)
+
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [第 3 页](./def.k-topology.3.md)
+
+refs: B. Le Stum, An introduction to condensed mathematics (2025), Definition 2.3.3, p. 52
+
+## 说明
+原拓扑中的开集都是 $k$-开的。恒等映射与紧生成性的关系见 `prop.cg-equivalent-conditions` 和 `prop.cg-coreflective`。
+
+引用：`def.k-topology`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

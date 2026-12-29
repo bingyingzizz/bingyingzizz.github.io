@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>函数在一点、单侧及无穷远处的上、下极限（Limit superior and limit inferior of a function at a point, one-sided, and at infinity） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f:E→mathbb R ， E⊆mathbb R ，且 a 是 E 的聚点。定义函数在 a 处的上、下极限为 limsupx→ af(x)=infr0supx∈ E, 0&lt;|x-a|&lt;rf(x), liminfx→ af(x)=supr0infx∈ E, 0&lt;|x-a|&lt;rf(x). 若 a… · English: Limit superior and limit inferior of a function at a point, one-sided, and at infinity">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.limsup-function.html">
+<link rel="alternate" type="text/markdown" href="def.limsup-function.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.limsup-function.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.limsup-function.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.limsup-function.html">
+<link rel="alternate" hreflang="x-default" href="def.limsup-function.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="函数在一点、单侧及无穷远处的上、下极限（Limit superior and limit inferior of a function at a point, one-sided, and at infinity） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f:E→mathbb R ， E⊆mathbb R ，且 a 是 E 的聚点。定义函数在 a 处的上、下极限为 limsupx→ af(x)=infr0supx∈ E, 0&lt;|x-a|&lt;rf(x), liminfx→ af(x)=supr0infx∈ E, 0&lt;|x-a|&lt;rf(x). 若 a… · English: Limit superior and limit inferior of a function at a point, one-sided, and at infinity">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.limsup-function.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.limsup-function.html#concept","name":"函数的上、下极限","alternateName":"Limit superior and limit inferior of a function at a point, one-sided, and at infinity","description":"设 f:E→mathbb R ， E⊆mathbb R ，且 a 是 E 的聚点。定义函数在 a 处的上、下极限为 limsupx→ af(x)=infr0supx∈ E, 0<|x-a|<rf(x), liminfx→ af(x)=supr0infx∈ E, 0<|x-a|<rf(x). 若 a…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.limsup-function.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.limsup-function","keywords":"定义, 函数极限, 上极限, 下极限, 去心邻域, 单侧"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"实数与极限","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real.html"},{"@type":"ListItem","position":4,"name":"函数的上、下极限","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.limsup-function.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real.html">实数与极限</a><span class="sep">›</span><span aria-current="page">函数的上、下极限</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.limsup-function.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>函数的上、下极限<span class="en" lang="en">Limit superior and limit inferior of a function at a point, one-sided, and at infinity</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.limsup-function">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.limsup-function.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">函数在一点、单侧及无穷远处的上、下极限</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 22</li><li>数学分析</li><li>拓扑学</li><li>实数与极限</li></ul>
+    <p class="idline"><code>def.limsup-function</code> · 定义 · 函数极限 · 上极限 · 下极限 · 去心邻域 · 单侧</p>
+    <p class="aka"><span class="aka-k">又称</span>函数上下极限<span class="aka-s">·</span>函数上极限<span class="aka-s">·</span>函数下极限<span class="aka-s">·</span>函数的上、下极限<span class="aka-s">·</span>函数的上极限与下极限<span class="aka-s">·</span>单侧上下极限<span class="aka-s">·</span>无穷远处上下极限</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$f:E\to\overline{\mathbb R}$</span></a>，<span class="mx">$E\subseteq\mathbb R$</span>，且 <span class="mx">$a$</span> 是 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.html" title="聚点">聚点</a>。定义函数在 <span class="mx">$a$</span> 处的上、下极限为</p><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><div class="mx mx-d">$$\limsup_{x\to a}f(x)=\inf_{r&gt;0}\sup_{x\in E,\,0&lt;|x-a|&lt;r}f(x),$$</div></a><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><div class="mx mx-d">$$\liminf_{x\to a}f(x)=\sup_{r&gt;0}\inf_{x\in E,\,0&lt;|x-a|&lt;r}f(x).$$</div></a><p>若 <span class="mx">$a$</span> 是 <span class="mx">$E\cap(a,+\infty)$</span> 的聚点，则右侧上、下极限分别定义为</p><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><div class="mx mx-d">$$\limsup_{x\to a^+}f(x)=\inf_{r&gt;0}\sup_{x\in E,\ a&lt;x&lt;a+r}f(x),$$</div></a><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><div class="mx mx-d">$$\liminf_{x\to a^+}f(x)=\sup_{r&gt;0}\inf_{x\in E,\ a&lt;x&lt;a+r}f(x).$$</div></a><p>若 <span class="mx">$a$</span> 是 <span class="mx">$E\cap(-\infty,a)$</span> 的聚点，则把范围改成 <span class="mx">$a-r&lt;x&lt;a$</span>，得到 <span class="mx">$x\to a^-$</span> 的上、下极限。</p><p>定义 <span class="mx">$x\to+\infty$</span> 的上、下极限时要求 <span class="mx">$E$</span> 无上界，内层范围改成 <span class="mx">$x\in E,\ x&gt;M$</span>，外层遍历 <span class="mx">$M&gt;0$</span>；定义 <span class="mx">$x\to-\infty$</span> 的上、下极限时要求 <span class="mx">$E$</span> 无下界，改成 <span class="mx">$x\in E,\ x&lt;-M$</span>。内、外两层确界仍在<a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]">扩充实数系</a> <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.html" title="扩充实数 [−∞,+∞]"><span class="mx">$\overline{\mathbb R}$</span></a> 中取。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <a class="case-proof" href="../proofs/imp.limsup-function-filter-specialization.html">等价性证明</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.punctured-neighborhood" href="def.punctured-neighborhood.html" title="去心邻域">去心邻域</a>排除 <span class="mx">$a$</span> 本身，故函数在 <span class="mx">$a$</span> 处有没有定义、取何值都无关。<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限">单侧</a>条件要求该侧总存在任意近的定义域点，无穷远条件要求定义域在相应方向无界。如果相应条件不成立，不把空范围的确界当成这种上下极限。</p><p>这些公式和沿相应邻域滤子的上、下极限一致，见 <a class="pn-xlink" data-xlink="prop.limsup-function-filter-specialization" href="prop.limsup-function-filter-specialization.html" title="函数上下极限是邻域滤子特例">函数上下极限是邻域滤子特例</a>。<a class="pn-xlink" data-xlink="def.dini-derivative" href="def.dini-derivative.html" title="Dini 导数">Dini 导数</a>中的差商采用零点的单侧上下极限；整函数的<a class="pn-xlink" data-xlink="def.entire-order" href="def.entire-order.html" title="整函数的阶与型">增长阶</a>采用正无穷方向的上下极限。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.function" href="def.function.en.html" title="mapping"><span class="mx">$f:E\to\overline{\mathbb R}$</span></a>, let <span class="mx">$E\subseteq\mathbb R$</span>, and suppose <span class="mx">$a$</span> is an <a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.en.html" title="limit point">accumulation point</a> of <span class="mx">$E$</span>. Define the limit superior and limit inferior of the function at <span class="mx">$a$</span> by</p><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.en.html" title="Limit superior and limit inferior (filters/nets)"><div class="mx mx-d">$$\limsup_{x\to a}f(x)=\inf_{r&gt;0}\sup_{x\in E,\,0&lt;|x-a|&lt;r}f(x),$$</div></a><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.en.html" title="Limit superior and limit inferior (filters/nets)"><div class="mx mx-d">$$\liminf_{x\to a}f(x)=\sup_{r&gt;0}\inf_{x\in E,\,0&lt;|x-a|&lt;r}f(x).$$</div></a><p>If <span class="mx">$a$</span> is an accumulation point of <span class="mx">$E\cap(a,+\infty)$</span>, the right-hand limit superior and limit inferior are defined respectively by</p><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.en.html" title="Limit superior and limit inferior (filters/nets)"><div class="mx mx-d">$$\limsup_{x\to a^+}f(x)=\inf_{r&gt;0}\sup_{x\in E,\ a&lt;x&lt;a+r}f(x),$$</div></a><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.en.html" title="Limit superior and limit inferior (filters/nets)"><div class="mx mx-d">$$\liminf_{x\to a^+}f(x)=\sup_{r&gt;0}\inf_{x\in E,\ a&lt;x&lt;a+r}f(x).$$</div></a><p>If <span class="mx">$a$</span> is an accumulation point of <span class="mx">$E\cap(-\infty,a)$</span>, replace the range by <span class="mx">$a-r&lt;x&lt;a$</span> to obtain the limit superior and limit inferior as <span class="mx">$x\to a^-$</span>.</p><p>To define the limit superior and limit inferior as <span class="mx">$x\to+\infty$</span>, require that <span class="mx">$E$</span> be unbounded above, replace the inner range by <span class="mx">$x\in E,\ x&gt;M$</span>, and let the outer bound range over <span class="mx">$M&gt;0$</span>. To define them as <span class="mx">$x\to-\infty$</span>, require that <span class="mx">$E$</span> be unbounded below and replace the inner range by <span class="mx">$x\in E,\ x&lt;-M$</span>. Both the inner and outer suprema and infima are still taken in the extended real numbers <a class="pn-xlink" data-xlink="def.extended-real" href="def.extended-real.en.html" title="extended real"><span class="mx">$\overline{\mathbb R}$</span></a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p><a class="pn-xlink" data-xlink="def.punctured-neighborhood" href="def.punctured-neighborhood.en.html" title="Punctured neighborhood">Punctured neighborhoods</a> exclude the point <span class="mx">$a$</span> itself, so whether the function is defined at <span class="mx">$a$</span>, and what its value there is, are irrelevant. The <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.en.html" title="one-sided limit">one-sided condition</a> requires domain points on that side arbitrarily close to the point; the condition at infinity requires that the domain be unbounded in the corresponding direction. If the relevant condition fails, the suprema or infima of empty ranges are not regarded as these limits superior or inferior.</p><p>These formulas agree with the limit superior and limit inferior along the corresponding neighborhood filters; see <a class="pn-xlink" data-xlink="prop.limsup-function-filter-specialization" href="prop.limsup-function-filter-specialization.en.html" title="Function limits superior and inferior as a neighborhood-filter special case">Function limits superior and inferior as a neighborhood-filter special case</a>. The difference quotients in <a class="pn-xlink" data-xlink="def.dini-derivative" href="def.dini-derivative.en.html" title="Dini derivative">Dini derivatives</a> use one-sided limits superior and inferior at zero; the <a class="pn-xlink" data-xlink="def.entire-order" href="def.entire-order.en.html" title="order and type of an entire function">order of growth</a> of entire functions uses the limit superior and limit inferior toward positive infinity.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.limsup-function-filter-specialization">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <span class="plus">+</span> <a href="prop.limsup-filter-basis.html">上下极限可沿滤子基计算</a> <span class="plus">+</span> <a href="def.filter.html">滤子</a> <span class="plus">+</span> <a href="def.limit-point.html">聚点</a> <span class="arrow">⟹</span> <a href="prop.limsup-function-filter-specialization.html">函数上下极限是邻域滤子特例</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.limsup-function-filter-specialization.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">邻域范围生成滤子并约简确界</div>
+<div data-conclusion="prop.limsup-function-filter-specialization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:E\to\overline{\mathbb R}$</span>，<span class="mx">$E\subseteq\mathbb R$</span>。对 <a class="pn-xlink" data-xlink="def.limsup-function" href="def.limsup-function.html" title="函数的上、下极限">函数的上、下极限</a> 的每一种趋近方式，满足该定义的<a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.html" title="聚点">聚点</a>或无界性条件。令 <span class="mx">$\mathcal A$</span> 为相应<a class="pn-xlink" data-xlink="def.punctured-neighborhood" href="def.punctured-neighborhood.html" title="去心邻域">去心邻域</a>、单侧邻域或无穷远范围组成的族，令 <a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子"><span class="mx">$\mathcal F_\mathcal A$</span></a> 为它生成的<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>。则该<a class="pn-xlink" data-xlink="def.limsup-function" href="def.limsup-function.html" title="函数的上、下极限">函数的上、下极限</a>分别为</p><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><div class="mx mx-d">$$\inf_{A\in\mathcal F_\mathcal A}\sup_{x\in A}f(x),\qquad
+\sup_{A\in\mathcal F_\mathcal A}\inf_{x\in A}f(x).$$</div></a></div></div>
+  <div class="proof"><p>对有限趋近点，按 <a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.html" title="聚点">聚点</a> 及 <a class="pn-xlink" data-xlink="def.limsup-function" href="def.limsup-function.html" title="函数的上、下极限">函数的上、下极限</a> 的相应聚点条件，去心邻域范围 <span class="mx">$E\cap\{x:0&lt;|x-a|&lt;r\}$</span> 或单侧的 <span class="mx">$E\cap(a,a+r)$</span>、<span class="mx">$E\cap(a-r,a)$</span> 都非空，并且两个半径范围的交等于较小半径的范围。对无穷远方向，相应范围 <span class="mx">$E\cap(M,+\infty)$</span> 或 <span class="mx">$E\cap(-\infty,-M)$</span> 由无界性保证非空，两者的交等于较大 <span class="mx">$M$</span> 对应的范围。</p><p>所以每种相应族 <span class="mx">$\mathcal A$</span> 都由非空集组成，且任意两成员有共同包含于其交的成员。由 <a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>，所有包含某个成员的 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>构成<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a> <span class="mx">$\mathcal F_\mathcal A$</span>，且 <span class="mx">$\mathcal A$</span> 为其滤子基。按照 <a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">上、下极限（滤子/网）</a> 与 <a class="pn-xlink" data-xlink="prop.limsup-filter-basis" href="prop.limsup-filter-basis.html" title="上下极限可沿滤子基计算">上下极限可沿滤子基计算</a>，沿 <span class="mx">$\mathcal F_\mathcal A$</span> 的两层确界公式只须在外层遍历 <span class="mx">$\mathcal A$</span>。分别代入上述范围，恰好得到 <a class="pn-xlink" data-xlink="def.limsup-function" href="def.limsup-function.html" title="函数的上、下极限">函数的上、下极限</a> 中的双侧、单侧及无穷远公式。这里没有从空邻域生成滤子的情形。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.limsup-function-comparison-specific">
+  <div class="edge-line"><span class="edge-head"><a href="prop.limsup-function-filter-specialization.html">函数上下极限是邻域滤子特例</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>相应范围的确界公式是已经定义的函数上下极限。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.limsup-function-general">
+  <div class="edge-line"><span class="edge-head"><a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数趋近方向的确界公式对应一般滤子上下极限的特例。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-function-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.function.html">映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数的定义域是<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，取扩充实数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-function-point">
+  <div class="edge-line"><span class="edge-head"><a href="def.limit-point.html">聚点</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限或单侧<a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.html" title="聚点">聚点</a>条件保证相应去心范围都非空。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-function-bound">
+  <div class="edge-line"><span class="edge-head"><a href="def.bound.html">界与确界</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>使用相应趋近范围内的上下确界和外层确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-function-extended">
+  <div class="edge-line"><span class="edge-head"><a href="def.extended-real.html">扩充实数 [−∞,+∞]</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>允许上下极限取无穷值，确界都在扩充实数系中计算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-function-puncture">
+  <div class="edge-line"><span class="edge-head"><a href="def.function-limit.html">函数极限</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数在有限点趋近时使用定义域内去心邻域。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>D. H. Fremlin, Measure Theory, Vol. 2, online Appendix (version 3.8.2015), §2A3S(f)–(g), PDF pp. 18–19 (filter definition and specializations), https://www1.essex.ac.uk/maths/people/fremlin/chap2a.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">25 个</span></h2><ul class="sibs"><li><a href="def.cauchy-sequence.html">Cauchy 列</a><span class="lay">layer 19</span></li><li><a href="def.extended-real.html">扩充实数 [−∞,+∞]</a><span class="lay">layer 19</span></li><li><a href="def.interval.html">区间</a><span class="lay">layer 19</span></li><li><a href="def.sequence-limit.html">数列极限</a><span class="lay">layer 19</span></li><li><a href="def.real-metric-space.html">实数的度量</a><span class="lay">layer 20</span></li><li><a href="def.function-limit.html">函数极限</a><span class="lay">layer 21</span></li><li><a href="def.limsup-liminf.html">数列的上、下极限</a><span class="lay">layer 21</span></li><li><a href="def.series.html">级数收敛</a><span class="lay">layer 21</span></li><li><a href="prop.limit-basic.html">极限的基本性质</a><span class="lay">layer 21</span></li><li><a href="prop.sequence-limit-metric-specialization.html">实数列极限是度量收敛的特例</a><span class="lay">layer 21</span></li><li><a href="def.continuous.html">连续（ε-δ 判据）</a><span class="lay">layer 22</span></li><li><a href="def.function-limit-onesided.html">单侧极限</a><span class="lay">layer 22</span></li><li><a href="prop.function-limit-filter-equivalence.html">函数极限是沿滤子收敛的特例</a><span class="lay">layer 22</span></li><li><a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a><span class="lay">layer 22</span></li><li><a href="prop.limsup-criterion.html">上下极限与数列收敛</a><span class="lay">layer 22</span></li><li><a href="thm.cesaro-mean-limit.html">Cesàro 平均收敛</a><span class="lay">layer 22</span></li><li><a href="thm.heine-function-limit.html">函数极限的 Heine 判据</a><span class="lay">layer 22</span></li><li><a href="thm.squeeze.html">夹逼定理</a><span class="lay">layer 22</span></li><li><a href="def.derivative.html">导数</a><span class="lay">layer 23</span></li><li><a href="prop.onesided-limit-restriction.html">单侧极限等价于限制定义域后的函数极限</a><span class="lay">layer 23</span></li><li><a href="prop.real-continuity-sequence.html">实函数连续的数列判据</a><span class="lay">layer 23</span></li><li><a href="prop.two-sided-limit.html">双侧极限的单侧判据</a><span class="lay">layer 23</span></li><li><a href="thm.stolz-cesaro.html">Stolz–Cesàro 定理</a><span class="lay">layer 23</span></li><li><a href="def.dini-derivative.html">Dini 导数</a><span class="lay">layer 24</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.limsup-function">在星图里打开「函数的上、下极限」</a>　·　
+      <a href="../browse/analysis.real.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.limsup-function.md">Markdown 原文</a>　·　
+      <a href="def.limsup-function.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.limsup-function</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

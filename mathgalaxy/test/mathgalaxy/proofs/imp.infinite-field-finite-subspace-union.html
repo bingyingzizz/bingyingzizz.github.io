@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沿一维族逐个排除参数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：子空间判据 ⟹ 无限域上有限个真子空间不能覆盖全空间。对真子空间的个数 r 归纳。 r=0 时，空并是空集，不含 V 的零向量。 r=1 时取该子空间外的一点即可。 对 r≥2 ，由归纳假设取 a 在前 r-1 个子空间的并之外，并取 b 在第 r 个之外。考虑向量 a+tb （…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.infinite-field-finite-subspace-union.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.vectorspace.html#proofs">向量空间与基</a><span class="sep">›</span><span aria-current="page">imp.infinite-field-finite-subspace-union</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.infinite-field-finite-subspace-union</code></p>
+  <h1>沿一维族逐个排除参数</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.subspace-criterion.html">子空间判据</a> <span class="op">⟹</span> <a href="../nodes/lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.subspace-criterion.html">子空间判据</a> <span class="an-en" lang="en">Criterion for a subspace</span> <code>prop.subspace-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的非空<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。以下条件等价。</p><ul><li><span class="mx">$U$</span> 是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.html" title="子空间">线性子空间</a>。</li><li>对所有 <span class="mx">$u,v\in U$</span> 和标量 <span class="mx">$c$</span>，都有 <span class="mx">$cu+v\in U$</span>。</li><li><span class="mx">$U$</span> 对减法和数乘封闭。</li><li>限制 <span class="mx">$V$</span> 的加法与数乘后，<span class="mx">$U$</span> 本身是向量空间。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a> <span class="an-en" lang="en">Finitely many proper subspaces cannot cover a space over an infinite field</span> <code>lem.infinite-field-finite-subspace-union</code>
+  <div class="an-stm"><div data-conclusion="lem.infinite-field-finite-subspace-union"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">无限域</a> <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 不可能是有限个真<a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.html" title="子空间">线性子空间</a>的<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">并</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.infinite-field-finite-subspace-union"><strong>Conclusion</strong><div lang="en"><p>Over an infinite <a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.en.html" title="field">field</a> <span class="mx">$F$</span>, a <a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.en.html" title="vector space">vector space</a> <span class="mx">$V$</span> cannot be the <a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.en.html" title="union and intersection">union</a> of finitely many proper <a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.en.html" title="subspace">linear subspaces</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Exclude parameters one by one in a one-dimensional family</h3><div class="proof" lang="en"><p>Induct on the number of proper subspaces <span class="mx">$r$</span>. When <span class="mx">$r=0$</span>, the empty union is the <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set">empty set</a> and lacks the zero vector of <span class="mx">$V$</span>. When <span class="mx">$r=1$</span>, simply take a point outside the <a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.en.html" title="subspace">subspace</a>.</p><p>For <span class="mx">$r\ge2$</span>, use the induction hypothesis to choose <span class="mx">$a$</span> outside the union of the first <span class="mx">$r-1$</span> subspaces and choose <span class="mx">$b$</span> outside subspace number <span class="mx">$r$</span>. Consider the vectors <span class="mx">$a+tb$</span> for <span class="mx">$t\in F$</span>. For <span class="mx">$i&lt;r$</span>, suppose that for <span class="mx">$t\ne s$</span> both <span class="mx">$a+tb$</span> and <span class="mx">$a+sb$</span> lie in subspace number <span class="mx">$i$</span>. By the <a class="pn-xlink" data-xlink="prop.subspace-criterion" href="../nodes/prop.subspace-criterion.en.html" title="criterion for a subspace">subspace criterion</a>, subtraction gives <span class="mx">$(t-s)b$</span> in the same subspace. Multiplication by <span class="mx">$(t-s)^{-1}$</span> puts <span class="mx">$b$</span> in it, and subtracting <span class="mx">$tb$</span> then puts <span class="mx">$a$</span> in it as well, a contradiction. For subspace number <span class="mx">$r$</span>, the same subtraction argument puts <span class="mx">$b$</span> in it, contrary to the choice of <span class="mx">$b$</span>.</p><p>Thus each subspace rules out at most one value of <span class="mx">$t$</span>, and the infinite <a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.en.html" title="field">field</a> <span class="mx">$F$</span> contains values outside this finite set of exclusions. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对真<a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.html" title="子空间">子空间</a>的个数 <span class="mx">$r$</span> 归纳。<span class="mx">$r=0$</span> 时，空并是<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>，不含 <span class="mx">$V$</span> 的零向量。<span class="mx">$r=1$</span> 时取该子空间外的一点即可。</p><p>对 <span class="mx">$r\ge2$</span>，由归纳假设取 <span class="mx">$a$</span> 在前 <span class="mx">$r-1$</span> 个子空间的并之外，并取 <span class="mx">$b$</span> 在第 <span class="mx">$r$</span> 个之外。考虑向量 <span class="mx">$a+tb$</span>（<span class="mx">$t\in F$</span>）。对 <span class="mx">$i&lt;r$</span>，若 <span class="mx">$t\ne s$</span> 时 <span class="mx">$a+tb$</span> 与 <span class="mx">$a+sb$</span> 都在第 <span class="mx">$i$</span> 个子空间中，由<a class="pn-xlink" data-xlink="prop.subspace-criterion" href="../nodes/prop.subspace-criterion.html" title="子空间判据">子空间判据</a>，相减得到 <span class="mx">$(t-s)b$</span> 仍在其中。乘以 <span class="mx">$(t-s)^{-1}$</span> 得 <span class="mx">$b$</span> 在其中，再减去 <span class="mx">$tb$</span> 得 <span class="mx">$a$</span> 也在其中，矛盾。对第 <span class="mx">$r$</span> 个子空间，同样的相减把 <span class="mx">$b$</span> 放入其中，与 <span class="mx">$b$</span> 的选取矛盾。</p><p>因此每个子空间至多排除一个 <span class="mx">$t$</span> 值，而<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">无限域</a> <span class="mx">$F$</span> 在这个有限的排除集之外还有值。 ∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.infinite-field-finite-subspace-union">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.infinite-field-finite-subspace-union.html#e-imp.infinite-field-finite-subspace-union">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.vectorspace.html#proofs">向量空间与基 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.infinite-field-finite-subspace-union.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

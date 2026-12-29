@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沿各条直线取差商 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：线性映射 + 可微与全微分 + 方向导数 ⟹ 全微分决定方向导数。若线性映射 L 满足定义，对固定 v≠0 令 h=tv ，由齐次性，差商为 L(v)+o(|t|)/t ，故 Dv f(a)=L(v) 。零方向两边都是零。每个方向上的值都唯一，故 L 唯一。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.total-differential-characterization.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.total-differential-characterization</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.total-differential-characterization</code></p>
+  <h1>沿各条直线取差商</h1>
+  <p class="pf-rel big"><a href="../nodes/def.linear-map.html">线性映射</a> <span class="op">+</span> <a href="../nodes/def.total-differential.html">可微与全微分</a> <span class="op">+</span> <a href="../nodes/def.directional-derivative.html">方向导数</a> <span class="op">⟹</span> <a href="../nodes/prop.differential-directions.html">全微分决定方向导数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.linear-map.html">线性映射</a> <span class="an-en" lang="en">Linear map</span> <code>def.linear-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$V, W$</span> 是<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a>。<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a> <span class="mx">$T : V \to W$</span> 叫 <strong><span class="mx">$K$</span>-线性的</strong>（或线性映射），当且仅当</p><div class="mx mx-d">$$T(u + v) = T(u) + T(v), \qquad T(cu) = c\,T(u)$$</div><p>对一切 <span class="mx">$u, v \in V$</span>、<span class="mx">$c \in K$</span> 成立。等价地：<span class="mx">$T(cu + v) = c\,T(u) + T(v)$</span>。</p><p>全体从 <span class="mx">$V$</span> 到 <span class="mx">$W$</span> 的线性映射组成的集合记作 <span class="mx">$\operatorname{Hom}_K(V,W)$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.total-differential.html">可微与全微分</a> <span class="an-en" lang="en">Differentiability and the Total Differential</span> <code>def.total-differential</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span>，<span class="mx">$a \in U$</span>。称 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> <strong>可微</strong>，当且仅当存在<strong><a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.html" title="线性映射">线性映射</a></strong> <span class="mx">$L : \mathbb{R}^{n} \to \mathbb{R}^{m}$</span> 使</p><div class="mx mx-d">$$f(a + h) = f(a) + L(h) + o(\|h\|) \qquad (\|h\| \to 0)$$</div><p>若存在这样的 <span class="mx">$L$</span>，称它为 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 的全微分，记作 <span class="mx">$Df(a)$</span>。若各<a class="pn-xlink" data-xlink="def.partial-derivative" href="../nodes/def.partial-derivative.html" title="偏导数">偏导数</a>在 <span class="mx">$U$</span> 上存在且连续，记 <span class="mx" data-mg-linked-tex="f\in \href{../nodes/def.partial-derivative.html}{C^1}(U)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.partial-derivative.html&quot;,&quot;target&quot;:&quot;def.partial-derivative&quot;}]">$f\in C^1(U)$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.directional-derivative.html">方向导数</a> <span class="an-en" lang="en">Directional Derivative</span> <code>def.directional-derivative</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span>，<span class="mx">$a \in U$</span>，<span class="mx">$v \in \mathbb{R}^{n}$</span>。<span class="mx">$f$</span> 在 <span class="mx">$a$</span> 沿方向 <span class="mx">$v$</span> 的<strong>方向导数</strong>是（若该极限存在）</p><div class="mx mx-d">$$D_v f(a) := \lim_{t \to 0} \frac{f(a + t v) - f(a)}{t}$$</div><p>即「从 <span class="mx">$a$</span> 出发沿直线 <span class="mx">$t \mapsto a + t v$</span> 走」的瞬时变化率。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.differential-directions.html">全微分决定方向导数</a> <span class="an-en" lang="en">The total differential determines directional derivatives</span> <code>prop.differential-directions</code>
+  <div class="an-stm"><div data-conclusion="prop.differential-directions"><div lang="zh-CN"><p>设 <span class="mx">$U\subseteq\mathbb R^n$</span> 开，<span class="mx">$f:U\to\mathbb R^m$</span> 在 <span class="mx">$a\in U$</span> <a class="pn-xlink" data-xlink="def.total-differential" href="../nodes/def.total-differential.html" title="可微与全微分">可微</a>。则对每个 <span class="mx">$v\in\mathbb R^n$</span>，<a class="pn-xlink" data-xlink="def.directional-derivative" href="../nodes/def.directional-derivative.html" title="方向导数">方向导数</a>存在且 <span class="mx" data-mg-linked-tex="\href{../nodes/def.total-differential.html}{D_vf(a)}=\href{../nodes/def.total-differential.html}{Df(a)}(v)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.total-differential.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;},{&quot;href&quot;:&quot;../nodes/def.total-differential.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;}]">$D_vf(a)=Df(a)(v)$</span>，因而<a class="pn-xlink" data-xlink="def.total-differential" href="../nodes/def.total-differential.html" title="可微与全微分">全微分</a>唯一。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.differential-directions"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$U\subseteq\mathbb R^n$</span> be open and <span class="mx">$f:U\to\mathbb R^m$</span> differentiable at <span class="mx">$a\in U$</span>. Then for every <span class="mx">$v\in\mathbb R^n$</span>, the directional derivative exists and <span class="mx" data-mg-linked-tex="\href{../nodes/def.total-differential.en.html}{D_vf(a)}=\href{../nodes/def.total-differential.en.html}{Df(a)}(v)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.total-differential.en.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;},{&quot;href&quot;:&quot;../nodes/def.total-differential.en.html&quot;,&quot;target&quot;:&quot;def.total-differential&quot;}]">$D_vf(a)=Df(a)(v)$</span>. Hence the total differential is unique.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Take difference quotients along arbitrary straight lines</h3><div class="proof" lang="en"><p>Suppose the <a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.en.html" title="linear map">linear map</a> <span class="mx">$L$</span> satisfies the definition. For a fixed <span class="mx">$v\ne0$</span>, set <span class="mx">$h=tv$</span>. By homogeneity, the difference quotient is <span class="mx">$L(v)+o(|t|)/t$</span>, so <span class="mx">$D_v f(a)=L(v)$</span>. In the zero direction both sides are zero. The value in each direction is uniquely determined, and hence <span class="mx">$L$</span> is unique.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若<a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$L$</span> 满足定义，对固定 <span class="mx">$v\ne0$</span> 令 <span class="mx">$h=tv$</span>，由齐次性，差商为 <span class="mx">$L(v)+o(|t|)/t$</span>，故 <span class="mx">$D_v f(a)=L(v)$</span>。零方向两边都是零。每个方向上的值都唯一，故 <span class="mx">$L$</span> 唯一。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.total-differential-characterization">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.differential-directions.html#e-imp.total-differential-characterization">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.total-differential-characterization.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

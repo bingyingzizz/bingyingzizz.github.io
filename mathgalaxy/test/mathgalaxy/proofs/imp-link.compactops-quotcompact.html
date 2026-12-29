@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧空间连续像紧 \implies 商仍紧 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧性的基本操作 + 商拓扑 ⟹ 紧空间的商紧。由 def.quotient-topology， S/R 的开集在商映射 S → S/R 下的原像是开集，故商映射连续。它又是满射，因此 S/R 是紧空间 S 的连续像。由 prop.compact-basic-operations…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp-link.compactops-quotcompact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.convergence.html#proofs">收敛与紧性</a><span class="sep">›</span><span aria-current="page">imp-link.compactops-quotcompact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.compactops-quotcompact</code></p>
+  <h1>紧空间连续像紧 <span class="mx">$\implies$</span> 商仍紧</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a> <span class="op">+</span> <a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.quotient-of-compact.html">紧空间的商紧</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a> <span class="an-en" lang="en">Basic operations on compact spaces</span> <code>prop.compact-basic-operations</code>
+  <div class="an-stm"><ol><li value="1"><a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧空间</a>的<strong><a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">闭子空间</a></strong>紧；</li><li value="2">紧空间的<strong><a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续像</a></strong>紧。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="an-en" lang="en">Quotient topology</span> <code>def.quotient-topology</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$(X, \mathcal{T})$</span></a> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$\pi : X \twoheadrightarrow Y$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">满射</a>。<span class="mx">$Y$</span> 上的<strong>商拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, V \subseteq Y : \pi^{-1}(V) \in \mathcal{T} \,\}$$</div><p>带此拓扑的 <span class="mx">$Y$</span> 叫商空间。若 <span class="mx">$Y$</span> 原已带拓扑，且其开集恰是上式给出的集合，就称满射 <span class="mx">$\pi$</span> 为<strong>商映射</strong>。若 <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><span class="mx">$U=\pi^{-1}(\pi(U))$</span></a>，则称 <span class="mx">$U$</span> 饱和。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.quotient-of-compact.html">紧空间的商紧</a> <span class="an-en" lang="en">Quotients of compact spaces are compact</span> <code>prop.quotient-of-compact</code>
+  <div class="an-stm"><div data-conclusion="prop.quotient-of-compact"><div lang="zh-CN"><p>设 <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧</a><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>、<span class="mx">$R$</span> 是 <span class="mx">$S$</span> 上的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="../nodes/def.equivalence-relation.html" title="等价关系">等价关系</a>。则<a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.html" title="商拓扑">商空间</a> <span class="mx">$S/R$</span> 也是<strong>紧</strong>的。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.quotient-of-compact"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$S$</span> be a compact <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">topological space</a> and <span class="mx">$R$</span> an equivalence relation on <span class="mx">$S$</span>. Then the quotient space <span class="mx">$S/R$</span> is also <strong>compact</strong>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Continuous images of compact spaces are compact <span class="mx">$\implies$</span> quotients remain compact</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.en.html" title="quotient topology">quotient topology</a>, the <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage">preimage</a> of an <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open set</a> of <span class="mx">$S/R$</span> under the quotient map <span class="mx">$S \to S/R$</span> is open, so the quotient map is continuous. It is also <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">surjective</a>; hence <span class="mx">$S/R$</span> is a <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous image</a> of the <a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.en.html" title="compact">compact space</a> <span class="mx">$S$</span>. By <a class="pn-xlink" data-xlink="prop.compact-basic-operations" href="../nodes/prop.compact-basic-operations.en.html" title="basic operations on compact spaces">basic operations on compact spaces</a>, <span class="mx">$S/R$</span> is compact.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.html" title="商拓扑">商拓扑</a>，<span class="mx">$S/R$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>在<a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.html" title="商拓扑">商映射</a> <span class="mx">$S \to S/R$</span> 下的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>是开集，故商映射<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续</a>。它又是<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">满射</a>，因此 <span class="mx">$S/R$</span> 是<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧空间</a> <span class="mx">$S$</span> 的连续像。由 <a class="pn-xlink" data-xlink="prop.compact-basic-operations" href="../nodes/prop.compact-basic-operations.html" title="紧性的基本操作">紧性的基本操作</a>，<span class="mx">$S/R$</span> 紧。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.compactops-quotcompact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.quotient-of-compact.html#e-imp-link.compactops-quotcompact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.convergence.html#proofs">收敛与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.compactops-quotcompact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

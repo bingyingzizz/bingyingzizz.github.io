@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交换环的分式局部化给出乘法范畴的局部化（localization of a ring） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 是交换含幺环， S 是其乘性子集。用 B(R,·) 表示以 R 中元素为唯一对象的自态射、以乘法为复合的单对象范畴。则 a↦ a/1 给出的函子 B(R,·)⟶ B(S^-1R,·) 是将 S 中态射变成同构的范畴局部化。 · English: localization of a ring">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-localization.html">
+<link rel="alternate" type="text/markdown" href="prop.ring-localization.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.ring-localization.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.ring-localization.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.ring-localization.html">
+<link rel="alternate" hreflang="x-default" href="prop.ring-localization.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="交换环的分式局部化给出乘法范畴的局部化（localization of a ring） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 是交换含幺环， S 是其乘性子集。用 B(R,·) 表示以 R 中元素为唯一对象的自态射、以乘法为复合的单对象范畴。则 a↦ a/1 给出的函子 B(R,·)⟶ B(S^-1R,·) 是将 S 中态射变成同构的范畴局部化。 · English: localization of a ring">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-localization.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-localization.html#concept","name":"交换环局部化的单对象范畴解释","alternateName":"localization of a ring","description":"设 R 是交换含幺环， S 是其乘性子集。用 B(R,·) 表示以 R 中元素为唯一对象的自态射、以乘法为复合的单对象范畴。则 a↦ a/1 给出的函子 B(R,·)⟶ B(S^-1R,·) 是将 S 中态射变成同构的范畴局部化。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-localization.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"代数, 环, 局部化, 分式, 乘性子集"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"环、理想与局部化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html"},{"@type":"ListItem","position":4,"name":"交换环局部化的单对象范畴解释","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.ring-localization.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.ring-structure.html">环、理想与局部化</a><span class="sep">›</span><span aria-current="page">交换环局部化的单对象范畴解释</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.ring-localization.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>交换环局部化的单对象范畴解释<span class="en" lang="en">localization of a ring</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.ring-localization">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.ring-localization.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">交换环的分式局部化给出乘法范畴的局部化</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 17</li><li>抽象代数</li><li>范畴论</li><li>环、理想与局部化</li></ul>
+    <p class="idline"><code>prop.ring-localization</code> · 代数 · 环 · 局部化 · 分式 · 乘性子集</p>
+    <p class="aka"><span class="aka-k">又称</span>乘法幺半群的局部化<span class="aka-s">·</span>环局部化的范畴解释<span class="aka-s">·</span>localization of a multiplicative monoid</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>，<span class="mx">$S$</span> 是其<a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.html" title="乘性子集">乘性子集</a>。用 <span class="mx">$B(R,\cdot)$</span> 表示以 <span class="mx">$R$</span> 中元素为唯一对象的自态射、以乘法为复合的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">单对象范畴</a>。则 <span class="mx">$a\mapsto a/1$</span> 给出的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a></p><div class="mx mx-d" data-mg-linked-tex="B(R,\cdot)\longrightarrow B(\href{def.ring-localization.html}{S^{-1}R},\cdot)" data-mg-part-links="[{&quot;href&quot;:&quot;def.ring-localization.html&quot;,&quot;target&quot;:&quot;def.ring-localization&quot;}]">$$B(R,\cdot)\longrightarrow B(S^{-1}R,\cdot)$$</div><p>是将 <span class="mx">$S$</span> 中态射变成<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>的<a class="pn-xlink" data-xlink="def.localization" href="def.localization.html" title="范畴的局部化">范畴局部化</a>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>这里遗忘了加法。目标<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中的自态射只须能复合，分解<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>并不需要保持加法。分式的构造见 <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.html" title="交换环的局部化">交换环的局部化</a>，运算的良定义性见 <a class="pn-xlink" data-xlink="prop.commutative-ring-localization" href="prop.commutative-ring-localization.html" title="环局部化的良定义与泛性质">环局部化的良定义与泛性质</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$R$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">commutative unital ring</a> and <span class="mx">$S$</span> a <a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.en.html" title="Multiplicative subset">multiplicative subset</a> of it. Write <span class="mx">$B(R,\cdot)$</span> for the <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">one-object category</a> in which the endomorphisms of the unique object are the elements of <span class="mx">$R$</span> and composition is multiplication. Then the <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> given by <span class="mx">$a\mapsto a/1$</span>,</p><div class="mx mx-d" data-mg-linked-tex="B(R,\cdot)\longrightarrow B(\href{def.ring-localization.en.html}{S^{-1}R},\cdot)" data-mg-part-links="[{&quot;href&quot;:&quot;def.ring-localization.en.html&quot;,&quot;target&quot;:&quot;def.ring-localization&quot;}]">$$B(R,\cdot)\longrightarrow B(S^{-1}R,\cdot)$$</div><p>is the <a class="pn-xlink" data-xlink="def.localization" href="def.localization.en.html" title="localization">localization of categories</a> that turns the morphisms in <span class="mx">$S$</span> into <a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.en.html" title="isomorphism">isomorphisms</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Addition has been forgotten here. The endomorphisms in the target category need only be composable, and the factoring <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> is not required to preserve addition. For the construction of fractions, see <a class="pn-xlink" data-xlink="def.ring-localization" href="def.ring-localization.en.html" title="localization of commutative rings">localization of commutative rings</a>; for the well-definedness of the operations, see <a class="pn-xlink" data-xlink="prop.commutative-ring-localization" href="prop.commutative-ring-localization.en.html" title="Localization of a commutative ring and its universal property">Localization of a commutative ring and its universal property</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ring-localization-monoid">
+  <div class="edge-line"><span class="edge-head"><a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a>、<a href="def.localization.html">范畴的局部化</a>、<a href="def.functor.html">函子</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.ring-localization-monoid.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">只用乘法验证函子的分解</div>
+<div data-conclusion="prop.ring-localization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>，<span class="mx">$S$</span> 是其<a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.html" title="乘性子集">乘性子集</a>。用 <span class="mx">$B(R,\cdot)$</span> 表示以 <span class="mx">$R$</span> 中元素为唯一对象的自态射、以乘法为复合的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">单对象范畴</a>。则 <span class="mx">$a\mapsto a/1$</span> 给出的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a></p><div class="mx mx-d" data-mg-linked-tex="B(R,\cdot)\longrightarrow B(\href{def.ring-localization.html}{S^{-1}R},\cdot)" data-mg-part-links="[{&quot;href&quot;:&quot;def.ring-localization.html&quot;,&quot;target&quot;:&quot;def.ring-localization&quot;}]">$$B(R,\cdot)\longrightarrow B(S^{-1}R,\cdot)$$</div><p>是将 <span class="mx">$S$</span> 中态射变成<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>的<a class="pn-xlink" data-xlink="def.localization" href="def.localization.html" title="范畴的局部化">范畴局部化</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.commutative-ring-localization" href="prop.commutative-ring-localization.html" title="环局部化的良定义与泛性质">交换环的分式局部化</a>，<span class="mx">$s/1$</span> 有逆 <span class="mx">$1/s$</span>。设<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$F:B(R,\cdot)\to\mathcal D$</span> 将唯一对象送到 <span class="mx">$X$</span>，并将每个 <span class="mx">$s\in S$</span> 送到<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>。记 <span class="mx">$f_a=F(a)$</span>。这些自态射两两交换，所以也与各 <span class="mx">$f_s^{-1}$</span> 交换。</p><p>分解函子在对象上只能取 <span class="mx">$X$</span>，在态射上只能取 <span class="mx">$a/s\mapsto f_a f_s^{-1}$</span>。若 <span class="mx">$a/s=b/t$</span>，则有 <span class="mx">$u\in S$</span> 使 <span class="mx">$uta=usb$</span>。应用函子并消去可逆的 <span class="mx">$f_u$</span>，得 <span class="mx">$f_t f_a=f_s f_b$</span>，从而两个分式的像相等。此公式保持单位，且由可交换性有</p><div class="mx mx-d">$$(f_a f_s^{-1})(f_b f_t^{-1})=f_{ab}f_{st}^{-1}.$$</div><p>因此确实得到唯一分解。若还考虑<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>，其分量与每个 <span class="mx">$s$</span> 的像满足自然性，也就与这些像的逆满足自然性，故同样适用于每个分式。</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$S$</span> 是交换含幺环 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.html" title="乘性子集">乘性子集</a>。<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$B(R,\cdot)\to B(S^{-1}R,\cdot)$</span> 把 <span class="mx">$a$</span> 送到 <span class="mx">$a/1$</span>，是使 <span class="mx">$S$</span> 中态射可逆的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>局部化。把 <span class="mx">$S$</span> 送到<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>的函子 <span class="mx">$F$</span> 唯一地经它分解，分解函子把 <span class="mx">$a/s$</span> 送到 <span class="mx">$F(a)F(s)^{-1}$</span>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">8</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.iso-for-ring-localization">
+  <div class="edge-line"><span class="edge-head"><a href="def.isomorphism.html">同构</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部化要求指定的每个自态射都映成<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>，即有双侧逆的态射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.multiplicative-subset-for-prop-ring-localization">
+  <div class="edge-line"><span class="edge-head"><a href="def.multiplicative-subset.html">乘性子集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求每个 <span class="mx">$s\in S$</span> 的像可逆，其他元素的像也可能可逆。例如在 <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a> 中取<a class="pn-xlink" data-xlink="def.multiplicative-subset" href="def.multiplicative-subset.html" title="乘性子集">乘性子集</a> <span class="mx">$S=\{4^n:n\ge0\}$</span>，则 <span class="mx">$2/1$</span> 的逆为 <span class="mx">$2/4$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.monoid-to-ring-localization">
+  <div class="edge-line"><span class="edge-head"><a href="def.monoid.html">幺半群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只取环的乘法与单位，得到决定单对象<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的<a class="pn-xlink" data-xlink="def.monoid" href="def.monoid.html" title="幺半群">幺半群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-localization-for-monoid-model">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-localization.html">交换环的局部化</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取分式环的乘法<a class="pn-xlink" data-xlink="def.monoid" href="def.monoid.html" title="幺半群">幺半群</a>构成目标<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.category-for-ring-localization">
+  <div class="edge-line"><span class="edge-head"><a href="def.category.html">范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把环元素视为唯一对象的自态射，乘法结合律与单位律成为<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>公理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.functor-for-ring-localization">
+  <div class="edge-line"><span class="edge-head"><a href="def.functor.html">函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>送到分母为一的分式保持单位和复合，故定义<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>，并将指定分母送到<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.ringloc-ring">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring.html">环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交换环的乘法给出单对象<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的复合，单位元给出恒等态射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.ringloc-localization">
+  <div class="edge-line"><span class="edge-head"><a href="def.localization.html">范畴的局部化</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把交换环的乘法<a class="pn-xlink" data-xlink="def.monoid" href="def.monoid.html" title="幺半群">幺半群</a>看成单对象<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>，其局部化给出环局部化的乘法幺半群。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>The Stacks Project, §10.9, Definitions 10.9.1–2（交换环分式）</li><li>Le Stum, An introduction to condensed mathematics, Definition 1.4.11（范畴局部化；此处直接验证泛性质）</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">环的局部化是什么</span><span class="also">也看 <a href="def.ring-localization.html">交换环的局部化</a>、<a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">44 个</span></h2><ul class="sibs"><li><a href="def.field.html">域</a><span class="lay">layer 7</span></li><li><a href="def.ring.html">环</a><span class="lay">layer 7</span></li><li><a href="def.characteristic.html">域的特征</a><span class="lay">layer 8</span></li><li><a href="def.ideal.html">理想</a><span class="lay">layer 8</span></li><li><a href="def.multiplicative-subset.html">乘性子集</a><span class="lay">layer 8</span></li><li><a href="def.opposite-ring.html">反环</a><span class="lay">layer 8</span></li><li><a href="def.ordered-field.html">有序域</a><span class="lay">layer 8</span></li><li><a href="def.ring-center.html">环的中心</a><span class="lay">layer 8</span></li><li><a href="def.ring-hom.html">环同态</a><span class="lay">layer 8</span></li><li><a href="def.division-ring.html">除环</a><span class="lay">layer 9</span></li><li><a href="def.finitely-generated-ideal.html">有限生成理想</a><span class="lay">layer 9</span></li><li><a href="def.ideal-extension-contraction.html">理想的扩张与收缩</a><span class="lay">layer 9</span></li><li><a href="def.ideal-sum-product.html">理想的和与积</a><span class="lay">layer 9</span></li><li><a href="def.local-ring.html">局部环</a><span class="lay">layer 9</span></li><li><a href="def.maximal-ideal.html">极大理想</a><span class="lay">layer 9</span></li><li><a href="def.prime-ideal.html">素理想</a><span class="lay">layer 9</span></li><li><a href="def.principal-ideal.html">主理想</a><span class="lay">layer 9</span></li><li><a href="def.simple-ring.html">单环</a><span class="lay">layer 9</span></li><li><a href="prop.field-domain.html">域是整环</a><span class="lay">layer 9</span></li><li><a href="prop.ring-center-subring.html">环的中心是交换子环</a><span class="lay">layer 9</span></li><li><a href="prop.ring-kernel-image.html">环同态的核与像</a><span class="lay">layer 9</span></li><li><a href="lem.center-simple-ring-field.html">单环的中心是域</a><span class="lay">layer 10</span></li><li><a href="prop.end-regular-left.html">左正则模的自同态环</a><span class="lay">layer 10</span></li><li><a href="prop.ideal-basic.html">理想的交、和、积</a><span class="lay">layer 10</span></li><li><a href="thm.maximal-ideal-existence.html">极大理想存在定理</a><span class="lay">layer 10</span></li><li><a href="lem.semisimple-ring-finite-left-ideals.html">半单环分解为有限个极小左理想</a><span class="lay">layer 12</span></li><li><a href="thm.matrix-ring-two-sided-ideals.html">矩阵环的双边理想</a><span class="lay">layer 12</span></li><li><a href="def.ring-localization.html">交换环的局部化</a><span class="lay">layer 15</span></li><li><a href="def.field-of-fractions.html">分式域</a><span class="lay">layer 16</span></li><li><a href="def.quotient-ring.html">商环</a><span class="lay">layer 16</span></li><li><a href="prop.commutative-ring-localization.html">环局部化的良定义与泛性质</a><span class="lay">layer 16</span></li><li><a href="prop.ring-unitization.html">非含幺环的单位化</a><span class="lay">layer 16</span></li><li><a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a><span class="lay">layer 17</span></li><li><a href="lem.field-hom-injective.html">保单位域同态为单射</a><span class="lay">layer 20</span></li><li><a href="prop.quotient-ring-construction.html">商环的运算与自然投影</a><span class="lay">layer 20</span></li><li><a href="prop.prime-subfield.html">域的特征与素域分类</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ideal-correspondence.html">商环的理想对应</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-ring-universal.html">商环的泛性质</a><span class="lay">layer 21</span></li><li><a href="prop.frobenius-endomorphism.html">Frobenius 同态</a><span class="lay">layer 22</span></li><li><a href="prop.prime-ideal.html">素理想与极大理想</a><span class="lay">layer 22</span></li><li><a href="prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a><span class="lay">layer 22</span></li><li><a href="prop.two-sided-maximal-simple-quotient.html">双边极大理想与单商环</a><span class="lay">layer 22</span></li><li><a href="thm.ring-first-isomorphism.html">环的第一同构定理</a><span class="lay">layer 22</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.ring-localization">在星图里打开「交换环局部化的单对象范畴解释」</a>　·　
+      <a href="../browse/algebra.ring-structure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.ring-localization.md">Markdown 原文</a>　·　
+      <a href="prop.ring-localization.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.ring-localization</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pontryagin 对偶下的挠与连通（torsion Stonean） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 M 为离散阿贝尔群， T=Mtors 是所有有限阶元素组成的挠子群。记 widehat M^0 为对偶群的单位连通分量。则 widehat M^0≅M/T, widehat M/widehat M^0≅widehat T. 第一个同构由商映射诱导，第二个由限制特征标诱导。特别地， M 是挠群当且仅当 wide… · English: torsion Stonean">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pontryagin-torsion-stone.html">
+<link rel="alternate" type="text/markdown" href="prop.pontryagin-torsion-stone.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.pontryagin-torsion-stone.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.pontryagin-torsion-stone.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.pontryagin-torsion-stone.html">
+<link rel="alternate" hreflang="x-default" href="prop.pontryagin-torsion-stone.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Pontryagin 对偶下的挠与连通（torsion Stonean） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 M 为离散阿贝尔群， T=Mtors 是所有有限阶元素组成的挠子群。记 widehat M^0 为对偶群的单位连通分量。则 widehat M^0≅M/T, widehat M/widehat M^0≅widehat T. 第一个同构由商映射诱导，第二个由限制特征标诱导。特别地， M 是挠群当且仅当 wide… · English: torsion Stonean">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pontryagin-torsion-stone.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1F8A70">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pontryagin-torsion-stone.html#concept","name":"挠群与 Stone 空间的对偶","alternateName":"torsion Stonean","description":"设 M 为离散阿贝尔群， T=Mtors 是所有有限阶元素组成的挠子群。记 widehat M^0 为对偶群的单位连通分量。则 widehat M^0≅M/T, widehat M/widehat M^0≅widehat T. 第一个同构由商映射诱导，第二个由限制特征标诱导。特别地， M 是挠群当且仅当 wide…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pontryagin-torsion-stone.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"凝聚态数学, Pontryagin 对偶, 挠群, Stone, 完全不连通, 连通"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"凝聚态数学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed"},{"@type":"ListItem","position":3,"name":"拓扑阿贝尔群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.topo.html"},{"@type":"ListItem","position":4,"name":"挠群与 Stone 空间的对偶","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.pontryagin-torsion-stone.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1F8A70">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#condensed">凝聚态数学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cond.topo.html">拓扑阿贝尔群</a><span class="sep">›</span><span aria-current="page">挠群与 Stone 空间的对偶</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.pontryagin-torsion-stone.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>挠群与 Stone 空间的对偶<span class="en" lang="en">torsion Stonean</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.pontryagin-torsion-stone">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.pontryagin-torsion-stone.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Pontryagin 对偶下的挠与连通</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 47</li><li>凝聚态数学</li><li>拓扑学</li><li>拓扑阿贝尔群</li></ul>
+    <p class="idline"><code>prop.pontryagin-torsion-stone</code> · 凝聚态数学 · Pontryagin 对偶 · 挠群 · Stone · 完全不连通 · 连通</p>
+    <p class="aka"><span class="aka-k">又称</span>挠与 Stone 空间<span class="aka-s">·</span>挠群与全不连通<span class="aka-s">·</span>无挠与连通<span class="aka-s">·</span>Exercise 6.9</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$M$</span> 为离散<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模"><span class="mx">$T=M_{\mathrm{tors}}$</span></a> 是所有有限阶元素组成的<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠子群</a>。记 <span class="mx" data-mg-linked-tex="\href{def.pontryagin-dual.html}{\widehat M}^0" data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$\widehat M^0$</span> 为<a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶">对偶群</a>的单位<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>。则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.pontryagin-dual.html}{\widehat M}^0\cong\href{def.pontryagin-dual.html}{\widehat{M/T}},\qquad \href{def.pontryagin-dual.html}{\widehat M}/\href{def.pontryagin-dual.html}{\widehat M}^0\cong\href{def.pontryagin-dual.html}{\widehat T}." data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$$\widehat M^0\cong\widehat{M/T},\qquad \widehat M/\widehat M^0\cong\widehat T.$$</div><p>第一个同构由<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>诱导，第二个由<a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶">限制特征标</a>诱导。特别地，</p><ul><li><span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠群</a>当且仅当 <a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶"><span class="mx">$\widehat M$</span></a> 是 <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>，即<a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通</a>的<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a>。</li><li><span class="mx">$M$</span> <a class="pn-xlink" data-xlink="def.torsion-free-module" href="def.torsion-free-module.html" title="无挠模">无挠</a>当且仅当 <span class="mx">$\widehat M$</span> 连通。</li></ul>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.pontryagin-dual.html">Pontryagin 对偶</a></section>
+<section class="sec notes"><h2>说明</h2><p>Stone 与 Stonean 有区别。取 <span class="mx">$M=\bigoplus_{n\ge1}\mathbb Z/2\mathbb Z$</span>，则 <span class="mx" data-mg-linked-tex="\href{def.pontryagin-dual.html}{\widehat M}\cong\{0,1\}^{\mathbb N}" data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$\widehat M\cong\{0,1\}^{\mathbb N}$</span>。在这个乘积里，首个 <span class="mx">$1$</span> 出现在偶数位的点组成<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。全零点属于它的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>，但任意基本<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都含首个 <span class="mx">$1$</span> 在奇数位的点，这些点各有一个与该开集不交的邻域。因此闭包不开，对偶并非 <a class="pn-xlink" data-xlink="def.stonean-space" href="def.stonean-space.html" title="Stonean 空间">Stonean 空间</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$M$</span> be a discrete <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a> and <a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.en.html" title="Torsion submodule"><span class="mx">$T=M_{\mathrm{tors}}$</span></a> the torsion subgroup consisting of all elements of finite order. Write <span class="mx" data-mg-linked-tex="\href{def.pontryagin-dual.en.html}{\widehat M}^0" data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.en.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$\widehat M^0$</span> for the identity component of its dual group. Then</p><div class="mx mx-d" data-mg-linked-tex="\href{def.pontryagin-dual.en.html}{\widehat M}^0\cong\href{def.pontryagin-dual.en.html}{\widehat{M/T}},\qquad \href{def.pontryagin-dual.en.html}{\widehat M}/\href{def.pontryagin-dual.en.html}{\widehat M}^0\cong\href{def.pontryagin-dual.en.html}{\widehat T}." data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.en.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.en.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.en.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.en.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.en.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$$\widehat M^0\cong\widehat{M/T},\qquad \widehat M/\widehat M^0\cong\widehat T.$$</div><p>The first isomorphism is induced by the <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.en.html" title="quotient topology">quotient map</a> and the second by restriction of characters. In particular:</p><ul><li><span class="mx">$M$</span> is a torsion group if and only if <a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.en.html" title="Pontryagin dual"><span class="mx">$\widehat M$</span></a> is a <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.en.html" title="Stone space and Stonean space">Stone space</a>, that is, a <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.en.html" title="totally disconnected space">totally disconnected</a> <a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.en.html" title="compact Hausdorff">compact Hausdorff space</a>.</li><li><span class="mx">$M$</span> is torsion-free if and only if <span class="mx">$\widehat M$</span> is connected.</li></ul><h3>Notes <span class="abs-state">reviewed</span></h3><p>Stone and Stonean are distinct conditions. Take <span class="mx">$M=\bigoplus_{n\ge1}\mathbb Z/2\mathbb Z$</span>, so <span class="mx" data-mg-linked-tex="\href{def.pontryagin-dual.en.html}{\widehat M}\cong\{0,1\}^{\mathbb N}" data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.en.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$\widehat M\cong\{0,1\}^{\mathbb N}$</span>. In this product the points whose first <span class="mx">$1$</span> occurs at an even position form an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a>. The all-zero point lies in its closure, yet every basic neighborhood contains points whose first <span class="mx">$1$</span> occurs at an odd position. Each such point has a neighborhood disjoint from the open set. Hence its closure is not open and the dual is not Stonean.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.pontryagin-torsion-component">
+  <div class="edge-line"><span class="edge-head"><a href="prop.compact-open-discrete.html">离散时函数空间是积</a>、<a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a>、<a href="prop.pontryagin-discrete-compact-duality.html">离散群与紧群的对偶</a>、<a href="cor.pid-fg-torsionfree-free.html">主理想整环上有限生成无挠模自由</a>、<a href="thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a>、<a href="prop.torsion-submodule-quotient.html">模去挠子模</a>、<a href="prop.pontryagin-strict-exact.html">Pontryagin 对偶反转严格正合列</a>、<a href="prop.circle-group-quotient.html">圆群的指数商表示</a>、<a href="prop.connected-image-closure.html">连通的像与闭包</a>、<a href="prop.connected-components.html">连通分量的极大性与划分</a>、<a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a>、<a href="prop.roots-of-unity-cyclic.html">单位根群的阶与本原根</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">12 前提</span><a class="edge-perma" href="../proofs/imp.pontryagin-torsion-component.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">限制特征标，识别单位连通分量和分量群</div>
+<div data-conclusion="prop.pontryagin-torsion-stone"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 为离散<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>，<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模"><span class="mx">$T=M_{\mathrm{tors}}$</span></a> 是所有有限阶元素组成的<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠子群</a>。记 <span class="mx" data-mg-linked-tex="\href{def.pontryagin-dual.html}{\widehat M}^0" data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$\widehat M^0$</span> 为<a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶">对偶群</a>的单位<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>。则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.pontryagin-dual.html}{\widehat M}^0\cong\href{def.pontryagin-dual.html}{\widehat{M/T}},\qquad \href{def.pontryagin-dual.html}{\widehat M}/\href{def.pontryagin-dual.html}{\widehat M}^0\cong\href{def.pontryagin-dual.html}{\widehat T}." data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$$\widehat M^0\cong\widehat{M/T},\qquad \widehat M/\widehat M^0\cong\widehat T.$$</div><p>第一个同构由<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>诱导，第二个由<a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶">限制特征标</a>诱导。特别地，</p><ul><li><span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠群</a>当且仅当 <a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶"><span class="mx">$\widehat M$</span></a> 是 <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>，即<a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通</a>的<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a>。</li><li><span class="mx">$M$</span> <a class="pn-xlink" data-xlink="def.torsion-free-module" href="def.torsion-free-module.html" title="无挠模">无挠</a>当且仅当 <span class="mx">$\widehat M$</span> 连通。</li></ul></div></div>
+  <div class="proof"><p><strong>限制<a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶">特征标</a>。</strong> 由 <a class="pn-xlink" data-xlink="prop.pontryagin-strict-exact" href="prop.pontryagin-strict-exact.html" title="Pontryagin 对偶反转严格正合列">Pontryagin 对偶反转严格正合列</a>，离散<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>均闭，对应<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a>对偶后仍严格正合。对<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠子群</a> <span class="mx">$T$</span>，限制 <span class="mx" data-mg-linked-tex="\href{def.pontryagin-dual.html}{\widehat M}\to\href{def.pontryagin-dual.html}{\widehat T}" data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$\widehat M\to\widehat T$</span> 开而满，其核由<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>诱导的预合成<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>于 <a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶"><span class="mx">$\widehat{M/T}$</span></a>，即</p><div class="mx mx-d" data-mg-linked-tex="\href{def.kernel-cokernel.html}{\ker}(\href{def.pontryagin-dual.html}{\widehat M}\to\href{def.pontryagin-dual.html}{\widehat T})\cong\href{def.pontryagin-dual.html}{\widehat{M/T}},\qquad \href{def.pontryagin-dual.html}{\widehat M}/\href{def.pontryagin-dual.html}{\widehat{M/T}}\cong\href{def.pontryagin-dual.html}{\widehat T}." data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-cokernel.html&quot;,&quot;target&quot;:&quot;def.kernel-cokernel&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$$\ker(\widehat M\to\widehat T)\cong\widehat{M/T},\qquad \widehat M/\widehat{M/T}\cong\widehat T.$$</div><p><strong>挠与<a class="pn-xlink" data-xlink="def.torsion-free-module" href="def.torsion-free-module.html" title="无挠模">无挠</a>两端。</strong> 对<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠群</a> <span class="mx">$T$</span> 和每个 <span class="mx">$x\in T$</span>，取 <span class="mx">$m$</span> 为 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">阶</a>。任一特征标 <span class="mx">$\chi$</span> 都满足 <span class="mx">$\chi(x)^m=\chi(mx)=1$</span>。由 <a class="pn-xlink" data-xlink="prop.roots-of-unity-cyclic" href="prop.roots-of-unity-cyclic.html" title="单位根群的阶与本原根">单位根群的阶与本原根</a>，<span class="mx">$m$</span> 次<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>只有有限个。连通集在每个坐标上的投影都只有一点，故 <a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶"><span class="mx">$\widehat T$</span></a> <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通</a>。</p><p>若 <span class="mx">$A$</span> 无挠，设 <a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶"><span class="mx">$\widehat A$</span></a> 可分为两个非空<a class="pn-xlink" data-xlink="def.clopen" href="def.clopen.html" title="闭开集">开闭集</a>。由 <a class="pn-xlink" data-xlink="prop.compact-open-discrete" href="prop.compact-open-discrete.html" title="离散时函数空间是积">离散时函数空间是积</a>，离散源上的<a class="pn-xlink" data-xlink="def.compact-open-topology" href="def.compact-open-topology.html" title="紧开拓扑">紧开拓扑</a>是<a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">逐点收敛拓扑</a>。由<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧性</a>，可用有限个各自落在某一侧的基本<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>覆盖 <span class="mx">$\widehat A$</span>。令 <span class="mx">$B\subseteq A$</span> 由这些开集用到的有限多个坐标生成。同一限制到 <span class="mx">$B$</span> 的纤维不可能同时与两侧相交。由同一严格正合判据，限制到 <a class="pn-xlink" data-xlink="def.pontryagin-dual" href="def.pontryagin-dual.html" title="Pontryagin 对偶"><span class="mx">$\widehat B$</span></a> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>；由 <a class="pn-xlink" data-xlink="prop.compact-hausdorff-closed-map" href="prop.compact-hausdorff-closed-map.html" title="紧空间到 Hausdorff 空间的闭映射">紧空间到 Hausdorff 空间的闭映射</a> 它是<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>，两侧的像因而给出 <span class="mx">$\widehat B$</span> 的不交非空闭覆盖。但 <span class="mx">$B$</span> 有限生成且无挠，由 <a class="pn-xlink" data-xlink="cor.pid-fg-torsionfree-free" href="cor.pid-fg-torsionfree-free.html" title="主理想整环上有限生成无挠模自由">主理想整环上有限生成无挠模自由</a>，它同构于某个 <span class="mx">$\mathbb Z^r$</span>。在一组基上取值给出 <span class="mx" data-mg-linked-tex="\href{def.pontryagin-dual.html}{\widehat B}\cong\href{def.circle-group.html}{\mathbb T}^r" data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;},{&quot;href&quot;:&quot;def.circle-group.html&quot;,&quot;target&quot;:&quot;def.circle-group&quot;}]">$\widehat B\cong\mathbb T^r$</span>，其逆在每个坐标上都是有限个<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>次幂的积，因而对逐点拓扑连续。由 <a class="pn-xlink" data-xlink="prop.circle-group-quotient" href="prop.circle-group-quotient.html" title="圆群的指数商表示">圆群的指数商表示</a>，<a class="pn-xlink" data-xlink="def.circle-group" href="def.circle-group.html" title="圆群">圆群</a><a class="pn-xlink" data-xlink="def.path-connected" href="def.path-connected.html" title="道路连通">道路连通</a>，有限乘积也道路连通（逐坐标取路径），故 <span class="mx">$\widehat B$</span> 连通，矛盾。</p><p><strong>识别分量。</strong> 由 <a class="pn-xlink" data-xlink="prop.torsion-submodule-quotient" href="prop.torsion-submodule-quotient.html" title="模去挠子模">模去挠子模</a>，<span class="mx">$M/T$</span> 无挠，故限制的核连通。它包含单位元，而由 <a class="pn-xlink" data-xlink="prop.connected-image-closure" href="prop.connected-image-closure.html" title="连通的像与闭包">连通的像与闭包</a>，<a class="pn-xlink" data-xlink="def.connected-component" href="def.connected-component.html" title="连通分量">连通分量</a>在完全不连通商 <span class="mx">$\widehat T$</span> 中的像只能是单位元，所以该核恰为 <span class="mx" data-mg-linked-tex="\href{def.pontryagin-dual.html}{\widehat M}^0" data-mg-part-links="[{&quot;href&quot;:&quot;def.pontryagin-dual.html&quot;,&quot;target&quot;:&quot;def.pontryagin-dual&quot;}]">$\widehat M^0$</span>。由 <a class="pn-xlink" data-xlink="prop.topological-group-translations" href="prop.topological-group-translations.html" title="拓扑群的平移是同胚">拓扑群的平移是同胚</a> 和 <a class="pn-xlink" data-xlink="prop.connected-components" href="prop.connected-components.html" title="连通分量的极大性与划分">连通分量的极大性与划分</a>，拓扑群的各分量都是单位分量的平移。再由双对偶同构，离散阿贝尔群的对偶平凡当且仅当该群平凡，遂得两个充要条件。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">11</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.cond69-topo-ab-group-to-pontryagin-torsion-stone">
+  <div class="edge-line"><span class="edge-head"><a href="def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原群离散，对偶为<a class="pn-xlink" data-xlink="def.topo-ab-group" href="def.topo-ab-group.html" title="拓扑阿贝尔群">拓扑阿贝尔群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topology-to-pontryagin-torsion-stone">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原群的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-quotient-group-to-pontryagin-torsion-stone">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-group.html">商群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两同构均涉及<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-totally-disconnected-to-pontryagin-torsion-stone">
+  <div class="edge-line"><span class="edge-head"><a href="def.totally-disconnected.html">完全不连通空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Stone 的完全不连通条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-stonean-space-to-pontryagin-torsion-stone">
+  <div class="edge-line"><span class="edge-head"><a href="def.stonean-space.html">Stonean 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>备注反例排除 <a class="pn-xlink" data-xlink="def.stonean-space" href="def.stonean-space.html" title="Stonean 空间">Stonean 空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pts-connected">
+  <div class="edge-line"><span class="edge-head"><a href="def.connected.html">连通与连通分量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单位连通分量指包含平凡特征标的连通分量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pts-torsion">
+  <div class="edge-line"><span class="edge-head"><a href="def.torsion-element.html">挠元</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>看作 <a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a>-模，<a class="pn-xlink" data-xlink="def.torsion-element" href="def.torsion-element.html" title="挠元">挠元</a>就是有限阶元素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pts-torsion-submodule">
+  <div class="edge-line"><span class="edge-head"><a href="def.torsion-submodule.html">挠子模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>环上的<a class="pn-xlink" data-xlink="def.torsion-submodule" href="def.torsion-submodule.html" title="挠子模">挠子模</a>，即全体有限阶元素组成的挠子群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pts-torsion-free">
+  <div class="edge-line"><span class="edge-head"><a href="def.torsion-free-module.html">无挠模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>末条把对偶群的连通性对应于原群没有非零的有限阶元素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.pts-dual">
+  <div class="edge-line"><span class="edge-head"><a href="def.pontryagin-dual.html">Pontryagin 对偶</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制特征标把挠子群的包含映射变成对偶群的商映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.pts-stone">
+  <div class="edge-line"><span class="edge-head"><a href="def.stone-space.html">Stone 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>离散挠群的对偶是 <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>，即全不连通的紧 Hausdorff 空间。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>B. Le Stum, An introduction to condensed mathematics (2025), Theorem 6.2.4 and Exercise 6.9, pp. 115–116</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">挠群的对偶是什么</span><span class="also">也看 <a href="def.stone-space.html">Stone 空间</a>、<a href="def.pontryagin-dual.html">Pontryagin 对偶</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">21 个</span></h2><ul class="sibs"><li><a href="def.topo-ab-group.html">拓扑阿贝尔群</a><span class="lay">layer 11</span></li><li><a href="prop.topo-ab-hom-compact-open.html">连续同态空间的拓扑群结构</a><span class="lay">layer 12</span></li><li><a href="prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a><span class="lay">layer 19</span></li><li><a href="def.circle-group.html">圆群</a><span class="lay">layer 20</span></li><li><a href="prop.lc-ab-preabelian.html">局部紧阿贝尔群不是阿贝尔范畴</a><span class="lay">layer 20</span></li><li><a href="def.pontryagin-dual.html">Pontryagin 对偶</a><span class="lay">layer 21</span></li><li><a href="prop.abtop-to-abcond.html">拓扑阿贝尔群的凝聚态化</a><span class="lay">layer 34</span></li><li><a href="prop.exact-sequence-topo-ab.html">紧提升条件与凝聚态正合性</a><span class="lay">layer 35</span></li><li><a href="prop.continuous-hom-condensed.html">连续同态与内部 Hom</a><span class="lay">layer 36</span></li><li><a href="prop.circle-group-quotient.html">圆群的指数商表示</a><span class="lay">layer 37</span></li><li><a href="lem.pontryagin-dual-topology.html">紧开拓扑与对偶群</a><span class="lay">layer 38</span></li><li><a href="prop.pontryagin-finite-dim-banach.html">有限维实空间的 Pontryagin 对偶</a><span class="lay">layer 38</span></li><li><a href="lem.connected-abelian-lie-coordinates.html">连通交换 Lie 群的坐标</a><span class="lay">layer 42</span></li><li><a href="lem.compact-abelian-character-separation.html">紧交换群的连续特征标分离点</a><span class="lay">layer 43</span></li><li><a href="thm.lc-structure.html">局部紧阿贝尔群结构定理</a><span class="lay">layer 43</span></li><li><a href="lem.pontryagin-compact-discrete-bidual.html">离散群与紧群的双对偶</a><span class="lay">layer 44</span></li><li><a href="thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a><span class="lay">layer 45</span></li><li><a href="prop.pontryagin-discrete-compact-duality.html">离散群与紧群的对偶</a><span class="lay">layer 46</span></li><li><a href="prop.pontryagin-strict-exact.html">Pontryagin 对偶反转严格正合列</a><span class="lay">layer 46</span></li><li><a href="prop.chaus-two-term-resolution.html">紧阿贝尔群的两项消解</a><span class="lay">layer 47</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.pontryagin-torsion-stone">在星图里打开「挠群与 Stone 空间的对偶」</a>　·　
+      <a href="../browse/cond.topo.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.pontryagin-torsion-stone.md">Markdown 原文</a>　·　
+      <a href="prop.pontryagin-torsion-stone.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.pontryagin-torsion-stone</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

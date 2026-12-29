@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="def.poisson-kernel">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圆盘的 Poisson 核（Poisson kernel of a disk） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 r 0 ， z ∈ ℂ 满足 |z| &lt; r ， θ 为实数。半径为 r 的圆盘的 Poisson 核是 Pr(z, θ) := fracr^2 - |z|^2|r e^iθ - z|^2. · English: Poisson kernel of a disk">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.poisson-kernel.html">
+<link rel="alternate" type="text/markdown" href="def.poisson-kernel.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.poisson-kernel.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.poisson-kernel.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.poisson-kernel.html">
+<link rel="alternate" hreflang="x-default" href="def.poisson-kernel.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="圆盘的 Poisson 核（Poisson kernel of a disk） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 r 0 ， z ∈ ℂ 满足 |z| &lt; r ， θ 为实数。半径为 r 的圆盘的 Poisson 核是 Pr(z, θ) := fracr^2 - |z|^2|r e^iθ - z|^2. · English: Poisson kernel of a disk">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.poisson-kernel.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3E7FB8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.poisson-kernel.html#concept","name":"Poisson 核","alternateName":"Poisson kernel of a disk","description":"设 r 0 ， z ∈ ℂ 满足 |z| < r ， θ 为实数。半径为 r 的圆盘的 Poisson 核是 Pr(z, θ) := fracr^2 - |z|^2|r e^iθ - z|^2.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.poisson-kernel.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.poisson-kernel","keywords":"定义, Poisson 核, 积分核"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"调和函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.harmonic.html"},{"@type":"ListItem","position":4,"name":"Poisson 核","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.poisson-kernel.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#3E7FB8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.harmonic.html">调和函数</a><span class="sep">›</span><span aria-current="page">Poisson 核</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.poisson-kernel.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Poisson 核<span class="en" lang="en">Poisson kernel of a disk</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.poisson-kernel">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.poisson-kernel.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">圆盘的 Poisson 核</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 20</li><li>复变函数</li><li>调和函数</li></ul>
+    <p class="idline"><code>def.poisson-kernel</code> · 定义 · Poisson 核 · 积分核</p>
+    <p class="aka"><span class="aka-k">又称</span>Poisson 核<span class="aka-s">·</span>泊松核<span class="aka-s">·</span>普瓦松核</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$r &gt; 0$</span>，<span class="mx">$z \in \mathbb{C}$</span> 满足 <span class="mx">$|z| &lt; r$</span>，<span class="mx">$\theta$</span> 为<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>。半径为 <span class="mx">$r$</span> 的圆盘的 <strong>Poisson 核</strong>是</p><div class="mx mx-d" data-mg-linked-tex="P_r(z, \theta) := \frac{r^2 - \href{def.complex.html}{|z|^2}}{\href{def.complex.html}{|r e^{i\theta} - z|^2}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.complex.html&quot;,&quot;target&quot;:&quot;def.complex&quot;},{&quot;href&quot;:&quot;def.complex.html&quot;,&quot;target&quot;:&quot;def.complex&quot;}]">$$P_r(z, \theta) := \frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}.$$</div>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.poisson-kernel-properties.html">Poisson 核的基本性质</a></section>
+<section class="sec notes"><h2>说明</h2><p>因 <span class="mx">$|z|&lt;r$</span>，分母不为零。<span class="mx">$z=0$</span> 时核恒为一。</p><p>取 <span class="mx">$z=\rho e^{i\varphi}$</span>，<span class="mx">$0\le\rho&lt;r$</span>，核在 <span class="mx">$\theta=\varphi$</span> 处的值是 <span class="mx">$(r+\rho)/(r-\rho)$</span>，当 <span class="mx">$\rho\to r$</span> 时趋于无穷。核的正性、归一性和在其余方向上的衰减见 <a class="pn-xlink" data-xlink="prop.poisson-kernel-properties" href="prop.poisson-kernel-properties.html" title="Poisson 核的基本性质">Poisson 核的基本性质</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$r &gt; 0$</span>, let <span class="mx">$z \in \mathbb{C}$</span> satisfy <span class="mx">$|z| &lt; r$</span>, and let <span class="mx">$\theta$</span> be <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real</a>. The <strong>Poisson kernel</strong> of a disk of radius <span class="mx">$r$</span> is</p><div class="mx mx-d" data-mg-linked-tex="P_r(z, \theta) := \frac{r^2 - \href{def.complex.en.html}{|z|^2}}{\href{def.complex.en.html}{|r e^{i\theta} - z|^2}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.complex.en.html&quot;,&quot;target&quot;:&quot;def.complex&quot;},{&quot;href&quot;:&quot;def.complex.en.html&quot;,&quot;target&quot;:&quot;def.complex&quot;}]">$$P_r(z, \theta) := \frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>Since <span class="mx">$|z|&lt;r$</span>, the denominator is nonzero. When <span class="mx">$z=0$</span>, the kernel is identically one.</p><p>Take <span class="mx">$z=\rho e^{i\varphi}$</span> and <span class="mx">$0\le\rho&lt;r$</span>. The value of the kernel at <span class="mx">$\theta=\varphi$</span> is <span class="mx">$(r+\rho)/(r-\rho)$</span>, which tends to infinity as <span class="mx">$\rho\to r$</span>. See <a class="pn-xlink" data-xlink="prop.poisson-kernel-properties" href="prop.poisson-kernel-properties.en.html" title="Basic properties of the Poisson kernel">Basic properties of the Poisson kernel</a> for positivity, normalization and decay in other directions.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.poisson-formula">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="plus">+</span> <a href="thm.harmonic-conjugate.html">调和函数的共轭</a> <span class="arrow">⟹</span> <a href="thm.poisson-formula.html">Poisson 积分公式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.poisson-formula.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">两次使用 Cauchy 积分公式，相减得到 Poisson 核</div>
+<div data-conclusion="thm.poisson-formula"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.harmonic" href="def.harmonic.html" title="调和函数">调和函数</a>在圆内的取值由圆周上的取值决定，并且是圆周取值的带权平均，权函数就是 <a class="pn-xlink" data-xlink="def.poisson-kernel" href="def.poisson-kernel.html" title="Poisson 核">Poisson 核</a>。</p><p>设 <span class="mx">$u$</span> 在开圆盘 <span class="mx">$B(0, R)$</span> 上调和。则对 <span class="mx">$0 &lt; r &lt; R$</span> 与 <span class="mx">$|z| &lt; r$</span>，</p><div class="mx mx-d" data-mg-linked-tex="u(z) = \frac{1}{2\pi}\href{def.riemann-integrable.html}{\int_0^{2\pi}} \href{def.poisson-kernel.html}{\frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}}\, u(r e^{i\theta})\,\mathrm{d}\theta." data-mg-part-links="[{&quot;href&quot;:&quot;def.riemann-integrable.html&quot;,&quot;target&quot;:&quot;def.riemann-integrable&quot;},{&quot;href&quot;:&quot;def.poisson-kernel.html&quot;,&quot;target&quot;:&quot;def.poisson-kernel&quot;}]">$$u(z) = \frac{1}{2\pi}\int_0^{2\pi} \frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}\, u(r e^{i\theta})\,\mathrm{d}\theta.$$</div></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="thm.harmonic-conjugate" href="thm.harmonic-conjugate.html" title="调和函数的共轭">调和共轭存在定理</a>在圆盘上的情形，有 <span class="mx">$B(0,R)$</span> 上的<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯函数</a> <span class="mx">$f$</span> 使 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$u = \operatorname{Re} f$</span></a>。固定 <span class="mx">$0&lt;r&lt;R$</span> 与 <span class="mx">$|z| &lt; r$</span>，闭圆盘 <span class="mx">$|\zeta|\le r$</span> 含于 <span class="mx">$B(0,R)$</span>。</p><p><strong>第一步：把圆周积分写成 <span class="mx">$\theta$</span>。</strong> 在 <span class="mx">$|\zeta| = r$</span> 上 <span class="mx">$\mathrm{d}\zeta = i\zeta\,\mathrm{d}\theta$</span>，故</p><div class="mx mx-d">$$f(z) = \frac{1}{2\pi i}\oint_{|\zeta| = r} \frac{f(\zeta)}{\zeta - z}\,\mathrm{d}\zeta = \frac{1}{2\pi}\int_0^{2\pi} \frac{\zeta\, f(\zeta)}{\zeta - z}\,\mathrm{d}\theta.$$</div><p><strong>第二步：凑一个零积分。</strong> 当 <span class="mx">$z=0$</span> 时，第一步的权函数与 <a class="pn-xlink" data-xlink="def.poisson-kernel" href="def.poisson-kernel.html" title="Poisson 核">Poisson 核</a>都恒为一，故可直接跳到第四步。以下设 <span class="mx">$z\ne0$</span>。点 <span class="mx">$r^2/\overline{z}$</span> 的模 <span class="mx">$r^2/|z|$</span> 大于 <span class="mx">$r$</span>，故 <span class="mx">$g(\zeta):=\dfrac{\zeta f(\zeta)}{\zeta - r^2/\overline{z}}$</span> 在闭圆盘 <span class="mx">$|\zeta| \le r$</span> 的一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>上<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>，且 <span class="mx">$g(0)=0$</span>。在圆心对 <span class="mx">$g$</span> 用 <a class="pn-xlink" data-xlink="thm.cauchy-integral-formula" href="thm.cauchy-integral-formula.html" title="Cauchy 积分公式">Cauchy 积分公式</a>，并同样代入 <span class="mx">$\mathrm{d}\zeta = i\zeta\,\mathrm{d}\theta$</span>，得到：</p><div class="mx mx-d">$$0 = \frac{1}{2\pi}\int_0^{2\pi} \frac{\zeta\, f(\zeta)}{\zeta - r^2/\overline{z}}\,\mathrm{d}\theta.$$</div><p><strong>第三步：相减，算核。</strong> 在 <span class="mx">$|\zeta| = r$</span> 上 <span class="mx">$\zeta\overline{\zeta} = r^2$</span>，故 <span class="mx">$r^2/\overline{z} = \zeta\overline{\zeta}/\overline{z}$</span>，于是 <span class="mx">$\dfrac{\zeta}{\zeta - r^2/\overline{z}} = \dfrac{\overline{z}}{\overline{z} - \overline{\zeta}}$</span>。</p><p>通分得</p><div class="mx mx-d">$$\frac{\zeta}{\zeta - z} - \frac{\overline{z}}{\overline{z} - \overline{\zeta}} = \frac{\zeta(\overline{z} - \overline{\zeta}) - \overline{z}(\zeta - z)}{(\zeta - z)(\overline{z} - \overline{\zeta})} = \frac{|z|^2 - r^2}{-|\zeta - z|^2} = \frac{r^2 - |z|^2}{|\zeta - z|^2},$$</div><p>其中 <span class="mx">$(\zeta - z)(\overline{z} - \overline{\zeta}) = -(\zeta - z)\overline{(\zeta - z)} = -|\zeta - z|^2$</span>。右端正是 Poisson 核 <a class="pn-xlink" data-xlink="def.poisson-kernel" href="def.poisson-kernel.html" title="Poisson 核"><span class="mx">$P_r(z,\theta)$</span></a>，它取实值。于是</p><div class="mx mx-d">$$f(z) = \frac{1}{2\pi}\int_0^{2\pi} \frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}\, f(r e^{i\theta})\,\mathrm{d}\theta.$$</div><p><strong>第四步：取<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">实部</a>。</strong> 核取实值，两端取实部即得 <span class="mx">$u$</span> 的公式。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.poisson-kernel-properties">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="plus">+</span> <a href="prop.complex-triangle.html">模长的三角不等式</a> <span class="arrow">⟹</span> <a href="prop.poisson-kernel-properties.html">Poisson 核的基本性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.poisson-kernel-properties.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">通分取实部，再对常值函数用 Cauchy 积分公式</div>
+<div data-conclusion="prop.poisson-kernel-properties"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$|z| &lt; r$</span>，记 <span class="mx">$\zeta = r e^{i\theta}$</span>。<a class="pn-xlink" data-xlink="def.poisson-kernel" href="def.poisson-kernel.html" title="Poisson 核">Poisson 核</a>有以下性质。</p><ol><li value="1">它是全纯分式的<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">实部</a>：<span class="mx" data-mg-linked-tex="\href{def.poisson-kernel.html}{P_r(z,\theta)} = \href{def.complex.html}{\operatorname{Re}}\dfrac{\zeta + z}{\zeta - z}" data-mg-part-links="[{&quot;href&quot;:&quot;def.poisson-kernel.html&quot;,&quot;target&quot;:&quot;def.poisson-kernel&quot;},{&quot;href&quot;:&quot;def.complex.html&quot;,&quot;target&quot;:&quot;def.complex&quot;}]">$P_r(z,\theta) = \operatorname{Re}\dfrac{\zeta + z}{\zeta - z}$</span>。</li><li value="2">它恒为正：<span class="mx">$P_r(z,\theta) &gt; 0$</span>。</li><li value="3">它的圆周平均为一：<span class="mx" data-mg-linked-tex="\dfrac{1}{2\pi}\href{def.riemann-integrable.html}{\int_0^{2\pi}} \href{def.poisson-kernel.html}{P_r(z,\theta)}\,\mathrm{d}\theta = 1" data-mg-part-links="[{&quot;href&quot;:&quot;def.riemann-integrable.html&quot;,&quot;target&quot;:&quot;def.riemann-integrable&quot;},{&quot;href&quot;:&quot;def.poisson-kernel.html&quot;,&quot;target&quot;:&quot;def.poisson-kernel&quot;}]">$\dfrac{1}{2\pi}\int_0^{2\pi} P_r(z,\theta)\,\mathrm{d}\theta = 1$</span>。</li><li value="4">设 <span class="mx">$|\xi| = r$</span>，<span class="mx">$\delta &gt; 0$</span>，<span class="mx">$|z - \xi| &lt; \delta/2$</span>。对圆周上满足 <span class="mx">$|\zeta - \xi| \ge \delta$</span> 的一切 <span class="mx">$\zeta$</span>，有 <span class="mx">$P_r(z,\theta) \le 4(r^2 - |z|^2)/\delta^2$</span>。因此 <span class="mx">$z \to \xi$</span> 时，核在这部分圆周上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致趋于</a>零。</li></ol></div></div>
+  <div class="proof"><p><strong>实部表示。</strong> 因 <span class="mx">$|\zeta|=r$</span>，<span class="mx">$(\zeta+z)(\overline{\zeta}-\overline{z})=r^2-|z|^2+(z\overline{\zeta}-\zeta\overline{z})$</span>。括号中的两项互为<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">共轭</a>，差是<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">纯虚数</a>。故</p><div class="mx mx-d" data-mg-linked-tex="\href{def.complex.html}{\operatorname{Re}}\frac{\zeta+z}{\zeta-z}=\operatorname{Re}\frac{(\zeta+z)(\overline{\zeta}-\overline{z})}{|\zeta-z|^2}=\frac{r^2-|z|^2}{|\zeta-z|^2}=\href{def.poisson-kernel.html}{P_r(z,\theta)}." data-mg-part-links="[{&quot;href&quot;:&quot;def.complex.html&quot;,&quot;target&quot;:&quot;def.complex&quot;},{&quot;href&quot;:&quot;def.poisson-kernel.html&quot;,&quot;target&quot;:&quot;def.poisson-kernel&quot;}]">$$\operatorname{Re}\frac{\zeta+z}{\zeta-z}=\operatorname{Re}\frac{(\zeta+z)(\overline{\zeta}-\overline{z})}{|\zeta-z|^2}=\frac{r^2-|z|^2}{|\zeta-z|^2}=P_r(z,\theta).$$</div><p><strong>正性。</strong> 由 <span class="mx">$|z|&lt;r=|\zeta|$</span>，<span class="mx">$r^2-|z|^2&gt;0$</span>，且 <span class="mx">$|\zeta-z|^2&gt;0$</span>。</p><p><strong>归一性。</strong> 在圆周上 <span class="mx">$\mathrm{d}\zeta=i\zeta\,\mathrm{d}\theta$</span>。对常值函数 <span class="mx">$1$</span> 用 <a class="pn-xlink" data-xlink="thm.cauchy-integral-formula" href="thm.cauchy-integral-formula.html" title="Cauchy 积分公式">Cauchy 积分公式</a>，得</p><div class="mx mx-d">$$\frac{1}{2\pi}\int_0^{2\pi}\frac{\zeta}{\zeta-z}\,\mathrm{d}\theta=\frac{1}{2\pi i}\oint_{|\zeta|=r}\frac{\mathrm{d}\zeta}{\zeta-z}=1.$$</div><p>又 <span class="mx">$\dfrac{\zeta+z}{\zeta-z}=\dfrac{2\zeta}{\zeta-z}-1$</span>，所以它的圆周平均是 <span class="mx">$2-1=1$</span>。取实部并用第一条，即得核的圆周平均为一。</p><p><strong>边界附近的估计。</strong> 设 <span class="mx">$|\zeta-\xi|\ge\delta$</span> 且 <span class="mx">$|z-\xi|&lt;\delta/2$</span>。由<a class="pn-xlink" data-xlink="prop.complex-triangle" href="prop.complex-triangle.html" title="模长的三角不等式">三角不等式</a>，<span class="mx">$|\zeta-z|\ge|\zeta-\xi|-|z-\xi|&gt;\delta/2$</span>，代入<a class="pn-xlink" data-xlink="def.poisson-kernel" href="def.poisson-kernel.html" title="Poisson 核">核的定义</a>即得 <span class="mx">$P_r(z,\theta)\le4(r^2-|z|^2)/\delta^2$</span>。右端与 <span class="mx">$\zeta$</span> 无关。当 <span class="mx">$z\to\xi$</span> 时 <span class="mx">$|z|\to r$</span>，右端趋于零，故收敛是一致的。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.poisson-kernel-to-poisson-formula">
+  <div class="edge-line"><span class="edge-head"><a href="thm.poisson-formula.html">Poisson 积分公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分中乘在 <span class="mx">$u(re^{i\theta})$</span> 前的权函数是 <a class="pn-xlink" data-xlink="def.poisson-kernel" href="def.poisson-kernel.html" title="Poisson 核">Poisson 核</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.poisson-kernel-to-poisson-kernel-properties">
+  <div class="edge-line"><span class="edge-head"><a href="prop.poisson-kernel-properties.html">Poisson 核的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>四条性质都对固定半径 <span class="mx">$r$</span> 的核 <span class="mx">$P_r(z,\theta)$</span> 陈述。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.poisson-kernel-to-dirichlet-disk">
+  <div class="edge-line"><span class="edge-head"><a href="thm.dirichlet-disk.html">圆盘上的 Dirichlet 问题</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>解的积分表达式以 <a class="pn-xlink" data-xlink="def.poisson-kernel" href="def.poisson-kernel.html" title="Poisson 核">Poisson 核</a>为权<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">函数</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.complex-to-poisson-kernel">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核由 <span class="mx">$z$</span> 的模以及 <span class="mx">$z$</span> 到圆周点 <span class="mx">$re^{i\theta}$</span> 的距离写成。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Ahlfors, Complex Analysis, 3rd ed. (1979), Ch. 4 §6.3, Theorem 22, pp. 166–168</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">16 个</span></h2><ul class="sibs"><li><a href="def.harmonic.html">调和函数</a><span class="lay">layer 25</span></li><li><a href="def.dirichlet-problem.html">Dirichlet 问题</a><span class="lay">layer 26</span></li><li><a href="def.harmonic-conjugate.html">共轭调和函数</a><span class="lay">layer 26</span></li><li><a href="prop.harmonic-conjugate-uniqueness.html">共轭调和函数的唯一性</a><span class="lay">layer 32</span></li><li><a href="prop.circle-to-area-mean.html">圆周均值推出面积均值</a><span class="lay">layer 39</span></li><li><a href="prop.poisson-kernel-properties.html">Poisson 核的基本性质</a><span class="lay">layer 41</span></li><li><a href="prop.holomorphic-harmonic.html">全纯函数的实部与虚部调和</a><span class="lay">layer 42</span></li><li><a href="thm.harmonic-conjugate.html">调和函数的共轭</a><span class="lay">layer 43</span></li><li><a href="prop.harmonic-conjugate-local.html">共轭调和函数局部存在</a><span class="lay">layer 44</span></li><li><a href="thm.harmonic-mean-value.html">调和函数的均值性质</a><span class="lay">layer 44</span></li><li><a href="thm.poisson-formula.html">Poisson 积分公式</a><span class="lay">layer 44</span></li><li><a href="thm.harmonic-maximum.html">调和函数的最大值原理</a><span class="lay">layer 45</span></li><li><a href="prop.dirichlet-uniqueness.html">Dirichlet 问题的唯一性</a><span class="lay">layer 46</span></li><li><a href="thm.dirichlet-disk.html">圆盘上的 Dirichlet 问题</a><span class="lay">layer 47</span></li><li><a href="thm.mean-value-characterization.html">均值公式刻画调和函数</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.poisson-kernel">在星图里打开「Poisson 核」</a>　·　
+      <a href="../browse/analysis.harmonic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.poisson-kernel.md">Markdown 原文</a>　·　
+      <a href="def.poisson-kernel.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.poisson-kernel</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

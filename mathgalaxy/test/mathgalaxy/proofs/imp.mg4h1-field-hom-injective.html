@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用逆元排除核中的非零元 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：群同态的单射判据 + 域 + 环同态 ⟹ 保单位域同态为单射。若 a≠0 ，则 φ(a)φ(a^-1)=φ(1)=1 ，从而 φ(a)≠0 。因此核为零，由加法群同态的单射判据可知 φ 单射。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mg4h1-field-hom-injective.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.ring-structure.html#proofs">环、理想与局部化</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-field-hom-injective</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-field-hom-injective</code></p>
+  <h1>用逆元排除核中的非零元</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.group-hom-injective.html">群同态的单射判据</a> <span class="op">+</span> <a href="../nodes/def.field.html">域</a> <span class="op">+</span> <a href="../nodes/def.ring-hom.html">环同态</a> <span class="op">⟹</span> <a href="../nodes/lem.field-hom-injective.html">保单位域同态为单射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.group-hom-injective.html">群同态的单射判据</a> <span class="an-en" lang="en">Injectivity criterion for group homomorphisms</span> <code>lem.group-hom-injective</code>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi:G\to H$</span> 为<a class="pn-xlink" data-xlink="def.group-hom" href="../nodes/def.group-hom.html" title="群同态">群同态</a>，则 <span class="mx">$\varphi$</span> <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>当且仅当 <span class="mx" data-mg-linked-tex="\href{../nodes/def.group-kernel.html}{\ker\varphi}=\{e_G\}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\varphi=\{e_G\}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.field.html">域</a> <span class="an-en" lang="en">Field</span> <code>def.field</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是一个<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$F$</span> 上的两个<strong><a class="pn-xlink" data-xlink="def.binary-operation" href="../nodes/def.binary-operation.html" title="二元运算">二元运算</a></strong>（即两个函数 <span class="mx">$F \times F \to F$</span>）。称 <span class="mx">$(F, +, \cdot)$</span> 是一个<strong>域</strong>，当且仅当：</p><ul><li><span class="mx">$(F, +)$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>；</li><li><span class="mx">$(F \setminus \{0\}, \cdot)$</span> 是<strong>阿贝尔群</strong>（这里 <span class="mx">$0$</span> 是加法群的单位元）；</li><li><strong>分配律</strong> <span class="mx">$a (b + c) = ab + ac$</span> 和 <span class="mx">$(a+b)c=ac+bc$</span> 对一切 <span class="mx">$a, b, c \in F$</span> 成立。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ring-hom.html">环同态</a> <span class="an-en" lang="en">Ring homomorphism</span> <code>def.ring-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$R, S$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a>。<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a> <span class="mx">$f : R \to S$</span> 称为<strong>环同态</strong>，若 <span class="mx">$f(a+b) = f(a)+f(b), \qquad f(ab) = f(a)f(b), \qquad f(1_R) = 1_S$</span> 对一切 <span class="mx">$a, b \in R$</span> 成立。</p><p><strong>核</strong> <span class="mx">$\ker f := \{\, a \in R : f(a) = 0 \,\}$</span>，<strong><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">像</a></strong> <span class="mx">$\operatorname{im} f:=f(R)$</span>。<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a>的环同态称为<strong>环同构</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.field-hom-injective.html">保单位域同态为单射</a> <span class="an-en" lang="en">Field homomorphisms are injective</span> <code>lem.field-hom-injective</code>
+  <div class="an-stm"><div data-conclusion="lem.field-hom-injective"><div lang="zh-CN"><p>任意保单位<a class="pn-xlink" data-xlink="def.ring-hom" href="../nodes/def.ring-hom.html" title="环同态">域同态</a> <span class="mx">$\varphi:F\to K$</span> 均为<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.field-hom-injective"><strong>Conclusion</strong><div lang="en"><p>Every unital field homomorphism <span class="mx">$\varphi:F\to K$</span> is injective.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Using inverses to exclude nonzero elements from the kernel</h3><div class="proof" lang="en"><p>If <span class="mx">$a\ne0$</span> then <span class="mx">$\varphi(a)\varphi(a^{-1})=\varphi(1)=1$</span>, so <span class="mx">$\varphi(a)\ne0$</span>. The kernel is therefore zero, and the injectivity criterion for additive group homomorphisms shows that <span class="mx">$\varphi$</span> is injective.</p></div><div class="proof" lang="en"><p>Every identity-preserving field homomorphism is injective.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$a\ne0$</span>，则 <span class="mx">$\varphi(a)\varphi(a^{-1})=\varphi(1)=1$</span>，从而 <span class="mx">$\varphi(a)\ne0$</span>。因此核为零，由<a class="pn-xlink" data-xlink="lem.group-hom-injective" href="../nodes/lem.group-hom-injective.html" title="群同态的单射判据">加法群同态的单射判据</a>可知 <span class="mx">$\varphi$</span> 单射。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>任意保单位域同态都是单射。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-field-hom-injective">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.field-hom-injective.html#e-imp.mg4h1-field-hom-injective">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.ring-structure.html#proofs">环、理想与局部化 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-field-hom-injective.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

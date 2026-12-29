@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>特征值与特征向量（eigenvalue and eigenvector） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 T:V→ V 是域 K 上的线性算子。若存在非零向量 v 满足 T(v)=λ v ，则称 λ∈ K 为 T 的特征值，称这样的 v 为属于 λ 的特征向量。 · English: eigenvalue and eigenvector">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.eigenvalue.html">
+<link rel="alternate" type="text/markdown" href="def.eigenvalue.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.eigenvalue.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.eigenvalue.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.eigenvalue.html">
+<link rel="alternate" hreflang="x-default" href="def.eigenvalue.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="特征值与特征向量（eigenvalue and eigenvector） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 T:V→ V 是域 K 上的线性算子。若存在非零向量 v 满足 T(v)=λ v ，则称 λ∈ K 为 T 的特征值，称这样的 v 为属于 λ 的特征向量。 · English: eigenvalue and eigenvector">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.eigenvalue.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.eigenvalue.html#concept","name":"特征值与特征向量","alternateName":"eigenvalue and eigenvector","description":"设 T:V→ V 是域 K 上的线性算子。若存在非零向量 v 满足 T(v)=λ v ，则称 λ∈ K 为 T 的特征值，称这样的 v 为属于 λ 的特征向量。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.eigenvalue.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.eigenvalue","keywords":"定义, 线性代数, 谱"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"特征值与特征向量","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.eigenvalue.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">特征值与特征向量</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.eigenvalue.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>特征值与特征向量<span class="en" lang="en">eigenvalue and eigenvector</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.eigenvalue">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.eigenvalue.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 10</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
+    <p class="idline"><code>def.eigenvalue</code> · 定义 · 线性代数 · 谱</p>
+    <p class="aka"><span class="aka-k">又称</span>特征值与特征向量<span class="aka-s">·</span>几何重数<span class="aka-s">·</span>特征值</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$T:V\to V$</span> 是域 <span class="mx">$K$</span> 上的线性算子。若存在非零向量 <span class="mx">$v$</span> 满足 <span class="mx">$T(v)=\lambda v$</span>，则称 <span class="mx">$\lambda\in K$</span> 为 <span class="mx">$T$</span> 的<strong>特征值</strong>，称这样的 <span class="mx">$v$</span> 为属于 <span class="mx">$\lambda$</span> 的<strong>特征向量</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.eigenline.html">特征向量与不变直线</a></section>
+<section class="sec notes"><h2>说明</h2><p>有限维情形的特征多项式判据见 <a class="pn-xlink" data-xlink="prop.char-poly-basic" href="prop.char-poly-basic.html" title="特征多项式的系数与根">特征多项式的系数与根</a>。无限维时要区分单射和可逆。例如多项式空间上乘以 <span class="mx">$x$</span> 的算子没有非零核，但常数 <span class="mx">$1$</span> 不在像中。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$T:V\to V$</span> be a linear operator over a field <span class="mx">$K$</span>. If there exists a nonzero vector <span class="mx">$v$</span> satisfying <span class="mx">$T(v)=\lambda v$</span>, then <span class="mx">$\lambda\in K$</span> is an <strong>eigenvalue</strong> of <span class="mx">$T$</span> and such <span class="mx">$v$</span> is an <strong>eigenvector</strong> belonging to <span class="mx">$\lambda$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For the characteristic-polynomial criterion in finite dimensions see <a class="pn-xlink" data-xlink="prop.char-poly-basic" href="prop.char-poly-basic.en.html" title="Coefficients and roots of the characteristic polynomial">Coefficients and roots of the characteristic polynomial</a>. In infinite dimensions distinguish injectivity from invertibility. For example, multiplication by <span class="mx">$x$</span> on the polynomial space has zero kernel, but the constant <span class="mx">$1$</span> is not in its image.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.eigenline">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.invariant-subspace.html">不变子空间</a> <span class="arrow">⟹</span> <a href="prop.eigenline.html">特征向量与不变直线</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.eigenline.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">考察生成向量的像</div>
+<div data-conclusion="prop.eigenline"><strong>结论</strong><div lang="zh-CN"><p>对线性算子 <span class="mx">$T$</span> 和非零向量 <span class="mx">$v$</span>，<span class="mx">$v$</span> 是<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>当且仅当直线 <span class="mx">$Kv$</span> 是 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.invariant-subspace" href="def.invariant-subspace.html" title="不变子空间">不变子空间</a>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$Tv=\lambda v$</span>，则 <span class="mx">$T(cv)=c\lambda v\in Kv$</span>，故直线不变。反过来，不变性给出 <span class="mx">$Tv\in Kv$</span>，即存在 <span class="mx">$\lambda$</span> 使 <span class="mx">$Tv=\lambda v$</span>。因 <span class="mx">$v\ne0$</span>，这正是<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>条件。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.char-poly-basic">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.char-poly.html">特征多项式</a> <span class="plus">+</span> <a href="def.determinant.html">行列式</a> <span class="plus">+</span> <a href="def.trace.html">迹</a> <span class="plus">+</span> <a href="thm.change-of-basis.html">基变换与相似</a> <span class="plus">+</span> <a href="prop.polynomial-ring-domain.html">域上多项式环的整环性质与乘积次数</a> <span class="plus">+</span> <a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a> <span class="plus">+</span> <a href="thm.det-multiplicative.html">行列式的乘性</a> <span class="plus">+</span> <a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a> <span class="plus">+</span> <a href="prop.det-invertible.html">行列式非零与可逆性</a> <span class="plus">+</span> <a href="prop.matrix-invertibility.html">方阵可逆的秩与核判据</a> <span class="arrow">⟹</span> <a href="prop.char-poly-basic.html">特征多项式的系数与根</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">11 前提</span><a class="edge-perma" href="../proofs/imp.char-poly-basic.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">换基与置换展开</div>
+<div data-conclusion="prop.char-poly-basic"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$T$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上 <span class="mx">$n$</span> 维空间的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">自同态</a>。<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式"><span class="mx">$\chi_T$</span></a> 与基无关，是首一的 <span class="mx">$n$</span> 次多项式，常数项为 <a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式"><span class="mx">$(-1)^n\det T$</span></a>。若 <span class="mx">$n&gt;0$</span>，次高次项系数是 <a class="pn-xlink" data-xlink="def.trace" href="def.trace.html" title="迹"><span class="mx">$-\operatorname{tr} T$</span></a>。它在 <span class="mx">$K$</span> 中的根恰为 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div></div>
+  <div class="proof"><p>零维时<a class="pn-xlink" data-xlink="def.trace" href="def.trace.html" title="迹">迹</a>为空和，<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>为空积，<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>为 <span class="mx">$1$</span>，没有<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。以下设 <span class="mx">$n&gt;0$</span>。由<a class="pn-xlink" data-xlink="thm.change-of-basis" href="thm.change-of-basis.html" title="基变换与相似">换基公式</a>，换基后矩阵从 <span class="mx">$A$</span> 变为 <a class="pn-xlink" data-xlink="thm.change-of-basis" href="thm.change-of-basis.html" title="基变换与相似"><span class="mx">$P^{-1}AP$</span></a>，迹和行列式不变。<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环">多项式环</a> <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$K[x]$</span></a> 是<a class="pn-xlink" data-xlink="prop.polynomial-ring-domain" href="prop.polynomial-ring-domain.html" title="域上多项式环的整环性质与乘积次数">整环</a>，可嵌入<a class="pn-xlink" data-xlink="prop.fraction-field-universal" href="prop.fraction-field-universal.html" title="分式域的构造与泛性质">分式域</a> <a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域"><span class="mx">$K(x)$</span></a>。由 <span class="mx">$P^{-1}(xI-A)P=xI-P^{-1}AP$</span> 及这个域上的<a class="pn-xlink" data-xlink="thm.det-multiplicative" href="thm.det-multiplicative.html" title="行列式的乘性">行列式乘法性</a>，<a class="pn-xlink" data-xlink="thm.det-multiplicative" href="thm.det-multiplicative.html" title="行列式的乘性"><span class="mx">$\det(P^{-1}(xI-A)P)=\det(xI-A)$</span></a>，故两多项式相等。按置换公式，先对矩阵各项求值再取行列式与先取行列式再求值相同。代入零得常数项 <span class="mx">$\det(-A)=(-1)^n\det A$</span>。非恒等置换至少移动两个指标，故只有 <span class="mx">$\prod_i(x-A_{ii})$</span> 贡献最高与次高次项，给出所求系数。最后，由<a class="pn-xlink" data-xlink="prop.det-invertible" href="prop.det-invertible.html" title="行列式非零与可逆性">行列式非零判据</a>与<a class="pn-xlink" data-xlink="prop.matrix-invertibility" href="prop.matrix-invertibility.html" title="方阵可逆的秩与核判据">方阵的秩与核判据</a>，<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式"><span class="mx">$\chi_T(\lambda)=0$</span></a> 当且仅当 <span class="mx">$\lambda I-A$</span> 不可逆，即它有非零<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核向量</a>，也就是 <span class="mx">$T$</span> 有特征值 <span class="mx">$\lambda$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.normal-spectral-norm">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.matrix-norm-basic.html">矩阵范数的次乘性</a> <span class="plus">+</span> <a href="thm.spectral-matrix.html">复正规矩阵谱定理</a> <span class="plus">+</span> <a href="prop.matrix-norm-singular-values.html">矩阵范数与奇异值</a> <span class="plus">+</span> <a href="def.spectral-radius.html">谱半径</a> <span class="plus">+</span> <a href="def.normal-matrix.html">正规矩阵</a> <span class="plus">+</span> <a href="prop.conjugate-transpose-laws.html">共轭转置的运算律</a> <span class="plus">+</span> <a href="def.spectral-norm.html">谱范数</a> <span class="arrow">⟹</span> <a href="prop.normal-spectral-norm.html">正规矩阵的谱范数与谱半径</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.normal-spectral-norm.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较对角化后的特征值与奇异值</div>
+<div data-conclusion="prop.normal-spectral-norm"><strong>结论</strong><div lang="zh-CN"><p>对复方阵 <span class="mx">$A$</span>，<a class="pn-xlink" data-xlink="def.spectral-radius" href="def.spectral-radius.html" title="谱半径">谱半径</a>不超过<a class="pn-xlink" data-xlink="def.spectral-norm" href="def.spectral-norm.html" title="谱范数">谱范数</a>，即 <span class="mx" data-mg-linked-tex="\href{def.spectral-radius.html}{\rho(A)}\le\href{def.spectral-norm.html}{\|A\|_2}" data-mg-part-links="[{&quot;href&quot;:&quot;def.spectral-radius.html&quot;,&quot;target&quot;:&quot;def.spectral-radius&quot;},{&quot;href&quot;:&quot;def.spectral-norm.html&quot;,&quot;target&quot;:&quot;def.spectral-norm&quot;}]">$\rho(A)\le\|A\|_2$</span>。若 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.normal-matrix" href="def.normal-matrix.html" title="正规矩阵">正规</a>，则等号成立。等号成立未必推出正规。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的定义和 <a class="pn-xlink" data-xlink="prop.matrix-norm-basic" href="prop.matrix-norm-basic.html" title="矩阵范数的次乘性">矩阵范数的次乘性</a>，对<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a> <span class="mx">$v\ne0$</span>，有 <span class="mx" data-mg-linked-tex="|\href{def.eigenvalue.html}{\lambda}|=\href{def.induced-norm.html}{\|Av\|_2}/\href{def.induced-norm.html}{\|v\|_2}\le\href{def.spectral-norm.html}{\|A\|_2}" data-mg-part-links="[{&quot;href&quot;:&quot;def.eigenvalue.html&quot;,&quot;target&quot;:&quot;def.eigenvalue&quot;},{&quot;href&quot;:&quot;def.induced-norm.html&quot;,&quot;target&quot;:&quot;def.induced-norm&quot;},{&quot;href&quot;:&quot;def.induced-norm.html&quot;,&quot;target&quot;:&quot;def.induced-norm&quot;},{&quot;href&quot;:&quot;def.spectral-norm.html&quot;,&quot;target&quot;:&quot;def.spectral-norm&quot;}]">$|\lambda|=\|Av\|_2/\|v\|_2\le\|A\|_2$</span>。若 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.normal-matrix" href="def.normal-matrix.html" title="正规矩阵">正规</a>，由<a class="pn-xlink" data-xlink="thm.spectral-matrix" href="thm.spectral-matrix.html" title="复正规矩阵谱定理">复正规矩阵谱定理</a>写 <span class="mx" data-mg-linked-tex="A=UD\href{def.conjugate-transpose.html}{U^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A=UDU^{\dagger}$</span>，则 <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.html}{A^{\dagger}}A=U\href{def.conjugate-transpose.html}{D^{\dagger}}D\href{def.conjugate-transpose.html}{U^{\dagger}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A^{\dagger}A=UD^{\dagger}DU^{\dagger}$</span> 的特征值为 <span class="mx" data-mg-linked-tex="|\href{def.eigenvalue.html}{\lambda_i}|^2" data-mg-part-links="[{&quot;href&quot;:&quot;def.eigenvalue.html&quot;,&quot;target&quot;:&quot;def.eigenvalue&quot;}]">$|\lambda_i|^2$</span>（用<a class="pn-xlink" data-xlink="def.conjugate-transpose" href="def.conjugate-transpose.html" title="共轭转置">共轭转置</a>运算律）。由<a class="pn-xlink" data-xlink="prop.matrix-norm-singular-values" href="prop.matrix-norm-singular-values.html" title="矩阵范数与奇异值">谱范数的奇异值公式</a>，<span class="mx" data-mg-linked-tex="\href{def.spectral-norm.html}{\|A\|_2}=\max_i|\href{def.eigenvalue.html}{\lambda_i}|=\href{def.spectral-radius.html}{\rho(A)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.spectral-norm.html&quot;,&quot;target&quot;:&quot;def.spectral-norm&quot;},{&quot;href&quot;:&quot;def.eigenvalue.html&quot;,&quot;target&quot;:&quot;def.eigenvalue&quot;},{&quot;href&quot;:&quot;def.spectral-radius.html&quot;,&quot;target&quot;:&quot;def.spectral-radius&quot;}]">$\|A\|_2=\max_i|\lambda_i|=\rho(A)$</span>。</p><p>反例取 <span class="mx">$J=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$</span> 和 <span class="mx">$A=\operatorname{diag}(2,J)$</span>。因 <span class="mx">$J^2=0$</span>，第二块只有特征值零，第一块的特征值是 <span class="mx">$2$</span>，故<a class="pn-xlink" data-xlink="def.spectral-radius" href="def.spectral-radius.html" title="谱半径">谱半径</a>为 <span class="mx">$2$</span>。而 <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.html}{A^{\dagger}}A=\href{def.triangular-matrix.html}{\operatorname{diag}}(4,0,1)" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;},{&quot;href&quot;:&quot;def.triangular-matrix.html&quot;,&quot;target&quot;:&quot;def.triangular-matrix&quot;}]">$A^{\dagger}A=\operatorname{diag}(4,0,1)$</span>，<span class="mx" data-mg-linked-tex="A\href{def.conjugate-transpose.html}{A^{\dagger}}=\href{def.triangular-matrix.html}{\operatorname{diag}}(4,1,0)" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;},{&quot;href&quot;:&quot;def.triangular-matrix.html&quot;,&quot;target&quot;:&quot;def.triangular-matrix&quot;}]">$AA^{\dagger}=\operatorname{diag}(4,1,0)$</span>，所以<a class="pn-xlink" data-xlink="def.spectral-norm" href="def.spectral-norm.html" title="谱范数">谱范数</a>也为 <span class="mx">$2$</span>，但矩阵<a class="pn-xlink" data-xlink="def.normal-matrix" href="def.normal-matrix.html" title="正规矩阵">不正规</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.sphere-curvature">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.weingarten-map.html">Weingarten 变换</a> <span class="plus">+</span> <a href="def.mean-curvature.html">平均曲率</a> <span class="plus">+</span> <a href="thm.gauss-equation.html">Gauss 方程</a> <span class="plus">+</span> <a href="def.second-fundamental-form.html">第二基本形式</a> <span class="arrow">⟹</span> <a href="ex.sphere-curvature.html">球面的曲率</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.sphere-curvature.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">沿切向量微分球面的外单位法向</div>
+<div data-conclusion="ex.sphere-curvature"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R&gt;0$</span>，球面 <span class="mx">$S_R^2=\{x\in\mathbb R^3:\lVert x\rVert=R\}$</span> 取外单位法向 <span class="mx">$n(x)=x/R$</span>。记<a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.html" title="第一基本形式">第一基本形式</a>为 <span class="mx">$g$</span>。按 <span class="mx">$W=-\mathrm dn$</span> 的约定，</p><div class="mx mx-d">$$II=-\frac1R g,\qquad k_1=k_2=H=-\frac1R,\qquad K=\frac1{R^2}.$$</div><p>改取内法向时，<a class="pn-xlink" data-xlink="def.second-fundamental-form" href="def.second-fundamental-form.html" title="第二基本形式">第二基本形式</a>、两个<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主曲率</a>和<a class="pn-xlink" data-xlink="def.mean-curvature" href="def.mean-curvature.html" title="平均曲率">平均曲率</a>都变号，<a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">高斯曲率</a>不变。</p></div></div>
+  <div class="proof"><p>取过 <span class="mx">$x$</span> 的球面曲线 <span class="mx">$\gamma$</span>，使 <span class="mx">$\gamma(0)=x$</span>、<span class="mx">$\gamma'(0)=v$</span>。由 <span class="mx">$n(\gamma(t))=\gamma(t)/R$</span> 得 <span class="mx">$\mathrm dn_x(v)=v/R$</span>，所以<a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换">形算子</a>为 <span class="mx">$W_x=-\operatorname{id}/R$</span>。对任意切向量 <span class="mx">$v,w$</span>，</p><div class="mx mx-d">$$II_x(v,w)=g_x(W_xv,w)=-g_x(v,w)/R.$$</div><p>形算子的两个<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>都为 <span class="mx">$-1/R$</span>，它们的算术平均为 <span class="mx">$-1/R$</span>，乘积为 <span class="mx">$1/R^2$</span>。反转法向使形算子乘以 <span class="mx">$-1$</span>，因此迹变号而二维行列式不变。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">26</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-thm-diagonalizable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.diagonalizable.html">可对角化判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述先列出算子在底域中的全部互异<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-def-diagonalizable">
+  <div class="edge-line"><span class="edge-head"><a href="def.diagonalizable.html">可对角化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所要求的基由<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-prop-generalized-multiplicity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所取标量是算子在底域中的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-cor-jordan-uniqueness">
+  <div class="edge-line"><span class="edge-head"><a href="cor.jordan-uniqueness.html">Jordan 型的唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对每个<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>分别计数相应的块。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-diagonalizable-minimal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一次因子的根给出可取作对角元的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-eigenline">
+  <div class="edge-line"><span class="edge-head"><a href="prop.eigenline.html">特征向量与不变直线</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>非零<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>张成一条不变直线。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-uses-eigenvalue">
+  <div class="edge-line"><span class="edge-head"><a href="def.char-poly.html">特征多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>代数重数是<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>作为根的重数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-basic-eigenvalue">
+  <div class="edge-line"><span class="edge-head"><a href="prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>根与<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>对应。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.char-poly-splits-eigenvalue">
+  <div class="edge-line"><span class="edge-head"><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>求和与积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-singular-value">
+  <div class="edge-line"><span class="edge-head"><a href="def.singular-value.html">奇异值</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>奇异值的平方是 <span class="mx">$A^{\dagger}A$</span> 的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，按重数排列。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-spectral-normal">
+  <div class="edge-line"><span class="edge-head"><a href="cor.spectral-normal.html">谱定理（复正规）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对角元是各<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>对应的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，判据分别检验它们的实性、模长和取值范围。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mv-eigenvalue-in-hessian-coordinate-change">
+  <div class="edge-line"><span class="edge-head"><a href="prop.hessian-coordinate-change.html">Hessian 的坐标变换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在临界点比较正负零<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的个数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.k08-morse-index-eigenvalue">
+  <div class="edge-line"><span class="edge-head"><a href="def.morse-index.html">Morse 指数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>负<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>按重数计数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-ext-eigen">
+  <div class="edge-line"><span class="edge-head"><a href="def.principal-curvature.html">主曲率</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>主曲率就是<a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换">形算子</a> <span class="mx">$W$</span> 的实<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>；主方向由非零<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>张成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-hermitian-power-iteration">
+  <div class="edge-line"><span class="edge-head"><a href="prop.hermitian-power-iteration.html">Hermite 矩阵的幂迭代</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的模确定<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">主方向</a>，并用次大模与最大模之比描述收敛速度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-positive-spectrum">
+  <div class="edge-line"><span class="edge-head"><a href="prop.positive-spectrum.html">正定与半正定的谱判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>检验全部<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的符号即可区分正定和半正定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-svd">
+  <div class="edge-line"><span class="edge-head"><a href="thm.svd.html">奇异值分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.singular-value" href="def.singular-value.html" title="奇异值">奇异值</a>中非零各项的平方正是两个谱矩阵共有的正<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，按重数计。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-rayleigh-extrema">
+  <div class="edge-line"><span class="edge-head"><a href="prop.rayleigh-extrema.html">Rayleigh 商的取值与驻点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商的上下界分别对应最大和最小<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，驻点给出特征方向。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-courant-fischer">
+  <div class="edge-line"><span class="edge-head"><a href="thm.courant-fischer.html">Courant–Fischer 极小极大原理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按重数降序排列<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>后，第 <span class="mx">$k$</span> 个特征值对应维数为 <span class="mx">$k$</span> 和 <span class="mx">$n-k+1$</span> 的两类<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-weyl-monotonicity">
+  <div class="edge-line"><span class="edge-head"><a href="cor.weyl-monotonicity.html">Weyl 单调性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单调性逐项比较两列按相同次序排列的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-hermitian-spectral">
+  <div class="edge-line"><span class="edge-head"><a href="cor.hermitian-spectral.html">Hermite 矩阵谱定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>实对角元记录<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，相应的基向量是<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ln-schur-eigen">
+  <div class="edge-line"><span class="edge-head"><a href="thm.schur-triangularization.html">Schur 三角化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.triangular-matrix" href="def.triangular-matrix.html" title="三角矩阵">上三角矩阵</a> <span class="mx">$T$</span> 的对角元按重数列出 <span class="mx">$A$</span> 的全部<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ln-radius-eigen">
+  <div class="edge-line"><span class="edge-head"><a href="def.spectral-radius.html">谱半径</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>谱半径是「所有<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>模长的最大值」，先有特征值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigsp-eig">
+  <div class="edge-line"><span class="edge-head"><a href="def.eigenspace.html">特征子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特征子空间由对应于给定<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>的所有<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>及零向量组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.nilp-eig">
+  <div class="edge-line"><span class="edge-head"><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据要求扩充到<a class="pn-xlink" data-xlink="def.algebraic-closure" href="def.algebraic-closure.html" title="代数闭包">代数闭包</a>后仍不存在非零<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.matrix-norm-singular-values-eigenvalue">
+  <div class="edge-line"><span class="edge-head"><a href="prop.matrix-norm-singular-values.html">矩阵范数与奇异值</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用自伴矩阵的最大<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>表示<a class="pn-xlink" data-xlink="def.spectral-norm" href="def.spectral-norm.html" title="谱范数">谱范数</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.linear-map-for-eigenvalue">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-map.html">线性映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求线性自映射把非零向量送到自身的标量倍。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 5.5, 5.8</li><li>Hoffman and Kunze, Linear Algebra, 2nd ed., Ch. 6, §§6.2–6.4</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.trace.html">迹</a><span class="lay">layer 9</span></li><li><a href="def.companion-matrix.html">友矩阵</a><span class="lay">layer 10</span></li><li><a href="def.cyclic-subspace.html">循环子空间</a><span class="lay">layer 10</span></li><li><a href="def.jordan-block.html">Jordan 块</a><span class="lay">layer 10</span></li><li><a href="def.minimal-poly.html">极小多项式</a><span class="lay">layer 10</span></li><li><a href="def.nilpotent.html">幂零</a><span class="lay">layer 10</span></li><li><a href="def.char-poly.html">特征多项式</a><span class="lay">layer 11</span></li><li><a href="def.invariant-subspace.html">不变子空间</a><span class="lay">layer 11</span></li><li><a href="def.similarity.html">相似</a><span class="lay">layer 11</span></li><li><a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a><span class="lay">layer 11</span></li><li><a href="def.eigenspace.html">特征子空间</a><span class="lay">layer 12</span></li><li><a href="def.invariant-factor.html">Smith 标准形与不变因子</a><span class="lay">layer 12</span></li><li><a href="prop.eigenline.html">特征向量与不变直线</a><span class="lay">layer 12</span></li><li><a href="def.diagonalizable.html">可对角化</a><span class="lay">layer 13</span></li><li><a href="def.elementary-divisor.html">初等因子（矩阵）</a><span class="lay">layer 13</span></li><li><a href="def.generalized-eigenvector.html">广义特征向量</a><span class="lay">layer 13</span></li><li><a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a><span class="lay">layer 21</span></li><li><a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a><span class="lay">layer 21</span></li><li><a href="thm.cayley-hamilton.html">Cayley–Hamilton 定理</a><span class="lay">layer 22</span></li><li><a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a><span class="lay">layer 23</span></li><li><a href="cor.pid-elementary-divisor-form.html">PID 上有限生成模的初等因子形式</a><span class="lay">layer 24</span></li><li><a href="prop.char-poly-basic.html">特征多项式的系数与根</a><span class="lay">layer 28</span></li><li><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a><span class="lay">layer 29</span></li><li><a href="prop.operator-presentation.html">算子模的表示矩阵与不变因子</a><span class="lay">layer 29</span></li><li><a href="prop.cyclic-annihilator.html">循环子空间的基与向量零化理想</a><span class="lay">layer 30</span></li><li><a href="prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a><span class="lay">layer 30</span></li><li><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a><span class="lay">layer 30</span></li><li><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a><span class="lay">layer 30</span></li><li><a href="prop.similar-minimal.html">相似矩阵有相同的极小多项式</a><span class="lay">layer 30</span></li><li><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a><span class="lay">layer 30</span></li><li><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a><span class="lay">layer 31</span></li><li><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a><span class="lay">layer 31</span></li><li><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a><span class="lay">layer 31</span></li><li><a href="prop.trace-contraction.html">一上一下两个指标的缩并与迹</a><span class="lay">layer 31</span></li><li><a href="thm.diagonalizable.html">可对角化判据</a><span class="lay">layer 31</span></li><li><a href="thm.primary-decomposition.html">根子空间分解</a><span class="lay">layer 32</span></li><li><a href="thm.rational-canonical-form.html">有理标准形</a><span class="lay">layer 32</span></li><li><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a><span class="lay">layer 33</span></li><li><a href="thm.jordan-canonical-form.html">Jordan 标准形</a><span class="lay">layer 33</span></li><li><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a><span class="lay">layer 34</span></li><li><a href="cor.jordan-uniqueness.html">Jordan 型的唯一性</a><span class="lay">layer 34</span></li><li><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.eigenvalue">在星图里打开「特征值与特征向量」</a>　·　
+      <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.eigenvalue.md">Markdown 原文</a>　·　
+      <a href="def.eigenvalue.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.eigenvalue</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>与可积控制函数比较 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：哪些函数可积 + 反常积分的比较判敛 + Newton–Leibniz 公式 ⟹ 二次下降函数的广义积分。在每个有限闭区间上， f 的实部、虚部和模都连续且由 A 控制，故均 Riemann 可积。在 |x|≥1 上有 |f(x)|≤ A/x^2 。由 thm.ftc-rieman…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.moderate-decrease-integrable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.fourier.html#proofs">Fourier 分析</a><span class="sep">›</span><span aria-current="page">imp.moderate-decrease-integrable</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.moderate-decrease-integrable</code></p>
+  <h1>与可积控制函数比较</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.integrable-examples.html">哪些函数可积</a> <span class="op">+</span> <a href="../nodes/prop.improper-comparison.html">反常积分的比较判敛</a> <span class="op">+</span> <a href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <span class="op">⟹</span> <a href="../nodes/prop.moderate-decrease-integrable.html">二次下降函数的广义积分</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integrable-examples.html">哪些函数可积</a> <span class="an-en" lang="en">Examples of Integrable Functions</span> <code>prop.integrable-examples</code>
+  <div class="an-stm"><p>设 <span class="mx">$a&lt;b$</span> 且 <span class="mx">$f$</span> 在 <span class="mx">$[a,b]$</span> 上有界。</p><ul><li><span class="mx">$f$</span> <strong>连续</strong> <span class="mx">$\implies$</span> <span class="mx">$f$</span> 可积；</li><li><span class="mx">$f$</span> <strong>单调</strong> <span class="mx">$\implies$</span> <span class="mx">$f$</span> 可积；</li><li><span class="mx">$f$</span> 有界且只有<strong>有限个</strong>不连续点 <span class="mx">$\implies$</span> <span class="mx">$f$</span> 可积。</li></ul><p>有界性本身不能保证可积。例如有理点取一、无理点取零的 Dirichlet 函数不可积。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.improper-comparison.html">反常积分的比较判敛</a> <span class="an-en" lang="en">Comparison Test for Improper Integrals</span> <code>prop.improper-comparison</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在避开反常端点的每个<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">闭区间</a>上 <a class="pn-xlink" data-xlink="def.riemann-integrable" href="../nodes/def.riemann-integrable.html" title="Riemann 可积">Riemann 可积</a>。若有多个反常端点，分段后分别检验。</p><ul><li><strong>比较判据</strong>：设 <span class="mx">$g$</span> 也在这样的闭区间上可积，且在每个反常端点附近都有 <span class="mx">$|f(x)| \le g(x)$</span>。若 <a class="pn-xlink" data-xlink="def.improper-integral" href="../nodes/def.improper-integral.html" title="反常积分"><span class="mx">$\int g$</span></a> 收敛，则 <a class="pn-xlink" data-xlink="def.improper-integral" href="../nodes/def.improper-integral.html" title="反常积分"><span class="mx">$\int f$</span></a> 收敛。</li><li><strong>绝对收敛</strong>：若 <a class="pn-xlink" data-xlink="def.improper-integral" href="../nodes/def.improper-integral.html" title="反常积分"><span class="mx">$\int |f|$</span></a> 收敛，则 <span class="mx">$\int f$</span> 收敛。</li><li><strong>非负情形</strong>：若 <span class="mx">$f\ge0$</span>，则 <span class="mx">$\int f$</span> 收敛当且仅当所有截断积分的<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上确界</a>有限。</li></ul></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <span class="an-en" lang="en">Newton–Leibniz Formula</span> <code>thm.ftc-riemann-part2</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : [a, b] \to \mathbb{R}$</span> <a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数">可导</a>、<a class="pn-xlink" data-xlink="def.derivative" href="../nodes/def.derivative.html" title="导数"><span class="mx">$F'$</span></a> 在 <span class="mx">$[a, b]$</span> 上可积。则</p><div class="mx mx-d">$$\int_a^b F'(x)\,dx = F(b) - F(a)$$</div><p>（<span class="mx">$F$</span> 称为 <span class="mx">$F'$</span> 的<strong><a class="pn-xlink" data-xlink="def.antiderivative" href="../nodes/def.antiderivative.html" title="原函数">原函数</a></strong>；以 <span class="mx">$f$</span> 表示该导函数时，公式也写作：<span class="mx">$\int_a^b f = F\bigr|_a^b$</span>。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.moderate-decrease-integrable.html">二次下降函数的广义积分</a> <span class="an-en" lang="en">Integrability under quadratic decay</span> <code>prop.moderate-decrease-integrable</code>
+  <div class="an-stm"><div data-conclusion="prop.moderate-decrease-integrable"><div lang="zh-CN"><p>设连续函数 <span class="mx">$f:\mathbb R\to\mathbb C$</span> 对某常数 <span class="mx">$A$</span> 满足 <span class="mx">$|f(x)|\le A/(1+x^2)$</span>。则 <span class="mx">$f$</span> 在 <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a> 上绝对广义可积，且 <span class="mx">$\int_{-n}^{n}f$</span> 当 <span class="mx">$n$</span> 趋于无穷时收敛到该积分。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.moderate-decrease-integrable"><strong>Conclusion</strong><div lang="en"><p>Suppose <span class="mx">$f:\mathbb R\to\mathbb C$</span> is continuous and there is a constant <span class="mx">$A$</span> such that <span class="mx">$|f(x)|\le A/(1+x^2)$</span>. Then the improper integral of <span class="mx">$f$</span> over <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.en.html" title="real numbers"><span class="mx">$\mathbb R$</span></a> converges absolutely, and <span class="mx">$\int_{-n}^{n}f$</span> tends to that integral as <span class="mx">$n$</span> tends to infinity.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Compare with an integrable majorant</h3><div class="proof" lang="en"><p>On each finite closed interval the real and imaginary parts and modulus of <span class="mx">$f$</span> are continuous and dominated by <span class="mx">$A$</span>, so they are Riemann integrable. On <span class="mx">$|x|\ge1$</span> we have <span class="mx">$|f(x)|\le A/x^2$</span>. By <a class="pn-xlink" data-xlink="thm.ftc-riemann-part2" href="../nodes/thm.ftc-riemann-part2.en.html" title="Newton–Leibniz Formula">Newton–Leibniz Formula</a>, using antiderivative <span class="mx">$-A/x$</span>, the integrals of the bound over <span class="mx">$[1,R]$</span> and <span class="mx">$[-R,-1]$</span> are both <span class="mx">$A(1-1/R)$</span>. By <a class="pn-xlink" data-xlink="prop.improper-comparison" href="../nodes/prop.improper-comparison.en.html" title="Comparison Test">Comparison Test</a> the improper integrals of <span class="mx">$|f|$</span> converge at both ends. Apply the absolute-convergence test separately to real and imaginary parts to get the two one-sided integrals. Both limits exist, so symmetric truncations also converge to their sum. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>在每个有限闭区间上，<span class="mx">$f$</span> 的实部、虚部和模都连续且由 <span class="mx">$A$</span> 控制，故均 Riemann 可积。在 <span class="mx">$|x|\ge1$</span> 上有 <span class="mx">$|f(x)|\le A/x^2$</span>。由 <a class="pn-xlink" data-xlink="thm.ftc-riemann-part2" href="../nodes/thm.ftc-riemann-part2.html" title="Newton–Leibniz 公式">Newton–Leibniz 公式</a>，用原函数 <span class="mx">$-A/x$</span> 可知 <span class="mx">$[1,R]$</span> 和 <span class="mx">$[-R,-1]$</span> 上该上界的积分均为 <span class="mx">$A(1-1/R)$</span>。由 <a class="pn-xlink" data-xlink="prop.improper-comparison" href="../nodes/prop.improper-comparison.html" title="反常积分的比较判敛">反常积分的比较判敛</a>，<span class="mx">$|f|$</span> 在两端的广义积分均收敛。分别对实部、虚部用绝对收敛判别，得到两个单侧积分。它们各自有极限，故对称截断也收敛到两者之和。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.moderate-decrease-integrable">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.moderate-decrease-integrable.html#e-imp.moderate-decrease-integrable">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.fourier.html#proofs">Fourier 分析 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.moderate-decrease-integrable.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

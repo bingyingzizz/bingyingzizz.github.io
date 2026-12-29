@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在一般球面命题中取二维 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：球面 S² + 单位球面的流形结构 + 单位球面的闭性与紧性 + 单位球面的连通性 + 闭曲面 ⟹ 二维球面是闭曲面。按 ex.sphere 取 n=2 。北极给出一点。由 prop.sphere-manifold 得无边界二维拓扑流形，由 prop.sphere-compact…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.sphere2-closed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.surfaces.html#proofs">曲面的地形</a><span class="sep">›</span><span aria-current="page">imp.sphere2-closed</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sphere2-closed</code></p>
+  <h1>在一般球面命题中取二维</h1>
+  <p class="pf-rel big"><a href="../nodes/ex.sphere.html">球面 S²</a> <span class="op">+</span> <a href="../nodes/prop.sphere-manifold.html">单位球面的流形结构</a> <span class="op">+</span> <a href="../nodes/prop.sphere-compact.html">单位球面的闭性与紧性</a> <span class="op">+</span> <a href="../nodes/prop.sphere-connected.html">单位球面的连通性</a> <span class="op">+</span> <a href="../nodes/def.closed-surface.html">闭曲面</a> <span class="op">⟹</span> <a href="../nodes/prop.sphere2-closed.html">二维球面是闭曲面</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">5</span></h2><ul class="pf-nodes"><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.sphere.html">球面 S²</a> <span class="an-en" lang="en">2-sphere</span> <code>ex.sphere</code>
+  <div class="an-stm"><p>在 <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面">单位球面</a> 中取 <span class="mx">$n=2$</span>，得到带<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>的<strong>二维球面</strong></p><div class="mx mx-d">$$S^2=\{(x,y,z)\in\mathbb R^3:x^2+y^2+z^2=1\}.$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sphere-manifold.html">单位球面的流形结构</a> <span class="an-en" lang="en">Unit sphere as a topological manifold</span> <code>prop.sphere-manifold</code>
+  <div class="an-stm"><p>每个<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n\ge0$</span> 对应的 <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面"><span class="mx">$S^n$</span></a> 都是无边界的 <span class="mx">$n$</span> 维<a class="pn-xlink" data-xlink="def.topological-manifold" href="../nodes/def.topological-manifold.html" title="拓扑流形">拓扑流形</a>。 两张<a class="pn-xlink" data-xlink="prop.sphere-atlas" href="../nodes/prop.sphere-atlas.html" title="球面的球极图册">球极图卡</a>生成的<a class="pn-xlink" data-xlink="prop.maximal-atlas" href="../nodes/prop.maximal-atlas.html" title="极大图册">极大光滑图册</a>使它成为无边界的 <span class="mx">$n$</span> 维<a class="pn-xlink" data-xlink="def.smooth-manifold" href="../nodes/def.smooth-manifold.html" title="光滑流形">光滑流形</a>，且此光滑结构与<a class="pn-xlink" data-xlink="thm.regular-level-set" href="../nodes/thm.regular-level-set.html" title="正则水平集定理">正则水平集</a> <span class="mx">$\|x\|^2=1$</span> 给出的标准光滑结构一致。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sphere-compact.html">单位球面的闭性与紧性</a> <span class="an-en" lang="en">Compactness of the unit sphere</span> <code>prop.sphere-compact</code>
+  <div class="an-stm"><p>对每个<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n\ge0$</span>，<a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面"><span class="mx">$S^n$</span></a> 是 <span class="mx">$\mathbb R^{n+1}$</span> 的<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭子集</a>，且为<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧空间</a>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sphere-connected.html">单位球面的连通性</a> <span class="an-en" lang="en">Connectedness of spheres</span> <code>prop.sphere-connected</code>
+  <div class="an-stm"><p><span class="mx">$n\ge1$</span> 时 <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面"><span class="mx">$S^n$</span></a> <a class="pn-xlink" data-xlink="def.path-connected" href="../nodes/def.path-connected.html" title="道路连通">道路连通</a>，因而连通。<a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面"><span class="mx">$S^0$</span></a> 是两个孤立点组成的离散空间，<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">不连通</a>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.closed-surface.html">闭曲面</a> <span class="an-en" lang="en">Closed surface</span> <code>def.closed-surface</code>
+  <div class="an-stm"><p>称非空、<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧</a>、<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">连通</a>、无边界的二维<a class="pn-xlink" data-xlink="def.topological-manifold" href="../nodes/def.topological-manifold.html" title="拓扑流形">拓扑流形</a> <span class="mx">$S$</span> 为<strong>闭曲面</strong>。这里 <span class="mx">$S$</span> 是 <a class="pn-xlink" data-xlink="def.hausdorff" href="../nodes/def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a> 且<a class="pn-xlink" data-xlink="def.second-countable" href="../nodes/def.second-countable.html" title="第二可数空间">第二可数</a>的空间，每点都有与 <span class="mx">$\mathbb R^2$</span> 中开圆盘同胚的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sphere2-closed.html">二维球面是闭曲面</a> <span class="an-en" lang="en">The 2-sphere is a closed surface</span> <code>prop.sphere2-closed</code>
+  <div class="an-stm"><div data-conclusion="prop.sphere2-closed"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="ex.sphere" href="../nodes/ex.sphere.html" title="球面 S²"><span class="mx">$S^2$</span></a> 是非空、<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧</a>、连通、无边界的二维拓扑流形，因而是<a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.sphere2-closed"><strong>Conclusion</strong><div lang="en"><p><a class="pn-xlink" data-xlink="ex.sphere" href="../nodes/ex.sphere.en.html" title="2-sphere"><span class="mx">$S^2$</span></a> is a nonempty <a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.en.html" title="compact">compact</a> connected two-dimensional topological manifold without boundary, hence a closed surface.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Taking dimension two in the general sphere results</h3><div class="proof" lang="en"><p>In <a class="pn-xlink" data-xlink="ex.sphere" href="../nodes/ex.sphere.en.html" title="2-sphere">2-sphere</a> take <span class="mx">$n=2$</span>. The north pole supplies a point. <a class="pn-xlink" data-xlink="prop.sphere-manifold" href="../nodes/prop.sphere-manifold.en.html" title="Unit sphere as a topological manifold">Unit sphere as a topological manifold</a> gives a two-dimensional topological manifold without boundary, <a class="pn-xlink" data-xlink="prop.sphere-compact" href="../nodes/prop.sphere-compact.en.html" title="Compactness of the unit sphere">Compactness of the unit sphere</a> gives compactness, and <a class="pn-xlink" data-xlink="prop.sphere-connected" href="../nodes/prop.sphere-connected.en.html" title="Connectedness of spheres">Connectedness of spheres</a> gives connectedness, which are precisely all the conditions of <a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.en.html" title="closed surface">closed surface</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按 <a class="pn-xlink" data-xlink="ex.sphere" href="../nodes/ex.sphere.html" title="球面 S²">球面 S²</a> 取 <span class="mx">$n=2$</span>。北极给出一点。由 <a class="pn-xlink" data-xlink="prop.sphere-manifold" href="../nodes/prop.sphere-manifold.html" title="单位球面的流形结构">单位球面的流形结构</a> 得无边界二维拓扑流形，由 <a class="pn-xlink" data-xlink="prop.sphere-compact" href="../nodes/prop.sphere-compact.html" title="单位球面的闭性与紧性">单位球面的闭性与紧性</a> 得紧性，由 <a class="pn-xlink" data-xlink="prop.sphere-connected" href="../nodes/prop.sphere-connected.html" title="单位球面的连通性">单位球面的连通性</a> 得连通性，正是 <a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a> 的全部条件。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sphere2-closed">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.sphere2-closed.html#e-imp.sphere2-closed">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.surfaces.html#proofs">曲面的地形 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sphere2-closed.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

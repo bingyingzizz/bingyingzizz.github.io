@@ -1,0 +1,8 @@
+# 取极小左理想并用 Schur 引理
+`imp.wedderburn-simple` · 推出 · strong 边 · 根 `../`
+
+`def.simple-algebra` 单代数 + `prop.annihilator-two-sided` 零化子是双边理想 + `thm.schur-lemma` Schur 引理 + `thm.burnside-surjectivity` 半单表示的双中心化子定理 + `def.division-algebra` 除法代数 + `def.free-module` 自由模 + `prop.end-regular-left` 左正则模的自同态环 + `prop.endomorphisms-finite-power-matrix` 有限直和的自同态环是矩阵环 + `cor.schur-scalar` 代数闭域上的 Schur 推论 → `thm.wedderburn-simple` 单代数的 Wedderburn 结构定理
+
+$A$ 非零且有限维，所以有维数最小的非零左理想，它没有非零真子模，因而是单左理想。以下任取一个单左理想 $V$，它是有限维含幺单左模。由 Schur 引理 $D=\operatorname{End}_A(V)$ 是除法代
+
+> 续见 proofs/imp.wedderburn-simple.2.md

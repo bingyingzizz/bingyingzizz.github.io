@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>选择原理（Choice Principles）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="选择原理 / Choice Principles：13 个概念。造出存在性证明的万能发动机：选择公理 ⟺ 良序定理 ⟺ 佐恩引理 ⟺ Hausdorff 极大原理 ⟺ Tukey 引理。五个说法是一个强连通块，永远同层。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/order.choice.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#order-theory">序理论</a><span class="sep">›</span><span aria-current="page">选择原理</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#2FA96B">
+  <p class="eyebrow">序理论 · Order Theory · 星团 cluster</p>
+  <h1>选择原理 <span lang="en">Choice Principles</span></h1>
+  <p class="lede">造出存在性证明的万能发动机：选择公理 ⟺ 良序定理 ⟺ 佐恩引理 ⟺ Hausdorff 极大原理 ⟺ Tukey 引理。五个说法是一个强连通块，永远同层。</p>
+  <p class="at-meta"><code>order.choice</code> · 13 个概念 concepts · 13 个证明页 proof pages ·
+    <a href="../#c=order.choice">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.dependent-choice">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dependent-choice.html">依赖选择原理</a><span class="an-en" lang="en">Principle of dependent choice (DC)</span><code>def.dependent-choice</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p><strong>依赖选择原理</strong>断言，对非空集合 <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">二元关系</a> <span class="mx">$R$</span>，若每个 <span class="mx">$x\in A$</span> 都至少有一个后继 <span class="mx">$y\in A$</span> 满足 <span class="mx">$xRy$</span>，则从任意给定的 <span class="mx">$x_0\in A$</span> 出发，都有序列 <a class="pn-xlink" data-xlink="def.omega" href="../nodes/def.omega.html" title="自然数与归纳集"><span class="mx">$(x_n)_{n\in\mathbb N}$</span></a> 满足 <span class="mx">$x_n R x_{n+1}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rel.html">关系</a> · <a href="../nodes/def.omega.html">自然数与归纳集</a></p>
+</li>
+<li class="an" id="def.choicefn">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.choicefn.html">选择函数</a><span class="an-en" lang="en">Choice function</span><code>def.choicefn</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>对集合族 <span class="mx">$F$</span>，<strong>选择函数</strong>是定义域为 <span class="mx">$F$</span> 且对每个 <span class="mx">$X\in F$</span> 都满足 <span class="mx">$f(X)\in X$</span> 的<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">函数</a>。对带指标的族 <span class="mx">$(A_i)_{i\in I}$</span>，选择函数以 <span class="mx">$I$</span> 为定义域，满足 <span class="mx">$f(i)\in A_i$</span>。后一种写法允许同一个集合出现在多个指标处，各处的选择可以不同。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.countable-choice">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.countable-choice.html">可数选择公理</a><span class="an-en" lang="en">The axiom of countable choice $\mathsf{AC}_\omega$</span><code>def.countable-choice</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p><strong>可数选择公理</strong>断言，若 <span class="mx">$(A_n)_{n\in\mathbb N}$</span> 是一列非空集合，则存在定义域为 <a class="pn-xlink" data-xlink="def.omega" href="../nodes/def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> 的<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">函数</a> <span class="mx">$f$</span>，使每个 <span class="mx">$n$</span> 都满足 <span class="mx">$f(n)\in A_n$</span>。这一公理记作 <span class="mx">$\mathsf{AC}_\omega$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.omega.html">自然数与归纳集</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="ax.choice">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.choice.html">选择公理</a><span class="an-en" lang="en">Axiom of choice</span><code>ax.choice</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>任意一族非空集合都可以「同时」各挑出一个元素。写成<a class="pn-xlink" data-xlink="def.choicefn" href="../nodes/def.choicefn.html" title="选择函数">选择函数</a>的形式：</p><p><a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系"><span class="mx">$\operatorname{dom}$</span></a> 表示关系的<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">定义域</a>。这里还须明确要求 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">函数</a>，记作 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$\operatorname{Fun}(f)$</span></a>。断言是「存在函数 <span class="mx">$f$</span>，<span class="mx">$\operatorname{dom} f = F$</span>，且每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$f(X) \in X$</span>」：</p><p><span class="mx" data-mg-linked-tex="\forall F [ ( \forall X \in F, X \ne \href{../nodes/def.empty.html}{\emptyset} ) \to \exists f ( \href{../nodes/def.function.html}{\operatorname{Fun}(f)} \wedge \href{../nodes/def.rel.html}{\operatorname{dom} f} = F \wedge  \forall X \in F, f(X) \in X ) ]" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.empty.html&quot;,&quot;target&quot;:&quot;def.empty&quot;},{&quot;href&quot;:&quot;../nodes/def.function.html&quot;,&quot;target&quot;:&quot;def.function&quot;},{&quot;href&quot;:&quot;../nodes/def.rel.html&quot;,&quot;target&quot;:&quot;def.rel&quot;}]">$\forall F [ ( \forall X \in F, X \ne \emptyset ) \to \exists f ( \operatorname{Fun}(f) \wedge \operatorname{dom} f = F \wedge  \forall X \in F, f(X) \in X ) ]$</span></p><p>带指标族、<a class="pn-xlink" data-xlink="def.indexed-product" href="../nodes/def.indexed-product.html" title="指标族的笛卡尔积">笛卡尔积</a>和<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">两两不交</a>族的等价表述见 <a class="pn-xlink" data-xlink="prop.choice-forms" href="../nodes/prop.choice-forms.html" title="选择公理的积与横截集形式">选择公理的积与横截集形式</a>。</p><p>空族的选择函数是空函数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.zorn.html">Zorn 引理</a> + <a href="../nodes/thm.product.html">笛卡尔积存在</a> + <a href="../nodes/ax.power.html">幂集公理</a> + <a href="../nodes/ax.sep.html">分离公理模式</a> + <a href="../nodes/ax.union.html">并集公理</a> + <a href="../nodes/prop.subset-laws.html">包含关系与两边互包判据</a> <a class="pf" href="../proofs/imp.zorn-choice.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.choicefn.html">选择函数</a></p>
+</li>
+<li class="an" id="lem.tukey">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.tukey.html">Tukey 引理</a><span class="an-en" lang="en">Tukey's Lemma / Teichmüller–Tukey</span><code>lem.tukey</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是<strong>具有<a class="pn-xlink" data-xlink="def.finchar" href="../nodes/def.finchar.html" title="有限特征">有限特征</a>的非空集合族</strong>，则 <span class="mx" data-mg-linked-tex="(\mathcal{A}, \href{../nodes/def.subset.html}{\subseteq} )" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$(\mathcal{A}, \subseteq )$</span> 有<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">极大元</a>。</p><p>即：存在 <span class="mx">$A \in \mathcal{A}$</span>，使得不存在 <span class="mx">$B \in \mathcal{A}$</span> 满足 <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集"><span class="mx">$A \subset B$</span></a>。</p></div>
+  
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bound.html">界与确界</a> · <a href="../nodes/def.finchar.html">有限特征</a></p>
+</li>
+<li class="an" id="lem.zorn">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.zorn.html">Zorn 引理</a><span class="an-en" lang="en">Zorn's Lemma</span><code>lem.zorn</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P,\preceq)$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>。若每条<a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.html" title="链">链</a>在 <span class="mx">$P$</span> 中都有<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上界</a>，空链也计入，则 <span class="mx">$P$</span> 有<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">极大元</a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> + <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> + <a href="../nodes/thm.recursion-wellorder.html">超限递归</a> <a class="pf" href="../proofs/imp.hartogs-zorn.html" title="证明 · proof">⊢</a></p>
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/thm.wellordering.html">良序定理</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.chain.html">链</a> · <a href="../nodes/def.bound.html">界与确界</a></p>
+</li>
+<li class="an" id="prop.dependent-choice-implies-countable-choice">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.dependent-choice-implies-countable-choice.html">依赖选择推出可数选择</a><span class="an-en" lang="en">The principle of dependent choice implies the axiom of countable choice</span><code>prop.dependent-choice-implies-countable-choice</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>在 ZF 中，若<a class="pn-xlink" data-xlink="def.dependent-choice" href="../nodes/def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a>成立，则<a class="pn-xlink" data-xlink="def.countable-choice" href="../nodes/def.countable-choice.html" title="可数选择公理">可数选择公理</a>成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.dependent-choice.html">依赖选择原理</a> + <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> + <a href="../nodes/thm.product.html">笛卡尔积存在</a> + <a href="../nodes/ax.union.html">并集公理</a> + <a href="../nodes/ax.power.html">幂集公理</a> + <a href="../nodes/ax.sep.html">分离公理模式</a> <a class="pf" href="../proofs/imp.dependent-choice-implies-countable-choice.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dependent-choice.html">依赖选择原理</a> · <a href="../nodes/def.countable-choice.html">可数选择公理</a></p>
+</li>
+<li class="an" id="prop.finite-choice">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.finite-choice.html">有限选择无需选择公理</a><span class="an-en" lang="en">Finite choice does not require the axiom of choice</span><code>prop.finite-choice</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$I$</span> 是<a class="pn-xlink" data-xlink="def.finite-set" href="../nodes/def.finite-set.html" title="有限集与无限集">有限集</a>且对每个 <span class="mx">$i\in I$</span> 都有 <span class="mx">$A_i\ne\emptyset$</span>，则存在以 <span class="mx">$I$</span> 为定义域的<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">函数</a> <span class="mx">$f$</span> 使 <span class="mx">$f(i)\in A_i$</span>。这一结论在 ZF 中即可证明。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.choicefn.html">选择函数</a> + <a href="../nodes/def.finite-set.html">有限集与无限集</a> + <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> + <a href="../nodes/thm.binunion.html">二元并存在</a> + <a href="../nodes/def.pair.html">有序对</a> <a class="pf" href="../proofs/imp.finite-choice.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.choicefn.html">选择函数</a> · <a href="../nodes/def.finite-set.html">有限集与无限集</a></p>
+</li>
+<li class="an" id="thm.hausdorff">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a><span class="an-en" lang="en">Hausdorff maximal principle</span><code>thm.hausdorff</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>，<span class="mx">$C_{0} \subseteq P$</span> 是<a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.html" title="链">链</a>。则存在 <span class="mx">$P$</span> 的<strong>极大链</strong> <span class="mx">$M$</span> 使 <span class="mx">$C_{0} \subseteq M$</span>。</p><p>其中「极大链」指在包含关系 <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集"><span class="mx">$\subseteq$</span></a> 下<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">极大的链</a>：若 <span class="mx">$M \subseteq M' \subseteq P$</span> 且 <span class="mx">$M'$</span> 也是链，则 <span class="mx">$M' = M$</span>。</p><p>取 <span class="mx">$C_{0} = \emptyset$</span> 即得：<strong>每个偏序集都有极大链。</strong></p></div>
+  
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/lem.zorn.html">Zorn 引理</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bound.html">界与确界</a> · <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.chain.html">链</a></p>
+</li>
+<li class="an" id="thm.wellordering">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.wellordering.html">良序定理</a><span class="an-en" lang="en">Well-ordering theorem</span><code>thm.wellordering</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>每个集合 <span class="mx">$X$</span> 都可以赋予一个<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">良序</a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cardinal-comparable.html">基数可比定理</a> + <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <a class="pf" href="../proofs/imp.cardinal-comparable-wellordering.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.recursion-wellorder.html">超限递归</a> + <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> + <a href="../nodes/ax.choice.html">选择公理</a> <a class="pf" href="../proofs/def-link.recursion-wellordering.html" title="证明 · proof">⊢</a></p>
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/ax.choice.html">选择公理</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.wellorder.html">良序集</a></p>
+</li>
+<li class="an" id="prop.choice-forms">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.choice-forms.html">选择公理的积与横截集形式</a><span class="an-en" lang="en">Cartesian-product and transversal forms of the axiom of choice</span><code>prop.choice-forms</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>在 ZF 中，以下三条等价。</p><ol><li value="1"><a class="pn-xlink" data-xlink="ax.choice" href="../nodes/ax.choice.html" title="选择公理">选择公理</a>成立。</li><li value="2">任意带指标的非空集合族 <span class="mx">$(A_i)_{i\in I}$</span>（即每个 <span class="mx">$A_i\ne\emptyset$</span>）都有非空<a class="pn-xlink" data-xlink="def.indexed-product" href="../nodes/def.indexed-product.html" title="指标族的笛卡尔积">笛卡尔积</a>。</li><li value="3">对任何由<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">两两不交</a>的非空集合组成的族 <span class="mx">$F$</span>，存在 <span class="mx" data-mg-linked-tex="C\href{../nodes/def.subset.html}{\subseteq}\href{../nodes/def.union-inter.html}{\bigcup F}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;},{&quot;href&quot;:&quot;../nodes/def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$C\subseteq\bigcup F$</span> 使每个 <span class="mx">$X\in F$</span> 都与 <span class="mx">$C$</span> 恰有一个公共元素。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> + <a href="../nodes/def.choicefn.html">选择函数</a> + <a href="../nodes/thm.arbitrary-product.html">任意族笛卡尔积存在</a> + <a href="../nodes/thm.product.html">笛卡尔积存在</a> + <a href="../nodes/prop.ordered-pair-equality.html">有序对相等判据</a> + <a href="../nodes/ax.repl.html">替换公理模式</a> <a class="pf" href="../proofs/imp.choice-forms.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.choicefn.html">选择函数</a> · <a href="../nodes/def.indexed-product.html">指标族的笛卡尔积</a> · <a href="../nodes/def.union-inter.html">并集与交集</a></p>
+</li>
+<li class="an" id="prop.choice-implies-countable-choice">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.choice-implies-countable-choice.html">选择公理推出可数选择</a><span class="an-en" lang="en">The axiom of choice implies the axiom of countable choice</span><code>prop.choice-implies-countable-choice</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>在 ZF 中，若<a class="pn-xlink" data-xlink="ax.choice" href="../nodes/ax.choice.html" title="选择公理">选择公理</a>成立，则<a class="pn-xlink" data-xlink="def.countable-choice" href="../nodes/def.countable-choice.html" title="可数选择公理">可数选择公理</a>成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> + <a href="../nodes/ax.repl.html">替换公理模式</a> <a class="pf" href="../proofs/imp.choice-implies-countable-choice.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.countable-choice.html">可数选择公理</a></p>
+</li>
+<li class="an" id="prop.choice-implies-dc">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.choice-implies-dc.html">选择公理推出依赖选择</a><span class="an-en" lang="en">The axiom of choice implies the principle of dependent choice</span><code>prop.choice-implies-dc</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>在 ZF 中，若<a class="pn-xlink" data-xlink="ax.choice" href="../nodes/ax.choice.html" title="选择公理">选择公理</a>成立，则<a class="pn-xlink" data-xlink="def.dependent-choice" href="../nodes/def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a>成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> + <a href="../nodes/ax.repl.html">替换公理模式</a> + <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <a class="pf" href="../proofs/imp.choice-implies-dc.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dependent-choice.html">依赖选择原理</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">13</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.choice-implies-countable-choice.html">imp.choice-implies-countable-choice</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">+</span> <a href="../nodes/ax.repl.html">替换公理模式</a> <span class="op">⟹</span> <a href="../nodes/prop.choice-implies-countable-choice.html">选择公理推出可数选择</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dependent-choice-implies-countable-choice.html">imp.dependent-choice-implies-countable-choice</a> <span class="pf-rel"><a href="../nodes/def.dependent-choice.html">依赖选择原理</a> <span class="op">+</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">+</span> <a href="../nodes/thm.product.html">笛卡尔积存在</a> <span class="op">+</span> <a href="../nodes/ax.union.html">并集公理</a> <span class="op">+</span> <a href="../nodes/ax.power.html">幂集公理</a> <span class="op">+</span> <a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">⟹</span> <a href="../nodes/prop.dependent-choice-implies-countable-choice.html">依赖选择推出可数选择</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.choice-implies-dc.html">imp.choice-implies-dc</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">+</span> <a href="../nodes/ax.repl.html">替换公理模式</a> <span class="op">+</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">⟹</span> <a href="../nodes/prop.choice-implies-dc.html">选择公理推出依赖选择</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.finite-choice.html">imp.finite-choice</a> <span class="pf-rel"><a href="../nodes/def.choicefn.html">选择函数</a> <span class="op">+</span> <a href="../nodes/def.finite-set.html">有限集与无限集</a> <span class="op">+</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">+</span> <a href="../nodes/thm.binunion.html">二元并存在</a> <span class="op">+</span> <a href="../nodes/def.pair.html">有序对</a> <span class="op">⟹</span> <a href="../nodes/prop.finite-choice.html">有限选择无需选择公理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.choice-forms.html">imp.choice-forms</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">+</span> <a href="../nodes/def.choicefn.html">选择函数</a> <span class="op">+</span> <a href="../nodes/thm.arbitrary-product.html">任意族笛卡尔积存在</a> <span class="op">+</span> <a href="../nodes/thm.product.html">笛卡尔积存在</a> <span class="op">+</span> <a href="../nodes/prop.ordered-pair-equality.html">有序对相等判据</a> <span class="op">+</span> <a href="../nodes/ax.repl.html">替换公理模式</a> <span class="op">⟹</span> <a href="../nodes/prop.choice-forms.html">选择公理的积与横截集形式</a></span></li>
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.ac-wo.html">eq.ac-wo</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟺</span> <a href="../nodes/thm.wellordering.html">良序定理</a></span></li>
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.wo-zorn.html">eq.wo-zorn</a> <span class="pf-rel"><a href="../nodes/thm.wellordering.html">良序定理</a> <span class="op">⟺</span> <a href="../nodes/lem.zorn.html">Zorn 引理</a></span></li>
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.zorn-hausdorff.html">eq.zorn-hausdorff</a> <span class="pf-rel"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟺</span> <a href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a></span></li>
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.hausdorff-tukey.html">eq.hausdorff-tukey</a> <span class="pf-rel"><a href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a> <span class="op">⟺</span> <a href="../nodes/lem.tukey.html">Tukey 引理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.hartogs-zorn.html">imp.hartogs-zorn</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">+</span> <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <span class="op">+</span> <a href="../nodes/thm.recursion-wellorder.html">超限递归</a> <span class="op">⟹</span> <a href="../nodes/lem.zorn.html">Zorn 引理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.zorn-choice.html">imp.zorn-choice</a> <span class="pf-rel"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">+</span> <a href="../nodes/thm.product.html">笛卡尔积存在</a> <span class="op">+</span> <a href="../nodes/ax.power.html">幂集公理</a> <span class="op">+</span> <a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">+</span> <a href="../nodes/ax.union.html">并集公理</a> <span class="op">+</span> <a href="../nodes/prop.subset-laws.html">包含关系与两边互包判据</a> <span class="op">⟹</span> <a href="../nodes/ax.choice.html">选择公理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.cardinal-comparable-wellordering.html">imp.cardinal-comparable-wellordering</a> <span class="pf-rel"><a href="../nodes/thm.cardinal-comparable.html">基数可比定理</a> <span class="op">+</span> <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.wellordering.html">良序定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/def-link.recursion-wellordering.html">def-link.recursion-wellordering</a> <span class="pf-rel"><a href="../nodes/thm.recursion-wellorder.html">超限递归</a> <span class="op">+</span> <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <span class="op">+</span> <a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟹</span> <a href="../nodes/thm.wellordering.html">良序定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="order.structure.html">← 序结构</a><a href="./">目录 Atlas</a><a href="algebra.structures.html">代数结构 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

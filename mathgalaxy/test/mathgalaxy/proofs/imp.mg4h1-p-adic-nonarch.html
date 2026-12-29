@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用递减函数把赋值的下界变成绝对值的上界 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：p 进绝对值 + p 进赋值的基本性质 ⟹ p 进绝对值为非 Archimedes 绝对值。由 def.p-adic-absolute-value， |0|p=0 ，而非零有理数的赋值为有限整数，故 x≠0 时 |x|p=p^-ordp(x)0 。若 xy≠0 ，由 lem.val…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mg4h1-p-adic-nonarch.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-p-adic-nonarch</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-p-adic-nonarch</code></p>
+  <h1>用递减函数把赋值的下界变成绝对值的上界</h1>
+  <p class="pf-rel big"><a href="../nodes/def.p-adic-absolute-value.html">p 进绝对值</a> <span class="op">+</span> <a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a> <span class="op">⟹</span> <a href="../nodes/prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.p-adic-absolute-value.html">p 进绝对值</a> <span class="an-en" lang="en">P-adic absolute value</span> <code>def.p-adic-absolute-value</code>
+  <div class="an-stm"><p>固定<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>。对 <a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ"><span class="mx">$x\in\mathbb Q$</span></a> 定义 <span class="mx">$|0|_p=0$</span>，且 <span class="mx">$x\ne0$</span> 时 <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$|x|_p=p^{-\operatorname{ord}_p(x)}$</span></a>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a> <span class="an-en" lang="en">Laws of the p-adic valuation</span> <code>lem.valuation-laws</code>
+  <div class="an-stm"><p>对<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a> <span class="mx">$x,y$</span>，<a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(xy)=\operatorname{ord}_p(x)+\operatorname{ord}_p(y)$</span></a> 且 <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(x+y)\ge\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span></a>，采用 <span class="mx">$+\infty$</span> 的通常约定。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a> <span class="an-en" lang="en">The p-adic absolute value is non-Archimedean</span> <code>prop.p-adic-nonarch</code>
+  <div class="an-stm"><div data-conclusion="prop.p-adic-nonarch"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a>域上的 <span class="mx">$p$</span> 进绝对值 <a class="pn-xlink" data-xlink="def.p-adic-absolute-value" href="../nodes/def.p-adic-absolute-value.html" title="p 进绝对值"><span class="mx">$|\cdot|_p$</span></a> 是<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="../nodes/def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">非 Archimedes 绝对值</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.p-adic-nonarch"><strong>Conclusion</strong><div lang="en"><p>On the rational field, the <span class="mx">$p$</span>-adic absolute value <a class="pn-xlink" data-xlink="def.p-adic-absolute-value" href="../nodes/def.p-adic-absolute-value.en.html" title="p-adic absolute value"><span class="mx">$|\cdot|_p$</span></a> is non-Archimedean.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Turning a lower bound for the valuation into an upper bound for the absolute value via a decreasing function</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.p-adic-absolute-value" href="../nodes/def.p-adic-absolute-value.en.html" title="p-adic absolute value">p-adic absolute value</a>, <span class="mx">$|0|_p=0$</span>, and the <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.en.html" title="p-adic valuation on the rationals">valuation</a> of a nonzero <a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.en.html" title="rationals">rational number</a> is a finite <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integer</a>, so when <span class="mx">$x\ne0$</span>, <span class="mx">$|x|_p=p^{-\operatorname{ord}_p(x)}&gt;0$</span>. If <span class="mx">$xy\ne0$</span>, then <a class="pn-xlink" data-xlink="lem.valuation-laws" href="../nodes/lem.valuation-laws.en.html" title="Laws of the p-adic valuation">Laws of the p-adic valuation</a> gives <span class="mx">$|xy|_p=p^{-\operatorname{ord}_p(x)-\operatorname{ord}_p(y)}=|x|_p|y|_p$</span>. If <span class="mx">$x=0$</span> or <span class="mx">$y=0$</span>, both sides of the equality are zero.</p><p>Use the convention <span class="mx">$p^{-\infty}=0$</span>. Since <span class="mx">$t\mapsto p^{-t}$</span> is decreasing, the valuation inequality <span class="mx">$\operatorname{ord}_p(x+y)\ge\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span> gives</p><div class="mx mx-d">$$|x+y|_p\le\max\{|x|_p,|y|_p\}\le |x|_p+|y|_p.$$</div><p>Hence this is a <a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="../nodes/def.nonarch-absolute-value.en.html" title="Non-Archimedean absolute value">non-Archimedean absolute value</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.p-adic-absolute-value" href="../nodes/def.p-adic-absolute-value.html" title="p 进绝对值">p 进绝对值</a>，<span class="mx">$|0|_p=0$</span>，而非零<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a>的<a class="pn-xlink" data-xlink="def.p-adic-valuation" href="../nodes/def.p-adic-valuation.html" title="有理数上的 p 进赋值">赋值</a>为有限<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>，故 <span class="mx">$x\ne0$</span> 时 <span class="mx">$|x|_p=p^{-\operatorname{ord}_p(x)}&gt;0$</span>。若 <span class="mx">$xy\ne0$</span>，由 <a class="pn-xlink" data-xlink="lem.valuation-laws" href="../nodes/lem.valuation-laws.html" title="p 进赋值的基本性质">p 进赋值的基本性质</a> 得 <span class="mx">$|xy|_p=p^{-\operatorname{ord}_p(x)-\operatorname{ord}_p(y)}=|x|_p|y|_p$</span>。若 <span class="mx">$x=0$</span> 或 <span class="mx">$y=0$</span>，则等式两边都为零。</p><p>约定 <span class="mx">$p^{-\infty}=0$</span>。由于 <span class="mx">$t\mapsto p^{-t}$</span> 递减，赋值不等式 <span class="mx">$\operatorname{ord}_p(x+y)\ge\min\{\operatorname{ord}_p(x),\operatorname{ord}_p(y)\}$</span> 给出</p><div class="mx mx-d">$$|x+y|_p\le\max\{|x|_p,|y|_p\}\le |x|_p+|y|_p.$$</div><p>所以这是<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="../nodes/def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">非 Archimedes 绝对值</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-p-adic-nonarch">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.p-adic-nonarch.html#e-imp.mg4h1-p-adic-nonarch">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-p-adic-nonarch.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

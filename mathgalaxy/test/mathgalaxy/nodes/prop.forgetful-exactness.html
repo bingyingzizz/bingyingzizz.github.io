@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>为什么忘掉群作用保余积，忘掉加法却不保（Forgetting a group action versus forgetting addition） · 数学星图 MathGalaxy</title>
+<meta name="description" content="固定群 G 。遗忘函子 G-Set→Set 保所有小极限和小余极限，因而正合。相比之下， Ab→Set 左正合但不右正合。 一个群作用由可逆的一元运算给出。取两个带作用的集合的不交并时，每个元素仍留在自己的分支上。阿贝尔群的加法还要处理来自不同分支的两个元素。 · English: Forgetting a group action versus forgetting addition">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.forgetful-exactness.html">
+<link rel="alternate" type="text/markdown" href="prop.forgetful-exactness.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.forgetful-exactness.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.forgetful-exactness.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.forgetful-exactness.html">
+<link rel="alternate" hreflang="x-default" href="prop.forgetful-exactness.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="为什么忘掉群作用保余积，忘掉加法却不保（Forgetting a group action versus forgetting addition） · 数学星图 MathGalaxy">
+<meta property="og:description" content="固定群 G 。遗忘函子 G-Set→Set 保所有小极限和小余极限，因而正合。相比之下， Ab→Set 左正合但不右正合。 一个群作用由可逆的一元运算给出。取两个带作用的集合的不交并时，每个元素仍留在自己的分支上。阿贝尔群的加法还要处理来自不同分支的两个元素。 · English: Forgetting a group action versus forgetting addition">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.forgetful-exactness.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.forgetful-exactness.html#concept","name":"遗忘函子的正合性","alternateName":"Forgetting a group action versus forgetting addition","description":"固定群 G 。遗忘函子 G-Set→Set 保所有小极限和小余极限，因而正合。相比之下， Ab→Set 左正合但不右正合。 一个群作用由可逆的一元运算给出。取两个带作用的集合的不交并时，每个元素仍留在自己的分支上。阿贝尔群的加法还要处理来自不同分支的两个元素。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.forgetful-exactness.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 正合性, 遗忘函子, 含入函子, 层化"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"范畴里的代数结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.algebra.html"},{"@type":"ListItem","position":4,"name":"遗忘函子的正合性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.forgetful-exactness.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.algebra.html">范畴里的代数结构</a><span class="sep">›</span><span aria-current="page">遗忘函子的正合性</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.forgetful-exactness.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>遗忘函子的正合性<span class="en" lang="en">Forgetting a group action versus forgetting addition</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.forgetful-exactness">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.forgetful-exactness.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">为什么忘掉群作用保余积，忘掉加法却不保</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 17</li><li>范畴论</li><li>范畴里的代数结构</li></ul>
+    <p class="idline"><code>prop.forgetful-exactness</code> · 命题 · 正合性 · 遗忘函子 · 含入函子 · 层化</p>
+    <p class="aka"><span class="aka-k">又称</span>Exercise 1.66</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>固定群 <span class="mx">$G$</span>。<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a> <span class="mx">$G\text{-}\mathbf{Set}\to\mathbf{Set}$</span> 保所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小极限</a>和<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小余极限</a>，因而正合。相比之下，<span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">左正合</a>但不<a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">右正合</a>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.forgetful-functor.html">遗忘函子</a></section>
+<section class="sec notes"><h2>说明</h2><p>一个<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>由可逆的一元运算给出。取两个带作用的集合的不交并时，每个元素仍留在自己的分支上。<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的加法还要处理来自不同分支的两个元素。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Fix a group <span class="mx">$G$</span>. The forgetful <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <span class="mx">$G\text{-}\mathbf{Set}\to\mathbf{Set}$</span> preserves all small limits and colimits and hence is exact. By contrast, <span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> is left exact but fails to be right exact.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>A <a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.en.html" title="group action">group action</a> consists of invertible unary operations. In the disjoint union of two sets with actions, each element stays in its own summand under the action. Addition in an <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian group</a> must also handle pairs of elements from different summands.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.currying">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.adjoint.html">伴随函子</a> <span class="plus">+</span> <a href="def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a> <span class="plus">+</span> <a href="def.category-of-g-sets.html">G-集范畴</a> <span class="arrow">⟹</span> <a href="prop.currying.html">函数的柯里化</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.currying.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">逐点求值并用零对象检验反例</div>
+<div data-conclusion="prop.currying"><strong>结论</strong><div lang="zh-CN"><p>固定集合 <span class="mx">$Y$</span>。存在关于 <span class="mx">$X,Z$</span> 自然的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a></p><div class="mx mx-d" data-mg-linked-tex="\operatorname{Hom}(\href{def.product.html}{X\times Y},Z)\cong\operatorname{Hom}(X,\href{def.power-object.html}{Z^Y}),\qquad Z^Y=\operatorname{Hom}(Y,Z)." data-mg-part-links="[{&quot;href&quot;:&quot;def.product.html&quot;,&quot;target&quot;:&quot;def.product&quot;},{&quot;href&quot;:&quot;def.power-object.html&quot;,&quot;target&quot;:&quot;def.power-object&quot;}]">$$\operatorname{Hom}(X\times Y,Z)\cong\operatorname{Hom}(X,Z^Y),\qquad Z^Y=\operatorname{Hom}(Y,Z).$$</div><p>因此在<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>中 <span class="mx">$(-)\times Y\dashv(-)^Y$</span>。在 <span class="mx">$G$</span><a class="pn-xlink" data-xlink="def.category-of-g-sets" href="def.category-of-g-sets.html" title="G-集范畴">-集范畴</a>中同样有这个伴随，此时 <span class="mx">$Z^Y$</span> 的底集是所有函数，作用为 <span class="mx">$(g\cdot u)(y)=g\cdot u(g^{-1}\cdot y)$</span>，双射两侧的态射须<a class="pn-xlink" data-xlink="def.equivariant-map" href="def.equivariant-map.html" title="等变映射">等变</a>。<a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="def.category-of-abelian-groups.html" title="阿贝尔群范畴 Ab">阿贝尔群范畴</a>一般没有这样的<a class="pn-xlink" data-xlink="def.cartesian-closed-category" href="def.cartesian-closed-category.html" title="笛卡尔闭范畴">笛卡尔伴随</a>。</p></div></div>
+  <div class="proof"><p>把 <span class="mx">$f$</span> 送到 <span class="mx">$x\mapsto(y\mapsto f(x,y))$</span>，反向把 <span class="mx">$g$</span> 送到 <span class="mx">$(x,y)\mapsto g(x)(y)$</span>。两次转换按点取值都还原原映射。在第一变量预合成或在目标后合成都与这两个公式交换，所以<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>自然。</p><p>由 <a class="pn-xlink" data-xlink="prop.forgetful-exactness" href="prop.forgetful-exactness.html" title="遗忘函子的正合性">遗忘函子的正合性</a> 的逐点构造，两个 <span class="mx">$G$</span>-集的积带对角作用。函数集上的公式给出作用，因为 <span class="mx">$1$</span> 保持每个函数，且 <span class="mx">$(g\cdot(h\cdot u))(y)=gh\cdot u((gh)^{-1}\cdot y)$</span>。若 <span class="mx">$v(x)(y)=f(x,y)$</span>，则 <span class="mx">$v(gx)=g\cdot v(x)$</span> 等价于 <span class="mx">$f(gx,y)=g\cdot f(x,g^{-1}y)$</span>。把 <span class="mx">$y$</span> 换成 <span class="mx">$gy$</span>，恰得 <span class="mx">$f$</span> 的<a class="pn-xlink" data-xlink="def.equivariant-map" href="def.equivariant-map.html" title="等变映射">等变</a>条件。因此原双射限制为等变态射间的自然双射。</p><p>在<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>中取 <span class="mx">$X=0$</span>、<span class="mx">$Y=Z=\mathbb Z$</span>。此时左侧为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>加法群的自同态集，含有彼此不同的零映射和恒等映射。对任何对象 <span class="mx">$E$</span>，右侧 <span class="mx">$\operatorname{Hom}(0,E)$</span> 却只有一个元素。∎</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.forgetful-exactness">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-top-ab-complete.html">Set、Top、Ab 的完备性</a>、<a href="prop.forgetful-preserves-limits.html">代数遗忘函子创建极限</a>、<a href="def.category-of-g-sets.html">G-集范畴</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.forgetful-exactness.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">让群作用下降到集合的余极限</div>
+<div data-conclusion="prop.forgetful-exactness"><strong>结论</strong><div lang="zh-CN"><p>固定群 <span class="mx">$G$</span>。<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a> <span class="mx">$G\text{-}\mathbf{Set}\to\mathbf{Set}$</span> 保所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小极限</a>和<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小余极限</a>，因而正合。相比之下，<span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">左正合</a>但不<a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">右正合</a>。</p></div></div>
+  <div class="proof"><p>左作用可写成一族满足乘法与单位律的一元运算，所以遗忘保极限。用集合<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">余极限</a>的不交并商构造，在每个分支上保留给定的作用。图中每个箭头都等变，故每个群元素把生成的识别对仍送到识别对，也保持由这些对经自反、对称和传递闭包形成的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>，于是作用降到商上。</p><p>任意等变余锥诱导的唯一集合映射在各分支上等变，而各分支的像覆盖这个商，所以它等变。这说明遗忘<a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保余极限</a>。<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的底集极限同样由 <a class="pn-xlink" data-xlink="prop.forgetful-preserves-limits" href="prop.forgetful-preserves-limits.html" title="代数遗忘函子创建极限">代数遗忘函子创建极限</a> 给出。但两个<a class="pn-xlink" data-xlink="ex.trivial-group" href="ex.trivial-group.html" title="平凡群">零群</a>的<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">余积</a>仍为零群，底集只有一点，而两个单点集的不交并有两点。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="derived" id="e-imp.forgetful-exactness-adjunction">
+  <div class="edge-line"><span class="edge-head"><a href="thm.right-adjoint-preserves-limits.html">伴随保极限与余极限</a>、<a href="prop.set-top-ab-complete.html">Set、Top、Ab 的完备性</a>、<a href="def.adjoint.html">伴随函子</a>、<a href="prop.limit-construction.html">极限的构造</a>、<a href="def.category-of-g-sets.html">G-集范畴</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推论</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.forgetful-exactness-adjunction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从自由作用和函数集得到两个伴随</div>
+<div data-conclusion="prop.forgetful-exactness"><strong>结论</strong><div lang="zh-CN"><p>固定群 <span class="mx">$G$</span>。<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a> <span class="mx">$G\text{-}\mathbf{Set}\to\mathbf{Set}$</span> 保所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小极限</a>和<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小余极限</a>，因而正合。相比之下，<span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">左正合</a>但不<a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">右正合</a>。</p></div></div>
+  <div class="proof"><p>记作用的<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>为 <span class="mx">$U$</span>。对集合 <span class="mx">$S$</span>，给 <span class="mx">$G\times S$</span> 配以第一因子上的左乘作用。映射 <span class="mx">$f:S\to U(X)$</span> 唯一延拓为 <span class="mx">$(g,s)\mapsto g\cdot f(s)$</span>，故 <span class="mx">$G\times(-)\dashv U$</span>。</p><p>再给函数集 <span class="mx">$S^G$</span> 配以作用 <span class="mx">$(g\cdot u)(h)=u(hg)$</span>，结合律和单位律直接给出左作用。映射 <span class="mx">$f:U(X)\to S$</span> 对应于<a class="pn-xlink" data-xlink="def.equivariant-map" href="def.equivariant-map.html" title="等变映射">等变映射</a> <span class="mx">$x\mapsto(h\mapsto f(h\cdot x))$</span>，逆对应在单位元处求值。两组对应都与前后合成交换。因此 <span class="mx">$U$</span> 又是<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。</p><p>还须说明作用<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中两种极限存在。小积带对角作用，<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>是等值<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>；<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">余积</a>是不交并，<a class="pn-xlink" data-xlink="def.coequalizer" href="def.coequalizer.html" title="余等化子">余等化子</a>商去由平行对生成的稳定<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>。投影和分支嵌入分别检验积和余积的泛性质；取限制映射和商映射后的唯一分解仍等变。由<a class="pn-xlink" data-xlink="prop.limit-construction" href="prop.limit-construction.html" title="极限的构造">积与等化子</a>的构造及其对偶，所有小极限和小余极限都存在。于是用 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">右伴随</a>得到保极限，用它是左伴随得到<a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保余极限</a>。<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>遗忘函子保小极限并不保二元余积，见 <a class="pn-xlink" data-xlink="prop.set-top-ab-complete" href="prop.set-top-ab-complete.html" title="Set、Top、Ab 的完备性">Set、Top、Ab 的完备性</a>。两个<a class="pn-xlink" data-xlink="ex.trivial-group" href="ex.trivial-group.html" title="平凡群">零群</a>的余积只有一个底集元素，但两个单点集的不交并有两个元素。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.actions-exact">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-g-sets.html">G-集范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较带作用的集合与底集上的余锥。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ab-exact">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个平凡群的余积说明遗忘不保余积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.forget-exact">
+  <div class="edge-line"><span class="edge-head"><a href="def.forgetful-functor.html">遗忘函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>考察底集<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>对极限和余极限的作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.forgetexact-exactfun">
+  <div class="edge-line"><span class="edge-head"><a href="def.exact-functor.html">正合函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用有限极限与有限余极限区分左正合和右正合。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Bernard Le Stum, An introduction to condensed mathematics (2025), Exercises 1.28, 1.65, 1.66, pp. 24, 35 (exercises on limits and exactness)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">15 个</span></h2><ul class="sibs"><li><a href="def.equational-algebra.html">由恒等式定义的代数结构</a><span class="lay">layer 5</span></li><li><a href="def.algebra-congruence.html">代数同余</a><span class="lay">layer 6</span></li><li><a href="prop.op-category-is-modules.html">带算子的对象就是模</a><span class="lay">layer 13</span></li><li><a href="def.monoid-object.html">幺半群对象</a><span class="lay">layer 14</span></li><li><a href="def.group-object.html">群对象</a><span class="lay">layer 15</span></li><li><a href="prop.algebra-congruence-quotient.html">代数同余商</a><span class="lay">layer 15</span></li><li><a href="prop.forgetful-preserves-limits.html">代数遗忘函子创建极限</a><span class="lay">layer 15</span></li><li><a href="def.abelian-group-object.html">阿贝尔群对象</a><span class="lay">layer 16</span></li><li><a href="prop.free-objects-examples.html">自由对象的构造</a><span class="lay">layer 16</span></li><li><a href="prop.functor-preserves-monoid-objects.html">保有限积的函子作用于代数对象</a><span class="lay">layer 17</span></li><li><a href="thm.first-iso-algebra.html">第一同构定理</a><span class="lay">layer 17</span></li><li><a href="prop.algebra-categories-colimits.html">用生成元与关系构造余极限</a><span class="lay">layer 18</span></li><li><a href="prop.bialgebra-examples.html">双代数的例子</a><span class="lay">layer 23</span></li><li><a href="ex.ab-of-categories.html">Ab(C) 的例子</a><span class="lay">layer 27</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.forgetful-exactness">在星图里打开「遗忘函子的正合性」</a>　·　
+      <a href="../browse/cat.algebra.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.forgetful-exactness.md">Markdown 原文</a>　·　
+      <a href="prop.forgetful-exactness.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.forgetful-exactness</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

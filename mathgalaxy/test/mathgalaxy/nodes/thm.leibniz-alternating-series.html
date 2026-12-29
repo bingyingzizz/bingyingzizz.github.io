@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.leibniz-alternating-series">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>项单调趋于零的交错级数收敛，且余项不超过首个舍去项（Leibniz alternating series test） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设实数列 (bn)n≥1 单调不增且 bn→0 。则交错级数 ∑n=1^∞(-1)^n-1bn 收敛。记其和为 S ，部分和为 SN ，则对每个 N≥1 有 lvert S-SNrvert≤ bN+1. · English: Leibniz alternating series test">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.leibniz-alternating-series.html">
+<link rel="alternate" type="text/markdown" href="thm.leibniz-alternating-series.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.leibniz-alternating-series.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.leibniz-alternating-series.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.leibniz-alternating-series.html">
+<link rel="alternate" hreflang="x-default" href="thm.leibniz-alternating-series.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="项单调趋于零的交错级数收敛，且余项不超过首个舍去项（Leibniz alternating series test） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设实数列 (bn)n≥1 单调不增且 bn→0 。则交错级数 ∑n=1^∞(-1)^n-1bn 收敛。记其和为 S ，部分和为 SN ，则对每个 N≥1 有 lvert S-SNrvert≤ bN+1. · English: Leibniz alternating series test">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.leibniz-alternating-series.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.leibniz-alternating-series.html#concept","name":"交错级数的 Leibniz 判别法","alternateName":"Leibniz alternating series test","description":"设实数列 (bn)n≥1 单调不增且 bn→0 。则交错级数 ∑n=1^∞(-1)^n-1bn 收敛。记其和为 S ，部分和为 SN ，则对每个 N≥1 有 lvert S-SNrvert≤ bN+1.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.leibniz-alternating-series.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 交错级数, Leibniz 判别法, 余项估计"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"数项级数的敛散性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html"},{"@type":"ListItem","position":4,"name":"交错级数的 Leibniz 判别法","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.leibniz-alternating-series.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">交错级数的 Leibniz 判别法</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.leibniz-alternating-series.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>交错级数的 Leibniz 判别法<span class="en" lang="en">Leibniz alternating series test</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.leibniz-alternating-series">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.leibniz-alternating-series.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">项单调趋于零的交错级数收敛，且余项不超过首个舍去项</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 32</li><li>数学分析</li><li>数项级数的敛散性</li></ul>
+    <p class="idline"><code>thm.leibniz-alternating-series</code> · 定理 · 交错级数 · Leibniz 判别法 · 余项估计</p>
+    <p class="aka"><span class="aka-k">又称</span>Leibniz alternating series test</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列 <span class="mx">$(b_n)_{n\ge1}$</span> 单调不增且 <span class="mx">$b_n\to0$</span>。则交错<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">级数</a> <span class="mx">$\sum_{n=1}^{\infty}(-1)^{n-1}b_n$</span> 收敛。记其和为 <span class="mx">$S$</span>，部分和为 <span class="mx">$S_N$</span>，则对每个 <span class="mx">$N\ge1$</span> 有</p><div class="mx mx-d">$$\lvert S-S_N\rvert\le b_{N+1}.$$</div>
+  </section>
+
+  
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let the real sequence <span class="mx">$(b_n)_{n\ge1}$</span> be nonincreasing with <span class="mx">$b_n\to0$</span>. Then the alternating series <span class="mx">$\sum_{n=1}^{\infty}(-1)^{n-1}b_n$</span> converges. If <span class="mx">$S$</span> denotes its sum and <span class="mx">$S_N$</span> its partial sums, then for every <span class="mx">$N\ge1$</span></p><div class="mx mx-d">$$\lvert S-S_N\rvert\le b_{N+1}.$$</div></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.abel-alternating-harmonic">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="plus">+</span> <a href="thm.power-series-analytic.html">幂级数的逐项运算</a> <span class="plus">+</span> <a href="prop.log-properties.html">实对数的乘积公式与导数</a> <span class="plus">+</span> <a href="def.log-function.html">对数函数与 e</a> <span class="plus">+</span> <a href="prop.exp-properties.html">指数函数的加法公式与复导数</a> <span class="plus">+</span> <a href="thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <span class="plus">+</span> <a href="thm.abel-endpoint.html">Abel 第二定理</a> <span class="arrow">⟹</span> <a href="cor.abel-alternating-harmonic.html">交错调和级数的和</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.abel-alternating-harmonic.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先在内部逐项积分，再取左极限</div>
+<div data-conclusion="cor.abel-alternating-harmonic"><strong>结论</strong><div lang="zh-CN"><p>交错调和<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">级数收敛</a>，并且</p><div class="mx mx-d" data-mg-linked-tex="\href{thm.leibniz-alternating-series.html}{\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}n}=\href{def.log-function.html}{\log 2}." data-mg-part-links="[{&quot;href&quot;:&quot;thm.leibniz-alternating-series.html&quot;,&quot;target&quot;:&quot;thm.leibniz-alternating-series&quot;},{&quot;href&quot;:&quot;def.log-function.html&quot;,&quot;target&quot;:&quot;def.log-function&quot;}]">$$\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}n=\log 2.$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="cor.archimedean-epsilon" href="cor.archimedean-epsilon.html" title="Archimedes 的 ε 形式与取整">Archimedes 性质</a>，<span class="mx">$1/n$</span> 单调趋于零，故交错调和级数由 <a class="pn-xlink" data-xlink="thm.leibniz-alternating-series" href="thm.leibniz-alternating-series.html" title="交错级数的 Leibniz 判别法">交错级数的 Leibniz 判别法</a> 收敛。在 <span class="mx">$0\le x&lt;1$</span> 时，把<a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a> <a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数"><span class="mx">$\sum_{k\ge0}(-t)^k=1/(1+t)$</span></a> 从零到 <span class="mx">$x$</span> <a class="pn-xlink" data-xlink="thm.power-series-analytic" href="thm.power-series-analytic.html" title="幂级数的逐项运算">逐项积分</a>。几何级数恰在 <span class="mx">$|t|&lt;1$</span> 收敛，所以由 <a class="pn-xlink" data-xlink="thm.power-series-analytic" href="thm.power-series-analytic.html" title="幂级数的逐项运算">幂级数的逐项运算</a> 积分级数的<a class="pn-xlink" data-xlink="thm.convergence-radius" href="thm.convergence-radius.html" title="收敛半径">收敛半径</a>仍为一，且</p><div class="mx mx-d" data-mg-linked-tex="\href{def.power-series.html}{\sum_{n\ge1}(-1)^{n-1}x^n/n}=\href{def.riemann-integrable.html}{\int_0^x\frac{dt}{1+t}}=\href{def.log-function.html}{\log(1+x)}." data-mg-part-links="[{&quot;href&quot;:&quot;def.power-series.html&quot;,&quot;target&quot;:&quot;def.power-series&quot;},{&quot;href&quot;:&quot;def.riemann-integrable.html&quot;,&quot;target&quot;:&quot;def.riemann-integrable&quot;},{&quot;href&quot;:&quot;def.log-function.html&quot;,&quot;target&quot;:&quot;def.log-function&quot;}]">$$\sum_{n\ge1}(-1)^{n-1}x^n/n=\int_0^x\frac{dt}{1+t}=\log(1+x).$$</div><p>末式中，<span class="mx">$\log(1+t)$</span> 的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">差商</a>就是对数在 <span class="mx">$1+t$</span> 处的差商，由 <a class="pn-xlink" data-xlink="prop.log-properties" href="prop.log-properties.html" title="实对数的乘积公式与导数">实对数的乘积公式与导数</a> 知其导数为 <span class="mx">$1/(1+t)$</span>。被积函数是上面<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>的几何级数的和，逐项积分定理已给出<a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.html" title="Riemann 可积">可积性</a>。再由 <a class="pn-xlink" data-xlink="prop.exp-properties" href="prop.exp-properties.html" title="指数函数的加法公式与复导数">指数函数的加法公式与复导数</a> 的 <a class="pn-xlink" data-xlink="prop.exp-properties" href="prop.exp-properties.html" title="指数函数的加法公式与复导数"><span class="mx">$\exp 0=1$</span></a> 与 <a class="pn-xlink" data-xlink="def.log-function" href="def.log-function.html" title="对数函数与 e">对数函数与 e</a> 得 <a class="pn-xlink" data-xlink="def.log-function" href="def.log-function.html" title="对数函数与 e"><span class="mx">$\log 1=0$</span></a>，故可用 <a class="pn-xlink" data-xlink="thm.ftc-riemann-part2" href="thm.ftc-riemann-part2.html" title="Newton–Leibniz 公式">Newton–Leibniz 公式</a>。令 <a class="pn-xlink" data-xlink="def.function-limit-onesided" href="def.function-limit-onesided.html" title="单侧极限"><span class="mx">$x\to1^-$</span></a>，左侧由 <a class="pn-xlink" data-xlink="thm.abel-endpoint" href="thm.abel-endpoint.html" title="Abel 第二定理">Abel 第二定理</a> 趋于端点级数之和，右侧由<a class="pn-xlink" data-xlink="prop.log-properties" href="prop.log-properties.html" title="实对数的乘积公式与导数">对数的连续性</a>趋于 <span class="mx">$\log 2$</span>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.leibniz-alternating-series">
+  <div class="edge-line"><span class="edge-head"><a href="thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><a class="edge-perma" href="../proofs/imp.leibniz-alternating-series.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用 Dirichlet 判别法证明收敛，再将余项两两配对</div>
+<div data-conclusion="thm.leibniz-alternating-series"><strong>结论</strong><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>列 <span class="mx">$(b_n)_{n\ge1}$</span> 单调不增且 <span class="mx">$b_n\to0$</span>。则交错<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">级数</a> <span class="mx">$\sum_{n=1}^{\infty}(-1)^{n-1}b_n$</span> 收敛。记其和为 <span class="mx">$S$</span>，部分和为 <span class="mx">$S_N$</span>，则对每个 <span class="mx">$N\ge1$</span> 有</p><div class="mx mx-d">$$\lvert S-S_N\rvert\le b_{N+1}.$$</div></div></div>
+  <div class="proof"><p>数列 <span class="mx">$c_n=(-1)^{n-1}$</span> 的部分和只取 <span class="mx">$0$</span> 与 <span class="mx">$1$</span>，因而有界；<span class="mx">$(b_n)$</span> 单调且趋于零。由 <a class="pn-xlink" data-xlink="thm.abel-dirichlet-series" href="thm.abel-dirichlet-series.html" title="Abel–Dirichlet 判别法">Abel–Dirichlet 判别法</a> 的 Dirichlet 判别法，<span class="mx">$\sum c_nb_n$</span> 收敛。</p><p>固定 <span class="mx">$N$</span>。对 <span class="mx">$m\ge1$</span> 令</p><div class="mx mx-d">$$T_m=(-1)^{N}\bigl(S_{N+2m}-S_N\bigr)=\sum_{j=1}^{2m}(-1)^{j-1}b_{N+j}.$$</div><p>两两分组 <span class="mx">$T_m=\sum_{i=1}^{m}\bigl(b_{N+2i-1}-b_{N+2i}\bigr)\ge0$</span>。另一种分组给出</p><div class="mx mx-d">$$T_m=b_{N+1}-\sum_{i=1}^{m-1}\bigl(b_{N+2i}-b_{N+2i+1}\bigr)-b_{N+2m}\le b_{N+1},$$</div><p>这里用到 <span class="mx">$(b_n)$</span> 单调不增且趋于零，故 <span class="mx">$b_n\ge0$</span>。令 <span class="mx">$m\to\infty$</span> 即得 <span class="mx">$\lvert S-S_N\rvert\le b_{N+1}$</span>。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.sequence-limit-to-leibniz-alternating-series">
+  <div class="edge-line"><span class="edge-head"><a href="def.sequence-limit.html">数列极限</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交错项的振幅必须趋于零，这使相邻部分和之差趋于零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.series-leibniz-alternating-series">
+  <div class="edge-line"><span class="edge-head"><a href="def.series.html">级数收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交错级数的和是部分和的共同极限，余项估计比较该极限与截断到指定项的部分和。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudin, Principles of Mathematical Analysis, Ch. 3</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.bernoulli-number.html">伯努利数</a><span class="lay">layer 9</span></li><li><a href="prop.bernoulli-identities.html">Bernoulli 数的生成函数与多项式恒等式</a><span class="lay">layer 15</span></li><li><a href="def.infinite-product.html">无穷乘积的收敛</a><span class="lay">layer 20</span></li><li><a href="def.absolute-convergence.html">绝对收敛</a><span class="lay">layer 22</span></li><li><a href="def.series-positive-negative-part.html">级数的正部与负部</a><span class="lay">layer 22</span></li><li><a href="thm.series-grouping.html">收敛级数的加括号定理</a><span class="lay">layer 22</span></li><li><a href="def.conditional-convergence.html">条件收敛</a><span class="lay">layer 23</span></li><li><a href="def.infinite-product-complex.html">复数无穷乘积的收敛</a><span class="lay">layer 23</span></li><li><a href="thm.product-necessary.html">无穷乘积收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="thm.series-linearity.html">收敛级数的线性组合</a><span class="lay">layer 23</span></li><li><a href="thm.series-term-zero.html">级数收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="prop.root-test-infinitely-often.html">根值判别法的发散准则（无穷多项）</a><span class="lay">layer 24</span></li><li><a href="thm.geometric-series.html">几何级数</a><span class="lay">layer 24</span></li><li><a href="thm.comparison-test.html">比较判别法</a><span class="lay">layer 26</span></li><li><a href="prop.ratio-comparison-test.html">比值比较判别法</a><span class="lay">layer 27</span></li><li><a href="prop.ratio-test-eventual.html">比值判别法（最终控制与上下极限形式）</a><span class="lay">layer 27</span></li><li><a href="thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a><span class="lay">layer 27</span></li><li><a href="thm.cauchy-condensation.html">Cauchy 凝聚判别法</a><span class="lay">layer 27</span></li><li><a href="thm.kummer.html">Kummer 判别法</a><span class="lay">layer 27</span></li><li><a href="thm.root-test.html">根值判别法</a><span class="lay">layer 27</span></li><li><a href="thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a><span class="lay">layer 28</span></li><li><a href="thm.p-series.html">p-级数</a><span class="lay">layer 28</span></li><li><a href="thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.ratio-test.html">比值判别法（d'Alembert）</a><span class="lay">layer 29</span></li><li><a href="thm.riemann-rearrangement.html">Riemann 重排定理</a><span class="lay">layer 29</span></li><li><a href="lem.abel-summation.html">Abel 求和（分部求和）</a><span class="lay">layer 30</span></li><li><a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a><span class="lay">layer 30</span></li><li><a href="lem.abel-inequality.html">Abel 不等式</a><span class="lay">layer 31</span></li><li><a href="thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.integral-test.html">积分判别法</a><span class="lay">layer 31</span></li><li><a href="thm.rearrangement.html">重排不变性</a><span class="lay">layer 31</span></li><li><a href="thm.series-product.html">Cauchy 乘积</a><span class="lay">layer 31</span></li><li><a href="thm.euler-maclaurin.html">欧拉–麦克劳林公式</a><span class="lay">layer 33</span></li><li><a href="prop.log-quadratic-series-criterion.html">对数二次判据</a><span class="lay">layer 35</span></li><li><a href="thm.bertrand-test.html">贝特朗判别法（Bertrand）</a><span class="lay">layer 35</span></li><li><a href="thm.product-log.html">正项无穷乘积的对数判据</a><span class="lay">layer 35</span></li><li><a href="thm.raabe-test.html">拉阿伯判别法（Raabe）</a><span class="lay">layer 35</span></li><li><a href="thm.gauss-test.html">Gauss 判别法</a><span class="lay">layer 36</span></li><li><a href="thm.positive-product.html">非负增量无穷乘积判据</a><span class="lay">layer 36</span></li><li><a href="thm.series-square-and-product-equiconvergence.html">平方项级数与无穷乘积同敛散</a><span class="lay">layer 36</span></li><li><a href="cor.gauss-test-ratio-limit.html">带首项常数的 Gauss 判别法</a><span class="lay">layer 37</span></li><li><a href="thm.infinite-product-absolute-convergence.html">无穷乘积的绝对收敛充分判据</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.leibniz-alternating-series">在星图里打开「交错级数的 Leibniz 判别法」</a>　·　
+      <a href="../browse/analysis.series.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.leibniz-alternating-series.md">Markdown 原文</a>　·　
+      <a href="thm.leibniz-alternating-series.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.leibniz-alternating-series</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

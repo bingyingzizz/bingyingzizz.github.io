@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正则闭浸入定义包含普通闭浸入条件 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正则闭浸入 + 闭浸入 ⟹ 正则闭浸入是闭浸入。按 def.regular-closed-immersion，正则闭浸入首先要求 i 为概形的闭浸入，再附加局部核理想由正则序列生成的条件。去掉后一个附加条件仍满足 def.closed-immersion 的两条条件。这也适用于空源…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.q19-regular-closed-is-closed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analytic.adic.html#proofs">adic 空间</a><span class="sep">›</span><span aria-current="page">imp.q19-regular-closed-is-closed</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.q19-regular-closed-is-closed</code></p>
+  <h1>正则闭浸入定义包含普通闭浸入条件</h1>
+  <p class="pf-rel big"><a href="../nodes/def.regular-closed-immersion.html">正则闭浸入</a> <span class="op">+</span> <a href="../nodes/def.closed-immersion.html">闭浸入</a> <span class="op">⟹</span> <a href="../nodes/prop.regular-closed-immersion-is-closed.html">正则闭浸入是闭浸入</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.regular-closed-immersion.html">正则闭浸入</a> <span class="an-en" lang="en">Regular closed immersions</span> <code>def.regular-closed-immersion</code>
+  <div class="an-stm"><p>设 <span class="mx">$i:Z\hookrightarrow X$</span> 是<a class="pn-xlink" data-xlink="def.scheme" href="../nodes/def.scheme.html" title="概形">概形</a>的<a class="pn-xlink" data-xlink="def.closed-immersion" href="../nodes/def.closed-immersion.html" title="闭浸入">闭浸入</a>。由 <a class="pn-xlink" data-xlink="prop.closed-immersion-affine" href="../nodes/prop.closed-immersion-affine.html" title="闭浸入的仿射判据">闭浸入的仿射判据</a>，<span class="mx">$X$</span> 有仿射开覆盖，每片逆像仍是仿射概形，且相应含幺环之间的<a class="pn-xlink" data-xlink="def.ring-hom" href="../nodes/def.ring-hom.html" title="环同态">环同态</a> <span class="mx">$R\twoheadrightarrow A$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">满射</a>。记 <span class="mx">$\mathcal I$</span> 为定义理想层。若 <span class="mx">$Z$</span> 每一点附近有这样的环境仿射开片，使核理想 <span class="mx">$I$</span> 由 <span class="mx">$R$</span> 中的<a class="pn-xlink" data-xlink="def.regular-sequence" href="../nodes/def.regular-sequence.html" title="正则序列">正则序列</a>生成，则称 <span class="mx">$i$</span> 为正则闭浸入。若局部生成序列可取固定长度 <span class="mx">$c$</span>，称其正则余维为 <span class="mx">$c$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.closed-immersion.html">闭浸入</a> <span class="an-en" lang="en">Closed immersions of schemes</span> <code>def.closed-immersion</code>
+  <div class="an-stm"><p>设 <span class="mx">$i:Z\to Y$</span> 是<a class="pn-xlink" data-xlink="def.scheme" href="../nodes/def.scheme.html" title="概形">概形态射</a>。若它满足下列两条，就称 <span class="mx">$i$</span> 为<strong>闭浸入</strong>。</p><ul><li>底层<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续映射</a>是从 <span class="mx">$Z$</span> 到 <span class="mx">$Y$</span> 的某个<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭子集</a>的<a class="pn-xlink" data-xlink="def.homeomorphism" href="../nodes/def.homeomorphism.html" title="同胚">同胚</a>。</li><li><a class="pn-xlink" data-xlink="def.ringed-space" href="../nodes/def.ringed-space.html" title="环空间">结构层</a>映射 <span class="mx">$\mathcal O_Y\to i_*\mathcal O_Z$</span> 在 <span class="mx">$Y$</span> 的每一点处诱导<a class="pn-xlink" data-xlink="def.stalk" href="../nodes/def.stalk.html" title="茎与芽">茎</a>的<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.regular-closed-immersion-is-closed.html">正则闭浸入是闭浸入</a> <span class="an-en" lang="en">The ordinary closed immersion condition for a regular closed immersion</span> <code>prop.regular-closed-immersion-is-closed</code>
+  <div class="an-stm"><div data-conclusion="prop.regular-closed-immersion-is-closed"><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.regular-closed-immersion" href="../nodes/def.regular-closed-immersion.html" title="正则闭浸入">正则闭浸入</a> <span class="mx">$i:Z\hookrightarrow X$</span> 都是概形的<a class="pn-xlink" data-xlink="def.closed-immersion" href="../nodes/def.closed-immersion.html" title="闭浸入">闭浸入</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.regular-closed-immersion-is-closed"><strong>Conclusion</strong><div lang="en"><p>Every <a class="pn-xlink" data-xlink="def.regular-closed-immersion" href="../nodes/def.regular-closed-immersion.en.html" title="Regular closed immersion">regular closed immersion</a> <span class="mx">$i:Z\hookrightarrow X$</span> is a <a class="pn-xlink" data-xlink="def.closed-immersion" href="../nodes/def.closed-immersion.en.html" title="Closed immersion">closed immersion</a> of schemes.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>The definition of a regular closed immersion includes the ordinary closed immersion conditions</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.regular-closed-immersion" href="../nodes/def.regular-closed-immersion.en.html" title="Regular closed immersion">Regular closed immersion</a>, a regular closed immersion first requires <span class="mx">$i$</span> to be a closed immersion of schemes, with the additional condition that the local kernel ideal be generated by a <a class="pn-xlink" data-xlink="def.regular-sequence" href="../nodes/def.regular-sequence.en.html" title="Regular sequence">regular sequence</a>. Dropping this latter condition leaves the two conditions of <a class="pn-xlink" data-xlink="def.closed-immersion" href="../nodes/def.closed-immersion.en.html" title="Closed immersion">Closed immersion</a>. This applies also to an empty source scheme or codimension zero; not every closed immersion is required to be regular.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.regular-closed-immersion" href="../nodes/def.regular-closed-immersion.html" title="正则闭浸入">正则闭浸入</a>，<a class="pn-xlink" data-xlink="def.regular-closed-immersion" href="../nodes/def.regular-closed-immersion.html" title="正则闭浸入">正则闭浸入</a>首先要求 <span class="mx">$i$</span> 为概形的<a class="pn-xlink" data-xlink="def.closed-immersion" href="../nodes/def.closed-immersion.html" title="闭浸入">闭浸入</a>，再附加局部核理想由<a class="pn-xlink" data-xlink="def.regular-sequence" href="../nodes/def.regular-sequence.html" title="正则序列">正则序列</a>生成的条件。去掉后一个附加条件仍满足 <a class="pn-xlink" data-xlink="def.closed-immersion" href="../nodes/def.closed-immersion.html" title="闭浸入">闭浸入</a> 的两条条件。这也适用于空源概形或余维零情形；并不要求所有闭浸入都正则。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.q19-regular-closed-is-closed">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.regular-closed-immersion-is-closed.html#e-imp.q19-regular-closed-is-closed">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analytic.adic.html#proofs">adic 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.q19-regular-closed-is-closed.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

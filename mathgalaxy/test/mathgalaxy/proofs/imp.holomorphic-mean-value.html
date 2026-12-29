@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在圆心处参数化 Cauchy 积分公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy 积分公式 ⟹ 全纯函数的平均值公式。f 在包含闭圆盘 B(z0,r) 的开集上全纯。对圆心用 Cauchy 积分公式，积分路径取正向圆周 ζ=z0+re^iθ ， 0≤θ≤2π ，此时 mathrm dζ=ire^iθ mathrm dθ ，故 f(z0)=frac1…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.holomorphic-mean-value.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">imp.holomorphic-mean-value</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.holomorphic-mean-value</code></p>
+  <h1>在圆心处参数化 Cauchy 积分公式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">⟹</span> <a href="../nodes/prop.holomorphic-mean-value.html">全纯函数的平均值公式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="an-en" lang="en">Cauchy Integral Formula</span> <code>thm.cauchy-integral-formula</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">全纯函数</a>在内部一点的值可由边界上的函数值通过<a class="pn-xlink" data-xlink="def.contour-integral" href="../nodes/def.contour-integral.html" title="复围道积分">围道积分</a>恢复。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.holomorphic-mean-value.html">全纯函数的平均值公式</a> <span class="an-en" lang="en">The value of a holomorphic function at the center equals its average over the circle</span> <code>prop.holomorphic-mean-value</code>
+  <div class="an-stm"><div data-conclusion="prop.holomorphic-mean-value"><div lang="zh-CN"><p>设 <span class="mx">$f$</span> 在<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U\subseteq\mathbb C$</span> 上<a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">全纯</a>，<span class="mx">$r&gt;0$</span>，闭圆盘 <span class="mx">$\overline{B(z_0,r)}$</span> 包含于 <span class="mx">$U$</span>。则</p><div class="mx mx-d">$$f(z_0)=\frac1{2\pi}\int_0^{2\pi}f(z_0+re^{i\theta})\,\mathrm d\theta.$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.holomorphic-mean-value"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$f$</span> be <a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.en.html" title="Holomorphic Function">holomorphic</a> on an <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open set</a> <span class="mx">$U\subseteq\mathbb C$</span>, with <span class="mx">$r&gt;0$</span>, and suppose the closed disk <span class="mx">$\overline{B(z_0,r)}$</span> lies in <span class="mx">$U$</span>. Then</p><div class="mx mx-d">$$f(z_0)=\frac1{2\pi}\int_0^{2\pi}f(z_0+re^{i\theta})\,\mathrm d\theta.$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Parametrize Cauchy&#39;s integral formula at the center of the disk</h3><div class="proof" lang="en"><p>The function <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.en.html" title="Holomorphic Function">holomorphic</a> in an <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open set</a> containing the closed disk <span class="mx">$\overline{B(z_0,r)}$</span>. Apply <a class="pn-xlink" data-xlink="thm.cauchy-integral-formula" href="../nodes/thm.cauchy-integral-formula.en.html" title="Cauchy Integral Formula">Cauchy&#39;s integral formula</a> at its center, taking the positively oriented circle <span class="mx">$\zeta=z_0+re^{i\theta}$</span> with <span class="mx">$0\le\theta\le2\pi$</span>. Then <span class="mx">$\mathrm d\zeta=ire^{i\theta}\,\mathrm d\theta$</span>, so</p><div class="mx mx-d">$$f(z_0)=\frac1{2\pi i}\int_0^{2\pi}\frac{f(z_0+re^{i\theta})}{re^{i\theta}}\,ire^{i\theta}\,\mathrm d\theta=\frac1{2\pi}\int_0^{2\pi}f(z_0+re^{i\theta})\,\mathrm d\theta.$$</div></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$f$</span> 在包含闭圆盘 <span class="mx">$\overline{B(z_0,r)}$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>上<a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">全纯</a>。对圆心用 <a class="pn-xlink" data-xlink="thm.cauchy-integral-formula" href="../nodes/thm.cauchy-integral-formula.html" title="Cauchy 积分公式">Cauchy 积分公式</a>，积分路径取正向圆周 <span class="mx">$\zeta=z_0+re^{i\theta}$</span>，<span class="mx">$0\le\theta\le2\pi$</span>，此时 <span class="mx">$\mathrm d\zeta=ire^{i\theta}\,\mathrm d\theta$</span>，故</p><div class="mx mx-d">$$f(z_0)=\frac1{2\pi i}\int_0^{2\pi}\frac{f(z_0+re^{i\theta})}{re^{i\theta}}\,ire^{i\theta}\,\mathrm d\theta=\frac1{2\pi}\int_0^{2\pi}f(z_0+re^{i\theta})\,\mathrm d\theta.$$</div></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.holomorphic-mean-value">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.holomorphic-mean-value.html#e-imp.holomorphic-mean-value">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.holomorphic-mean-value.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

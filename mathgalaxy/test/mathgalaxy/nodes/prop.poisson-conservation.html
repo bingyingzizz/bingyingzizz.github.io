@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沿 Hamilton 轨道的守恒判据（A criterion for conservation along Hamiltonian trajectories） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f 为辛流形上的光滑函数。对自治 Hamilton 函数 H ，沿 XH 的任一积分曲线 γ 有 (mathrm d)/(mathrm dt)f(γ(t))={f,H}(γ(t)). 故 f 在所有这些轨道上守恒当且仅当 {f,H}=0 。特别地，反对称性保证 H 自身守恒。若 Xf 生成保持 H 的局部对称… · English: A criterion for conservation along Hamiltonian trajectories">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poisson-conservation.html">
+<link rel="alternate" type="text/markdown" href="prop.poisson-conservation.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.poisson-conservation.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.poisson-conservation.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.poisson-conservation.html">
+<link rel="alternate" hreflang="x-default" href="prop.poisson-conservation.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="沿 Hamilton 轨道的守恒判据（A criterion for conservation along Hamiltonian trajectories） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f 为辛流形上的光滑函数。对自治 Hamilton 函数 H ，沿 XH 的任一积分曲线 γ 有 (mathrm d)/(mathrm dt)f(γ(t))={f,H}(γ(t)). 故 f 在所有这些轨道上守恒当且仅当 {f,H}=0 。特别地，反对称性保证 H 自身守恒。若 Xf 生成保持 H 的局部对称… · English: A criterion for conservation along Hamiltonian trajectories">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poisson-conservation.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poisson-conservation.html#concept","name":"Poisson 括号与守恒量","alternateName":"A criterion for conservation along Hamiltonian trajectories","description":"设 f 为辛流形上的光滑函数。对自治 Hamilton 函数 H ，沿 XH 的任一积分曲线 γ 有 (mathrm d)/(mathrm dt)f(γ(t))={f,H}(γ(t)). 故 f 在所有这些轨道上守恒当且仅当 {f,H}=0 。特别地，反对称性保证 H 自身守恒。若 Xf 生成保持 H 的局部对称…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poisson-conservation.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"Poisson 括号, 守恒量"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"辛流形与 Hamilton 力学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.symplectic.html"},{"@type":"ListItem","position":4,"name":"Poisson 括号与守恒量","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poisson-conservation.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.symplectic.html">辛流形与 Hamilton 力学</a><span class="sep">›</span><span aria-current="page">Poisson 括号与守恒量</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.poisson-conservation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Poisson 括号与守恒量<span class="en" lang="en">A criterion for conservation along Hamiltonian trajectories</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.poisson-conservation">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.poisson-conservation.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">沿 Hamilton 轨道的守恒判据</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 45</li><li>微分几何</li><li>辛流形与 Hamilton 力学</li></ul>
+    <p class="idline"><code>prop.poisson-conservation</code> · Poisson 括号 · 守恒量</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$f$</span> 为<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛流形</a>上的光滑函数。对自治 Hamilton 函数 <span class="mx">$H$</span>，沿 <a class="pn-xlink" data-xlink="def.hamiltonian-vector-field" href="def.hamiltonian-vector-field.html" title="Hamilton 向量场"><span class="mx">$X_H$</span></a> 的任一<a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.html" title="积分曲线">积分曲线</a> <span class="mx">$\gamma$</span> 有</p><div class="mx mx-d">$$\frac{\mathrm d}{\mathrm dt}f(\gamma(t))=\{f,H\}(\gamma(t)).$$</div><p>故 <span class="mx">$f$</span> 在所有这些轨道上守恒当且仅当 <a class="pn-xlink" data-xlink="def.poisson-bracket" href="def.poisson-bracket.html" title="Poisson 括号"><span class="mx">$\{f,H\}=0$</span></a>。特别地，反对称性保证 <span class="mx">$H$</span> 自身守恒。若 <span class="mx">$X_f$</span> 生成保持 <span class="mx">$H$</span> 的局部对称，则 <span class="mx">$X_f(H)=\{H,f\}=0$</span>，也就得到 <span class="mx">$f$</span> 守恒。</p>
+  </section>
+
+  
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$f$</span> be a smooth function on a symplectic manifold. For an autonomous Hamiltonian function <span class="mx">$H$</span>, along any integral curve <span class="mx">$\gamma$</span> of <a class="pn-xlink" data-xlink="def.hamiltonian-vector-field" href="def.hamiltonian-vector-field.en.html" title="Hamiltonian Vector Field"><span class="mx">$X_H$</span></a> we have</p><div class="mx mx-d">$$\frac{\mathrm d}{\mathrm dt}f(\gamma(t))=\{f,H\}(\gamma(t)).$$</div><p>Hence <span class="mx">$f$</span> is conserved along all these trajectories if and only if <a class="pn-xlink" data-xlink="def.poisson-bracket" href="def.poisson-bracket.en.html" title="Poisson Bracket"><span class="mx">$\{f,H\}=0$</span></a>. In particular, antisymmetry guarantees that <span class="mx">$H$</span> itself is conserved. If <span class="mx">$X_f$</span> generates a local symmetry preserving <span class="mx">$H$</span>, then <span class="mx">$X_f(H)=\{H,f\}=0$</span>, which also yields conservation of <span class="mx">$f$</span>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.poisson-conservation">
+  <div class="edge-line"><span class="edge-head"><a href="def.poisson-bracket.html">Poisson 括号</a>、<a href="thm.flow-local.html">局部流</a>、<a href="thm.mvt.html">Lagrange 中值定理</a>、<a href="prop.differential-chain-rule.html">切映射的链式法则</a>、<a href="prop.hamilton-flow.html">Hamilton 方程与 Liouville 定理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.poisson-conservation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">沿积分曲线求导并交换括号次序</div>
+<div data-conclusion="prop.poisson-conservation"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f$</span> 为<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛流形</a>上的光滑函数。对自治 Hamilton 函数 <span class="mx">$H$</span>，沿 <a class="pn-xlink" data-xlink="def.hamiltonian-vector-field" href="def.hamiltonian-vector-field.html" title="Hamilton 向量场"><span class="mx">$X_H$</span></a> 的任一<a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.html" title="积分曲线">积分曲线</a> <span class="mx">$\gamma$</span> 有</p><div class="mx mx-d">$$\frac{\mathrm d}{\mathrm dt}f(\gamma(t))=\{f,H\}(\gamma(t)).$$</div><p>故 <span class="mx">$f$</span> 在所有这些轨道上守恒当且仅当 <a class="pn-xlink" data-xlink="def.poisson-bracket" href="def.poisson-bracket.html" title="Poisson 括号"><span class="mx">$\{f,H\}=0$</span></a>。特别地，反对称性保证 <span class="mx">$H$</span> 自身守恒。若 <span class="mx">$X_f$</span> 生成保持 <span class="mx">$H$</span> 的局部对称，则 <span class="mx">$X_f(H)=\{H,f\}=0$</span>，也就得到 <span class="mx">$f$</span> 守恒。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.hamilton-flow" href="prop.hamilton-flow.html" title="Hamilton 方程与 Liouville 定理">Hamilton 方程与 Liouville 定理</a>，给定 <span class="mx">$H$</span> 唯一确定光滑向量场 <span class="mx">$X_H$</span>。沿每条<a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.html" title="积分曲线">积分曲线</a>，由 <a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">切映射的链式法则</a>，复合函数的导数就是 <span class="mx">$X_H(f)=\{f,H\}$</span> 在该点的值。导数恒零时，由<a class="pn-xlink" data-xlink="thm.mvt" href="thm.mvt.html" title="Lagrange 中值定理">中值定理</a>得函数沿曲线为常数。反之，每点都有经过它的局部积分曲线，故沿所有轨道守恒迫使括号处处为零。<a class="pn-xlink" data-xlink="def.symplectic-manifold" href="def.symplectic-manifold.html" title="辛流形">辛形式</a>的反对称性给出 <span class="mx">$\{H,H\}=0$</span> 和 <span class="mx">$\{f,H\}=-\{H,f\}$</span>，故 <span class="mx">$H$</span> 自身守恒。若 <span class="mx">$X_f$</span> 的<a class="pn-xlink" data-xlink="thm.flow-local" href="thm.flow-local.html" title="局部流">局部流</a>保持 <span class="mx">$H$</span>，在首式中互换 <span class="mx">$f$</span> 与 <span class="mx">$H$</span> 得 <span class="mx">$\{H,f\}=0$</span>，从而 <span class="mx">$\{f,H\}=0$</span>，即 <span class="mx">$f$</span> 守恒。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.poisson-conservation-poisson-bracket">
+  <div class="edge-line"><span class="edge-head"><a href="def.poisson-bracket.html">Poisson 括号</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把观测函数放在第一位、Hamilton 函数放在第二位，括号值给出沿轨道的变化率。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.poisson-conservation-hamiltonian-vector-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.hamiltonian-vector-field.html">Hamilton 向量场</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>轨道的速度由给定函数的 <a class="pn-xlink" data-xlink="def.hamiltonian-vector-field" href="def.hamiltonian-vector-field.html" title="Hamilton 向量场">Hamilton 向量场</a>决定，沿该场求导即可检查守恒。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.poisson-conservation-flow">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-curve.html">积分曲线</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>守恒指函数沿 <a class="pn-xlink" data-xlink="def.hamiltonian-vector-field" href="def.hamiltonian-vector-field.html" title="Hamilton 向量场">Hamilton 向量场</a>的每条<a class="pn-xlink" data-xlink="def.integral-curve" href="def.integral-curve.html" title="积分曲线">积分曲线</a>取常值。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>McDuff–Salamon, Introduction to Symplectic Topology, 3rd ed., §3.1, pp. 97–100</li><li>Ana Cannas da Silva, Lectures on Symplectic Geometry, Theorem 18.9</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">13 个</span></h2><ul class="sibs"><li><a href="def.symplectic-manifold.html">辛流形</a><span class="lay">layer 33</span></li><li><a href="def.hamiltonian-vector-field.html">Hamilton 向量场</a><span class="lay">layer 34</span></li><li><a href="def.lagrange-bracket.html">Lagrange 括号</a><span class="lay">layer 34</span></li><li><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a><span class="lay">layer 34</span></li><li><a href="def.poisson-bracket.html">Poisson 括号</a><span class="lay">layer 35</span></li><li><a href="prop.symplectic-volume.html">辛体积形式</a><span class="lay">layer 35</span></li><li><a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a><span class="lay">layer 40</span></li><li><a href="prop.lagrangian-graph.html">Lagrange 图判据</a><span class="lay">layer 41</span></li><li><a href="thm.darboux.html">Darboux 定理</a><span class="lay">layer 43</span></li><li><a href="prop.hamilton-flow.html">Hamilton 方程与 Liouville 定理</a><span class="lay">layer 44</span></li><li><a href="prop.poisson-laws.html">Poisson 括号的运算律</a><span class="lay">layer 45</span></li><li><a href="prop.lagrange-poisson-matrices.html">Lagrange 与 Poisson 括号矩阵</a><span class="lay">layer 46</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.poisson-conservation">在星图里打开「Poisson 括号与守恒量」</a>　·　
+      <a href="../browse/diffgeom.symplectic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.poisson-conservation.md">Markdown 原文</a>　·　
+      <a href="prop.poisson-conservation.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.poisson-conservation</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

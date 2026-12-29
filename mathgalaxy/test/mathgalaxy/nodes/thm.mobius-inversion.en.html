@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Möbius inversion · MathGalaxy</title>
+<meta name="description" content="Let f, g : ℕ^+ → ℂ . Then g(n) = ∑d mid n f(d) ∀ n ⟺ f(n) = ∑d mid n μ(d) g ((n)/(d)) ∀ n . The inversion formula thus recovers the original function from…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.html">
+<link rel="alternate" hreflang="en" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.en.html">
+<link rel="alternate" hreflang="x-default" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MathGalaxy">
+<meta property="og:title" content="Möbius inversion">
+<meta property="og:description" content="Let f, g : ℕ^+ → ℂ . Then g(n) = ∑d mid n f(d) ∀ n ⟺ f(n) = ∑d mid n μ(d) g ((n)/(d)) ∀ n . The inversion formula thus recovers the original function from…">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.en.html">
+<meta property="og:locale" content="en">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#6E8B3D">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.en.html#concept","name":"Möbius inversion","alternateName":"Möbius 反演","description":"Let f, g : ℕ^+ → ℂ . Then g(n) = ∑d mid n f(d) ∀ n ⟺ f(n) = ∑d mid n μ(d) g ((n)/(d)) ∀ n . The inversion formula thus recovers the original function from…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.en.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"}}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#6E8B3D">
+
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path">
+  <a href="../en/">MathGalaxy</a><span class="sep">›</span>
+  <a href="../all.html">All concepts</a><span class="sep">›</span>
+  <a href="../browse/#number">Number Theory</a><span class="sep">›</span>
+  <a href="../browse/number.functions.html">Arithmetic Functions and Distribution of Primes</a><span class="sep">›</span>
+  <span aria-current="page">Möbius inversion</span>
+  </span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><a class="ls-item" href="thm.mobius-inversion.html" hreflang="zh-CN" lang="zh-CN" data-lang-go="zh">中文</a><span class="ls-sep" aria-hidden="true">/</span><span class="ls-item" aria-current="true" lang="en">EN</span></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Möbius inversion<span class="en" lang="zh-CN">Möbius 反演</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.mobius-inversion">Open in the map <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.mobius-inversion.html" hreflang="zh-CN" lang="zh-CN">中文完整页</a>
+      <a class="np-alt" href="../en/">All English entries</a>
+    </p>
+    <ul class="facts">
+      <li>Theorem</li>
+      <li>layer 22</li>
+      <li>Number Theory</li>
+      <li>Arithmetic Functions and Distribution of Primes</li>
+    </ul>
+    <p class="idline"><code>thm.mobius-inversion</code></p>
+    <p class="status-note">Machine-drafted and pending author review. The Chinese text is authoritative.</p>
+  </header>
+
+  <section class="sec statement"><h2>Abstract</h2><p>Let <span class="mx">$f, g : \mathbb{N}^{+} \to \mathbb{C}$</span>. Then</p><div class="mx mx-d" data-mg-linked-tex="g(n) = \sum_{\href{def.divides.en.html}{d \mid n}} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \href{def.mobius-function.en.html}{\mu(d)}\, g\!\left(\frac{n}{d}\right) \quad \forall n ." data-mg-part-links="[{&quot;href&quot;:&quot;def.divides.en.html&quot;,&quot;target&quot;:&quot;def.divides&quot;},{&quot;href&quot;:&quot;def.mobius-function.en.html&quot;,&quot;target&quot;:&quot;def.mobius-function&quot;}]">$$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$</div><p>The inversion formula thus recovers the original function from the sums of its values over all positive divisors. For example, by <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.en.html" title="Euler totient divisor sum">Euler totient divisor sum</a> we have <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.en.html" title="Euler totient divisor sum"><span class="mx">$\sum_{d\mid n}\varphi(d)=n$</span></a>, so</p><div class="mx mx-d">$$\varphi(n)=\sum_{d\mid n}\mu(d)\frac{n}{d}.$$</div><p>All sums here are finite; no interchange of <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series">infinite series</a> is involved.</p></section>
+  <section class="sec statement"><h2>Statement</h2><p>Let <span class="mx">$f, g : \mathbb{N}^{+} \to \mathbb{C}$</span>. Then</p><div class="mx mx-d" data-mg-linked-tex="g(n) = \sum_{\href{def.divides.en.html}{d \mid n}} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \href{def.mobius-function.en.html}{\mu(d)}\, g\!\left(\frac{n}{d}\right) \quad \forall n ." data-mg-part-links="[{&quot;href&quot;:&quot;def.divides.en.html&quot;,&quot;target&quot;:&quot;def.divides&quot;},{&quot;href&quot;:&quot;def.mobius-function.en.html&quot;,&quot;target&quot;:&quot;def.mobius-function&quot;}]">$$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$</div></section>
+  <section class="sec notes"><h2>Notes</h2><p>The inversion formula recovers a function from its sums over positive divisors. For example, by <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.en.html" title="Euler totient divisor sum">Euler totient divisor sum</a> we have <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.en.html" title="Euler totient divisor sum"><span class="mx">$\sum_{d\mid n}\varphi(d)=n$</span></a>, so</p><div class="mx mx-d">$$\varphi(n)=\sum_{d\mid n}\mu(d)\frac{n}{d}.$$</div><p>All sums here are finite; no interchange of <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series">infinite series</a> is involved.</p></section>
+
+
+
+  <section class="rel-sec"><h2>Relations and proofs</h2><details class="edge" id="e-dep.thm-mobius-inversion-divides"><summary>definition · divisibility used by Möbius inversion</summary><p><a href="def.divides.en.html">divisibility</a> used by <a href="thm.mobius-inversion.en.html">Möbius inversion</a></p><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><div class="proof" lang="en"><p>Both the forward sum and the inversion sum range over all positive divisors of the given positive integer.</p></div></details><details class="edge" id="e-dep.thm-mobius-inversion-mobius-function"><summary>definition · Möbius function used by Möbius inversion</summary><p><a href="def.mobius-function.en.html">Möbius function</a> used by <a href="thm.mobius-inversion.en.html">Möbius inversion</a></p><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><div class="proof" lang="en"><p>The inversion recovers the original function using the values of the Möbius function at the positive divisors as weights.</p></div></details><details class="edge" id="e-imp.nt-mobius-inversion"><summary>implication · Dirichlet convolution + sum of the Möbius function over divisors + Algebraic laws of Dirichlet convolution and multiplicativity ⇒ Möbius inversion</summary><p><a href="def.dirichlet-convolution.en.html">Dirichlet convolution</a> + <a href="thm.mu-sum.en.html">sum of the Möbius function over divisors</a> + <a href="prop.dirichlet-convolution-laws.en.html">Algebraic laws of Dirichlet convolution and multiplicativity</a> ⇒ <a href="thm.mobius-inversion.en.html">Möbius inversion</a></p><div data-conclusion="thm.mobius-inversion"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$f, g : \mathbb{N}^{+} \to \mathbb{C}$</span>. Then</p><div class="mx mx-d" data-mg-linked-tex="g(n) = \sum_{\href{def.divides.en.html}{d \mid n}} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \href{def.mobius-function.en.html}{\mu(d)}\, g\!\left(\frac{n}{d}\right) \quad \forall n ." data-mg-part-links="[{&quot;href&quot;:&quot;def.divides.en.html&quot;,&quot;target&quot;:&quot;def.divides&quot;},{&quot;href&quot;:&quot;def.mobius-function.en.html&quot;,&quot;target&quot;:&quot;def.mobius-function&quot;}]">$$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Inversion by reversing the sums so that only <span class="mx">$n/m=1$</span> survives in the inner sum</h3><div class="proof" lang="en"><p>In the notation of <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.en.html" title="Dirichlet convolution">Dirichlet convolution</a>, the left-hand identity is <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.en.html" title="Dirichlet convolution"><span class="mx">$g=\mathbf1*f$</span></a> and the right-hand identity is <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.en.html" title="Dirichlet convolution"><span class="mx">$f=\mu*g$</span></a>. By associativity from <a class="pn-xlink" data-xlink="prop.dirichlet-convolution-laws" href="prop.dirichlet-convolution-laws.en.html" title="Dirichlet convolution laws">Dirichlet convolution laws</a> and the identity in <a class="pn-xlink" data-xlink="thm.mu-sum" href="thm.mu-sum.en.html" title="sum of the Möbius function over divisors">sum of the Möbius function over divisors</a>, convolution with <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.en.html" title="Dirichlet convolution"><span class="mx">$\mathbf1$</span></a> and convolution with <a class="pn-xlink" data-xlink="def.mobius-function" href="def.mobius-function.en.html" title="Möbius function"><span class="mx">$\mu$</span></a> are inverse operations. Here is the term-by-term verification.</p><p>Suppose <span class="mx">$g(n) = \sum_{d \mid n} f(d)$</span> for every <span class="mx">$n$</span>. We must prove <span class="mx">$f(n) = \sum_{d\mid n}\mu(d)g(n/d)$</span>.</p><p>Substitution gives</p><div class="mx mx-d">$$\sum_{d\mid n}\mu(d)\,g\!\left(\frac{n}{d}\right) = \sum_{d\mid n}\mu(d)\sum_{e \mid (n/d)} f(e) .$$</div><p>Rename <span class="mx">$e$</span> as <span class="mx">$m$</span>. The divisibility condition is equivalent to <a class="pn-xlink" data-xlink="def.divides" href="def.divides.en.html" title="divisibility"><span class="mx">$dm\mid n$</span></a>, so reversing the order of finite summation gives</p><div class="mx mx-d">$$= \sum_{m \mid n} f(m)\sum_{d \mid (n/m)}\mu(d) .$$</div><p>By <a class="pn-xlink" data-xlink="thm.mu-sum" href="thm.mu-sum.en.html" title="sum of the Möbius function over divisors"><span class="mx">$\sum_{d\mid t}\mu(d) = [t = 1]$</span></a>, the inner sum is nonzero only for <span class="mx">$t = n/m = 1$</span>, when it equals <span class="mx">$1$</span>; otherwise it is <span class="mx">$0$</span>. Hence the full sum equals <span class="mx">$f(n)$</span>.</p><p>Conversely, suppose the inversion formula holds. Substitute it and write each divisor as <span class="mx">$e=dm$</span> to obtain</p><div class="mx mx-d">$$\sum_{e\mid n}f(e)=\sum_{e\mid n}\sum_{d\mid e}\mu(d)g(e/d)=\sum_{m\mid n}g(m)\sum_{d\mid n/m}\mu(d)=g(n).$$</div><p>Both directions use <a class="pn-xlink" data-xlink="thm.mu-sum" href="thm.mu-sum.en.html" title="sum of the Möbius function over divisors"><span class="mx">$\mu * \mathbf1 = \varepsilon$</span></a>.</p></div><a href="../proofs/imp.nt-mobius-inversion.html#english">Proof page</a></details><details class="edge" id="e-dep.sym-complex-thm-mobius-inversion"><summary>definition · complex numbers used by Möbius inversion</summary><p><a href="def.complex.en.html">complex numbers</a> used by <a href="thm.mobius-inversion.en.html">Möbius inversion</a></p><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><div class="proof" lang="en"><p>Apply divisor summation and inversion to complex-valued arithmetic functions.</p></div></details></section>
+  <section class="rel-sec sib-sec"><h2>Same cluster <span class="n">25</span></h2><ul class="sibs"><li><a href="def.divisor-function.html" hreflang="zh-CN">divisor functions</a></li><li><a href="def.mobius-function.html" hreflang="zh-CN">Möbius function</a></li><li><a href="def.dirichlet-character.html" hreflang="zh-CN">Dirichlet character</a></li><li><a href="def.dirichlet-convolution.html" hreflang="zh-CN">Dirichlet convolution</a></li><li><a href="def.multiplicative-function.html" hreflang="zh-CN">multiplicative function</a></li><li><a href="prop.dirichlet-convolution-laws.html" hreflang="zh-CN">Algebraic laws of Dirichlet convolution and multiplicativity</a></li><li><a href="prop.dirichlet-multiplicative.html" hreflang="zh-CN">Complete multiplicativity of Dirichlet characters</a></li><li><a href="prop.multiplicative-prime-powers.html" hreflang="zh-CN">Multiplicative functions determined by prime-power values</a></li><li><a href="thm.divisor-formula.html" hreflang="zh-CN">product formula for divisor functions</a></li><li><a href="thm.mu-sum.html" hreflang="zh-CN">sum of the Möbius function over divisors</a></li><li><a href="prop.legendre-factorial.html" hreflang="zh-CN">Legendre's formula: the exponent of a prime in a factorial</a></li><li><a href="lem.central-binomial-valuation.html" hreflang="zh-CN">prime exponents in the central binomial coefficient</a></li><li><a href="def.dirichlet-l-function.html" hreflang="zh-CN">Dirichlet L-function</a></li><li><a href="def.riemann-zeta.html" hreflang="zh-CN">Riemann zeta function</a></li><li><a href="def.von-mangoldt.html" hreflang="zh-CN">von Mangoldt function</a></li><li><a href="def.prime-counting.html" hreflang="zh-CN">prime counting functions</a></li><li><a href="lem.primorial-bound.html" hreflang="zh-CN">primorial bound</a></li><li><a href="lem.psi-theta-sum.html" hreflang="zh-CN">Chebyshev psi–theta relation</a></li><li><a href="prop.mangoldt-divisor-sum.html" hreflang="zh-CN">von Mangoldt divisor sums and factorials</a></li><li><a href="def.laplace-transform.html" hreflang="zh-CN">one-sided Laplace transform</a></li><li><a href="lem.psi-theta-asymptotic.html" hreflang="zh-CN">psi minus theta is little-o of x</a></li><li><a href="prop.dirichlet-euler-product.html" hreflang="zh-CN">Euler product for Dirichlet L-functions</a></li><li><a href="thm.bertrand.html" hreflang="zh-CN">Bertrand postulate</a></li><li><a href="thm.chebyshev-estimate.html" hreflang="zh-CN">Chebyshev estimate</a></li></ul></section>
+
+  <section class="sec jump">
+    <h2>Continue</h2>
+    <p>
+      <a href="../#n=thm.mobius-inversion">Open in the map</a>　·　
+      <a href="thm.mobius-inversion.html" hreflang="zh-CN">Full entry in Chinese</a>　·　
+      <a href="../all.html">All 3433 concepts</a>　·　
+      <a href="../en/">English overview</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
+     <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
+</footer>
+
+</body>
+</html>

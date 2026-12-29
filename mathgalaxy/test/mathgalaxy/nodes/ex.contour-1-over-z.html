@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单位圆上 \mathrm dz/z 的正向积分（contour integral of 1/z） · 数学星图 MathGalaxy</title>
+<meta name="description" content="取单位圆 γ(θ) = e^iθ （ 0 ≤ θ ≤ 2π ，逆时针）。则 ointγ (dz)/(z)=2π i. 由 def.winding-number，这个积分除以 2π i 就是绕数。一般分段光滑闭路的整数性见 prop.winding-integral。 限制到单位圆后， mathrm dz/z 的虚… · English: contour integral of 1/z">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.contour-1-over-z.html">
+<link rel="alternate" type="text/markdown" href="ex.contour-1-over-z.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="ex.contour-1-over-z.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="ex.contour-1-over-z.en.html">
+<link rel="alternate" hreflang="zh-CN" href="ex.contour-1-over-z.html">
+<link rel="alternate" hreflang="x-default" href="ex.contour-1-over-z.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="单位圆上 \mathrm dz/z 的正向积分（contour integral of 1/z） · 数学星图 MathGalaxy">
+<meta property="og:description" content="取单位圆 γ(θ) = e^iθ （ 0 ≤ θ ≤ 2π ，逆时针）。则 ointγ (dz)/(z)=2π i. 由 def.winding-number，这个积分除以 2π i 就是绕数。一般分段光滑闭路的整数性见 prop.winding-integral。 限制到单位圆后， mathrm dz/z 的虚… · English: contour integral of 1/z">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.contour-1-over-z.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3E7FB8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.contour-1-over-z.html#concept","name":"∮dz/z","alternateName":"contour integral of 1/z","description":"取单位圆 γ(θ) = e^iθ （ 0 ≤ θ ≤ 2π ，逆时针）。则 ointγ (dz)/(z)=2π i. 由 def.winding-number，这个积分除以 2π i 就是绕数。一般分段光滑闭路的整数性见 prop.winding-integral。 限制到单位圆后， mathrm dz/z 的虚…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.contour-1-over-z.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"例, 复分析, 围道积分, 留数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"复变函数基础","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html"},{"@type":"ListItem","position":4,"name":"∮dz/z","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/ex.contour-1-over-z.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3E7FB8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.complex.html">复变函数基础</a><span class="sep">›</span><span aria-current="page">∮dz/z</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="ex.contour-1-over-z.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>∮dz/z<span class="en" lang="en">contour integral of 1/z</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=ex.contour-1-over-z">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="ex.contour-1-over-z.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">单位圆上 <span class="mx">$\mathrm dz/z$</span> 的正向积分</p>
+    <ul class="facts"><li>例</li><li>依赖深度 layer 33</li><li>复变函数</li><li>复变函数基础</li></ul>
+    <p class="idline"><code>ex.contour-1-over-z</code> · 例 · 复分析 · 围道积分 · 留数</p>
+    <p class="aka"><span class="aka-k">又称</span>dz/z 的围道积分</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>取单位圆 <span class="mx">$\gamma(\theta) = e^{i\theta}$</span>（<span class="mx">$0 \le \theta \le 2\pi$</span>，逆时针）。则</p><div class="mx mx-d">$$\oint_{\gamma} \frac{\mathrm{d}z}{z}=2\pi i.$$</div>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.contour-integral.html">复围道积分</a></section>
+<section class="sec notes"><h2>说明</h2><p>由 <a class="pn-xlink" data-xlink="def.winding-number" href="def.winding-number.html" title="绕数">绕数</a>，这个积分除以 <span class="mx">$2\pi i$</span> 就是<a class="pn-xlink" data-xlink="def.winding-number" href="def.winding-number.html" title="绕数">绕数</a>。一般分段光滑闭路的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>性见 <a class="pn-xlink" data-xlink="prop.winding-integral" href="prop.winding-integral.html" title="绕数的积分表示">绕数的积分表示</a>。</p><p>限制到单位圆后，<span class="mx">$\mathrm dz/z$</span> 的虚部是实形式 <span class="mx">$x\,\mathrm dy-y\,\mathrm dx$</span>。圆周是一维流形，故它是 <a class="pn-xlink" data-xlink="def.closed-form" href="def.closed-form.html" title="闭形式">闭形式</a> 所说的闭形式。它沿正向圆周积分为 <span class="mx">$2\pi$</span>，而 <a class="pn-xlink" data-xlink="def.exact-form" href="def.exact-form.html" title="恰当形式">恰当形式</a> 中的恰当形式沿闭路积分为零，所以得到非零的实 de Rham 上同调类，见 <a class="pn-xlink" data-xlink="ex.h1-circle" href="ex.h1-circle.html" title="圆周的一阶同调与上同调">圆周的一阶同调与上同调</a>。</p><p>函数 <span class="mx">$1/z$</span> 的留数为 <span class="mx">$1$</span>，而 <span class="mx">$\sin z/z$</span> 在原点满足 <a class="pn-xlink" data-xlink="thm.riemann-removable" href="thm.riemann-removable.html" title="Riemann 可去奇点定理">Riemann 可去奇点定理</a> 的条件，补值后全纯，其单位圆积分为零。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Take the unit circle <span class="mx">$\gamma(\theta) = e^{i\theta}$</span> (<span class="mx">$0 \le \theta \le 2\pi$</span>, counterclockwise). Then</p><div class="mx mx-d">$$\oint_{\gamma} \frac{\mathrm{d}z}{z}=2\pi i.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>By <a class="pn-xlink" data-xlink="def.winding-number" href="def.winding-number.en.html" title="winding number">winding number</a> the integral divided by <span class="mx">$2\pi i$</span> is the winding number. For the integrality of the winding number of a piecewise smooth closed path about a point off the path, see <a class="pn-xlink" data-xlink="prop.winding-integral" href="prop.winding-integral.en.html" title="integral formula for the winding number">integral formula for the winding number</a>.</p><p>Restricted to the unit circle, the imaginary part of <span class="mx">$\mathrm dz/z$</span> is the real form <span class="mx">$x\,\mathrm dy-y\,\mathrm dx$</span>. The circle is a one-dimensional manifold, so this is a closed form as in <a class="pn-xlink" data-xlink="def.closed-form" href="def.closed-form.en.html" title="Closed Form">Closed Form</a>. Its integral around the positively oriented circle is <span class="mx">$2\pi$</span>, whereas exact forms in <a class="pn-xlink" data-xlink="def.exact-form" href="def.exact-form.en.html" title="Exact Form">Exact Form</a> integrate to zero around closed paths. Hence it gives a nonzero real de Rham cohomology class. See <a class="pn-xlink" data-xlink="ex.h1-circle" href="ex.h1-circle.en.html" title="homology of the circle">homology of the circle</a>.</p><p>The residue of <span class="mx">$1/z$</span> is <span class="mx">$1$</span>, whereas <span class="mx">$\sin z/z$</span> satisfies the condition of <a class="pn-xlink" data-xlink="thm.riemann-removable" href="thm.riemann-removable.en.html" title="Removable Singularity">Removable Singularity</a> at zero and becomes holomorphic after filling in the value; its integral around the unit circle is zero.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.unit-circle-integral">
+  <div class="edge-line"><span class="edge-head"><a href="def.contour-integral.html">复围道积分</a>、<a href="prop.exp-properties.html">指数函数的加法公式与复导数</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.unit-circle-integral.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">代入单位圆的正向参数化</div>
+<div data-conclusion="ex.contour-1-over-z"><strong>结论</strong><div lang="zh-CN"><p>取单位圆 <span class="mx">$\gamma(\theta) = e^{i\theta}$</span>（<span class="mx">$0 \le \theta \le 2\pi$</span>，逆时针）。则</p><div class="mx mx-d">$$\oint_{\gamma} \frac{\mathrm{d}z}{z}=2\pi i.$$</div></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.exp-function" href="def.exp-function.html" title="指数函数">指数函数</a>求导公式，<span class="mx">$\gamma'(\theta)=ie^{i\theta}$</span>。按围道积分定义，<span class="mx">$\oint_\gamma \mathrm dz/z=\int_0^{2\pi}ie^{i\theta}/e^{i\theta}\,\mathrm d\theta=2\pi i$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.exp-function-to-contour-1-over-z">
+  <div class="edge-line"><span class="edge-head"><a href="def.exp-function.html">指数函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复指数给出单位圆参数化，求导后 <span class="mx">$\gamma'(\theta)=i\gamma(\theta)$</span> 正好约去分母。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pi-to-contour-1-over-z">
+  <div class="edge-line"><span class="edge-head"><a href="def.pi.html">圆周率 π</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>角参数从 <span class="mx">$0$</span> 增至 <span class="mx">$2\pi$</span> 恰好逆时针绕行一周，决定约去分母后的积分长度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.contour-z">
+  <div class="edge-line"><span class="edge-head"><a href="def.contour-integral.html">复围道积分</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>例子就是一条围道积分的直接计算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.contour-winding">
+  <div class="edge-line"><span class="edge-head"><a href="def.winding-number.html">绕数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>注里把 <span class="mx">$\frac{1}{2\pi i}\oint \mathrm{d}z/z$</span> 认作<a class="pn-xlink" data-xlink="def.winding-number" href="def.winding-number.html" title="绕数">绕数</a> —— 用到绕数的定义。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Ahlfors, Complex Analysis, Ch. 4</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">40 个</span></h2><ul class="sibs"><li><a href="def.riemann-sphere.html">扩充复平面与球极投影</a><span class="lay">layer 20</span></li><li><a href="def.mobius.html">分式线性变换</a><span class="lay">layer 21</span></li><li><a href="prop.stereographic-homeomorphism.html">球极投影是同胚</a><span class="lay">layer 21</span></li><li><a href="prop.stereographic-circle.html">球极投影保圆且共形</a><span class="lay">layer 22</span></li><li><a href="def.contour-integral.html">复围道积分</a><span class="lay">layer 23</span></li><li><a href="def.holomorphic.html">全纯函数</a><span class="lay">layer 24</span></li><li><a href="def.isolated-singularity.html">孤立奇点及其分类</a><span class="lay">layer 24</span></li><li><a href="def.biholomorphic.html">双全纯映射</a><span class="lay">layer 25</span></li><li><a href="def.branch.html">多值函数与分支</a><span class="lay">layer 25</span></li><li><a href="def.holomorphic-logarithm.html">全纯对数</a><span class="lay">layer 25</span></li><li><a href="def.holomorphic-primitive.html">复原函数</a><span class="lay">layer 25</span></li><li><a href="def.winding-number.html">绕数</a><span class="lay">layer 25</span></li><li><a href="prop.complex-differentiable-continuous.html">复可微蕴含连续</a><span class="lay">layer 25</span></li><li><a href="prop.complex-triangle.html">模长的三角不等式</a><span class="lay">layer 25</span></li><li><a href="def.complex-partial.html">复偏导数</a><span class="lay">layer 26</span></li><li><a href="def.logarithm-branch.html">对数与幂的分支</a><span class="lay">layer 26</span></li><li><a href="def.riemann-surface.html">Riemann 曲面</a><span class="lay">layer 26</span></li><li><a href="def.complex-elementary.html">复数初等函数</a><span class="lay">layer 27</span></li><li><a href="prop.wirtinger-expansion.html">Wirtinger 导数与实微分</a><span class="lay">layer 27</span></li><li><a href="prop.complex-partial-rules.html">复偏导数的运算法则</a><span class="lay">layer 28</span></li><li><a href="thm.cauchy-riemann.html">Cauchy–Riemann 方程</a><span class="lay">layer 28</span></li><li><a href="prop.conformal-iff.html">保角性</a><span class="lay">layer 29</span></li><li><a href="prop.extended-plane-compact.html">扩充复平面是紧的</a><span class="lay">layer 29</span></li><li><a href="prop.holomorphic-real-jacobian.html">复可微映射的实 Jacobi 行列式</a><span class="lay">layer 29</span></li><li><a href="prop.contour-length-estimate.html">围道积分长度估计</a><span class="lay">layer 31</span></li><li><a href="prop.contour-sum-estimate.html">围道积分的分割和与长度估计</a><span class="lay">layer 32</span></li><li><a href="prop.holomorphic-primitive-criterion.html">复原函数存在判据</a><span class="lay">layer 32</span></li><li><a href="prop.complex-exp-polar.html">复指数的极坐标表示与周期</a><span class="lay">layer 36</span></li><li><a href="prop.complex-power-global-branch.html">复幂的全局分支</a><span class="lay">layer 37</span></li><li><a href="prop.exp-local-inverse.html">指数函数的局部逆</a><span class="lay">layer 37</span></li><li><a href="lem.cauchy-green.html">Cauchy–Green 恒等式</a><span class="lay">layer 38</span></li><li><a href="prop.continuous-log-holomorphic.html">连续对数的全纯性</a><span class="lay">layer 38</span></li><li><a href="prop.winding-integral.html">绕数的积分表示</a><span class="lay">layer 38</span></li><li><a href="prop.complex-root-branches-on-log-domain.html">具有对数区域的 n 次根分支</a><span class="lay">layer 39</span></li><li><a href="thm.winding-homotopy.html">绕数的同伦不变性</a><span class="lay">layer 40</span></li><li><a href="prop.winding-components.html">绕数在补集分支上恒定</a><span class="lay">layer 41</span></li><li><a href="prop.holomorphic-log-criterion.html">全纯对数存在判据</a><span class="lay">layer 42</span></li><li><a href="prop.single-valued-branch.html">单值支的存在判据</a><span class="lay">layer 43</span></li><li><a href="prop.univalent-inverse.html">全纯单射到像上双全纯</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=ex.contour-1-over-z">在星图里打开「∮dz/z」</a>　·　
+      <a href="../browse/analysis.complex.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="ex.contour-1-over-z.md">Markdown 原文</a>　·　
+      <a href="ex.contour-1-over-z.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>ex.contour-1-over-z</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>满态射万有时，投射 \iff 到它的满射都分裂（projective objects and sections of epimorphisms） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 C 有纤维积、且满态射是万有的（沿任意态射拉回仍是满态射）。则 X 是投射对象 ⟺ 每个满态射 Y ↠ X 都有截面。 满态射在拉回下的稳定性只用于从截面构造一般提升。 · English: projective objects and sections of epimorphisms">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.projective-universal-epi.html">
+<link rel="alternate" type="text/markdown" href="prop.projective-universal-epi.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.projective-universal-epi.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.projective-universal-epi.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.projective-universal-epi.html">
+<link rel="alternate" hreflang="x-default" href="prop.projective-universal-epi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="满态射万有时，投射 \iff 到它的满射都分裂（projective objects and sections of epimorphisms） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 C 有纤维积、且满态射是万有的（沿任意态射拉回仍是满态射）。则 X 是投射对象 ⟺ 每个满态射 Y ↠ X 都有截面。 满态射在拉回下的稳定性只用于从截面构造一般提升。 · English: projective objects and sections of epimorphisms">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.projective-universal-epi.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.projective-universal-epi.html#concept","name":"投射对象与满态射的截面","alternateName":"projective objects and sections of epimorphisms","description":"设 C 有纤维积、且满态射是万有的（沿任意态射拉回仍是满态射）。则 X 是投射对象 ⟺ 每个满态射 Y ↠ X 都有截面。 满态射在拉回下的稳定性只用于从截面构造一般提升。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.projective-universal-epi.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, 投射对象, 满态射, 截面, 拉回"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"范畴与图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.basic.html"},{"@type":"ListItem","position":4,"name":"投射对象与满态射的截面","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.projective-universal-epi.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.basic.html">范畴与图</a><span class="sep">›</span><span aria-current="page">投射对象与满态射的截面</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.projective-universal-epi.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>投射对象与满态射的截面<span class="en" lang="en">projective objects and sections of epimorphisms</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.projective-universal-epi">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.projective-universal-epi.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">满态射万有时，投射 <span class="mx">$\iff$</span> 到它的满射都分裂</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 14</li><li>范畴论</li><li>范畴与图</li></ul>
+    <p class="idline"><code>prop.projective-universal-epi</code> · 命题 · 投射对象 · 满态射 · 截面 · 拉回</p>
+    <p class="aka"><span class="aka-k">又称</span>Exercise 1.49</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\mathcal{C}$</span> 有<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">纤维积</a>、且<strong><a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a>是万有的</strong>（沿任意态射<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>仍是满态射）。则</p><p><span class="mx">$X$</span> <strong>是<a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射对象</a></strong> <span class="mx">$\iff$</span> 每个满态射 <span class="mx">$Y \twoheadrightarrow X$</span> 都<strong>有<a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">截面</a></strong>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.projective-object.html">投射 / 内射对象</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a>在<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>下的稳定性只用于从<a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">截面</a>构造一般提升。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Suppose <span class="mx">$\mathcal{C}$</span> has fiber products and <strong>epimorphisms are universal</strong> (their pullbacks along arbitrary morphisms are epimorphisms). Then</p><p><span class="mx">$X$</span> <strong>is projective</strong> <span class="mx">$\iff$</span> every epimorphism <span class="mx">$Y \twoheadrightarrow X$</span> <strong>admits a section</strong>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Stability of epimorphisms under pullback is used only to construct general lifts from sections.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.projective-universal-epi">
+  <div class="edge-line"><span class="edge-head"><a href="def.projective-object.html">投射 / 内射对象</a>、<a href="def.section-retraction.html">截面与收缩</a>、<a href="def.mono.html">单态射与满态射</a>、<a href="def.fibered-product.html">纤维积 / 纤维余积</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.projective-universal-epi.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把提升问题拉回到投射对象上</div>
+<div data-conclusion="prop.projective-universal-epi"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal{C}$</span> 有<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">纤维积</a>、且<strong><a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a>是万有的</strong>（沿任意态射<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>仍是满态射）。则</p><p><span class="mx">$X$</span> <strong>是<a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射对象</a></strong> <span class="mx">$\iff$</span> 每个满态射 <span class="mx">$Y \twoheadrightarrow X$</span> 都<strong>有<a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">截面</a></strong>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">投射</a>，沿任意<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a> <span class="mx">$Y\to X$</span> 提升 <span class="mx">$1_X$</span> 就得到<a class="pn-xlink" data-xlink="def.section-retraction" href="def.section-retraction.html" title="截面与收缩">截面</a>。反之，给定满态射 <span class="mx">$p:Y\to Z$</span> 与 <span class="mx">$f:X\to Z$</span>，令 <span class="mx">$a:X\times_ZY\to X$</span>、<span class="mx">$b:X\times_ZY\to Y$</span> 为<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">投影</a>。由假设 <span class="mx">$a$</span> 满，故有截面 <span class="mx">$s$</span>。于是 <span class="mx">$pbs=fas=f$</span>，即 <span class="mx">$bs$</span> 提升了 <span class="mx">$f$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.section-retraction-to-projective-universal-epi">
+  <div class="edge-line"><span class="edge-head"><a href="def.section-retraction.html">截面与收缩</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>满态射 <span class="mx">$p:Y\to X$</span> 的截面正是恒等态射沿 <span class="mx">$p$</span> 的提升。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mono-to-projective-universal-epi">
+  <div class="edge-line"><span class="edge-head"><a href="def.mono.html">单态射与满态射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>万有性假设保证把满态射拉回到 <span class="mx">$X$</span> 上后仍可应用截面条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.projepi-proj">
+  <div class="edge-line"><span class="edge-head"><a href="def.projective-object.html">投射 / 内射对象</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题给出投射性的可操作判据。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.projepi-fibered">
+  <div class="edge-line"><span class="edge-head"><a href="def.fibered-product.html">纤维积 / 纤维余积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>证明里取的是纤维积。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>B. Le Stum, An introduction to condensed mathematics (2025), Exercise 1.49 and its solution, p. 28</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">47 个</span></h2><ul class="sibs"><li><a href="def.universe.html">Grothendieck 宇宙</a><span class="lay">layer 2</span></li><li><a href="ax.grothendieck-universe.html">Grothendieck 宇宙公理</a><span class="lay">layer 3</span></li><li><a href="def.graph.html">图</a><span class="lay">layer 4</span></li><li><a href="def.category.html">范畴</a><span class="lay">layer 5</span></li><li><a href="def.graph-morphism.html">图的态射</a><span class="lay">layer 5</span></li><li><a href="def.category-of-monoids.html">幺半群范畴</a><span class="lay">layer 6</span></li><li><a href="def.category-of-sets.html">集合范畴 Set</a><span class="lay">layer 6</span></li><li><a href="def.isomorphism.html">同构</a><span class="lay">layer 6</span></li><li><a href="def.open-set-category.html">开集范畴</a><span class="lay">layer 6</span></li><li><a href="def.opposite-category.html">反范畴</a><span class="lay">layer 6</span></li><li><a href="def.right-calculus-of-fractions.html">右分式演算</a><span class="lay">layer 6</span></li><li><a href="def.section-retraction.html">截面与收缩</a><span class="lay">layer 6</span></li><li><a href="def.subcategory.html">子范畴</a><span class="lay">layer 6</span></li><li><a href="def.category-of-groups.html">群范畴 Grp</a><span class="lay">layer 7</span></li><li><a href="def.category-of-topological-spaces.html">拓扑空间范畴 Top</a><span class="lay">layer 7</span></li><li><a href="def.groupoid.html">群胚</a><span class="lay">layer 7</span></li><li><a href="prop.iso-unique-section.html">同构的截面与收缩唯一</a><span class="lay">layer 7</span></li><li><a href="prop.universe-closure.html">小集合的封闭性</a><span class="lay">layer 7</span></li><li><a href="def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a><span class="lay">layer 8</span></li><li><a href="def.category-of-g-sets.html">G-集范畴</a><span class="lay">layer 8</span></li><li><a href="def.localization.html">范畴的局部化</a><span class="lay">layer 8</span></li><li><a href="prop.functor-preserves-sections.html">函子保截面与收缩</a><span class="lay">layer 8</span></li><li><a href="prop.small-sets-category-size.html">集合范畴的大小</a><span class="lay">layer 8</span></li><li><a href="def.category-of-fields.html">域范畴</a><span class="lay">layer 9</span></li><li><a href="prop.calculus-of-fractions.html">分式演算下的局部化</a><span class="lay">layer 9</span></li><li><a href="prop.localization-paths.html">小范畴的局部化存在</a><span class="lay">layer 9</span></li><li><a href="def.zero-morphism.html">零态射</a><span class="lay">layer 10</span></li><li><a href="def.category-of-algebras.html">R-代数范畴</a><span class="lay">layer 11</span></li><li><a href="def.arrow-category.html">箭头范畴</a><span class="lay">layer 12</span></li><li><a href="prop.localization-hom-colim.html">局部化的 Hom 是滤过余极限</a><span class="lay">layer 13</span></li><li><a href="prop.localization-functor-exact.html">右分式局部化保有限极限</a><span class="lay">layer 14</span></li><li><a href="def.category-of-rings.html">环范畴</a><span class="lay">layer 15</span></li><li><a href="prop.preorder-as-category.html">预序集就是「Hom 至多一元」的小范畴</a><span class="lay">layer 15</span></li><li><a href="prop.set-initial-final.html">集合范畴的始对象与终对象</a><span class="lay">layer 15</span></li><li><a href="def.category-of-vector-spaces.html">向量空间范畴 Vect</a><span class="lay">layer 16</span></li><li><a href="def.mor-domain-codomain.html">态射范畴上的域与余域函子</a><span class="lay">layer 16</span></li><li><a href="prop.cat-final-initial-products.html">Cat 的终始对象与有限积</a><span class="lay">layer 17</span></li><li><a href="ex.top-no-exponential.html">有理数空间上的指数对象反例</a><span class="lay">layer 18</span></li><li><a href="prop.grp-zero.html">平凡群是群范畴的零对象</a><span class="lay">layer 18</span></li><li><a href="prop.grp-obstructions.html">群范畴既非加法范畴也非笛卡尔闭范畴</a><span class="lay">layer 19</span></li><li><a href="prop.set-power-object.html">集合范畴的子对象分类子与幂对象</a><span class="lay">layer 19</span></li><li><a href="prop.grp-kernel-image.html">群范畴中的核与像</a><span class="lay">layer 20</span></li><li><a href="prop.field-category-limits.html">域范畴中的特征障碍与等化子</a><span class="lay">layer 21</span></li><li><a href="prop.matrix-category.html">矩阵范畴</a><span class="lay">layer 21</span></li><li><a href="prop.monoid-group-completion.html">幺半群的群化</a><span class="lay">layer 21</span></li><li><a href="prop.g-sets-topos.html">群作用与拓扑斯</a><span class="lay">layer 23</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.projective-universal-epi">在星图里打开「投射对象与满态射的截面」</a>　·　
+      <a href="../browse/cat.basic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.projective-universal-epi.md">Markdown 原文</a>　·　
+      <a href="prop.projective-universal-epi.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.projective-universal-epi</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

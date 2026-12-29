@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>级数收敛的必要条件 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：极限的四则运算与保序性 ⟹ 级数收敛的必要条件。记 Sn=∑k=1^n uk 。若 Sn→ S ，则 un=Sn-Sn-1→ S-S=0 。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mg4h1-series-term-zero.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-series-term-zero</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-series-term-zero</code></p>
+  <h1>级数收敛的必要条件</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="an-en" lang="en">Arithmetic of limits and preservation of order</span> <code>prop.limit-arithmetic</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$x_n \to x$</span></a>、<a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$y_n \to y$</span></a>（有限），<span class="mx">$c \in \mathbb{R}$</span>。则</p><ul><li><a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$x_n \pm y_n \to x \pm y$</span></a>，<a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$c\,x_n \to c\,x$</span></a>，<a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$x_n y_n \to xy$</span></a>；</li><li>若 <span class="mx">$y \ne 0$</span>，则当 <span class="mx">$n$</span> 充分大时 <span class="mx">$y_n \ne 0$</span>，且 <a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$x_n / y_n \to x / y$</span></a>；</li><li><a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限"><span class="mx">$|x_n| \to |x|$</span></a>；</li><li><strong>保序性</strong>：若存在 <span class="mx">$N_0$</span> 使 <span class="mx">$n \ge N_0$</span> 时 <span class="mx">$x_n \le y_n$</span>，则 <span class="mx">$x \le y$</span>。</li></ul><p>函数版中，设 <span class="mx">$f,g$</span> 在同一定义域的<a class="pn-xlink" data-xlink="def.limit-point" href="../nodes/def.limit-point.html" title="聚点">聚点</a> <span class="mx">$x_0$</span> 处分别有有限极限 <span class="mx">$A,B$</span>。把上式中的两列换成 <span class="mx">$f,g$</span>，把<a class="pn-xlink" data-xlink="def.sequence-limit" href="../nodes/def.sequence-limit.html" title="数列极限">极限</a>换成 <span class="mx">$A,B$</span>，结论仍成立。保序性只要求在 <span class="mx">$x_0$</span> 的某个<a class="pn-xlink" data-xlink="def.function-limit" href="../nodes/def.function-limit.html" title="函数极限">去心邻域</a>内对定义域中的点有 <span class="mx">$f\le g$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> <span class="an-en" lang="en">Terms of a convergent series tend to zero</span> <code>thm.series-term-zero</code>
+  <div class="an-stm"><div data-conclusion="thm.series-term-zero"><div lang="zh-CN"><p>若实<a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛">级数</a> <span class="mx">$\sum_{n\ge1}u_n$</span> 收敛，则 <span class="mx">$u_n\to0$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.series-term-zero"><strong>Conclusion</strong><div lang="en"><p>If the real series <span class="mx">$\sum_{n\ge1}u_n$</span> converges, then <span class="mx">$u_n\to0$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>A necessary condition for convergence of a series</h3><div class="proof" lang="en"><p>Write <span class="mx">$S_n=\sum_{k=1}^n u_k$</span>. If <span class="mx">$S_n\to S$</span> then <span class="mx">$u_n=S_n-S_{n-1}\to S-S=0$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$S_n=\sum_{k=1}^n u_k$</span>。若 <span class="mx">$S_n\to S$</span>，则 <span class="mx">$u_n=S_n-S_{n-1}\to S-S=0$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-series-term-zero">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.series-term-zero.html#e-imp.mg4h1-series-term-zero">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-series-term-zero.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

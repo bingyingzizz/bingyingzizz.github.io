@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遗忘函子（forgetful functor） · 数学星图 MathGalaxy</title>
+<meta name="description" content="遗忘函子通常指忘掉对象的部分结构、保留相应底层数据的函子。下列例子在态射上保留底层映射： 从拓扑空间范畴出发， Top→Set 忘掉拓扑； 从群范畴出发， Grp→Set 忘掉群运算与单位元； 从向量空间范畴出发， VectK→Set 忘掉加法与数乘， VectK→Ab 只忘掉数乘，保留加法群。 这个名称涵盖一类… · English: forgetful functor">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.forgetful-functor.html">
+<link rel="alternate" type="text/markdown" href="def.forgetful-functor.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.forgetful-functor.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.forgetful-functor.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.forgetful-functor.html">
+<link rel="alternate" hreflang="x-default" href="def.forgetful-functor.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="遗忘函子（forgetful functor） · 数学星图 MathGalaxy">
+<meta property="og:description" content="遗忘函子通常指忘掉对象的部分结构、保留相应底层数据的函子。下列例子在态射上保留底层映射： 从拓扑空间范畴出发， Top→Set 忘掉拓扑； 从群范畴出发， Grp→Set 忘掉群运算与单位元； 从向量空间范畴出发， VectK→Set 忘掉加法与数乘， VectK→Ab 只忘掉数乘，保留加法群。 这个名称涵盖一类… · English: forgetful functor">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.forgetful-functor.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.forgetful-functor.html#concept","name":"遗忘函子","alternateName":"forgetful functor","description":"遗忘函子通常指忘掉对象的部分结构、保留相应底层数据的函子。下列例子在态射上保留底层映射： 从拓扑空间范畴出发， Top→Set 忘掉拓扑； 从群范畴出发， Grp→Set 忘掉群运算与单位元； 从向量空间范畴出发， VectK→Set 忘掉加法与数乘， VectK→Ab 只忘掉数乘，保留加法群。 这个名称涵盖一类…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.forgetful-functor.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.forgetful-functor","keywords":"范畴论, 函子, 具体范畴"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"函子与自然变换","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.functor.html"},{"@type":"ListItem","position":4,"name":"遗忘函子","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.forgetful-functor.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.functor.html">函子与自然变换</a><span class="sep">›</span><span aria-current="page">遗忘函子</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.forgetful-functor.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>遗忘函子<span class="en" lang="en">forgetful functor</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.forgetful-functor">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.forgetful-functor.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 9</li><li>范畴论</li><li>函子与自然变换</li></ul>
+    <p class="idline"><code>def.forgetful-functor</code> · 范畴论 · 函子 · 具体范畴</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><strong>遗忘函子</strong>通常指忘掉对象的部分结构、保留相应底层数据的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。下列例子在态射上保留底层映射：</p><ul><li>从<a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.html" title="拓扑空间范畴 Top">拓扑空间范畴</a>出发，<span class="mx">$\mathbf{Top}\to\mathbf{Set}$</span> 忘掉拓扑；</li><li>从<a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.html" title="群范畴 Grp">群范畴</a>出发，<span class="mx">$\mathbf{Grp}\to\mathbf{Set}$</span> 忘掉群运算与单位元；</li><li>从<a class="pn-xlink" data-xlink="def.category-of-vector-spaces" href="def.category-of-vector-spaces.html" title="向量空间范畴 Vect">向量空间范畴</a>出发，<span class="mx">$\mathbf{Vect}_K\to\mathbf{Set}$</span> 忘掉加法与数乘，<span class="mx">$\mathbf{Vect}_K\to\mathbf{Ab}$</span> 只忘掉数乘，保留加法群。</li></ul><p>这个名称涵盖一类函子，使用时须指明源<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>、靶范畴和保留的数据。<a class="pn-xlink" data-xlink="def.concrete-category" href="def.concrete-category.html" title="具体范畴">具体范畴</a>上的指定<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">忠实</a>底集函子是遗忘函子的一个典型情形，见 <a class="pn-xlink" data-xlink="def.concrete-category" href="def.concrete-category.html" title="具体范畴">具体范畴</a>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.functor.html">函子</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.forgetful-faithful-not-full.html">遗忘函子忠实但不满</a> · <a href="prop.forgetful-adjoints-examples.html">遗忘与含入的伴随</a> · <a href="prop.forgetful-exactness.html">遗忘函子的正合性</a></section>
+<section class="sec notes"><h2>说明</h2><p><strong><a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">忠实</a>但通常<a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.html" title="忠实 / 满 / 全忠实">不满</a></strong>：底层映射未必保持结构。<span class="mx">$\mathbf{Top}\to\mathbf{Set}$</span>、<span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> 都忠实而不满（见 <a class="pn-xlink" data-xlink="prop.forgetful-faithful-not-full" href="prop.forgetful-faithful-not-full.html" title="遗忘函子忠实但不满">遗忘函子忠实但不满</a>）。</p><p><a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">自由群</a>、自由<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>分别给出相应遗忘函子的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。对于 <span class="mx">$U:\mathbf{Top}\to\mathbf{Set}$</span>，令 <span class="mx">$D$</span> 赋予<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>，<span class="mx">$J$</span> 赋予密着拓扑，则 <span class="mx">$D\dashv U\dashv J$</span>，因为从离散空间出发的映射与到密着空间的映射总是连续的。这些伴随见 <a class="pn-xlink" data-xlink="prop.forgetful-adjoints-examples" href="prop.forgetful-adjoints-examples.html" title="遗忘与含入的伴随">遗忘与含入的伴随</a>。</p><p><span class="mx">$U$</span> 既是<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">右伴随</a>又是左伴随，因此既<a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保极限</a>又<a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保余极限</a>。从群、向量空间等代数结构到集合的遗忘函子保极限（见 <a class="pn-xlink" data-xlink="prop.forgetful-preserves-limits" href="prop.forgetful-preserves-limits.html" title="代数遗忘函子创建极限">代数遗忘函子创建极限</a>），但一般不保余极限。例如 <span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> 不保<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">二元余积</a>，见 <a class="pn-xlink" data-xlink="prop.set-top-ab-complete" href="prop.set-top-ab-complete.html" title="Set、Top、Ab 的完备性">Set、Top、Ab 的完备性</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <strong>forgetful <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a></strong> usually forgets part of the structure of each object while retaining the corresponding underlying data. The following functors retain the underlying maps on morphisms.</p><ul><li>From the <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.en.html" title="category of topological spaces">category of topological spaces</a>, <span class="mx">$\mathbf{Top}\to\mathbf{Set}$</span> forgets the topology.</li><li>From the <a class="pn-xlink" data-xlink="def.category-of-groups" href="def.category-of-groups.en.html" title="category of groups">category of groups</a>, <span class="mx">$\mathbf{Grp}\to\mathbf{Set}$</span> forgets the group operation and identity element.</li><li>From the <a class="pn-xlink" data-xlink="def.category-of-vector-spaces" href="def.category-of-vector-spaces.en.html" title="Vect_K">category of vector spaces</a>, <span class="mx">$\mathbf{Vect}_K\to\mathbf{Set}$</span> forgets addition and scalar multiplication, while <span class="mx">$\mathbf{Vect}_K\to\mathbf{Ab}$</span> forgets only scalar multiplication and retains the additive group.</li></ul><p>The term covers a class of functors. One must specify the source category, <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">target category</a> and data retained. A typical example is the specified faithful underlying-set functor of a concrete category (see <a class="pn-xlink" data-xlink="def.concrete-category" href="def.concrete-category.en.html" title="concrete category">concrete category</a>).</p><h3>Notes <span class="abs-state">draft</span></h3><p><strong><a class="pn-xlink" data-xlink="def.ff-faithful" href="def.ff-faithful.en.html" title="Faithful, full, and fully faithful functors">Faithful</a> but usually not full:</strong> underlying maps need not preserve structure. Both <span class="mx">$\mathbf{Top}\to\mathbf{Set}$</span> and <span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> are faithful but not full (see <a class="pn-xlink" data-xlink="prop.forgetful-faithful-not-full" href="prop.forgetful-faithful-not-full.en.html" title="forgetful functors are faithful but not full">forgetful functors are faithful but not full</a>).</p><p>Free groups and free <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector spaces</a> provide <a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.en.html" title="Adjunction">left adjoints</a> to the respective forgetful functors. For <span class="mx">$U:\mathbf{Top}\to\mathbf{Set}$</span>, let <span class="mx">$D$</span> equip a set with the <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">discrete topology</a> and <span class="mx">$J$</span> equip it with the indiscrete topology. Then <span class="mx">$D\dashv U\dashv J$</span>, since maps from discrete spaces and maps into indiscrete spaces are always continuous. See <a class="pn-xlink" data-xlink="prop.forgetful-adjoints-examples" href="prop.forgetful-adjoints-examples.en.html" title="Adjoints of forgetful and inclusion functors">Adjoints of forgetful and inclusion functors</a> for these adjunctions.</p><p><span class="mx">$U$</span> is both a right adjoint and a left adjoint, hence preserves limits and colimits. Forgetful functors from algebraic structures such as groups and vector spaces to sets <a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.en.html" title="preserves limits">preserve limits</a> (see <a class="pn-xlink" data-xlink="prop.forgetful-preserves-limits" href="prop.forgetful-preserves-limits.en.html" title="Limits of algebras">Limits of algebras</a>), but generally do not preserve colimits. For example, <span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> does not preserve binary <a class="pn-xlink" data-xlink="def.product" href="def.product.en.html" title="product and coproduct">coproducts</a>; see <a class="pn-xlink" data-xlink="prop.set-top-ab-complete" href="prop.set-top-ab-complete.en.html" title="Limits in Set, Top and Ab">Limits in Set, Top and Ab</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ab-limits-forgetful">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.abelian-group-object.html">阿贝尔群对象</a> <span class="plus">+</span> <a href="def.limit.html">极限/余极限</a> <span class="plus">+</span> <a href="def.product.html">积 / 余积</a> <span class="arrow">⟹</span> <a href="prop.ab-limits-forgetful.html">Ab(C) 的极限</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.ab-limits-forgetful.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由遗忘函子逐项计算极限</div>
+<div data-conclusion="prop.ab-limits-forgetful"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$\mathcal{C}$</span> 有所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">小极限</a>，则 <a class="pn-xlink" data-xlink="def.group-object" href="def.group-object.html" title="群对象"><span class="mx">$\mathrm{Ab}(\mathcal{C})$</span></a> 也有所有小极限，并且<strong><a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a></strong> <span class="mx">$\mathrm{Ab}(\mathcal{C}) \to \mathcal{C}$</span> 保它们。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$U:\mathrm{Ab}(\mathcal C)\to\mathcal C$</span> 为<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>。对小图 <span class="mx">$D:I\to\mathrm{Ab}(\mathcal C)$</span>，在 <span class="mx">$\mathcal C$</span> 中取 <span class="mx">$L=\varprojlim UD$</span>，以 <span class="mx">$p_i$</span> 记<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">极限投影</a>。按 <a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a>，设第 <span class="mx">$i$</span> 个<a class="pn-xlink" data-xlink="def.group-object" href="def.group-object.html" title="群对象">群对象</a>的乘法、单位和取逆分别为 <span class="mx">$m_i,e_i,s_i$</span>。</p><p>因图中箭头保持三种运算，<span class="mx">$m_i(p_i\times p_i)$</span>、<span class="mx">$e_i$</span> 和 <span class="mx">$s_i p_i$</span> 各自<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">组成锥</a>。由 <a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">极限/余极限</a> 的泛性质，存在唯一的 <span class="mx">$m:L\times L\to L$</span>、<span class="mx">$e:1\to L$</span> 和 <span class="mx">$s:L\to L$</span> 满足</p><div class="mx mx-d">$$p_i m=m_i(p_i\times p_i),\qquad p_i e=e_i,\qquad p_i s=s_i p_i.$$</div><p>每条群公理及交换律的两边复合任意 <span class="mx">$p_i$</span> 后相等，因为它们在 <span class="mx">$D(i)$</span> 中成立。<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">投影族</a>联合单，故这些等式在 <span class="mx">$L$</span> 上成立，各 <span class="mx">$p_i$</span> 也是群对象的态射。</p><p>若从另一个<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a> <span class="mx">$T$</span> 给出到 <span class="mx">$D$</span> 的锥，<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">底层锥</a>唯一诱导 <span class="mx">$h:UT\to L$</span>。同样在复合各个 <span class="mx">$p_i$</span> 后验证，<span class="mx">$h$</span> 保持乘法、单位和取逆。因此 <span class="mx">$h$</span> 是所需的唯一群对象态射，证明了 <span class="mx">$L$</span> 在阿贝尔群对象<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中也是极限。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">10</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.forgetful-prop-ffnf">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-faithful-not-full.html">遗忘函子忠实但不满</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题说的正是<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>的忠实性与不满性</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.forgetful-prop-fae">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-adjoints-examples.html">遗忘与含入的伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题列举<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>的左伴随</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.forgetful-prop-frep">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-representable.html">有自由函子时的可表示性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题讨论以 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 为值的<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>何时可表示。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.forgetful-prop-fpl">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-preserves-limits.html">代数遗忘函子创建极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题讨论<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>保极限</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fgu-forgetful">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-group-universal.html">自由群的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指定生成元的像时只用目标群的底层集合 <span class="mx">$U(G)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.forgetful-functor-to-ab-limits-forgetful">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ab-limits-forgetful.html">Ab(C) 的极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先忘掉内部<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>运算，在底<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>取极限，再把运算赋给极限对象。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.freeab-forgetful">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-abelian-sheaf.html">自由阿贝尔群层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从自由<a class="pn-xlink" data-xlink="def.abelian-sheaf" href="def.abelian-sheaf.html" title="阿贝尔层">阿贝尔层</a>出发的同态由到目标层底层对象的态射确定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.settopab-forgetful">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-top-ab-complete.html">Set、Top、Ab 的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>后两条结论比较忘掉拓扑与忘掉群运算时，极限和余极限是否保持。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.free-forget">
+  <div class="edge-line"><span class="edge-head"><a href="prop.free-objects-examples.html">自由对象的构造</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>给出指定生成元像的底集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.forget-exact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-exactness.html">遗忘函子的正合性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>考察底集<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>对极限和余极限的作用。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.ff-faithful-to-forgetful-functor">
+  <div class="edge-line"><span class="edge-head"><a href="def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保留底层映射可以区分原有态射，故这些例子忠实，但底层映射未必都能提升。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.forgetful-functor">
+  <div class="edge-line"><span class="edge-head"><a href="def.functor.html">函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>遗忘函子是<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>，它在对象和态射上只保留指定的底层数据。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.forgetful-sets">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-sets.html">集合范畴 Set</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标准靶<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a></p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Tom Leinster, Basic Category Theory (Cambridge University Press, 2014), Examples 1.2.3, pp. 18–19（指出这是没有精确定义的通称）</li><li>Bernard Le Stum, An introduction to condensed mathematics (2025), §1.2.1, Examples 1–2, p. 15</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.functor.html">函子</a><span class="lay">layer 7</span></li><li><a href="def.essentially-surjective.html">本质满</a><span class="lay">layer 8</span></li><li><a href="def.ff-faithful.html">忠实 / 满 / 全忠实</a><span class="lay">layer 8</span></li><li><a href="def.hom-functor.html">Hom 函子</a><span class="lay">layer 8</span></li><li><a href="def.natural-transformation.html">自然变换</a><span class="lay">layer 8</span></li><li><a href="prop.functor-preserves-iso.html">函子保同构</a><span class="lay">layer 8</span></li><li><a href="def.cat-equivalence.html">范畴等价</a><span class="lay">layer 9</span></li><li><a href="def.concrete-category.html">具体范畴</a><span class="lay">layer 9</span></li><li><a href="def.functor-category.html">函子范畴</a><span class="lay">layer 9</span></li><li><a href="prop.fully-faithful-injective.html">全忠实函子本质单射</a><span class="lay">layer 9</span></li><li><a href="prop.fully-faithful-reflects-iso.html">全忠实函子反映同构</a><span class="lay">layer 9</span></li><li><a href="prop.forgetful-faithful-not-full.html">遗忘函子忠实但不满</a><span class="lay">layer 10</span></li><li><a href="prop.nat-iso-invariants.html">自然同构不改变函子的性质</a><span class="lay">layer 10</span></li><li><a href="prop.natural-composition.html">自然变换的复合与大小</a><span class="lay">layer 10</span></li><li><a href="thm.equivalence-criterion.html">等价函子的判据</a><span class="lay">layer 10</span></li><li><a href="prop.natural-iso-pointwise.html">自然变换的逐点可逆判据</a><span class="lay">layer 11</span></li><li><a href="def.preserves-limit.html">保极限的函子</a><span class="lay">layer 13</span></li><li><a href="def.exact-functor.html">正合函子</a><span class="lay">layer 14</span></li><li><a href="prop.preserves-fibered-products-mono.html">保纤维积 ⟹ 保单态射</a><span class="lay">layer 15</span></li><li><a href="prop.preserves-products-kernels.html">保有限积与等化子推出左正合</a><span class="lay">layer 15</span></li><li><a href="def.dual-functor.html">对偶函子</a><span class="lay">layer 17</span></li><li><a href="def.linear-hom-functor.html">向量空间的 Hom 函子</a><span class="lay">layer 17</span></li><li><a href="prop.exact-functor-short-exact.html">正合函子的短正合列判据</a><span class="lay">layer 19</span></li><li><a href="ex.determinant-natural.html">行列式的自然性</a><span class="lay">layer 26</span></li><li><a href="prop.finite-dual-equivalence.html">有限维向量空间的对偶等价</a><span class="lay">layer 27</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.forgetful-functor">在星图里打开「遗忘函子」</a>　·　
+      <a href="../browse/cat.functor.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.forgetful-functor.md">Markdown 原文</a>　·　
+      <a href="def.forgetful-functor.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.forgetful-functor</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

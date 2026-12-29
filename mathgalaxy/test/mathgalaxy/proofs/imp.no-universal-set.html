@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在给定集合内实施 Russell 构造 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：分离公理模式 ⟹ 不存在包含一切集合的集合。对公式 x∉ x 使用 ax.sep，令 R={x∈ A:x∉ x} 。由构造， R⊆ A ，且对每个 x 都有 x∈ R⟺(x∈ A∧ x∉ x). 若 R∈ A ，将 x=R 代入即得 R∈ R⟺ R∉ R ，矛盾。因此 R∉ A 。…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.no-universal-set.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.zfc.html#proofs">ZFC 公理系统</a><span class="sep">›</span><span aria-current="page">imp.no-universal-set</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.no-universal-set</code></p>
+  <h1>在给定集合内实施 Russell 构造</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">⟹</span> <a href="../nodes/prop.no-universal-set.html">不存在包含一切集合的集合</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.sep.html">分离公理模式</a> <span class="an-en" lang="en">Separation schema</span> <code>ax.sep</code>
+  <div class="an-stm"><p>对<a class="pn-xlink" data-xlink="def.first-order-language" href="../nodes/def.first-order-language.html" title="一阶语言">集合论语言</a>的每个<a class="pn-xlink" data-xlink="def.formula" href="../nodes/def.formula.html" title="公式">公式</a> <span class="mx">$\varphi (x, p)$</span>（其中 <span class="mx">$p$</span> 表示任意有限个参数，<span class="mx">$A,B$</span> 取不出现于公式中的新变元），下面是一条公理：</p><div class="mx mx-d">$$\forall p \forall A \exists B \forall x [ x \in B \leftrightarrow  ( x \in A \wedge  \varphi(x, p) ) ]$$</div><p>这样的 <span class="mx">$B$</span> 是 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。由<a class="pn-xlink" data-xlink="ax.ext" href="../nodes/ax.ext.html" title="外延公理">外延公理</a>，它是唯一的，记作 <span class="mx">$B = \{ x \in A : \varphi (x, p) \}$</span>。这组公理也称「子集公理」。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.no-universal-set.html">不存在包含一切集合的集合</a> <span class="an-en" lang="en">No set contains every set</span> <code>prop.no-universal-set</code>
+  <div class="an-stm"><div data-conclusion="prop.no-universal-set"><div lang="zh-CN"><p>对任何集合 <span class="mx">$A$</span>，都存在集合 <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集"><span class="mx">$R\subseteq A$</span></a> 满足 <span class="mx">$R\notin A$</span>。因而不存在以所有集合为元素的集合。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.no-universal-set"><strong>Conclusion</strong><div lang="en"><p>For every set <span class="mx">$A$</span>, there exists a set <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset"><span class="mx">$R\subseteq A$</span></a> such that <span class="mx">$R\notin A$</span>. Consequently, no set contains every set as an element.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Perform the Russell construction inside a given set</h3><div class="proof" lang="en"><p>For the formula <span class="mx">$x\notin x$</span>, apply the <a class="pn-xlink" data-xlink="ax.sep" href="../nodes/ax.sep.en.html" title="separation schema">separation schema</a> and let <span class="mx">$R=\{x\in A:x\notin x\}$</span>. By construction, <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset"><span class="mx">$R\subseteq A$</span></a>, and for every <span class="mx">$x$</span> we have</p><div class="mx mx-d">$$x\in R\iff(x\in A\wedge x\notin x).$$</div><p>If <span class="mx">$R\in A$</span>, substituting <span class="mx">$x=R$</span> gives <span class="mx">$R\in R\iff R\notin R$</span>, a contradiction. Thus <span class="mx">$R\notin A$</span>.</p><p>If a set <span class="mx">$V$</span> contained every set, taking <span class="mx">$A=V$</span> would yield a set outside <span class="mx">$V$</span>, namely <span class="mx">$R$</span>, a contradiction. This argument does not require <a class="pn-xlink" data-xlink="ax.found" href="../nodes/ax.found.en.html" title="foundation">foundation</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对公式 <span class="mx">$x\notin x$</span> 使用 <a class="pn-xlink" data-xlink="ax.sep" href="../nodes/ax.sep.html" title="分离公理模式">分离公理模式</a>，令 <span class="mx">$R=\{x\in A:x\notin x\}$</span>。由构造，<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集"><span class="mx">$R\subseteq A$</span></a>，且对每个 <span class="mx">$x$</span> 都有</p><div class="mx mx-d">$$x\in R\iff(x\in A\wedge x\notin x).$$</div><p>若 <span class="mx">$R\in A$</span>，将 <span class="mx">$x=R$</span> 代入即得 <span class="mx">$R\in R\iff R\notin R$</span>，矛盾。因此 <span class="mx">$R\notin A$</span>。</p><p>若有集合 <span class="mx">$V$</span> 以所有集合为元素，取 <span class="mx">$A=V$</span>，就得到不属于 <span class="mx">$V$</span> 的集合 <span class="mx">$R$</span>，矛盾。这个论证无需<a class="pn-xlink" data-xlink="ax.found" href="../nodes/ax.found.html" title="正则公理">正则公理</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.no-universal-set">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.no-universal-set.html#e-imp.no-universal-set">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.zfc.html#proofs">ZFC 公理系统 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.no-universal-set.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

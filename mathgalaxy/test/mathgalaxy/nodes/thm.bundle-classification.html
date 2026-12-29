@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>向量丛的分类与 Čech 上同调（classification of bundles） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 M 是第二可数的 Hausdorff 光滑流形， k≥1 ， mathfrak U=(Uα) 是开覆盖。令 G=GL(k,mathbb R) ， mathcal G 为光滑 G 值映射层。 在 Uαβ=Uα∩ Uβ 上给定光滑映射 gαβ:Uαβ→ G 。若在所有三重交上满足 gαβgβγ=gαγ ，就称其为… · English: classification of bundles">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bundle-classification.html">
+<link rel="alternate" type="text/markdown" href="thm.bundle-classification.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.bundle-classification.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.bundle-classification.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.bundle-classification.html">
+<link rel="alternate" hreflang="x-default" href="thm.bundle-classification.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="向量丛的分类与 Čech 上同调（classification of bundles） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 M 是第二可数的 Hausdorff 光滑流形， k≥1 ， mathfrak U=(Uα) 是开覆盖。令 G=GL(k,mathbb R) ， mathcal G 为光滑 G 值映射层。 在 Uαβ=Uα∩ Uβ 上给定光滑映射 gαβ:Uαβ→ G 。若在所有三重交上满足 gαβgβγ=gαγ ，就称其为… · English: classification of bundles">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bundle-classification.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bundle-classification.html#concept","name":"丛的分类","alternateName":"classification of bundles","description":"设 M 是第二可数的 Hausdorff 光滑流形， k≥1 ， mathfrak U=(Uα) 是开覆盖。令 G=GL(k,mathbb R) ， mathcal G 为光滑 G 值映射层。 在 Uαβ=Uα∩ Uβ 上给定光滑映射 gαβ:Uαβ→ G 。若在所有三重交上满足 gαβgβγ=gαγ ，就称其为…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bundle-classification.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 微分流形, 向量丛, 分类, Čech 上同调, 转移函数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"丛的示性类","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.characteristic.html"},{"@type":"ListItem","position":4,"name":"丛的分类","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bundle-classification.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.characteristic.html">丛的示性类</a><span class="sep">›</span><span aria-current="page">丛的分类</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.bundle-classification.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>丛的分类<span class="en" lang="en">classification of bundles</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.bundle-classification">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.bundle-classification.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">向量丛的分类与 Čech 上同调</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 31</li><li>微分几何</li><li>丛的示性类</li></ul>
+    <p class="idline"><code>thm.bundle-classification</code> · 定理 · 微分流形 · 向量丛 · 分类 · Čech 上同调 · 转移函数</p>
+    <p class="aka"><span class="aka-k">又称</span>丛的分类<span class="aka-s">·</span>平凡丛<span class="aka-s">·</span>平凡向量丛</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.second-countable" href="def.second-countable.html" title="第二可数空间">第二可数</a>的 Hausdorff <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，<span class="mx">$k\ge1$</span>，<span class="mx">$\mathfrak U=(U_\alpha)$</span> 是开覆盖。令 <span class="mx">$G=\operatorname{GL}(k,\mathbb R)$</span>，<span class="mx">$\mathcal G$</span> 为光滑 <span class="mx">$G$</span> 值映射层。</p><p>在 <span class="mx">$U_{\alpha\beta}=U_\alpha\cap U_\beta$</span> 上给定<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a> <span class="mx">$g_{\alpha\beta}:U_{\alpha\beta}\to G$</span>。若在所有三重交上满足 <span class="mx">$g_{\alpha\beta}g_{\beta\gamma}=g_{\alpha\gamma}$</span>，就称其为 <strong>Čech <span class="mx">$1$</span>-上闭链</strong>。两个上闭链等价，当且仅当存在光滑 <span class="mx">$h_\alpha:U_\alpha\to G$</span> 使 <span class="mx">$g^\prime_{\alpha\beta}=h_\alpha g_{\alpha\beta}h_\beta^{-1}$</span>。</p><p><strong>固定覆盖</strong>：等价类集 <span class="mx">$\check H^1(\mathfrak U;\mathcal G)$</span> 与在每个 <span class="mx">$U_\alpha$</span> 上都可平凡化的秩 <span class="mx">$k$</span> 实光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>的同构类一一对应。同构须覆盖<a class="pn-xlink" data-xlink="def.fiber-bundle" href="def.fiber-bundle.html" title="纤维丛">底空间</a>的恒等映射。</p><p><strong>任意覆盖</strong>：沿开覆盖的<a class="pn-xlink" data-xlink="def.refinement" href="def.refinement.html" title="覆盖的加细">加细</a>取余极限，<span class="mx">$\check H^1(M;\mathcal G)=\varinjlim_{\mathfrak U}\check H^1(\mathfrak U;\mathcal G)$</span> 分类 <span class="mx">$M$</span> 上全部秩 <span class="mx">$k$</span> 实光滑向量丛。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>若只用覆盖 <span class="mx">$\{M\}$</span>，只能得到平凡丛。例如 <span class="mx">$S^1$</span> 上的 Möbius 线丛必须借助更细的覆盖才能用<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>表示。</p><p><span class="mx">$\check H^0(M;\mathcal G)=C^\infty(M,G)$</span> 由整体<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>组成，连通性不迫使它们取常值。<span class="mx">$k=1$</span> 时 <span class="mx">$\mathbb R^\times$</span> 交换，<span class="mx">$\check H^1$</span> 是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，乘法对应线丛张量积。<span class="mx">$k\ge2$</span> 时一般只得到以平凡丛为基点的集合。</p><p>换<a class="pn-xlink" data-xlink="def.structure-group" href="def.structure-group.html" title="结构群">结构群</a>时，转移函数和换基函数都须取值于指定的群。以 <span class="mx">$\operatorname O(k)$</span> 为例，得到带<a class="pn-xlink" data-xlink="prop.bundle-metric" href="prop.bundle-metric.html" title="纤维度量的存在性">纤维度量</a>的实<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>，按等距丛同构分类。离散群 <span class="mx">$\operatorname{GL}(k,\mathbb Z)$</span> 对应整格局部系统，其实化带有平坦结构；一般实平坦丛的单值群未必保持整格。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$M$</span> be a second-countable Hausdorff smooth manifold, <span class="mx">$k\ge1$</span>, and <span class="mx">$\mathfrak U=(U_\alpha)$</span> an open cover. Set <span class="mx">$G=\operatorname{GL}(k,\mathbb R)$</span> and let <span class="mx">$\mathcal G$</span> be the sheaf of smooth <span class="mx">$G$</span>-valued maps.</p><p>On <span class="mx">$U_{\alpha\beta}=U_\alpha\cap U_\beta$</span> take smooth maps <span class="mx">$g_{\alpha\beta}:U_{\alpha\beta}\to G$</span>. They form a <strong>Čech <span class="mx">$1$</span>-cocycle</strong> if <span class="mx">$g_{\alpha\beta}g_{\beta\gamma}=g_{\alpha\gamma}$</span> holds on all triple intersections. Two cocycles are equivalent if and only if there exist smooth <span class="mx">$h_\alpha:U_\alpha\to G$</span> satisfying <span class="mx">$g^\prime_{\alpha\beta}=h_\alpha g_{\alpha\beta}h_\beta^{-1}$</span>.</p><p><strong>Fixed cover</strong>: the set of equivalence classes <span class="mx">$\check H^1(\mathfrak U;\mathcal G)$</span> corresponds bijectively to isomorphism classes of smooth real vector bundles of rank <span class="mx">$k$</span> trivializable over every <span class="mx">$U_\alpha$</span>. Isomorphisms must cover the identity on the base.</p><p><strong>Arbitrary covers</strong>: taking the colimit under refinement of open covers, <span class="mx">$\check H^1(M;\mathcal G)=\varinjlim_{\mathfrak U}\check H^1(\mathfrak U;\mathcal G)$</span> classifies all smooth real vector bundles of rank <span class="mx">$k$</span> over <span class="mx">$M$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Using only the cover <span class="mx">$\{M\}$</span> gives only trivial bundles. For example, the Möbius line bundle on <span class="mx">$S^1$</span> requires a finer cover for its description by transition functions.</p><p>The elements of <span class="mx">$\check H^0(M;\mathcal G)=C^\infty(M,G)$</span> are global smooth maps. Connectedness does not force them to be constant. When <span class="mx">$k=1$</span>, the group <span class="mx">$\mathbb R^\times$</span> is abelian and <span class="mx">$\check H^1$</span> is a group whose multiplication corresponds to the tensor product of line bundles. When <span class="mx">$k\ge2$</span>, one generally obtains only a set pointed by the trivial bundle.</p><p>When changing the structure group, both transition functions and changes of frame must take values in the specified group. For <span class="mx">$\operatorname O(k)$</span> this gives real vector bundles with fiber metrics, classified up to isometric bundle isomorphism. The discrete group <span class="mx">$\operatorname{GL}(k,\mathbb Z)$</span> corresponds to local systems of lattices whose realifications carry flat structures. The monodromy of a general flat real bundle need not preserve a lattice.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">类比 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-dep-cc-class">
+  <div class="edge-line"><span class="edge-head"><a href="def.characteristic-class.html">示性类</a></span><span class="kind">类比</span></div>
+  
+  
+  <div class="edge-note"><p>转移函数的上闭链给出向量丛的同构分类。示性类为每个同构类赋予上同调类，可用于区分丛，但未必给出完全分类。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mf2-bundle-classification">
+  <div class="edge-line"><span class="edge-head"><a href="prop.second-countable-consequences.html">第二可数空间的可分性与 Lindelöf 性</a>、<a href="def.vector-bundle.html">向量丛</a>、<a href="def.transition-function.html">转移函数</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.mf2-bundle-classification.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">转移函数与粘合互逆，按覆盖加细得到全部丛的同构类</div>
+<div data-conclusion="thm.bundle-classification"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.second-countable" href="def.second-countable.html" title="第二可数空间">第二可数</a>的 Hausdorff <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，<span class="mx">$k\ge1$</span>，<span class="mx">$\mathfrak U=(U_\alpha)$</span> 是开覆盖。令 <span class="mx">$G=\operatorname{GL}(k,\mathbb R)$</span>，<span class="mx">$\mathcal G$</span> 为光滑 <span class="mx">$G$</span> 值映射层。</p><p>在 <span class="mx">$U_{\alpha\beta}=U_\alpha\cap U_\beta$</span> 上给定<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a> <span class="mx">$g_{\alpha\beta}:U_{\alpha\beta}\to G$</span>。若在所有三重交上满足 <span class="mx">$g_{\alpha\beta}g_{\beta\gamma}=g_{\alpha\gamma}$</span>，就称其为 <strong>Čech <span class="mx">$1$</span>-上闭链</strong>。两个上闭链等价，当且仅当存在光滑 <span class="mx">$h_\alpha:U_\alpha\to G$</span> 使 <span class="mx">$g^\prime_{\alpha\beta}=h_\alpha g_{\alpha\beta}h_\beta^{-1}$</span>。</p><p><strong>固定覆盖</strong>：等价类集 <span class="mx">$\check H^1(\mathfrak U;\mathcal G)$</span> 与在每个 <span class="mx">$U_\alpha$</span> 上都可平凡化的秩 <span class="mx">$k$</span> 实光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>的同构类一一对应。同构须覆盖<a class="pn-xlink" data-xlink="def.fiber-bundle" href="def.fiber-bundle.html" title="纤维丛">底空间</a>的恒等映射。</p><p><strong>任意覆盖</strong>：沿开覆盖的<a class="pn-xlink" data-xlink="def.refinement" href="def.refinement.html" title="覆盖的加细">加细</a>取余极限，<span class="mx">$\check H^1(M;\mathcal G)=\varinjlim_{\mathfrak U}\check H^1(\mathfrak U;\mathcal G)$</span> 分类 <span class="mx">$M$</span> 上全部秩 <span class="mx">$k$</span> 实光滑向量丛。</p></div></div>
+  <div class="proof"><p><strong>从丛到上闭链。</strong> 选取每个 <span class="mx">$U_\alpha$</span> 上的光滑线性<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">平凡化</a> <span class="mx">$\Phi_\alpha$</span>。按 <span class="mx">$\Phi_\alpha\Phi_\beta^{-1}(p,v)=(p,g_{\alpha\beta}(p)v)$</span> 定义转移矩阵。将变换作用于标准基便知矩阵光滑；连续作两次变换，消去中间的平凡化，得到上闭链条件。</p><p><strong>由上闭链粘合。</strong> 在 <span class="mx">$\bigsqcup_\alpha U_\alpha\times\mathbb R^k$</span> 上按 <span class="mx">$(\beta,p,v)\sim(\alpha,p,g_{\alpha\beta}(p)v)$</span> 取商。上闭链条件与可逆性给出 <span class="mx">$g_{\alpha\alpha}=I$</span>、<span class="mx">$g_{\beta\alpha}=g_{\alpha\beta}^{-1}$</span> 和传递性。每块内<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>在其他块中的饱和部分是重叠区上的坐标变换像，因而开；商映射是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>。每块遂同胚于投影下 <span class="mx">$U_\alpha$</span> 的整个原像，各块的过渡是光滑且逐纤维线性的。因此局部乘积给出光滑结构和一致的纤维线性结构。</p><p>异纤维的点由<a class="pn-xlink" data-xlink="def.fiber-bundle" href="def.fiber-bundle.html" title="纤维丛">底空间</a>的不交开集分开，同纤维的点可在同一乘积开集内分开。底空间<a class="pn-xlink" data-xlink="def.second-countable" href="def.second-countable.html" title="第二可数空间">第二可数</a>，故可取<a class="pn-xlink" data-xlink="prop.second-countable-consequences" href="prop.second-countable-consequences.html" title="第二可数空间的可分性与 Lindelöf 性">可数子覆盖</a>，对应乘积开集各取可数基，合并即为总空间的可数基。由原丛<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>重新粘合时，<span class="mx">$\Phi_\alpha^{-1}$</span> 在等价点上取同一值，诱导到原丛的光滑丛同构。</p><p><strong>换基与同构。</strong> 丛同构在两边的平凡化下写为 <span class="mx">$(p,v)\mapsto(p,h_\alpha(p)v)$</span>。重叠上一致恰好要求 <span class="mx">$h_\alpha g_{\alpha\beta}=g^\prime_{\alpha\beta}h_\beta$</span>。反之此式保证局部同构和它们的逆分别粘合成整体映射，故得到固定覆盖的双射。</p><p><strong><a class="pn-xlink" data-xlink="def.refinement" href="def.refinement.html" title="覆盖的加细">加细</a>。</strong> 若 <span class="mx">$V_i\subset U_{r(i)}$</span>，取 <span class="mx">$g_{r(i)r(j)}$</span> 在 <span class="mx">$V_i\cap V_j$</span> 上的限制。换另一选择 <span class="mx">$s$</span> 时，以 <span class="mx">$h_i=g_{s(i)r(i)}|_{V_i}$</span> 换基即得新数据。原上闭链的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>也随限制保留，且逐次限制等于复合限制，所以得到相容的类集映射。每个丛都有平凡化覆盖；两个覆盖取逐对交即有公共加细。表示同构丛的数据在公共加细上按前段必等价，等价的数据也必给出同构丛。这就证明余极限与全部同构类的双射。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mf2-vectorbundle-bundleclass">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle.html">向量丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被分类的对象是秩 <span class="mx">$k$</span> 实光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>，同构须逐纤维线性并覆盖底空间的恒等映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-fb-class">
+  <div class="edge-line"><span class="edge-head"><a href="def.fiber-bundle.html">纤维丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分类使用<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>之间的<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>及其余循环条件。这里讨论秩为 <span class="mx">$k$</span> 的实<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>，<a class="pn-xlink" data-xlink="def.structure-group" href="def.structure-group.html" title="结构群">结构群</a>为 <span class="mx">$G = \operatorname{GL}(k,\mathbb{R})$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-bclass">
+  <div class="edge-line"><span class="edge-head"><a href="def.local-trivialization.html">局部平凡化</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>由重叠区域上的一个<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>与另一个局部平凡化的逆复合得到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-tf-class">
+  <div class="edge-line"><span class="edge-head"><a href="def.transition-function.html">转移函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分类定理的主语就是<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>：丛的同构类 = 上闭链模换基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-sg-class">
+  <div class="edge-line"><span class="edge-head"><a href="def.structure-group.html">结构群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里分类的是秩 <span class="mx">$k$</span> 的实光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>。取<a class="pn-xlink" data-xlink="def.structure-group" href="def.structure-group.html" title="结构群">结构群</a> <span class="mx">$G=\operatorname{GL}(k,\mathbb R)$</span>，以 <span class="mx">$\mathcal G$</span> 表示光滑 <span class="mx">$G$</span> 值映射层，在所有开覆盖上取加细余极限得到分类集 <span class="mx">$\check H^1(M;\mathcal G)$</span>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §27.1, Proposition 27.8 (principal bundle transition functions)</li><li>J. M. Lee, Introduction to Smooth Manifolds, 2nd ed., Lemma 10.6, p. 253, Problems 10-6 and 10-12, pp. 269–270（固定覆盖的粘合与换基，加细取余极限见本条证明）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">17 个</span></h2><ul class="sibs"><li><a href="def.principal-bundle.html">主丛</a><span class="lay">layer 27</span></li><li><a href="def.associated-bundle.html">配丛</a><span class="lay">layer 28</span></li><li><a href="def.frame-bundle.html">帧丛</a><span class="lay">layer 28</span></li><li><a href="prop.principal-bundle-transitions.html">主丛的转移函数</a><span class="lay">layer 28</span></li><li><a href="def.characteristic-class.html">示性类</a><span class="lay">layer 29</span></li><li><a href="prop.associated-bundle-sections.html">配丛的局部平凡化与截面</a><span class="lay">layer 29</span></li><li><a href="def.chern-class.html">陈类</a><span class="lay">layer 30</span></li><li><a href="def.structure-group.html">结构群</a><span class="lay">layer 30</span></li><li><a href="def.vector-bundle-connection.html">向量丛上的联络与曲率</a><span class="lay">layer 31</span></li><li><a href="thm.splitting-principle.html">分裂原理</a><span class="lay">layer 34</span></li><li><a href="prop.euler-top-chern.html">复定向下的顶陈类</a><span class="lay">layer 35</span></li><li><a href="prop.structure-group-associated.html">由转移函数粘合主丛</a><span class="lay">layer 35</span></li><li><a href="prop.frame-associated-equivalence.html">帧丛与标准表示配丛互逆</a><span class="lay">layer 36</span></li><li><a href="thm.chern-weil.html">陈–Weil 同态</a><span class="lay">layer 38</span></li><li><a href="thm.chern-curvature-comparison.html">陈类的曲率代表</a><span class="lay">layer 42</span></li><li><a href="prop.chern-class-line-bundle.html">线丛的陈类计算</a><span class="lay">layer 43</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.bundle-classification">在星图里打开「丛的分类」</a>　·　
+      <a href="../browse/diffgeom.characteristic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.bundle-classification.md">Markdown 原文</a>　·　
+      <a href="thm.bundle-classification.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.bundle-classification</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

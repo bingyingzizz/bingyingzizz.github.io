@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使给定预层族成为层的最细拓扑（The finest topology making a given family of presheaves into sheaves） · 数学星图 MathGalaxy</title>
+<meta name="description" content="给定范畴上的一族集合值预层 mathcal F （在固定的宇宙内考虑，必要时扩大论域）。规定筛 R⊆ hX 覆盖，当且仅当对所有 u:Y→ X 和 F∈mathcal F ，限制 F(Y)→Hom(u^R,F) 是双射。这给出使每个 F 成为层的最细 Grothendieck 拓扑。 · English: The finest topology making a given family of presheaves into sheaves">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.finest-sheaf-topology.html">
+<link rel="alternate" type="text/markdown" href="prop.finest-sheaf-topology.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.finest-sheaf-topology.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.finest-sheaf-topology.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.finest-sheaf-topology.html">
+<link rel="alternate" hreflang="x-default" href="prop.finest-sheaf-topology.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="使给定预层族成为层的最细拓扑（The finest topology making a given family of presheaves into sheaves） · 数学星图 MathGalaxy">
+<meta property="og:description" content="给定范畴上的一族集合值预层 mathcal F （在固定的宇宙内考虑，必要时扩大论域）。规定筛 R⊆ hX 覆盖，当且仅当对所有 u:Y→ X 和 F∈mathcal F ，限制 F(Y)→Hom(u^R,F) 是双射。这给出使每个 F 成为层的最细 Grothendieck 拓扑。 · English: The finest topology making a given family of presheaves into sheaves">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.finest-sheaf-topology.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.finest-sheaf-topology.html#concept","name":"使给定预层族成为层的最细拓扑","alternateName":"The finest topology making a given family of presheaves into sheaves","description":"给定范畴上的一族集合值预层 mathcal F （在固定的宇宙内考虑，必要时扩大论域）。规定筛 R⊆ hX 覆盖，当且仅当对所有 u:Y→ X 和 F∈mathcal F ，限制 F(Y)→Hom(u^R,F) 是双射。这给出使每个 F 成为层的最细 Grothendieck 拓扑。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.finest-sheaf-topology.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"使给定预层族成为层的最细拓扑"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"层与拓扑","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.sheaf.html"},{"@type":"ListItem","position":4,"name":"使给定预层族成为层的最细拓扑","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.finest-sheaf-topology.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.sheaf.html">层与拓扑</a><span class="sep">›</span><span aria-current="page">使给定预层族成为层的最细拓扑</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.finest-sheaf-topology.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>使给定预层族成为层的最细拓扑<span class="en" lang="en">The finest topology making a given family of presheaves into sheaves</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.finest-sheaf-topology">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.finest-sheaf-topology.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 17</li><li>范畴论</li><li>层与拓扑</li></ul>
+    <p class="idline"><code>prop.finest-sheaf-topology</code> · 使给定预层族成为层的最细拓扑</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>给定<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>上的一族<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">集合值预层</a> <span class="mx">$\mathcal F$</span>（在固定的宇宙内考虑，必要时扩大论域）。规定<a class="pn-xlink" data-xlink="def.sieve" href="def.sieve.html" title="筛">筛</a> <span class="mx">$R\subseteq h_X$</span> 覆盖，当且仅当对所有 <span class="mx">$u:Y\to X$</span> 和 <span class="mx">$F\in\mathcal F$</span>，<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">限制</a> <span class="mx">$F(Y)\to\operatorname{Hom}(u^*R,F)$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。这给出使每个 <span class="mx">$F$</span> 成为层的<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">最细 Grothendieck 拓扑</a>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.grothendieck-topology.html">Grothendieck 拓扑</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Given a family of <a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.en.html" title="presheaf">set-valued presheaves</a> <span class="mx">$\mathcal F$</span> on a <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">category</a> (within a fixed universe, enlarging it if necessary), declare a <a class="pn-xlink" data-xlink="def.sieve" href="def.sieve.en.html" title="sieve">sieve</a> <span class="mx">$R\subseteq h_X$</span> covering if and only if for every <span class="mx">$u:Y\to X$</span> and <span class="mx">$F\in\mathcal F$</span> the <a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.en.html" title="presheaf">restriction map</a> <span class="mx">$F(Y)\to\operatorname{Hom}(u^*R,F)$</span> is <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">bijective</a>. This defines the finest <a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.en.html" title="Grothendieck Topology">Grothendieck topology</a> making every <span class="mx">$F$</span> a sheaf.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.finest-sheaf-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.grothendieck-topology.html">Grothendieck 拓扑</a>、<a href="def.sheaf.html">层</a>、<a href="lem.yoneda.html">米田引理</a>、<a href="def.sieve.html">筛</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.finest-sheaf-topology.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">局部粘合的唯一性保证传递性</div>
+<div data-conclusion="prop.finest-sheaf-topology"><strong>结论</strong><div lang="zh-CN"><p>给定<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>上的一族<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">集合值预层</a> <span class="mx">$\mathcal F$</span>（在固定的宇宙内考虑，必要时扩大论域）。规定<a class="pn-xlink" data-xlink="def.sieve" href="def.sieve.html" title="筛">筛</a> <span class="mx">$R\subseteq h_X$</span> 覆盖，当且仅当对所有 <span class="mx">$u:Y\to X$</span> 和 <span class="mx">$F\in\mathcal F$</span>，<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">限制</a> <span class="mx">$F(Y)\to\operatorname{Hom}(u^*R,F)$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。这给出使每个 <span class="mx">$F$</span> 成为层的<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">最细 Grothendieck 拓扑</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.sieve" href="def.sieve.html" title="筛">极大筛</a>满足条件，这是<a class="pn-xlink" data-xlink="lem.yoneda" href="lem.yoneda.html" title="米田引理">米田引理</a>。连续两次<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>等于沿复合拉回，故条件对拉回稳定。</p><p>设 <span class="mx">$S$</span> 覆盖且对每个 <span class="mx">$f\in S$</span> 都有 <span class="mx">$f^*R$</span> 覆盖。沿任意 <span class="mx">$u$</span> 拉回后，假设仍成立，因为 <span class="mx">$g\in u^*S$</span> 意味着 <span class="mx">$ug\in S$</span>。因此只需证明 <span class="mx">$F(X)\to\operatorname{Hom}(R,F)$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。</p><p>给定 <span class="mx">$R$</span> 上的<a class="pn-xlink" data-xlink="def.sheaf" href="def.sheaf.html" title="层">相容族</a> <span class="mx">$t$</span>。对 <span class="mx">$f:Y\to X$</span> 属于 <span class="mx">$S$</span>，将族 <span class="mx">$(t_{fg})_{g\in f^*R}$</span> 唯一粘为 <span class="mx">$s_f\in F(Y)$</span>。沿任何 <span class="mx">$h$</span> 限制后所得截面和 <span class="mx">$s_{fh}$</span> 在 <span class="mx">$(fh)^*R$</span> 上相同，故相等。于是 <span class="mx">$(s_f)$</span> 在 <span class="mx">$S$</span> 上相容，可唯一粘为 <span class="mx">$s\in F(X)$</span>。若 <span class="mx">$r\in R$</span>，则对 <span class="mx">$g\in r^*S$</span>，有 <span class="mx">$s|_{rg}=s_{rg}=t_{rg}$</span>，中间的等式由恒等箭头属于 <span class="mx">$(rg)^*R$</span> 得到。由 <span class="mx">$r^*S$</span> 上的<a class="pn-xlink" data-xlink="def.separated-presheaf" href="def.separated-presheaf.html" title="分离预层">分离性</a>，<span class="mx">$s|_r=t_r$</span>。任何粘合都必须限制为各 <span class="mx">$s_f$</span>，所以唯一。</p><p>取 <span class="mx">$u=1_X$</span> 可知每个 <span class="mx">$F$</span> 是层。反过来，任何使这些<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>成为层的拓扑，其<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">覆盖筛</a>的所有拉回均满足上述双射，故该拓扑的覆盖筛都在上述拓扑中。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.s59-grothendieck-topology-finest-sheaf-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论给出使所有给定<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>成为层的最细拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.s59-presheaf-finest-sheaf-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.presheaf.html">预层</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>输入为一族<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.s59-sieve-finest-sheaf-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.sieve.html">筛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>候选覆盖由筛逐个规定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.s59-sheaf-finest-sheaf-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.sheaf.html">层</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拓扑使每个给定<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>满足层条件。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>B. Le Stum, An introduction to condensed mathematics (10 March 2025), Lemma 3.2.14, pp. 70–71（可表示预层的情形，证明逐个适用于任意指定的预层族）。</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">60 个</span></h2><ul class="sibs"><li><a href="def.sieve.html">筛</a><span class="lay">layer 10</span></li><li><a href="def.grothendieck-topology.html">Grothendieck 拓扑</a><span class="lay">layer 11</span></li><li><a href="prop.sieve-generated-by-family.html">族生成的筛</a><span class="lay">layer 11</span></li><li><a href="def.canonical-topology.html">标准拓扑</a><span class="lay">layer 12</span></li><li><a href="def.closed-sieve.html">闭筛与筛的闭包</a><span class="lay">layer 12</span></li><li><a href="def.separated-presheaf.html">分离预层</a><span class="lay">layer 12</span></li><li><a href="def.topologically-generating.html">拓扑生成集</a><span class="lay">layer 12</span></li><li><a href="prop.covering-sieves-filter.html">覆盖筛构成滤子</a><span class="lay">layer 12</span></li><li><a href="prop.topology-alternative-axiom.html">拓扑公理的替代形式</a><span class="lay">layer 12</span></li><li><a href="def.cech-functor.html">Čech 函子</a><span class="lay">layer 13</span></li><li><a href="def.sheaf.html">层</a><span class="lay">layer 13</span></li><li><a href="def.stalk.html">茎与芽</a><span class="lay">layer 13</span></li><li><a href="def.associated-sheaf.html">关联层</a><span class="lay">layer 14</span></li><li><a href="def.disjoint-coproduct.html">不交余积</a><span class="lay">layer 14</span></li><li><a href="def.effective-equivalence.html">有效等价关系</a><span class="lay">layer 14</span></li><li><a href="def.pretopology.html">预拓扑</a><span class="lay">layer 14</span></li><li><a href="def.regular-epi.html">正则满态射</a><span class="lay">layer 14</span></li><li><a href="def.section-functor.html">截面函子</a><span class="lay">layer 14</span></li><li><a href="def.skyscraper-sheaf-set.html">集合值天际线层</a><span class="lay">layer 14</span></li><li><a href="def.universal-colimit.html">万有余极限</a><span class="lay">layer 14</span></li><li><a href="lem.kernel-pair-quotient-mono.html">核对商的单态射引理</a><span class="lay">layer 14</span></li><li><a href="prop.stalk-separated.html">茎与分离预层</a><span class="lay">layer 14</span></li><li><a href="def.constant-presheaf.html">常预层</a><span class="lay">layer 15</span></li><li><a href="def.universal-regular-epi.html">万有正则满态射</a><span class="lay">layer 15</span></li><li><a href="prop.regular-epi-kernel-pair.html">正则满态射的核对刻画</a><span class="lay">layer 15</span></li><li><a href="prop.sheaf-stalk-iso.html">茎判别层同构</a><span class="lay">layer 15</span></li><li><a href="prop.site-covering-families-pretopology.html">覆盖族构成预拓扑</a><span class="lay">layer 15</span></li><li><a href="thm.sheaf-descent.html">层的下降条件</a><span class="lay">layer 15</span></li><li><a href="def.constant-sheaf.html">常层</a><span class="lay">layer 16</span></li><li><a href="def.universal-effective-equivalence.html">万有有效等价关系</a><span class="lay">layer 16</span></li><li><a href="prop.cech-properties.html">Čech 函子的性质</a><span class="lay">layer 17</span></li><li><a href="prop.constant-sheaf-top.html">拓扑空间上的常层就是离散空间的层</a><span class="lay">layer 17</span></li><li><a href="prop.generating-site-comparison.html">拓扑生成满子景的比较引理</a><span class="lay">layer 17</span></li><li><a href="prop.set-effective-quotient.html">集合的有效商与正则满射</a><span class="lay">layer 17</span></li><li><a href="prop.disjoint-universal.html">不交万有余积与次标准拓扑</a><span class="lay">layer 18</span></li><li><a href="thm.sheafification.html">层化</a><span class="lay">layer 18</span></li><li><a href="prop.associated-sheaf-sections.html">关联层表示截面</a><span class="lay">layer 19</span></li><li><a href="prop.constant-sheaf-adjunction.html">常层的伴随</a><span class="lay">layer 19</span></li><li><a href="prop.constant-sheaf-preserves-limits.html">常层函子保有限极限</a><span class="lay">layer 19</span></li><li><a href="prop.sheaf-epi-criterion.html">满态射的局部判据</a><span class="lay">layer 19</span></li><li><a href="prop.sheafification-image.html">层化与像交换</a><span class="lay">layer 19</span></li><li><a href="prop.sheafify-equivalence.html">层化与等价关系交换</a><span class="lay">layer 19</span></li><li><a href="prop.site-properties.html">层范畴的极限与余极限</a><span class="lay">layer 19</span></li><li><a href="prop.stalk-of-sheafification.html">层化不改变茎</a><span class="lay">layer 19</span></li><li><a href="cor.section-functor-limits.html">截面函子保小极限</a><span class="lay">layer 20</span></li><li><a href="def.crystalline-sheaf.html">晶体层</a><span class="lay">layer 20</span></li><li><a href="prop.inverse-image-constant-sheaf.html">常层沿拉回不变</a><span class="lay">layer 20</span></li><li><a href="prop.sheaf-colimits-universal.html">层范畴的余极限万有</a><span class="lay">layer 20</span></li><li><a href="prop.sheaf-coproducts-disjoint.html">层范畴的余积不交</a><span class="lay">layer 20</span></li><li><a href="prop.sheaf-epi-regular.html">层范畴的满态射是正则满态射</a><span class="lay">layer 20</span></li><li><a href="prop.sheaf-equivalence-effective.html">层范畴的等价关系有效</a><span class="lay">layer 20</span></li><li><a href="prop.sheaf-filtered-colimits-exact.html">层范畴的滤过余极限正合</a><span class="lay">layer 20</span></li><li><a href="prop.sheaf-mono-epi-iso.html">层中单满即同构</a><span class="lay">layer 20</span></li><li><a href="prop.sheafification-slice-colimit.html">层化是切片上的余极限</a><span class="lay">layer 20</span></li><li><a href="prop.covering-sieve-epi.html">覆盖筛与关联层余积满态射</a><span class="lay">layer 21</span></li><li><a href="prop.sheaf-epi-universal-regular.html">层范畴的满态射是万有正则满态射</a><span class="lay">layer 21</span></li><li><a href="prop.sieve-covering-equivalent.html">覆盖筛的四条等价</a><span class="lay">layer 21</span></li><li><a href="prop.sheaf-equivalence-universal-effective.html">层范畴的等价关系万有且有效</a><span class="lay">layer 22</span></li><li><a href="prop.crystalline-sheaf-equiv.html">晶体层与基空间上的层</a><span class="lay">layer 23</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.finest-sheaf-topology">在星图里打开「使给定预层族成为层的最细拓扑」</a>　·　
+      <a href="../browse/cat.sheaf.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.finest-sheaf-topology.md">Markdown 原文</a>　·　
+      <a href="prop.finest-sheaf-topology.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.finest-sheaf-topology</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

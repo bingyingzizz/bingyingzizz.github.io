@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用分配律补齐零元的运算 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：域 + 整环 ⟹ 域是整环。先由 a0=a(0+0)=a0+a0 在加法群中消去一项，得 a0=0 。同理 0a=0 。非零元在乘法下构成交换群，故其中有单位 1≠0 ，且任意两个非零元的乘积非零。乘法的结合律与交换律在所有因子非零时由群公理给出，至少一个因子等于零时两侧同为零。又…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.field-domain.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.ring-structure.html#proofs">环、理想与局部化</a><span class="sep">›</span><span aria-current="page">imp.field-domain</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.field-domain</code></p>
+  <h1>用分配律补齐零元的运算</h1>
+  <p class="pf-rel big"><a href="../nodes/def.field.html">域</a> <span class="op">+</span> <a href="../nodes/def.int-domain.html">整环</a> <span class="op">⟹</span> <a href="../nodes/prop.field-domain.html">域是整环</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.field.html">域</a> <span class="an-en" lang="en">Field</span> <code>def.field</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是一个<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$F$</span> 上的两个<strong><a class="pn-xlink" data-xlink="def.binary-operation" href="../nodes/def.binary-operation.html" title="二元运算">二元运算</a></strong>（即两个函数 <span class="mx">$F \times F \to F$</span>）。称 <span class="mx">$(F, +, \cdot)$</span> 是一个<strong>域</strong>，当且仅当：</p><ul><li><span class="mx">$(F, +)$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>；</li><li><span class="mx">$(F \setminus \{0\}, \cdot)$</span> 是<strong>阿贝尔群</strong>（这里 <span class="mx">$0$</span> 是加法群的单位元）；</li><li><strong>分配律</strong> <span class="mx">$a (b + c) = ab + ac$</span> 和 <span class="mx">$(a+b)c=ac+bc$</span> 对一切 <span class="mx">$a, b, c \in F$</span> 成立。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.int-domain.html">整环</a> <span class="an-en" lang="en">Integral domain</span> <code>def.int-domain</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换、含幺、且 <span class="mx">$A \ne \{0\}$</span> 的环。若 <span class="mx">$ab = 0$</span> 只可能 <span class="mx">$a = 0$</span> 或 <span class="mx">$b = 0$</span>，就称 <span class="mx">$A$</span> 是<strong>整环</strong>（<span class="mx">$A$</span> 没有零因子）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.field-domain.html">域是整环</a> <span class="an-en" lang="en">Every field is an integral domain</span> <code>prop.field-domain</code>
+  <div class="an-stm"><div data-conclusion="prop.field-domain"><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>都是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>。特别地，域中非零元的乘积仍非零。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.field-domain"><strong>Conclusion</strong><div lang="en"><p>Every <a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.en.html" title="field">field</a> is an <a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.en.html" title="integral domain">integral domain</a>. In particular, a product of nonzero elements of a field is again nonzero.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Using the distributive laws to handle products with zero</h3><div class="proof" lang="en"><p>First, cancelling one term of <span class="mx">$a0=a(0+0)=a0+a0$</span> in the additive group gives <span class="mx">$a0=0$</span>. Similarly, <span class="mx">$0a=0$</span>. The nonzero elements form an <a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.en.html" title="abelian group">abelian group</a> under multiplication, so they include an identity <span class="mx">$1\ne0$</span>, and the product of any two nonzero elements is nonzero. Associativity and commutativity of multiplication follow from the group axioms when all factors are nonzero. When at least one factor is zero, both sides are zero. Moreover, <span class="mx">$1\cdot0=0$</span>, so <span class="mx">$1$</span> is a multiplicative identity for the whole <a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.en.html" title="field">field</a>. Together with the axioms of the additive group and the distributive laws, this gives all the conditions for an <a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.en.html" title="integral domain">integral domain</a>.</p></div><div class="proof" lang="en"><p>Every <a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.en.html" title="field">field</a> is an <a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.en.html" title="integral domain">integral domain</a>, so the product of two nonzero elements is nonzero.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>先由 <span class="mx">$a0=a(0+0)=a0+a0$</span> 在加法群中消去一项，得 <span class="mx">$a0=0$</span>。同理 <span class="mx">$0a=0$</span>。非零元在乘法下构成<a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">交换群</a>，故其中有单位 <span class="mx">$1\ne0$</span>，且任意两个非零元的乘积非零。乘法的结合律与交换律在所有因子非零时由群公理给出，至少一个因子等于零时两侧同为零。又 <span class="mx">$1\cdot0=0$</span>，故 <span class="mx">$1$</span> 是整个域的乘法单位元。合并加法群公理和分配律便得到<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>的全部条件。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>每个域都是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>，因而两个非零元的乘积非零。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.field-domain">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.field-domain.html#e-imp.field-domain">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.ring-structure.html#proofs">环、理想与局部化 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.field-domain.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

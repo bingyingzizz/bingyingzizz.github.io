@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Runge 逼近定理：补集连通的紧集上可用多项式逼近（Runge approximation theorem） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K ⊂ ℂ 是紧集， f 在 K 的某个邻域上全纯。若 ℂ ∖ K 连通（即 K 没有洞），则对每个 ε 0 存在多项式 p ，使 supz ∈ K |f(z) - p(z)| &lt; ε. 一般情形（允许 ℂ∖ K 不连通）： f 可以用有理函数逼近，且这些有理函数的极点可以预先指定在 ℂ∖ K 的每个连通分支… · English: Runge approximation theorem">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.runge.html">
+<link rel="alternate" type="text/markdown" href="thm.runge.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.runge.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.runge.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.runge.html">
+<link rel="alternate" hreflang="x-default" href="thm.runge.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Runge 逼近定理：补集连通的紧集上可用多项式逼近（Runge approximation theorem） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K ⊂ ℂ 是紧集， f 在 K 的某个邻域上全纯。若 ℂ ∖ K 连通（即 K 没有洞），则对每个 ε 0 存在多项式 p ，使 supz ∈ K |f(z) - p(z)| &lt; ε. 一般情形（允许 ℂ∖ K 不连通）： f 可以用有理函数逼近，且这些有理函数的极点可以预先指定在 ℂ∖ K 的每个连通分支… · English: Runge approximation theorem">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.runge.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3E7FB8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.runge.html#concept","name":"Runge 逼近定理","alternateName":"Runge approximation theorem","description":"设 K ⊂ ℂ 是紧集， f 在 K 的某个邻域上全纯。若 ℂ ∖ K 连通（即 K 没有洞），则对每个 ε 0 存在多项式 p ，使 supz ∈ K |f(z) - p(z)| < ε. 一般情形（允许 ℂ∖ K 不连通）： f 可以用有理函数逼近，且这些有理函数的极点可以预先指定在 ℂ∖ K 的每个连通分支…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.runge.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"复变函数, Runge, 逼近, 有理函数, 解析延拓"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"解析延拓与整函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.entire.html"},{"@type":"ListItem","position":4,"name":"Runge 逼近定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.runge.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3E7FB8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.entire.html">解析延拓与整函数</a><span class="sep">›</span><span aria-current="page">Runge 逼近定理</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.runge.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Runge 逼近定理<span class="en" lang="en">Runge approximation theorem</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.runge">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.runge.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Runge 逼近定理：补集连通的紧集上可用多项式逼近</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 41</li><li>复变函数</li><li>解析延拓与整函数</li></ul>
+    <p class="idline"><code>thm.runge</code> · 复变函数 · Runge · 逼近 · 有理函数 · 解析延拓</p>
+    <p class="aka"><span class="aka-k">又称</span>Runge 逼近定理<span class="aka-s">·</span>龙格逼近定理<span class="aka-s">·</span>龙格</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$K \subset \mathbb{C}$</span> 是<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧集</a>，<span class="mx">$f$</span> 在 <span class="mx">$K$</span> 的某个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>上<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>。若 <span class="mx">$\mathbb{C} \setminus K$</span> <a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>（即 <span class="mx">$K$</span> 没有洞），则对每个 <span class="mx">$\varepsilon &gt; 0$</span> 存在<strong><a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">多项式</a></strong> <span class="mx">$p$</span>，使</p><div class="mx mx-d">$$\sup_{z \in K} |f(z) - p(z)| &lt; \varepsilon.$$</div><p>一般情形（允许 <span class="mx">$\mathbb{C}\setminus K$</span> 不连通）：<span class="mx">$f$</span> 可以用<strong>有理函数</strong>逼近，且这些有理函数的<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>可以预先指定在 <span class="mx">$\mathbb{C}\setminus K$</span> 的每个<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分支</a>里各取一点。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.planar-runge-exhaustion.html">平面开集的 Runge 穷竭</a> · <a href="prop.runge-domain-rational-approximation.html">区域外极点的有理逼近</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">多项式</a>逼近利用补集<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>性把<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>移到<a class="pn-xlink" data-xlink="def.riemann-sphere" href="def.riemann-sphere.html" title="扩充复平面与球极投影">无穷远</a>。补集有界分支中的极点一般需要保留，可在该分支中预先选定位置。此定理是有理逼近的工具；规定亚纯函数的 Laurent 主部则是 <a class="pn-xlink" data-xlink="thm.mittag-leffler" href="thm.mittag-leffler.html" title="Mittag-Leffler 定理">Mittag-Leffler 定理</a>，规定整函数的零点则是 <a class="pn-xlink" data-xlink="thm.weierstrass-product" href="thm.weierstrass-product.html" title="Weierstrass 乘积定理">Weierstrass 乘积定理</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$K \subset \mathbb{C}$</span> be compact, and let <span class="mx">$f$</span> be holomorphic on a neighborhood of <span class="mx">$K$</span>. If <span class="mx">$\mathbb{C} \setminus K$</span> is connected (that is, <span class="mx">$K$</span> has no holes), then for each <span class="mx">$\varepsilon &gt; 0$</span> there is a <strong>polynomial</strong> <span class="mx">$p$</span> such that</p><div class="mx mx-d">$$\sup_{z \in K} |f(z) - p(z)| &lt; \varepsilon.$$</div><p>In the general case (allowing <span class="mx">$\mathbb{C}\setminus K$</span> to be disconnected), <span class="mx">$f$</span> can be approximated by <strong>rational functions</strong> whose poles are restricted to one point chosen in advance in each connected component of <span class="mx">$\mathbb{C}\setminus K$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p><a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.en.html" title="polynomials in one variable">Polynomial</a> approximation uses <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connectedness</a> of the complement to move poles to infinity. <a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.en.html" title="Isolated Singularity">Poles</a> in bounded <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">components</a> of the complement generally must be retained, and their positions within each component may be chosen in advance. This theorem is a tool for rational approximation; for prescribing the Laurent principal parts of a meromorphic function see <a class="pn-xlink" data-xlink="thm.mittag-leffler" href="thm.mittag-leffler.en.html" title="Mittag-Leffler theorem">Mittag-Leffler theorem</a>, and for prescribing the zeros of an entire function see <a class="pn-xlink" data-xlink="thm.weierstrass-product" href="thm.weierstrass-product.en.html" title="Weierstrass product theorem">Weierstrass product theorem</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.q23-runge-domain-rational">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.laurent-singularity.html">Laurent 主部判别孤立奇点</a> <span class="plus">+</span> <a href="thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <span class="arrow">⟹</span> <a href="prop.runge-domain-rational-approximation.html">区域外极点的有理逼近</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.q23-runge-domain-rational.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把无界分支的极点移为多项式</div>
+<div data-conclusion="prop.runge-domain-rational-approximation"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\Omega\subset\mathbb C$</span> 为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，<span class="mx">$K\subset\Omega$</span> 非空<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧集</a>，<span class="mx">$\mathbb C\setminus K$</span> 的<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">有界连通分支</a>只有有限多个且每一个都与 <span class="mx">$\mathbb C\setminus\Omega$</span> 相交。设 <span class="mx">$f$</span> 在 <span class="mx">$K$</span> 的某个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a><a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>。则对任意 <span class="mx">$\varepsilon&gt;0$</span>，存在有理函数 <span class="mx">$T$</span>，其所有有限<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>均在 <span class="mx">$\mathbb C\setminus\Omega$</span> 内，并且</p><div class="mx mx-d">$$\sup_{z\in K}|f(z)-T(z)|&lt;\varepsilon.$$</div><p>特别地，<span class="mx">$T$</span> 在 <span class="mx">$\Omega$</span> 上全纯。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$R&gt;0$</span> 使 <span class="mx">$K\subset B(0,R)$</span>。在 <span class="mx">$\mathbb C\setminus K$</span> 的每个有界连通分支里选一点 <span class="mx">$s_i\in\mathbb C\setminus\Omega$</span>；在唯一无界分支中选 <span class="mx">$s_0$</span> 满足 <span class="mx">$|s_0|&gt;R+1$</span>（该分支包含 <span class="mx">$|z|&gt;R$</span>）。由 <a class="pn-xlink" data-xlink="thm.runge" href="thm.runge.html" title="Runge 逼近定理">Runge 逼近定理</a>，存在有理函数 <span class="mx">$Q$</span>，其有限<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>仅可能位于这些点，且 <span class="mx">$\sup_K|f-Q|&lt;\varepsilon/2$</span>。</p><p>取 <span class="mx">$Q$</span> 在 <span class="mx">$s_0$</span> 处的 <a class="pn-xlink" data-xlink="prop.laurent-singularity" href="prop.laurent-singularity.html" title="Laurent 主部判别孤立奇点">Laurent 主部</a> <span class="mx">$P_0$</span>；若无极点取零。由 <a class="pn-xlink" data-xlink="prop.laurent-singularity" href="prop.laurent-singularity.html" title="Laurent 主部判别孤立奇点">Laurent 主部判别孤立奇点</a>，<span class="mx">$Q-P_0$</span> 可在 <span class="mx">$s_0$</span> 处<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>延拓。由于 <span class="mx">$P_0$</span> 在圆盘 <span class="mx">$|z|&lt;|s_0|$</span> 上全纯，<a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.html" title="全纯函数的 Taylor 展开">全纯函数的 Taylor 展开</a> 给出收敛于它的 <a class="pn-xlink" data-xlink="thm.taylor-complex" href="thm.taylor-complex.html" title="全纯函数的 Taylor 展开">Taylor 级数</a>，其部分和在<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧集</a> <span class="mx">$\overline B(0,R)$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致趋于</a> <span class="mx">$P_0$</span>。取部分和<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">多项式</a> <span class="mx">$q$</span> 使 <span class="mx">$\sup_K|P_0-q|&lt;\varepsilon/2$</span>。令 <span class="mx">$T=Q-P_0+q$</span>，则它仍为有理函数且有限极点仅可能位于 <span class="mx">$s_i\in\mathbb C\setminus\Omega$</span>，并且</p><div class="mx mx-d">$$\sup_K|f-T|\le\sup_K|f-Q|+\sup_K|P_0-q|&lt;\varepsilon.$$</div></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.runge">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a>、<a href="thm.cauchy-integral-formula.html">Cauchy 积分公式</a>、<a href="thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a>、<a href="prop.contour-sum-estimate.html">围道积分的分割和与长度估计</a>、<a href="thm.geometric-series.html">几何级数</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.runge.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">网格上的 Cauchy 表示、围道积分的分割和逼近，再沿路径搬运极点</div>
+<div data-conclusion="thm.runge"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K \subset \mathbb{C}$</span> 是<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧集</a>，<span class="mx">$f$</span> 在 <span class="mx">$K$</span> 的某个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>上<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>。若 <span class="mx">$\mathbb{C} \setminus K$</span> <a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>（即 <span class="mx">$K$</span> 没有洞），则对每个 <span class="mx">$\varepsilon &gt; 0$</span> 存在<strong><a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">多项式</a></strong> <span class="mx">$p$</span>，使</p><div class="mx mx-d">$$\sup_{z \in K} |f(z) - p(z)| &lt; \varepsilon.$$</div><p>一般情形（允许 <span class="mx">$\mathbb{C}\setminus K$</span> 不连通）：<span class="mx">$f$</span> 可以用<strong>有理函数</strong>逼近，且这些有理函数的<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>可以预先指定在 <span class="mx">$\mathbb{C}\setminus K$</span> 的每个<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分支</a>里各取一点。</p></div></div>
+  <div class="proof"><p><strong>引理 A（Cauchy 表示）。</strong> 若 <span class="mx">$K$</span> 为空，任一<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">多项式</a>都满足逼近要求。否则设 <span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>，<span class="mx">$V\supset K$</span> 开，<span class="mx">$f$</span> 在 <span class="mx">$V$</span> 上<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>。若 <span class="mx">$V\ne\mathbb C$</span>，紧性给出 <span class="mx">$\operatorname{dist}(K,\mathbb{C}\setminus V)&gt;0$</span>，取边长 <span class="mx">$h$</span> 的方格网使 <span class="mx">$h\sqrt2$</span> 小于此距离；若 <span class="mx">$V=\mathbb C$</span>，任取 <span class="mx">$h&gt;0$</span>。令 <span class="mx">$S$</span> 为与 <span class="mx">$K$</span> 相交的全部闭方格之并。则 <span class="mx">$S\subset V$</span>，并且 <span class="mx">$K\subset\operatorname{int}S$</span>：<span class="mx">$K$</span> 的点所在的每个方格（含网格线上的点所在的全部方格）都属于 <span class="mx">$S$</span>。记 <span class="mx">$\Gamma$</span> 为所取有限方格的正向边界之和：相邻方格的内部公共边正反相消，剩下有限条定向外露边；即使方格仅在角点相接也按这些边逐段积分。</p><p>对 <span class="mx">$z\in\operatorname{int}S$</span> 且不在网格线上，<span class="mx">$z$</span> 只属于一个方格 <span class="mx">$Q_0$</span>。对每个方格 <span class="mx">$Q\subset S$</span>，<span class="mx">$\int_{\partial Q}\frac{f(\zeta)}{\zeta-z}\,d\zeta$</span> 在 <span class="mx">$Q\ne Q_0$</span> 时为 <span class="mx">$0$</span>（被积函数在 <span class="mx">$Q$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>全纯，<a class="pn-xlink" data-xlink="thm.cauchy-goursat" href="thm.cauchy-goursat.html" title="Cauchy–Goursat 积分定理">Cauchy–Goursat</a>），在 <span class="mx">$Q=Q_0$</span> 时为 <span class="mx">$2\pi i f(z)$</span>（<a class="pn-xlink" data-xlink="thm.cauchy-integral-formula" href="thm.cauchy-integral-formula.html" title="Cauchy 积分公式">Cauchy 积分公式</a>）。求和得</p><div class="mx mx-d">$$f(z)=\frac1{2\pi i}\int_\Gamma\frac{f(\zeta)}{\zeta-z}\,d\zeta.$$</div><p>两端在 <span class="mx">$z\in\operatorname{int}S\setminus\Gamma$</span> 上连续，网格线上的点由<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密性</a>补上，故对一切 <span class="mx">$z\in K$</span> 成立。</p><p><strong>离散化。</strong> <span class="mx">$f(\zeta)/(\zeta-z)$</span> 在 <span class="mx">$\Gamma\times K$</span> 上<a class="pn-xlink" data-xlink="def.uniform-continuity" href="def.uniform-continuity.html" title="一致连续">一致连续</a>（<span class="mx">$\Gamma\cap K=\emptyset$</span> 且都紧），把 <span class="mx">$\Gamma$</span> 分段取 <a class="pn-xlink" data-xlink="prop.contour-sum-estimate" href="prop.contour-sum-estimate.html" title="围道积分的分割和与长度估计">围道积分的分割和</a> <span class="mx">$R(z)=\frac1{2\pi i}\sum_j\frac{f(\zeta_j)}{\zeta_j-z}\Delta\zeta_j$</span>，由 <a class="pn-xlink" data-xlink="prop.contour-sum-estimate" href="prop.contour-sum-estimate.html" title="围道积分的分割和与长度估计">围道积分的分割和与长度估计</a>，各小边积分与取样值的差至多为其长度乘该边内被积函数的振幅（对 <span class="mx">$z\in K$</span> 一致）；由一致连续性，可把总误差乘上 <span class="mx">$1/(2\pi)$</span> 控制为 <span class="mx">$\varepsilon/2$</span> 以下，故 <span class="mx">$\sup_K|f-R|&lt;\varepsilon/2$</span>。<span class="mx">$R$</span> 是以 <span class="mx">$\zeta_j\in\Gamma\subset\mathbb{C}\setminus K$</span> 为可能<a class="pn-xlink" data-xlink="def.isolated-singularity" href="def.isolated-singularity.html" title="孤立奇点及其分类">极点</a>的有理函数。</p><p><strong>搬运极点。</strong> 断言：若 <span class="mx">$a,b$</span> 满足 <span class="mx">$|a-b|&lt;\operatorname{dist}(b,K)$</span>，则 <span class="mx">$\frac1{z-a}$</span> 可在 <span class="mx">$K$</span> 上被 <span class="mx">$\frac1{z-b}$</span> 的多项式一致逼近。事实上</p><div class="mx mx-d">$$\frac1{z-a}=\sum_{k\ge0}\frac{(a-b)^k}{(z-b)^{k+1}},$$</div><p>在 <span class="mx">$K$</span> 上 <span class="mx">$|a-b|/|z-b|\le|a-b|/\operatorname{dist}(b,K)&lt;1$</span>，由 <a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a> 的尾项界得到<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，截断即可。对高阶极点，把逼近式取相应幂即可，因为这里各逼近函数连续且在<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧集</a>上一致收敛，因而一致有界。每一步只涉及有限和，因此可使该步的总误差小于预先分配的任意正数，令所有搬运与末次多项式截断的误差之和小于 <span class="mx">$\varepsilon/2$</span>。</p><p>设 <span class="mx">$a$</span> 与目标点 <span class="mx">$t$</span> 在 <span class="mx">$\mathbb{C}\setminus K$</span> 的同一<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分支</a>内。分支是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，因为其中每一点的小开圆盘仍在补集内，且由连通性属于该分支。分支中从 <span class="mx">$a$</span> 出发可沿折线到达的点集和它的相对补集同样都是开集，故由连通性可取连接 <span class="mx">$a$</span>、<span class="mx">$t$</span> 的折线 <span class="mx">$\gamma$</span>，<span class="mx">$\delta=\operatorname{dist}(\gamma,K)&gt;0$</span>，在 <span class="mx">$\gamma$</span> 上取 <span class="mx">$a=b_0,b_1,\ldots,b_N=t$</span> 使 <span class="mx">$|b_i-b_{i+1}|&lt;\delta\le\operatorname{dist}(b_{i+1},K)$</span>。逐步用断言，<span class="mx">$\frac1{z-b_i}$</span> 是 <span class="mx">$\frac1{z-b_{i+1}}$</span> 的多项式的一致极限；多项式在有界函数上的复合保持一致逼近，所以 <span class="mx">$\frac1{z-a}$</span> 可被 <span class="mx">$\frac1{z-t}$</span> 的多项式逼近。于是 <span class="mx">$R$</span> 可换成极点只在每个分支中预先指定的点的有理函数（有界分支取其中的指定点，无界分支也可选有限点，或按下一步取 <span class="mx">$\infty$</span>）。</p><p><strong>无界分支与多项式。</strong> 在无界分支中取 <span class="mx">$b$</span> 使 <span class="mx">$|b|&gt;\sup_K|z|$</span>，则 <span class="mx">$\frac1{z-b}=-\sum_{k\ge0}\frac{z^k}{b^{k+1}}$</span> 在 <span class="mx">$K$</span> 上一致收敛，截断为多项式。若 <span class="mx">$\mathbb{C}\setminus K$</span> 连通，所有极点都在这个唯一的分支里，故 <span class="mx">$f$</span> 可被多项式一致逼近。一般情形保留有理函数，其极点可在每个分支里预先指定一点。（是否真需要有理函数取决于 <span class="mx">$f$</span>：例如 <span class="mx">$K$</span> 为单位圆周、<span class="mx">$f(z)=z$</span> 本身是多项式。）<span class="mx">$\blacksquare$</span></p></div>
+  <div class="edge-note"><p>Runge 定理讨论逼近，Mittag-Leffler 定理规定主部，Weierstrass 乘积定理规定零点。这些是不同的函数构造问题。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.holomorphic-to-runge">
+  <div class="edge-line"><span class="edge-head"><a href="def.holomorphic.html">全纯函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求待逼近函数在包含紧集的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>内全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.compact-to-runge">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact.html">紧</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在同一紧集上以误差的上确界衡量逼近精度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connected-to-runge">
+  <div class="edge-line"><span class="edge-head"><a href="def.connected.html">连通与连通分量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>补集连通时可用多项式，否则按补集的各连通分支安排极点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pole-to-runge">
+  <div class="edge-line"><span class="edge-head"><a href="def.isolated-singularity.html">孤立奇点及其分类</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>预指定有理逼近函数的可能极点，要求位于紧集的补集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complex-to-runge">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>允许选取的有限极点位于复平面中被逼近集合的外部。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>UC San Diego, Math 220, Winter 2026, Lecture 24, p. 2, Runge C, https://mathweb.ucsd.edu/~doprea/220w26/lec24.pdf#page=2</li><li>Stony Brook University, MAT 536, Spring 2024, Theorem 4.27, https://www.math.stonybrook.edu/~bishop/classes/math536.S24/chap4.pdf#page=57</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">22 个</span></h2><ul class="sibs"><li><a href="def.elementary-factor.html">Weierstrass 初等因子</a><span class="lay">layer 24</span></li><li><a href="def.analytic-function-element.html">全纯函数元素</a><span class="lay">layer 25</span></li><li><a href="def.entire-order.html">整函数的阶与型</a><span class="lay">layer 26</span></li><li><a href="def.holomorphic-germ.html">全纯函数芽</a><span class="lay">layer 26</span></li><li><a href="def.analytic-continuation.html">解析延拓</a><span class="lay">layer 27</span></li><li><a href="prop.planar-runge-exhaustion.html">平面开集的 Runge 穷竭</a><span class="lay">layer 29</span></li><li><a href="prop.entire-order-examples.html">多项式与指数函数的阶</a><span class="lay">layer 37</span></li><li><a href="prop.elementary-factor-estimate.html">Weierstrass 初等因子估计</a><span class="lay">layer 43</span></li><li><a href="thm.schwarz-reflection.html">Schwarz 反射原理</a><span class="lay">layer 44</span></li><li><a href="lem.canonical-product.html">初等因子乘积的收敛与零点</a><span class="lay">layer 45</span></li><li><a href="prop.analytic-element-agreement.html">函数元素在重叠圆盘上的一致判据</a><span class="lay">layer 45</span></li><li><a href="prop.jensen.html">Jensen 公式</a><span class="lay">layer 45</span></li><li><a href="prop.runge-domain-rational-approximation.html">区域外极点的有理逼近</a><span class="lay">layer 45</span></li><li><a href="prop.analytic-continuation-homotopy.html">同伦路径延拓的终点芽</a><span class="lay">layer 46</span></li><li><a href="prop.canonical-product-growth.html">固定次数的典范乘积增长估计</a><span class="lay">layer 46</span></li><li><a href="prop.entire-zero-count.html">有限阶整函数的零点计数</a><span class="lay">layer 46</span></li><li><a href="thm.weierstrass-product.html">Weierstrass 乘积定理</a><span class="lay">layer 46</span></li><li><a href="thm.hadamard-factorization.html">Hadamard 分解定理</a><span class="lay">layer 47</span></li><li><a href="thm.monodromy.html">单值性定理</a><span class="lay">layer 47</span></li><li><a href="thm.picard-great.html">Picard 大定理</a><span class="lay">layer 49</span></li><li><a href="thm.picard-little.html">Picard 小定理</a><span class="lay">layer 50</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.runge">在星图里打开「Runge 逼近定理」</a>　·　
+      <a href="../browse/analysis.entire.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.runge.md">Markdown 原文</a>　·　
+      <a href="thm.runge.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.runge</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

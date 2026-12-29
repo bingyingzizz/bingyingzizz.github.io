@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>并集 / 交集（union and intersection） · 数学星图 MathGalaxy</title>
+<meta name="description" content="对集合族 mathcal A ，并集由至少属于一个成员的元素组成。对非空族 mathcal A ，交集由属于每个成员的元素组成。 x∈⋃mathcal A⟺∃ A∈mathcal A, x∈ A, x∈⋂mathcal A⟺∀ A∈mathcal A, x∈ A. 二元情形记作 A∪ B=⋃{A,B} 和 A∩… · English: union and intersection">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.union-inter.html">
+<link rel="alternate" type="text/markdown" href="def.union-inter.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.union-inter.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.union-inter.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.union-inter.html">
+<link rel="alternate" hreflang="x-default" href="def.union-inter.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="并集 / 交集（union and intersection） · 数学星图 MathGalaxy">
+<meta property="og:description" content="对集合族 mathcal A ，并集由至少属于一个成员的元素组成。对非空族 mathcal A ，交集由属于每个成员的元素组成。 x∈⋃mathcal A⟺∃ A∈mathcal A, x∈ A, x∈⋂mathcal A⟺∀ A∈mathcal A, x∈ A. 二元情形记作 A∪ B=⋃{A,B} 和 A∩… · English: union and intersection">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.union-inter.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4F7CF5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.union-inter.html#concept","name":"并集与交集","alternateName":"union and intersection","description":"对集合族 mathcal A ，并集由至少属于一个成员的元素组成。对非空族 mathcal A ，交集由属于每个成员的元素组成。 x∈⋃mathcal A⟺∃ A∈mathcal A, x∈ A, x∈⋂mathcal A⟺∀ A∈mathcal A, x∈ A. 二元情形记作 A∪ B=⋃{A,B} 和 A∩…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.union-inter.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.union-inter","keywords":"定义, 集合运算"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"集合论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory"},{"@type":"ListItem","position":3,"name":"集合的构造","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.construct.html"},{"@type":"ListItem","position":4,"name":"并集与交集","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.union-inter.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#4F7CF5">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory">集合论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.construct.html">集合的构造</a><span class="sep">›</span><span aria-current="page">并集与交集</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.union-inter.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>并集与交集<span class="en" lang="en">union and intersection</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.union-inter">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.union-inter.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">并集 / 交集</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 1</li><li>集合论</li><li>集合的构造</li></ul>
+    <p class="idline"><code>def.union-inter</code> · 定义 · 集合运算</p>
+    <p class="aka"><span class="aka-k">又称</span>并集<span class="aka-s">·</span>交集<span class="aka-s">·</span>union<span class="aka-s">·</span>intersection</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>对集合族 <span class="mx">$\mathcal A$</span>，<strong>并集</strong>由至少属于一个成员的元素组成。对非空族 <span class="mx">$\mathcal A$</span>，<strong>交集</strong>由属于每个成员的元素组成。</p><div class="mx mx-d">$$x\in\bigcup\mathcal A\iff\exists A\in\mathcal A,\ x\in A,$$</div><div class="mx mx-d">$$x\in\bigcap\mathcal A\iff\forall A\in\mathcal A,\ x\in A.$$</div><p>二元情形记作 <span class="mx">$A\cup B=\bigcup\{A,B\}$</span> 和 <span class="mx">$A\cap B=\bigcap\{A,B\}$</span>。</p><p>对以集合 <span class="mx">$I$</span> 为指标的族 <span class="mx">$(A_i)_{i\in I}$</span>，同样规定</p><div class="mx mx-d">$$x\in\bigcup_{i\in I}A_i\iff\exists i\in I,\ x\in A_i,$$</div><div class="mx mx-d">$$x\in\bigcap_{i\in I}A_i\iff\forall i\in I,\ x\in A_i\qquad(I\ne\emptyset).$$</div><p>若事先固定全集 <span class="mx">$X$</span>，并且只考虑由 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>组成的族，则约定空族的交为 <span class="mx">$X$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="thm.binunion.html">二元并存在</a> · <a href="prop.family-intersection.html">非空族的交集存在</a> · <a href="prop.set-distributive-laws.html">并与交的分配律</a></section>
+<section class="sec notes"><h2>说明</h2><p>并集的存在性由 <a class="pn-xlink" data-xlink="ax.union" href="ax.union.html" title="并集公理">并集公理</a> 保证，二元并另见 <a class="pn-xlink" data-xlink="thm.binunion" href="thm.binunion.html" title="二元并存在">二元并存在</a>。非空族的交集存在，见 <a class="pn-xlink" data-xlink="prop.family-intersection" href="prop.family-intersection.html" title="非空族的交集存在">非空族的交集存在</a>。</p><p>空族的并是<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>。不指定全集时，空族的交所要求的条件对一切 <span class="mx">$x$</span> 都成立，而由 <a class="pn-xlink" data-xlink="prop.no-universal-set" href="prop.no-universal-set.html" title="不存在包含一切集合的集合">不存在包含一切集合的集合</a>，没有集合以一切集合为元素，所以这时空族的交没有定义。不同教材对空族的交可能另有规定，阅读时要核对。</p><p>两种运算的分配律见 <a class="pn-xlink" data-xlink="prop.set-distributive-laws" href="prop.set-distributive-laws.html" title="并与交的分配律">并与交的分配律</a>，取补时的互换见 <a class="pn-xlink" data-xlink="prop.de-morgan-sets" href="prop.de-morgan-sets.html" title="集合的 De Morgan 律">集合的 De Morgan 律</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>For a family of sets <span class="mx">$\mathcal A$</span>, the <strong>union</strong> consists of elements belonging to at least one member. For a nonempty family <span class="mx">$\mathcal A$</span>, the <strong>intersection</strong> consists of elements belonging to every member.</p><div class="mx mx-d">$$x\in\bigcup\mathcal A\iff\exists A\in\mathcal A,\ x\in A,$$</div><div class="mx mx-d">$$x\in\bigcap\mathcal A\iff\forall A\in\mathcal A,\ x\in A.$$</div><p>The binary cases are denoted <span class="mx">$A\cup B=\bigcup\{A,B\}$</span> and <span class="mx">$A\cap B=\bigcap\{A,B\}$</span> respectively.</p><p>For a family indexed by a set <span class="mx">$I$</span>, denoted <span class="mx">$(A_i)_{i\in I}$</span>, likewise define</p><div class="mx mx-d">$$x\in\bigcup_{i\in I}A_i\iff\exists i\in I,\ x\in A_i,$$</div><div class="mx mx-d">$$x\in\bigcap_{i\in I}A_i\iff\forall i\in I,\ x\in A_i\qquad(I\ne\emptyset).$$</div><p>If an ambient set <span class="mx">$X$</span> has been fixed in advance, and only families consisting of subsets of <span class="mx">$X$</span> are considered, define the intersection of the empty family to be <span class="mx">$X$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Existence of unions follows from <a class="pn-xlink" data-xlink="ax.union" href="ax.union.en.html" title="union">union</a>, and for binary unions see also <a class="pn-xlink" data-xlink="thm.binunion" href="thm.binunion.en.html" title="binary unions exist">binary unions exist</a>. For existence of intersections of nonempty families, see <a class="pn-xlink" data-xlink="prop.family-intersection" href="prop.family-intersection.en.html" title="Intersection of a nonempty family">Intersection of a nonempty family</a>.</p><p>The union of the empty family is the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a>. Without a specified ambient set, the defining condition for membership in the empty intersection holds for every <span class="mx">$x$</span>. But by <a class="pn-xlink" data-xlink="prop.no-universal-set" href="prop.no-universal-set.en.html" title="No universal set">No universal set</a>, no set has all sets as elements, so in this case the empty intersection is undefined. Different texts may use different conventions for the empty intersection; check the convention in use.</p><p>For distributive laws for the two operations, see <a class="pn-xlink" data-xlink="prop.set-distributive-laws" href="prop.set-distributive-laws.en.html" title="Distributive laws for unions and intersections">Distributive laws for unions and intersections</a>; for their interchange under complements, see <a class="pn-xlink" data-xlink="prop.de-morgan-sets" href="prop.de-morgan-sets.en.html" title="De Morgan's laws for sets">De Morgan's laws for sets</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.finite-character-union">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.finchar.html">有限特征</a> <span class="plus">+</span> <a href="def.chain.html">链</a> <span class="arrow">⟹</span> <a href="prop.finite-character-union.html">有限特征族对取子集与链并封闭</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.finite-character-union.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把有限个元素放到同一个链成员中</div>
+<div data-conclusion="prop.finite-character-union"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$\mathcal A$</span> 非空且有<a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a>，则其每个成员的任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>仍在 <span class="mx">$\mathcal A$</span> 中，且任一按<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">包含关系</a><a class="pn-xlink" data-xlink="def.chain" href="def.chain.html" title="链">成链</a>的子族 <span class="mx">$\mathcal C$</span> 均有 <span class="mx">$\bigcup\mathcal C\in\mathcal A$</span>，包括空链。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$B\subseteq A\in\mathcal A$</span>，则 <span class="mx">$B$</span> 的每个有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>也是 <span class="mx">$A$</span> 的有限子集，故属于 <span class="mx">$\mathcal A$</span>。再用 <a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a> 即得 <span class="mx">$B\in\mathcal A$</span>。由非空性特别有 <span class="mx">$\emptyset\in\mathcal A$</span>。</p><p>设 <span class="mx">$F\subseteq\bigcup\mathcal C$</span> 有限非空。依次处理 <span class="mx">$F$</span> 的有限个元素，先取一个含首元素的链成员，每增加一个元素，就取含该元素的成员与已有成员中较大的那个。由 <a class="pn-xlink" data-xlink="def.chain" href="def.chain.html" title="链">链</a>，每次比较都能保留较大的成员。有限次后所得成员包含整个 <span class="mx">$F$</span>，因而 <span class="mx">$F\in\mathcal A$</span>。空子集已处理，故再用<a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a>得链并仍属于该族。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.family-intersection">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="ax.sep.html">分离公理模式</a> <span class="plus">+</span> <a href="ax.ext.html">外延公理</a> <span class="plus">+</span> <a href="def.subset.html">子集</a> <span class="arrow">⟹</span> <a href="prop.family-intersection.html">非空族的交集存在</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.family-intersection.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在一个成员内分离公共元素</div>
+<div data-conclusion="prop.family-intersection"><strong>结论</strong><div lang="zh-CN"><p>每个非空集合族 <span class="mx">$\mathcal A$</span> 的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a> <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$\bigcap\mathcal A$</span></a> 存在且唯一。它是 <span class="mx">$\mathcal A$</span> 的每个成员的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，并且包含每个具有这一性质的集合。特别地，任意两个集合 <span class="mx">$A,B$</span> 的交 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$A\cap B$</span></a> 存在。</p></div></div>
+  <div class="proof"><p><strong>存在。</strong> 因 <span class="mx">$\mathcal A$</span> 非空，可取 <span class="mx">$A_0\in\mathcal A$</span>。<a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.html" title="分离公理模式">分离公理模式</a>给出集合 <span class="mx">$C=\{x\in A_0:\forall A\in\mathcal A,\ x\in A\}$</span>。属于每个成员的元素已在 <span class="mx">$A_0$</span> 中，故对每个 <span class="mx">$x$</span> 都有</p><div class="mx mx-d">$$x\in C\iff\forall A\in\mathcal A,\ x\in A.$$</div><p>这正是<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>的成员条件。</p><p><strong>唯一。</strong> 满足同一成员条件的两个集合有相同的元素，由<a class="pn-xlink" data-xlink="ax.ext" href="ax.ext.html" title="外延公理">外延公理</a>相等。特别地，所得交集与最初取哪个成员 <span class="mx">$A_0$</span> 无关。</p><p><strong>最大公共<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</strong> 由成员条件，<span class="mx">$C$</span> 是每个 <span class="mx">$A\in\mathcal A$</span> 的子集。若集合 <span class="mx">$D$</span> 也是每个成员的子集，则每个 <span class="mx">$x\in D$</span> 都属于每个成员，所以 <span class="mx">$D\subseteq C$</span>。</p><p>对两个集合 <span class="mx">$A,B$</span>，直接用分离公理模式取 <span class="mx">$\{x\in A:x\in B\}$</span>，它满足 <span class="mx">$A\cap B$</span> 的成员条件。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.set-distributive-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="ax.ext.html">外延公理</a> <span class="arrow">⟹</span> <a href="prop.set-distributive-laws.html">并与交的分配律</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.set-distributive-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按一点是否属于 B 比较两边的元素</div>
+<div data-conclusion="prop.set-distributive-laws"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$B$</span> 是集合，<span class="mx">$(A_i)_{i\in I}$</span> 是以集合 <span class="mx">$I$</span> 为指标的集合族。则</p><div class="mx mx-d" data-mg-linked-tex="B\cap\href{def.union-inter.html}{\bigcup_{i\in I}A_i}=\bigcup_{i\in I}(B\cap A_i)." data-mg-part-links="[{&quot;href&quot;:&quot;def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$$B\cap\bigcup_{i\in I}A_i=\bigcup_{i\in I}(B\cap A_i).$$</div><p>若 <span class="mx">$I\ne\emptyset$</span>，则</p><div class="mx mx-d" data-mg-linked-tex="B\cup\href{def.union-inter.html}{\bigcap_{i\in I}A_i}=\bigcap_{i\in I}(B\cup A_i)." data-mg-part-links="[{&quot;href&quot;:&quot;def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$$B\cup\bigcap_{i\in I}A_i=\bigcap_{i\in I}(B\cup A_i).$$</div><p>若 <span class="mx">$B$</span> 和各个 <span class="mx">$A_i$</span> 都是全集 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，并约定<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">空族的交</a>为 <span class="mx">$X$</span>，则第二式对 <span class="mx">$I=\emptyset$</span> 也成立。</p></div></div>
+  <div class="proof"><p><strong>交对并。</strong> 点 <span class="mx">$x$</span> 属于左边，当且仅当 <span class="mx">$x\in B$</span> 且存在 <span class="mx">$i\in I$</span> 使 <span class="mx">$x\in A_i$</span>。条件 <span class="mx">$x\in B$</span> 与 <span class="mx">$i$</span> 无关，所以这等价于存在 <span class="mx">$i\in I$</span> 使 <span class="mx">$x\in B$</span> 且 <span class="mx">$x\in A_i$</span>，即 <span class="mx">$x$</span> 属于右边。当 <span class="mx">$I=\emptyset$</span> 时两边都是<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>。</p><p><strong>并对交。</strong> 设 <span class="mx">$I\ne\emptyset$</span>。若 <span class="mx">$x\in B$</span>，则 <span class="mx">$x$</span> 属于左边，也属于每个 <span class="mx">$B\cup A_i$</span>，因而属于右边。若 <span class="mx">$x\notin B$</span>，则对每个 <span class="mx">$i$</span>，<span class="mx">$x\in B\cup A_i$</span> 当且仅当 <span class="mx">$x\in A_i$</span>。所以 <span class="mx">$x$</span> 属于右边，当且仅当 <span class="mx">$x$</span> 属于每个 <span class="mx">$A_i$</span>，也就是当且仅当 <span class="mx">$x$</span> 属于左边。</p><p>两边的元素相同，由<a class="pn-xlink" data-xlink="ax.ext" href="ax.ext.html" title="外延公理">外延公理</a>得到两个等式。</p><p><strong>空指标集。</strong> 在全集 <span class="mx">$X$</span> 内按约定，<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">空族的交</a>为 <span class="mx">$X$</span>。此时第二式左边是 <span class="mx">$B\cup X=X$</span>，右边也是空族的交 <span class="mx">$X$</span>。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.de-morgan-sets">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.diff-complement.html">差集与补集</a> <span class="plus">+</span> <a href="ax.ext.html">外延公理</a> <span class="arrow">⟹</span> <a href="prop.de-morgan-sets.html">集合的 De Morgan 律</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.de-morgan-sets.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把否定分别移入存在量词和全称量词</div>
+<div data-conclusion="prop.de-morgan-sets"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$A_i\subseteq X$</span></a>，<a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集">补集</a>都在 <span class="mx">$X$</span> 内取，<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">空族的交</a>约定为 <span class="mx">$X$</span>。则</p><div class="mx mx-d" data-mg-linked-tex="\left(\href{def.union-inter.html}{\bigcup_{i\in I} A_i}\right)^c=\bigcap_{i\in I}\href{def.diff-complement.html}{A_i^c},\qquad \left(\href{def.union-inter.html}{\bigcap_{i\in I} A_i}\right)^c=\bigcup_{i\in I}\href{def.diff-complement.html}{A_i^c}." data-mg-part-links="[{&quot;href&quot;:&quot;def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;},{&quot;href&quot;:&quot;def.diff-complement.html&quot;,&quot;target&quot;:&quot;def.diff-complement&quot;},{&quot;href&quot;:&quot;def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;},{&quot;href&quot;:&quot;def.diff-complement.html&quot;,&quot;target&quot;:&quot;def.diff-complement&quot;}]">$$\left(\bigcup_{i\in I} A_i\right)^c=\bigcap_{i\in I}A_i^c,\qquad \left(\bigcap_{i\in I} A_i\right)^c=\bigcup_{i\in I}A_i^c.$$</div></div></div>
+  <div class="proof"><p>先设 <span class="mx">$I\ne\emptyset$</span>。四个集合都是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，所以只需对每个 <span class="mx">$x\in X$</span> 比较是否属于两边。</p><p>点 <span class="mx">$x$</span> 不属于<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>，当且仅当不存在 <span class="mx">$i\in I$</span> 使 <span class="mx">$x\in A_i$</span>，即对每个 <span class="mx">$i\in I$</span> 都有 <span class="mx">$x\in A_i^c$</span>。这恰是 <span class="mx">$x$</span> 属于各个<a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集">补集</a>的交。</p><p>点 <span class="mx">$x$</span> 不属于<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>，当且仅当并非对每个 <span class="mx">$i\in I$</span> 都有 <span class="mx">$x\in A_i$</span>，即存在 <span class="mx">$i\in I$</span> 使 <span class="mx">$x\in A_i^c$</span>。这恰是 <span class="mx">$x$</span> 属于各个补集的并。由<a class="pn-xlink" data-xlink="ax.ext" href="ax.ext.html" title="外延公理">外延公理</a>得到两个等式。</p><p>若 <span class="mx">$I=\emptyset$</span>，空族的并是<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>，交按约定是 <span class="mx">$X$</span>。第一式两边都是 <span class="mx">$X$</span>，第二式两边都是空集。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.image-operations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.preimage.html">像与原像</a> <span class="plus">+</span> <a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="plus">+</span> <a href="ax.ext.html">外延公理</a> <span class="arrow">⟹</span> <a href="prop.image-operations.html">像保持并与单射判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.image-operations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按见证元素比较像的交与交的像</div>
+<div data-conclusion="prop.image-operations"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$f:X\to Y$</span></a>。对 <span class="mx">$X$</span> 的任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>族 <span class="mx">$(A_i)_{i\in I}$</span>，有 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$f(\bigcup_i A_i)=\bigcup_i f(A_i)$</span></a>。对 <span class="mx">$A,D\subseteq X$</span>，总有 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$f(A\cap D)\subseteq f(A)\cap f(D)$</span></a>。对所有 <span class="mx">$A,D$</span> 都取等当且仅当 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div></div>
+  <div class="proof"><p>元素属于<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>的像，恰好表示它等于某个 <span class="mx">$A_i$</span> 中元素的像，也就是属于各像的并。<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>中的同一元素可同时见证它的像属于两个<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">像集</a>，故包含成立。</p><p>若 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，<span class="mx">$y=f(a)=f(d)$</span> 且 <span class="mx">$a\in A,d\in D$</span>，则 <span class="mx">$a=d\in A\cap D$</span>，故反向包含也成立。若不单，取两个不同且像相同的点构成两个单点集。它们的交为空，像的交却非空。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.preimage-operations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.preimage.html">像与原像</a> <span class="plus">+</span> <a href="def.diff-complement.html">差集与补集</a> <span class="plus">+</span> <a href="ax.ext.html">外延公理</a> <span class="arrow">⟹</span> <a href="prop.preimage-operations.html">原像保持并、交与补</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.preimage-operations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按元素归属检验原像与集合运算相容</div>
+<div data-conclusion="prop.preimage-operations"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射"><span class="mx">$f:X\to Y$</span></a>，<span class="mx">$(B_i)_{i\in I}$</span> 为 <span class="mx">$Y$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>族，<span class="mx">$B,D\subseteq Y$</span>。则</p><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><div class="mx mx-d">$$f^{-1}\Big(\bigcup_i B_i\Big)=\bigcup_i f^{-1}(B_i),\qquad f^{-1}\Big(\bigcap_i B_i\Big)=\bigcap_i f^{-1}(B_i),$$</div></a><a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><div class="mx mx-d">$$f^{-1}(B\setminus D)=f^{-1}(B)\setminus f^{-1}(D),\qquad f^{-1}(Y\setminus B)=X\setminus f^{-1}(B).$$</div></a><p>指标集可以为空，<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">空交</a>分别在 <span class="mx">$Y$</span> 与 <span class="mx">$X$</span> 中取。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">像与原像</a> 与 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集与交集</a>，对任意 <span class="mx">$x\in X$</span>，<span class="mx">$x\in f^{-1}(\bigcup_i B_i)$</span> 等价于存在 <span class="mx">$i$</span> 使 <span class="mx">$f(x)\in B_i$</span>，也即存在 <span class="mx">$i$</span> 使 <span class="mx">$x\in f^{-1}(B_i)$</span>。这正是 <span class="mx">$x\in\bigcup_i f^{-1}(B_i)$</span>。当指标集为空时，存在条件恒假，等式两边都是<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>。</p><p>同理，<span class="mx">$x\in f^{-1}(\bigcap_i B_i)$</span> 等价于对所有 <span class="mx">$i$</span> 有 <span class="mx">$f(x)\in B_i$</span>，即 <span class="mx">$x\in\bigcap_i f^{-1}(B_i)$</span>。指标集为空时，全称条件恒真，两边都是 <span class="mx">$X$</span>。</p><p>最后，<span class="mx">$x\in f^{-1}(B\setminus D)$</span> 等价于 <span class="mx">$f(x)\in B$</span> 且 <span class="mx">$f(x)\notin D$</span>，这又等价于 <span class="mx">$x\in f^{-1}(B)\setminus f^{-1}(D)$</span>。取 <span class="mx">$B=Y$</span> 并利用 <span class="mx">$f^{-1}(Y)=X$</span>，即得<a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集">补集</a>公式。各式均由 <a class="pn-xlink" data-xlink="ax.ext" href="ax.ext.html" title="外延公理">外延公理</a> 成立。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">40</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.union-inter-ax-union">
+  <div class="edge-line"><span class="edge-head"><a href="ax.union.html">并集公理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公理断言满足<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>成员条件的集合存在，这个集合记作 <span class="mx">$\bigcup F$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-ax-inf">
+  <div class="edge-line"><span class="edge-head"><a href="ax.inf.html">无穷公理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>后继 <span class="mx">$x\cup\{x\}$</span> 是 <span class="mx">$x$</span> 与单点集的二元并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-ax-found">
+  <div class="edge-line"><span class="edge-head"><a href="ax.found.html">正则公理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极小元 <span class="mx">$x$</span> 的条件是<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a> <span class="mx">$x\cap A$</span> 为空。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-no-descent-foundation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.no-descent-foundation.html">无隶属下降链推出正则公理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极小元的条件用<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a> <span class="mx">$x\cap A$</span> 表述。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-def-omega">
+  <div class="edge-line"><span class="edge-head"><a href="def.omega.html">自然数与归纳集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>后继用二元并定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-thm-binunion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.binunion.html">二元并存在</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>成员条件 <span class="mx">$x\in a\vee x\in b$</span> 就是<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>定义在集合族 <span class="mx">$\{a,b\}$</span> 上的情形。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-thm-arbitrary-product">
+  <div class="edge-line"><span class="edge-head"><a href="thm.arbitrary-product.html">任意族笛卡尔积存在</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各个<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>的公共陪域是 <span class="mx">$\bigcup_{i\in I}A_i$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.union-inter-to-arbitrary-product">
+  <div class="edge-line"><span class="edge-head"><a href="def.indexed-product.html">指标族的笛卡尔积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取各因子的并作公共陪域，再逐坐标限制允许的函数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.prop.finite-character-union-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-character-union.html">有限特征族对取子集与链并封闭</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对整条链取并，允许链为空。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.prop.countable-union-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="prop.countable-union.html">至多可数集的可数并</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对按指标给定的集合族取并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-to-choice-forms">
+  <div class="edge-line"><span class="edge-head"><a href="prop.choice-forms.html">选择公理的积与横截集形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第三条要求族中不同成员的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>为空，并从并集 <span class="mx">$\bigcup F$</span> 中取出 <span class="mx">$C$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.union-inter-to-diff-complement">
+  <div class="edge-line"><span class="edge-head"><a href="def.diff-complement.html">差集与补集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对称差取两个方向的差集之并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.union-inter-to-family-intersection">
+  <div class="edge-line"><span class="edge-head"><a href="prop.family-intersection.html">非空族的交集存在</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>要求一个元素同时属于族中所有成员，这正是分离时的筛选条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.union-inter-to-de-morgan-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.de-morgan-sets.html">集合的 De Morgan 律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把属于并、交分别写成存在量词和全称量词，取否定时量词互换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.union-inter-to-set-distributive-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-distributive-laws.html">并与交的分配律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两式比较先取族的并或交，与先逐项作二元运算再取并或交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.union-inter-to-preimage-operations">
+  <div class="edge-line"><span class="edge-head"><a href="prop.preimage-operations.html">原像保持并、交与补</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用并的存在条件和交的全称条件逐点比较两边。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.union-inter-to-image-operations">
+  <div class="edge-line"><span class="edge-head"><a href="prop.image-operations.html">像保持并与单射判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较先取并或交再映射与先映射各项再取并或交的结果。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-to-finite-set-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-set-laws.html">有限集的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 5 条断言两个有限集的并有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-to-at-most-countable-criteria">
+  <div class="edge-line"><span class="edge-head"><a href="prop.at-most-countable-criteria.html">至多可数集的判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 3 条对带指标的集合族取并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>后两条公理要求开集对任意并和两两之交封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.closure-intersection">
+  <div class="edge-line"><span class="edge-head"><a href="def.closure.html">拓扑闭包</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>使用任意集合族的交运算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-to-limit-ordinal">
+  <div class="edge-line"><span class="edge-head"><a href="def.limit-ordinal.html">后继序数与极限序数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\alpha$</span> 的后继是 <span class="mx">$\alpha$</span> 与单点集 <span class="mx">$\{\alpha\}$</span> 的并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-to-ordinal-successor-limit">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ordinal-successor-limit.html">序数的后继、上确界与分类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 2、4 条对<a class="pn-xlink" data-xlink="def.ordinal" href="def.ordinal.html" title="序数">序数</a>组成的集合取并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.universe-closure.union">
+  <div class="edge-line"><span class="edge-head"><a href="prop.universe-closure.html">小集合的封闭性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>二元并 <span class="mx">$X\cup Y$</span> 是结论中列出的构造之一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-generated-subgroup-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="def.generated-subgroup.html">子集生成的子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对所有含指定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>取交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g10-def-group-normal-closure-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-normal-closure.html">群中子集的正规闭包</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取遍所有包含指定集合的<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">正规子群</a>后求交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-for-ideal-basic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ideal-basic.html">理想的交、和、积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>的交按集合的交取，和则是包含两者的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>的最小理想。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-for-subspace-chain-union">
+  <div class="edge-line"><span class="edge-head"><a href="cor.subspace-chain-union.html">子空间链的并</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论针对整条子空间链的并集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-for-subspace-intersection-span">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-intersection-span.html">子空间的交与张成</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>张成空间写成所有包含给定集合的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-union-inter-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.direct-sum.html">直和与补空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>只含零向量，保证分量唯一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.second-group-iso-uses-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="thm.second-group-iso.html">群的第二同构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>充当<a class="pn-xlink" data-xlink="def.quotient-group" href="def.quotient-group.html" title="商群">商群</a>的分母。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.finite-subgroup-product-cardinality-uses-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-subgroup-product-cardinality.html">两个有限子群乘积的元素个数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公式按两个<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的交的大小消除重复计数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-union">
+  <div class="edge-line"><span class="edge-head"><a href="def.open-cover.html">覆盖与子覆盖</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>覆盖要求被覆盖集合包含于成员之并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.van-kampen-groupoid-uses-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="thm.van-kampen-groupoid.html">群胚版 van Kampen 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$X$</span> 是 <span class="mx">$U,V$</span> 的并，沿它们的交 <span class="mx">$W$</span> 作推出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.van-kampen-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="thm.van-kampen.html">van Kampen 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的并是整个空间，它们的交给出需要识别的闭道路。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103r2-union-inter-finite-galois-subextensions">
+  <div class="edge-line"><span class="edge-head"><a href="lem.finite-galois-subextensions.html">Galois 扩张是有限 Galois 子扩张的有向并</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全体有限 Galois 中间域的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>等于环境域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.union-universe">
+  <div class="edge-line"><span class="edge-head"><a href="def.universe.html">Grothendieck 宇宙</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第四条 <span class="mx">$\bigcup_{t \in p} f(t) \in U$</span> 用的是<strong><a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a></strong>（指标集是 <span class="mx">$U$</span> 里的一个集合，所以这里要的是「沿一个集合取并」）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.112-union-inter-generated-field">
+  <div class="edge-line"><span class="edge-head"><a href="def.generated-field.html">生成的中间域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取所有含 <span class="mx">$F$</span> 和 <span class="mx">$S$</span> 的子域的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>，参与取交的子域至少有 <span class="mx">$E$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.112-union-inter-generated-field-iterated">
+  <div class="edge-line"><span class="edge-head"><a href="prop.generated-field-iterated.html">多个元素生成域的逐步构造</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同时添入两组元素所用的生成集是它们的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a> <span class="mx">$S\cup T$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.112-union-inter-compositum">
+  <div class="edge-line"><span class="edge-head"><a href="def.compositum.html">复合域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先取两个中间域的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a> <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$K_1\cup K_2$</span></a> 作为生成集，再取包含它的最小<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">子域</a>。并集本身未必是子域。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.subset-union-inter">
+  <div class="edge-line"><span class="edge-head"><a href="def.subset.html">子集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>空族的交这一约定只针对由全集 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>组成的族。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.empty-union">
+  <div class="edge-line"><span class="edge-head"><a href="def.empty.html">空集 ∅</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>交集的成员条件要求族非空，指标集也非空。空族的交须相对于固定的全集另行约定。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Math 521 (UW–Madison, Spring 2010), §4.3, pp. 8–9; §4.5, p. 9（全集内空族交的约定为此处补充）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">20 个</span></h2><ul class="sibs"><li><a href="def.empty.html">空集 ∅</a><span class="lay">layer 0</span></li><li><a href="def.pair.html">有序对</a><span class="lay">layer 0</span></li><li><a href="def.subset.html">子集</a><span class="lay">layer 0</span></li><li><a href="def.cartesian-product.html">笛卡尔积</a><span class="lay">layer 1</span></li><li><a href="def.power-set.html">幂集 𝒫(X)</a><span class="lay">layer 1</span></li><li><a href="prop.ordered-pair-equality.html">有序对相等判据</a><span class="lay">layer 1</span></li><li><a href="prop.subset-laws.html">包含关系与两边互包判据</a><span class="lay">layer 1</span></li><li><a href="def.diff-complement.html">差集与补集</a><span class="lay">layer 2</span></li><li><a href="prop.set-distributive-laws.html">并与交的分配律</a><span class="lay">layer 2</span></li><li><a href="prop.de-morgan-sets.html">集合的 De Morgan 律</a><span class="lay">layer 3</span></li><li><a href="prop.family-intersection.html">非空族的交集存在</a><span class="lay">layer 3</span></li><li><a href="thm.binunion.html">二元并存在</a><span class="lay">layer 3</span></li><li><a href="thm.empty.html">空集存在</a><span class="lay">layer 3</span></li><li><a href="prop.power-set-existence.html">幂集的存在与唯一性</a><span class="lay">layer 4</span></li><li><a href="def.indexed-product.html">指标族的笛卡尔积</a><span class="lay">layer 5</span></li><li><a href="thm.product.html">笛卡尔积存在</a><span class="lay">layer 5</span></li><li><a href="thm.arbitrary-product.html">任意族笛卡尔积存在</a><span class="lay">layer 6</span></li><li><a href="prop.power-set-binary-functions.html">子集与二值映射的对应</a><span class="lay">layer 7</span></li><li><a href="cor.finite-power-set-count.html">有限集的子集个数</a><span class="lay">layer 12</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.union-inter">在星图里打开「并集与交集」</a>　·　
+      <a href="../browse/set.construct.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.union-inter.md">Markdown 原文</a>　·　
+      <a href="def.union-inter.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.union-inter</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

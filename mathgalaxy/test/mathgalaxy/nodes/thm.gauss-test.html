@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.gauss-test">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gauss 判别法：比值展开到 1/n 项（Gauss's test） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 an0 ，且存在 μ∈ℝ 与 δ0 ，使 fracanan+1=1+(μ)/(n)+O(frac1n^1+δ) (n→∞). 则 μ1 时 ∑ an 收敛； μ≤1 时 ∑ an 发散。 · English: Gauss's test">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gauss-test.html">
+<link rel="alternate" type="text/markdown" href="thm.gauss-test.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.gauss-test.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.gauss-test.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.gauss-test.html">
+<link rel="alternate" hreflang="x-default" href="thm.gauss-test.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Gauss 判别法：比值展开到 1/n 项（Gauss's test） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 an0 ，且存在 μ∈ℝ 与 δ0 ，使 fracanan+1=1+(μ)/(n)+O(frac1n^1+δ) (n→∞). 则 μ1 时 ∑ an 收敛； μ≤1 时 ∑ an 发散。 · English: Gauss's test">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gauss-test.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gauss-test.html#concept","name":"Gauss 判别法","alternateName":"Gauss's test","description":"设 an0 ，且存在 μ∈ℝ 与 δ0 ，使 fracanan+1=1+(μ)/(n)+O(frac1n^1+δ) (n→∞). 则 μ1 时 ∑ an 收敛； μ≤1 时 ∑ an 发散。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gauss-test.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 级数, 收敛判别, Gauss 判别法"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"数项级数的敛散性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html"},{"@type":"ListItem","position":4,"name":"Gauss 判别法","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.gauss-test.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">Gauss 判别法</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.gauss-test.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Gauss 判别法<span class="en" lang="en">Gauss's test</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.gauss-test">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.gauss-test.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Gauss 判别法：比值展开到 <span class="mx">$1/n$</span> 项</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 36</li><li>数学分析</li><li>数项级数的敛散性</li></ul>
+    <p class="idline"><code>thm.gauss-test</code> · 定理 · 级数 · 收敛判别 · Gauss 判别法</p>
+    <p class="aka"><span class="aka-k">又称</span>Gauss test<span class="aka-s">·</span>高斯判别法<span class="aka-s">·</span>Gauss 判别法</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$a_n&gt;0$</span>，且存在 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mu\in\mathbb{R}$</span></a> 与 <span class="mx">$\delta&gt;0$</span>，使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac{\mu}{n}+O\Bigl(\frac{1}{n^{1+\delta}}\Bigr)\qquad(n\to\infty).$$</div><p>则 <span class="mx">$\mu&gt;1$</span> 时 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> 收敛；<span class="mx">$\mu\le1$</span> 时 <span class="mx">$\sum a_n$</span> 发散。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>例如 <a class="pn-xlink" data-xlink="thm.p-series" href="thm.p-series.html" title="p-级数"><span class="mx">$\sum 1/n$</span></a> 对应临界值 <span class="mx">$\mu=1$</span>，而 <a class="pn-xlink" data-xlink="thm.p-series" href="thm.p-series.html" title="p-级数"><span class="mx">$\sum n^{-1-\varepsilon}$</span></a> 在 <span class="mx">$\varepsilon&gt;0$</span> 时有 <span class="mx">$\mu=1+\varepsilon$</span>。若只控制余项为 <span class="mx">$O(1/(n\log n))$</span>，临界情形就需要更精细的判别，例如考察 <span class="mx">$1/(n(\log n)^2)$</span>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Suppose <span class="mx">$a_n&gt;0$</span> and there exist <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers"><span class="mx">$\mu\in\mathbb{R}$</span></a> and <span class="mx">$\delta&gt;0$</span> such that</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac{\mu}{n}+O\Bigl(\frac{1}{n^{1+\delta}}\Bigr)\qquad(n\to\infty).$$</div><p>Then for <span class="mx">$\mu&gt;1$</span> the series <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><span class="mx">$\sum a_n$</span></a> converges, and for <span class="mx">$\mu\le1$</span> the series <span class="mx">$\sum a_n$</span> diverges.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>For example, <a class="pn-xlink" data-xlink="thm.p-series" href="thm.p-series.en.html" title="p-series"><span class="mx">$\sum 1/n$</span></a> corresponds to the critical value <span class="mx">$\mu=1$</span>, whereas <a class="pn-xlink" data-xlink="thm.p-series" href="thm.p-series.en.html" title="p-series"><span class="mx">$\sum n^{-1-\varepsilon}$</span></a> with <span class="mx">$\varepsilon&gt;0$</span> gives <span class="mx">$\mu=1+\varepsilon$</span>. If the only bound on the remainder is <span class="mx">$O(1/(n\log n))$</span>, the critical case calls for a finer test, as illustrated by the terms <span class="mx">$1/(n(\log n)^2)$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.gauss-test-ratio-limit">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.ratio-test-eventual.html">比值判别法（最终控制与上下极限形式）</a> <span class="arrow">⟹</span> <a href="cor.gauss-test-ratio-limit.html">带首项常数的 Gauss 判别法</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.gauss-test-ratio-limit.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比值极限不为一时用比值判别法，等于一时用 Gauss 判别法</div>
+<div data-conclusion="cor.gauss-test-ratio-limit"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$a_n&gt;0$</span>，且存在<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$\lambda,\mu$</span> 使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=\lambda+\frac{\mu}{n}+O\Bigl(\frac{1}{n^{2}}\Bigr)\qquad(n\to\infty).$$</div><p>则：</p><ol><li value="1"><span class="mx">$\lambda&gt;1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；</li><li value="2"><span class="mx">$\lambda&lt;1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；</li><li value="3"><span class="mx">$\lambda=1$</span> 时，<span class="mx">$\mu&gt;1$</span> 则收敛，<span class="mx">$\mu\le1$</span> 则发散。</li></ol></div></div>
+  <div class="proof"><p>因 <span class="mx">$a_n/a_{n+1}&gt;0$</span> 且趋于 <span class="mx">$\lambda$</span>，故 <span class="mx">$\lambda\ge0$</span>。</p><p>若 <span class="mx">$\lambda=0$</span>，则 <span class="mx">$a_n/a_{n+1}\to0$</span>，于是最终 <span class="mx">$a_{n+1}/a_n\ge1$</span>，由 <a class="pn-xlink" data-xlink="prop.ratio-test-eventual" href="prop.ratio-test-eventual.html" title="比值判别法（最终控制与上下极限形式）">比值判别法（最终控制与上下极限形式）</a> 级数发散。</p><p>若 <span class="mx">$\lambda&gt;0$</span>，则 <span class="mx">$a_{n+1}/a_n\to1/\lambda$</span>。当 <span class="mx">$\lambda&gt;1$</span> 时 <span class="mx">$1/\lambda&lt;1$</span>，<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">级数收敛</a>；当 <span class="mx">$0&lt;\lambda&lt;1$</span> 时 <span class="mx">$1/\lambda&gt;1$</span>，级数发散（两种情形都用<a class="pn-xlink" data-xlink="prop.ratio-test-eventual" href="prop.ratio-test-eventual.html" title="比值判别法（最终控制与上下极限形式）">比值判别法</a>）。</p><p>若 <span class="mx">$\lambda=1$</span>，假设正是 <a class="pn-xlink" data-xlink="thm.gauss-test" href="thm.gauss-test.html" title="Gauss 判别法">Gauss 判别法</a> 的条件（取 <span class="mx">$\delta=1$</span>），故 <span class="mx">$\mu&gt;1$</span> 时收敛，<span class="mx">$\mu\le1$</span> 时发散。∎</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.kummer-gauss">
+  <div class="edge-line"><span class="edge-head"><a href="thm.raabe-test.html">拉阿伯判别法（Raabe）</a>、<a href="thm.p-series.html">p-级数</a>、<a href="thm.comparison-test.html">比较判别法</a>、<a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a>、<a href="prop.log-properties.html">实对数的乘积公式与导数</a>、<a href="prop.exp-real-range.html">实指数函数的单调性与值域</a>、<a href="def.log-function.html">对数函数与 e</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.kummer-gauss.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Gauss 判别法：由 Raabe 处理 <span class="mx">$\mu\ne1$</span>，<span class="mx">$\mu=1$</span> 单独比较</div>
+<div data-conclusion="thm.gauss-test"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$a_n&gt;0$</span>，且存在 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mu\in\mathbb{R}$</span></a> 与 <span class="mx">$\delta&gt;0$</span>，使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac{\mu}{n}+O\Bigl(\frac{1}{n^{1+\delta}}\Bigr)\qquad(n\to\infty).$$</div><p>则 <span class="mx">$\mu&gt;1$</span> 时 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> 收敛；<span class="mx">$\mu\le1$</span> 时 <span class="mx">$\sum a_n$</span> 发散。</p></div></div>
+  <div class="proof"><p>当 <span class="mx">$\mu\ne1$</span> 时，Raabe 量 <span class="mx">$n(a_n/a_{n+1}-1)=\mu+O(n^{-\delta})$</span> 趋于 <span class="mx">$\mu$</span>，故 <span class="mx">$\mu&gt;1$</span> 时收敛，<span class="mx">$\mu&lt;1$</span> 时发散。</p><p>若 <span class="mx">$\mu=1$</span>，令 <span class="mx">$b_n=na_n$</span>，则</p><div class="mx mx-d">$$\frac{b_n}{b_{n+1}}=\frac{n}{n+1}\left(1+\frac1n+O(n^{-1-\delta})\right)=1+O(n^{-1-\delta}).$$</div><p>由 <a class="pn-xlink" data-xlink="prop.log-properties" href="prop.log-properties.html" title="实对数的乘积公式与导数"><span class="mx">$\log(1+t)/t\to1$</span></a>，对数 <a class="pn-xlink" data-xlink="def.log-function" href="def.log-function.html" title="对数函数与 e"><span class="mx">$\log(b_n/b_{n+1})$</span></a> 也为 <span class="mx">$O(n^{-1-\delta})$</span>，故与收敛的 <span class="mx">$p$</span> 级数比较可知对数级数<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>。其<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a>为 <span class="mx">$\log b_1-\log b_{n+1}$</span>，故 <a class="pn-xlink" data-xlink="def.log-function" href="def.log-function.html" title="对数函数与 e"><span class="mx">$\log b_{n+1}$</span></a> 趋于某个<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$c$</span>。由 <a class="pn-xlink" data-xlink="def.log-function" href="def.log-function.html" title="对数函数与 e">对数函数与 e</a> 的反函数关系和 <a class="pn-xlink" data-xlink="prop.exp-real-range" href="prop.exp-real-range.html" title="实指数函数的单调性与值域">实指数函数的单调性与值域</a> 的连续性与正值性，<span class="mx">$b_n\to b=\exp(c)&gt;0$</span>。于是 <span class="mx">$a_n\sim b/n$</span>，与<a class="pn-xlink" data-xlink="thm.p-series" href="thm.p-series.html" title="p-级数">调和级数</a>比较即知发散。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.series-to-gauss-test">
+  <div class="edge-line"><span class="edge-head"><a href="def.series.html">级数收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>由相邻项比值展开中的一阶系数判断正项级数的敛散性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.real-power-to-gauss-test">
+  <div class="edge-line"><span class="edge-head"><a href="def.real-power.html">有理指数与实数指数幂</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>误差项按指数严格大于一的倒数幂控制，指数可以非<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Knopp, Theory and Application of Infinite Series</li><li>Bromwich, An Introduction to the Theory of Infinite Series</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.bernoulli-number.html">伯努利数</a><span class="lay">layer 9</span></li><li><a href="prop.bernoulli-identities.html">Bernoulli 数的生成函数与多项式恒等式</a><span class="lay">layer 15</span></li><li><a href="def.infinite-product.html">无穷乘积的收敛</a><span class="lay">layer 20</span></li><li><a href="def.absolute-convergence.html">绝对收敛</a><span class="lay">layer 22</span></li><li><a href="def.series-positive-negative-part.html">级数的正部与负部</a><span class="lay">layer 22</span></li><li><a href="thm.series-grouping.html">收敛级数的加括号定理</a><span class="lay">layer 22</span></li><li><a href="def.conditional-convergence.html">条件收敛</a><span class="lay">layer 23</span></li><li><a href="def.infinite-product-complex.html">复数无穷乘积的收敛</a><span class="lay">layer 23</span></li><li><a href="thm.product-necessary.html">无穷乘积收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="thm.series-linearity.html">收敛级数的线性组合</a><span class="lay">layer 23</span></li><li><a href="thm.series-term-zero.html">级数收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="prop.root-test-infinitely-often.html">根值判别法的发散准则（无穷多项）</a><span class="lay">layer 24</span></li><li><a href="thm.geometric-series.html">几何级数</a><span class="lay">layer 24</span></li><li><a href="thm.comparison-test.html">比较判别法</a><span class="lay">layer 26</span></li><li><a href="prop.ratio-comparison-test.html">比值比较判别法</a><span class="lay">layer 27</span></li><li><a href="prop.ratio-test-eventual.html">比值判别法（最终控制与上下极限形式）</a><span class="lay">layer 27</span></li><li><a href="thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a><span class="lay">layer 27</span></li><li><a href="thm.cauchy-condensation.html">Cauchy 凝聚判别法</a><span class="lay">layer 27</span></li><li><a href="thm.kummer.html">Kummer 判别法</a><span class="lay">layer 27</span></li><li><a href="thm.root-test.html">根值判别法</a><span class="lay">layer 27</span></li><li><a href="thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a><span class="lay">layer 28</span></li><li><a href="thm.p-series.html">p-级数</a><span class="lay">layer 28</span></li><li><a href="thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.ratio-test.html">比值判别法（d'Alembert）</a><span class="lay">layer 29</span></li><li><a href="thm.riemann-rearrangement.html">Riemann 重排定理</a><span class="lay">layer 29</span></li><li><a href="lem.abel-summation.html">Abel 求和（分部求和）</a><span class="lay">layer 30</span></li><li><a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a><span class="lay">layer 30</span></li><li><a href="lem.abel-inequality.html">Abel 不等式</a><span class="lay">layer 31</span></li><li><a href="thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.integral-test.html">积分判别法</a><span class="lay">layer 31</span></li><li><a href="thm.rearrangement.html">重排不变性</a><span class="lay">layer 31</span></li><li><a href="thm.series-product.html">Cauchy 乘积</a><span class="lay">layer 31</span></li><li><a href="thm.leibniz-alternating-series.html">交错级数的 Leibniz 判别法</a><span class="lay">layer 32</span></li><li><a href="thm.euler-maclaurin.html">欧拉–麦克劳林公式</a><span class="lay">layer 33</span></li><li><a href="prop.log-quadratic-series-criterion.html">对数二次判据</a><span class="lay">layer 35</span></li><li><a href="thm.bertrand-test.html">贝特朗判别法（Bertrand）</a><span class="lay">layer 35</span></li><li><a href="thm.product-log.html">正项无穷乘积的对数判据</a><span class="lay">layer 35</span></li><li><a href="thm.raabe-test.html">拉阿伯判别法（Raabe）</a><span class="lay">layer 35</span></li><li><a href="thm.positive-product.html">非负增量无穷乘积判据</a><span class="lay">layer 36</span></li><li><a href="thm.series-square-and-product-equiconvergence.html">平方项级数与无穷乘积同敛散</a><span class="lay">layer 36</span></li><li><a href="cor.gauss-test-ratio-limit.html">带首项常数的 Gauss 判别法</a><span class="lay">layer 37</span></li><li><a href="thm.infinite-product-absolute-convergence.html">无穷乘积的绝对收敛充分判据</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.gauss-test">在星图里打开「Gauss 判别法」</a>　·　
+      <a href="../browse/analysis.series.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.gauss-test.md">Markdown 原文</a>　·　
+      <a href="thm.gauss-test.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.gauss-test</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

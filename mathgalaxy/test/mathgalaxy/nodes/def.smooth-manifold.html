@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光滑流形与图册（Smooth Manifold） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在做什么：把 ℝ^n 上的微积分搬到「局部看起来像 ℝ^n 」的空间上 —— 造一叠坐标卡，规定换卡时必须是光滑的，此后「光滑函数」才有意义。 设 M 是 Hausdorff、第二可数的拓扑空间。 M 上的 n 维图卡是 (U,φ) ，其中 U⊆ M 开、 φ : U→φ(U)⊆ℝ^n 是到开集 φ(U) 的同胚… · English: Smooth Manifold">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-manifold.html">
+<link rel="alternate" type="text/markdown" href="def.smooth-manifold.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.smooth-manifold.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.smooth-manifold.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.smooth-manifold.html">
+<link rel="alternate" hreflang="x-default" href="def.smooth-manifold.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="光滑流形与图册（Smooth Manifold） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在做什么：把 ℝ^n 上的微积分搬到「局部看起来像 ℝ^n 」的空间上 —— 造一叠坐标卡，规定换卡时必须是光滑的，此后「光滑函数」才有意义。 设 M 是 Hausdorff、第二可数的拓扑空间。 M 上的 n 维图卡是 (U,φ) ，其中 U⊆ M 开、 φ : U→φ(U)⊆ℝ^n 是到开集 φ(U) 的同胚… · English: Smooth Manifold">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-manifold.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-manifold.html#concept","name":"光滑流形","alternateName":"Smooth Manifold","description":"在做什么：把 ℝ^n 上的微积分搬到「局部看起来像 ℝ^n 」的空间上 —— 造一叠坐标卡，规定换卡时必须是光滑的，此后「光滑函数」才有意义。 设 M 是 Hausdorff、第二可数的拓扑空间。 M 上的 n 维图卡是 (U,φ) ，其中 U⊆ M 开、 φ : U→φ(U)⊆ℝ^n 是到开集 φ(U) 的同胚…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-manifold.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.smooth-manifold","keywords":"定义, 微分几何, 流形, 图册, 光滑结构","abstract":"A smooth manifold is a Hausdorff, second-countable space covered by charts onto open subsets of Euclidean space of a fixed dimension. Coordinate changes on overlaps must be smooth in both directions. The maximal compatible atlas specifies the smooth structure, allowing smoothness of a real-valued function to be checked in local coordinates."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"内蕴几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html"},{"@type":"ListItem","position":4,"name":"光滑流形","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.smooth-manifold.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.intrinsic.html">内蕴几何</a><span class="sep">›</span><span aria-current="page">光滑流形</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.smooth-manifold.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>光滑流形<span class="en" lang="en">Smooth Manifold</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.smooth-manifold">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.smooth-manifold.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">光滑流形与图册</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 20</li><li>微分几何</li><li>内蕴几何</li></ul>
+    <p class="idline"><code>def.smooth-manifold</code> · 定义 · 微分几何 · 流形 · 图册 · 光滑结构</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><strong>在做什么</strong>：把 <span class="mx">$\mathbb{R}^{n}$</span> 上的微积分搬到「局部看起来像 <span class="mx">$\mathbb{R}^{n}$</span>」的空间上 —— 造一叠坐标卡，规定换卡时必须是光滑的，此后「光滑函数」才有意义。</p><p>设 <span class="mx">$M$</span> 是 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a>、<a class="pn-xlink" data-xlink="def.second-countable" href="def.second-countable.html" title="第二可数空间">第二可数</a>的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。</p><p><span class="mx">$M$</span> 上的 <strong><span class="mx">$n$</span> 维图卡</strong>是 <span class="mx">$(U,\varphi)$</span>，其中 <span class="mx">$U\subseteq M$</span> 开、<span class="mx">$\varphi : U\to\varphi(U)\subseteq\mathbb{R}^{n}$</span> 是到开集 <span class="mx">$\varphi(U)$</span> 的<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。</p><p>两张卡 <span class="mx">$(U,\varphi)$</span>、<span class="mx">$(V,\psi)$</span> 叫 <strong><span class="mx">$C^{\infty}$</span>-相容</strong>，如果<strong>转移映射</strong></p><div class="mx mx-d">$$\psi\circ\varphi^{-1} : \varphi(U\cap V)\longrightarrow\psi(U\cap V)$$</div><p>与它的逆映射都是 <span class="mx">$C^{\infty}$</span>（转移映射定义在 <span class="mx">$\mathbb{R}^{n}$</span> 的开集上，用偏导数检验）。一族两两相容、覆盖 <span class="mx">$M$</span> 的图卡叫<strong>图册</strong>；图册添上所有与它相容的卡得到<strong><a class="pn-xlink" data-xlink="prop.maximal-atlas" href="prop.maximal-atlas.html" title="极大图册">极大图册</a></strong>，也叫 <span class="mx">$M$</span> 上的<strong>光滑结构</strong>。带光滑结构的 <span class="mx">$n$</span> 维流形叫 <strong><span class="mx">$n$</span> 维光滑流形</strong>。</p><p><strong>光滑函数</strong>：<span class="mx">$f : M\to\mathbb{R}$</span> 光滑，指对每张卡 <span class="mx">$(U,\varphi)$</span>，<span class="mx">$f\circ\varphi^{-1}$</span> 在 <span class="mx">$\varphi(U)$</span> 上光滑。相容性保证这个定义与卡的选取无关。</p><p><strong>例子</strong>：<span class="mx">$\mathbb{R}^{n}$</span>（一张卡）；<span class="mx">$S^{n}\subseteq\mathbb{R}^{n+1}$</span>（球极投影给两张卡）；<span class="mx">$\mathbb{RP}^{n}$</span>（<span class="mx">$n+1$</span> 张仿射卡）；任何开<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>；流形的乘积。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.riemannian-manifold.html">黎曼流形</a></section>
+<section class="sec notes"><h2>说明</h2><p>给定覆盖全空间的光滑图册，相容性就已保证光滑性与选用的坐标卡无关。不同图册可以描述同一个光滑结构。把所有相容的卡都加入后得到唯一的<a class="pn-xlink" data-xlink="prop.maximal-atlas" href="prop.maximal-atlas.html" title="极大图册">极大图册</a>，便于判断两个描述是否给出同一结构。</p><p><a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a> 条件保证极限唯一。<a class="pn-xlink" data-xlink="def.second-countable" href="def.second-countable.html" title="第二可数空间">第二可数</a>性结合局部欧氏性质和 Hausdorff 条件给出<a class="pn-xlink" data-xlink="def.paracompact" href="def.paracompact.html" title="仿紧空间">仿紧性</a>，见 <a class="pn-xlink" data-xlink="def.paracompact" href="def.paracompact.html" title="仿紧空间">仿紧空间</a>。借助<a class="pn-xlink" data-xlink="thm.smooth-partition-unity" href="thm.smooth-partition-unity.html" title="光滑单位分解">光滑单位分解</a>，可以把局部定义的度量拼成整体的<a class="pn-xlink" data-xlink="def.riemannian-metric" href="def.riemannian-metric.html" title="Riemann 度量">黎曼度量</a>。</p><p>同一<a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a>可能带有不等价的光滑结构，Milnor 的七维怪球就是例子。在 <span class="mx">$\mathbb{R}^{n}$</span> 中，正则水平集定理给出一类嵌入子流形，见 <a class="pn-xlink" data-xlink="thm.regular-level-set" href="thm.regular-level-set.html" title="正则水平集定理">正则水平集定理</a>。</p><p>光滑嵌入曲面是二维光滑流形的例子。正则曲面 <a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">曲面与参数化</a> 的参数变换就是坐标转移映射。若只要求曲面为 <span class="mx">$C^2$</span>，通常只能保证转移映射也是 <span class="mx">$C^2$</span>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (abstract reviewed · statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">reviewed</span></h3><p>A smooth manifold is a <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.en.html" title="Hausdorff">Hausdorff</a>, second-countable space covered by charts onto open subsets of Euclidean space of a fixed dimension. Coordinate changes on overlaps must be smooth in both directions. The maximal compatible atlas specifies the smooth structure, allowing smoothness of a real-valued function to be checked in local coordinates.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>To transfer calculus from <span class="mx">$\mathbb{R}^{n}$</span> to spaces locally modeled on <span class="mx">$\mathbb{R}^{n}$</span>, use coordinate charts with smooth transition maps. This makes smoothness of functions well-defined.</p><p>Let <span class="mx">$M$</span> be a second-countable <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.en.html" title="Hausdorff">Hausdorff</a> <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a>.</p><p>An <strong><span class="mx">$n$</span>-dimensional chart</strong> on <span class="mx">$M$</span> is a pair <span class="mx">$(U,\varphi)$</span> with <span class="mx">$U\subseteq M$</span> open and <span class="mx">$\varphi : U\to\varphi(U)\subseteq\mathbb{R}^{n}$</span> a homeomorphism onto an open set <span class="mx">$\varphi(U)$</span>.</p><p>Two charts <span class="mx">$(U,\varphi)$</span> and <span class="mx">$(V,\psi)$</span> are <strong><span class="mx">$C^{\infty}$</span>-compatible</strong> if the <strong>transition map</strong></p><div class="mx mx-d">$$\psi\circ\varphi^{-1} : \varphi(U\cap V)\longrightarrow\psi(U\cap V)$$</div><p>and its inverse are both <span class="mx">$C^{\infty}$</span>. The transition map is defined on an open <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> of <span class="mx">$\mathbb{R}^{n}$</span>, so smoothness can be tested by partial derivatives. A family of pairwise compatible charts covering <span class="mx">$M$</span> is an <strong>atlas</strong>. Adjoining all compatible charts gives a <strong>maximal atlas</strong>, also called a <strong>smooth structure</strong> on <span class="mx">$M$</span>. An <span class="mx">$n$</span>-dimensional manifold with a smooth structure is an <strong><span class="mx">$n$</span>-dimensional smooth manifold</strong>.</p><p><strong>Smooth functions.</strong> A function <span class="mx">$f : M\to\mathbb{R}$</span> is smooth if for every chart <span class="mx">$(U,\varphi)$</span> the representative <span class="mx">$f\circ\varphi^{-1}$</span> is smooth on <span class="mx">$\varphi(U)$</span>. Compatibility ensures independence of the choice of chart.</p><p><strong>Examples</strong> include <span class="mx">$\mathbb{R}^{n}$</span> (one chart), <span class="mx">$S^{n}\subseteq\mathbb{R}^{n+1}$</span> (two stereographic charts), <span class="mx">$\mathbb{RP}^{n}$</span> (<span class="mx">$n+1$</span> affine charts), open subsets of manifolds and products of manifolds.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Once a smooth atlas covers the space, compatibility ensures that smoothness is independent of the chart. Different atlases may describe the same smooth structure. Adjoining all compatible charts yields a unique maximal atlas, making it easier to compare structures.</p><p>The <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.en.html" title="Hausdorff">Hausdorff</a> condition ensures uniqueness of limits. Together with local Euclidean structure and the Hausdorff condition, second countability implies paracompactness (see <a class="pn-xlink" data-xlink="def.paracompact" href="def.paracompact.en.html" title="Paracompact Space">Paracompact Space</a>). A smooth partition of unity lets us glue local metrics into a global Riemannian metric.</p><p>The same topological manifold may admit inequivalent smooth structures, as Milnor’s exotic seven-spheres illustrate. In <span class="mx">$\mathbb{R}^{n}$</span>, the regular level set theorem gives a class of embedded submanifolds (see <a class="pn-xlink" data-xlink="thm.regular-level-set" href="thm.regular-level-set.en.html" title="Regular Level Set Theorem">Regular Level Set Theorem</a>).</p><p>Smooth embedded surfaces are examples of smooth two-dimensional manifolds. Changes of parameters on a regular surface (see <a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.en.html" title="Regular Surface">Regular Surface</a>) are chart transitions. For a surface assumed only to be <span class="mx">$C^2$</span>, the transitions are generally guaranteed only to be <span class="mx">$C^2$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.tu-level-set">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.implicit-function.html">隐函数定理</a> <span class="plus">+</span> <a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a> <span class="plus">+</span> <a href="thm.chain-rule-multi.html">多元链式法则</a> <span class="plus">+</span> <a href="thm.rank-nullity.html">秩-零化度定理</a> <span class="arrow">⟹</span> <a href="thm.regular-level-set.html">正则水平集定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.tu-level-set.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">隐函数定理 <span class="mx">$\implies$</span> 正则水平集是流形</div>
+<div data-conclusion="thm.regular-level-set"><strong>结论</strong><div lang="zh-CN"><p><strong>在做什么</strong>：给一台「批量生产流形」的机器 —— 一个方程组的解集，只要导数满秩，就是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，维数 = 变量数减方程数。这是分析通往几何的那座桥。</p><p>设 <span class="mx">$U\subseteq\mathbb{R}^{n}$</span> 开，<span class="mx">$F = (F^{1},\ldots,F^{m}) : U\to\mathbb{R}^{m}$</span> 是 <span class="mx">$C^{\infty}$</span>，<span class="mx">$c\in\mathbb{R}^{m}$</span>。若 <span class="mx">$M := F^{-1}(c) \ne \emptyset$</span>，且对每个 <span class="mx">$p\in M$</span>，微分</p><div class="mx mx-d">$$\mathrm{d}F_{p} : \mathbb{R}^{n}\longrightarrow\mathbb{R}^{m}$$</div><p>都是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>（等价地：<span class="mx">$m\times n$</span> 矩阵 <span class="mx">$\bigl(\partial F^{i}/\partial x^{j}(p)\bigr)$</span> 的秩为 <span class="mx">$m$</span>，即有一个 <span class="mx">$m\times m$</span> <a class="pn-xlink" data-xlink="def.matrix-minor" href="def.matrix-minor.html" title="矩阵的子矩阵与子式">子式</a>非零），则 <span class="mx">$M$</span> 是 <span class="mx">$n-m$</span> 维光滑流形，且</p><div class="mx mx-d">$$T_{p}M = \ker\mathrm{d}F_{p}\qquad (p\in M).$$</div><p>特别地 <span class="mx">$m = 1$</span> 时：<span class="mx">$\nabla F(p)\ne 0$</span> 的每个<a class="pn-xlink" data-xlink="def.regular-value-manifold" href="def.regular-value-manifold.html" title="流形映射的正则值">正则值</a> <span class="mx">$c$</span> 的原像是 <span class="mx">$(n-1)$</span> 维光滑流形（<strong>超曲面</strong>）。</p></div></div>
+  <div class="proof"><p><strong>逐点造卡。</strong> 取 <span class="mx">$p\in M = F^{-1}(c)$</span>。</p><p><span class="mx">$\mathrm{d}F_{p}$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>给出秩 <span class="mx">$m$</span>，故有 <span class="mx">$m$</span> 个坐标（重排后记 <span class="mx">$y = (x^{n-m+1},\ldots,x^{n})$</span>）使 <span class="mx">$m\times m$</span> 矩阵 <span class="mx">$\partial F/\partial y(p)$</span> 可逆。</p><p>写 <span class="mx">$p=(x_0,y_0)$</span>。由<a class="pn-xlink" data-xlink="thm.implicit-function" href="thm.implicit-function.html" title="隐函数定理">隐函数定理</a>，存在 <span class="mx">$p$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$D$</span>，使</p><div class="mx mx-d">$$M\cap D = \{(x,g(x)) : x\in W\},\qquad g\in C^{\infty}(W),$$</div><p>其中 <span class="mx">$W\subseteq\mathbb{R}^{n-m}$</span> 是含 <span class="mx">$x_{0}$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>、<span class="mx">$g(x_{0}) = y_{0}$</span>。于是 <span class="mx">$\varphi\bigl(x,g(x)\bigr) := x$</span> 把 <span class="mx">$M$</span> 的这一块同胚地送到 <span class="mx">$W$</span>，这就是一张 <span class="mx">$n-m$</span> 维图卡。</p><p><strong>相容性。</strong> 作为欧氏空间的子空间，<span class="mx">$M$</span> 是 Hausdorff 且第二可数的。对每个包含在某个卡域内的基开集选一张这样的卡，就有可数多张卡覆盖 <span class="mx">$M$</span>。</p><p>两张卡重叠处的转移映射是 <span class="mx">$x\mapsto \psi\bigl(x,g_{\alpha}(x)\bigr)$</span>，它是光滑映射 <span class="mx">$x\mapsto (x,g_{\alpha}(x))$</span> 与另一张卡的环境坐标投影 <span class="mx">$\psi$</span> 的复合，故 <span class="mx">$C^{\infty}$</span>。</p><p>于是这些卡构成图册，<span class="mx">$M$</span> 是 <span class="mx">$n-m$</span> 维<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>。</p><p><strong><a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>。</strong> 若 <span class="mx">$\gamma$</span> 是 <span class="mx">$M$</span> 中满足 <span class="mx">$\gamma(0)=p$</span> 的光滑曲线，则 <span class="mx">$F\circ\gamma\equiv c$</span>，求导得 <span class="mx">$\mathrm{d}F_{p}\bigl(\gamma'(0)\bigr) = 0$</span>，故 <span class="mx">$T_{p}M\subseteq\ker\mathrm{d}F_{p}$</span>。</p><p>反过来，上面的卡给出 <span class="mx">$\dim T_{p}M = n-m$</span>，而<a class="pn-xlink" data-xlink="thm.rank-nullity" href="thm.rank-nullity.html" title="秩-零化度定理">秩定理</a>给出 <span class="mx">$\dim\ker\mathrm{d}F_{p} = n-m$</span>，故两者相等。</p><p>∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.sphere-manifold">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.sphere-atlas.html">球面的球极图册</a> <span class="plus">+</span> <a href="def.topological-manifold.html">拓扑流形</a> <span class="plus">+</span> <a href="prop.maximal-atlas.html">极大图册</a> <span class="plus">+</span> <a href="thm.regular-level-set.html">正则水平集定理</a> <span class="arrow">⟹</span> <a href="prop.sphere-manifold.html">单位球面的流形结构</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.sphere-manifold.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由两张欧氏图卡构造可数基</div>
+<div data-conclusion="prop.sphere-manifold"><strong>结论</strong><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n\ge0$</span> 对应的 <a class="pn-xlink" data-xlink="def.unit-sphere" href="def.unit-sphere.html" title="单位球面"><span class="mx">$S^n$</span></a> 都是无边界的 <span class="mx">$n$</span> 维<a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a>。 两张<a class="pn-xlink" data-xlink="prop.sphere-atlas" href="prop.sphere-atlas.html" title="球面的球极图册">球极图卡</a>生成的<a class="pn-xlink" data-xlink="prop.maximal-atlas" href="prop.maximal-atlas.html" title="极大图册">极大光滑图册</a>使它成为无边界的 <span class="mx">$n$</span> 维<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，且此光滑结构与<a class="pn-xlink" data-xlink="thm.regular-level-set" href="thm.regular-level-set.html" title="正则水平集定理">正则水平集</a> <span class="mx">$\|x\|^2=1$</span> 给出的标准光滑结构一致。</p></div></div>
+  <div class="proof"><p>不同点可用不交欧氏球与球面的交分开。由 <a class="pn-xlink" data-xlink="prop.sphere-atlas" href="prop.sphere-atlas.html" title="球面的球极图册">球面的球极图册</a>，两张开图卡覆盖全空间。每张卡拉回有理中心、正有理半径的开球基，零维时取单点基。两组基的并可数；任一<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>中的点落在某张卡中，在该卡内可选包含此点且包含于原开集的基元。局部模型都是 <span class="mx">$\mathbb R^n$</span>，故满足 <a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a>。</p><p><strong>光滑结构。</strong> 由 <a class="pn-xlink" data-xlink="prop.sphere-atlas" href="prop.sphere-atlas.html" title="球面的球极图册">球面的球极图册</a> 知两张图卡的<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">转移映射</a>光滑，故构成<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">光滑图册</a>；由 <a class="pn-xlink" data-xlink="prop.maximal-atlas" href="prop.maximal-atlas.html" title="极大图册">极大图册</a> 生成唯一包含这两张图卡的<a class="pn-xlink" data-xlink="prop.maximal-atlas" href="prop.maximal-atlas.html" title="极大图册">极大光滑图册</a>。按 <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，这给出无边界的 <span class="mx">$n$</span> 维<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>。</p><p><strong>与标准水平集结构相同。</strong> 令 <span class="mx">$F(x)=\|x\|^2$</span>，则 <span class="mx">$\mathrm dF_x(v)=2\langle x,v\rangle$</span>。在 <span class="mx">$F^{-1}(1)$</span> 上取 <span class="mx">$v=x$</span>，可知此微分<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>；<a class="pn-xlink" data-xlink="thm.regular-level-set" href="thm.regular-level-set.html" title="正则水平集定理">正则水平集定理</a> 给出标准的 <span class="mx">$n$</span> 维光滑结构。每个非零坐标 <span class="mx">$x_j$</span> 所在的正、负半球都有水平集图卡：删去第 <span class="mx">$j$</span> 个坐标得 <span class="mx">$u$</span>，逆图在第 <span class="mx">$j$</span> 个坐标添入 <span class="mx">$\pm\sqrt{1-\|u\|^2}$</span>（符号固定、<span class="mx">$\|u\|&lt;1$</span>）。在两类图卡的每个重叠域中，水平集图坐标复合<a class="pn-xlink" data-xlink="prop.sphere-atlas" href="prop.sphere-atlas.html" title="球面的球极图册">球极投影</a>的逆，是对其光滑有理逆式取环境坐标投影；反向是水平集光滑逆图复合球极投影的有理式，分母在其图域内不为零。因此两类图卡的转移映射双向光滑，依 <a class="pn-xlink" data-xlink="prop.maximal-atlas" href="prop.maximal-atlas.html" title="极大图册">极大图册</a> 的相容判据，二者生成同一个极大光滑图册。<span class="mx">$n=0$</span> 时两类图卡均以单点为图域，极大光滑图册当然相同。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.free-proper-quotient-manifold">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.group-action.html">群作用</a> <span class="plus">+</span> <a href="def.topological-manifold.html">拓扑流形</a> <span class="plus">+</span> <a href="def.manifold-chart.html">图卡</a> <span class="arrow">⟹</span> <a href="lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.free-proper-quotient-manifold.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取不交邻域构造商图卡</div>
+<div data-conclusion="lem.free-proper-quotient-manifold"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$\Gamma$</span> 光滑地作用在 <span class="mx">$M$</span> 上，且作用<strong>自由</strong>（<span class="mx">$g\ne e$</span> 时 <span class="mx">$gx\ne x$</span>）。则作用<strong>真不连续</strong>，即每个 <span class="mx">$x$</span> 有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$U$</span> 使 <span class="mx">$gU\cap U=\emptyset$</span> 对所有 <span class="mx">$g\ne e$</span> 成立。此外，<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">轨道空间</a> <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑"><span class="mx">$M/\Gamma$</span></a> 有唯一的<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑结构</a>使<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a> <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑"><span class="mx">$\pi:M\to M/\Gamma$</span></a> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">局部微分同胚</a>；特别地 <span class="mx">$M/\Gamma$</span> 是 <span class="mx">$n$</span> 维光滑流形。</p></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a></strong>：对每个 <span class="mx">$x\in M$</span>，按 <a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>，因 <span class="mx">$\Gamma$</span> 有限且作用自由，对每个 <span class="mx">$g\ne e$</span> 有 <span class="mx">$gx\ne x$</span>。由 <a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a> 知 <span class="mx">$M$</span> 为 Hausdorff 空间，取 <span class="mx">$x$</span> 与 <span class="mx">$gx$</span> 的不交开邻域 <span class="mx">$P_g,Q_g$</span>。令 <span class="mx">$U$</span> 为有限个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$P_g\cap g^{-1}Q_g$</span>（<span class="mx">$g\ne e$</span>）之交，群平凡时取 <span class="mx">$U=M$</span>。则 <span class="mx">$x\in U$</span>，且 <span class="mx">$gU\subseteq Q_g$</span> 与 <span class="mx">$U\subseteq P_g$</span> 不交，故 <span class="mx">$gU\cap U=\emptyset$</span>（<span class="mx">$g\ne e$</span>）。这就是真不连续性。</p><p><strong>局部单射与<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a></strong>：若 <span class="mx">$u,v\in U$</span> 且 <span class="mx">$\pi(u)=\pi(v)$</span>，则 <span class="mx">$v=gu$</span>，故 <span class="mx">$u\in U\cap g^{-1}U$</span>；由 <span class="mx">$gU\cap U=\emptyset$</span>（<span class="mx">$g\ne e$</span>）得 <span class="mx">$g=e$</span>，<span class="mx">$u=v$</span>。所以 <span class="mx">$\pi|_{U}$</span> 是单射；每个群元的作用都有连续的逆，因而开集的饱和是它在各群元下的开像之并，仍然开。由<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>定义，商映射是开映射，故 <span class="mx">$\pi|_{U}:U\to\pi(U)$</span> 是同胚。</p><p><strong>图册</strong>：按 <a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a> 取 <span class="mx">$M$</span> 的图卡 <span class="mx">$(U,\varphi)$</span> 且 <span class="mx">$U$</span> 满足上条；定义 <span class="mx">$M/\Gamma$</span> 上的卡 <span class="mx">$(\pi(U),\varphi\circ(\pi|_{U})^{-1})$</span>。这些 <span class="mx">$\pi(U)$</span> 覆盖 <span class="mx">$M/\Gamma$</span>。若 <span class="mx">$z\in U$</span> 且 <span class="mx">$\pi(z)\in\pi(U)\cap\pi(V)$</span>，取 <span class="mx">$h\in\Gamma$</span> 使 <span class="mx">$hz\in V$</span>；在 <span class="mx">$z$</span> 附近 <span class="mx">$\pi|_{V}^{-1}\circ\pi=h$</span>（因为 <span class="mx">$\pi\circ h=\pi$</span>，且 <span class="mx">$hu\in V$</span> 对 <span class="mx">$u$</span> 靠近 <span class="mx">$z$</span> 成立），故转移映射局部等于 <span class="mx">$\psi\circ h\circ\varphi^{-1}$</span>，是光滑的。由 <a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，这些图卡相容。商映射在相应图卡下为恒等映射，因而是局部微分同胚。</p><p><strong>拓扑条件</strong>：<span class="mx">$M/\Gamma$</span> 由第二可数空间 <span class="mx">$M$</span> 经连续开满射得到，故可数基的像给出可数基；对不同轨道的代表元 <span class="mx">$x,y$</span>，为每个 <span class="mx">$g$</span> 取 <span class="mx">$gx,y$</span> 的不交开邻域 <span class="mx">$U_g,V_g$</span>。置 <span class="mx">$U=\bigcap_g g^{-1}U_g$</span>，<span class="mx">$V=\bigcap_g V_g$</span>。群有限，故二者开，且所有 <span class="mx">$gU$</span> 都与 <span class="mx">$V$</span> 不交。于是 <span class="mx">$\pi(U),\pi(V)$</span> 是不交开邻域，故 <span class="mx">$M/\Gamma$</span> Hausdorff。</p><p><strong>唯一性</strong>：若两种光滑结构都使 <span class="mx">$\pi$</span> 为局部微分同胚，则恒等映射在这两种结构下都是局部微分同胚，从而是微分同胚，两种结构相同。</p><p>∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">27</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.86-metric-chart">
+  <div class="edge-line"><span class="edge-head"><a href="def.riemannian-metric.html">Riemann 度量</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>度量定义于<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-manifold-tangent">
+  <div class="edge-line"><span class="edge-head"><a href="def.tangent-space-manifold.html">切空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>切向量的定义要用图卡；「相切」与卡无关这件事正是转移映射的链式法则。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-manifold-level">
+  <div class="edge-line"><span class="edge-head"><a href="thm.regular-level-set.html">正则水平集定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理的结论是「<span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>」，所以要把造出来的图卡与相容性写清楚。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lc-structure.def.smooth-manifold.def.riemannian-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.riemannian-manifold.html">黎曼流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底流形具有光滑结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lc-structure.def.smooth-manifold.def.christoffel-symbol">
+  <div class="edge-line"><span class="edge-head"><a href="def.christoffel-symbol.html">Christoffel 符号</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>坐标标架来自<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.drbetti-smooth-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="thm.compact-de-rham-betti.html">紧光滑流形的 Betti 数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>无边<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>的坐标像是欧氏<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，因而可以选取同心坐标球。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-smoothmanifold-smoothmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-map.html">光滑映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑映射的定义要下到卡里，而「哪些卡算数」由光滑结构指定；没有光滑结构就没有局部表示可言。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-smoothmanifold-liegroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.lie-group.html">Lie 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「乘法与取逆光滑」这句话要先把 <span class="mx">$G \times G$</span> 与 <span class="mx">$G$</span> 都看成<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，故 Lie 群的定义依赖流形的定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lie-inverse-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lie-inverse-smooth.html">取逆映射的光滑性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 预先带有有限维<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>结构，<span class="mx">$G\times G$</span> 取乘积流形结构，乘法的光滑性才有意义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.spivak-manifold-boundary">
+  <div class="edge-line"><span class="edge-head"><a href="def.boundary-manifold.html">带边流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>带边流形用半空间 <span class="mx">$\mathbb{H}^{n}$</span> 中的相对<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>代替 <span class="mx">$\mathbb{R}^{n}$</span> 中的开集。这里取 <span class="mx">$\{x^{n}\le 0\}$</span>，边界处的光滑性用局部光滑延拓定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.spivak-manifold-cube">
+  <div class="edge-line"><span class="edge-head"><a href="def.singular-cube.html">奇异方块</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>方块 <span class="mx">$c$</span> 的光滑性要逐点检验。每点附近选取 <span class="mx">$M$</span> 的一张图卡，使 <span class="mx">$\varphi\circ c$</span> 在该点附近光滑，无须一张图卡覆盖整个像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lens-smooth-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lens-space-smooth-manifold.html">透镜空间的光滑结构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论给出 <span class="mx">$L(p,q)$</span> 上唯一的三维光滑结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-manifold-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商流形引理的结论是商空间为<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，需先有光滑流形定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-form-smoothmanifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.form-on-manifold.html">微分形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底流形必须是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，否则「系数光滑」没有意义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sm-mf">
+  <div class="edge-line"><span class="edge-head"><a href="def.symplectic-manifold.html">辛流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>辛流形首先是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.darb-mf">
+  <div class="edge-line"><span class="edge-head"><a href="thm.darboux.html">Darboux 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论是「存在<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">坐标邻域</a>」—— 坐标系是流形上的东西。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lsm-mf">
+  <div class="edge-line"><span class="edge-head"><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>映射的源是一个维数为环境维数一半的<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pairing-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cohomology-integration-pairing.html">闭形式的积分配对</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>形式与光滑奇异方块都取自给定的<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-tf-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.transition-function.html">转移函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑丛要求转移函数光滑（<span class="mx">$F$</span> 是流形）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-local-trivialization-smooth-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.local-trivialization.html">局部平凡化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑局部平凡化要求总空间、底空间和典型纤维都是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，局部平凡化映射为微分同胚。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.embedded-submanifold-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.embedded-submanifold.html">嵌入子流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>环境空间是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>，浸入子流形自身也带有光滑流形结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tangent-bundle-smooth-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.tangent-bundle.html">切丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>切丛由<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>各点的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vector-bundle-smooth-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle.html">向量丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底空间与总空间都是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fiber-bundle-smooth-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.fiber-bundle.html">纤维丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>总空间、底空间与典型纤维都是<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.smooth-partition-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="thm.smooth-partition-unity.html">光滑单位分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理对<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>的任意开覆盖成立。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.orientable-smooth-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.orientable-manifold.html">可定向流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定向图册从<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>的图册中选取。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-imm-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.immersed-submanifold.html">浸入子流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>环境流形和<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>自身都要带<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">光滑流形</a>结构。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.tu-topology-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>流形首先是<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a></strong>：图卡的定义里 <span class="mx">$U$</span> 必须是开集，<span class="mx">$\varphi$</span> 必须是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-hausdorff-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.hausdorff.html">Hausdorff 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Hausdorff 条件保证极限唯一。曲线在指定点的速度由该点附近的图卡计算，是局部概念。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-secondcountable-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.second-countable.html">第二可数空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>另一条技术假设：第二可数给出仿紧与单位分解，才能把局部度量、局部形式拼成整体的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-homeo-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.homeomorphism.html">同胚</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>图卡就是「<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>到 <span class="mx">$\mathbb{R}^{n}$</span> 开集的<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>」；光滑结构是加在同胚之上的额外要求。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sym-real-def-smooth-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.real.html">实数系 ℝ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>换卡映射在实坐标的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>之间检验光滑性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.smooth-topo">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-manifold.html">拓扑流形</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑流形的定义<strong>从<a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a>开始</strong>：先要求 Hausdorff、第二可数、每点有<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>于 <span class="mx">$\mathbb{R}^{n}$</span> <a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的图卡，再额外要求换卡是 <span class="mx">$C^{\infty}$</span>。所以「拓扑流形」是它的底，少了它连「图卡」都无从谈起。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Tu, An Introduction to Manifolds, 2nd ed., §5</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.tangent-space-manifold.html">切空间</a><span class="lay">layer 25</span></li><li><a href="def.affine-connection.html">仿射联络</a><span class="lay">layer 26</span></li><li><a href="def.christoffel-symbol.html">Christoffel 符号</a><span class="lay">layer 27</span></li><li><a href="def.riemannian-metric.html">Riemann 度量</a><span class="lay">layer 28</span></li><li><a href="def.curvature-tensor.html">Riemann 曲率张量</a><span class="lay">layer 29</span></li><li><a href="def.isometry-surface.html">等距</a><span class="lay">layer 29</span></li><li><a href="def.riemannian-manifold.html">黎曼流形</a><span class="lay">layer 29</span></li><li><a href="def.torsion-free-connection.html">无挠联络</a><span class="lay">layer 29</span></li><li><a href="prop.surface-induced-metric.html">浸入曲面的诱导度量</a><span class="lay">layer 29</span></li><li><a href="def.gauss-curvature.html">Gauss 曲率</a><span class="lay">layer 30</span></li><li><a href="def.intrinsic-quantity.html">内蕴量</a><span class="lay">layer 30</span></li><li><a href="def.metric-compatible-connection.html">保度量联络</a><span class="lay">layer 30</span></li><li><a href="def.ricci-curvature.html">Ricci 曲率</a><span class="lay">layer 30</span></li><li><a href="def.sectional-curvature.html">截面曲率</a><span class="lay">layer 30</span></li><li><a href="prop.curvature-tensor-symmetries.html">曲率张量的对称性</a><span class="lay">layer 30</span></li><li><a href="prop.surface-induced-connection.html">曲面的切向投影联络</a><span class="lay">layer 30</span></li><li><a href="def.integral-form.html">形式的积分</a><span class="lay">layer 31</span></li><li><a href="def.levi-civita-connection.html">Levi-Civita 联络</a><span class="lay">layer 31</span></li><li><a href="prop.ricci-surface.html">二维 Ricci 曲率</a><span class="lay">layer 31</span></li><li><a href="prop.sectional-curvature-invariance.html">截面曲率的良定义性与逐点常曲率公式</a><span class="lay">layer 31</span></li><li><a href="thm.bianchi-identity.html">Bianchi 恒等式</a><span class="lay">layer 31</span></li><li><a href="def.geodesic.html">测地线</a><span class="lay">layer 32</span></li><li><a href="prop.levi-civita-connection.html">Levi-Civita 联络存在唯一性</a><span class="lay">layer 32</span></li><li><a href="thm.schur-sectional-curvature.html">Schur 曲率引理</a><span class="lay">layer 32</span></li><li><a href="def.exponential-map.html">指数映射</a><span class="lay">layer 33</span></li><li><a href="def.geodesic-curvature.html">测地曲率</a><span class="lay">layer 33</span></li><li><a href="prop.christoffel-frame.html">标架下的联络系数</a><span class="lay">layer 33</span></li><li><a href="prop.levi-civita-christoffel-formula.html">Levi-Civita 联络的 Christoffel 公式</a><span class="lay">layer 33</span></li><li><a href="ex.polar-christoffel.html">极坐标的 Christoffel 符号</a><span class="lay">layer 34</span></li><li><a href="prop.curvature-split.html">曲率分解</a><span class="lay">layer 34</span></li><li><a href="prop.geodesic-existence.html">测地线的局部存在唯一性</a><span class="lay">layer 34</span></li><li><a href="thm.liouville-formula.html">Liouville 公式</a><span class="lay">layer 34</span></li><li><a href="lem.normal-coord-euclidean.html">法坐标的欧氏性</a><span class="lay">layer 35</span></li><li><a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a><span class="lay">layer 35</span></li><li><a href="ex.sphere-curvature.html">球面的曲率</a><span class="lay">layer 36</span></li><li><a href="lem.gauss-lemma.html">Gauss 引理</a><span class="lay">layer 36</span></li><li><a href="thm.regular-level-set.html">正则水平集定理</a><span class="lay">layer 36</span></li><li><a href="thm.theorema-egregium.html">绝妙定理</a><span class="lay">layer 36</span></li><li><a href="prop.geodesic-circle-length.html">小测地圆周长与曲率</a><span class="lay">layer 37</span></li><li><a href="thm.constant-gauss-curvature.html">常 Gauss 曲率曲面</a><span class="lay">layer 37</span></li><li><a href="thm.stokes.html">Stokes 定理</a><span class="lay">layer 37</span></li><li><a href="thm.gauss-bonnet.html">Gauss–Bonnet 定理</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.smooth-manifold">在星图里打开「光滑流形」</a>　·　
+      <a href="../browse/diffgeom.intrinsic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.smooth-manifold.md">Markdown 原文</a>　·　
+      <a href="def.smooth-manifold.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.smooth-manifold</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

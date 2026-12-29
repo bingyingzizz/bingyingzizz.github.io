@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>补空间的存在与商空间的实现（Existence of complementary subspaces and realization of quotient spaces） · 数学星图 MathGalaxy</title>
+<meta name="description" content="向量空间 V 的每个子空间 U 都有补空间 W ，任意维时采用选择公理。对每个补空间，自然投影限制为线性同构 W→ V/U 。 补空间通常不唯一。例如在实平面中，任意一条不同于横轴的过原点直线都是横轴的补空间。 · English: Existence of complementary subspaces and realization of quotient spaces">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-complement.html">
+<link rel="alternate" type="text/markdown" href="prop.subspace-complement.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.subspace-complement.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.subspace-complement.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.subspace-complement.html">
+<link rel="alternate" hreflang="x-default" href="prop.subspace-complement.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="补空间的存在与商空间的实现（Existence of complementary subspaces and realization of quotient spaces） · 数学星图 MathGalaxy">
+<meta property="og:description" content="向量空间 V 的每个子空间 U 都有补空间 W ，任意维时采用选择公理。对每个补空间，自然投影限制为线性同构 W→ V/U 。 补空间通常不唯一。例如在实平面中，任意一条不同于横轴的过原点直线都是横轴的补空间。 · English: Existence of complementary subspaces and realization of quotient spaces">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-complement.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-complement.html#concept","name":"补空间的存在与商空间的实现","alternateName":"Existence of complementary subspaces and realization of quotient spaces","description":"向量空间 V 的每个子空间 U 都有补空间 W ，任意维时采用选择公理。对每个补空间，自然投影限制为线性同构 W→ V/U 。 补空间通常不唯一。例如在实平面中，任意一条不同于横轴的过原点直线都是横轴的补空间。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-complement.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"补空间的存在与商空间的实现, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"线性映射与秩","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html"},{"@type":"ListItem","position":4,"name":"补空间的存在与商空间的实现","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.subspace-complement.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html">线性映射与秩</a><span class="sep">›</span><span aria-current="page">补空间的存在与商空间的实现</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.subspace-complement.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>补空间的存在与商空间的实现<span class="en" lang="en">Existence of complementary subspaces and realization of quotient spaces</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.subspace-complement">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.subspace-complement.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 22</li><li>抽象代数</li><li>线性映射与秩</li></ul>
+    <p class="idline"><code>prop.subspace-complement</code> · 补空间的存在与商空间的实现 · 线性代数</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的每个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a> <span class="mx">$U$</span> 都有<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a> <span class="mx">$W$</span>，任意维时采用<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。对每个补空间，<a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.html" title="商空间运算与自然投影">自然投影</a>限制为<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a> <span class="mx" data-mg-linked-tex="W\to \href{def.quotient-vs.html}{V/U}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-vs.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$W\to V/U$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.direct-sum.html">直和与补空间</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a>通常不唯一。例如在实平面中，任意一条不同于横轴的过原点直线都是横轴的补空间。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>In a <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> <span class="mx">$V$</span>, every <a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.en.html" title="subspace">subspace</a> <span class="mx">$U$</span> has a <a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.en.html" title="direct sum and complement">complement</a> <span class="mx">$W$</span>. In arbitrary dimension we use the <a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.en.html" title="axiom of choice">axiom of choice</a>. For each complement, the <a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.en.html" title="quotient space operations and the natural projection">natural projection</a> restricts to a <a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.en.html" title="linear isomorphism">linear isomorphism</a> <span class="mx" data-mg-linked-tex="W\to \href{def.quotient-vs.en.html}{V/U}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-vs.en.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$W\to V/U$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>A <a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.en.html" title="direct sum and complement">complement</a> is generally not unique. In the real plane, for example, any line through the origin other than the horizontal axis is a complement to that axis.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.quotient-dimension-vs">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.dimension.html">维数良定义</a> <span class="plus">+</span> <a href="prop.basis-unique-expansion.html">基的唯一表示判据</a> <span class="plus">+</span> <a href="prop.isomorphism-dimension.html">同构的维数判据</a> <span class="plus">+</span> <a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a> <span class="arrow">⟹</span> <a href="prop.quotient-dimension-vs.html">商空间的维数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.quotient-dimension-vs.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用补空间表示商空间</div>
+<div data-conclusion="prop.quotient-dimension-vs"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$U$</span> 是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.vector-space-dimension.html}{\dim} V=\dim U+\dim(\href{def.quotient-vs.html}{V/U})." data-mg-part-links="[{&quot;href&quot;:&quot;def.vector-space-dimension.html&quot;,&quot;target&quot;:&quot;def.vector-space-dimension&quot;},{&quot;href&quot;:&quot;def.quotient-vs.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$$\dim V=\dim U+\dim(V/U).$$</div><p>任意维时用<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>，右边是<a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a>加法，即取两组基的不交并的基数。<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">有限维</a>时 <span class="mx" data-mg-linked-tex="\href{def.vector-space-dimension.html}{\dim}(\href{def.quotient-vs.html}{V/U})=\dim V-\dim U" data-mg-part-links="[{&quot;href&quot;:&quot;def.vector-space-dimension.html&quot;,&quot;target&quot;:&quot;def.vector-space-dimension&quot;},{&quot;href&quot;:&quot;def.quotient-vs.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$\dim(V/U)=\dim V-\dim U$</span>，且 <span class="mx">$\dim U=\dim V$</span> 当且仅当 <span class="mx">$U=V$</span>。</p></div></div>
+  <div class="proof"><p>取<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a> <span class="mx">$W$</span> 使 <span class="mx">$V=U\oplus W$</span>。由<a class="pn-xlink" data-xlink="prop.subspace-complement" href="prop.subspace-complement.html" title="补空间的存在与商空间的实现">补空间与商空间的同构</a>以及<a class="pn-xlink" data-xlink="prop.isomorphism-dimension" href="prop.isomorphism-dimension.html" title="同构的维数判据">同构的维数判据</a>，<span class="mx">$\dim W=\dim(V/U)$</span>。</p><p>由 <a class="pn-xlink" data-xlink="thm.dimension" href="thm.dimension.html" title="维数良定义">维数良定义</a>，分别取 <span class="mx">$U,W$</span> 的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a> <span class="mx">$B,C$</span>。两基不含零向量且 <span class="mx">$U\cap W=\{0\}$</span>，所以两基不交。由<a class="pn-xlink" data-xlink="prop.direct-sum-criterion" href="prop.direct-sum-criterion.html" title="直和的唯一分解判据">直和的唯一分解判据</a>，每个向量可唯一分成属于 <span class="mx">$U,W$</span> 的两部分。各部分在相应的基上都有唯一的有限支撑展开，合起来便是原向量在 <span class="mx">$B\cup C$</span> 上的唯一展开。由 <a class="pn-xlink" data-xlink="prop.basis-unique-expansion" href="prop.basis-unique-expansion.html" title="基的唯一表示判据">基的唯一表示判据</a>，<span class="mx">$B\cup C$</span> 是 <span class="mx">$V$</span> 的基。按<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数的定义</a>取<a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a>就得到等式。</p><p>有限维时可移项。此时两<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>相等恰好意味着 <span class="mx">$W$</span> 的基为空，即 <span class="mx">$W=0$</span>，等价于 <span class="mx">$U=V$</span>。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的<a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">维数</a>与商空间的维数相加得到原空间的维数。任意维在<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>下用<a class="pn-xlink" data-xlink="def.cardinal" href="def.cardinal.html" title="基数">基数</a>加法。有限维时可用减法求商空间的维数，子空间与原空间同维当且仅当二者相等。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.maschke">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.group-algebra-representation.html">群表示与群代数的含幺表示</a> <span class="plus">+</span> <a href="thm.semisimple-characterizations.html">半单表示的等价刻画</a> <span class="plus">+</span> <a href="thm.semisimple-iff-direct-sum-of-simples.html">半单模等价于单子模的直和</a> <span class="plus">+</span> <a href="ex.regular-representation.html">正则表示</a> <span class="plus">+</span> <a href="def.semisimple-algebra.html">半单代数</a> <span class="plus">+</span> <a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a> <span class="arrow">⟹</span> <a href="thm.maschke.html">Maschke 定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.maschke.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对投影在群上取平均</div>
+<div data-conclusion="thm.maschke"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 为有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 为<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，且 <span class="mx">$|G|\cdot1_F\ne0$</span>。则每个有限维 <span class="mx">$G$</span>-表示都<a class="pn-xlink" data-xlink="def.semisimple-representation" href="def.semisimple-representation.html" title="半单表示">半单</a>。特别地，<a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环">群代数</a> <a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环"><span class="mx">$F[G]$</span></a> 是<a class="pn-xlink" data-xlink="def.semisimple-algebra" href="def.semisimple-algebra.html" title="半单代数">半单代数</a>。</p></div></div>
+  <div class="proof"><p>给定有限维表示 <span class="mx">$V$</span> 及<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a> <span class="mx">$W$</span>。由<a class="pn-xlink" data-xlink="prop.subspace-complement" href="prop.subspace-complement.html" title="补空间的存在与商空间的实现">补空间的存在性</a>先取一个线性补空间（不要求它不变），再由<a class="pn-xlink" data-xlink="prop.idempotent-splitting" href="prop.idempotent-splitting.html" title="幂等算子与有序直和分解">幂等算子与有序直和分解的对应</a>取<a class="pn-xlink" data-xlink="prop.idempotent-splitting" href="prop.idempotent-splitting.html" title="幂等算子与有序直和分解">线性投影</a> <span class="mx">$p:V\to W$</span>，使 <span class="mx">$p|_W$</span> 为恒等。这个投影未必和<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>交换。因为 <span class="mx">$|G|$</span> 在域中可逆，可以平均：</p><div class="mx mx-d">$$P(v)=\frac1{|G|}\sum_{g\in G}g\,p(g^{-1}v).$$</div><p>每一项都落在 <span class="mx">$W$</span>。若 <span class="mx">$w\in W$</span>，则 <span class="mx">$g^{-1}w\in W$</span>，所以每一项都等于 <span class="mx">$w$</span>，从而 <span class="mx">$P(w)=w$</span>。</p><p>对 <span class="mx">$h\in G$</span>，以 <span class="mx">$g=hk$</span> 换元得到</p><div class="mx mx-d">$$P(hv)=\frac1{|G|}\sum_{k\in G}hk\,p(k^{-1}v)=hP(v).$$</div><p>故 <a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核"><span class="mx">$\ker P$</span></a> 对群作用稳定。由 <span class="mx">$\operatorname{im}P=W$</span> 且 <span class="mx">$P|_W=\operatorname{id}_W$</span> 得 <span class="mx">$P^2=P$</span>，由幂等算子与有序直和分解的对应得到 <span class="mx" data-mg-linked-tex="V=\href{def.direct-sum-representation.html}{W\oplus\ker P}" data-mg-part-links="[{&quot;href&quot;:&quot;def.direct-sum-representation.html&quot;,&quot;target&quot;:&quot;def.direct-sum-representation&quot;}]">$V=W\oplus\ker P$</span>。由<a class="pn-xlink" data-xlink="prop.group-algebra-representation" href="prop.group-algebra-representation.html" title="群表示与群代数的含幺表示">群表示与群代数的对应</a>和<a class="pn-xlink" data-xlink="thm.semisimple-characterizations" href="thm.semisimple-characterizations.html" title="半单表示的等价刻画">半单表示的补空间判据</a>，<span class="mx">$V$</span> <a class="pn-xlink" data-xlink="def.semisimple-representation" href="def.semisimple-representation.html" title="半单表示">半单</a>。</p><p>取 <a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环"><span class="mx">$V=F[G]$</span></a> 上的<a class="pn-xlink" data-xlink="ex.regular-representation" href="ex.regular-representation.html" title="正则表示">左正则表示</a>。其维数为 <span class="mx">$|G|$</span>，以上分解给出<a class="pn-xlink" data-xlink="prop.end-regular-left" href="prop.end-regular-left.html" title="左正则模的自同态环">左正则模</a>是单子模的直和。由<a class="pn-xlink" data-xlink="thm.semisimple-iff-direct-sum-of-simples" href="thm.semisimple-iff-direct-sum-of-simples.html" title="半单模等价于单子模的直和">半单模的直和判据</a>，左正则模半单；按<a class="pn-xlink" data-xlink="def.semisimple-algebra" href="def.semisimple-algebra.html" title="半单代数">半单代数</a>的定义，<a class="pn-xlink" data-xlink="def.group-ring" href="def.group-ring.html" title="群环">群代数</a>半单。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="thm.vsbasis.html">基扩充定理</a>、<a href="prop.basis-unique-expansion.html">基的唯一表示判据</a>、<a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a>、<a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a>、<a href="prop.subspace-intersection-span.html">子空间的交与张成</a>、<a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.subspace-complement.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">扩充基，再逐个陪集选取唯一代表</div>
+<div data-conclusion="prop.subspace-complement"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的每个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a> <span class="mx">$U$</span> 都有<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a> <span class="mx">$W$</span>，任意维时采用<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。对每个补空间，<a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.html" title="商空间运算与自然投影">自然投影</a>限制为<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a> <span class="mx" data-mg-linked-tex="W\to \href{def.quotient-vs.html}{V/U}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-vs.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$W\to V/U$</span>。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$U$</span> 的基 <span class="mx">$B$</span>，用<a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a>扩成 <span class="mx">$V$</span> 的基 <span class="mx">$B\sqcup C$</span>。这两次取基在一般情形用到<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。令 <span class="mx">$W$</span> 为 <span class="mx">$C$</span> 的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性张成</a>，由 <a class="pn-xlink" data-xlink="prop.subspace-intersection-span" href="prop.subspace-intersection-span.html" title="子空间的交与张成">子空间的交与张成</a>，它是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。将每个向量的有限基展开按 <span class="mx">$B,C$</span> 分组得到 <span class="mx">$u+w$</span>。由<a class="pn-xlink" data-xlink="prop.basis-unique-expansion" href="prop.basis-unique-expansion.html" title="基的唯一表示判据">基展开的唯一性</a>，两部分的系数都唯一确定，因而分解唯一。由<a class="pn-xlink" data-xlink="prop.direct-sum-criterion" href="prop.direct-sum-criterion.html" title="直和的唯一分解判据">直和的唯一分解判据</a>，<span class="mx">$V=U\oplus W$</span>。</p><p>对任一<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a> <span class="mx">$W$</span>，<a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.html" title="商空间运算与自然投影">自然投影</a>在 <span class="mx">$W$</span> 上仍线性。每个<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a> <span class="mx">$(u+w)+U=w+U$</span> 都被取到，而映到零的 <span class="mx">$w$</span> 属于 <span class="mx">$W\cap U=\{0\}$</span>。由<a class="pn-xlink" data-xlink="prop.kernel-image-vs" href="prop.kernel-image-vs.html" title="线性映射的核、像与单满射判据">核判据</a>，限制映射也是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，故为<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。</p></div>
+  <div class="edge-note"><p>每个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>都有<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a>，任意维时用<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。<a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.html" title="商空间运算与自然投影">自然投影</a>把每个补空间<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>地映到<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.19-subspace-subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace.html">子空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>作为直和的第一分量，所求补空间作为第二分量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vector-space-subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所选两个分量必须生成整个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-for-subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="def.direct-sum.html">直和与补空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a>须与给定<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>交为零，且二者之和填满全空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-vs-for-subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-vs.html">商空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>在选定的补空间中恰有一个代表元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-isomorphism-for-subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-isomorphism.html">线性同构</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然投影限制到补空间后成为到<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>的<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性双射</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 2.33, §3E Exercise 14 (finite dimension)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">34 个</span></h2><ul class="sibs"><li><a href="def.linear-map.html">线性映射</a><span class="lay">layer 9</span></li><li><a href="def.direct-sum.html">直和与补空间</a><span class="lay">layer 10</span></li><li><a href="def.dual-space.html">对偶空间</a><span class="lay">layer 10</span></li><li><a href="def.idempotent.html">幂等</a><span class="lay">layer 10</span></li><li><a href="def.image-vs.html">线性映射的像</a><span class="lay">layer 10</span></li><li><a href="def.kernel-image-vs.html">线性映射的核</a><span class="lay">layer 10</span></li><li><a href="def.linear-isomorphism.html">线性同构</a><span class="lay">layer 10</span></li><li><a href="def.annihilator.html">零化子</a><span class="lay">layer 11</span></li><li><a href="def.dual-map.html">对偶映射</a><span class="lay">layer 11</span></li><li><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a><span class="lay">layer 11</span></li><li><a href="prop.linear-hom-operations.html">线性映射的运算</a><span class="lay">layer 11</span></li><li><a href="prop.linear-inverse.html">线性同构的逆</a><span class="lay">layer 11</span></li><li><a href="def.dual-basis.html">对偶基</a><span class="lay">layer 12</span></li><li><a href="def.nullity.html">零化度</a><span class="lay">layer 12</span></li><li><a href="def.rank.html">秩</a><span class="lay">layer 12</span></li><li><a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a><span class="lay">layer 12</span></li><li><a href="def.quotient-vs.html">商空间</a><span class="lay">layer 15</span></li><li><a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a><span class="lay">layer 20</span></li><li><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a><span class="lay">layer 20</span></li><li><a href="prop.dual-basis-expansion.html">对偶基展开与对偶空间的维数</a><span class="lay">layer 21</span></li><li><a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a><span class="lay">layer 21</span></li><li><a href="prop.isomorphism-dimension.html">同构的维数判据</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a><span class="lay">layer 21</span></li><li><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a><span class="lay">layer 22</span></li><li><a href="thm.quotient-universal-vs.html">商空间的万有性质</a><span class="lay">layer 22</span></li><li><a href="prop.quotient-dimension-vs.html">商空间的维数</a><span class="lay">layer 23</span></li><li><a href="thm.first-iso-vs.html">向量空间的第一同构定理</a><span class="lay">layer 23</span></li><li><a href="thm.rank-nullity.html">秩-零化度定理</a><span class="lay">layer 24</span></li><li><a href="cor.linear-full-rank.html">秩与单满射判据</a><span class="lay">layer 25</span></li><li><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a><span class="lay">layer 26</span></li><li><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a><span class="lay">layer 27</span></li><li><a href="prop.dual-rank.html">对偶映射的像与秩</a><span class="lay">layer 28</span></li><li><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.subspace-complement">在星图里打开「补空间的存在与商空间的实现」</a>　·　
+      <a href="../browse/algebra.linmap.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.subspace-complement.md">Markdown 原文</a>　·　
+      <a href="prop.subspace-complement.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.subspace-complement</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有界变差函数的几个例子与封闭性（examples and basic properties of bounded variation） · 数学星图 MathGalaxy</title>
+<meta name="description" content="若 F : ℝ → ℝ 有界递增，则 F ∈ BV （此时 TF = F - F(-∞) ）。 BV 是 ℂ 向量空间。 若 F:mathbb R→mathbb C 对实变量可导且 F' 有界，则对一切 -∞ &lt; a &lt; b &lt; ∞ 有 F ∈ BV([a,b]) 。 F(x) = sin x… · English: examples and basic properties of bounded variation">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bv-examples.html">
+<link rel="alternate" type="text/markdown" href="prop.bv-examples.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.bv-examples.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.bv-examples.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.bv-examples.html">
+<link rel="alternate" hreflang="x-default" href="prop.bv-examples.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="有界变差函数的几个例子与封闭性（examples and basic properties of bounded variation） · 数学星图 MathGalaxy">
+<meta property="og:description" content="若 F : ℝ → ℝ 有界递增，则 F ∈ BV （此时 TF = F - F(-∞) ）。 BV 是 ℂ 向量空间。 若 F:mathbb R→mathbb C 对实变量可导且 F' 有界，则对一切 -∞ &lt; a &lt; b &lt; ∞ 有 F ∈ BV([a,b]) 。 F(x) = sin x… · English: examples and basic properties of bounded variation">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bv-examples.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bv-examples.html#concept","name":"有界变差函数的例子与基本性质","alternateName":"examples and basic properties of bounded variation","description":"若 F : ℝ → ℝ 有界递增，则 F ∈ BV （此时 TF = F - F(-∞) ）。 BV 是 ℂ 向量空间。 若 F:mathbb R→mathbb C 对实变量可导且 F' 有界，则对一切 -∞ < a < b < ∞ 有 F ∈ BV([a,b]) 。 F(x) = sin x…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bv-examples.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题, BV, 例子"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"有界变差与绝对连续","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.bv.html"},{"@type":"ListItem","position":4,"name":"有界变差函数的例子与基本性质","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.bv-examples.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.bv.html">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">有界变差函数的例子与基本性质</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.bv-examples.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>有界变差函数的例子与基本性质<span class="en" lang="en">examples and basic properties of bounded variation</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.bv-examples">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.bv-examples.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">有界变差函数的几个例子与封闭性</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 37</li><li>实变函数</li><li>数学分析</li><li>有界变差与绝对连续</li></ul>
+    <p class="idline"><code>prop.bv-examples</code> · 命题 · BV · 例子</p>
+    <p class="aka"><span class="aka-k">又称</span>BV 的例子</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <ol><li value="1">若 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span> <strong>有界递增</strong>，则 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$F \in BV$</span></a>（此时 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F = F - F(-\infty)$</span></a>）。</li><li value="2"><span class="mx">$BV$</span> 是 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb{C}$</span></a><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</li><li value="3">若 <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数"><span class="mx">$F:\mathbb R\to\mathbb C$</span></a> 对实变量<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>且 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$F'$</span></a> 有界，则对一切 <span class="mx">$-\infty &lt; a &lt; b &lt; \infty$</span> 有 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$F \in BV([a,b])$</span></a>。</li><li value="4"><span class="mx">$F(x) = \sin x$</span>：对任何<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">紧区间</a> <a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间"><span class="mx">$[a,b]$</span></a>，<span class="mx">$F \in BV([a,b])$</span>。</li><li value="5"><a class="pn-xlink" data-xlink="prop.bv-oscillation" href="prop.bv-oscillation.html" title="幂次振荡函数有界变差的临界指数"><span class="mx">$F(x) = \lvert x\rvert^{3/2}\sin(1/x)$</span></a>（<span class="mx">$x \ne 0$</span>），<span class="mx">$F(0) = 0$</span>：对任意紧区间 <span class="mx">$[a,b]$</span>， <span class="mx">$F \in BV([a,b])$</span>。</li></ol>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.bounded-variation.html">有界变差函数</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.html" title="正弦与余弦">正弦函数</a>在全实轴上变差无穷，因为相邻极值点的增量绝对值都为二。第 (5) 项中振幅与频率的临界关系见 <a class="pn-xlink" data-xlink="prop.bv-oscillation" href="prop.bv-oscillation.html" title="幂次振荡函数有界变差的临界指数">幂次振荡函数有界变差的临界指数</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><ol><li value="1">If <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span> is <strong>bounded and increasing</strong>, then <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.en.html" title="bounded variation"><span class="mx">$F \in BV$</span></a> (in this case <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F = F - F(-\infty)$</span></a>).</li><li value="2"><span class="mx">$BV$</span> is a <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers"><span class="mx">$\mathbb{C}$</span></a> <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a>.</li><li value="3">If <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function"><span class="mx">$F:\mathbb R\to\mathbb C$</span></a> is differentiable in the real variable and <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.en.html" title="derivative"><span class="mx">$F'$</span></a> is bounded, then for every <span class="mx">$-\infty &lt; a &lt; b &lt; \infty$</span> we have <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.en.html" title="bounded variation"><span class="mx">$F \in BV([a,b])$</span></a>.</li><li value="4">For <span class="mx">$F(x) = \sin x$</span>, on every compact interval <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval"><span class="mx">$[a,b]$</span></a>, <span class="mx">$F \in BV([a,b])$</span>.</li><li value="5">Define <a class="pn-xlink" data-xlink="prop.bv-oscillation" href="prop.bv-oscillation.en.html" title="Critical exponent for bounded variation of power-law oscillatory functions"><span class="mx">$F(x) = \lvert x\rvert^{3/2}\sin(1/x)$</span></a> (<span class="mx">$x \ne 0$</span>) and <span class="mx">$F(0) = 0$</span>. For every compact interval <span class="mx">$[a,b]$</span>, <span class="mx">$F \in BV([a,b])$</span>.</li></ol><h3>Notes <span class="abs-state">draft</span></h3><p>The <a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.en.html" title="sine and cosine">sine function</a> has infinite variation on the entire real line because the absolute increment between consecutive extrema is always two. For the critical relation between amplitude and frequency in part (5), see <a class="pn-xlink" data-xlink="prop.bv-oscillation" href="prop.bv-oscillation.en.html" title="Critical exponent for bounded variation of power-law oscillatory functions">Critical exponent for bounded variation of power-law oscillatory functions</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.bv-partition-examples">
+  <div class="edge-line"><span class="edge-head"><a href="def.bounded-variation.html">有界变差函数</a>、<a href="thm.mvt.html">Lagrange 中值定理</a>、<a href="prop.trig-derivatives.html">正弦与余弦的复导数</a>、<a href="prop.bv-oscillation.html">幂次振荡函数有界变差的临界指数</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.bv-partition-examples.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用分割估计变差与振荡函数的临界指数</div>
+<div data-conclusion="prop.bv-examples"><strong>结论</strong><div lang="zh-CN"><ol><li value="1">若 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span> <strong>有界递增</strong>，则 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$F \in BV$</span></a>（此时 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F = F - F(-\infty)$</span></a>）。</li><li value="2"><span class="mx">$BV$</span> 是 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb{C}$</span></a><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</li><li value="3">若 <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数"><span class="mx">$F:\mathbb R\to\mathbb C$</span></a> 对实变量<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>且 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$F'$</span></a> 有界，则对一切 <span class="mx">$-\infty &lt; a &lt; b &lt; \infty$</span> 有 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$F \in BV([a,b])$</span></a>。</li><li value="4"><span class="mx">$F(x) = \sin x$</span>：对任何<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">紧区间</a> <a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间"><span class="mx">$[a,b]$</span></a>，<span class="mx">$F \in BV([a,b])$</span>。</li><li value="5"><a class="pn-xlink" data-xlink="prop.bv-oscillation" href="prop.bv-oscillation.html" title="幂次振荡函数有界变差的临界指数"><span class="mx">$F(x) = \lvert x\rvert^{3/2}\sin(1/x)$</span></a>（<span class="mx">$x \ne 0$</span>），<span class="mx">$F(0) = 0$</span>：对任意紧区间 <span class="mx">$[a,b]$</span>， <span class="mx">$F \in BV([a,b])$</span>。</li></ol></div></div>
+  <div class="proof"><p><strong>(1)–(2)</strong> 递增函数的<a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数">分割</a>和为 <span class="mx">$F(x)-F(x_0)$</span>，令起点趋于负无穷即得公式。逐项使用<a class="pn-xlink" data-xlink="prop.complex-triangle" href="prop.complex-triangle.html" title="模长的三角不等式">三角不等式</a>给出 <span class="mx">$T_{\alpha F+\beta G}\le|\alpha|T_F+|\beta|T_G$</span>，零函数也在 <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数"><span class="mx">$BV$</span></a> 中。</p><p><strong>(3)–(4)</strong> 对实值函数，若 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$|F^{\prime}|\le M$</span></a>，由<a class="pn-xlink" data-xlink="thm.mvt" href="thm.mvt.html" title="Lagrange 中值定理">中值定理</a>，每段增量的模至多是段长乘以 <span class="mx">$M$</span>。复值时对每段乘以使增量成为非负<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>的单位<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>，再对实部用中值定理即可。因此 <span class="mx">$\operatorname{Var}_{[a,b]}F\le M(b-a)$</span>。<a class="pn-xlink" data-xlink="def.trig-function" href="def.trig-function.html" title="正弦与余弦">正弦函数</a>可取 <span class="mx">$M=1$</span>。</p><p><strong>(5)</strong> 由 <a class="pn-xlink" data-xlink="prop.bv-oscillation" href="prop.bv-oscillation.html" title="幂次振荡函数有界变差的临界指数">幂次振荡函数有界变差的临界指数</a> 取指数 <span class="mx">$3/2$</span> 与 <span class="mx">$1$</span>，得正半轴任意有界区间上的<a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数">变差有限</a>。负半轴由奇对称得到同样估计，跨零的分割先补入零点即可。不含零的紧区间则直接限制到相应的单侧区间。单点区间变差为零。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.zh45-03">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复标量的逐点线性组合仍在 BV 中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh45-04">
+  <div class="edge-line"><span class="edge-head"><a href="def.derivative.html">导数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第三项要求对实变量的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>有界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.bv-variation">
+  <div class="edge-line"><span class="edge-head"><a href="def.bounded-variation.html">有界变差函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有界递增函数、可导函数及振荡例子都通过分割变差判断。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Folland, Real Analysis, §3.5</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">20 个</span></h2><ul class="sibs"><li><a href="def.ac-function.html">绝对连续函数</a><span class="lay">layer 20</span></li><li><a href="def.bounded-variation.html">有界变差函数</a><span class="lay">layer 20</span></li><li><a href="def.nbv.html">规范有界变差函数</a><span class="lay">layer 21</span></li><li><a href="lem.ac-subset-bv.html">绝对连续蕴含有界变差</a><span class="lay">layer 21</span></li><li><a href="lem.variation-monotone.html">T_F ± F 递增</a><span class="lay">layer 21</span></li><li><a href="prop.bv-extension.html">有界变差函数的限制与常值延拓</a><span class="lay">layer 21</span></li><li><a href="prop.variation-additive.html">全变差的区间可加性</a><span class="lay">layer 21</span></li><li><a href="lem.nbv-variation.html">全变差的规范有界变差性质</a><span class="lay">layer 22</span></li><li><a href="thm.bv-jordan.html">有界变差函数的 Jordan 分解</a><span class="lay">layer 22</span></li><li><a href="prop.bv-oscillation.html">幂次振荡函数有界变差的临界指数</a><span class="lay">layer 36</span></li><li><a href="thm.borel-measure-nbv.html">测度与规范有界变差函数的一一对应</a><span class="lay">layer 36</span></li><li><a href="prop.nbv-atom.html">规范有界变差函数的跳跃与复测度的单点质量</a><span class="lay">layer 37</span></li><li><a href="prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a><span class="lay">layer 39</span></li><li><a href="prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a><span class="lay">layer 40</span></li><li><a href="thm.monotone-differentiable.html">单调函数几乎处处可导</a><span class="lay">layer 40</span></li><li><a href="cor.integral-is-ac-nbv.html">积分得到的函数绝对连续且规范有界变差</a><span class="lay">layer 41</span></li><li><a href="prop.bv-regularity.html">有界变差函数的正则性</a><span class="lay">layer 41</span></li><li><a href="prop.monotone-integral-derivative.html">递增函数的导数积分不等式</a><span class="lay">layer 41</span></li><li><a href="thm.ftc-lebesgue.html">微积分基本定理（Lebesgue 版）</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.bv-examples">在星图里打开「有界变差函数的例子与基本性质」</a>　·　
+      <a href="../browse/analysis.bv.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.bv-examples.md">Markdown 原文</a>　·　
+      <a href="prop.bv-examples.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.bv-examples</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

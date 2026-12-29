@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>将分离邻域限制到闭子空间 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正规空间 + 子空间拓扑 ⟹ 正规空间的闭子空间正规。单点集在环境空间中闭，限制到子空间仍闭。子空间中的闭集是环境闭集与 H 的交，因 H 闭，该交在环境空间中也闭。对两个这样的不交闭集应用环境空间的正规性，再将所得不交开邻域限制到 H 即可。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.closed-normal-subspace.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.separation.html#proofs">分离公理</a><span class="sep">›</span><span aria-current="page">imp.closed-normal-subspace</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.closed-normal-subspace</code></p>
+  <h1>将分离邻域限制到闭子空间</h1>
+  <p class="pf-rel big"><a href="../nodes/def.normal-space.html">正规空间</a> <span class="op">+</span> <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.closed-normal-subspace.html">正规空间的闭子空间正规</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.normal-space.html">正规空间</a> <span class="an-en" lang="en">Normal space</span> <code>def.normal-space</code>
+  <div class="an-stm"><p>若<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 满足 <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.html" title="T1 空间"><span class="mx">$T_{1}$</span></a>，并且任意两个不交<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭集</a> <span class="mx">$A, B$</span> 都能用不交开集分离，即存在开集 <span class="mx">$U \supseteq A$</span>、<span class="mx">$V \supseteq B$</span> 使 <span class="mx">$U \cap V = \emptyset$</span>，就称 <span class="mx">$X$</span> 是<strong>正规空间</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="an-en" lang="en">Subspace topology</span> <code>def.subspace-topology</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$(X, \mathcal{T})$</span></a> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$Y \subseteq X$</span>。<span class="mx">$Y$</span> 上的<strong>子空间拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, U \cap Y : U \in \mathcal{T} \,\}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.closed-normal-subspace.html">正规空间的闭子空间正规</a> <span class="an-en" lang="en">Closed subspaces of normal spaces are normal</span> <code>prop.closed-normal-subspace</code>
+  <div class="an-stm"><div data-conclusion="prop.closed-normal-subspace"><div lang="zh-CN"><p>若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.normal-space" href="../nodes/def.normal-space.html" title="正规空间">正规</a>，<span class="mx">$H$</span> 是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">闭子空间</a>，则 <span class="mx">$H$</span> 正规。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.closed-normal-subspace"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx">$X$</span> is <a class="pn-xlink" data-xlink="def.normal-space" href="../nodes/def.normal-space.en.html" title="normal space">normal</a> and <span class="mx">$H$</span> is a closed <a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.en.html" title="subspace topology">subspace</a> of <span class="mx">$X$</span>, then <span class="mx">$H$</span> is normal.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Restrict the separating neighborhoods to the closed subspace</h3><div class="proof" lang="en"><p>Singletons are closed in the ambient space and remain closed when restricted to the <a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.en.html" title="subspace topology">subspace</a>. A <a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.en.html" title="closed set and closure">closed set</a> in the subspace is the intersection of an ambient closed set with <span class="mx">$H$</span>. Since <span class="mx">$H$</span> is closed, this intersection is closed in the ambient space as well. Apply ambient <a class="pn-xlink" data-xlink="def.normal-space" href="../nodes/def.normal-space.en.html" title="normal space">normality</a> to two such disjoint closed sets and restrict the resulting disjoint <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhoods</a> to <span class="mx">$H$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>单点集在环境空间中闭，限制到<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间</a>仍闭。子空间中的<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭集</a>是环境闭集与 <span class="mx">$H$</span> 的交，因 <span class="mx">$H$</span> 闭，该交在环境空间中也闭。对两个这样的不交闭集应用环境空间的<a class="pn-xlink" data-xlink="def.normal-space" href="../nodes/def.normal-space.html" title="正规空间">正规性</a>，再将所得不交<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>限制到 <span class="mx">$H$</span> 即可。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.closed-normal-subspace">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.closed-normal-subspace.html#e-imp.closed-normal-subspace">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.separation.html#proofs">分离公理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.closed-normal-subspace.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正规闭包的唯一性（Uniqueness of the normal closure） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K/F 为有限扩张，选定有限生成元 α1,…,αn ，令 f 为它们在 F 上的极小多项式之积。每个正规闭包都是 f 在 K 上的分裂域，因而任意两个正规闭包之间存在逐点固定 K 的同构。若在同一扩域内比较且指定同一份 K ，两者相等。 · English: Uniqueness of the normal closure">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.normal-closure-unique.html">
+<link rel="alternate" type="text/markdown" href="cor.normal-closure-unique.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="cor.normal-closure-unique.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="cor.normal-closure-unique.en.html">
+<link rel="alternate" hreflang="zh-CN" href="cor.normal-closure-unique.html">
+<link rel="alternate" hreflang="x-default" href="cor.normal-closure-unique.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="正规闭包的唯一性（Uniqueness of the normal closure） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K/F 为有限扩张，选定有限生成元 α1,…,αn ，令 f 为它们在 F 上的极小多项式之积。每个正规闭包都是 f 在 K 上的分裂域，因而任意两个正规闭包之间存在逐点固定 K 的同构。若在同一扩域内比较且指定同一份 K ，两者相等。 · English: Uniqueness of the normal closure">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.normal-closure-unique.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.normal-closure-unique.html#concept","name":"正规闭包的唯一性","alternateName":"Uniqueness of the normal closure","description":"设 K/F 为有限扩张，选定有限生成元 α1,…,αn ，令 f 为它们在 F 上的极小多项式之积。每个正规闭包都是 f 在 K 上的分裂域，因而任意两个正规闭包之间存在逐点固定 K 的同构。若在同一扩域内比较且指定同一份 K ，两者相等。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.normal-closure-unique.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"正规闭包的唯一性"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"可分性、正规扩张与代数闭包","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.separable-normal.html"},{"@type":"ListItem","position":4,"name":"正规闭包的唯一性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.normal-closure-unique.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.separable-normal.html">可分性、正规扩张与代数闭包</a><span class="sep">›</span><span aria-current="page">正规闭包的唯一性</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="cor.normal-closure-unique.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>正规闭包的唯一性<span class="en" lang="en">Uniqueness of the normal closure</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=cor.normal-closure-unique">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="cor.normal-closure-unique.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>推论</li><li>依赖深度 layer 30</li><li>抽象代数</li><li>可分性、正规扩张与代数闭包</li></ul>
+    <p class="idline"><code>cor.normal-closure-unique</code> · 正规闭包的唯一性</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 为<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">有限扩张</a>，选定<a class="pn-xlink" data-xlink="def.generated-field" href="def.generated-field.html" title="生成的中间域">有限生成元</a> <span class="mx">$\alpha_1,\ldots,\alpha_n$</span>，令 <span class="mx">$f$</span> 为它们在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.html" title="代数元的极小多项式">极小多项式</a>之积。每个<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>都是 <span class="mx">$f$</span> 在 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，因而任意两个正规闭包之间存在逐点固定 <span class="mx">$K$</span> 的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">同构</a>。若在同一扩域内比较且指定同一份 <span class="mx">$K$</span>，两者相等。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.normal-closure.html">正规闭包</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.en.html" title="field extension"><span class="mx">$K/F$</span></a> be a <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.en.html" title="field extension">finite extension</a>, choose finitely many generators <span class="mx">$\alpha_1,\ldots,\alpha_n$</span>, and let <span class="mx">$f$</span> be the product of their <a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.en.html" title="Minimal polynomial of an algebraic element">minimal polynomials</a> over <span class="mx">$F$</span>. Every <a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.en.html" title="Normal closure">normal closure</a> is a <a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.en.html" title="splitting field">splitting field</a> of <span class="mx">$f$</span> over <span class="mx">$K$</span>, so between any two normal closures there is an isomorphism that fixes <span class="mx">$K$</span> pointwise. If they are compared inside one extension field with the same specified copy of <span class="mx">$K$</span>, then they are equal.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.separable-normal-closure">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.normal-closure-exists-unique.html">正规闭包的存在性</a> <span class="plus">+</span> <a href="prop.algebraic-minimal-polynomial.html">代数元的极小多项式与求值核</a> <span class="plus">+</span> <a href="thm.embedding-count-separable.html">嵌入个数与可分性</a> <span class="plus">+</span> <a href="def.galois-extension.html">Galois 扩张</a> <span class="plus">+</span> <a href="def.normal-extension.html">正规扩张</a> <span class="plus">+</span> <a href="def.separable-element.html">可分代数元</a> <span class="plus">+</span> <a href="def.separable-extension.html">可分扩张</a> <span class="plus">+</span> <a href="def.separable-irreducible-polynomial.html">可分不可约多项式</a> <span class="arrow">⟹</span> <a href="prop.separable-normal-closure.html">有限可分扩张的正规闭包是 Galois 扩张</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.separable-normal-closure.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从生成元的极小多项式逐个检验共轭根的可分性</div>
+<div data-conclusion="prop.separable-normal-closure"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 是有限<a class="pn-xlink" data-xlink="def.separable-extension" href="def.separable-extension.html" title="可分扩张">可分扩张</a>。则它有<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>，且任一正规闭包 <span class="mx">$L$</span> 都是 <span class="mx">$F$</span> 上的有限 <a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">Galois 扩张</a>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.normal-closure-exists-unique" href="thm.normal-closure-exists-unique.html" title="正规闭包的存在性">正规闭包的存在性</a>，可用一组有限<a class="pn-xlink" data-xlink="def.generated-field" href="def.generated-field.html" title="生成的中间域">生成元</a>的<a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.html" title="代数元的极小多项式">极小多项式</a>之积构造<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>。由 <a class="pn-xlink" data-xlink="cor.normal-closure-unique" href="cor.normal-closure-unique.html" title="正规闭包的唯一性">正规闭包的唯一性</a>，任意正规闭包 <span class="mx">$L$</span> 都是这个乘积在 <span class="mx">$K$</span> 上的分裂域，故由存在性定理，<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$L/F$</span></a> 有限<a class="pn-xlink" data-xlink="def.normal-extension" href="def.normal-extension.html" title="正规扩张">正规</a>。因为全部根中已包括原来的生成元，它们在 <span class="mx">$F$</span> 上就生成 <span class="mx">$L$</span>。由 <span class="mx">$K/F$</span> 的<a class="pn-xlink" data-xlink="def.separable-extension" href="def.separable-extension.html" title="可分扩张">可分性</a>，每个生成元都在 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.separable-element" href="def.separable-element.html" title="可分代数元">上可分</a>，所以各生成元的<a class="pn-xlink" data-xlink="def.separable-irreducible-polynomial" href="def.separable-irreducible-polynomial.html" title="可分不可约多项式">极小多项式都可分</a>，但若有重复因子，它们的乘积可能有<a class="pn-xlink" data-xlink="prop.root-bound" href="prop.root-bound.html" title="根的个数不超过次数">重根</a>。若 <span class="mx">$b$</span> 是其中某个极小多项式 <span class="mx">$m_i$</span> 的根，则 <span class="mx">$b$</span> 的极小多项式整除 <span class="mx">$m_i$</span>。两者<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">首一</a>且<a class="pn-xlink" data-xlink="def.irreducible-poly" href="def.irreducible-poly.html" title="不可约多项式">不可约</a>，故相等。因此<a class="pn-xlink" data-xlink="def.separable-element" href="def.separable-element.html" title="可分代数元">每个根都可分</a>。<span class="mx">$L/F$</span> 正规，所以它自身可作 <a class="pn-xlink" data-xlink="thm.embedding-count-separable" href="thm.embedding-count-separable.html" title="嵌入个数与可分性">嵌入个数与可分性</a> 中的目标域。由该定理的条件 1 推出条件 3，<span class="mx">$L/F$</span> 是<a class="pn-xlink" data-xlink="def.separable-extension" href="def.separable-extension.html" title="可分扩张">可分扩张</a>，故为<a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">有限 Galois 扩张</a>。</p></div>
+  <div class="edge-note"><p>结论：若 <span class="mx">$K/F$</span> 有限可分，则它有<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>，且每个正规闭包 <span class="mx">$L$</span> 都使 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$L/F$</span></a> 成为<a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">有限 Galois 扩张</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.normal-closure-unique">
+  <div class="edge-line"><span class="edge-head"><a href="thm.normal-closure-exists-unique.html">正规闭包的存在性</a>、<a href="thm.splitting-field-unique.html">分裂域的唯一性</a>、<a href="lem.splitting-field-same-ambient.html">共同扩张内分裂域唯一</a>、<a href="prop.algebraic-minimal-polynomial.html">代数元的极小多项式与求值核</a>、<a href="def.normal-closure.html">正规闭包</a>、<a href="def.normal-extension.html">正规扩张</a>、<a href="def.splitting-field.html">分裂域</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.normal-closure-unique.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把任意正规闭包识别为同一多项式的分裂域</div>
+<div data-conclusion="cor.normal-closure-unique"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 为<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">有限扩张</a>，选定<a class="pn-xlink" data-xlink="def.generated-field" href="def.generated-field.html" title="生成的中间域">有限生成元</a> <span class="mx">$\alpha_1,\ldots,\alpha_n$</span>，令 <span class="mx">$f$</span> 为它们在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.html" title="代数元的极小多项式">极小多项式</a>之积。每个<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>都是 <span class="mx">$f$</span> 在 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，因而任意两个正规闭包之间存在逐点固定 <span class="mx">$K$</span> 的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">同构</a>。若在同一扩域内比较且指定同一份 <span class="mx">$K$</span>，两者相等。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$K=F$</span>，则由极小性，<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>只能为 <span class="mx">$F$</span>。此时所选生成元已经在 <span class="mx">$F$</span> 内，故相应的<a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.html" title="代数元的极小多项式">极小多项式</a>均为<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">一次式</a>，空乘积则为 <span class="mx">$1$</span>。无论哪种情形，<span class="mx">$f$</span> 的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>都是 <span class="mx">$F$</span>。</p><p>设 <span class="mx">$K\ne F$</span>，则 <span class="mx">$f$</span> 非常数。任取正规闭包 <span class="mx">$T$</span>。每个 <span class="mx">$\alpha_i$</span> 都在 <span class="mx">$T$</span> 中。由 <a class="pn-xlink" data-xlink="prop.algebraic-minimal-polynomial" href="prop.algebraic-minimal-polynomial.html" title="代数元的极小多项式与求值核">代数元的极小多项式与求值核</a>，它在 <span class="mx">$F$</span> 上的极小多项式<a class="pn-xlink" data-xlink="def.irreducible-poly" href="def.irreducible-poly.html" title="不可约多项式">不可约</a>，故由<a class="pn-xlink" data-xlink="def.normal-extension" href="def.normal-extension.html" title="正规扩张">正规性</a>在 <span class="mx">$T$</span> 中分裂。因此 <span class="mx">$f$</span> 在 <span class="mx">$T$</span> 中分裂。</p><p>令 <span class="mx">$S$</span> 是 <span class="mx">$f$</span> 的全部根在 <span class="mx">$K$</span> 上生成的子域。按<a class="pn-xlink" data-xlink="thm.normal-closure-exists-unique" href="thm.normal-closure-exists-unique.html" title="正规闭包的存在性">正规闭包存在性定理</a>，<span class="mx">$S$</span> 本身是正规闭包，特别地 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$S/F$</span></a> 正规。因 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$K\subseteq S\subseteq T$</span></a>，由 <span class="mx">$T$</span> 的极小性得 <span class="mx">$S=T$</span>。故 <span class="mx">$T$</span> 正是 <span class="mx">$f$</span> 在 <span class="mx">$K$</span> 上的分裂域。</p><p>由 <a class="pn-xlink" data-xlink="thm.splitting-field-unique" href="thm.splitting-field-unique.html" title="分裂域的唯一性">分裂域的唯一性</a>，<span class="mx">$K$</span> 的恒等映射可延拓为两个正规闭包之间的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">同构</a>。在同一扩域中，由 <a class="pn-xlink" data-xlink="lem.splitting-field-same-ambient" href="lem.splitting-field-same-ambient.html" title="共同扩张内分裂域唯一">共同扩张内分裂域唯一</a>，两者相等。</p></div>
+  <div class="edge-note"><p>结论：设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 有限，取 <a class="pn-xlink" data-xlink="def.generated-field" href="def.generated-field.html" title="生成的中间域"><span class="mx">$K=F(\alpha_1,\ldots,\alpha_n)$</span></a>，令 <span class="mx" data-mg-linked-tex="f=\prod_{i=1}^n \href{def.algebraic-element-minimal-polynomial.html}{m_{\alpha_i,F}}" data-mg-part-links="[{&quot;href&quot;:&quot;def.algebraic-element-minimal-polynomial.html&quot;,&quot;target&quot;:&quot;def.algebraic-element-minimal-polynomial&quot;}]">$f=\prod_{i=1}^n m_{\alpha_i,F}$</span>，其中各因子是生成元在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.html" title="代数元的极小多项式">极小多项式</a>。每个<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>都是 <span class="mx">$f$</span> 在 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，任意两个之间存在逐点固定 <span class="mx">$K$</span> 的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">同构</a>。若它们同在一个扩域中且含同一个 <span class="mx">$K$</span>，则两者相等。这个同构本身不必唯一。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.ring-hom-for-normal-closure-unique">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-hom.html">环同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">同构</a>是两个<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>之间的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a><a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">保幺环同态</a>，还要求它逐点固定 <span class="mx">$K$</span>。存在这样的同构，并不要求它唯一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.splitting-field-for-cor-normal-closure-unique">
+  <div class="edge-line"><span class="edge-head"><a href="def.splitting-field.html">分裂域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把每个<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>都表示为同一多项式在 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，才能比较固定 <span class="mx">$K$</span> 的同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.algebraic-element-for-cor-normal-closure-unique">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebraic-element-minimal-polynomial.html">代数元的极小多项式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在 <span class="mx">$F$</span> 上取各生成元的<a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.html" title="代数元的极小多项式">极小多项式</a>，使每个<a class="pn-xlink" data-xlink="def.normal-closure" href="def.normal-closure.html" title="正规闭包">正规闭包</a>都包含同一批多项式的全部根。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.generated-field-for-cor-normal-closure-unique">
+  <div class="edge-line"><span class="edge-head"><a href="def.generated-field.html">生成的中间域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所选生成元在 <span class="mx">$F$</span> 上生成整个 <span class="mx">$K$</span>，因而任何同时包含基域 <span class="mx">$F$</span> 和这些生成元的中间域也包含指定的 <span class="mx">$K$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-extension-for-normal-closure-unique">
+  <div class="edge-line"><span class="edge-head"><a href="def.field-extension.html">域扩张</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两份扩域之间的同构必须逐点固定原中间域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.normal-closure-for-normal-closure-unique">
+  <div class="edge-line"><span class="edge-head"><a href="def.normal-closure.html">正规闭包</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个待比较的扩张都须满足包含原扩张的正规性和最小性。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>The Stacks Project, Fields, Lemma 9.16.3 (Tag 09DT)</li><li>J. S. Milne, Fields and Galois Theory (v5.10), Proposition 2.7, Corollary 2.13, pp. 29–30</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">41 个</span></h2><ul class="sibs"><li><a href="def.base-field-embedding.html">固定基域的域嵌入</a><span class="lay">layer 13</span></li><li><a href="def.relative-algebraic-closure.html">相对代数闭包</a><span class="lay">layer 14</span></li><li><a href="def.splitting-field.html">分裂域</a><span class="lay">layer 14</span></li><li><a href="def.algebraic-closure.html">代数闭包</a><span class="lay">layer 15</span></li><li><a href="def.normal-extension.html">正规扩张</a><span class="lay">layer 15</span></li><li><a href="def.separable-polynomial.html">可分多项式</a><span class="lay">layer 15</span></li><li><a href="lem.splitting-field-same-ambient.html">共同扩张内分裂域唯一</a><span class="lay">layer 15</span></li><li><a href="def.normal-closure.html">正规闭包</a><span class="lay">layer 16</span></li><li><a href="def.separable-irreducible-polynomial.html">可分不可约多项式</a><span class="lay">layer 16</span></li><li><a href="lem.splitting-field-stable-under-automorphisms.html">分裂域在基域上的自同构下不变</a><span class="lay">layer 16</span></li><li><a href="thm.multiple-root-gcd.html">重根的最大公因式判据</a><span class="lay">layer 16</span></li><li><a href="cor.irreducible-inseparable.html">不可约多项式的重根判据</a><span class="lay">layer 17</span></li><li><a href="def.separable-element.html">可分代数元</a><span class="lay">layer 17</span></li><li><a href="def.separable-extension.html">可分扩张</a><span class="lay">layer 18</span></li><li><a href="cor.characteristic-zero-separable.html">特征零的代数扩张可分</a><span class="lay">layer 19</span></li><li><a href="def.perfect-field.html">完全域</a><span class="lay">layer 19</span></li><li><a href="def.perfect-positive-char.html">正特征完全域</a><span class="lay">layer 20</span></li><li><a href="cor.frobenius-root-multiplicity.html">正特征下根的精确重数</a><span class="lay">layer 23</span></li><li><a href="lem.isomorphism-extension.html">同构延拓</a><span class="lay">layer 25</span></li><li><a href="thm.splitting-field-exists.html">分裂域的存在性</a><span class="lay">layer 25</span></li><li><a href="thm.algebraic-closure-unique.html">代数闭包的唯一性</a><span class="lay">layer 26</span></li><li><a href="thm.splitting-field-unique.html">分裂域的唯一性</a><span class="lay">layer 26</span></li><li><a href="cor.normal-upstairs.html">正规扩张扩大基域仍正规</a><span class="lay">layer 27</span></li><li><a href="prop.normal-extension-criteria.html">正规扩张的分裂域判据</a><span class="lay">layer 27</span></li><li><a href="prop.separable-intermediate.html">可分扩张传到中间域</a><span class="lay">layer 27</span></li><li><a href="thm.normal-extension-embedding-extends.html">正规代数扩张中的嵌入延拓</a><span class="lay">layer 27</span></li><li><a href="prop.perfect-field-polynomial-criterion.html">完全域的不可约多项式判据</a><span class="lay">layer 28</span></li><li><a href="thm.embedding-count-separable.html">嵌入个数与可分性</a><span class="lay">layer 28</span></li><li><a href="thm.normal-splitting.html">有限正规扩张的分裂域刻画</a><span class="lay">layer 28</span></li><li><a href="cor.char-zero-splitting-galois.html">特征零的分裂域是 Galois 扩张</a><span class="lay">layer 29</span></li><li><a href="cor.separable-finite-intermediate-fields.html">有限可分扩张只有有限个中间域</a><span class="lay">layer 29</span></li><li><a href="prop.relative-algebraic-closure-field.html">相对代数闭包是中间域</a><span class="lay">layer 29</span></li><li><a href="thm.algebraic-closure-exists.html">代数闭包的存在性</a><span class="lay">layer 29</span></li><li><a href="thm.irreducible-frobenius-form.html">正特征不可约多项式的标准形式</a><span class="lay">layer 29</span></li><li><a href="thm.normal-closure-exists-unique.html">正规闭包的存在性</a><span class="lay">layer 29</span></li><li><a href="cor.separable-transitivity.html">可分扩张的生成与传递性</a><span class="lay">layer 30</span></li><li><a href="prop.perfect-positive-char-criterion.html">正特征完全域的 Frobenius 判据</a><span class="lay">layer 30</span></li><li><a href="cor.finite-field-perfect.html">有限域是完全域</a><span class="lay">layer 31</span></li><li><a href="prop.perfect-field-finite-extension.html">正特征完全域的有限扩张仍是完全域</a><span class="lay">layer 31</span></li><li><a href="prop.separable-normal-closure.html">有限可分扩张的正规闭包是 Galois 扩张</a><span class="lay">layer 31</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=cor.normal-closure-unique">在星图里打开「正规闭包的唯一性」</a>　·　
+      <a href="../browse/algebra.separable-normal.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="cor.normal-closure-unique.md">Markdown 原文</a>　·　
+      <a href="cor.normal-closure-unique.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>cor.normal-closure-unique</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从一个交叉帽归纳到任意多个交叉帽 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：不可定向亏格 + 射影平面 RP² + 连通和的 Euler 示性数 ⟹ Euler 示性数与不可定向亏格。由 ex.projective-plane，实射影平面的 Euler 示性数为一。由 prop.eulerchar-connected-sum，每加入一个射影平面，示性数改变…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/dep.eulerchar-eulercharnonor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.surfaces.html#proofs">曲面的地形</a><span class="sep">›</span><span aria-current="page">dep.eulerchar-eulercharnonor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.eulerchar-eulercharnonor</code></p>
+  <h1>从一个交叉帽归纳到任意多个交叉帽</h1>
+  <p class="pf-rel big"><a href="../nodes/def.nonorientable-genus.html">不可定向亏格</a> <span class="op">+</span> <a href="../nodes/ex.projective-plane.html">射影平面 RP²</a> <span class="op">+</span> <a href="../nodes/prop.eulerchar-connected-sum.html">连通和的 Euler 示性数</a> <span class="op">⟹</span> <a href="../nodes/prop.eulerchar-nonorientable.html">Euler 示性数与不可定向亏格</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.nonorientable-genus.html">不可定向亏格</a> <span class="an-en" lang="en">Nonorientable genus</span> <code>def.nonorientable-genus</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a>，且<a class="pn-xlink" data-xlink="def.topological-orientability" href="../nodes/def.topological-orientability.html" title="拓扑可定向性">不可定向</a>。它的<strong>不可定向亏格</strong> <span class="mx">$k(M)$</span> 是使 <span class="mx">$M$</span> 同胚于 <span class="mx">$k$</span> 个<a class="pn-xlink" data-xlink="ex.projective-plane" href="../nodes/ex.projective-plane.html" title="射影平面 RP²">射影平面</a>的<a class="pn-xlink" data-xlink="def.connected-sum" href="../nodes/def.connected-sum.html" title="连通和">连通和</a>的最小<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$k\ge 1$</span>。</p></div></li><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.projective-plane.html">射影平面 RP²</a> <span class="an-en" lang="en">Projective plane</span> <code>ex.projective-plane</code>
+  <div class="an-stm"><p>在 <a class="pn-xlink" data-xlink="def.real-projective-space" href="../nodes/def.real-projective-space.html" title="n 维实射影空间">n 维实射影空间</a> 中取 <span class="mx">$n=2$</span>。所得空间</p><div class="mx mx-d">$$\mathbb{RP}^{2} := S^{2} \big/ (x \sim -x) ,$$</div><p>（对径粘合的<a class="pn-xlink" data-xlink="def.quotient-topology" href="../nodes/def.quotient-topology.html" title="商拓扑">商拓扑</a>）是一个<strong><a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a></strong>，且<a class="pn-xlink" data-xlink="def.topological-orientability" href="../nodes/def.topological-orientability.html" title="拓扑可定向性">不可定向</a>；<a class="pn-xlink" data-xlink="def.nonorientable-genus" href="../nodes/def.nonorientable-genus.html" title="不可定向亏格">不可定向亏格</a> <span class="mx">$k = 1$</span>，<a class="pn-xlink" data-xlink="thm.euler-characteristic" href="../nodes/thm.euler-characteristic.html" title="Euler 示性数">Euler 示性数</a> <span class="mx">$\chi(\mathbb{RP}^{2}) = 1$</span>。在闭上半球的圆盘模型中挖去同心小开盘，剩下一个莫比乌斯带。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.eulerchar-connected-sum.html">连通和的 Euler 示性数</a> <span class="an-en" lang="en">Euler characteristic of a connected sum of closed surfaces</span> <code>prop.eulerchar-connected-sum</code>
+  <div class="an-stm"><p>设 <span class="mx">$M,N$</span> 是<a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a>。任取坐标盘和边界同胚作<a class="pn-xlink" data-xlink="def.connected-sum" href="../nodes/def.connected-sum.html" title="连通和">连通和</a>，所得空间仍是<a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a>，且</p><div class="mx mx-d">$$\chi(M\#N)=\chi(M)+\chi(N)-2.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.eulerchar-nonorientable.html">Euler 示性数与不可定向亏格</a> <span class="an-en" lang="en">Euler characteristic and nonorientable genus</span> <code>prop.eulerchar-nonorientable</code>
+  <div class="an-stm"><div data-conclusion="prop.eulerchar-nonorientable"><div lang="zh-CN"><p>设 <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.html" title="闭曲面">闭曲面</a>且<a class="pn-xlink" data-xlink="def.topological-orientability" href="../nodes/def.topological-orientability.html" title="拓扑可定向性">不可定向</a>，已写成 <span class="mx">$k$</span> 个<a class="pn-xlink" data-xlink="ex.projective-plane" href="../nodes/ex.projective-plane.html" title="射影平面 RP²">实射影平面</a>的<a class="pn-xlink" data-xlink="def.connected-sum" href="../nodes/def.connected-sum.html" title="连通和">连通和</a>，<span class="mx">$k\ge1$</span>。则</p><div class="mx mx-d">$$\chi(S)=2-k.$$</div><p>因而所有这样的表示都有相同的因子个数 <span class="mx">$k$</span>，它正是 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.nonorientable-genus" href="../nodes/def.nonorientable-genus.html" title="不可定向亏格">不可定向亏格</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.eulerchar-nonorientable"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$S$</span> be a <a class="pn-xlink" data-xlink="def.closed-surface" href="../nodes/def.closed-surface.en.html" title="closed surface">closed surface</a> that is <a class="pn-xlink" data-xlink="def.topological-orientability" href="../nodes/def.topological-orientability.en.html" title="topological orientability">nonorientable</a> and already expressed as a <a class="pn-xlink" data-xlink="def.connected-sum" href="../nodes/def.connected-sum.en.html" title="connected sum">connected sum</a> of <span class="mx">$k$</span> <a class="pn-xlink" data-xlink="ex.projective-plane" href="../nodes/ex.projective-plane.en.html" title="projective plane">real projective planes</a>, with <span class="mx">$k\ge1$</span>. Then</p><div class="mx mx-d">$$\chi(S)=2-k.$$</div><p>Thus all such representations have the same number of factors <span class="mx">$k$</span>, which is precisely the <a class="pn-xlink" data-xlink="def.nonorientable-genus" href="../nodes/def.nonorientable-genus.en.html" title="nonorientable genus">nonorientable genus</a> of <span class="mx">$S$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Induction on the number of crosscaps</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="ex.projective-plane" href="../nodes/ex.projective-plane.en.html" title="projective plane">projective plane</a>, the Euler characteristic of the real projective plane is one. By <a class="pn-xlink" data-xlink="prop.eulerchar-connected-sum" href="../nodes/prop.eulerchar-connected-sum.en.html" title="Euler characteristic of a connected sum">Euler characteristic of a connected sum</a>, adjoining one projective plane changes the Euler characteristic by <span class="mx">$1-2=-1$</span>. More generally, for arbitrary parenthesization, combining <span class="mx">$k$</span> factors requires <span class="mx">$k-1$</span> gluings, so the resulting Euler characteristic is <span class="mx">$k-2(k-1)=2-k$</span>. Another representation must likewise have <span class="mx">$2-\chi(S)$</span> factors, so this number is the minimum in the definition.</p></div><div class="proof" lang="en"><p>Thus the number of crosscaps is independent of the chosen presentation.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="ex.projective-plane" href="../nodes/ex.projective-plane.html" title="射影平面 RP²">射影平面 RP²</a>，实射影平面的 Euler 示性数为一。由 <a class="pn-xlink" data-xlink="prop.eulerchar-connected-sum" href="../nodes/prop.eulerchar-connected-sum.html" title="连通和的 Euler 示性数">连通和的 Euler 示性数</a>，每加入一个射影平面，示性数改变 <span class="mx">$1-2=-1$</span>。更一般地，对任意加括号方式，<span class="mx">$k$</span> 个因子共需 <span class="mx">$k-1$</span> 次粘合，所以结果的示性数是 <span class="mx">$k-2(k-1)=2-k$</span>。若还有另一种表示，它也必须有 <span class="mx">$2-\chi(S)$</span> 个因子，故这个数也是定义中的最小值。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>因而交叉帽的个数不依赖于所选表示。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.eulerchar-eulercharnonor">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.eulerchar-nonorientable.html#e-dep.eulerchar-eulercharnonor">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.surfaces.html#proofs">曲面的地形 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.eulerchar-eulercharnonor.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

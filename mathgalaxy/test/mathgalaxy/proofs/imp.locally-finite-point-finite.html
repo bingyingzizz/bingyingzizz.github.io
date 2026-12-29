@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>由局部有限性限制含点的指标 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：局部有限族 ⟹ 点有限族。任取点 x ，局部有限性给出开邻域 U ，与之相交的成员只有有限多个。凡含 x 的成员必与 U 相交，故含点的指标也只有有限多个。此即点有限性。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.locally-finite-point-finite.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解</a><span class="sep">›</span><span aria-current="page">imp.locally-finite-point-finite</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.locally-finite-point-finite</code></p>
+  <h1>由局部有限性限制含点的指标</h1>
+  <p class="pf-rel big"><a href="../nodes/def.locally-finite-family.html">局部有限族</a> <span class="op">⟹</span> <a href="../nodes/def.point-finite-family.html">点有限族</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.locally-finite-family.html">局部有限族</a> <span class="an-en" lang="en">Locally Finite Family</span> <code>def.locally-finite-family</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$\mathcal{A} = \{ A_{s} \}_{s \in S}$</span> 是 <span class="mx">$X$</span> 的一族<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。<span class="mx">$\mathcal{A}$</span> 叫<strong>局部有限的</strong>，如果每个点都有<strong><a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a></strong>只与<strong><a class="pn-xlink" data-xlink="def.finite-set" href="../nodes/def.finite-set.html" title="有限集与无限集">有限多个</a></strong>成员相交：对每个 <span class="mx">$x \in X$</span> 都存在<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U \ni x$</span>，使</p><div class="mx mx-d" data-mg-linked-tex="\{\, s \in S : \href{../nodes/def.union-inter.html}{U \cap A_{s}} \ne \emptyset \,\}\ \href{../nodes/def.finite-set.html}{\text{finite}}." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;},{&quot;href&quot;:&quot;../nodes/def.finite-set.html&quot;,&quot;target&quot;:&quot;def.finite-set&quot;}]">$$\{\, s \in S : U \cap A_{s} \ne \emptyset \,\}\ \text{finite}.$$</div><p>若只要求每个点属于有限多个成员，则得到 <a class="pn-xlink" data-xlink="def.point-finite-family" href="../nodes/def.point-finite-family.html" title="点有限族">点有限族</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.point-finite-family.html">点有限族</a> <span class="an-en" lang="en">Point-finite family of sets</span> <code>def.point-finite-family</code>
+  <div class="an-stm"><div data-conclusion="def.point-finite-family"><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是集合，<span class="mx">$(A_i)_{i\in I}$</span> 是其一族<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。如果对每个 <span class="mx">$x\in X$</span>，指标集合</p><div class="mx mx-d">$$\{i\in I:x\in A_i\}$$</div><p>都是<a class="pn-xlink" data-xlink="def.finite-set" href="../nodes/def.finite-set.html" title="有限集与无限集">有限集</a>，就称该族点有限。若它还是 <span class="mx">$X$</span> 的覆盖，就称点有限覆盖。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="def.point-finite-family"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$X$</span> be a set and <span class="mx">$(A_i)_{i\in I}$</span> a family of its <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subsets</a>. If for every <span class="mx">$x\in X$</span> the index set</p><div class="mx mx-d">$$\{i\in I:x\in A_i\}$$</div><p>is <a class="pn-xlink" data-xlink="def.finite-set" href="../nodes/def.finite-set.en.html" title="Finite and infinite sets">finite</a>, the family is called point-finite. If it is also a <a class="pn-xlink" data-xlink="def.open-cover" href="../nodes/def.open-cover.en.html" title="Covers and subcovers">cover</a> of <span class="mx">$X$</span>, it is called a point-finite cover.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Use local finiteness to restrict the indices of members containing a point</h3><div class="proof" lang="en"><p>Take an arbitrary point <span class="mx">$x$</span>. <a class="pn-xlink" data-xlink="def.locally-finite-family" href="../nodes/def.locally-finite-family.en.html" title="Locally Finite Family">Local finiteness</a> supplies an <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhood</a> <span class="mx">$U$</span> meeting only <a class="pn-xlink" data-xlink="def.finite-set" href="../nodes/def.finite-set.en.html" title="Finite and infinite sets">finitely many</a> members. Every member containing <span class="mx">$x$</span> necessarily meets <span class="mx">$U$</span>, so the indices of members containing the point form a <a class="pn-xlink" data-xlink="def.finite-set" href="../nodes/def.finite-set.en.html" title="Finite and infinite sets">finite set</a>. This is point-finiteness.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>任取点 <span class="mx">$x$</span>，<a class="pn-xlink" data-xlink="def.locally-finite-family" href="../nodes/def.locally-finite-family.html" title="局部有限族">局部有限性</a>给出<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a> <span class="mx">$U$</span>，与之相交的成员只有<a class="pn-xlink" data-xlink="def.finite-set" href="../nodes/def.finite-set.html" title="有限集与无限集">有限多个</a>。凡含 <span class="mx">$x$</span> 的成员必与 <span class="mx">$U$</span> 相交，故含点的指标也只有有限多个。此即点有限性。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.locally-finite-point-finite">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.point-finite-family.html#e-imp.locally-finite-point-finite">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.locally-finite-point-finite.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

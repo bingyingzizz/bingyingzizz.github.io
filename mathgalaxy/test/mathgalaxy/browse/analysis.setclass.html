@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>集合族与 σ-代数（Families of Sets and Sigma-Algebras）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="集合族与 σ-代数 / Families of Sets and Sigma-Algebras：14 个概念。造出「能承载测度的集合族」：环 → σ-环 → σ-代数 → 生成、Borel、单调类判据。测度本身在下一个团里。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.setclass.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis-measure">实变函数</a><span class="sep">›</span><span aria-current="page">集合族与 σ-代数</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1C86B0">
+  <p class="eyebrow">实变函数 · Functions of a Real Variable · 星团 cluster</p>
+  <h1>集合族与 σ-代数 <span lang="en">Families of Sets and Sigma-Algebras</span></h1>
+  <p class="lede">造出「能承载测度的集合族」：环 → σ-环 → σ-代数 → 生成、Borel、单调类判据。测度本身在下一个团里。</p>
+  <p class="at-meta"><code>analysis.setclass</code> · 14 个概念 concepts · 7 个证明页 proof pages ·
+    <a href="../#c=analysis.setclass">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.fundamental-class">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.fundamental-class.html">基本类</a><span class="an-en" lang="en">Fundamental class</span><code>def.fundamental-class</code><span class="lay" title="依赖深度 dependency depth">L1</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是集合，<a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span></a>。<span class="mx">$\mathfrak{A}$</span> 是 <span class="mx">$X$</span> 上的一个<strong>基本类</strong>，当且仅当</p><ul><li>对<strong>交</strong>封闭：<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集"><span class="mx">$A, B \in \mathfrak{A} \implies A \cap B \in \mathfrak{A}$</span></a></li><li>差可以拆开：<span class="mx">$A, B \in \mathfrak{A} \implies A \setminus B$</span> 是 <span class="mx">$\mathfrak{A}$</span> 中<strong>有限多个两两不交集合之并</strong>，允许零个，此时并为<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.monotone-class">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.monotone-class.html">单调类</a><span class="an-en" lang="en">Monotone class</span><code>def.monotone-class</code><span class="lay" title="依赖深度 dependency depth">L1</span></div>
+  <div class="an-stm"><p>称 <a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathfrak A\subseteq\mathcal P(X)$</span></a> 为单调类，若对每列 <span class="mx">$E_1,E_2,\ldots\in\mathfrak A$</span> 都有</p><div class="mx mx-d">$$E_j\nearrow E\implies E\in\mathfrak A,\qquad E_j\searrow E\implies E\in\mathfrak A.$$</div><p>这里递增列的极限为<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">并集</a>，递减列的极限为<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">交集</a>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.set-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.set-ring.html">集合环与集合代数</a><span class="an-en" lang="en">Ring of sets</span><code>def.set-ring</code><span class="lay" title="依赖深度 dependency depth">L1</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span></a> 是 <span class="mx">$X$</span> 的一族<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。</p><p><span class="mx">$\mathfrak{A}$</span> 是<strong>集合环</strong>，当且仅当它对<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">二元并</a>和差封闭（允许空族）：</p><div class="mx mx-d">$$A, B \in \mathfrak{A} \implies A \cup B \in \mathfrak{A}, \quad A \setminus B \in \mathfrak{A}$$</div><p><span class="mx">$\mathfrak{A}$</span> 是 <span class="mx">$X$</span> 上的<strong>集合代数</strong>，当且仅当它是集合环且含全集：</p><div class="mx mx-d">$$X \in \mathfrak{A}$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.sigma-algebra">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.sigma-algebra.html">σ-代数</a><span class="an-en" lang="en">Sigma-algebra</span><code>def.sigma-algebra</code><span class="lay" title="依赖深度 dependency depth">L1</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是集合，<a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span></a>。<span class="mx">$\mathfrak{A}$</span> 是 <span class="mx">$X$</span> 上的一个 <strong><span class="mx">$\sigma$</span>-代数</strong>，当且仅当它同时满足三条：</p><ol><li value="1"><strong>含全集</strong>：<span class="mx">$X \in \mathfrak{A}$</span></li><li value="2"><strong>对补封闭</strong>：<a class="pn-xlink" data-xlink="def.diff-complement" href="../nodes/def.diff-complement.html" title="差集与补集"><span class="mx">$A \in \mathfrak{A} \implies A^c := X \setminus A \in \mathfrak{A}$</span></a></li><li value="3"><strong>对<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">可数并</a>封闭</strong>：<span class="mx">$A_1, A_2, \ldots \in \mathfrak{A} \implies \bigcup_{n=1}^{\infty} A_n \in \mathfrak{A}$</span></li></ol><p>二元组 <span class="mx">$(X, \mathfrak{A})$</span> 称为<strong>可测空间</strong>（measurable space），<span class="mx">$\mathfrak{A}$</span> 的元素称为<strong>可测集</strong>（measurable set）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.generated-sigma">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.generated-sigma.html">生成的 σ-代数</a><span class="an-en" lang="en">Generated sigma-algebra</span><code>def.generated-sigma</code><span class="lay" title="依赖深度 dependency depth">L2</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathcal{E} \subseteq \mathcal{P}(X)$</span></a>。记 <span class="mx">$\mathscr S$</span> 为包含 <span class="mx">$\mathcal E$</span> 的所有 <span class="mx">$\sigma$</span><a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">-代数</a>组成的集族，<span class="mx">$\mathscr C$</span> 为包含 <span class="mx">$\mathcal E$</span> 的所有<a class="pn-xlink" data-xlink="def.monotone-class" href="../nodes/def.monotone-class.html" title="单调类">单调类</a>组成的集族。这里的全集固定为 <span class="mx">$X$</span>。<a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)">幂集</a> <span class="mx">$\mathcal P(X)$</span> 同属这两个集族，故下面的交都有定义。</p><p>由 <span class="mx">$\mathcal E$</span> <strong>生成的 <span class="mx">$\sigma$</span>-代数</strong>与<strong>生成的单调类</strong>分别定义为</p><div class="mx mx-d">$$\mathcal M(\mathcal E)=\bigcap_{\mathfrak A\in\mathscr S}\mathfrak A,\qquad \mathfrak m(\mathcal E)=\bigcap_{\mathfrak A\in\mathscr C}\mathfrak A.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> · <a href="../nodes/def.power-set.html">幂集 𝒫(X)</a> · <a href="../nodes/def.monotone-class.html">单调类</a></p>
+</li>
+<li class="an" id="def.sigma-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.sigma-ring.html">σ-环</a><span class="an-en" lang="en">Sigma-ring</span><code>def.sigma-ring</code><span class="lay" title="依赖深度 dependency depth">L2</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span></a> 是<a class="pn-xlink" data-xlink="def.set-ring" href="../nodes/def.set-ring.html" title="集合环与集合代数">非空集合环</a>。若它对<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">可数并</a>封闭，即</p><div class="mx mx-d">$$A_1, A_2, \ldots \in \mathfrak{A} \implies \bigcup_{n=1}^{\infty} A_n \in \mathfrak{A},$$</div><p>则称 <span class="mx">$\mathfrak{A}$</span> 为 <span class="mx">$X$</span> 上的 <strong><span class="mx">$\sigma$</span>-环</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.set-ring.html">集合环与集合代数</a></p>
+</li>
+<li class="an" id="prop.fundamental-class-ring">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.fundamental-class-ring.html">基本类生成的集合环</a><span class="an-en" lang="en">Finite disjoint unions of members of a fundamental class form a ring of sets</span><code>prop.fundamental-class-ring</code><span class="lay" title="依赖深度 dependency depth">L2</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathfrak{E}\subseteq\mathcal{P}(X)$</span></a> 是<a class="pn-xlink" data-xlink="def.fundamental-class" href="../nodes/def.fundamental-class.html" title="基本类">基本类</a>，令</p><div class="mx mx-d">$$\mathfrak A=\left\{\bigcup_{i=1}^n E_i:n\ge0,\ E_i\in\mathfrak E,\ E_i\cap E_j=\emptyset\ (i\ne j)\right\}.$$</div><p>则 <span class="mx">$\mathfrak{A}$</span> 是含<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>的<a class="pn-xlink" data-xlink="def.set-ring" href="../nodes/def.set-ring.html" title="集合环与集合代数">集合环</a>。若 <span class="mx">$\mathfrak{E}$</span> 非空，则 <span class="mx">$\mathfrak{A}$</span> 是包含 <span class="mx">$\mathfrak{E}$</span> 的最小集合环。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.fundamental-class.html">基本类</a> + <a href="../nodes/def.set-ring.html">集合环与集合代数</a> <a class="pf" href="../proofs/imp.fundamental-class-ring.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.set-ring.html">集合环与集合代数</a> · <a href="../nodes/def.fundamental-class.html">基本类</a></p>
+</li>
+<li class="an" id="def.borel">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.borel.html">Borel σ-代数</a><span class="an-en" lang="en">Borel</span><code>def.borel</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>。<span class="mx">$X$</span> 上的 <strong>Borel <span class="mx">$\sigma$</span><a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">-代数</a></strong>是由全体开集生成的 <span class="mx">$\sigma$</span>-代数：</p><p><a class="pn-xlink" data-xlink="def.generated-sigma" href="../nodes/def.generated-sigma.html" title="生成的 σ-代数"><span class="mx">$\mathfrak{B}_X := \mathcal{M}(\tau)$</span></a>，其中 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$\tau$</span></a> 为 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑</a>。</p><p><span class="mx">$\mathfrak{B}_X$</span> 中的集合称为 <strong>Borel 集</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> · <a href="../nodes/def.sigma-algebra.html">σ-代数</a> · <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="prop.generated-classes-minimal">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.generated-classes-minimal.html">生成的集合族的最小性</a><span class="an-en" lang="en">Minimality of generated classes of sets</span><code>prop.generated-classes-minimal</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>给定 <a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathcal E\subseteq\mathcal P(X)$</span></a>，<a class="pn-xlink" data-xlink="def.generated-sigma" href="../nodes/def.generated-sigma.html" title="生成的 σ-代数"><span class="mx">$\mathcal M(\mathcal E)$</span></a> 是包含 <span class="mx">$\mathcal E$</span> 的最小 <span class="mx">$\sigma$</span><a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">-代数</a>，<a class="pn-xlink" data-xlink="def.generated-sigma" href="../nodes/def.generated-sigma.html" title="生成的 σ-代数"><span class="mx">$\mathfrak m(\mathcal E)$</span></a> 是包含 <span class="mx">$\mathcal E$</span> 的最小<a class="pn-xlink" data-xlink="def.monotone-class" href="../nodes/def.monotone-class.html" title="单调类">单调类</a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> + <a href="../nodes/def.sigma-algebra.html">σ-代数</a> + <a href="../nodes/def.monotone-class.html">单调类</a> <a class="pf" href="../proofs/imp.generated-classes-minimal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> · <a href="../nodes/def.monotone-class.html">单调类</a> · <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a></p>
+</li>
+<li class="an" id="thm.ring-monotone-sigma">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ring-monotone-sigma.html">环 → σ-环 的判据</a><span class="an-en" lang="en">When a ring is a sigma-ring</span><code>thm.ring-monotone-sigma</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.set-ring" href="../nodes/def.set-ring.html" title="集合环与集合代数"><span class="mx">$\mathfrak{A}$</span></a> 是一个<strong><a class="pn-xlink" data-xlink="def.set-ring" href="../nodes/def.set-ring.html" title="集合环与集合代数">非空集合环</a></strong>。则下列三条等价：</p><ol><li value="1"><span class="mx">$\mathfrak{A}$</span> 是 <span class="mx">$\sigma$</span><a class="pn-xlink" data-xlink="def.sigma-ring" href="../nodes/def.sigma-ring.html" title="σ-环">-环</a>；</li><li value="2"><span class="mx">$\mathfrak{A}$</span> 是<a class="pn-xlink" data-xlink="def.monotone-class" href="../nodes/def.monotone-class.html" title="单调类">单调类</a>；</li><li value="3"><span class="mx">$\mathfrak{A}$</span> 对可数不交并封闭。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.set-ring.html">集合环与集合代数</a> + <a href="../nodes/def.sigma-ring.html">σ-环</a> + <a href="../nodes/def.monotone-class.html">单调类</a> <a class="pf" href="../proofs/imp.ring-monotone-sigma.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.set-ring.html">集合环与集合代数</a> · <a href="../nodes/def.monotone-class.html">单调类</a> · <a href="../nodes/def.sigma-ring.html">σ-环</a></p>
+</li>
+<li class="an" id="prop.set-class-properties">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.set-class-properties.html">σ-代数的封闭性与判据</a><span class="an-en" lang="en">Basic properties of families of sets</span><code>prop.set-class-properties</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>(1) <a class="pn-xlink" data-xlink="def.set-ring" href="../nodes/def.set-ring.html" title="集合环与集合代数">集合代数</a>对有限交封闭，<span class="mx">$\sigma$</span><a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">-代数</a>对<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">可数交</a>封闭。</p><p>(2) 对非空集族 <a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathfrak{A}\subseteq\mathcal{P}(X)$</span></a>，它是 <span class="mx">$\sigma$</span>-代数 <span class="mx">$\iff$</span> 它对<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">可数并</a>和<a class="pn-xlink" data-xlink="def.diff-complement" href="../nodes/def.diff-complement.html" title="差集与补集">取补</a>封闭。</p><p>(3) 集族 <span class="mx">$\mathfrak{A}\subseteq\mathcal{P}(X)$</span> 是 <span class="mx">$\sigma$</span>-代数 <span class="mx">$\iff$</span> 它是含全集 <span class="mx">$X$</span> 的 <span class="mx">$\sigma$</span><a class="pn-xlink" data-xlink="def.sigma-ring" href="../nodes/def.sigma-ring.html" title="σ-环">-环</a>。特别地，<span class="mx">$\sigma$</span>-代数是集合代数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.set-ring.html">集合环与集合代数</a> + <a href="../nodes/def.sigma-ring.html">σ-环</a> + <a href="../nodes/def.sigma-algebra.html">σ-代数</a> + <a href="../nodes/prop.de-morgan-sets.html">集合的 De Morgan 律</a> <a class="pf" href="../proofs/imp.set-class-properties.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> · <a href="../nodes/def.set-ring.html">集合环与集合代数</a> · <a href="../nodes/def.sigma-ring.html">σ-环</a></p>
+</li>
+<li class="an" id="thm.monotone-class">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.monotone-class.html">单调类定理</a><span class="an-en" lang="en">Monotone class theorem</span><code>thm.monotone-class</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.power-set" href="../nodes/def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathcal{E} \subseteq \mathcal{P}(X)$</span></a> 且 <span class="mx">$\mathcal{E} \ne \emptyset$</span>。则</p><a class="pn-xlink" data-xlink="def.generated-sigma" href="../nodes/def.generated-sigma.html" title="生成的 σ-代数"><div class="mx mx-d">$$\mathcal{M}(\mathcal{E}) = \mathfrak{m}(\mathcal{E}) \iff \forall A \in \mathcal{E} : A^c \in \mathfrak{m}(\mathcal{E})\ \wedge\ \forall A, B \in \mathcal{E} : A \cup B \in \mathfrak{m}(\mathcal{E})$$</div></a></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ring-monotone-sigma.html">环 → σ-环 的判据</a> + <a href="../nodes/prop.set-class-properties.html">σ-代数的封闭性与判据</a> + <a href="../nodes/prop.generated-classes-minimal.html">生成的集合族的最小性</a> + <a href="../nodes/def.monotone-class.html">单调类</a> <a class="pf" href="../proofs/imp.monotone-generated-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> · <a href="../nodes/def.monotone-class.html">单调类</a> · <a href="../nodes/def.sigma-algebra.html">σ-代数</a></p>
+</li>
+<li class="an" id="cor.algebra-monotone-class">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.algebra-monotone-class.html">集合代数生成的单调类</a><span class="an-en" lang="en">The monotone class generated by an algebra of sets</span><code>cor.algebra-monotone-class</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>若 <a class="pn-xlink" data-xlink="def.set-ring" href="../nodes/def.set-ring.html" title="集合环与集合代数"><span class="mx">$\mathcal A$</span></a> 是<a class="pn-xlink" data-xlink="def.set-ring" href="../nodes/def.set-ring.html" title="集合环与集合代数">集合代数</a>，则 <a class="pn-xlink" data-xlink="def.generated-sigma" href="../nodes/def.generated-sigma.html" title="生成的 σ-代数"><span class="mx">$\mathfrak m(\mathcal A)=\mathcal M(\mathcal A)$</span></a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.set-ring.html">集合环与集合代数</a> + <a href="../nodes/thm.monotone-class.html">单调类定理</a> <a class="pf" href="../proofs/imp.algebra-monotone-class.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.set-ring.html">集合环与集合代数</a> · <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a></p>
+</li>
+<li class="an" id="prop.borel-half-open">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.borel-half-open.html">实轴的半开区间生成 Borel 族</a><span class="an-en" lang="en">Half-open intervals generate the Borel sigma-algebra on the real line</span><code>prop.borel-half-open</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>所有有界<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">半开区间</a> <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间"><span class="mx">$(a,b]$</span></a>（<span class="mx">$a&lt;b$</span>）生成的 <span class="mx">$\sigma$</span><a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">-代数</a>是 <a class="pn-xlink" data-xlink="def.borel" href="../nodes/def.borel.html" title="Borel σ-代数"><span class="mx">$\mathfrak B_{\mathbb R}$</span></a>，改用 <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间"><span class="mx">$[a,b)$</span></a> 亦然。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.borel.html">Borel σ-代数</a> + <a href="../nodes/prop.set-class-properties.html">σ-代数的封闭性与判据</a> + <a href="../nodes/prop.generated-classes-minimal.html">生成的集合族的最小性</a> + <a href="../nodes/def.interval.html">区间</a> + <a href="../nodes/lem.archimedean.html">Archimedes 性质</a> + <a href="../nodes/prop.at-most-countable-criteria.html">至多可数集的判据</a> + <a href="../nodes/cor.integer-rational-countable.html">ℤ 与 ℚ 可数</a> <a class="pf" href="../proofs/imp.borel-half-open.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.borel.html">Borel σ-代数</a> · <a href="../nodes/def.interval.html">区间</a> · <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">7</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.algebra-monotone-class.html">imp.algebra-monotone-class</a> <span class="pf-rel"><a href="../nodes/def.set-ring.html">集合环与集合代数</a> <span class="op">+</span> <a href="../nodes/thm.monotone-class.html">单调类定理</a> <span class="op">⟹</span> <a href="../nodes/cor.algebra-monotone-class.html">集合代数生成的单调类</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.borel-half-open.html">imp.borel-half-open</a> <span class="pf-rel"><a href="../nodes/def.borel.html">Borel σ-代数</a> <span class="op">+</span> <a href="../nodes/prop.set-class-properties.html">σ-代数的封闭性与判据</a> <span class="op">+</span> <a href="../nodes/prop.generated-classes-minimal.html">生成的集合族的最小性</a> <span class="op">+</span> <a href="../nodes/def.interval.html">区间</a> <span class="op">+</span> <a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="op">+</span> <a href="../nodes/prop.at-most-countable-criteria.html">至多可数集的判据</a> <span class="op">+</span> <a href="../nodes/cor.integer-rational-countable.html">ℤ 与 ℚ 可数</a> <span class="op">⟹</span> <a href="../nodes/prop.borel-half-open.html">实轴的半开区间生成 Borel 族</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fundamental-class-ring.html">imp.fundamental-class-ring</a> <span class="pf-rel"><a href="../nodes/def.fundamental-class.html">基本类</a> <span class="op">+</span> <a href="../nodes/def.set-ring.html">集合环与集合代数</a> <span class="op">⟹</span> <a href="../nodes/prop.fundamental-class-ring.html">基本类生成的集合环</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.generated-classes-minimal.html">imp.generated-classes-minimal</a> <span class="pf-rel"><a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> <span class="op">+</span> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> <span class="op">+</span> <a href="../nodes/def.monotone-class.html">单调类</a> <span class="op">⟹</span> <a href="../nodes/prop.generated-classes-minimal.html">生成的集合族的最小性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ring-monotone-sigma.html">imp.ring-monotone-sigma</a> <span class="pf-rel"><a href="../nodes/def.set-ring.html">集合环与集合代数</a> <span class="op">+</span> <a href="../nodes/def.sigma-ring.html">σ-环</a> <span class="op">+</span> <a href="../nodes/def.monotone-class.html">单调类</a> <span class="op">⟹</span> <a href="../nodes/thm.ring-monotone-sigma.html">环 → σ-环 的判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.monotone-generated-criterion.html">imp.monotone-generated-criterion</a> <span class="pf-rel"><a href="../nodes/thm.ring-monotone-sigma.html">环 → σ-环 的判据</a> <span class="op">+</span> <a href="../nodes/prop.set-class-properties.html">σ-代数的封闭性与判据</a> <span class="op">+</span> <a href="../nodes/prop.generated-classes-minimal.html">生成的集合族的最小性</a> <span class="op">+</span> <a href="../nodes/def.monotone-class.html">单调类</a> <span class="op">⟹</span> <a href="../nodes/thm.monotone-class.html">单调类定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.set-class-properties.html">imp.set-class-properties</a> <span class="pf-rel"><a href="../nodes/def.set-ring.html">集合环与集合代数</a> <span class="op">+</span> <a href="../nodes/def.sigma-ring.html">σ-环</a> <span class="op">+</span> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> <span class="op">+</span> <a href="../nodes/prop.de-morgan-sets.html">集合的 De Morgan 律</a> <span class="op">⟹</span> <a href="../nodes/prop.set-class-properties.html">σ-代数的封闭性与判据</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.multivariable.html">← 多元微分</a><a href="./">目录 Atlas</a><a href="analysis.measure.html">测度的构造 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

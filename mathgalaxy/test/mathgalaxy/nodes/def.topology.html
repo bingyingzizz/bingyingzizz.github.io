@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拓扑空间 / 开集（topology） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X 是集合， T ⊆ P(X) 是 X 的一族子集。 (X, T) 是一个拓扑空间， T 叫作 X 上的一个拓扑，当且仅当： 含两端： ∅ ∈ T 且 X ∈ T ； 任意并封闭： { Ui }i ∈ I ⊆ T ⟹ ⋃i ∈ I Ui ∈ T （ I 任意，可以不可数）； 有限交封闭： U, V ∈ T ⟹… · English: topology">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topology.html">
+<link rel="alternate" type="text/markdown" href="def.topology.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.topology.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.topology.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.topology.html">
+<link rel="alternate" hreflang="x-default" href="def.topology.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="拓扑空间 / 开集（topology） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X 是集合， T ⊆ P(X) 是 X 的一族子集。 (X, T) 是一个拓扑空间， T 叫作 X 上的一个拓扑，当且仅当： 含两端： ∅ ∈ T 且 X ∈ T ； 任意并封闭： { Ui }i ∈ I ⊆ T ⟹ ⋃i ∈ I Ui ∈ T （ I 任意，可以不可数）； 有限交封闭： U, V ∈ T ⟹… · English: topology">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topology.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topology.html#concept","name":"拓扑空间与开集","alternateName":"topology","description":"设 X 是集合， T ⊆ P(X) 是 X 的一族子集。 (X, T) 是一个拓扑空间， T 叫作 X 上的一个拓扑，当且仅当： 含两端： ∅ ∈ T 且 X ∈ T ； 任意并封闭： { Ui }i ∈ I ⊆ T ⟹ ⋃i ∈ I Ui ∈ T （ I 任意，可以不可数）； 有限交封闭： U, V ∈ T ⟹…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topology.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.topology","keywords":"定义, 拓扑, 开集","abstract":"Let $X$ be a set and $\\mathcal{T} \\subseteq \\mathcal{P}(X)$ a family of subsets of $X$. Then $(X, \\mathcal{T})$ is a **topological space**, and $\\mathcal{T}$ is a **topology** on $X$, if and only if:\n\n1. **Contains both extremes**: $\\emptyset \\in \\mathcal{T}$ and $X \\in \\mathcal{T}$;\n2. **Closed under arbitrary unions**: $\\{ U_i \\}_{i \\in I} \\subseteq \\mathcal{T} \\implies \\bigcup_{i \\in I} U_i \\in \\mathcal{T}$ ($I$ is arbitrary and may be uncountable);\n3. **Closed under finite intersections**: $U, V \\in \\mathcal{T} \\implies U \\cap V \\in \\mathcal{T}$.\n\nMembers of $\\mathcal{T}$ are called **open sets**, and their complements are called **closed sets**.\nThe same set can carry different topologies. For example, declaring every subset open gives the **discrete topology**. If $\\mathcal T_1\\subseteq\\mathcal T_2$, the latter is finer and the former coarser. In the usual topology on the real numbers, $\\bigcap_{n\\ge1}(-1/n,1/n)=\\{0\\}$ is not open, so arbitrary intersections need not be open. For the closed-set formulation, see `prop.closed-closure-laws`."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"拓扑空间的基本语汇","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html"},{"@type":"ListItem","position":4,"name":"拓扑空间与开集","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.topology.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">拓扑空间与开集</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.topology.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>拓扑空间与开集<span class="en" lang="en">topology</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.topology">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.topology.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">拓扑空间 / 开集</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 2</li><li>拓扑学</li><li>拓扑空间的基本语汇</li></ul>
+    <p class="idline"><code>def.topology</code> · 定义 · 拓扑 · 开集</p>
+    <p class="aka"><span class="aka-k">又称</span>拓扑<span class="aka-s">·</span>开集<span class="aka-s">·</span>topology<span class="aka-s">·</span>open set<span class="aka-s">·</span>拓扑空间</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X$</span> 是集合，<a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.html" title="幂集 𝒫(X)"><span class="mx">$\mathcal{T} \subseteq \mathcal{P}(X)$</span></a> 是 <span class="mx">$X$</span> 的一族<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。<span class="mx">$(X, \mathcal{T})$</span> 是一个<strong>拓扑空间</strong>，<span class="mx">$\mathcal{T}$</span> 叫作 <span class="mx">$X$</span> 上的一个<strong>拓扑</strong>，当且仅当：</p><ol><li value="1"><strong>含两端</strong>：<span class="mx">$\emptyset \in \mathcal{T}$</span> 且 <span class="mx">$X \in \mathcal{T}$</span>；</li><li value="2"><strong>任意并封闭</strong>：<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$\{ U_i \}_{i \in I} \subseteq \mathcal{T} \implies \bigcup_{i \in I} U_i \in \mathcal{T}$</span></a>（<span class="mx">$I$</span> 任意，可以不可数）；</li><li value="3"><strong>有限交封闭</strong>：<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$U, V \in \mathcal{T} \implies U \cap V \in \mathcal{T}$</span></a>。</li></ol><p><span class="mx">$\mathcal{T}$</span> 的成员称为<strong>开集</strong>，它们的<a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集">补集</a>称为<strong><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a></strong>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.order-topology.html">序拓扑</a></section><section class="sec"><h2>进一步的特例</h2><a href="def.ordered-field-topology.html">有序域的序拓扑</a></section>
+<section class="sec notes"><h2>说明</h2><p>同一集合可以带不同的拓扑。例如，取全体<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>为开集，就得到<strong>离散拓扑</strong>。若 <span class="mx">$\mathcal T_1\subseteq\mathcal T_2$</span>，称后者较细、前者较粗。<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>通常拓扑中，<span class="mx">$\bigcap_{n\ge1}(-1/n,1/n)=\{0\}$</span> 不开，可见任意交未必开。<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>表述见 <a class="pn-xlink" data-xlink="prop.closed-closure-laws" href="prop.closed-closure-laws.html" title="闭集运算与闭包的邻域判据">闭集运算与闭包的邻域判据</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a set and <a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.en.html" title="power set"><span class="mx">$\mathcal{T} \subseteq \mathcal{P}(X)$</span></a> a family of subsets of <span class="mx">$X$</span>. Then <span class="mx">$(X, \mathcal{T})$</span> is a <strong>topological space</strong>, and <span class="mx">$\mathcal{T}$</span> is a <strong>topology</strong> on <span class="mx">$X$</span>, if and only if:</p><ol><li value="1"><strong>Contains both extremes</strong>: <span class="mx">$\emptyset \in \mathcal{T}$</span> and <span class="mx">$X \in \mathcal{T}$</span>;</li><li value="2"><strong>Closed under arbitrary unions</strong>: <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.en.html" title="union and intersection"><span class="mx">$\{ U_i \}_{i \in I} \subseteq \mathcal{T} \implies \bigcup_{i \in I} U_i \in \mathcal{T}$</span></a> (<span class="mx">$I$</span> is arbitrary and may be uncountable);</li><li value="3"><strong>Closed under finite intersections</strong>: <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.en.html" title="union and intersection"><span class="mx">$U, V \in \mathcal{T} \implies U \cap V \in \mathcal{T}$</span></a>.</li></ol><p>Members of <span class="mx">$\mathcal{T}$</span> are called <strong>open sets</strong>, and their <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.en.html" title="difference and complement">complements</a> are called <strong><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed sets</a></strong>. The same set can carry different topologies. For example, declaring every <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> open gives the <strong>discrete topology</strong>. If <span class="mx">$\mathcal T_1\subseteq\mathcal T_2$</span>, the latter is finer and the former coarser. In the usual topology on the <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real numbers</a>, <span class="mx">$\bigcap_{n\ge1}(-1/n,1/n)=\{0\}$</span> is not open, so arbitrary intersections need not be open. For the <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed-set</a> formulation, see <a class="pn-xlink" data-xlink="prop.closed-closure-laws" href="prop.closed-closure-laws.en.html" title="Closed-set operations and the neighborhood criterion for closure">Closed-set operations and the neighborhood criterion for closure</a>.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$X$</span> be a set and <a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.en.html" title="power set"><span class="mx">$\mathcal{T} \subseteq \mathcal{P}(X)$</span></a> a family of subsets of <span class="mx">$X$</span>. Then <span class="mx">$(X, \mathcal{T})$</span> is a <strong>topological space</strong> and <span class="mx">$\mathcal{T}$</span> is a <strong>topology</strong> on <span class="mx">$X$</span> iff:</p><ol><li value="1"><strong>Contains the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> and the whole space</strong>: <span class="mx">$\emptyset \in \mathcal{T}$</span> and <span class="mx">$X \in \mathcal{T}$</span>;</li><li value="2"><strong>Closed under arbitrary unions</strong>: <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.en.html" title="union and intersection"><span class="mx">$\{ U_i \}_{i \in I} \subseteq \mathcal{T} \implies \bigcup_{i \in I} U_i \in \mathcal{T}$</span></a> (<span class="mx">$I$</span> is arbitrary, possibly uncountable);</li><li value="3"><strong>Closed under finite intersections</strong>: <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.en.html" title="union and intersection"><span class="mx">$U, V \in \mathcal{T} \implies U \cap V \in \mathcal{T}$</span></a>.</li></ol><p>The members of <span class="mx">$\mathcal{T}$</span> are called <strong>open sets</strong>, and their <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.en.html" title="difference and complement">complements</a> <strong><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed sets</a></strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The same set can carry different topologies. For example, declaring every <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> open gives the <strong>discrete topology</strong>. If <span class="mx">$\mathcal T_1\subseteq\mathcal T_2$</span>, the latter topology is finer and the former is coarser. In the usual topology on the <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real numbers</a>, <span class="mx">$\bigcap_{n\ge1}(-1/n,1/n)=\{0\}$</span> is not open, showing that arbitrary intersections need not be open. For the <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed-set</a> formulation, see <a class="pn-xlink" data-xlink="prop.closed-closure-laws" href="prop.closed-closure-laws.en.html" title="Closed-set operations and the neighborhood criterion for closure">Closed-set operations and the neighborhood criterion for closure</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.closed-closure-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="def.neighborhood-basis.html">邻域与邻域基</a> <span class="plus">+</span> <a href="prop.de-morgan-sets.html">集合的 De Morgan 律</a> <span class="arrow">⟹</span> <a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.closed-closure-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取补把闭集运算转为开集运算</div>
+<div data-conclusion="prop.closed-closure-laws"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>中，<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>对任意交及有限并封闭，包括空交与空并。<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包"><span class="mx">$\overline A$</span></a> 是包含 <span class="mx">$A$</span> 的最小闭集，且 <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包"><span class="mx">$x\in\overline A$</span></a> 当且仅当 <span class="mx">$x$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都与 <span class="mx">$A$</span> 相交。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="prop.de-morgan-sets" href="prop.de-morgan-sets.html" title="集合的 De Morgan 律">任意交的补是各补集之并</a>，有限并的补是各补集之交，因而这两种<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>运算所得集合的补均开。空交为全空间，空并为<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>。故所有包含 <span class="mx">$A$</span> 的闭集之交本身闭，且按交的定义最小。点 <span class="mx">$x$</span> 不在此交中，等价于存在含 <span class="mx">$A$</span> 但不含 <span class="mx">$x$</span> 的闭集。取补即得到含 <span class="mx">$x$</span> 且与 <span class="mx">$A$</span> 不交的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，这又等价于存在与 <span class="mx">$A$</span> 不交的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，因为每个邻域含一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.topology-basis-criterion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.topology-base.html">基与子基</a> <span class="arrow">⟹</span> <a href="prop.topology-basis-criterion.html">拓扑基的生成判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.topology-basis-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把两开集之交写成所含基元之并</div>
+<div data-conclusion="prop.topology-basis-criterion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是集合。集合族 <span class="mx">$\mathcal B\subseteq\mathcal P(X)$</span> 是某个拓扑的<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">基</a>，当且仅当它覆盖 <span class="mx">$X$</span>，且两<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">基元</a>交中的每一点都属于含于该交的某个基元。此拓扑唯一。</p><p>任意集合族 <span class="mx">$\mathcal S\subseteq\mathcal P(X)$</span> 都是唯一一个拓扑的<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">子基</a>，这个拓扑是包含 <span class="mx">$\mathcal S$</span> 的最粗拓扑。</p></div></div>
+  <div class="proof"><p><strong>基。</strong> 若已是基，把全空间与任意两<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">基元</a>之交分别写成基元的并即得两条件。反之，取所有基元的任意并。它们包含空并与全空间，并对任意并封闭。两这样的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>交中的每一点都属于左右各一个基元，由局部交条件，它属于含在此交内的某个基元。因此交正是其所含全体基元的并。所得拓扑以原族为基，且任何以该族为基的拓扑都恰由这些并组成。</p><p><strong><a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">子基</a>。</strong> 令 <span class="mx">$\mathcal B$</span> 为 <span class="mx">$\mathcal S$</span> 的全体<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">有限交</a>，含空交 <span class="mx">$X$</span>。它覆盖 <span class="mx">$X$</span>，且两个成员之交仍是 <span class="mx">$\mathcal S$</span> 的有限交，故满足上述两条件，是某个拓扑的基。按定义，<span class="mx">$\mathcal S$</span> 是这个拓扑的子基。凡以 <span class="mx">$\mathcal S$</span> 为子基的拓扑都以同一个 <span class="mx">$\mathcal B$</span> 为基，故唯一。任何包含 <span class="mx">$\mathcal S$</span> 的拓扑都对有限交和任意并封闭，因而包含这个拓扑。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.constant-local-functions">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.sheaf.html">层</a> <span class="plus">+</span> <a href="def.constant-presheaf.html">常预层</a> <span class="plus">+</span> <a href="def.constant-sheaf.html">常层</a> <span class="plus">+</span> <a href="def.continuous-map.html">连续映射</a> <span class="plus">+</span> <a href="def.connected.html">连通与连通分量</a> <span class="arrow">⟹</span> <a href="prop.constant-sheaf-top.html">拓扑空间上的常层就是离散空间的层</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.constant-local-functions.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">开覆盖上的局部常值函数</div>
+<div data-conclusion="prop.constant-sheaf-top"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E$</span> 是集合。则 <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.html" title="拓扑空间范畴 Top"><span class="mx">$\mathbf{Top}$</span></a> 上的<strong><a class="pn-xlink" data-xlink="def.constant-sheaf" href="def.constant-sheaf.html" title="常层">常层</a></strong>就是<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散空间</a></strong> <span class="mx">$E$</span> 所给出的层：</p><div class="mx mx-d">$$\widetilde{E}_{\mathbf{Top}} \;\cong\; \underline{E^{\mathrm{disc}}},$$</div><p>若 <span class="mx">$E$</span> 至少有两个元素，则常值映射给出的 <span class="mx">$E\to\widetilde E_{\mathbf{Top}}(X)$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>当且仅当 <span class="mx">$X$</span> 非空且<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>。</p></div></div>
+  <div class="proof"><p>直接验证<a class="pn-xlink" data-xlink="def.constant-presheaf" href="def.constant-presheaf.html" title="常预层">常预层</a>到局部常值函数层的泛性质，无须假设整个大<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">景上</a>的<a class="pn-xlink" data-xlink="thm.sheafification" href="thm.sheafification.html" title="层化">层化</a><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>存在。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>到<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散空间</a>恰为局部常值函数，它们按<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>唯一粘合。记此层为 <span class="mx">$L$</span>。给定从常预层 <span class="mx">$\Delta E$</span> 到任意层 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a> <span class="mx">$\alpha$</span>，把局部常值函数 <span class="mx">$u:X\to E$</span> 在开纤维 <span class="mx">$U_e=u^{-1}(e)$</span> 上送到 <span class="mx">$\alpha_{U_e}(e)$</span>。不同纤维交为空，而 <span class="mx">$F(\emptyset)$</span> 只有一个元素，所以这些截面唯一粘成 <span class="mx">$F(X)$</span> 的元素。取逆像保持开纤维，故粘合与任意连续映射的限制相容。常函数恢复原值，且每个延拓在各纤维上都必须如此，因而唯一。这验证了层化的泛性质。非<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">空空间</a>上的不同常值函数不同；<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>时开闭纤维只能为空或全空间。反之若有非平凡开闭分解，在两块上分别取两个不同值，得到非常值截面。空空间上只有一个截面。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.interior-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.interior.html">内部</a> <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="arrow">⟹</span> <a href="prop.interior-laws.html">内部与闭包的对偶</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.interior-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取补将最大开子集化为最小闭超集</div>
+<div data-conclusion="prop.interior-laws"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$A,B\subseteq X$</span>，其中 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部"><span class="mx">$\mathring A$</span></a> 是含于 <span class="mx">$A$</span> 的最大开集，故 <span class="mx">$A$</span> 开当且仅当 <span class="mx">$\mathring A=A$</span>。并且</p><div class="mx mx-d" data-mg-linked-tex="X\setminus\href{def.interior.html}{\mathring A}=\href{def.closed-set.html}{\overline{X\setminus A}},\quad \href{def.interior.html}{\partial A}=\overline A\cap\overline{X\setminus A}," data-mg-part-links="[{&quot;href&quot;:&quot;def.interior.html&quot;,&quot;target&quot;:&quot;def.interior&quot;},{&quot;href&quot;:&quot;def.closed-set.html&quot;,&quot;target&quot;:&quot;def.closed-set&quot;},{&quot;href&quot;:&quot;def.interior.html&quot;,&quot;target&quot;:&quot;def.interior&quot;}]">$$X\setminus\mathring A=\overline{X\setminus A},\quad \partial A=\overline A\cap\overline{X\setminus A},$$</div><div class="mx mx-d" data-mg-linked-tex="\href{def.interior.html}{\operatorname{Int}}(A\cap B)=\mathring A\cap\mathring B." data-mg-part-links="[{&quot;href&quot;:&quot;def.interior.html&quot;,&quot;target&quot;:&quot;def.interior&quot;}]">$$\operatorname{Int}(A\cap B)=\mathring A\cap\mathring B.$$</div></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的任意并仍开，所以 <a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部"><span class="mx">$\mathring A$</span></a> 开且包含每个含于 <span class="mx">$A$</span> 的开集，从而是最大的一个，开集判据随即成立。取补反转包含关系并交换开闭，因此 <span class="mx">$X\setminus\mathring A$</span> 是包含 <span class="mx">$X\setminus A$</span> 的最小<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>，即其<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>。代入<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部">边界</a>定义便得<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>公式。最后，<span class="mx">$\mathring A\cap\mathring B$</span> 开且含于 <span class="mx">$A\cap B$</span>，而每个含于 <span class="mx">$A\cap B$</span> 的开集都同时含于两<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部">内部</a>，故此交正是 <span class="mx">$A\cap B$</span> 的内部。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">85</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.sequentially-compact-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.sequentially-compact.html">列紧</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>列紧的收敛只需给定拓扑，无须指定距离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.diff-lsc-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.lower-semicontinuous.html">下半连续函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>严格上水平集须为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-order-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.order-topology.html">序拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把开射线生成的拓扑作为<a class="pn-xlink" data-xlink="def.total-order" href="def.total-order.html" title="全序集">全序集</a>上的拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head"><a href="def.neighborhood-basis.html">邻域与邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>邻域须包含一个含有给定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-open-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.open-map.html">开映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>开映射把定义域的每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>送到陪域的开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.locally-path-connected-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-path-connected.html">局部道路连通</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件要求<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内有包含该点的<a class="pn-xlink" data-xlink="def.path-connected" href="def.path-connected.html" title="道路连通">道路连通</a><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-closed">
+  <div class="edge-line"><span class="edge-head"><a href="def.closed-set.html">闭集与闭包</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭集定义成<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a></strong>的补，开集的性质靠 <a class="pn-xlink" data-xlink="prop.de-morgan-sets" href="prop.de-morgan-sets.html" title="集合的 De Morgan 律">De Morgan 律</a>翻译过去。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-base">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology-base.html">基与子基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基是<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>族</strong>里挑了「表现良好」的一部分：每个开集都由它并出来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-map.html">连续映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续映射说的是「<span class="mx">$\mathcal{T}_Y$</span> 里每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像落在 <span class="mx">$\mathcal{T}_X$</span> 里」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-metric">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-space.html">距离空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$d$</span> 诱导出的那族<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>（开球之并）就是这条定义里的拓扑：三条公理逐条可验（任意并由球的定义封闭，有限交由三角不等式保证）。所以<strong>每个距离空间都是拓扑空间</strong>，反之不成立。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-borel">
+  <div class="edge-line"><span class="edge-head"><a href="def.borel.html">Borel σ-代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Borel <span class="mx">$\sigma$</span>-代数就是「设 <span class="mx">$X$</span> 是<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a></strong>，取全体开集生成的 <span class="mx">$\sigma$</span>-代数」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace-topology.html">子空间拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子空间拓扑是拿<strong>大空间的拓扑</strong>里的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>与 <span class="mx">$Y$</span> 求交得到的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-topology.html">商拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商拓扑问的是商集的哪些<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a><strong>拉回去是开的</strong>，判断依据仍是大空间的拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-hausdorff">
+  <div class="edge-line"><span class="edge-head"><a href="def.hausdorff.html">Hausdorff 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>不同点由两个不交<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>分离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-connected">
+  <div class="edge-line"><span class="edge-head"><a href="def.connected.html">连通与连通分量</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分离由两块不交的非空<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-subbase-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology-subbase.html">子基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子基由指定拓扑中的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>组成，并以有限交的任意并给出全部开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connected-component-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.connected-component.html">连通分量</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在给定的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>中讨论极大连通<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.path-component-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.path-component.html">道路连通分支</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>道路连通分支在给定<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>中定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q10-open-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.open-set-category.html">开集范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象是给定拓扑的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.s59-topology-stalk">
+  <div class="edge-line"><span class="edge-head"><a href="def.stalk.html">茎与芽</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>茎沿<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>中该点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.s59-topology-sheaf-stalk-iso">
+  <div class="edge-line"><span class="edge-head"><a href="prop.sheaf-stalk-iso.html">茎判别层同构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题适用于<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>的开集景。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.skyscraper-set-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.skyscraper-sheaf-set.html">集合值天际线层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>截面按<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>及点的隶属关系定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-topology-to-k-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.k-topology.html">k-开、k-闭与 k-拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>k-开集族生成同一底集上的拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-topology-to-compact-open-discrete">
+  <div class="edge-line"><span class="edge-head"><a href="prop.compact-open-discrete.html">离散时函数空间是积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>指每个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>都开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-topology-to-sequential-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.sequential-space.html">序列空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>序列空间首先是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cgwh-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.cgwh.html">紧生成弱 Hausdorff 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.normal-space-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.normal-space.html">正规空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个不交<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>由两个不交<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>分离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-in-kappa-compactly-generated">
+  <div class="edge-line"><span class="edge-head"><a href="def.kappa-compactly-generated.html">界内紧生成空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$k_\kappa X$</span> 在 <span class="mx">$X$</span> 的底集上换用另一个拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topology-to-pontryagin-dual-topology">
+  <div class="edge-line"><span class="edge-head"><a href="lem.pontryagin-dual-topology.html">紧开拓扑与对偶群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>是每个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>都开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topology-to-pontryagin-compact-discrete-bidual">
+  <div class="edge-line"><span class="edge-head"><a href="lem.pontryagin-compact-discrete-bidual.html">离散群与紧群的双对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一类对象取<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topology-to-lc-structure">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lc-structure.html">局部紧阿贝尔群结构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>离散商与<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">开子群</a>均利用<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topology-to-pontryagin-discrete-compact-duality">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pontryagin-discrete-compact-duality.html">离散群与紧群的对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>是所有<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>均开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-topology-to-pontryagin-torsion-stone">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pontryagin-torsion-stone.html">挠群与 Stone 空间的对偶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原群的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-topology-cb-real-complete">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义域只需给定拓扑，不要求有距离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-topology-uniform-limit-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="thm.uniform-limit-continuous.html">一致收敛保连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义域可使用一般拓扑的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>来检验连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adic75-topology-to-spectral-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.spectral-space.html">谱空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>谱空间首先是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.locally-ringed-space-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.ringed-space.html">环空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结构层以<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>为定义域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.affine-spectrum-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.affine-spectrum.html">仿射谱</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基本<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的并给出所有开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metrizable-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.metrizable.html">可度量化空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定拓扑与距离诱导的拓扑独立给出，要求二者相等。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lindelof-space-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.lindelof-space.html">Lindelöf 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>覆盖由<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>组成，子覆盖仍从这些开集中选取。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.open-cover.html">覆盖与子覆盖</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>开覆盖和闭覆盖的成员必须分别是环境空间的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>和<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.locally-finite-closure-topology">
+  <div class="edge-line"><span class="edge-head"><a href="prop.locally-finite-closure.html">局部有限族的闭包公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭包公式在任意给定<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>中考察。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.etale-space-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.etale-space.html">局部同胚空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部同胚的定义涉及<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>和<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.discrete-family-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.discrete-family.html">离散族</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>离散族要求空间中每个点都有一个至多遇到该族一个成员的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.refinement-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.refinement.html">覆盖的加细</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>加细是两个覆盖之间的关系。开覆盖要求各成员都是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，一般覆盖则无此要求。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.first-countable-base">
+  <div class="edge-line"><span class="edge-head"><a href="def.first-countable.html">第一可数空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对每个点分别选择一族可数<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>，使该点的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都包含其中某一项。各点的局部基无须相同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-topology-manifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-manifold.html">光滑流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>流形首先是<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a></strong>：图卡的定义里 <span class="mx">$U$</span> 必须是开集，<span class="mx">$\varphi$</span> 必须是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-ode-open">
+  <div class="edge-line"><span class="edge-head"><a href="thm.smooth-autonomous-ode.html">光滑自治方程的初值问题</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>右端定义在<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上，初值可在开邻域内变化。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-topology-chart">
+  <div class="edge-line"><span class="edge-head"><a href="def.manifold-chart.html">图卡</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>图卡里的 <span class="mx">$U$</span> 必须是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>、<span class="mx">$\varphi$</span> 必须是到开集的<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>；「<span class="mx">$M$</span> 局部像 <span class="mx">$\mathbb{R}^{n}$</span>」这句话完全用拓扑语言写成，所以流形首先得是拓扑空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.van-kampen-groupoid-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="thm.van-kampen-groupoid.html">群胚版 van Kampen 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>覆盖 <span class="mx">$X$</span> 的两块 <span class="mx">$U,V$</span> 都是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.van-kampen-topology">
+  <div class="edge-line"><span class="edge-head"><a href="thm.van-kampen.html">van Kampen 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>覆盖中的两块须为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.betti-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.betti-number.html">Betti 数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定拓扑决定哪些从标准单纯形到空间的映射连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-triv-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.local-trivialization.html">局部平凡化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平凡化定义使用底空间的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>和总空间上的子空间拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topological-fiber-bundle-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-fiber-bundle.html">拓扑纤维丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全空间、底空间与模型纤维都是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.t3-space-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.t3-space.html">T3 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>点与<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>由两个不交<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>分离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.t0-top">
+  <div class="edge-line"><span class="edge-head"><a href="def.t0-space.html">T0 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个不同点由一个恰含其中一点的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>区分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.int-top">
+  <div class="edge-line"><span class="edge-head"><a href="def.interior.html">内部</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「含于 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>之并」直接用开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-flt-top">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-convergence.html">极限（滤子/网）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>的收敛须在带拓扑的底集上讨论。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-ln-cover">
+  <div class="edge-line"><span class="edge-head"><a href="def.lebesgue-number.html">Lebesgue 数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\mathcal U$</span> 的成员是度量诱导拓扑中的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-class-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.characteristic-class.html">示性类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底空间取自一类固定的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-norm-equivalence-criteria-topology">
+  <div class="edge-line"><span class="edge-head"><a href="prop.norm-equivalence-criteria.html">等价范数的判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较两族范数开球生成的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>是否完全相同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-gateaux-derivative-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.gateaux-derivative.html">Gâteaux 导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义域为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，因而沿每个固定方向可取足够小的双侧增量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-frechet-derivative-topology">
+  <div class="edge-line"><span class="edge-head"><a href="thm.frechet-derivative.html">Fréchet 导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>内取足够小的增量，使函数值有定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.weak-topology-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.weak-topology.html">弱拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取使指定泛函连续的最弱拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.weak-star-topology-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.weak-star-topology.html">弱*拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取使各点求值连续的最弱拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-topological-vector-space-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-vector-space.html">拓扑向量空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上给出拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-topology-def.baire-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.baire-space.html">Baire 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>稠密<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>取自给定拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-lpbanach-sep">
+  <div class="edge-line"><span class="edge-head"><a href="def.separable-space.html">可分空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可分性是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>的性质，要求存在<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>的稠密<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，不要求给定范数或完备性。有限空间本身就可以作为这样的子集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-topology-gdelta">
+  <div class="edge-line"><span class="edge-head"><a href="def.g-delta.html">Gδ 集与 Fσ 集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$G_\delta$</span> 集由环境空间的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>取可数交得到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.surf102-topology-topological-manifold-with-boundary">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-manifold-with-boundary.html">带边拓扑流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>有到半空间相对开集的坐标图。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-triangulation">
+  <div class="edge-line"><span class="edge-head"><a href="def.triangulation.html">三角剖分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>三角剖分用<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>把<a class="pn-xlink" data-xlink="def.simplicial-complex" href="def.simplicial-complex.html" title="单纯复形">单纯复形</a>的几何实现与给定的<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a></strong>等同。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-topmanifold">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-manifold.html">拓扑流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拓扑流形是<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a></strong>加条件（Hausdorff / 第二可数 / 局部欧氏），先要有拓扑空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-topology-galois-open-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.galois-open-subgroup.html">Krull 拓扑下的开子群与有限中间域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">开子群</a>是同时作为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的子群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-for-krull-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.krull-topology.html">Krull 拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从各有限层<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像出发，作有限交及任意并得到所需的最粗拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.category-of-topological-spaces-uses-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-topological-spaces.html">拓扑空间范畴 Top</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拓扑空间范畴的每个对象都是配有拓扑的集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sierpinski-top">
+  <div class="edge-line"><span class="edge-head"><a href="ex.sierpinski-space.html">Sierpiński 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>例子的内容是「在两点集上给一个拓扑」，所以用到拓扑的定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.topology-compact">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact.html">紧</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>覆盖中的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>由空间的拓扑指定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.cg-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.compactly-generated.html">紧生成空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>紧生成说的是<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a></strong>上的一条性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.producttopo-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.product-topology.html">积拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积拓扑是<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a></strong>族上的构造。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.compactopen-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact-open-topology.html">紧开拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>紧开拓扑是函数集合上的一种<strong>拓扑</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.topoab-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「运算连续」要在<strong>拓扑</strong>里说。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.topology-t35">
+  <div class="edge-line"><span class="edge-head"><a href="def.t35-space.html">T3.5 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件加在<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>上，只要求用连续函数分离点与<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>，不要求单点闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.maximal-atlas-topology">
+  <div class="edge-line"><span class="edge-head"><a href="prop.maximal-atlas.html">极大图册</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>图册取在<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>上，<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a>的定义域是它的开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.boundary-manifold-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.boundary-manifold.html">带边流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>带边流形首先是满足分离与可数条件的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.notes05-open-subgroup-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.open-subgroup.html">开子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>作为原群<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>必须开。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.powerset-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.power-set.html">幂集 𝒫(X)</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拓扑是<strong><a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.html" title="幂集 𝒫(X)">幂集</a></strong>的一个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，即 <span class="mx">$\mathcal{T} \subseteq \mathcal{P}(X)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subset-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.subset.html">子集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「开集是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>」「<span class="mx">$\mathcal{T}$</span> 作为集合族」都是子集关系。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.union-inter-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.union-inter.html">并集与交集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>后两条公理要求开集对任意并和两两之交封闭。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>R. Sharifi, Point-Set Topology, Definition 1.1.1, p. 9</li><li>Engelking, General Topology, Ch. 1 §1.1</li><li>Munkres, Topology, Ch. 2</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">连续映射怎么定义</span><span class="also">也看 <a href="def.continuous-map.html">连续映射</a>、<a href="def.closed-set.html">闭集与闭包</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">64 个</span></h2><ul class="sibs"><li><a href="def.closed-set.html">闭集与闭包</a><span class="lay">layer 3</span></li><li><a href="def.neighborhood-basis.html">邻域与邻域基</a><span class="lay">layer 3</span></li><li><a href="def.subspace-topology.html">子空间拓扑</a><span class="lay">layer 3</span></li><li><a href="def.topology-base.html">基与子基</a><span class="lay">layer 3</span></li><li><a href="def.topology-subbase.html">子基</a><span class="lay">layer 3</span></li><li><a href="def.clopen.html">闭开集</a><span class="lay">layer 4</span></li><li><a href="def.closed-discrete-subgroup.html">闭离散子群</a><span class="lay">layer 4</span></li><li><a href="def.closure.html">拓扑闭包</a><span class="lay">layer 4</span></li><li><a href="def.connected.html">连通与连通分量</a><span class="lay">layer 4</span></li><li><a href="def.interior.html">内部</a><span class="lay">layer 4</span></li><li><a href="def.punctured-neighborhood.html">去心邻域</a><span class="lay">layer 4</span></li><li><a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a><span class="lay">layer 4</span></li><li><a href="prop.topology-basis-criterion.html">拓扑基的生成判据</a><span class="lay">layer 4</span></li><li><a href="def.closed-map.html">闭映射</a><span class="lay">layer 5</span></li><li><a href="def.connected-component.html">连通分量</a><span class="lay">layer 5</span></li><li><a href="def.continuous-map.html">连续映射</a><span class="lay">layer 5</span></li><li><a href="def.dense-subset.html">拓扑稠密性</a><span class="lay">layer 5</span></li><li><a href="def.open-map.html">开映射</a><span class="lay">layer 5</span></li><li><a href="def.quotient-topology.html">商拓扑</a><span class="lay">layer 5</span></li><li><a href="prop.connected-components.html">连通分量的极大性与划分</a><span class="lay">layer 5</span></li><li><a href="prop.interior-laws.html">内部与闭包的对偶</a><span class="lay">layer 5</span></li><li><a href="def.homeomorphism.html">同胚</a><span class="lay">layer 6</span></li><li><a href="def.order-topology.html">序拓扑</a><span class="lay">layer 6</span></li><li><a href="def.product-topology.html">积拓扑</a><span class="lay">layer 6</span></li><li><a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a><span class="lay">layer 6</span></li><li><a href="prop.connected-clopen.html">连通性的闭开集判据</a><span class="lay">layer 6</span></li><li><a href="prop.connected-image-closure.html">连通的像与闭包</a><span class="lay">layer 6</span></li><li><a href="prop.continuity-subbasis.html">连续性的基与子基判据</a><span class="lay">layer 6</span></li><li><a href="prop.continuous-composition.html">连续映射的复合</a><span class="lay">layer 6</span></li><li><a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a><span class="lay">layer 6</span></li><li><a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a><span class="lay">layer 6</span></li><li><a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a><span class="lay">layer 6</span></li><li><a href="prop.subspace-continuity.html">子空间拓扑的映射判据</a><span class="lay">layer 6</span></li><li><a href="def.open-cover.html">覆盖与子覆盖</a><span class="lay">layer 7</span></li><li><a href="def.topological-group.html">拓扑群</a><span class="lay">layer 7</span></li><li><a href="prop.order-topology-basis.html">序拓扑的标准基</a><span class="lay">layer 7</span></li><li><a href="def.closed-subgroup.html">闭子群</a><span class="lay">layer 8</span></li><li><a href="def.compact.html">紧</a><span class="lay">layer 8</span></li><li><a href="def.open-subgroup.html">开子群</a><span class="lay">layer 8</span></li><li><a href="def.sequential-space.html">序列空间</a><span class="lay">layer 8</span></li><li><a href="def.sequentially-compact.html">列紧</a><span class="lay">layer 8</span></li><li><a href="prop.hausdorff-net-unique.html">网的极限唯一性</a><span class="lay">layer 8</span></li><li><a href="prop.product-continuity.html">积拓扑的坐标判据</a><span class="lay">layer 8</span></li><li><a href="def.compact-open-subgroup.html">紧开子群</a><span class="lay">layer 9</span></li><li><a href="def.ordered-field-topology.html">有序域的序拓扑</a><span class="lay">layer 9</span></li><li><a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a><span class="lay">layer 9</span></li><li><a href="prop.subspace-transitive.html">子空间拓扑的传递性</a><span class="lay">layer 9</span></li><li><a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a><span class="lay">layer 9</span></li><li><a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a><span class="lay">layer 10</span></li><li><a href="prop.discrete-hom-open-kernel.html">到离散群的连续同态判据</a><span class="lay">layer 10</span></li><li><a href="prop.ordered-field-neighborhood-basis.html">有序域的对称邻域基</a><span class="lay">layer 10</span></li><li><a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a><span class="lay">layer 11</span></li><li><a href="prop.total-separation.html">全分离与全不连通</a><span class="lay">layer 12</span></li><li><a href="def.locally-path-connected.html">局部道路连通</a><span class="lay">layer 17</span></li><li><a href="ex.sierpinski-space.html">Sierpiński 空间</a><span class="lay">layer 17</span></li><li><a href="prop.open-subgroup-closed.html">开子群必为闭子群</a><span class="lay">layer 19</span></li><li><a href="def.jordan-curve.html">Jordan 曲线</a><span class="lay">layer 20</span></li><li><a href="lem.polygon-diagonal.html">简单多边形的对角线</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-schoenflies.html">Jordan–Schönflies 定理</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-polygon.html">多边形 Jordan 定理</a><span class="lay">layer 22</span></li><li><a href="prop.path-components-vs-connected.html">道路分支与连通分量</a><span class="lay">layer 25</span></li><li><a href="prop.jordan-injection.html">Jordan 曲线的连续单射刻画</a><span class="lay">layer 29</span></li><li><a href="thm.jordan-curve.html">Jordan 曲线定理</a><span class="lay">layer 32</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.topology">在星图里打开「拓扑空间与开集」</a>　·　
+      <a href="../browse/topology.general.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.topology.md">Markdown 原文</a>　·　
+      <a href="def.topology.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.topology</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多项式的 Galois 群与分裂域的选择（Galois group of a polynomial and choice of splitting field） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f∈ F[x] 非零。它的分裂域存在。若 K,K' 是两个分裂域，则存在固定 F 的域同构 u:K→ K' 。每个这样的 u 都给出群同构 Gal(K/F)⟶Gal(K'/F), σ⟼ uσ u^-1. 换一个 u ，所给群同构至多相差目标群的一个内自同构。给互异根编号后，不同选择所得的置换子群在对称群中共轭。 · English: Galois group of a polynomial and choice of splitting field">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-galois-group-choice.html">
+<link rel="alternate" type="text/markdown" href="prop.polynomial-galois-group-choice.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.polynomial-galois-group-choice.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.polynomial-galois-group-choice.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.polynomial-galois-group-choice.html">
+<link rel="alternate" hreflang="x-default" href="prop.polynomial-galois-group-choice.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="多项式的 Galois 群与分裂域的选择（Galois group of a polynomial and choice of splitting field） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f∈ F[x] 非零。它的分裂域存在。若 K,K' 是两个分裂域，则存在固定 F 的域同构 u:K→ K' 。每个这样的 u 都给出群同构 Gal(K/F)⟶Gal(K'/F), σ⟼ uσ u^-1. 换一个 u ，所给群同构至多相差目标群的一个内自同构。给互异根编号后，不同选择所得的置换子群在对称群中共轭。 · English: Galois group of a polynomial and choice of splitting field">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-galois-group-choice.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-galois-group-choice.html#concept","name":"多项式的 Galois 群与分裂域的选择","alternateName":"Galois group of a polynomial and choice of splitting field","description":"设 f∈ F[x] 非零。它的分裂域存在。若 K,K' 是两个分裂域，则存在固定 F 的域同构 u:K→ K' 。每个这样的 u 都给出群同构 Gal(K/F)⟶Gal(K'/F), σ⟼ uσ u^-1. 换一个 u ，所给群同构至多相差目标群的一个内自同构。给互异根编号后，不同选择所得的置换子群在对称群中共轭。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-galois-group-choice.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"Galois 理论, 多项式的 Galois 群与分裂域的选择"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"Galois 理论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.galois.html"},{"@type":"ListItem","position":4,"name":"多项式的 Galois 群与分裂域的选择","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.polynomial-galois-group-choice.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.galois.html">Galois 理论</a><span class="sep">›</span><span aria-current="page">多项式的 Galois 群与分裂域的选择</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.polynomial-galois-group-choice.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>多项式的 Galois 群与分裂域的选择<span class="en" lang="en">Galois group of a polynomial and choice of splitting field</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.polynomial-galois-group-choice">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.polynomial-galois-group-choice.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 27</li><li>抽象代数</li><li>Galois 理论</li></ul>
+    <p class="idline"><code>prop.polynomial-galois-group-choice</code> · Galois 理论 · 多项式的 Galois 群与分裂域的选择</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$f\in F[x]$</span></a> 非零。它的分裂域存在。若 <span class="mx">$K,K'$</span> 是两个<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，则存在固定 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a> <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$u:K\to K'$</span></a>。每个这样的 <span class="mx">$u$</span> 都给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a></p><div class="mx mx-d" data-mg-linked-tex="\href{def.galois-group.html}{\operatorname{Gal}(K/F)}\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto \href{def.galois-group.html}{u\sigma u^{-1}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;},{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$$\operatorname{Gal}(K/F)\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto u\sigma u^{-1}.$$</div><p>换一个 <span class="mx">$u$</span>，所给群同构至多相差目标群的一个<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">内自同构</a>。给互异根编号后，不同选择所得的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换子群</a>在<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>中共轭。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.galois-group.html">Galois 群</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.en.html" title="polynomial ring"><span class="mx">$f\in F[x]$</span></a> be nonzero. Its splitting field exists. If <span class="mx">$K,K'$</span> are two <a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.en.html" title="splitting field">splitting fields</a>, then there exists a field isomorphism fixing <span class="mx">$F$</span>, say <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.en.html" title="ring hom"><span class="mx">$u:K\to K'$</span></a>. Each such <span class="mx">$u$</span> gives a <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.en.html" title="group homomorphism">group isomorphism</a></p><div class="mx mx-d" data-mg-linked-tex="\href{def.galois-group.en.html}{\operatorname{Gal}(K/F)}\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto \href{def.galois-group.en.html}{u\sigma u^{-1}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.galois-group.en.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;},{&quot;href&quot;:&quot;def.galois-group.en.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$$\operatorname{Gal}(K/F)\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto u\sigma u^{-1}.$$</div><p>Replacing <span class="mx">$u$</span> by another choice changes this group isomorphism by at most an <a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.en.html" title="Inner automorph">inner automorphism</a> of the target group. Once the distinct roots are numbered, the <a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.en.html" title="permutation and symmetric group">permutation subgroups</a> obtained from different choices are conjugate in the symmetric <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">group</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="thm.splitting-field-exists.html">分裂域的存在性</a>、<a href="thm.splitting-field-unique.html">分裂域的唯一性</a>、<a href="def.galois-group.html">Galois 群</a>、<a href="def.inner-automorphism.html">内自同构</a>、<a href="def.group-hom.html">群同态</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.polynomial-galois-group-choice.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由分裂域同构诱导群同构并比较根的编号</div>
+<div data-conclusion="prop.polynomial-galois-group-choice"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$f\in F[x]$</span></a> 非零。它的分裂域存在。若 <span class="mx">$K,K'$</span> 是两个<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，则存在固定 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a> <a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态"><span class="mx">$u:K\to K'$</span></a>。每个这样的 <span class="mx">$u$</span> 都给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a></p><div class="mx mx-d" data-mg-linked-tex="\href{def.galois-group.html}{\operatorname{Gal}(K/F)}\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto \href{def.galois-group.html}{u\sigma u^{-1}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;},{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$$\operatorname{Gal}(K/F)\longrightarrow\operatorname{Gal}(K'/F),\qquad \sigma\longmapsto u\sigma u^{-1}.$$</div><p>换一个 <span class="mx">$u$</span>，所给群同构至多相差目标群的一个<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">内自同构</a>。给互异根编号后，不同选择所得的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换子群</a>在<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>中共轭。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="thm.splitting-field-exists" href="thm.splitting-field-exists.html" title="分裂域的存在性">分裂域的存在性</a>和<a class="pn-xlink" data-xlink="thm.splitting-field-unique" href="thm.splitting-field-unique.html" title="分裂域的唯一性">分裂域的唯一性</a>，分裂域存在，且恒等映射 <span class="mx">$\mathrm{id}_F$</span> 可延拓为<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a> <span class="mx">$u:K\to K'$</span>。对每个固定 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a> <span class="mx">$\sigma$</span>，复合 <span class="mx">$u\sigma u^{-1}$</span> 也固定 <span class="mx">$F$</span>。因为</p><div class="mx mx-d" data-mg-linked-tex="\href{def.group-hom.html}{u(\sigma\tau)u^{-1}}=(\href{def.galois-group.html}{u\sigma u^{-1}})(u\tau u^{-1})," data-mg-part-links="[{&quot;href&quot;:&quot;def.group-hom.html&quot;,&quot;target&quot;:&quot;def.group-hom&quot;},{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$$u(\sigma\tau)u^{-1}=(u\sigma u^{-1})(u\tau u^{-1}),$$</div><p>这给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。把 <span class="mx">$u$</span> 换成 <span class="mx">$u^{-1}$</span> 得到<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">逆映射</a>。若另取 <span class="mx">$v$</span>，则 <span class="mx">$v u^{-1}$</span> 是 <span class="mx">$K'$</span> 的固定 <span class="mx">$F$</span> 的自同构，由 <span class="mx">$v$</span> 得到的映射就是在原映射后复合由 <span class="mx">$v u^{-1}$</span> 定义的<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">内自同构</a>。</p><p>由于 <span class="mx">$u$</span> 固定多项式的每个系数，它把<a class="pn-xlink" data-xlink="def.polynomial" href="def.polynomial.html" title="一元多项式">根集</a><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>到另一根集。设编号的对应为<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a> <span class="mx">$p$</span>，即 <span class="mx">$u(\alpha_i)=\alpha'_{p(i)}$</span>。若 <span class="mx">$\sigma$</span> 对编号的置换为 <span class="mx">$s$</span>，则 <span class="mx">$u\sigma u^{-1}$</span> 把 <span class="mx">$\alpha'_{p(i)}$</span> 送到 <span class="mx">$\alpha'_{p(s(i))}$</span>，所以新置换为 <span class="mx">$psp^{-1}$</span>。<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，故两个置换<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>互相共轭。非零常数的根集为空，两边的置换群均平凡。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g103r2-ring-hom-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-hom.html">环同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>之间的同构须保持域运算和单位元，并逐点固定基域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103r2-polynomial-ring-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial-ring.html">多项式环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较的两个<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>取自同一个系数域上的非零多项式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-splitting-field-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="def.splitting-field.html">分裂域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较同一非零多项式的两个<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>，所选同构必须固定系数域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-galois-group-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="def.galois-group.html">Galois 群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较两个<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>上分别固定系数域的<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-group-hom-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-hom.html">群同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">域同构</a>诱导的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>保持<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>的复合运算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-inner-automorphism-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="def.inner-automorphism.html">内自同构</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>改变延拓的选择只在目标群中引入一次<a class="pn-xlink" data-xlink="def.inner-automorphism" href="def.inner-automorphism.html" title="内自同构">共轭</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-permutation-group-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="def.permutation-group.html">置换群与对称群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>根的编号把群的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用</a>写成<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>中的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Fields and Galois Theory (v5.10), Proposition 2.7 and Corollary 2.13, pp. 29–30, The Galois group of a polynomial, pp. 44–45（共轭公式由复合直接验证）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">21 个</span></h2><ul class="sibs"><li><a href="def.galois-group.html">Galois 群</a><span class="lay">layer 15</span></li><li><a href="def.fixed-field.html">不动域</a><span class="lay">layer 16</span></li><li><a href="prop.fixed-field-order.html">不动域与子群包含反向</a><span class="lay">layer 17</span></li><li><a href="def.galois-extension.html">Galois 扩张</a><span class="lay">layer 19</span></li><li><a href="def.krull-topology.html">Krull 拓扑</a><span class="lay">layer 20</span></li><li><a href="thm.artin-fixed-field-degree.html">Artin 不动域定理</a><span class="lay">layer 22</span></li><li><a href="prop.polynomial-galois-group-action.html">多项式 Galois 群对根的作用</a><span class="lay">layer 27</span></li><li><a href="cor.infinite-galois-restriction.html">限制同态的满性</a><span class="lay">layer 28</span></li><li><a href="thm.infinite-galois-fixed-field.html">任意 Galois 扩张的不动域</a><span class="lay">layer 28</span></li><li><a href="cor.finite-galois-embedding-count.html">有限 Galois 扩张的嵌入即自同构</a><span class="lay">layer 29</span></li><li><a href="prop.infinite-galois-normal-intermediate.html">正规中间域与正规子群</a><span class="lay">layer 29</span></li><li><a href="lem.finite-galois-subextensions.html">Galois 扩张是有限 Galois 子扩张的有向并</a><span class="lay">layer 30</span></li><li><a href="prop.galois-extension-criteria.html">有限 Galois 扩张的等价条件</a><span class="lay">layer 30</span></li><li><a href="thm.galois-correspondence.html">Galois 基本定理</a><span class="lay">layer 31</span></li><li><a href="thm.galois-group-inverse-limit.html">Galois 群是有限 Galois 群的逆极限</a><span class="lay">layer 31</span></li><li><a href="prop.galois-correspondence-lattice.html">Galois 对应下的合成与交</a><span class="lay">layer 32</span></li><li><a href="prop.galois-quotient-realization.html">有限 Galois 群的商与核的不动域</a><span class="lay">layer 32</span></li><li><a href="prop.krull-neighborhoods.html">Krull 拓扑的邻域基</a><span class="lay">layer 32</span></li><li><a href="prop.galois-open-subgroup.html">Krull 拓扑下的开子群与有限中间域</a><span class="lay">layer 33</span></li><li><a href="thm.krull-galois-correspondence.html">一般 Galois 扩张的闭子群对应</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.polynomial-galois-group-choice">在星图里打开「多项式的 Galois 群与分裂域的选择」</a>　·　
+      <a href="../browse/algebra.galois.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.polynomial-galois-group-choice.md">Markdown 原文</a>　·　
+      <a href="prop.polynomial-galois-group-choice.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.polynomial-galois-group-choice</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

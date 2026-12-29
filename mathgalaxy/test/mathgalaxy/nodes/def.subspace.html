@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>线性子空间（subspace） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 V 是域 K 上的向量空间。 U ⊆ V 叫 V 的（线性）子空间，当且仅当 0 ∈ U ； U 对加法封闭： u, v ∈ U ⟹ u + v ∈ U ； U 对标量乘法封闭： u ∈ U 、 c ∈ K ⟹ cu ∈ U 。 · English: subspace">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subspace.html">
+<link rel="alternate" type="text/markdown" href="def.subspace.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.subspace.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.subspace.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.subspace.html">
+<link rel="alternate" hreflang="x-default" href="def.subspace.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="线性子空间（subspace） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 V 是域 K 上的向量空间。 U ⊆ V 叫 V 的（线性）子空间，当且仅当 0 ∈ U ； U 对加法封闭： u, v ∈ U ⟹ u + v ∈ U ； U 对标量乘法封闭： u ∈ U 、 c ∈ K ⟹ cu ∈ U 。 · English: subspace">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subspace.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subspace.html#concept","name":"子空间","alternateName":"subspace","description":"设 V 是域 K 上的向量空间。 U ⊆ V 叫 V 的（线性）子空间，当且仅当 0 ∈ U ； U 对加法封闭： u, v ∈ U ⟹ u + v ∈ U ； U 对标量乘法封闭： u ∈ U 、 c ∈ K ⟹ cu ∈ U 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subspace.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.subspace","keywords":"定义, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"向量空间与基","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html"},{"@type":"ListItem","position":4,"name":"子空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.subspace.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html">向量空间与基</a><span class="sep">›</span><span aria-current="page">子空间</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.subspace.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>子空间<span class="en" lang="en">subspace</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.subspace">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.subspace.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">线性子空间</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 9</li><li>抽象代数</li><li>向量空间与基</li></ul>
+    <p class="idline"><code>def.subspace</code> · 定义 · 线性代数</p>
+    <p class="aka"><span class="aka-k">又称</span>子空间</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a> <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。<span class="mx">$U \subseteq V$</span> 叫 <span class="mx">$V$</span> 的<strong>（线性）子空间</strong>，当且仅当</p><ul><li><span class="mx">$0 \in U$</span>；</li><li><span class="mx">$U$</span> 对加法封闭：<span class="mx">$u, v \in U \implies u + v \in U$</span>；</li><li><span class="mx">$U$</span> 对标量乘法封闭：<span class="mx">$u \in U$</span>、<span class="mx">$c \in K \implies cu \in U$</span>。</li></ul>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.submodule.html">子模</a></section><section class="sec"><h2>相关性质与结果</h2><a href="cor.subspace-chain-union.html">子空间链的并</a> · <a href="prop.subspace-intersection-span.html">子空间的交与张成</a> · <a href="prop.subspace-criterion.html">子空间判据</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>不含零向量。实平面中两条坐标轴各自是子空间，但它们的并不含 <span class="mx">$(1,0)+(0,1)$</span>。这里讨论的是线性子空间，<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>里的相应概念见 <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$V$</span> be a <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> over a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a> <span class="mx">$K$</span>. A <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> <span class="mx">$U \subseteq V$</span> is a <strong>(linear) subspace</strong> of <span class="mx">$V$</span> if and only if all three conditions hold.</p><ul><li><span class="mx">$0 \in U$</span>.</li><li><span class="mx">$U$</span> is closed under addition, so <span class="mx">$u, v \in U \implies u + v \in U$</span>.</li><li><span class="mx">$U$</span> is closed under scalar multiplication, so for <span class="mx">$u \in U$</span> we have <span class="mx">$c \in K \implies cu \in U$</span>.</li></ul><h3>Notes <span class="abs-state">draft</span></h3><p>The <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> does not contain the zero vector. In the real plane each coordinate axis is a subspace, but their union does not contain <span class="mx">$(1,0)+(0,1)$</span>. We are considering linear subspaces here. For the corresponding concept in <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological spaces</a>, see <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace topology</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.subspace-criterion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="plus">+</span> <a href="def.vector-space.html">向量空间</a> <span class="arrow">⟹</span> <a href="prop.subspace-criterion.html">子空间判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.subspace-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从非空性取出零向量，再还原运算</div>
+<div data-conclusion="prop.subspace-criterion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的非空<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。以下条件等价。</p><ul><li><span class="mx">$U$</span> 是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">线性子空间</a>。</li><li>对所有 <span class="mx">$u,v\in U$</span> 和标量 <span class="mx">$c$</span>，都有 <span class="mx">$cu+v\in U$</span>。</li><li><span class="mx">$U$</span> 对减法和数乘封闭。</li><li>限制 <span class="mx">$V$</span> 的加法与数乘后，<span class="mx">$U$</span> 本身是向量空间。</li></ul></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a>，<span class="mx">$(-1)u=-u$</span> 且 <span class="mx">$0_Ku=0_V$</span>。<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>对数乘和加法封闭，因而包含 <span class="mx">$cu+v$</span>。反过来，先取 <span class="mx">$u\in U$</span>，令 <span class="mx">$c=-1,v=u$</span>，得到 <span class="mx">$0\in U$</span>。再分别取 <span class="mx">$c=1$</span> 与 <span class="mx">$v=0$</span>，得到加法与数乘封闭。</p><p>子空间取 <span class="mx">$c=-1$</span> 可作减法。若已知减法与数乘封闭，就可作 <span class="mx">$v-(-1)u$</span>，也可取 <span class="mx">$u-u=0$</span>，故得到子空间。</p><p>子空间含零向量，且其中 <span class="mx">$(-1)u$</span> 是 <span class="mx">$u$</span> 的加法逆元，<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>公理中的恒等式都从 <span class="mx">$V$</span> 继承，故子空间本身是向量空间。反之，限制运算若使 <span class="mx">$U$</span> 成为向量空间，运算就封闭，且对任意 <span class="mx">$u\in U$</span> 都有 <span class="mx">$0u=0_V\in U$</span>。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p>设 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的非空<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。以下条件等价。</p><ul><li><span class="mx">$U$</span> 是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">线性子空间</a>。</li><li>对所有 <span class="mx">$u,v\in U$</span> 和标量 <span class="mx">$c$</span>，都有 <span class="mx">$cu+v\in U$</span>。</li><li><span class="mx">$U$</span> 对减法和数乘封闭。</li><li>限制 <span class="mx">$V$</span> 的加法与数乘后，<span class="mx">$U$</span> 本身是向量空间。</li></ul><p>非空性不可省略。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>也真空地满足对 <span class="mx">$cu+v$</span> 封闭，却不含零向量。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.quotient-vs-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-module-construction.html">商模的运算与自然投影</a> <span class="plus">+</span> <a href="def.quotient-vs.html">商空间</a> <span class="plus">+</span> <a href="def.vector-space.html">向量空间</a> <span class="plus">+</span> <a href="def.linear-map.html">线性映射</a> <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="arrow">⟹</span> <a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.quotient-vs-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将商模构造应用于域上的模</div>
+<div data-conclusion="prop.quotient-vs-construction"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$U$</span> 是 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，则 <span class="mx">$v\sim w\iff v-w\in U$</span> 是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>，<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>恰为陪集。<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a> <span class="mx">$V/U$</span> 上的加法和数乘良定义，使其成为 <span class="mx">$K$</span>-向量空间。自然投影 <span class="mx" data-mg-linked-tex="\pi:V\to \href{def.quotient-vs.html}{V/U}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-vs.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$\pi:V\to V/U$</span> 是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，也是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，且 <span class="mx" data-mg-linked-tex="\href{def.kernel-image-vs.html}{\ker\pi}=U" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$\ker\pi=U$</span>。</p></div></div>
+  <div class="proof"><p>由于 <span class="mx">$0\in U$</span>，且 <span class="mx">$U$</span> 对取负和加法封闭，按差属于 <span class="mx">$U$</span> 定义的关系具有自反性、对称性与传递性。<span class="mx">$w-v\in U$</span> 当且仅当 <span class="mx">$w=v+u$</span> 对某个 <span class="mx">$u\in U$</span> 成立，故<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>正是<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>。</p><p>域 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>正是左 <span class="mx">$K$</span>-模，<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a> <span class="mx">$U$</span> 对加法及标量乘法封闭，由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a>，乘以 <span class="mx">$-1$</span> 就是取负，故 <span class="mx">$U$</span> 也对取负封闭，是<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。由 <a class="pn-xlink" data-xlink="prop.quotient-module-construction" href="prop.quotient-module-construction.html" title="商模的运算与自然投影">商模的运算与自然投影</a>，陪集上的两种运算良定义，所得模即<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a> <span class="mx">$V/U$</span>。<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">商模</a>投影保持加法和数乘，即为<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，且它<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>、<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>为 <span class="mx">$U$</span>。</p></div>
+  <div class="edge-note"><p>按差属于<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>定义的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>以<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>为<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>。<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>运算良定义，自然投影是满<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>恰为被商去的子空间。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.almost-orthogonal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.normed-space.html">赋范空间</a> <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="plus">+</span> <a href="prop.real-sup-approximation.html">实数上确界的逼近判据</a> <span class="plus">+</span> <a href="def.sup-inf.html">确界</a> <span class="arrow">⟹</span> <a href="lem.almost-orthogonal.html">几乎正交引理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.almost-orthogonal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取近似最近点并归一化</div>
+<div data-conclusion="lem.almost-orthogonal"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F \subset E$</span> 是<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a> <span class="mx">$E$</span> 的<strong><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭</a></strong><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">真子空间</a>。则对每个 <span class="mx">$\varepsilon \in (0,1)$</span> 存在 <span class="mx">$e \in E$</span> 使</p><div class="mx mx-d" data-mg-linked-tex="\|e\| = 1, \qquad d(e, F) := \href{def.sup-inf.html}{\inf}_{y \in F} \|e - y\| \ge 1 - \varepsilon ." data-mg-part-links="[{&quot;href&quot;:&quot;def.sup-inf.html&quot;,&quot;target&quot;:&quot;def.sup-inf&quot;}]">$$\|e\| = 1, \qquad d(e, F) := \inf_{y \in F} \|e - y\| \ge 1 - \varepsilon .$$</div><p>这里点到<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的距离是它与子空间中各点的距离的<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">下确界</a>。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$x \notin F$</span>，<span class="mx">$F$</span> 含零，距离集合非空且以零为下界，故由<a class="pn-xlink" data-xlink="thm.real-ordered-field" href="thm.real-ordered-field.html" title="ℝ 是完备有序域">确界原理</a>有<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">下确界</a>。因 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭</a>，<span class="mx">$x$</span> 的某个正半径<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a>与 <span class="mx">$F$</span> 不交，故 <span class="mx">$d := d(x, F) &gt; 0$</span>。因 <span class="mx">$d/(1-\varepsilon)&gt;d$</span>，由<a class="pn-xlink" data-xlink="prop.real-sup-approximation" href="prop.real-sup-approximation.html" title="实数上确界的逼近判据">下确界定义</a>可取 <span class="mx">$y' \in F$</span> 使 <span class="mx">$\|x - y'\| \le d/(1 - \varepsilon)$</span>，令 <span class="mx">$e = (x - y')/\|x - y'\|$</span>。</p><p>对任意 <span class="mx">$y \in F$</span>，<span class="mx">$y' + \|x - y'\|\,y \in F$</span>，于是</p><div class="mx mx-d">$$\|e - y\| = \frac{\|x - y' - \|x - y'\| y\|}{\|x - y'\|} \ge \frac{d}{\|x - y'\|} \ge 1 - \varepsilon .$$</div></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">28</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.subspace-for-subspace-chain-union">
+  <div class="edge-line"><span class="edge-head"><a href="cor.subspace-chain-union.html">子空间链的并</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>含零向量，并且在同一成员内做线性组合后仍留在并集中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-subspace-intersection-span">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-intersection-span.html">子空间的交与张成</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>属于<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>的向量在每个成员中都满足对<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>运算的封闭性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-criterion.html">子空间判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的非空性作出要求后，其余条件可合并为对 <span class="mx">$cu + v$</span> 封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-subspace-direct-sum-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>直和的两个分量分别取自给定的两个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-subspace-subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>作为直和的第一分量，所求补空间作为第二分量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-subspace-annihilator-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.annihilator" href="def.annihilator.html" title="零化子">零化子</a>由在给定<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>上恒为零的泛函组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-quotient-dimension-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-dimension-vs.html">商空间的维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的一组基出发，再计算全空间还需补入多少基向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="def.annihilator.html">零化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>规定了泛函必须在哪些向量上取零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kernel-image-vs-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>核与像分别是定义域和陪域的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，均含零且对线性组合封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-vs-construction-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被商去的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-directsum">
+  <div class="edge-line"><span class="edge-head"><a href="def.direct-sum.html">直和与补空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>直和的两个条件（和等于 <span class="mx">$V$</span>、交为零）都是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>层面的陈述。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-form-orthogonal-complement">
+  <div class="edge-line"><span class="edge-head"><a href="def.form-orthogonal-complement.html">双线性型的正交补</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左、右正交补都是对给定的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>取的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-orthogonal-complement">
+  <div class="edge-line"><span class="edge-head"><a href="def.orthogonal-complement.html">正交补</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正交补对给定的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>取，收集与其中每个向量<a class="pn-xlink" data-xlink="def.orthogonality" href="def.orthogonality.html" title="正交">正交</a>的向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-orthogonal-splitting">
+  <div class="edge-line"><span class="edge-head"><a href="prop.orthogonal-splitting.html">有限维子空间的正交分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只要求被投影到的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>有限维。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-courant-fischer">
+  <div class="edge-line"><span class="edge-head"><a href="thm.courant-fischer.html">Courant–Fischer 极小极大原理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先把向量限制在指定维数的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>内，再对所有这类子空间取极值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-singular-minmax">
+  <div class="edge-line"><span class="edge-head"><a href="cor.singular-minmax.html">奇异值的变分刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>变分公式在给定维数的输入<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>上考察单位向量的伸长量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-for-nondegenerate-form">
+  <div class="edge-line"><span class="edge-head"><a href="def.nondegenerate-form.html">双线性型的非退化性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>谈非退化性时，两边的测试向量都限制在该子空间内。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-finite-dimensional-subspace-closed-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-dimensional-subspace-closed.html">有限维子空间的闭性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制加法和数乘使所取<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>仍是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-bounded-extension-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="thm.bounded-extension.html">有界算子的延拓</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>延拓前的定义域须对线性组合封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-complemented-subspace-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.complemented-subspace.html">可补子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个分量分别来自给定的线性<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riesz-lemma-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="lem.almost-orthogonal.html">几乎正交引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求是真线性<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，以便在外部取点，并在子空间内平移和缩放。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hb-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="thm.hahn-banach.html">Hahn–Banach 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>延拓前的定义域是向量<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa-subspace-to-subalgebra-separating">
+  <div class="edge-line"><span class="edge-head"><a href="def.subalgebra-separating.html">子代数与分离点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取子代数时首先要求包含零函数，并对加法和标量乘法封闭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q29-rpn-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.real-projective-space.html">n 维实射影空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>射影空间的每个点对应 <span class="mx">$\mathbb R^{n+1}$</span> 的一个一维线性<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-quotient-vs-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-vs.html">商空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>构造商空间时，<span class="mx">$U \subseteq V$</span> 须为线性<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-quotient-universal-vs-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="thm.quotient-universal-vs.html">商空间的万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>的泛性质以线性<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a> <span class="mx">$U \subseteq V$</span> 为前提。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tvs-linear-subspace-linear">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tvs-linear-subspace.html">拓扑向量空间的线性子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>对加法和数乘封闭，才能把两种运算限制到其中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.subspace-infinite-field-finite-subspace-union">
+  <div class="edge-line"><span class="edge-head"><a href="lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>若同一个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>含有直线上两个不同参数点，利用相减和数乘可还原方向向量。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.vectorspace-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>线性子空间继承<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的加法和域 <span class="mx">$K$</span> 上的数乘。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 1.33–1.34（原书为实、复数域；本处子空间定义与判据适用于任意域）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">22 个</span></h2><ul class="sibs"><li><a href="def.vector-space.html">向量空间</a><span class="lay">layer 8</span></li><li><a href="def.linear-independence.html">线性无关</a><span class="lay">layer 9</span></li><li><a href="def.linear-span.html">线性张成</a><span class="lay">layer 9</span></li><li><a href="def.vs.html">代数基</a><span class="lay">layer 10</span></li><li><a href="prop.independence-finite-character.html">线性无关集族具有有限特征</a><span class="lay">layer 10</span></li><li><a href="def.coordinate.html">坐标</a><span class="lay">layer 11</span></li><li><a href="def.vector-space-dimension.html">向量空间的维数</a><span class="lay">layer 11</span></li><li><a href="def.vector-space-orientation.html">向量空间的定向</a><span class="lay">layer 11</span></li><li><a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a><span class="lay">layer 18</span></li><li><a href="prop.basis-unique-expansion.html">基的唯一表示判据</a><span class="lay">layer 19</span></li><li><a href="prop.subspace-criterion.html">子空间判据</a><span class="lay">layer 19</span></li><li><a href="thm.steinitz.html">Steinitz 交换引理</a><span class="lay">layer 19</span></li><li><a href="thm.vsbasis.html">基扩充定理</a><span class="lay">layer 19</span></li><li><a href="cor.subspace-chain-union.html">子空间链的并</a><span class="lay">layer 20</span></li><li><a href="def.conjugate-vector-space.html">共轭向量空间</a><span class="lay">layer 20</span></li><li><a href="lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a><span class="lay">layer 20</span></li><li><a href="prop.coordinate-isomorphism.html">坐标同构</a><span class="lay">layer 20</span></li><li><a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a><span class="lay">layer 20</span></li><li><a href="prop.subspace-intersection-span.html">子空间的交与张成</a><span class="lay">layer 20</span></li><li><a href="thm.dimension.html">维数良定义</a><span class="lay">layer 20</span></li><li><a href="prop.vector-space-orientation-top-form.html">顶次余向量与定向</a><span class="lay">layer 28</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.subspace">在星图里打开「子空间」</a>　·　
+      <a href="../browse/algebra.vectorspace.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.subspace.md">Markdown 原文</a>　·　
+      <a href="def.subspace.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.subspace</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

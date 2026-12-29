@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="thm.jacobson-criterion">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jacobson 根判定半单（Semisimplicity via the Jacobson Radical） · 数学星图 MathGalaxy</title>
+<meta name="description" content="非零有限维含幺结合 F -代数 A 半单当且仅当 J(A)=0 。 先除去根得到的商代数总是半单的，见 cor.jacobson-quotient。 · English: Semisimplicity via the Jacobson Radical">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.jacobson-criterion.html">
+<link rel="alternate" type="text/markdown" href="thm.jacobson-criterion.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.jacobson-criterion.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.jacobson-criterion.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.jacobson-criterion.html">
+<link rel="alternate" hreflang="x-default" href="thm.jacobson-criterion.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Jacobson 根判定半单（Semisimplicity via the Jacobson Radical） · 数学星图 MathGalaxy">
+<meta property="og:description" content="非零有限维含幺结合 F -代数 A 半单当且仅当 J(A)=0 。 先除去根得到的商代数总是半单的，见 cor.jacobson-quotient。 · English: Semisimplicity via the Jacobson Radical">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.jacobson-criterion.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.jacobson-criterion.html#concept","name":"Jacobson 根判定半单","alternateName":"Semisimplicity via the Jacobson Radical","description":"非零有限维含幺结合 F -代数 A 半单当且仅当 J(A)=0 。 先除去根得到的商代数总是半单的，见 cor.jacobson-quotient。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.jacobson-criterion.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"表示论, 抽象代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"代数表示与结构分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.algebra-representations.html"},{"@type":"ListItem","position":4,"name":"Jacobson 根判定半单","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.jacobson-criterion.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.algebra-representations.html">代数表示与结构分解</a><span class="sep">›</span><span aria-current="page">Jacobson 根判定半单</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.jacobson-criterion.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Jacobson 根判定半单<span class="en" lang="en">Semisimplicity via the Jacobson Radical</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.jacobson-criterion">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.jacobson-criterion.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 24</li><li>抽象代数</li><li>代数表示与结构分解</li></ul>
+    <p class="idline"><code>thm.jacobson-criterion</code> · 表示论 · 抽象代数</p>
+    <p class="aka"><span class="aka-k">又称</span>Jacobson 根判定半单<span class="aka-s">·</span>Jacobson 判据<span class="aka-s">·</span>半单当且仅当根为零</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>非零有限维<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">含幺结合</a> <span class="mx">$F$</span>-代数 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.semisimple-algebra" href="def.semisimple-algebra.html" title="半单代数">半单</a>当且仅当 <a class="pn-xlink" data-xlink="def.jacobson-radical" href="def.jacobson-radical.html" title="Jacobson 根"><span class="mx">$J(A)=0$</span></a>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>先除去根得到的<a class="pn-xlink" data-xlink="def.quotient-ralgebra" href="def.quotient-ralgebra.html" title="商代数">商代数</a>总是<a class="pn-xlink" data-xlink="def.semisimple-algebra" href="def.semisimple-algebra.html" title="半单代数">半单</a>的，见 <a class="pn-xlink" data-xlink="cor.jacobson-quotient" href="cor.jacobson-quotient.html" title="除去 Jacobson 根得到半单代数">除去 Jacobson 根得到半单代数</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A nonzero finite-dimensional <a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.en.html" title="Algebra over ring">unital associative</a> <span class="mx">$F$</span>-algebra <span class="mx">$A$</span> is <a class="pn-xlink" data-xlink="def.semisimple-algebra" href="def.semisimple-algebra.en.html" title="Semisimple algebra">semisimple</a> if and only if <a class="pn-xlink" data-xlink="def.jacobson-radical" href="def.jacobson-radical.en.html" title="Jacobson radical"><span class="mx">$J(A)=0$</span></a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The <a class="pn-xlink" data-xlink="def.quotient-ralgebra" href="def.quotient-ralgebra.en.html" title="quotient algebra">quotient algebra</a> obtained by first factoring out the radical is always <a class="pn-xlink" data-xlink="def.semisimple-algebra" href="def.semisimple-algebra.en.html" title="Semisimple algebra">semisimple</a>, see <a class="pn-xlink" data-xlink="cor.jacobson-quotient" href="cor.jacobson-quotient.en.html" title="Semisimplicity of the quotient by the Jacobson radical">Semisimplicity of the quotient by the Jacobson radical</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.jacobson-quotient">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-ralgebra-universal.html">商代数的良定义与泛性质</a> <span class="plus">+</span> <a href="prop.jacobson-maximal.html">Jacobson 根的左右极大理想刻画</a> <span class="arrow">⟹</span> <a href="cor.jacobson-quotient.html">除去 Jacobson 根得到半单代数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.jacobson-quotient.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把商代数的极大左理想拉回原代数</div>
+<div data-conclusion="cor.jacobson-quotient"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$A$</span> 是非零有限维<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">含幺结合代数</a>，则 <a class="pn-xlink" data-xlink="def.jacobson-radical" href="def.jacobson-radical.html" title="Jacobson 根"><span class="mx">$J(A/J(A))=0$</span></a>，且 <a class="pn-xlink" data-xlink="def.quotient-ralgebra" href="def.quotient-ralgebra.html" title="商代数"><span class="mx">$A/J(A)$</span></a> <a class="pn-xlink" data-xlink="def.semisimple-algebra" href="def.semisimple-algebra.html" title="半单代数">半单</a>。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$J=J(A)$</span>，<span class="mx">$\pi:A\to A/J$</span> 为到<a class="pn-xlink" data-xlink="def.quotient-ralgebra" href="def.quotient-ralgebra.html" title="商代数">商代数</a> <a class="pn-xlink" data-xlink="def.quotient-ralgebra" href="def.quotient-ralgebra.html" title="商代数"><span class="mx">$A/J$</span></a> 的投影。由<a class="pn-xlink" data-xlink="prop.quotient-ralgebra-universal" href="prop.quotient-ralgebra-universal.html" title="商代数的良定义与泛性质">商代数的构造</a>，<span class="mx">$\pi$</span> 是满同态，核为 <span class="mx">$J$</span>，商仍为结合代数。零左理想是真左理想。取维数最大的真左理想，它就是<a class="pn-xlink" data-xlink="prop.jacobson-maximal" href="prop.jacobson-maximal.html" title="Jacobson 根的左右极大理想刻画">极大左理想</a>，由<a class="pn-xlink" data-xlink="prop.jacobson-maximal" href="prop.jacobson-maximal.html" title="Jacobson 根的左右极大理想刻画">根的极大左理想刻画</a>可知 <span class="mx">$J$</span> 含于其中，故商非零。在底环上，<a class="pn-xlink" data-xlink="def.quotient-ring" href="def.quotient-ring.html" title="商环">商环</a>中的左理想与含 <span class="mx">$J$</span> 的左理想由取原像及取像互相对应，因为对 <span class="mx">$L\supseteq J$</span> 有 <span class="mx">$\pi^{-1}(\pi(L))=L+J=L$</span>。这个对应保持包含关系和极大性。</p><p>由 <a class="pn-xlink" data-xlink="prop.jacobson-maximal" href="prop.jacobson-maximal.html" title="Jacobson 根的左右极大理想刻画">Jacobson 根的极大理想刻画</a>，原代数的每个极大左理想都含 <span class="mx">$J$</span>。所以商中全部极大左理想之交的原像恰为 <span class="mx">$J$</span>，即商的根为零。商代数仍有限维，由 <a class="pn-xlink" data-xlink="thm.jacobson-criterion" href="thm.jacobson-criterion.html" title="Jacobson 根判定半单">Jacobson 半单判据</a>即得结论。</p></div>
+  <div class="edge-note"><p>结论：若 <span class="mx">$A$</span> 是非零有限维<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">含幺结合</a> <span class="mx">$F$</span>-代数，则 <a class="pn-xlink" data-xlink="def.jacobson-radical" href="def.jacobson-radical.html" title="Jacobson 根"><span class="mx">$J(A/J(A))=0$</span></a>，且 <a class="pn-xlink" data-xlink="def.quotient-ralgebra" href="def.quotient-ralgebra.html" title="商代数"><span class="mx">$A/J(A)$</span></a> <a class="pn-xlink" data-xlink="def.semisimple-algebra" href="def.semisimple-algebra.html" title="半单代数">半单</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.jacobson">
+  <div class="edge-line"><span class="edge-head"><a href="prop.jacobson-maximal.html">Jacobson 根的左右极大理想刻画</a>、<a href="prop.annihilator-two-sided.html">零化子是双边理想</a>、<a href="prop.semisimple-subquotient.html">半单表示的子与商</a>、<a href="prop.unital-representation-module.html">含幺表示与左模的对应</a>、<a href="thm.semisimple-iff-direct-sum-of-simples.html">半单模等价于单子模的直和</a>、<a href="def.jacobson-radical.html">Jacobson 根</a>、<a href="def.semisimple-algebra.html">半单代数</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.jacobson.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用有限多个单模检测正则模的元素</div>
+<div data-conclusion="thm.jacobson-criterion"><strong>结论</strong><div lang="zh-CN"><p>非零有限维<a class="pn-xlink" data-xlink="def.algebra-over-ring" href="def.algebra-over-ring.html" title="环上的代数">含幺结合</a> <span class="mx">$F$</span>-代数 <span class="mx">$A$</span> <a class="pn-xlink" data-xlink="def.semisimple-algebra" href="def.semisimple-algebra.html" title="半单代数">半单</a>当且仅当 <a class="pn-xlink" data-xlink="def.jacobson-radical" href="def.jacobson-radical.html" title="Jacobson 根"><span class="mx">$J(A)=0$</span></a>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$A$</span> 半单，则由<a class="pn-xlink" data-xlink="thm.semisimple-iff-direct-sum-of-simples" href="thm.semisimple-iff-direct-sum-of-simples.html" title="半单模等价于单子模的直和">半单模的直和判据</a>，<a class="pn-xlink" data-xlink="prop.end-regular-left" href="prop.end-regular-left.html" title="左正则模的自同态环">左正则模</a>是<a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单模</a>的直和。按定义，<a class="pn-xlink" data-xlink="def.jacobson-radical" href="def.jacobson-radical.html" title="Jacobson 根"><span class="mx">$J(A)$</span></a> 零化每个直和项。由<a class="pn-xlink" data-xlink="prop.annihilator-two-sided" href="prop.annihilator-two-sided.html" title="零化子是双边理想">直和的零化子公式</a>，它也零化整个 <span class="mx">$A$</span>。代入 <span class="mx">$1_A$</span> 得 <a class="pn-xlink" data-xlink="def.jacobson-radical" href="def.jacobson-radical.html" title="Jacobson 根"><span class="mx">$J(A)=0$</span></a>。</p><p>反过来设 <span class="mx">$J(A)=0$</span>。由 <a class="pn-xlink" data-xlink="prop.jacobson-maximal" href="prop.jacobson-maximal.html" title="Jacobson 根的左右极大理想刻画">Jacobson 根的极大理想刻画</a>，全部<a class="pn-xlink" data-xlink="prop.jacobson-maximal" href="prop.jacobson-maximal.html" title="Jacobson 根的左右极大理想刻画">极大左理想</a>的交为零。从 <span class="mx">$A$</span> 开始，只要已选理想的交还含非零向量 <span class="mx">$x$</span>，就能再选一个不含 <span class="mx">$x$</span> 的极大左理想。每次交的维数严格下降，故有限步后得到交为零的 <span class="mx">$L_1,\ldots,L_s$</span>。</p><p>对角映射 <span class="mx">$a\mapsto(a+L_i)_i$</span> 是左模同态，核是这些理想的交，故把正则模嵌入 <span class="mx">$\bigoplus_i A/L_i$</span>。极大性保证各商都是单模。由<a class="pn-xlink" data-xlink="prop.unital-representation-module" href="prop.unital-representation-module.html" title="含幺表示与左模的对应">含幺表示与左模的对应</a>及<a class="pn-xlink" data-xlink="prop.semisimple-subquotient" href="prop.semisimple-subquotient.html" title="半单表示的子与商">半单表示的子表示判据</a>，这个子模也是半单的。</p></div>
+  <div class="edge-note"><p>结论：对非零有限维含幺结合 <span class="mx">$F$</span>-代数 <span class="mx">$A$</span>，它半单当且仅当 <a class="pn-xlink" data-xlink="def.jacobson-radical" href="def.jacobson-radical.html" title="Jacobson 根"><span class="mx">$J(A)=0$</span></a>。有限维性用于从全部<a class="pn-xlink" data-xlink="prop.jacobson-maximal" href="prop.jacobson-maximal.html" title="Jacobson 根的左右极大理想刻画">极大左理想</a>中选出有限个，使它们的交已经为零。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.semisimple-algebra-for-jacobson-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="def.semisimple-algebra.html">半单代数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判定正则模能否分解为单模的直和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.jacobson-radical-for-jacobson-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="def.jacobson-radical.html">Jacobson 根</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据要求根理想为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.jacobson-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebra-over-ring.html">环上的代数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Jacobson 判别针对有限维含幺 <span class="mx">$F$</span>-代数</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Vincent Astier, Ring Theory, MATH 40630, Theorem 4.14, p. 51（取有限维代数）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">45 个</span></h2><ul class="sibs"><li><a href="def.algebra-over-ring.html">环上的代数</a><span class="lay">layer 10</span></li><li><a href="lem.dedekind-independence.html">Dedekind 特征标线性无关定理</a><span class="lay">layer 10</span></li><li><a href="def.algebra-representation.html">代数的线性表示</a><span class="lay">layer 11</span></li><li><a href="def.division-algebra.html">除法代数</a><span class="lay">layer 11</span></li><li><a href="def.quaternion-algebra.html">广义四元数代数</a><span class="lay">layer 11</span></li><li><a href="def.simple-algebra.html">单代数</a><span class="lay">layer 11</span></li><li><a href="cor.division-algebra-algebraically-closed.html">代数闭域上的有限维除代数</a><span class="lay">layer 12</span></li><li><a href="def.central-simple-algebra.html">中心单代数</a><span class="lay">layer 12</span></li><li><a href="def.representation-annihilator.html">模与表示的零化子</a><span class="lay">layer 12</span></li><li><a href="def.semisimple-algebra.html">半单代数</a><span class="lay">layer 12</span></li><li><a href="lem.finite-dimensional-simple-algebra-semisimple.html">有限维单代数是半单的</a><span class="lay">layer 12</span></li><li><a href="prop.quaternion-inverse.html">四元数的可逆判据</a><span class="lay">layer 12</span></li><li><a href="cor.finite-dimensional-simple-central-over-center.html">单代数在中心上中心单</a><span class="lay">layer 13</span></li><li><a href="def.jacobson-radical.html">Jacobson 根</a><span class="lay">layer 13</span></li><li><a href="prop.quaternion-central-simple.html">四元数代数是中心单代数</a><span class="lay">layer 13</span></li><li><a href="prop.unital-representation-module.html">含幺表示与左模的对应</a><span class="lay">layer 13</span></li><li><a href="thm.semisimple-ring-structure.html">半单环的结构与左右对称性</a><span class="lay">layer 13</span></li><li><a href="def.indecomposable-representation.html">不可分解表示</a><span class="lay">layer 14</span></li><li><a href="prop.annihilator-two-sided.html">零化子是双边理想</a><span class="lay">layer 14</span></li><li><a href="thm.schur-lemma.html">Schur 引理</a><span class="lay">layer 14</span></li><li><a href="lem.iso-factorization.html">同构因子引理</a><span class="lay">layer 15</span></li><li><a href="prop.irreducible-indecomposable.html">不可约表示不可分解</a><span class="lay">layer 15</span></li><li><a href="prop.jacobson-maximal.html">Jacobson 根的左右极大理想刻画</a><span class="lay">layer 15</span></li><li><a href="prop.wedderburn-simple-uniqueness.html">Wedderburn 分解的唯一性</a><span class="lay">layer 15</span></li><li><a href="thm.burnside-surjectivity.html">半单表示的双中心化子定理</a><span class="lay">layer 16</span></li><li><a href="def.quotient-ralgebra.html">商代数</a><span class="lay">layer 17</span></li><li><a href="prop.partition-of-unity.html">不可约表示的坐标投影</a><span class="lay">layer 17</span></li><li><a href="thm.first-iso-ralgebra.html">代数的第一同构定理</a><span class="lay">layer 18</span></li><li><a href="prop.quaternion-model.html">四元数代数的构造与唯一性</a><span class="lay">layer 22</span></li><li><a href="prop.quotient-ralgebra-universal.html">商代数的良定义与泛性质</a><span class="lay">layer 22</span></li><li><a href="prop.quaternion-algebra-invariance.html">四元数代数的参数变换</a><span class="lay">layer 23</span></li><li><a href="thm.wedderburn-artin.html">Wedderburn–Artin 定理</a><span class="lay">layer 24</span></li><li><a href="cor.jacobson-quotient.html">除去 Jacobson 根得到半单代数</a><span class="lay">layer 25</span></li><li><a href="prop.fitting-decomposition.html">Fitting 分解</a><span class="lay">layer 26</span></li><li><a href="cor.indecomposable-endomorphism.html">不可分解表示的自同态</a><span class="lay">layer 27</span></li><li><a href="lem.endomorphism-local.html">自同态环是局部环</a><span class="lay">layer 28</span></li><li><a href="cor.schur-scalar.html">代数闭域上的 Schur 推论</a><span class="lay">layer 29</span></li><li><a href="lem.nilpotent-sum.html">幂零自同态之和</a><span class="lay">layer 29</span></li><li><a href="thm.krull-schmidt.html">Krull–Schmidt 定理</a><span class="lay">layer 29</span></li><li><a href="thm.wedderburn-simple.html">单代数的 Wedderburn 结构定理</a><span class="lay">layer 30</span></li><li><a href="cor.central-simple-wedderburn.html">中心单代数的矩阵形式</a><span class="lay">layer 31</span></li><li><a href="thm.character-determines-semisimple.html">特征标决定半单表示</a><span class="lay">layer 32</span></li><li><a href="thm.quaternion-splitting-criteria.html">四元数代数分裂的判据</a><span class="lay">layer 32</span></li><li><a href="thm.dixmier-countable-schur.html">可数维单模的 Schur 引理</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.jacobson-criterion">在星图里打开「Jacobson 根判定半单」</a>　·　
+      <a href="../browse/algebra.algebra-representations.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.jacobson-criterion.md">Markdown 原文</a>　·　
+      <a href="thm.jacobson-criterion.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.jacobson-criterion</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

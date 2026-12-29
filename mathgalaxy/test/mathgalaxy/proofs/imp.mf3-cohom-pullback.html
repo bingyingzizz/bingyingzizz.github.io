@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>验证闭形式和恰当形式在拉回下保持 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：拉回的光滑性与运算律 + de Rham 上同调 ⟹ de Rham 上同调的拉回。若 mathrm dω=0 ，则 mathrm d F^ω=F^mathrm dω=0 。若换代表元为 ω+mathrm dη ，则拉回只增加 mathrm d(F^η) ，故上同调类不变。零次时没…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mf3-cohom-pullback.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">imp.mf3-cohom-pullback</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf3-cohom-pullback</code></p>
+  <h1>验证闭形式和恰当形式在拉回下保持</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.pullback-form-manifold.html">拉回的光滑性与运算律</a> <span class="op">+</span> <a href="../nodes/def.de-rham-complex.html">de Rham 上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.de-rham-pullback.html">de Rham 上同调的拉回</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pullback-form-manifold.html">拉回的光滑性与运算律</a> <span class="an-en" lang="en">Pullback Between Manifolds</span> <code>prop.pullback-form-manifold</code>
+  <div class="an-stm"><p>设 <span class="mx">$F:M\to N$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="../nodes/def.smooth-map.html" title="光滑映射">光滑映射</a>，流形允许带边。由 <a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="../nodes/def.pullback-form-manifold.html" title="流形上微分形式的拉回">流形上微分形式的拉回</a> 给出的<a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="../nodes/def.pullback-form-manifold.html" title="流形上微分形式的拉回">拉回</a>将光滑形式送到光滑形式，并满足下列运算律。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.de-rham-complex.html">de Rham 上同调</a> <span class="an-en" lang="en">De Rham Complex and Cohomology</span> <code>def.de-rham-complex</code>
+  <div class="an-stm"><p>由 <a class="pn-xlink" data-xlink="prop.exterior-derivative-manifold" href="../nodes/prop.exterior-derivative-manifold.html" title="外微分的良定性与运算律">外微分的良定性与运算律</a>，<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="../nodes/def.exterior-derivative-manifold.html" title="流形上的外微分">外微分</a>满足 <span class="mx">$\mathrm d^2=0$</span>，因此<a class="pn-xlink" data-xlink="def.exact-form" href="../nodes/def.exact-form.html" title="恰当形式">恰当形式</a>都是<a class="pn-xlink" data-xlink="def.closed-form" href="../nodes/def.closed-form.html" title="闭形式">闭形式</a>，以下构造的是实<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a>的<a class="pn-xlink" data-xlink="def.cochain-complex" href="../nodes/def.cochain-complex.html" title="上链复形">上链复形</a>与上同调。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.de-rham-pullback.html">de Rham 上同调的拉回</a> <span class="an-en" lang="en">Contravariance of de Rham cohomology</span> <code>prop.de-rham-pullback</code>
+  <div class="an-stm"><div data-conclusion="prop.de-rham-pullback"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.smooth-map" href="../nodes/def.smooth-map.html" title="光滑映射">光滑映射</a> <span class="mx">$F:M\to N$</span> 诱导<a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.html" title="线性映射">实线性映射</a> <span class="mx" data-mg-linked-tex="F^*:\href{../nodes/def.de-rham-complex.html}{H^k_{\mathrm{dR}}}(N)\to \href{../nodes/def.de-rham-complex.html}{H^k_{\mathrm{dR}}}(M)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.de-rham-complex.html&quot;,&quot;target&quot;:&quot;def.de-rham-complex&quot;},{&quot;href&quot;:&quot;../nodes/def.de-rham-complex.html&quot;,&quot;target&quot;:&quot;def.de-rham-complex&quot;}]">$F^*:H^k_{\mathrm{dR}}(N)\to H^k_{\mathrm{dR}}(M)$</span>，<span class="mx">$[\omega]\mapsto[F^*\omega]$</span>。对光滑映射 <span class="mx">$G:N\to P$</span>，有 <span class="mx">$(G\circ F)^*=F^*\circ G^*$</span>，且恒等映射的<a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="../nodes/def.pullback-form-manifold.html" title="流形上微分形式的拉回">拉回</a>是恒等映射。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.de-rham-pullback"><strong>Conclusion</strong><div lang="en"><p>A <a class="pn-xlink" data-xlink="def.smooth-map" href="../nodes/def.smooth-map.en.html" title="Smooth Map">smooth map</a> <span class="mx">$F:M\to N$</span> induces a <a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.en.html" title="linear map">real-linear map</a> <span class="mx" data-mg-linked-tex="F^*:\href{../nodes/def.de-rham-complex.en.html}{H^k_{\mathrm{dR}}}(N)\to \href{../nodes/def.de-rham-complex.en.html}{H^k_{\mathrm{dR}}}(M)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.de-rham-complex.en.html&quot;,&quot;target&quot;:&quot;def.de-rham-complex&quot;},{&quot;href&quot;:&quot;../nodes/def.de-rham-complex.en.html&quot;,&quot;target&quot;:&quot;def.de-rham-complex&quot;}]">$F^*:H^k_{\mathrm{dR}}(N)\to H^k_{\mathrm{dR}}(M)$</span>, given by <span class="mx">$[\omega]\mapsto[F^*\omega]$</span>. For a smooth map <span class="mx">$G:N\to P$</span>, one has <span class="mx">$(G\circ F)^*=F^*\circ G^*$</span>, and the <a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="../nodes/def.pullback-form-manifold.en.html" title="Pullback of differential forms on manifolds">pullback</a> of the identity map is the identity.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Verifying that pullback preserves closed and exact forms</h3><div class="proof" lang="en"><p>If <span class="mx">$\mathrm d\omega=0$</span>, then <span class="mx">$\mathrm d F^*\omega=F^*\mathrm d\omega=0$</span>. Changing the representative to <span class="mx">$\omega+\mathrm d\eta$</span> changes the <a class="pn-xlink" data-xlink="prop.pullback-form-manifold" href="../nodes/prop.pullback-form-manifold.en.html" title="Pullback">pullback</a> only by <span class="mx">$\mathrm d(F^*\eta)$</span>, so the <a class="pn-xlink" data-xlink="def.cohomology" href="../nodes/def.cohomology.en.html" title="Homology and cohomology">cohomology class</a> is unchanged. In degree zero there are no nonzero <a class="pn-xlink" data-xlink="def.exact-form" href="../nodes/def.exact-form.en.html" title="Exact Form">exact forms</a>. Thus linearity of pullback and its composition and identity laws pass directly to the <a class="pn-xlink" data-xlink="def.quotient-vs" href="../nodes/def.quotient-vs.en.html" title="quotient vector space">quotient space</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$\mathrm d\omega=0$</span>，则 <span class="mx">$\mathrm d F^*\omega=F^*\mathrm d\omega=0$</span>。若换代表元为 <span class="mx">$\omega+\mathrm d\eta$</span>，则<a class="pn-xlink" data-xlink="prop.pullback-form-manifold" href="../nodes/prop.pullback-form-manifold.html" title="拉回的光滑性与运算律">拉回</a>只增加 <span class="mx">$\mathrm d(F^*\eta)$</span>，故<a class="pn-xlink" data-xlink="def.cohomology" href="../nodes/def.cohomology.html" title="同调">上同调类</a>不变。零次时没有非零<a class="pn-xlink" data-xlink="def.exact-form" href="../nodes/def.exact-form.html" title="恰当形式">恰当形式</a>。于是拉回的线性、复合律与恒等律直接传到<a class="pn-xlink" data-xlink="def.quotient-vs" href="../nodes/def.quotient-vs.html" title="商空间">商空间</a>上。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf3-cohom-pullback">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.de-rham-pullback.html#e-imp.mf3-cohom-pullback">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf3-cohom-pullback.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

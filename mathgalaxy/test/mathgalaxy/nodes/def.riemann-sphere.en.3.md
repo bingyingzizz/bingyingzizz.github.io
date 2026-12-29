@@ -1,0 +1,9 @@
+# Riemann sphere　`def.riemann-sphere`
+English entry · root `../`
+[in graph](../#n=def.riemann-sphere)　·　[Chinese page (authoritative)](./def.riemann-sphere.md)
+
+- [dep.base-to-riemann-sphere](../proofs/dep.base-to-riemann-sphere.en.md) · definition (draft)
+
+
+Cite: `def.riemann-sphere` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

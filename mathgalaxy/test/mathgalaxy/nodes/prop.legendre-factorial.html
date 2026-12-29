@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legendre 公式：素数在阶乘中的指数（Legendre's formula: the exponent of a prime in a factorial） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 p 为素数， m≥0 为整数。则 ordp(m!)=∑k≥1lfloor(m)/(p^k)rfloor. 满足 p^km 的项都为零，所以右端是有限和。 · English: Legendre's formula: the exponent of a prime in a factorial">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-factorial.html">
+<link rel="alternate" type="text/markdown" href="prop.legendre-factorial.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.legendre-factorial.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.legendre-factorial.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.legendre-factorial.html">
+<link rel="alternate" hreflang="x-default" href="prop.legendre-factorial.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Legendre 公式：素数在阶乘中的指数（Legendre's formula: the exponent of a prime in a factorial） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 p 为素数， m≥0 为整数。则 ordp(m!)=∑k≥1lfloor(m)/(p^k)rfloor. 满足 p^km 的项都为零，所以右端是有限和。 · English: Legendre's formula: the exponent of a prime in a factorial">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-factorial.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#6E8B3D">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-factorial.html#concept","name":"阶乘的素因子指数公式","alternateName":"Legendre's formula: the exponent of a prime in a factorial","description":"设 p 为素数， m≥0 为整数。则 ordp(m!)=∑k≥1lfloor(m)/(p^k)rfloor. 满足 p^km 的项都为零，所以右端是有限和。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-factorial.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"数论, 阶乘, Legendre 公式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number"},{"@type":"ListItem","position":3,"name":"数论函数与素数分布","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.functions.html"},{"@type":"ListItem","position":4,"name":"阶乘的素因子指数公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.legendre-factorial.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#6E8B3D">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number">数论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.functions.html">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">阶乘的素因子指数公式</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.legendre-factorial.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>阶乘的素因子指数公式<span class="en" lang="en">Legendre's formula: the exponent of a prime in a factorial</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.legendre-factorial">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.legendre-factorial.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Legendre 公式：素数在阶乘中的指数</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 22</li><li>数论</li><li>数论函数与素数分布</li></ul>
+    <p class="idline"><code>prop.legendre-factorial</code> · 数论 · 阶乘 · Legendre 公式</p>
+    <p class="aka"><span class="aka-k">又称</span>Legendre 公式<span class="aka-s">·</span>勒让德公式<span class="aka-s">·</span>de Polignac 公式</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$p$</span> 为<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>，<span class="mx">$m\ge0$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.p-adic-valuation.html}{\operatorname{ord}_p}(\href{def.factorial.html}{m!})=\sum_{k\ge1}\left\lfloor\frac{m}{p^k}\right\rfloor." data-mg-part-links="[{&quot;href&quot;:&quot;def.p-adic-valuation.html&quot;,&quot;target&quot;:&quot;def.p-adic-valuation&quot;},{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$\operatorname{ord}_p(m!)=\sum_{k\ge1}\left\lfloor\frac{m}{p^k}\right\rfloor.$$</div><p>满足 <span class="mx">$p^k&gt;m$</span> 的项都为零，所以右端是有限和。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>取 <span class="mx">$p=2$</span>、<span class="mx">$m=10$</span>，指数为 <span class="mx">$5+2+1=8$</span>。对所有<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span> 将两边乘以 <span class="mx">$\log p$</span> 再相加，就回到 <a class="pn-xlink" data-xlink="prop.mangoldt-divisor-sum" href="prop.mangoldt-divisor-sum.html" title="von Mangoldt 函数的因数和与阶乘">von Mangoldt 函数的因数和与阶乘</a> 中 <a class="pn-xlink" data-xlink="prop.mangoldt-divisor-sum" href="prop.mangoldt-divisor-sum.html" title="von Mangoldt 函数的因数和与阶乘"><span class="mx">$\log(m!)$</span></a> 的展开式。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$p$</span> be a prime and <span class="mx">$m\ge0$</span> an <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integer</a>. Then</p><div class="mx mx-d" data-mg-linked-tex="\href{def.p-adic-valuation.en.html}{\operatorname{ord}_p}(\href{def.factorial.en.html}{m!})=\sum_{k\ge1}\left\lfloor\frac{m}{p^k}\right\rfloor." data-mg-part-links="[{&quot;href&quot;:&quot;def.p-adic-valuation.en.html&quot;,&quot;target&quot;:&quot;def.p-adic-valuation&quot;},{&quot;href&quot;:&quot;def.factorial.en.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$\operatorname{ord}_p(m!)=\sum_{k\ge1}\left\lfloor\frac{m}{p^k}\right\rfloor.$$</div><p>All terms for which <span class="mx">$p^k&gt;m$</span> vanish, so the sum on the right is finite.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For <span class="mx">$p=2$</span> and <span class="mx">$m=10$</span>, the exponent is <span class="mx">$5+2+1=8$</span>. For each prime <span class="mx">$p$</span>, multiply both sides by <span class="mx">$\log p$</span> and sum over the <a class="pn-xlink" data-xlink="def.prime" href="def.prime.en.html" title="prime number">primes</a> to recover the expansion in <a class="pn-xlink" data-xlink="prop.mangoldt-divisor-sum" href="prop.mangoldt-divisor-sum.en.html" title="von Mangoldt divisor sums">von Mangoldt divisor sums</a> for <a class="pn-xlink" data-xlink="prop.mangoldt-divisor-sum" href="prop.mangoldt-divisor-sum.en.html" title="von Mangoldt divisor sums"><span class="mx">$\log(m!)$</span></a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.central-binomial-valuation">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.valuation-laws.html">p 进赋值的基本性质</a> <span class="plus">+</span> <a href="def.binomial-coefficient.html">二项式系数</a> <span class="plus">+</span> <a href="prop.binomial-coefficient-laws.html">二项式系数的基本性质</a> <span class="arrow">⟹</span> <a href="lem.central-binomial-valuation.html">中央二项式系数的素因子</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.central-binomial-valuation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较分子与分母中阶乘的素因子指数</div>
+<div data-conclusion="lem.central-binomial-valuation"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$n\ge1$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>，<span class="mx">$p$</span> 为<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>，<a class="pn-xlink" data-xlink="def.binomial-coefficient" href="def.binomial-coefficient.html" title="二项式系数"><span class="mx">$N=\binom{2n}{n}$</span></a>。则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.p-adic-valuation.html}{\operatorname{ord}_p(N)}=\sum_{k\ge1}\left(\left\lfloor\frac{2n}{p^k}\right\rfloor-2\left\lfloor\frac{n}{p^k}\right\rfloor\right)," data-mg-part-links="[{&quot;href&quot;:&quot;def.p-adic-valuation.html&quot;,&quot;target&quot;:&quot;def.p-adic-valuation&quot;}]">$$\operatorname{ord}_p(N)=\sum_{k\ge1}\left(\left\lfloor\frac{2n}{p^k}\right\rfloor-2\left\lfloor\frac{n}{p^k}\right\rfloor\right),$$</div><p>其中每一项都是 <span class="mx">$0$</span> 或 <span class="mx">$1$</span>。因此有以下估计。</p><ol><li value="1"><span class="mx">$p^{\operatorname{ord}_p(N)}\le2n$</span>。</li><li value="2">若 <span class="mx">$p&gt;\sqrt{2n}$</span>，则 <a class="pn-xlink" data-xlink="def.p-adic-valuation" href="def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(N)\le1$</span></a>。</li><li value="3">若 <span class="mx">$p\ge3$</span> 且 <span class="mx">$2n/3&lt;p\le n$</span>，则 <span class="mx">$\operatorname{ord}_p(N)=0$</span>。</li></ol></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.binomial-coefficient" href="def.binomial-coefficient.html" title="二项式系数">二项式系数</a>的定义，阶乘商严格为正，再用<a class="pn-xlink" data-xlink="prop.binomial-coefficient-laws" href="prop.binomial-coefficient-laws.html" title="二项式系数的基本性质">自然数性</a>知 <span class="mx">$N$</span> 为正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>，且由阶乘公式，<span class="mx" data-mg-linked-tex="N\cdot(\href{def.factorial.html}{n!})^2=\href{def.factorial.html}{(2n)!}" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;},{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$N\cdot(n!)^2=(2n)!$</span>。用 <a class="pn-xlink" data-xlink="lem.valuation-laws" href="lem.valuation-laws.html" title="p 进赋值的基本性质">p 进赋值的基本性质</a> 取两边的指数，再代入 <a class="pn-xlink" data-xlink="prop.legendre-factorial" href="prop.legendre-factorial.html" title="阶乘的素因子指数公式">阶乘的素因子指数公式</a>，得到所述求和公式。对<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$u\ge0$</span> 有 <span class="mx">$2\lfloor u\rfloor\le\lfloor2u\rfloor&lt;2\lfloor u\rfloor+2$</span>。取 <span class="mx">$u=n/p^k$</span>，可知每一项是 <span class="mx">$0$</span> 或 <span class="mx">$1$</span>。</p><p>当 <span class="mx">$p^k&gt;2n$</span> 时，第 <span class="mx">$k$</span> 项为零。设满足 <span class="mx">$p^k\le2n$</span> 的正整数 <span class="mx">$k$</span> 共有 <span class="mx">$L$</span> 个，则 <span class="mx">$\operatorname{ord}_p(N)\le L$</span> 且 <span class="mx">$p^L\le2n$</span>，这就是第一条。若 <span class="mx">$p&gt;\sqrt{2n}$</span>，则 <span class="mx">$p^2&gt;2n$</span>，故 <span class="mx">$L\le1$</span>，得第二条。</p><p>最后设 <span class="mx">$p\ge3$</span> 且 <span class="mx">$2n/3&lt;p\le n$</span>。此时 <span class="mx">$2p\le2n&lt;3p$</span>，故 <span class="mx">$\lfloor2n/p\rfloor=2$</span> 且 <span class="mx">$\lfloor n/p\rfloor=1$</span>，第一项为零。又 <span class="mx">$p^2\ge3p&gt;2n$</span>，其余各项也为零，得第三条。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.legendre-factorial">
+  <div class="edge-line"><span class="edge-head"><a href="def.p-adic-valuation.html">有理数上的 p 进赋值</a>、<a href="lem.valuation-laws.html">p 进赋值的基本性质</a>、<a href="def.factorial.html">阶乘</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.legendre-factorial.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按素数幂的倍数双重计数</div>
+<div data-conclusion="prop.legendre-factorial"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$p$</span> 为<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>，<span class="mx">$m\ge0$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.p-adic-valuation.html}{\operatorname{ord}_p}(\href{def.factorial.html}{m!})=\sum_{k\ge1}\left\lfloor\frac{m}{p^k}\right\rfloor." data-mg-part-links="[{&quot;href&quot;:&quot;def.p-adic-valuation.html&quot;,&quot;target&quot;:&quot;def.p-adic-valuation&quot;},{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$\operatorname{ord}_p(m!)=\sum_{k\ge1}\left\lfloor\frac{m}{p^k}\right\rfloor.$$</div><p>满足 <span class="mx">$p^k&gt;m$</span> 的项都为零，所以右端是有限和。</p></div></div>
+  <div class="proof"><p><span class="mx">$m=0$</span> 时，由<a class="pn-xlink" data-xlink="def.factorial" href="def.factorial.html" title="阶乘">阶乘定义</a> <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{0!}=1" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$0!=1$</span>，两边都为零。设 <span class="mx">$m\ge1$</span>。对正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$j$</span>，<a class="pn-xlink" data-xlink="def.p-adic-valuation" href="def.p-adic-valuation.html" title="有理数上的 p 进赋值"><span class="mx">$\operatorname{ord}_p(j)$</span></a> 等于满足 <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$p^k\mid j$</span></a> 的正整数 <span class="mx">$k$</span> 的个数。由阶乘定义 <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{m!}=\prod_{j=1}^m j" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$m!=\prod_{j=1}^m j$</span> 与 <a class="pn-xlink" data-xlink="lem.valuation-laws" href="lem.valuation-laws.html" title="p 进赋值的基本性质">p 进赋值的基本性质</a> 中的<a class="pn-xlink" data-xlink="lem.valuation-laws" href="lem.valuation-laws.html" title="p 进赋值的基本性质">乘法公式</a>，</p><div class="mx mx-d" data-mg-linked-tex="\operatorname{ord}_p(\href{def.factorial.html}{m!})=\sum_{j=1}^m\operatorname{ord}_p(j)=\sum_{j=1}^m\sum_{\substack{k\ge1\\p^k\mid j}}1." data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$\operatorname{ord}_p(m!)=\sum_{j=1}^m\operatorname{ord}_p(j)=\sum_{j=1}^m\sum_{\substack{k\ge1\\p^k\mid j}}1.$$</div><p>这里只有有限个非零项，可以先对 <span class="mx">$j$</span> 求和。固定 <span class="mx">$k$</span> 时，<span class="mx">$1,\ldots,m$</span> 中 <span class="mx">$p^k$</span> 的<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">倍数</a>恰有 <span class="mx">$\lfloor m/p^k\rfloor$</span> 个，故得公式。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.rework30-factorial-legendre-factorial">
+  <div class="edge-line"><span class="edge-head"><a href="def.factorial.html">阶乘</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公式求<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a><a class="pn-xlink" data-xlink="def.factorial" href="def.factorial.html" title="阶乘">阶乘</a>的素因子指数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-factorial-prime">
+  <div class="edge-line"><span class="edge-head"><a href="def.prime.html">素数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>公式逐个<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a>地描述<a class="pn-xlink" data-xlink="def.factorial" href="def.factorial.html" title="阶乘">阶乘</a>的素因子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.legendre-factorial-valuation">
+  <div class="edge-line"><span class="edge-head"><a href="def.p-adic-valuation.html">有理数上的 p 进赋值</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等式左端是<a class="pn-xlink" data-xlink="def.factorial" href="def.factorial.html" title="阶乘">阶乘</a>的 <span class="mx">$p$</span> 进赋值，即分解式中 <span class="mx">$p$</span> 的指数。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>F. Al-Faisal, PM340 Number Theory notes, Example 5.7, p. 29（m=0 由空阶乘另证）, https://www.math.uwaterloo.ca/~f2alfais/notes/pm340-notes.pdf#page=29</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">36 个</span></h2><ul class="sibs"><li><a href="def.divisor-function.html">除数函数 τ 与 σ</a><span class="lay">layer 17</span></li><li><a href="def.mobius-function.html">Möbius 函数</a><span class="lay">layer 18</span></li><li><a href="def.dirichlet-character.html">Dirichlet 特征标</a><span class="lay">layer 19</span></li><li><a href="def.dirichlet-convolution.html">Dirichlet 卷积</a><span class="lay">layer 20</span></li><li><a href="def.multiplicative-function.html">积性函数</a><span class="lay">layer 20</span></li><li><a href="prop.dirichlet-convolution-laws.html">Dirichlet 卷积的运算律与积性</a><span class="lay">layer 21</span></li><li><a href="prop.dirichlet-multiplicative.html">Dirichlet 特征标的完全积性</a><span class="lay">layer 21</span></li><li><a href="prop.multiplicative-prime-powers.html">积性函数的素数幂取值</a><span class="lay">layer 21</span></li><li><a href="thm.divisor-formula.html">τ 与 σ 的乘积公式</a><span class="lay">layer 21</span></li><li><a href="thm.mu-sum.html">Möbius 和的恒等式</a><span class="lay">layer 21</span></li><li><a href="thm.mobius-inversion.html">Möbius 反演</a><span class="lay">layer 22</span></li><li><a href="lem.central-binomial-valuation.html">中央二项式系数的素因子</a><span class="lay">layer 23</span></li><li><a href="def.dirichlet-l-function.html">Dirichlet L 函数</a><span class="lay">layer 24</span></li><li><a href="def.riemann-zeta.html">Riemann ζ 函数</a><span class="lay">layer 24</span></li><li><a href="def.von-mangoldt.html">von Mangoldt 函数</a><span class="lay">layer 25</span></li><li><a href="def.prime-counting.html">素数计数函数</a><span class="lay">layer 26</span></li><li><a href="lem.primorial-bound.html">素数乘积的上界</a><span class="lay">layer 27</span></li><li><a href="lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a><span class="lay">layer 27</span></li><li><a href="prop.mangoldt-divisor-sum.html">von Mangoldt 函数的因数和与阶乘</a><span class="lay">layer 27</span></li><li><a href="def.laplace-transform.html">Laplace 变换</a><span class="lay">layer 28</span></li><li><a href="lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a><span class="lay">layer 28</span></li><li><a href="prop.dirichlet-euler-product.html">Dirichlet L 函数的 Euler 乘积</a><span class="lay">layer 31</span></li><li><a href="thm.bertrand.html">Bertrand 假设</a><span class="lay">layer 31</span></li><li><a href="thm.chebyshev-estimate.html">Чебышёв 估计</a><span class="lay">layer 31</span></li><li><a href="lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a><span class="lay">layer 32</span></li><li><a href="thm.euler-product.html">Euler 乘积</a><span class="lay">layer 32</span></li><li><a href="cor.dirichlet-principal-euler-product.html">主特征标的 L 函数</a><span class="lay">layer 33</span></li><li><a href="lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a><span class="lay">layer 33</span></li><li><a href="cor.dirichlet-orthogonality.html">Dirichlet 特征标的正交性</a><span class="lay">layer 38</span></li><li><a href="lem.newman-tauberian.html">Newman 解析定理</a><span class="lay">layer 41</span></li><li><a href="prop.zeta-series-holomorphic.html">ζ 级数的收敛、全纯性与逐项求导</a><span class="lay">layer 45</span></li><li><a href="prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a><span class="lay">layer 46</span></li><li><a href="prop.zeta-log-derivative.html">ζ 的对数分支与 von Mangoldt 级数</a><span class="lay">layer 46</span></li><li><a href="thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a><span class="lay">layer 47</span></li><li><a href="thm.prime-number-theorem.html">素数定理</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.legendre-factorial">在星图里打开「阶乘的素因子指数公式」</a>　·　
+      <a href="../browse/number.functions.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.legendre-factorial.md">Markdown 原文</a>　·　
+      <a href="prop.legendre-factorial.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.legendre-factorial</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Möbius 反演（Möbius inversion） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f, g : ℕ^+ → ℂ 。则 g(n) = ∑d mid n f(d) ∀ n ⟺ f(n) = ∑d mid n μ(d) g ((n)/(d)) ∀ n . · English: Möbius inversion">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.html">
+<link rel="alternate" type="text/markdown" href="thm.mobius-inversion.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.mobius-inversion.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.mobius-inversion.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.mobius-inversion.html">
+<link rel="alternate" hreflang="x-default" href="thm.mobius-inversion.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Möbius 反演（Möbius inversion） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f, g : ℕ^+ → ℂ 。则 g(n) = ∑d mid n f(d) ∀ n ⟺ f(n) = ∑d mid n μ(d) g ((n)/(d)) ∀ n . · English: Möbius inversion">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#6E8B3D">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.html#concept","name":"Möbius 反演","alternateName":"Möbius inversion","description":"设 f, g : ℕ^+ → ℂ 。则 g(n) = ∑d mid n f(d) ∀ n ⟺ f(n) = ∑d mid n μ(d) g ((n)/(d)) ∀ n .","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"abstract":"Let $f, g : \\mathbb{N}^{+} \\to \\mathbb{C}$. Then\n\n$$g(n) = \\sum_{d \\mid n} f(d)\\quad \\forall n \\qquad \\iff \\qquad f(n) = \\sum_{d \\mid n} \\mu(d)\\, g\\!\\left(\\frac{n}{d}\\right) \\quad \\forall n .$$\nThe inversion formula thus recovers the original function from the sums of its values over all positive divisors. For example, by `prop.euler-phi-divisor-sum` we have $\\sum_{d\\mid n}\\varphi(d)=n$, so\n$$\\varphi(n)=\\sum_{d\\mid n}\\mu(d)\\frac{n}{d}.$$\nAll sums here are finite; no interchange of infinite series is involved."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number"},{"@type":"ListItem","position":3,"name":"数论函数与素数分布","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.functions.html"},{"@type":"ListItem","position":4,"name":"Möbius 反演","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.mobius-inversion.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#6E8B3D">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number">数论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.functions.html">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">Möbius 反演</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.mobius-inversion.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Möbius 反演<span class="en" lang="en">Möbius inversion</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.mobius-inversion">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.mobius-inversion.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">从和函数还原原函数</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 22</li><li>数论</li><li>数论函数与素数分布</li></ul>
+    <p class="idline"><code>thm.mobius-inversion</code></p>
+    <p class="aka"><span class="aka-k">又称</span>莫比乌斯反演公式</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$f, g : \mathbb{N}^{+} \to \mathbb{C}$</span>。则</p><div class="mx mx-d" data-mg-linked-tex="g(n) = \sum_{\href{def.divides.html}{d \mid n}} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \href{def.mobius-function.html}{\mu(d)}\, g\!\left(\frac{n}{d}\right) \quad \forall n ." data-mg-part-links="[{&quot;href&quot;:&quot;def.divides.html&quot;,&quot;target&quot;:&quot;def.divides&quot;},{&quot;href&quot;:&quot;def.mobius-function.html&quot;,&quot;target&quot;:&quot;def.mobius-function&quot;}]">$$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>反演公式从所有<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">正因数</a>上的和恢复原函数。例如由 <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.html" title="Euler 函数的因数和">Euler 函数的因数和</a> 的 <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.html" title="Euler 函数的因数和"><span class="mx">$\sum_{d\mid n}\varphi(d)=n$</span></a> 可得</p><div class="mx mx-d">$$\varphi(n)=\sum_{d\mid n}\mu(d)\frac{n}{d}.$$</div><p>这里的和都是有限和，不涉及<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">无穷级数</a>的换序。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <span class="mx">$f, g : \mathbb{N}^{+} \to \mathbb{C}$</span>. Then</p><div class="mx mx-d" data-mg-linked-tex="g(n) = \sum_{\href{def.divides.en.html}{d \mid n}} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \href{def.mobius-function.en.html}{\mu(d)}\, g\!\left(\frac{n}{d}\right) \quad \forall n ." data-mg-part-links="[{&quot;href&quot;:&quot;def.divides.en.html&quot;,&quot;target&quot;:&quot;def.divides&quot;},{&quot;href&quot;:&quot;def.mobius-function.en.html&quot;,&quot;target&quot;:&quot;def.mobius-function&quot;}]">$$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$</div><p>The inversion formula thus recovers the original function from the sums of its values over all positive divisors. For example, by <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.en.html" title="Euler totient divisor sum">Euler totient divisor sum</a> we have <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.en.html" title="Euler totient divisor sum"><span class="mx">$\sum_{d\mid n}\varphi(d)=n$</span></a>, so</p><div class="mx mx-d">$$\varphi(n)=\sum_{d\mid n}\mu(d)\frac{n}{d}.$$</div><p>All sums here are finite; no interchange of <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series">infinite series</a> is involved.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$f, g : \mathbb{N}^{+} \to \mathbb{C}$</span>. Then</p><div class="mx mx-d" data-mg-linked-tex="g(n) = \sum_{\href{def.divides.en.html}{d \mid n}} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \href{def.mobius-function.en.html}{\mu(d)}\, g\!\left(\frac{n}{d}\right) \quad \forall n ." data-mg-part-links="[{&quot;href&quot;:&quot;def.divides.en.html&quot;,&quot;target&quot;:&quot;def.divides&quot;},{&quot;href&quot;:&quot;def.mobius-function.en.html&quot;,&quot;target&quot;:&quot;def.mobius-function&quot;}]">$$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>The inversion formula recovers a function from its sums over positive divisors. For example, by <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.en.html" title="Euler totient divisor sum">Euler totient divisor sum</a> we have <a class="pn-xlink" data-xlink="prop.euler-phi-divisor-sum" href="prop.euler-phi-divisor-sum.en.html" title="Euler totient divisor sum"><span class="mx">$\sum_{d\mid n}\varphi(d)=n$</span></a>, so</p><div class="mx mx-d">$$\varphi(n)=\sum_{d\mid n}\mu(d)\frac{n}{d}.$$</div><p>All sums here are finite; no interchange of <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series">infinite series</a> is involved.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.nt-mobius-inversion">
+  <div class="edge-line"><span class="edge-head"><a href="def.dirichlet-convolution.html">Dirichlet 卷积</a>、<a href="thm.mu-sum.html">Möbius 和的恒等式</a>、<a href="prop.dirichlet-convolution-laws.html">Dirichlet 卷积的运算律与积性</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.nt-mobius-inversion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">反演：交换求和次序，内层只剩 <span class="mx">$n/m=1$</span></div>
+<div data-conclusion="thm.mobius-inversion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f, g : \mathbb{N}^{+} \to \mathbb{C}$</span>。则</p><div class="mx mx-d" data-mg-linked-tex="g(n) = \sum_{\href{def.divides.html}{d \mid n}} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \href{def.mobius-function.html}{\mu(d)}\, g\!\left(\frac{n}{d}\right) \quad \forall n ." data-mg-part-links="[{&quot;href&quot;:&quot;def.divides.html&quot;,&quot;target&quot;:&quot;def.divides&quot;},{&quot;href&quot;:&quot;def.mobius-function.html&quot;,&quot;target&quot;:&quot;def.mobius-function&quot;}]">$$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$</div></div></div>
+  <div class="proof"><p>用 <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积">Dirichlet 卷积</a> 的记号，左式为 <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积"><span class="mx">$g=\mathbf1*f$</span></a>，右式为 <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积"><span class="mx">$f=\mu*g$</span></a>。由 <a class="pn-xlink" data-xlink="prop.dirichlet-convolution-laws" href="prop.dirichlet-convolution-laws.html" title="Dirichlet 卷积的运算律与积性">Dirichlet 卷积的运算律与积性</a> 的<a class="pn-xlink" data-xlink="prop.dirichlet-convolution-laws" href="prop.dirichlet-convolution-laws.html" title="Dirichlet 卷积的运算律与积性">结合律</a>及 <a class="pn-xlink" data-xlink="thm.mu-sum" href="thm.mu-sum.html" title="Möbius 和的恒等式">Möbius 和的恒等式</a>，分别与 <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积"><span class="mx">$\mathbf1$</span></a>、<a class="pn-xlink" data-xlink="def.mobius-function" href="def.mobius-function.html" title="Möbius 函数"><span class="mx">$\mu$</span></a> <a class="pn-xlink" data-xlink="def.dirichlet-convolution" href="def.dirichlet-convolution.html" title="Dirichlet 卷积">卷积</a>的两种运算互逆。下面逐项核对。</p><p>设 <span class="mx">$g(n) = \sum_{d \mid n} f(d)$</span> 对一切 <span class="mx">$n$</span>。要证 <span class="mx">$f(n) = \sum_{d\mid n}\mu(d)g(n/d)$</span>。</p><p>代进去：</p><div class="mx mx-d">$$\sum_{d\mid n}\mu(d)\,g\!\left(\frac{n}{d}\right) = \sum_{d\mid n}\mu(d)\sum_{e \mid (n/d)} f(e) .$$</div><p>将 <span class="mx">$e$</span> 改记为 <span class="mx">$m$</span>。条件等价于 <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$dm\mid n$</span></a>，交换有限求和的次序得</p><div class="mx mx-d">$$= \sum_{m \mid n} f(m)\sum_{d \mid (n/m)}\mu(d) .$$</div><p>内层由 <a class="pn-xlink" data-xlink="thm.mu-sum" href="thm.mu-sum.html" title="Möbius 和的恒等式"><span class="mx">$\sum_{d\mid t}\mu(d) = [t = 1]$</span></a> 只在 <span class="mx">$t = n/m = 1$</span> 时为 <span class="mx">$1$</span>，其余为 <span class="mx">$0$</span>。故整个和为 <span class="mx">$f(n)$</span>。</p><p>反之，假设反演式成立。代入并将每个<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">因数</a>写成 <span class="mx">$e=dm$</span> 得</p><div class="mx mx-d">$$\sum_{e\mid n}f(e)=\sum_{e\mid n}\sum_{d\mid e}\mu(d)g(e/d)=\sum_{m\mid n}g(m)\sum_{d\mid n/m}\mu(d)=g(n).$$</div><p>两次都用了 <a class="pn-xlink" data-xlink="thm.mu-sum" href="thm.mu-sum.html" title="Möbius 和的恒等式"><span class="mx">$\mu * \mathbf1 = \varepsilon$</span></a>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.thm-mobius-inversion-divides">
+  <div class="edge-line"><span class="edge-head"><a href="def.divides.html">整除</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正向求和与反演求和均遍历给定正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>的全部正因数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.thm-mobius-inversion-mobius-function">
+  <div class="edge-line"><span class="edge-head"><a href="def.mobius-function.html">Möbius 函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>恢复原函数时，以 <a class="pn-xlink" data-xlink="def.mobius-function" href="def.mobius-function.html" title="Möbius 函数">Möbius 函数</a>在各个正因数上的取值为权。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sym-complex-thm-mobius-inversion">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对复值算术函数作约数求和与反演。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>华罗庚《数论导引》第六章</li><li>T. M. Apostol, Introduction to Analytic Number Theory, Theorem 2.9</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">36 个</span></h2><ul class="sibs"><li><a href="def.divisor-function.html">除数函数 τ 与 σ</a><span class="lay">layer 17</span></li><li><a href="def.mobius-function.html">Möbius 函数</a><span class="lay">layer 18</span></li><li><a href="def.dirichlet-character.html">Dirichlet 特征标</a><span class="lay">layer 19</span></li><li><a href="def.dirichlet-convolution.html">Dirichlet 卷积</a><span class="lay">layer 20</span></li><li><a href="def.multiplicative-function.html">积性函数</a><span class="lay">layer 20</span></li><li><a href="prop.dirichlet-convolution-laws.html">Dirichlet 卷积的运算律与积性</a><span class="lay">layer 21</span></li><li><a href="prop.dirichlet-multiplicative.html">Dirichlet 特征标的完全积性</a><span class="lay">layer 21</span></li><li><a href="prop.multiplicative-prime-powers.html">积性函数的素数幂取值</a><span class="lay">layer 21</span></li><li><a href="thm.divisor-formula.html">τ 与 σ 的乘积公式</a><span class="lay">layer 21</span></li><li><a href="thm.mu-sum.html">Möbius 和的恒等式</a><span class="lay">layer 21</span></li><li><a href="prop.legendre-factorial.html">阶乘的素因子指数公式</a><span class="lay">layer 22</span></li><li><a href="lem.central-binomial-valuation.html">中央二项式系数的素因子</a><span class="lay">layer 23</span></li><li><a href="def.dirichlet-l-function.html">Dirichlet L 函数</a><span class="lay">layer 24</span></li><li><a href="def.riemann-zeta.html">Riemann ζ 函数</a><span class="lay">layer 24</span></li><li><a href="def.von-mangoldt.html">von Mangoldt 函数</a><span class="lay">layer 25</span></li><li><a href="def.prime-counting.html">素数计数函数</a><span class="lay">layer 26</span></li><li><a href="lem.primorial-bound.html">素数乘积的上界</a><span class="lay">layer 27</span></li><li><a href="lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a><span class="lay">layer 27</span></li><li><a href="prop.mangoldt-divisor-sum.html">von Mangoldt 函数的因数和与阶乘</a><span class="lay">layer 27</span></li><li><a href="def.laplace-transform.html">Laplace 变换</a><span class="lay">layer 28</span></li><li><a href="lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a><span class="lay">layer 28</span></li><li><a href="prop.dirichlet-euler-product.html">Dirichlet L 函数的 Euler 乘积</a><span class="lay">layer 31</span></li><li><a href="thm.bertrand.html">Bertrand 假设</a><span class="lay">layer 31</span></li><li><a href="thm.chebyshev-estimate.html">Чебышёв 估计</a><span class="lay">layer 31</span></li><li><a href="lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a><span class="lay">layer 32</span></li><li><a href="thm.euler-product.html">Euler 乘积</a><span class="lay">layer 32</span></li><li><a href="cor.dirichlet-principal-euler-product.html">主特征标的 L 函数</a><span class="lay">layer 33</span></li><li><a href="lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a><span class="lay">layer 33</span></li><li><a href="cor.dirichlet-orthogonality.html">Dirichlet 特征标的正交性</a><span class="lay">layer 38</span></li><li><a href="lem.newman-tauberian.html">Newman 解析定理</a><span class="lay">layer 41</span></li><li><a href="prop.zeta-series-holomorphic.html">ζ 级数的收敛、全纯性与逐项求导</a><span class="lay">layer 45</span></li><li><a href="prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a><span class="lay">layer 46</span></li><li><a href="prop.zeta-log-derivative.html">ζ 的对数分支与 von Mangoldt 级数</a><span class="lay">layer 46</span></li><li><a href="thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a><span class="lay">layer 47</span></li><li><a href="thm.prime-number-theorem.html">素数定理</a><span class="lay">layer 48</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.mobius-inversion">在星图里打开「Möbius 反演」</a>　·　
+      <a href="../browse/number.functions.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.mobius-inversion.md">Markdown 原文</a>　·　
+      <a href="thm.mobius-inversion.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.mobius-inversion</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

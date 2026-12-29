@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐分量构造有限支撑的互逆映射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：平衡映射的万有性质 + 张量积的双函子性与逐变量加法性 ⟹ 张量积保持直和。直和。 第一变量的同构把 (mi)i⊗ n 送到 (mi⊗ n)i 。右侧支撑有限，且逐分量满足双加性与平衡性。记直和含入为 ιi ，反向映射把 (zi)i 送到有限和 ∑i(ιi⊗ 1N)zi 。两复合分…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.q20-tensor-preserves-direct-sums.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.module.html#proofs">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">imp.q20-tensor-preserves-direct-sums</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.q20-tensor-preserves-direct-sums</code></p>
+  <h1>逐分量构造有限支撑的互逆映射</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.balanced-tensor-universal.html">平衡映射的万有性质</a> <span class="op">+</span> <a href="../nodes/prop.tensor-bifunctor.html">张量积的双函子性与逐变量加法性</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-preserves-direct-sums.html">张量积保持直和</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.balanced-tensor-universal.html">平衡映射的万有性质</a> <span class="an-en" lang="en">Tensor products of modules represent balanced biadditive maps</span> <code>prop.balanced-tensor-universal</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a>，<span class="mx">$M$</span> 为右 <span class="mx">$R$</span>-模，<span class="mx">$N$</span> 为左 <span class="mx">$R$</span>-模，<span class="mx">$P$</span> 为<a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。所有<a class="pn-xlink" data-xlink="def.balanced-map" href="../nodes/def.balanced-map.html" title="平衡双加性映射">平衡双加性映射</a> <span class="mx">$B:M\times N\to P$</span> 与<a class="pn-xlink" data-xlink="def.group-hom" href="../nodes/def.group-hom.html" title="群同态">群同态</a> <span class="mx">$h:M\otimes_R N\to P$</span> 一一对应，对应式为 <span class="mx">$h(m\otimes n)=B(m,n)$</span>。</p><p>若 <span class="mx">$R$</span> 交换，则 <span class="mx">$r(m\otimes n)=mr\otimes n=m\otimes rn$</span> 唯一确定<a class="pn-xlink" data-xlink="def.tensor-module" href="../nodes/def.tensor-module.html" title="张量积">张量积</a>上的 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.module" href="../nodes/def.module.html" title="模">模结构</a>。此时若 <span class="mx">$P$</span> 也是 <span class="mx">$R$</span>-模，则 <span class="mx">$h$</span> 为<a class="pn-xlink" data-xlink="def.module-hom" href="../nodes/def.module-hom.html" title="模同态">模同态</a>当且仅当 <span class="mx">$B(mr,n)=rB(m,n)$</span>，等价地，<span class="mx">$B$</span> 对两个变量分别线性。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.tensor-bifunctor.html">张量积的双函子性与逐变量加法性</a> <span class="an-en" lang="en">Bifunctoriality and additivity in each variable of tensor products</span> <code>prop.tensor-bifunctor</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为含幺环，<a class="pn-xlink" data-xlink="def.tensor-module" href="../nodes/def.tensor-module.html" title="张量积">张量积</a>为双<a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">函子</a> <span class="mx">$\otimes_R:\mathbf{Mod}\text{-}R\times R\text{-}\mathbf{Mod}\to\mathbf{Ab}$</span>。给定右模同态 <span class="mx">$f:M\to M_1$</span>、左模同态 <span class="mx">$g:N\to N_1$</span>，诱导同态为 <span class="mx">$(f\otimes g)(m\otimes n)=f(m)\otimes g(n)$</span>，它保持恒等与复合。固定一个变量所得函子是<a class="pn-xlink" data-xlink="def.additive-functor" href="../nodes/def.additive-functor.html" title="加法函子">加法函子</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.tensor-preserves-direct-sums.html">张量积保持直和</a> <span class="an-en" lang="en">Tensor products preserve direct sums</span> <code>prop.tensor-preserves-direct-sums</code>
+  <div class="an-stm"><div data-conclusion="prop.tensor-preserves-direct-sums"><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为含幺环，<span class="mx">$M,M_i$</span> 为右 <span class="mx">$R$</span>-模，<span class="mx">$N,N_j$</span> 为左 <span class="mx">$R$</span>-模。对任意小指标集，有自然的<a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>同构</p><div class="mx mx-d">$$(\bigoplus_i M_i)\otimes_R N\cong\bigoplus_i(M_i\otimes_R N),\qquad M\otimes_R(\bigoplus_j N_j)\cong\bigoplus_j(M\otimes_R N_j).$$</div><p>若另有相容的外侧模作用，则这些同构也保持外侧作用。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.tensor-preserves-direct-sums"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$R$</span> be a unital ring, <span class="mx">$M,M_i$</span> right <span class="mx">$R$</span>-modules, and <span class="mx">$N,N_j$</span> left <span class="mx">$R$</span>-modules. For arbitrary small indexing sets there are natural isomorphisms of <a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.en.html" title="abelian group">abelian groups</a></p><div class="mx mx-d">$$(\bigoplus_i M_i)\otimes_R N\cong\bigoplus_i(M_i\otimes_R N),\qquad M\otimes_R(\bigoplus_j N_j)\cong\bigoplus_j(M\otimes_R N_j).$$</div><p>If compatible outer module actions are present, these isomorphisms also preserve the outer actions.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Constructing inverse maps componentwise using finite support</h3><div class="proof" lang="en"><p><strong>Direct sums.</strong> The isomorphism in the first variable sends <a class="pn-xlink" data-xlink="def.tensor-module" href="../nodes/def.tensor-module.en.html" title="Tensor Product"><span class="mx">$(m_i)_i\otimes n$</span></a> to <span class="mx">$(m_i\otimes n)_i$</span>. The right-hand side has finite support, and the formula is <a class="pn-xlink" data-xlink="def.balanced-map" href="../nodes/def.balanced-map.en.html" title="Balanced biadditive map">biadditive and balanced</a> componentwise. Denote the direct-sum inclusions by <span class="mx">$\iota_i$</span>. The reverse map sends <span class="mx">$(z_i)_i$</span> to the finite sum <span class="mx">$\sum_i(\iota_i\otimes 1_N)z_i$</span>. The two composites fix respectively the pure tensors on the left and pure tensors in each component on the right. The isomorphism in the second variable sends <a class="pn-xlink" data-xlink="def.tensor-module" href="../nodes/def.tensor-module.en.html" title="Tensor Product"><span class="mx">$m\otimes(n_j)_j$</span></a> to <span class="mx">$(m\otimes n_j)_j$</span>, with inverse <span class="mx">$(z_j)_j\mapsto\sum_j(1_M\otimes\iota_j)z_j$</span>; the same verification uses finite support and componentwise calculations. Every formula commutes with homomorphisms on the components and on the other factor, so the isomorphisms are natural.</p><p>If the two sides carry compatible outer actions, the component maps commute with those actions componentwise, hence the isomorphisms preserve the actions.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>直和。</strong> 第一变量的同构把 <a class="pn-xlink" data-xlink="def.tensor-module" href="../nodes/def.tensor-module.html" title="张量积"><span class="mx">$(m_i)_i\otimes n$</span></a> 送到 <span class="mx">$(m_i\otimes n)_i$</span>。右侧支撑有限，且逐分量满足双加性与<a class="pn-xlink" data-xlink="def.balanced-map" href="../nodes/def.balanced-map.html" title="平衡双加性映射">平衡性</a>。记直和含入为 <span class="mx">$\iota_i$</span>，反向映射把 <span class="mx">$(z_i)_i$</span> 送到有限和 <span class="mx">$\sum_i(\iota_i\otimes 1_N)z_i$</span>。两复合分别固定左侧<a class="pn-xlink" data-xlink="def.tensor-module" href="../nodes/def.tensor-module.html" title="张量积">纯张量</a>和右侧每个分量中的纯张量。第二变量的同构把 <a class="pn-xlink" data-xlink="def.tensor-module" href="../nodes/def.tensor-module.html" title="张量积"><span class="mx">$m\otimes(n_j)_j$</span></a> 送到 <span class="mx">$(m\otimes n_j)_j$</span>，逆映射为 <span class="mx">$(z_j)_j\mapsto\sum_j(1_M\otimes\iota_j)z_j$</span>，同样由有限支撑和逐分量计算验证。各公式与分量上的同态及另一因子的同态交换，故同构自然。</p><p>若两侧具有相容外侧作用，各分量映射的公式与该作用逐分量交换，故同构保持该作用。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.q20-tensor-preserves-direct-sums">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.tensor-preserves-direct-sums.html#e-imp.q20-tensor-preserves-direct-sums">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.module.html#proofs">模的张量积与标量限制 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.q20-tensor-preserves-direct-sums.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

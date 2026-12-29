@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沿单位圆连续选值及指数周期 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：对数与幂的分支 + 介值定理 + 复指数的极坐标表示与周期 ⟹ 复幂的全局分支。由 def.logarithm-branch 给出的所有幂值，若去心复平面上存在连续分支 F ，令 z=e^it 。比值 F(e^it)e^-iα t 连续，且只取 {e^2π i kα:k∈mathb…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.q22-complex-power.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">imp.q22-complex-power</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.q22-complex-power</code></p>
+  <h1>沿单位圆连续选值及指数周期</h1>
+  <p class="pf-rel big"><a href="../nodes/def.logarithm-branch.html">对数与幂的分支</a> <span class="op">+</span> <a href="../nodes/thm.ivt.html">介值定理</a> <span class="op">+</span> <a href="../nodes/prop.complex-exp-polar.html">复指数的极坐标表示与周期</a> <span class="op">⟹</span> <a href="../nodes/prop.complex-power-global-branch.html">复幂的全局分支</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.logarithm-branch.html">对数与幂的分支</a> <span class="an-en" lang="en">Branches of the logarithm and of powers</span> <code>def.logarithm-branch</code>
+  <div class="an-stm"><p>复对数有无穷多个值，两两差 <span class="mx">$2\pi i$</span> 的<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>倍；把<a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ">虚部</a>限制在 <span class="mx">$(-\pi, \pi]$</span> 就得到主值。幂函数用 <span class="mx">$e^{\alpha \log z}$</span> 定义，挑哪个<a class="pn-xlink" data-xlink="def.branch" href="../nodes/def.branch.html" title="多值函数与分支">对数分支</a>就得到哪个幂分支。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ivt.html">介值定理</a> <span class="an-en" lang="en">Intermediate value theorem</span> <code>thm.ivt</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，<span class="mx">$c$</span> 是介于 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> 之间的<strong>任意</strong><a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>。则存在 <span class="mx">$\xi \in [a, b]$</span> 使</p><div class="mx mx-d">$$f(\xi) = c$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complex-exp-polar.html">复指数的极坐标表示与周期</a> <span class="an-en" lang="en">Polar form and periodicity of the complex exponential</span> <code>prop.complex-exp-polar</code>
+  <div class="an-stm"><p>对<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$x,y$</span> 及 <span class="mx">$z=x+iy$</span>，</p><div class="mx mx-d">$$e^z=e^x(\cos y+i\sin y),\qquad |e^z|=e^x,\qquad e^{z+2\pi i}=e^z.$$</div><p>因此<a class="pn-xlink" data-xlink="def.exp-function" href="../nodes/def.exp-function.html" title="指数函数">指数</a>没有零点，而<a class="pn-xlink" data-xlink="def.trig-function" href="../nodes/def.trig-function.html" title="正弦与余弦">正弦</a>和<a class="pn-xlink" data-xlink="def.trig-function" href="../nodes/def.trig-function.html" title="正弦与余弦">余弦</a>在虚轴上无界。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complex-power-global-branch.html">复幂的全局分支</a> <span class="an-en" lang="en">A complex power has a continuous single-valued branch on the punctured plane if and only if the exponent is an integer</span> <code>prop.complex-power-global-branch</code>
+  <div class="an-stm"><div data-conclusion="prop.complex-power-global-branch"><div lang="zh-CN"><p>设 <span class="mx">$\alpha\in\mathbb C$</span>。按<a class="pn-xlink" data-xlink="def.logarithm-branch" href="../nodes/def.logarithm-branch.html" title="对数与幂的分支">复幂</a>的多值定义，<a class="pn-xlink" data-xlink="def.logarithm-branch" href="../nodes/def.logarithm-branch.html" title="对数与幂的分支"><span class="mx">$z^\alpha$</span></a> 在 <span class="mx">$\mathbb C\setminus\{0\}$</span> 上存在<a class="pn-xlink" data-xlink="def.branch" href="../nodes/def.branch.html" title="多值函数与分支">连续单值分支</a>，当且仅当 <span class="mx">$\alpha\in\mathbb Z$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.complex-power-global-branch"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$\alpha\in\mathbb C$</span>. Under the multivalued definition of complex powers, <a class="pn-xlink" data-xlink="def.logarithm-branch" href="../nodes/def.logarithm-branch.en.html" title="branches of the logarithm and of powers"><span class="mx">$z^\alpha$</span></a> admits a continuous single-valued branch on <span class="mx">$\mathbb C\setminus\{0\}$</span> if and only if <span class="mx">$\alpha\in\mathbb Z$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Continuous selection on the unit circle and periodicity of the exponential</h3><div class="proof" lang="en"><p>Using the values of the power given by <a class="pn-xlink" data-xlink="def.logarithm-branch" href="../nodes/def.logarithm-branch.en.html" title="branches of the logarithm and of powers">branches of the logarithm and of powers</a>, suppose there is a continuous branch <span class="mx">$F$</span> on the punctured complex plane and put <span class="mx">$z=e^{it}$</span>. The ratio <span class="mx">$F(e^{it})e^{-i\alpha t}$</span> is continuous and takes values only in <span class="mx">$\{e^{2\pi i k\alpha}:k\in\mathbb Z\}$</span>, so it is constant. Indeed, if it took two distinct values, its real or imaginary part would take every value in a nondegenerate interval by <a class="pn-xlink" data-xlink="thm.ivt" href="../nodes/thm.ivt.en.html" title="intermediate value theorem">intermediate value theorem</a> (the intermediate value theorem), contradicting countability. Comparing the values at <span class="mx">$t=0,2\pi$</span> gives <span class="mx">$e^{2\pi i\alpha}=1$</span>. The period and modulus formulas in <a class="pn-xlink" data-xlink="prop.complex-exp-polar" href="../nodes/prop.complex-exp-polar.en.html" title="Polar form of the complex exponential">Polar form of the complex exponential</a> then give <span class="mx">$\alpha\in\mathbb Z$</span>. Conversely, integer powers are themselves single-valued and holomorphic.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.logarithm-branch" href="../nodes/def.logarithm-branch.html" title="对数与幂的分支">对数与幂的分支</a> 给出的所有幂值，若去心复平面上存在<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续</a>分支 <span class="mx">$F$</span>，令 <span class="mx">$z=e^{it}$</span>。比值 <span class="mx">$F(e^{it})e^{-i\alpha t}$</span> 连续，且只取 <span class="mx">$\{e^{2\pi i k\alpha}:k\in\mathbb Z\}$</span> 中的值，所以是常数。事实上，若有两个不同值，<a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ">实部</a>或<a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ">虚部</a>由 <a class="pn-xlink" data-xlink="thm.ivt" href="../nodes/thm.ivt.html" title="介值定理">介值定理</a>（<a class="pn-xlink" data-xlink="thm.ivt" href="../nodes/thm.ivt.html" title="介值定理">介值定理</a>）会取遍一段非退化区间，与可数性矛盾。比较 <span class="mx">$t=0,2\pi$</span> 得 <span class="mx">$e^{2\pi i\alpha}=1$</span>，由 <a class="pn-xlink" data-xlink="prop.complex-exp-polar" href="../nodes/prop.complex-exp-polar.html" title="复指数的极坐标表示与周期">复指数的极坐标表示与周期</a> 的周期与模长公式得 <span class="mx">$\alpha\in\mathbb Z$</span>。反之，整数幂本身单值<a class="pn-xlink" data-xlink="def.holomorphic" href="../nodes/def.holomorphic.html" title="全纯函数">全纯</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.q22-complex-power">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.complex-power-global-branch.html#e-imp.q22-complex-power">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.q22-complex-power.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# 阿贝尔层化的正合性　`prop.abelian-sheafification-exact`　·　续页（第 4 页）
+[在星图里打开](../#n=prop.abelian-sheafification-exact)　·　第 1 页 [nodes/prop.abelian-sheafification-exact.md](./prop.abelian-sheafification-exact.md)　·　上一页 [nodes/prop.abelian-sheafification-exact.3.md](./prop.abelian-sheafification-exact.3.md)
+
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.adjoint`](../nodes/def.adjoint.md) 伴随函子：用到了定义 伴随函子　[proofs/dep.ab-sheafification-adjoint.md](../proofs/dep.ab-sheafification-adjoint.md)
+- [`def.exact-functor`](../nodes/def.exact-functor.md) 正合函子：用到了定义 正合函子　[proofs/dep.ab-sheafification-exact-functor.md](../proofs/dep.ab-sheafification-exact-functor.md)
+
+> 续见 [nodes/prop.abelian-sheafification-exact.5.md](./prop.abelian-sheafification-exact.5.md)

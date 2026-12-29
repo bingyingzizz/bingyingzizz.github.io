@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="lem.tukey">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tukey 引理（Tukey's Lemma / Teichmüller–Tukey） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A 是具有有限特征的非空集合族，则 (A, ⊆ ) 有极大元。 即：存在 A ∈ A ，使得不存在 B ∈ A 满足 A ⊂ B 。 给定向量空间中的线性无关集 S ，要把它扩充成极大线性无关集，可考虑所有使 S∪ T 线性无关的子集 T⊆ V 所成的族 mathcal A 。 该族含空集，并有有限特征，因为… · English: Tukey's Lemma / Teichmüller–Tukey">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.tukey.html">
+<link rel="alternate" type="text/markdown" href="lem.tukey.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="lem.tukey.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="lem.tukey.en.html">
+<link rel="alternate" hreflang="zh-CN" href="lem.tukey.html">
+<link rel="alternate" hreflang="x-default" href="lem.tukey.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Tukey 引理（Tukey's Lemma / Teichmüller–Tukey） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A 是具有有限特征的非空集合族，则 (A, ⊆ ) 有极大元。 即：存在 A ∈ A ，使得不存在 B ∈ A 满足 A ⊂ B 。 给定向量空间中的线性无关集 S ，要把它扩充成极大线性无关集，可考虑所有使 S∪ T 线性无关的子集 T⊆ V 所成的族 mathcal A 。 该族含空集，并有有限特征，因为… · English: Tukey's Lemma / Teichmüller–Tukey">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.tukey.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2FA96B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.tukey.html#concept","name":"Tukey 引理","alternateName":"Tukey's Lemma / Teichmüller–Tukey","description":"设 A 是具有有限特征的非空集合族，则 (A, ⊆ ) 有极大元。 即：存在 A ∈ A ，使得不存在 B ∈ A 满足 A ⊂ B 。 给定向量空间中的线性无关集 S ，要把它扩充成极大线性无关集，可考虑所有使 S∪ T 线性无关的子集 T⊆ V 所成的族 mathcal A 。 该族含空集，并有有限特征，因为…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.tukey.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"ZFC, 等价命题, 有限特征"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"序理论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#order-theory"},{"@type":"ListItem","position":3,"name":"选择原理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/order.choice.html"},{"@type":"ListItem","position":4,"name":"Tukey 引理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/lem.tukey.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#2FA96B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#order-theory">序理论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/order.choice.html">选择原理</a><span class="sep">›</span><span aria-current="page">Tukey 引理</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="lem.tukey.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Tukey 引理</h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=lem.tukey">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="lem.tukey.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Tukey 引理（Tukey&#39;s Lemma / Teichmüller–Tukey）</p>
+    <ul class="facts"><li>引理</li><li>依赖深度 layer 7</li><li>序理论</li><li>选择原理</li></ul>
+    <p class="idline"><code>lem.tukey</code> · ZFC · 等价命题 · 有限特征</p>
+    <p class="aka"><span class="aka-k">又称</span>Tukey 引理<span class="aka-s">·</span>Tukey<span class="aka-s">·</span>图基引理<span class="aka-s">·</span>图基</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\mathcal{A}$</span> 是<strong>具有<a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a>的非空集合族</strong>，则 <span class="mx" data-mg-linked-tex="(\mathcal{A}, \href{def.subset.html}{\subseteq} )" data-mg-part-links="[{&quot;href&quot;:&quot;def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$(\mathcal{A}, \subseteq )$</span> 有<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">极大元</a>。</p><p>即：存在 <span class="mx">$A \in \mathcal{A}$</span>，使得不存在 <span class="mx">$B \in \mathcal{A}$</span> 满足 <a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$A \subset B$</span></a>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>给定<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>中的线性无关集 <span class="mx">$S$</span>，要把它扩充成极大线性无关集，可考虑所有使 <span class="mx">$S\cup T$</span> <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$T\subseteq V$</span> 所成的族 <span class="mx">$\mathcal A$</span>。 该族含<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>，并有<a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a>，因为每个线性相关关系只用有限多个向量。若 <span class="mx">$T$</span> 是其中的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">极大元</a>，则 <span class="mx">$S\cup T$</span> 为所求。直接要求每个候选集都包含 <span class="mx">$S$</span>，在 <span class="mx">$S$</span> 非空时会失去对取子集的封闭性。</p><p>极大线性无关集就是基，完整的结论见 <a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$\mathcal{A}$</span> be a <strong>non-empty family of sets with finite character</strong>. Then <span class="mx" data-mg-linked-tex="(\mathcal{A}, \href{def.subset.en.html}{\subseteq} )" data-mg-part-links="[{&quot;href&quot;:&quot;def.subset.en.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$(\mathcal{A}, \subseteq )$</span> has a maximal element.</p><p>That is, there is <span class="mx">$A \in \mathcal{A}$</span> such that no <span class="mx">$B \in \mathcal{A}$</span> satisfies <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset"><span class="mx">$A \subset B$</span></a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Given a <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.en.html" title="Linear independence">linearly independent</a> set <span class="mx">$S$</span> in a <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a>, to extend it to a maximal linearly independent set, consider the family of all <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subsets</a> for which <span class="mx">$S\cup T$</span> is linearly independent, denoting the subsets by <span class="mx">$T\subseteq V$</span> and the family by <span class="mx">$\mathcal A$</span>.</p><p>This family contains the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> and has finite character, since every linear dependence relation involves only finitely many vectors. If <span class="mx">$T$</span> is a maximal element of the family, then <span class="mx">$S\cup T$</span> is the desired set. Requiring each candidate set to contain <span class="mx">$S$</span> directly would destroy closure under taking subsets when <span class="mx">$S$</span> is nonempty.</p><p>A maximal linearly independent set is a basis; see <a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.en.html" title="every vector space has a basis">every vector space has a basis</a> for the full result.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">等价 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="equivalence" id="e-eq.hausdorff-tukey">
+  <div class="edge-line"><span class="edge-head">本页 <span class="sym">⟺</span> <a href="thm.hausdorff.html">Hausdorff 极大原理</a></span><span class="kind">等价</span><a class="edge-perma" href="../proofs/eq.hausdorff-tukey.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Hausdorff 极大原理 <span class="mx">$\iff$</span> Tukey 引理</div>
+  <div class="proof"><div class="proof-label">Hausdorff 极大原理 ⇒ Tukey 引理</div><p>设 <span class="mx">$\mathcal{A}$</span> 是具有<a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a>的非空集合族。</p><p>把 <a class="pn-xlink" data-xlink="thm.hausdorff" href="thm.hausdorff.html" title="Hausdorff 极大原理">Hausdorff 极大原理</a> 用在<a class="pn-xlink" data-xlink="def.poset" href="def.poset.html" title="偏序集">偏序集</a> <span class="mx">$(\mathcal{A}, \subseteq )$</span> 上，得到 <span class="mx">$\mathcal{A}$</span> 的一个<strong><a class="pn-xlink" data-xlink="thm.hausdorff" href="thm.hausdorff.html" title="Hausdorff 极大原理">极大链</a></strong> <span class="mx">$\mathcal{C}$</span>（即 <span class="mx">$\mathcal{A}$</span> 中一族在 <a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$\subseteq$</span></a> 下两两<a class="pn-xlink" data-xlink="def.poset" href="def.poset.html" title="偏序集">可比</a>较、且不能再扩大成员的子族）。</p><p>令</p><div class="mx mx-d">$$U = \bigcup \{ A : A \in \mathcal{C} \}$$</div><ol><li value="1"><strong><span class="mx">$U \in \mathcal{A}$</span></strong>：<span class="mx">$\mathcal A$</span> 非空且有有限特征，<span class="mx">$\mathcal C$</span> 是其中按包含关系成<a class="pn-xlink" data-xlink="def.chain" href="def.chain.html" title="链">链</a>的子族，故由 <a class="pn-xlink" data-xlink="prop.finite-character-union" href="prop.finite-character-union.html" title="有限特征族对取子集与链并封闭">有限特征族对取子集与链并封闭</a> 即得。</li><li value="2"><strong><span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">极大元</a></strong>：若存在 <span class="mx">$B \in \mathcal{A}$</span> 使 <span class="mx">$U \subset B$</span>，则 <span class="mx">$\mathcal{C} \cup \{B\}$</span> 仍是 <span class="mx">$\subseteq$</span>链（每个 <span class="mx">$A \in \mathcal{C}$</span> 满足 <span class="mx">$A \subseteq U \subseteq B$</span>），且 <span class="mx">$B$</span> 不在原链中，因为原链成员都包含于 <span class="mx">$U$</span>，故与 <span class="mx">$\mathcal{C}$</span> 的极大性矛盾。</li></ol><p>故 <span class="mx">$U$</span> 是 <span class="mx">$(\mathcal{A}, \subseteq )$</span> 的极大元。∎</p></div><div class="proof"><div class="proof-label">Tukey 引理 ⇒ Hausdorff 极大原理</div><p>设 <span class="mx">$(P, \preceq )$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="def.poset.html" title="偏序集">偏序集</a>，<span class="mx">$C_{0} \subseteq P$</span> 是<a class="pn-xlink" data-xlink="def.chain" href="def.chain.html" title="链">链</a>。令 <span class="mx">$\mathcal{C}_{0}$</span> 为使 <span class="mx">$C \cup C_{0}$</span> 是链的全体 <span class="mx">$C \subseteq P$</span>。</p><ol><li value="1"><strong><span class="mx">$\mathcal{C}_{0}$</span> 具有<a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a></strong>：若 <span class="mx">$X$</span> 不含于 <span class="mx">$P$</span>，则其中某个单点<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>也不含于 <span class="mx">$P$</span>，两侧同假。按 <a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a> 检验其余情形，设 <span class="mx">$X\subseteq P$</span>。<span class="mx">$X \cup C_{0}$</span> 是链 <span class="mx">$\iff$</span> <span class="mx">$X \cup C_{0}$</span> 中任两元素<a class="pn-xlink" data-xlink="def.poset" href="def.poset.html" title="偏序集">可比</a>。<span class="mx">$C_{0}$</span> 内部已可比，故这等价于：<span class="mx">$X$</span> 中任两元素可比，且 <span class="mx">$X$</span> 的每个元素与 <span class="mx">$C_{0}$</span> 的每个元素可比。每一条只涉及 <span class="mx">$X$</span> 的至多两个元素，所以它等价于 <span class="mx">$X$</span> 的每个有限子集 <span class="mx">$F$</span> 都使 <span class="mx">$F \cup C_{0}$</span> 为链，即每个有限子集属于 <span class="mx">$\mathcal{C}_{0}$</span>。</li></ol><ol><li value="2"><span class="mx">$\mathcal{C}_{0}$</span> 非空（<span class="mx">$\emptyset \cup C_{0} = C_{0}$</span> 是链）。由 <a class="pn-xlink" data-xlink="lem.tukey" href="lem.tukey.html" title="Tukey 引理">Tukey 引理</a>，<span class="mx">$\mathcal{C}_{0}$</span> 有<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">极大元</a> <span class="mx">$M$</span>。</li></ol><ol><li value="3"><strong><span class="mx">$M \supseteq C_{0}$</span></strong>：<span class="mx">$(M \cup C_{0}) \cup C_{0} = M \cup C_{0}$</span> 是链，故 <span class="mx">$M \cup C_{0} \in \mathcal{C}_{0}$</span>，由极大性 <span class="mx">$M \cup C_{0} = M$</span>。</li></ol><ol><li value="4"><strong><span class="mx">$M$</span> 是 <span class="mx">$P$</span> 的<a class="pn-xlink" data-xlink="thm.hausdorff" href="thm.hausdorff.html" title="Hausdorff 极大原理">极大链</a></strong>：<span class="mx">$M = M \cup C_{0}$</span> 是链。若链 <span class="mx">$M^{\prime} \supset M$</span>，则 <span class="mx">$M^{\prime} \supseteq C_{0}$</span>，<span class="mx">$M^{\prime} \cup C_{0} = M^{\prime}$</span> 是链，故 <span class="mx">$M^{\prime} \in \mathcal{C}_{0}$</span>，与 <span class="mx">$M$</span> 的极大性矛盾。于是 <span class="mx">$M$</span> 是包含 <span class="mx">$C_{0}$</span> 的极大链，这就是 Hausdorff 极大原理。∎</li></ol></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="thm.hausdorff" href="thm.hausdorff.html" title="Hausdorff 极大原理">极大链</a>的并给出<a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a>族中的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">极大元</a>。反向应用时，要对所有能与给定<a class="pn-xlink" data-xlink="def.chain" href="def.chain.html" title="链">链</a>合成链的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>检验有限特征。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.bound-to-tukey">
+  <div class="edge-line"><span class="edge-head"><a href="def.bound.html">界与确界</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论断言 <span class="mx">$(\mathcal A,\subseteq)$</span> 有极大元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.tukey-finchar">
+  <div class="edge-line"><span class="edge-head"><a href="def.finchar.html">有限特征</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Tukey 引理要求集合族非空且具有<a class="pn-xlink" data-xlink="def.finchar" href="def.finchar.html" title="有限特征">有限特征</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Tukey (1940)</li><li>R. E. Hodel, Restricted versions of the Tukey–Teichmüller Theorem that are equivalent to the Boolean Prime Ideal Theorem, §1, p. 2, TT (weak form)</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">选择公理等价于什么</span><span class="also">也看 <a href="ax.choice.html">选择公理</a>、<a href="thm.wellordering.html">良序定理</a>、<a href="lem.zorn.html">Zorn 引理</a>、<a href="thm.hausdorff.html">Hausdorff 极大原理</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">13 个</span></h2><ul class="sibs"><li><a href="def.dependent-choice.html">依赖选择原理</a><span class="lay">layer 3</span></li><li><a href="def.choicefn.html">选择函数</a><span class="lay">layer 4</span></li><li><a href="def.countable-choice.html">可数选择公理</a><span class="lay">layer 4</span></li><li><a href="ax.choice.html">选择公理</a><span class="lay">layer 7</span></li><li><a href="lem.zorn.html">Zorn 引理</a><span class="lay">layer 7</span></li><li><a href="prop.dependent-choice-implies-countable-choice.html">依赖选择推出可数选择</a><span class="lay">layer 7</span></li><li><a href="prop.finite-choice.html">有限选择无需选择公理</a><span class="lay">layer 7</span></li><li><a href="thm.hausdorff.html">Hausdorff 极大原理</a><span class="lay">layer 7</span></li><li><a href="thm.wellordering.html">良序定理</a><span class="lay">layer 7</span></li><li><a href="prop.choice-forms.html">选择公理的积与横截集形式</a><span class="lay">layer 8</span></li><li><a href="prop.choice-implies-countable-choice.html">选择公理推出可数选择</a><span class="lay">layer 8</span></li><li><a href="prop.choice-implies-dc.html">选择公理推出依赖选择</a><span class="lay">layer 8</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=lem.tukey">在星图里打开「Tukey 引理」</a>　·　
+      <a href="../browse/order.choice.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="lem.tukey.md">Markdown 原文</a>　·　
+      <a href="lem.tukey.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>lem.tukey</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

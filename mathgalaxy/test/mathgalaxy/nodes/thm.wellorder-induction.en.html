@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Principle of transfinite induction on well-ordered sets · MathGalaxy</title>
+<meta name="description" content="Let (W,≼) be a well-ordered set and write W&lt;w={v∈ W:v≺ w} . If S⊆ W and every w∈ W satisfies W&lt;w⊆ S⟹ w∈ S, then S=W .">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.wellorder-induction.en.html">
+<link rel="alternate" hreflang="zh-CN" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.wellorder-induction.html">
+<link rel="alternate" hreflang="en" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.wellorder-induction.en.html">
+<link rel="alternate" hreflang="x-default" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.wellorder-induction.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MathGalaxy">
+<meta property="og:title" content="Principle of transfinite induction on well-ordered sets">
+<meta property="og:description" content="Let (W,≼) be a well-ordered set and write W&lt;w={v∈ W:v≺ w} . If S⊆ W and every w∈ W satisfies W&lt;w⊆ S⟹ w∈ S, then S=W .">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.wellorder-induction.en.html">
+<meta property="og:locale" content="en">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4F7CF5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.wellorder-induction.en.html#concept","name":"Principle of transfinite induction on well-ordered sets","alternateName":"良序集上的超限归纳","description":"Let (W,≼) be a well-ordered set and write W<w={v∈ W:v≺ w} . If S⊆ W and every w∈ W satisfies W<w⊆ S⟹ w∈ S, then S=W .","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.wellorder-induction.en.html","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"超限归纳, 良序, ZF"}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#4F7CF5">
+
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path">
+  <a href="../en/">MathGalaxy</a><span class="sep">›</span>
+  <a href="../all.html">All concepts</a><span class="sep">›</span>
+  <a href="../browse/#set-theory">Set Theory</a><span class="sep">›</span>
+  <a href="../browse/set.ordinal.html">Ordinals and Transfinite Recursion</a><span class="sep">›</span>
+  <span aria-current="page">Principle of transfinite induction on well-ordered sets</span>
+  </span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><a class="ls-item" href="thm.wellorder-induction.html" hreflang="zh-CN" lang="zh-CN" data-lang-go="zh">中文</a><span class="ls-sep" aria-hidden="true">/</span><span class="ls-item" aria-current="true" lang="en">EN</span></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Principle of transfinite induction on well-ordered sets<span class="en" lang="zh-CN">良序集上的超限归纳</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.wellorder-induction">Open in the map <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.wellorder-induction.html" hreflang="zh-CN" lang="zh-CN">中文完整页</a>
+      <a class="np-alt" href="../en/">All English entries</a>
+    </p>
+    <ul class="facts">
+      <li>Theorem</li>
+      <li>layer 8</li>
+      <li>Set Theory</li>
+      <li>Ordinals and Transfinite Recursion</li>
+    </ul>
+    <p class="idline"><code>thm.wellorder-induction</code> · ZF</p>
+    <p class="status-note">Machine-drafted and pending author review. The Chinese text is authoritative.</p>
+  </header>
+
+  
+  <section class="sec statement"><h2>Statement</h2><p>Let <span class="mx">$(W,\preceq)$</span> be a well-ordered set and write <span class="mx">$W_{&lt;w}=\{v\in W:v\prec w\}$</span>. If <span class="mx">$S\subseteq W$</span> and every <span class="mx">$w\in W$</span> satisfies</p><div class="mx mx-d">$$W_{&lt;w}\subseteq S\implies w\in S,$$</div><p>then <span class="mx">$S=W$</span>.</p></section>
+  <section class="sec notes"><h2>Notes</h2><p>The conclusion also holds for the empty well-ordered set. If <span class="mx">$w$</span> is the least element, its preceding segment is empty, so the induction condition immediately requires <span class="mx">$w\in S$</span>. Applying this principle to the successor of each ordinal yields induction over all ordinals as in <a class="pn-xlink" data-xlink="thm.ordinal-induction" href="thm.ordinal-induction.en.html" title="Transfinite induction on ordinals">Transfinite induction on ordinals</a>.</p></section>
+
+
+
+  <section class="rel-sec"><h2>Relations and proofs</h2><details class="edge" id="e-imp.wellorder-induction"><summary>implication · well-order ⇒ Principle of transfinite induction on well-ordered sets</summary><p><a href="def.wellorder.en.html">well-order</a> ⇒ <a href="thm.wellorder-induction.en.html">Principle of transfinite induction on well-ordered sets</a></p><div data-conclusion="thm.wellorder-induction"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$(W,\preceq)$</span> be a well-ordered set and write <span class="mx">$W_{&lt;w}=\{v\in W:v\prec w\}$</span>. If <span class="mx">$S\subseteq W$</span> and every <span class="mx">$w\in W$</span> satisfies</p><div class="mx mx-d">$$W_{&lt;w}\subseteq S\implies w\in S,$$</div><p>then <span class="mx">$S=W$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Taking the least counterexample</h3><div class="proof" lang="en"><p>If <span class="mx">$W\setminus S$</span> is nonempty, its least element <span class="mx">$w$</span> satisfies <span class="mx">$W_{&lt;w}\subseteq S$</span>. The hypothesis then gives <span class="mx">$w\in S$</span>, a contradiction.</p></div><a href="../proofs/imp.wellorder-induction.html#english">Proof page</a></details><details class="edge" id="e-dep.q04-wellorder-induction"><summary>definition · well-order used by Principle of transfinite induction on well-ordered sets</summary><p><a href="def.wellorder.en.html">well-order</a> used by <a href="thm.wellorder-induction.en.html">Principle of transfinite induction on well-ordered sets</a></p><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><div class="proof" lang="en"><p>Every nonempty set of counterexamples has a least element, which gives the induction argument.</p></div></details><details class="edge" id="e-dep.q04-initial-induction"><summary>definition · Initial segments of well-ordered sets used by Principle of transfinite induction on well-ordered sets</summary><p><a href="def.initial-segment.en.html">Initial segments of well-ordered sets</a> used by <a href="thm.wellorder-induction.en.html">Principle of transfinite induction on well-ordered sets</a></p><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><div class="proof" lang="en"><p>The induction hypothesis requires the entire initial segment preceding the current point to lie in the <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset">subset</a> under consideration.</p></div></details><details class="edge" id="e-imp.ordinal-induction"><summary>implication · Principle of transfinite induction on well-ordered sets + Elements and transitive subsets of ordinals + Successors, suprema, and classification of ordinals + separation schema ⇒ Transfinite induction on ordinals: zero, successor, and limit steps</summary><p><a href="thm.wellorder-induction.en.html">Principle of transfinite induction on well-ordered sets</a> + <a href="lem.ordinal-elements.en.html">Elements and transitive subsets of ordinals</a> + <a href="prop.ordinal-successor-limit.en.html">Successors, suprema, and classification of ordinals</a> + <a href="ax.sep.en.html">separation schema</a> ⇒ <a href="thm.ordinal-induction.en.html">Transfinite induction on ordinals: zero, successor, and limit steps</a></p><div data-conclusion="thm.ordinal-induction"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$P(\alpha)$</span> be a property of an ordinal <span class="mx">$\alpha$</span> expressed by a formula, possibly with fixed set parameters.</p><ol><li value="1">Suppose that for every ordinal <span class="mx">$\alpha$</span>, if all <span class="mx">$\beta&lt;\alpha$</span> satisfy <span class="mx">$P$</span>, then <span class="mx">$P(\alpha)$</span> holds. Then every ordinal satisfies <span class="mx">$P$</span>.</li><li value="2">If the following three conditions hold, then every ordinal satisfies <span class="mx">$P$</span>:</li></ol><ul><li><span class="mx">$P(0)$</span> holds.</li><li>For every ordinal <span class="mx">$\alpha$</span>, <span class="mx">$P(\alpha)$</span> implies <a class="pn-xlink" data-xlink="def.limit-ordinal" href="def.limit-ordinal.en.html" title="successor and limit ordinals"><span class="mx">$P(\alpha+1)$</span></a>.</li><li>For every limit ordinal <span class="mx">$\lambda$</span>, if all <span class="mx">$\alpha&lt;\lambda$</span> satisfy <span class="mx">$P$</span>, then <span class="mx">$P(\lambda)$</span> holds.</li></ul><p>When an ordinal <span class="mx">$\kappa$</span> is fixed, if the preceding conditions are verified only for ordinals not exceeding <span class="mx">$\kappa$</span>, then all ordinals not exceeding <span class="mx">$\kappa$</span> satisfy <span class="mx">$P$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Induction on <span class="mx">$\alpha+1$</span> followed by a case split into the three kinds of ordinals</h3><div class="proof" lang="en"><p><strong>Part 1.</strong> Assume the condition holds and take an arbitrary ordinal <span class="mx">$\alpha$</span>. By <a class="pn-xlink" data-xlink="prop.ordinal-successor-limit" href="prop.ordinal-successor-limit.en.html" title="Ordinal successors, suprema, and classification">Ordinal successors, suprema, and classification</a>, <a class="pn-xlink" data-xlink="def.limit-ordinal" href="def.limit-ordinal.en.html" title="successor and limit ordinals"><span class="mx">$\alpha+1$</span></a> is an ordinal, and membership strictly well-orders it. By <a class="pn-xlink" data-xlink="ax.sep" href="ax.sep.en.html" title="separation schema">separation schema</a>, form</p><div class="mx mx-d">$$S=\{\beta\in\alpha+1:P(\beta)\}.$$</div><p>Suppose <span class="mx">$\beta\in\alpha+1$</span>, and that all elements of <span class="mx">$\alpha+1$</span> preceding <span class="mx">$\beta$</span> belong to <span class="mx">$S$</span>. By <a class="pn-xlink" data-xlink="lem.ordinal-elements" href="lem.ordinal-elements.en.html" title="Ordinal elements and transitive subsets">Ordinal elements and transitive subsets</a>, these elements are precisely all <span class="mx">$\gamma&lt;\beta$</span>. The hypothesis yields <span class="mx">$P(\beta)$</span>, that is, <span class="mx">$\beta\in S$</span>. Apply to the well-ordered set <span class="mx">$\alpha+1$</span> the transfinite induction principle in <a class="pn-xlink" data-xlink="thm.wellorder-induction" href="thm.wellorder-induction.en.html" title="Transfinite induction on well-ordered sets">Transfinite induction on well-ordered sets</a> to obtain <span class="mx">$S=\alpha+1$</span>. In particular, <span class="mx">$P(\alpha)$</span> holds.</p><p><strong>Part 2.</strong> Verify the condition in part 1. Suppose all <span class="mx">$\beta&lt;\alpha$</span> satisfy <span class="mx">$P$</span>. By <a class="pn-xlink" data-xlink="prop.ordinal-successor-limit" href="prop.ordinal-successor-limit.en.html" title="Ordinal successors, suprema, and classification">Ordinal successors, suprema, and classification</a>, <span class="mx">$\alpha$</span> is of exactly one of the three types. If <span class="mx">$\alpha=0$</span>, use the first step. If <span class="mx">$\alpha=\beta+1$</span>, then <span class="mx">$\beta&lt;\alpha$</span>, hence <span class="mx">$P(\beta)$</span> holds; by the successor step we obtain <span class="mx">$P(\alpha)$</span>. If <span class="mx">$\alpha$</span> is a limit ordinal, use the limit step. In all three cases we obtain <span class="mx">$P(\alpha)$</span>.</p><p><strong>The case of ordinals not exceeding <span class="mx">$\kappa$</span>.</strong> Let <span class="mx">$Q(\alpha)$</span> mean “if <span class="mx">$\alpha\le\kappa$</span>, then <span class="mx">$P(\alpha)$</span>.” When <span class="mx">$\alpha\le\kappa$</span>, all <span class="mx">$\beta&lt;\alpha$</span> also satisfy <span class="mx">$\beta\le\kappa$</span>. Thus, as long as for ordinals not exceeding <span class="mx">$\kappa$</span> the conditions for <span class="mx">$P$</span> are verified, <span class="mx">$Q$</span> satisfies the same conditions for all ordinals. The preceding two parts then yield the conclusion. ∎</p></div><a href="../proofs/imp.ordinal-induction.html#english">Proof page</a></details></section>
+  <section class="rel-sec sib-sec"><h2>Same cluster <span class="n">11</span></h2><ul class="sibs"><li><a href="def.ordinal.html" hreflang="zh-CN">ordinal</a></li><li><a href="def.limit-ordinal.html" hreflang="zh-CN">Successor and limit ordinals</a></li><li><a href="lem.ordinal-elements.html" hreflang="zh-CN">Elements and transitive subsets of ordinals</a></li><li><a href="thm.recursion-wellorder.html" hreflang="zh-CN">transfinite recursion</a></li><li><a href="thm.ordinal-trichotomy.html" hreflang="zh-CN">ordinals are comparable</a></li><li><a href="prop.ordinal-successor-limit.html" hreflang="zh-CN">Successors, suprema, and classification of ordinals</a></li><li><a href="thm.burali-forti.html" hreflang="zh-CN">Burali-Forti</a></li><li><a href="thm.wellorder-ordinal.html" hreflang="zh-CN">order type</a></li><li><a href="thm.ordinal-induction.html" hreflang="zh-CN">Transfinite induction on ordinals: zero, successor, and limit steps</a></li><li><a href="thm.wellorder-comparison.html" hreflang="zh-CN">Comparison theorem for well-ordered sets</a></li></ul></section>
+
+  <section class="sec jump">
+    <h2>Continue</h2>
+    <p>
+      <a href="../#n=thm.wellorder-induction">Open in the map</a>　·　
+      <a href="thm.wellorder-induction.html" hreflang="zh-CN">Full entry in Chinese</a>　·　
+      <a href="../all.html">All 3433 concepts</a>　·　
+      <a href="../en/">English overview</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
+     <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
+</footer>
+
+</body>
+</html>

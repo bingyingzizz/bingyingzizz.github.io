@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>以下几条等价 —— 绝对连续、是 L^{1} 函数的积分、导数的积分还原（fundamental theorem of calculus） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设有限实数 a≤ b ， F:[a,b]→mathbb C 。下列三条等价。若 a=b ，三条均自动成立；否则导数在内点讨论、端点不影响积分。 (a) F 在 [a,b] 上绝对连续。 (b) 存在 f∈ L^1([a,b]) ，使得对每个 x∈[a,b] 都有 F(x)-F(a)=∫a^x f(t) dt 。… · English: fundamental theorem of calculus">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.ftc-lebesgue.html">
+<link rel="alternate" type="text/markdown" href="thm.ftc-lebesgue.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.ftc-lebesgue.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.ftc-lebesgue.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.ftc-lebesgue.html">
+<link rel="alternate" hreflang="x-default" href="thm.ftc-lebesgue.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="以下几条等价 —— 绝对连续、是 L^{1} 函数的积分、导数的积分还原（fundamental theorem of calculus） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设有限实数 a≤ b ， F:[a,b]→mathbb C 。下列三条等价。若 a=b ，三条均自动成立；否则导数在内点讨论、端点不影响积分。 (a) F 在 [a,b] 上绝对连续。 (b) 存在 f∈ L^1([a,b]) ，使得对每个 x∈[a,b] 都有 F(x)-F(a)=∫a^x f(t) dt 。… · English: fundamental theorem of calculus">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.ftc-lebesgue.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.ftc-lebesgue.html#concept","name":"微积分基本定理（Lebesgue 版）","alternateName":"fundamental theorem of calculus","description":"设有限实数 a≤ b ， F:[a,b]→mathbb C 。下列三条等价。若 a=b ，三条均自动成立；否则导数在内点讨论、端点不影响积分。 (a) F 在 [a,b] 上绝对连续。 (b) 存在 f∈ L^1([a,b]) ，使得对每个 x∈[a,b] 都有 F(x)-F(a)=∫a^x f(t) dt 。…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.ftc-lebesgue.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 微积分基本定理, AC, NCT"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"有界变差与绝对连续","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.bv.html"},{"@type":"ListItem","position":4,"name":"微积分基本定理（Lebesgue 版）","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.ftc-lebesgue.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.bv.html">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">微积分基本定理（Lebesgue 版）</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.ftc-lebesgue.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>微积分基本定理（Lebesgue 版）<span class="en" lang="en">fundamental theorem of calculus</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.ftc-lebesgue">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.ftc-lebesgue.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">以下几条等价 —— 绝对连续、是 <span class="mx">$L^{1}$</span> 函数的积分、导数的积分还原</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 41</li><li>实变函数</li><li>数学分析</li><li>有界变差与绝对连续</li></ul>
+    <p class="idline"><code>thm.ftc-lebesgue</code> · 定理 · 微积分基本定理 · AC · NCT</p>
+    <p class="aka"><span class="aka-k">又称</span>微积分基本定理<span class="aka-s">·</span>FTC<span class="aka-s">·</span>fundamental theorem of calculus<span class="aka-s">·</span>Newton-Leibniz 定理<span class="aka-s">·</span>牛顿-莱布尼茨</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设有限<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$a\le b$</span>，<span class="mx">$F:[a,b]\to\mathbb C$</span>。下列三条等价。若 <span class="mx">$a=b$</span>，三条均自动成立；否则<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>在内点讨论、端点不影响积分。</p><p><strong>(a)</strong> <span class="mx">$F$</span> 在 <a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间"><span class="mx">$[a,b]$</span></a> 上<a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.html" title="绝对连续函数">绝对连续</a>。</p><p><strong>(b)</strong> 存在 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f\in L^1([a,b])$</span></a>，使得对每个 <span class="mx">$x\in[a,b]$</span> 都有 <span class="mx">$F(x)-F(a)=\int_a^x f(t)\,dt$</span>。</p><p><strong>(c)</strong> <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a><a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>，<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$F'\in L^1([a,b])$</span></a>，且对每个 <span class="mx">$x\in[a,b]$</span> 都有 <span class="mx">$F(x)-F(a)=\int_a^x F'(t)\,dt$</span>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>积分恒等式要求逐点成立。例如把零函数在一个内点改为一，<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>仍<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>为零，积分恒等式只在该点失效，函数却已不连续。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$a\le b$</span> be finite <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real numbers</a> and let <span class="mx">$F:[a,b]\to\mathbb C$</span>. The following three conditions are equivalent. If <span class="mx">$a=b$</span>, all three hold automatically; otherwise, <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.en.html" title="derivative">derivatives</a> are considered at interior points, and the endpoints do not affect the integral.</p><p><strong>(a)</strong> <span class="mx">$F$</span> is <a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.en.html" title="absolutely continuous function">absolutely continuous</a> on <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval"><span class="mx">$[a,b]$</span></a>.</p><p><strong>(b)</strong> There exists <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable"><span class="mx">$f\in L^1([a,b])$</span></a> such that for every <span class="mx">$x\in[a,b]$</span>, <span class="mx">$F(x)-F(a)=\int_a^x f(t)\,dt$</span>.</p><p><strong>(c)</strong> <span class="mx">$F$</span> is <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.en.html" title="derivative">differentiable</a> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.en.html" title="almost everywhere">almost everywhere</a>, <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable"><span class="mx">$F'\in L^1([a,b])$</span></a>, and for every <span class="mx">$x\in[a,b]$</span>, <span class="mx">$F(x)-F(a)=\int_a^x F'(t)\,dt$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The integral identity must hold pointwise. For example, change the zero function to one at a single interior point. Its derivative is still zero <a class="pn-xlink" data-xlink="def.ae" href="def.ae.en.html" title="almost everywhere">almost everywhere</a> and the integral identity fails only at that point, yet the function is now discontinuous.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ftc">
+  <div class="edge-line"><span class="edge-head"><a href="lem.ac-subset-bv.html">绝对连续蕴含有界变差</a>、<a href="prop.bv-extension.html">有界变差函数的限制与常值延拓</a>、<a href="prop.integral-abs-ineq.html">积分绝对值不等式</a>、<a href="prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a>、<a href="prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a>、<a href="cor.ac-integral-continuity.html">积分的绝对连续性</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.ftc.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">常值延拓与测度的密度，反向用积分绝对连续性</div>
+<div data-conclusion="thm.ftc-lebesgue"><strong>结论</strong><div lang="zh-CN"><p>设有限<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$a\le b$</span>，<span class="mx">$F:[a,b]\to\mathbb C$</span>。下列三条等价。若 <span class="mx">$a=b$</span>，三条均自动成立；否则<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>在内点讨论、端点不影响积分。</p><p><strong>(a)</strong> <span class="mx">$F$</span> 在 <a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间"><span class="mx">$[a,b]$</span></a> 上<a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.html" title="绝对连续函数">绝对连续</a>。</p><p><strong>(b)</strong> 存在 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f\in L^1([a,b])$</span></a>，使得对每个 <span class="mx">$x\in[a,b]$</span> 都有 <span class="mx">$F(x)-F(a)=\int_a^x f(t)\,dt$</span>。</p><p><strong>(c)</strong> <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a><a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>，<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$F'\in L^1([a,b])$</span></a>，且对每个 <span class="mx">$x\in[a,b]$</span> 都有 <span class="mx">$F(x)-F(a)=\int_a^x F'(t)\,dt$</span>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$a=b$</span>，<a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.html" title="绝对连续函数">绝对连续</a>条件是空条件，取 <span class="mx">$f=0$</span>，所有积分均为零，<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>条件也按零测度区间的约定自动成立。以下设 <span class="mx">$a&lt;b$</span>。</p><p><strong>(a) 推出 (c)</strong>。将 <span class="mx">$F-F(a)$</span> 在两端以端点值常数延拓为 <span class="mx">$H$</span>。任意有限不交区间族截到 <a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间"><span class="mx">$[a,b]$</span></a> 后总长不增，非退化的部分仍有不交的内部，增量不变，故 <span class="mx">$H$</span> 绝对连续。由<a class="pn-xlink" data-xlink="lem.ac-subset-bv" href="lem.ac-subset-bv.html" title="绝对连续蕴含有界变差">紧区间上的变差引理</a>及<a class="pn-xlink" data-xlink="prop.bv-extension" href="prop.bv-extension.html" title="有界变差函数的限制与常值延拓">有界变差函数的限制与常值延拓命题</a>，<span class="mx">$H$</span> <a class="pn-xlink" data-xlink="def.bounded-variation" href="def.bounded-variation.html" title="有界变差函数">有界变差</a>。它<a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">连续</a>且在负无穷处的极限为零，故 <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数"><span class="mx">$H\in NBV$</span></a>。由 <a class="pn-xlink" data-xlink="prop.ac-iff-measure-ac" href="prop.ac-iff-measure-ac.html" title="函数绝对连续 ⟺ 测度绝对连续">函数绝对连续 ⟺ 测度绝对连续</a>， <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续"><span class="mx">$\mu_H\ll m$</span></a>，由<a class="pn-xlink" data-xlink="prop.nbv-derivative" href="prop.nbv-derivative.html" title="规范有界变差函数的导数与测度的关系">归一化有界变差函数的导数命题</a>，<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$H'\in L^1$</span></a> 且 <a class="pn-xlink" data-xlink="prop.nbv-derivative" href="prop.nbv-derivative.html" title="规范有界变差函数的导数与测度的关系"><span class="mx">$H(x)=\int_{-\infty}^x H'$</span></a> 对每个 <span class="mx">$x$</span> 成立。限制到原区间即为 (c)。</p><p><strong>(c) 推出 (b)</strong>。取 <span class="mx">$f=F'$</span>，在导数不存在处取零。</p><p><strong>(b) 推出 (a)</strong>。给定 <span class="mx">$\varepsilon&gt;0$</span>，对 <span class="mx">$|f|$</span> 应用<a class="pn-xlink" data-xlink="cor.ac-integral-continuity" href="cor.ac-integral-continuity.html" title="积分的绝对连续性">积分的绝对连续性</a>得到 <span class="mx">$\delta$</span>。任取不交区间族，总长度小于 <span class="mx">$\delta$</span> 时，其并 <span class="mx">$E$</span> 满足 <span class="mx">$\sum_j|F(b_j)-F(a_j)|\le\int_E|f|&lt;\varepsilon$</span>。</p></div>
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.html" title="绝对连续函数">绝对连续</a>性保证函数增量可以由<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>的积分恢复。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.zh45-18">
+  <div class="edge-line"><span class="edge-head"><a href="def.ae.html">几乎处处</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第三条要求导数在<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>有定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.derivative-ftc-lebesgue">
+  <div class="edge-line"><span class="edge-head"><a href="def.derivative.html">导数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>存在的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>与积分表示中的密度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ac-ftc">
+  <div class="edge-line"><span class="edge-head"><a href="def.ac-function.html">绝对连续函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>(a) 就是绝对连续的定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-ftc">
+  <div class="edge-line"><span class="edge-head"><a href="def.integrable.html">可积 / L¹</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>(b)(c) 里的 <span class="mx">$f$</span>、<span class="mx">$F'$</span> 都要求在 <span class="mx">$L^{1}$</span> 里。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudi Weikard, Real Analysis, MA 645/646 (2024), §7.3.6, p. 46</li><li>Folland, Real Analysis, 2nd ed., Theorem 3.35, p. 106</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">微积分基本定理什么时候成立</span><span class="also">也看 <a href="def.ac-function.html">绝对连续函数</a>、<a href="thm.bv-jordan.html">有界变差函数的 Jordan 分解</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">20 个</span></h2><ul class="sibs"><li><a href="def.ac-function.html">绝对连续函数</a><span class="lay">layer 20</span></li><li><a href="def.bounded-variation.html">有界变差函数</a><span class="lay">layer 20</span></li><li><a href="def.nbv.html">规范有界变差函数</a><span class="lay">layer 21</span></li><li><a href="lem.ac-subset-bv.html">绝对连续蕴含有界变差</a><span class="lay">layer 21</span></li><li><a href="lem.variation-monotone.html">T_F ± F 递增</a><span class="lay">layer 21</span></li><li><a href="prop.bv-extension.html">有界变差函数的限制与常值延拓</a><span class="lay">layer 21</span></li><li><a href="prop.variation-additive.html">全变差的区间可加性</a><span class="lay">layer 21</span></li><li><a href="lem.nbv-variation.html">全变差的规范有界变差性质</a><span class="lay">layer 22</span></li><li><a href="thm.bv-jordan.html">有界变差函数的 Jordan 分解</a><span class="lay">layer 22</span></li><li><a href="prop.bv-oscillation.html">幂次振荡函数有界变差的临界指数</a><span class="lay">layer 36</span></li><li><a href="thm.borel-measure-nbv.html">测度与规范有界变差函数的一一对应</a><span class="lay">layer 36</span></li><li><a href="prop.bv-examples.html">有界变差函数的例子与基本性质</a><span class="lay">layer 37</span></li><li><a href="prop.nbv-atom.html">规范有界变差函数的跳跃与复测度的单点质量</a><span class="lay">layer 37</span></li><li><a href="prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a><span class="lay">layer 39</span></li><li><a href="prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a><span class="lay">layer 40</span></li><li><a href="thm.monotone-differentiable.html">单调函数几乎处处可导</a><span class="lay">layer 40</span></li><li><a href="cor.integral-is-ac-nbv.html">积分得到的函数绝对连续且规范有界变差</a><span class="lay">layer 41</span></li><li><a href="prop.bv-regularity.html">有界变差函数的正则性</a><span class="lay">layer 41</span></li><li><a href="prop.monotone-integral-derivative.html">递增函数的导数积分不等式</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.ftc-lebesgue">在星图里打开「微积分基本定理（Lebesgue 版）」</a>　·　
+      <a href="../browse/analysis.bv.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.ftc-lebesgue.md">Markdown 原文</a>　·　
+      <a href="thm.ftc-lebesgue.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.ftc-lebesgue</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

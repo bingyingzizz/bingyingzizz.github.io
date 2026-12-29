@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把相对开集看作含入映射的原像 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：子空间拓扑 + 连续映射 + 原像保持并、交与补 ⟹ 子空间拓扑的映射判据。各开集的原像 i^-1(U)=U∩ Y 包含空集和全空间，且原像保持任意并及有限交，故构成拓扑。使 i 连续的拓扑必须含有这些集合。对每个开集 U⊆ X ，有 f^-1(U∩ Y)=(i∘ f)^-1(U)…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.subspace-continuity.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">imp.subspace-continuity</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.subspace-continuity</code></p>
+  <h1>把相对开集看作含入映射的原像</h1>
+  <p class="pf-rel big"><a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="op">+</span> <a href="../nodes/def.continuous-map.html">连续映射</a> <span class="op">+</span> <a href="../nodes/prop.preimage-operations.html">原像保持并、交与补</a> <span class="op">⟹</span> <a href="../nodes/prop.subspace-continuity.html">子空间拓扑的映射判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="an-en" lang="en">Subspace topology</span> <code>def.subspace-topology</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$(X, \mathcal{T})$</span></a> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$Y \subseteq X$</span>。<span class="mx">$Y$</span> 上的<strong>子空间拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, U \cap Y : U \in \mathcal{T} \,\}$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.continuous-map.html">连续映射</a> <span class="an-en" lang="en">Continuous map</span> <code>def.continuous-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>。映射 <span class="mx">$f : X \to Y$</span> <strong>连续</strong>，当且仅当<strong>每个开集的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a>是开集</strong>：</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><div class="mx mx-d">$$V \in \mathcal{T}_Y \implies f^{-1}(V) \in \mathcal{T}_X$$</div></a></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.preimage-operations.html">原像保持并、交与补</a> <span class="an-en" lang="en">Preimages preserve unions, intersections and complements</span> <code>prop.preimage-operations</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$f:X\to Y$</span></a>，<span class="mx">$(B_i)_{i\in I}$</span> 为 <span class="mx">$Y$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>族，<span class="mx">$B,D\subseteq Y$</span>。则</p><a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像"><div class="mx mx-d">$$f^{-1}\Big(\bigcup_i B_i\Big)=\bigcup_i f^{-1}(B_i),\qquad f^{-1}\Big(\bigcap_i B_i\Big)=\bigcap_i f^{-1}(B_i),$$</div></a><a class="pn-xlink" data-xlink="def.diff-complement" href="../nodes/def.diff-complement.html" title="差集与补集"><div class="mx mx-d">$$f^{-1}(B\setminus D)=f^{-1}(B)\setminus f^{-1}(D),\qquad f^{-1}(Y\setminus B)=X\setminus f^{-1}(B).$$</div></a><p>指标集可以为空，<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">空交</a>分别在 <span class="mx">$Y$</span> 与 <span class="mx">$X$</span> 中取。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.subspace-continuity.html">子空间拓扑的映射判据</a> <span class="an-en" lang="en">Mapping criterion for the subspace topology</span> <code>prop.subspace-continuity</code>
+  <div class="an-stm"><div data-conclusion="prop.subspace-continuity"><div lang="zh-CN"><p>设 <span class="mx">$Y\subseteq X$</span>，含入映射为 <span class="mx">$i$</span>。<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>是使 <span class="mx">$i$</span> 连续的最粗拓扑，且 <span class="mx">$f:Z\to Y$</span> 连续当且仅当 <span class="mx">$i\circ f$</span> 连续。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.subspace-continuity"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$Y\subseteq X$</span>, with inclusion map <span class="mx">$i$</span>. The <a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.en.html" title="subspace topology">subspace topology</a> is the coarsest topology making <span class="mx">$i$</span> continuous, and <span class="mx">$f:Z\to Y$</span> is continuous if and only if <span class="mx">$i\circ f$</span> is continuous.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Regard relatively open sets as preimages under the inclusion</h3><div class="proof" lang="en"><p>The <a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.en.html" title="image and preimage">preimages</a> <span class="mx">$i^{-1}(U)=U\cap Y$</span> of <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open sets</a> include the <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set">empty set</a> and the whole space and are closed under arbitrary unions and finite intersections because taking preimages preserves these operations. Thus they form a topology. Any topology making <span class="mx">$i$</span> <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuous</a> must contain these sets. For every <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">open set</a> <span class="mx">$U\subseteq X$</span>, we have <span class="mx">$f^{-1}(U\cap Y)=(i\circ f)^{-1}(U)$</span>, so the two <a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.en.html" title="continuous map">continuity</a> conditions are equivalent.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>各<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>的<a class="pn-xlink" data-xlink="def.preimage" href="../nodes/def.preimage.html" title="像与原像">原像</a> <span class="mx">$i^{-1}(U)=U\cap Y$</span> 包含<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>和全空间，且原像保持任意并及有限交，故构成拓扑。使 <span class="mx">$i$</span> 连续的拓扑必须含有这些集合。对每个开集 <span class="mx">$U\subseteq X$</span>，有 <span class="mx">$f^{-1}(U\cap Y)=(i\circ f)^{-1}(U)$</span>，两种<a class="pn-xlink" data-xlink="def.continuous-map" href="../nodes/def.continuous-map.html" title="连续映射">连续性</a>因而等价。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.subspace-continuity">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.subspace-continuity.html#e-imp.subspace-continuity">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.subspace-continuity.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>按包含关系取极大扩张，再考察补集 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：滤子 + Zorn 引理 ⟹ 超滤子扩张与互补集判据。扩张。 固定一个滤子，把所有包含它的滤子按包含关系排序。非空链的并仍是滤子，因为任意两个成员同属于链中的某一项。空链以原滤子为上界。由 lem.zorn 存在极大元。包含这个极大元的滤子也包含原滤子，所以它在全体滤子中极大，即为…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/dep-flt-zorn.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.convergence.html#proofs">收敛与紧性</a><span class="sep">›</span><span aria-current="page">dep-flt-zorn</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep-flt-zorn</code></p>
+  <h1>按包含关系取极大扩张，再考察补集</h1>
+  <p class="pf-rel big"><a href="../nodes/def.filter.html">滤子</a> <span class="op">+</span> <a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/prop.ultrafilter-extension.html">超滤子扩张与互补集判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.filter.html">滤子</a> <span class="an-en" lang="en">Filter and Ultrafilter</span> <code>def.filter</code>
+  <div class="an-stm"><p>集合 <span class="mx">$X$</span> 上的<strong>滤子</strong>是含 <span class="mx">$X$</span> 而不含<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>族 <span class="mx">$\mathcal F$</span>，对有限交封闭，并且包含每个成员在 <span class="mx">$X$</span> 中的一切超集。按包含关系<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">极大</a>的滤子称为<strong>超滤子</strong>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="an-en" lang="en">Zorn's Lemma</span> <code>lem.zorn</code>
+  <div class="an-stm"><p>设 <span class="mx">$(P,\preceq)$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>。若每条<a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.html" title="链">链</a>在 <span class="mx">$P$</span> 中都有<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上界</a>，空链也计入，则 <span class="mx">$P$</span> 有<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">极大元</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ultrafilter-extension.html">超滤子扩张与互补集判据</a> <span class="an-en" lang="en">Every filter extends to an ultrafilter</span> <code>prop.ultrafilter-extension</code>
+  <div class="an-stm"><div data-conclusion="prop.ultrafilter-extension"><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">滤子</a>都包含于某个<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">超滤子</a>。滤子是超滤子当且仅当对每个<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>，它与其补集恰有一个属于该滤子。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.ultrafilter-extension"><strong>Conclusion</strong><div lang="en"><p>Every <a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.en.html" title="Filter and Ultrafilter">filter</a> is contained in an <a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.en.html" title="Filter and Ultrafilter">ultrafilter</a>. A filter is an ultrafilter if and only if, for each <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a>, exactly one of it and its <a class="pn-xlink" data-xlink="def.diff-complement" href="../nodes/def.diff-complement.en.html" title="difference and complement">complement</a> belongs to the filter.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Take a maximal extension under inclusion, then examine complements</h3><div class="proof" lang="en"><p><strong>Extension.</strong> Fix a <a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.en.html" title="Filter and Ultrafilter">filter</a> and order all <a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.en.html" title="Filter and Ultrafilter">filters</a> containing it by inclusion. The union of a <a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.en.html" title="chain">nonempty chain</a> is again a filter, since any two members occur together in some term of the <a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.en.html" title="chain">chain</a>. The original filter is an <a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.en.html" title="least upper bound">upper bound</a> for the <a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.en.html" title="chain">empty chain</a>. By <a class="pn-xlink" data-xlink="lem.zorn" href="../nodes/lem.zorn.en.html" title="Zorn's lemma">Zorn's lemma</a> a <a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.en.html" title="least upper bound">maximal element</a> exists. Any filter containing this maximal element also contains the original filter, so it is <a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.en.html" title="least upper bound">maximal</a> among all filters, i.e. an <a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.en.html" title="Filter and Ultrafilter">ultrafilter</a>.</p><p><strong>Complement criterion.</strong> Suppose an ultrafilter does not contain the set <span class="mx">$A$</span>. If every member met <span class="mx">$A$</span>, the supersets of all such intersections would form a proper extension, a contradiction. Hence some member is disjoint from <span class="mx">$A$</span> and is contained in the complement of <span class="mx">$A$</span>; therefore the complement belongs to the filter. A set and its complement cannot both belong to a filter, since their intersection is empty. Conversely, suppose a filter contains exactly one of each complementary pair. If a larger filter contains a previously missing set <span class="mx">$A$</span>, it contains both <span class="mx">$A$</span> and the complement of <span class="mx">$A$</span>, and hence the <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set">empty set</a>, a contradiction. Thus the original filter is already maximal.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>扩张。</strong> 固定一个<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">滤子</a>，把所有包含它的滤子按包含关系排序。非<a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.html" title="链">空链</a>的并仍是滤子，因为任意两个成员同属于链中的某一项。空链以原滤子为<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上界</a>。由 <a class="pn-xlink" data-xlink="lem.zorn" href="../nodes/lem.zorn.html" title="Zorn 引理">Zorn 引理</a> 存在<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">极大元</a>。包含这个极大元的滤子也包含原滤子，所以它在全体滤子中极大，即为<a class="pn-xlink" data-xlink="def.filter" href="../nodes/def.filter.html" title="滤子">超滤子</a>。</p><p><strong>互补集判据。</strong> 设超滤子不含集合 <span class="mx">$A$</span>。若它的每个成员都与 <span class="mx">$A$</span> 相交，则这些交的所有超集构成一个真扩张，矛盾。故有某个成员与 <span class="mx">$A$</span> 不交，它含于 <span class="mx">$A$</span> 的补集，因而补集属于该滤子。一个集合与其补集不能同属一个滤子，因为它们的交为空。反之，设滤子对每对互补集合恰含其一。若更大的滤子含有原来缺失的集合 <span class="mx">$A$</span>，它便同时含 <span class="mx">$A$</span> 与 <span class="mx">$A$</span> 的补集，从而含<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>，矛盾。因此原滤子已经极大。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep-flt-zorn">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ultrafilter-extension.html#e-dep-flt-zorn">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.convergence.html#proofs">收敛与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep-flt-zorn.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

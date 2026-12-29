@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MCT \implies 逐项积分 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：非负积分的可加性与齐次性 + 单调收敛定理 + 可测函数的封闭性 ⟹ 逐项积分。由 prop.nonnegative-integral-linearity 对有限项归纳，得 ∫∑n=1^N fn=∑n=1^N∫ fn. 部分和非负且逐点递增，极限是可测函数 ∑n=1^∞ fn ；由…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.termwise.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.integral.html#proofs">积分</a><span class="sep">›</span><span aria-current="page">imp.termwise</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.termwise</code></p>
+  <h1>MCT <span class="mx">$\implies$</span> 逐项积分</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.nonnegative-integral-linearity.html">非负积分的可加性与齐次性</a> <span class="op">+</span> <a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">+</span> <a href="../nodes/prop.measurable-closure.html">可测函数的封闭性</a> <span class="op">⟹</span> <a href="../nodes/thm.termwise-integration.html">逐项积分</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.nonnegative-integral-linearity.html">非负积分的可加性与齐次性</a> <span class="an-en" lang="en">Additivity and nonnegative homogeneity of the integral of nonnegative measurable functions</span> <code>prop.nonnegative-integral-linearity</code>
+  <div class="an-stm"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。对任意<a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.html" title="非负可测函数类">非负可测函数</a> <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.html" title="非负可测函数类"><span class="mx">$f,g\in L^+$</span></a> 及有限<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$c\ge0$</span>，有</p><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.integral-nonneg.html}{\int(f+g)\,d\mu}=\int f\,d\mu+\int g\,d\mu,\qquad \href{../nodes/def.integral-nonneg.html}{\int cf\,d\mu}=c\int f\,d\mu." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.integral-nonneg.html&quot;,&quot;target&quot;:&quot;def.integral-nonneg&quot;},{&quot;href&quot;:&quot;../nodes/def.integral-nonneg.html&quot;,&quot;target&quot;:&quot;def.integral-nonneg&quot;}]">$$\int(f+g)\,d\mu=\int f\,d\mu+\int g\,d\mu,\qquad \int cf\,d\mu=c\int f\,d\mu.$$</div><p>允许积分为<a class="pn-xlink" data-xlink="def.extended-real" href="../nodes/def.extended-real.html" title="扩充实数 [−∞,+∞]">正无穷</a>；零倍采用 <span class="mx">$0\cdot\infty=0$</span>，包括函数值为无穷及积分为无穷的情况。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="an-en" lang="en">Monotone convergence theorem</span> <code>thm.mct</code>
+  <div class="an-stm"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。设 <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.html" title="非负可测函数类"><span class="mx">$\{f_n\} \subseteq L^+$</span></a> 是<strong>逐点递增</strong>序列：</p><div class="mx mx-d">$$f_1 \le f_2 \le \cdots, \quad  f_n \uparrow  f$$</div><p>则积分与极限可以交换：</p><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.integral-nonneg.html}{\int f} = \lim_{n\to\infty} \href{../nodes/def.integral-nonneg.html}{\int f_n}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.integral-nonneg.html&quot;,&quot;target&quot;:&quot;def.integral-nonneg&quot;},{&quot;href&quot;:&quot;../nodes/def.integral-nonneg.html&quot;,&quot;target&quot;:&quot;def.integral-nonneg&quot;}]">$$\int f = \lim_{n\to\infty} \int f_n$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.measurable-closure.html">可测函数的封闭性</a> <span class="an-en" lang="en">Closure properties of measurable functions</span> <code>prop.measurable-closure</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数"><span class="mx">$(X, \mathcal{M})$</span></a> 是<a class="pn-xlink" data-xlink="def.sigma-algebra" href="../nodes/def.sigma-algebra.html" title="σ-代数">可测空间</a>，下面的函数都取值在 <a class="pn-xlink" data-xlink="def.extended-real" href="../nodes/def.extended-real.html" title="扩充实数 [−∞,+∞]"><span class="mx">$\overline{\mathbb{R}} = [-\infty , +\infty ]$</span></a> 或 <a class="pn-xlink" data-xlink="def.complex" href="../nodes/def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb{C}$</span></a> 中且可测。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.termwise-integration.html">逐项积分</a> <span class="an-en" lang="en">Term-by-term integration</span> <code>thm.termwise-integration</code>
+  <div class="an-stm"><div data-conclusion="thm.termwise-integration"><div lang="zh-CN"><p>固定测度空间 <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a>。设 <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.html" title="非负可测函数类"><span class="mx">$\{f_n\} \subseteq L^+$</span></a>，则</p><div class="mx mx-d">$$\int \sum_{n=1}^{\infty} f_n = \sum_{n=1}^{\infty} \int f_n$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.termwise-integration"><strong>Conclusion</strong><div lang="en"><p>Fix a measure space <a class="pn-xlink" data-xlink="def.measure" href="../nodes/def.measure.en.html" title="measure"><span class="mx">$(X,\mathcal M,\mu)$</span></a>. If <a class="pn-xlink" data-xlink="def.lplus" href="../nodes/def.lplus.en.html" title="the class of non-negative measurable functions"><span class="mx">$\{f_n\} \subseteq L^+$</span></a>, then</p><div class="mx mx-d">$$\int \sum_{n=1}^{\infty} f_n = \sum_{n=1}^{\infty} \int f_n$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>MCT <span class="mx">$\implies$</span> termwise integration</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="prop.nonnegative-integral-linearity" href="../nodes/prop.nonnegative-integral-linearity.en.html" title="Additivity and homogeneity of nonnegative integrals">Additivity and homogeneity of nonnegative integrals</a>, induction on the number of terms gives</p><div class="mx mx-d">$$\int\sum_{n=1}^{N} f_n=\sum_{n=1}^{N}\int f_n.$$</div><p>The partial sums are nonnegative and increase pointwise to the <a class="pn-xlink" data-xlink="def.measurable-function" href="../nodes/def.measurable-function.en.html" title="measurable function">measurable function</a> <span class="mx">$\sum_{n=1}^\infty f_n$</span>. By <a class="pn-xlink" data-xlink="thm.mct" href="../nodes/thm.mct.en.html" title="monotone convergence theorem">monotone convergence</a>,</p><div class="mx mx-d">$$\int\sum_{n=1}^{\infty} f_n=\lim_{N\to\infty}\int\sum_{n=1}^{N} f_n=\lim_{N\to\infty}\sum_{n=1}^{N}\int f_n=\sum_{n=1}^{\infty}\int f_n.$$</div><p>Both sides may be positive infinity.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.nonnegative-integral-linearity" href="../nodes/prop.nonnegative-integral-linearity.html" title="非负积分的可加性与齐次性">非负积分的可加性与齐次性</a> 对有限项归纳，得</p><div class="mx mx-d">$$\int\sum_{n=1}^{N} f_n=\sum_{n=1}^{N}\int f_n.$$</div><p>部分和非负且逐点递增，极限是<a class="pn-xlink" data-xlink="def.measurable-function" href="../nodes/def.measurable-function.html" title="可测函数">可测函数</a> <span class="mx">$\sum_{n=1}^\infty f_n$</span>；由<a class="pn-xlink" data-xlink="thm.mct" href="../nodes/thm.mct.html" title="单调收敛定理">单调收敛定理</a>，</p><div class="mx mx-d">$$\int\sum_{n=1}^{\infty} f_n=\lim_{N\to\infty}\int\sum_{n=1}^{N} f_n=\lim_{N\to\infty}\sum_{n=1}^{N}\int f_n=\sum_{n=1}^{\infty}\int f_n.$$</div><p>两边可同时为正无穷。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.termwise">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.termwise-integration.html#e-imp.termwise">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.integral.html#proofs">积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.termwise.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

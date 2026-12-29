@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>向量丛沿连续映射的拉回（Pullback of vector bundles along continuous maps） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 π:E→ M 是秩 k 的拓扑向量丛， f:M'→ M 是连续映射。 E 沿 f 的拉回丛是 f^E={(x,e)∈ M'× E:f(x)=π(e)}, 全空间取乘积空间 M'× E 的子空间拓扑，投影为 (x,e)↦ x 。它在 x 处的纤维是 {x}× Ef(x) ，线性结构取自 Ef(x) 。 设 Φα… · English: Pullback of vector bundles along continuous maps">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-bundle.html">
+<link rel="alternate" type="text/markdown" href="def.pullback-bundle.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.pullback-bundle.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.pullback-bundle.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.pullback-bundle.html">
+<link rel="alternate" hreflang="x-default" href="def.pullback-bundle.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="向量丛沿连续映射的拉回（Pullback of vector bundles along continuous maps） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 π:E→ M 是秩 k 的拓扑向量丛， f:M'→ M 是连续映射。 E 沿 f 的拉回丛是 f^E={(x,e)∈ M'× E:f(x)=π(e)}, 全空间取乘积空间 M'× E 的子空间拓扑，投影为 (x,e)↦ x 。它在 x 处的纤维是 {x}× Ef(x) ，线性结构取自 Ef(x) 。 设 Φα… · English: Pullback of vector bundles along continuous maps">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-bundle.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-bundle.html#concept","name":"拉回丛","alternateName":"Pullback of vector bundles along continuous maps","description":"设 π:E→ M 是秩 k 的拓扑向量丛， f:M'→ M 是连续映射。 E 沿 f 的拉回丛是 f^E={(x,e)∈ M'× E:f(x)=π(e)}, 全空间取乘积空间 M'× E 的子空间拓扑，投影为 (x,e)↦ x 。它在 x 处的纤维是 {x}× Ef(x) ，线性结构取自 Ef(x) 。 设 Φα…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-bundle.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.pullback-bundle","keywords":"定义, 微分流形, 向量丛, 拉回, 诱导丛"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"流形与向量丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html"},{"@type":"ListItem","position":4,"name":"拉回丛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.pullback-bundle.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.manifold.html">流形与向量丛</a><span class="sep">›</span><span aria-current="page">拉回丛</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.pullback-bundle.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>拉回丛<span class="en" lang="en">Pullback of vector bundles along continuous maps</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.pullback-bundle">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.pullback-bundle.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">向量丛沿连续映射的拉回</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 28</li><li>微分几何</li><li>流形与向量丛</li></ul>
+    <p class="idline"><code>def.pullback-bundle</code> · 定义 · 微分流形 · 向量丛 · 拉回 · 诱导丛</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\pi:E\to M$</span> 是秩 <span class="mx">$k$</span> 的<a class="pn-xlink" data-xlink="def.topological-vector-bundle" href="def.topological-vector-bundle.html" title="拓扑向量丛">拓扑向量丛</a>，<span class="mx">$f:M'\to M$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。<span class="mx">$E$</span> 沿 <span class="mx">$f$</span> 的<strong>拉回丛</strong>是</p><div class="mx mx-d">$$f^*E=\{(x,e)\in M'\times E:f(x)=\pi(e)\},$$</div><p>全空间取乘积空间 <span class="mx">$M'\times E$</span> 的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>，投影为 <span class="mx">$(x,e)\mapsto x$</span>。它在 <span class="mx">$x$</span> 处的纤维是 <span class="mx">$\{x\}\times E_{f(x)}$</span>，线性结构取自 <span class="mx">$E_{f(x)}$</span>。</p><p>设 <span class="mx">$\Phi_\alpha$</span> 与 <span class="mx">$\Phi_\beta$</span> 是 <span class="mx">$E$</span> 在 <span class="mx">$U_\alpha$</span> 与 <span class="mx">$U_\beta$</span> 上逐纤维线性的<a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>，<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>为 <span class="mx">$g_{\alpha\beta}$</span>，则 <span class="mx">$f^*E$</span> 在 <span class="mx">$f^{-1}(U_\alpha)$</span> 与 <span class="mx">$f^{-1}(U_\beta)$</span> 上有相应的平凡化，转移函数为 <span class="mx">$g_{\alpha\beta}\circ f$</span>。<span class="mx">$f^{-1}(U_\alpha)$</span> 上的平凡化及其逆为</p><div class="mx mx-d">$$(x,e)\longmapsto\bigl(x,\operatorname{pr}_2\Phi_\alpha(e)\bigr),\qquad(x,v)\longmapsto\bigl(x,\Phi_\alpha^{-1}(f(x),v)\bigr).$$</div><p>两者都连续，前者在每根纤维上线性，故 <span class="mx">$f^*E$</span> 是秩 <span class="mx">$k$</span> 的拓扑向量丛。</p><p>当 <span class="mx">$E$</span> 为<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">光滑向量丛</a>、<span class="mx">$f$</span> 为<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>时，这一构造给出光滑拉回丛，光滑结构见 <a class="pn-xlink" data-xlink="prop.pullback-bundle-smooth" href="prop.pullback-bundle-smooth.html" title="拉回丛的光滑结构与复合">拉回丛的光滑结构与复合</a>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.pullback-bundle-smooth.html">拉回丛的光滑结构与复合</a></section>
+<section class="sec notes"><h2>说明</h2><p>取 <span class="mx">$f$</span> 为<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间</a>（光滑情形取子流形）的包含映射 <span class="mx">$S\hookrightarrow M$</span>，<span class="mx">$f^*E$</span> 就是 <span class="mx">$E$</span> 在 <span class="mx">$S$</span> 上的<strong>限制</strong>，记作 <span class="mx">$E|_S$</span>。取 <span class="mx">$f$</span> 为常值映射，得到<a class="pn-xlink" data-xlink="def.vector-bundle-morphism" href="def.vector-bundle-morphism.html" title="向量丛同态">平凡丛</a>。</p><p>拉回丛的方向与映射相反，微分形式的拉回见 <a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="def.pullback-form-manifold.html" title="流形上微分形式的拉回">流形上微分形式的拉回</a>，两者的对象不同。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\pi:E\to M$</span> be a rank-<span class="mx">$k$</span> topological vector bundle and <span class="mx">$f:M'\to M$</span> a <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous map</a>. The <strong>pullback bundle</strong> of <span class="mx">$E$</span> along <span class="mx">$f$</span> is</p><div class="mx mx-d">$$f^*E=\{(x,e)\in M'\times E:f(x)=\pi(e)\},$$</div><p>with the total space given the subspace topology of the product <span class="mx">$M'\times E$</span> and projection <span class="mx">$(x,e)\mapsto x$</span>. Its fiber at <span class="mx">$x$</span> is <span class="mx">$\{x\}\times E_{f(x)}$</span>, with the linear structure inherited from <span class="mx">$E_{f(x)}$</span>.</p><p>Suppose <span class="mx">$\Phi_\alpha$</span> and <span class="mx">$\Phi_\beta$</span> are fiberwise-linear local trivializations of <span class="mx">$E$</span> over <span class="mx">$U_\alpha$</span> and <span class="mx">$U_\beta$</span>, with transition function <span class="mx">$g_{\alpha\beta}$</span>. Then <span class="mx">$f^*E$</span> has corresponding trivializations over <span class="mx">$f^{-1}(U_\alpha)$</span> and <span class="mx">$f^{-1}(U_\beta)$</span>, with transition function <span class="mx">$g_{\alpha\beta}\circ f$</span>. The trivialization over <span class="mx">$f^{-1}(U_\alpha)$</span> and its inverse are</p><div class="mx mx-d">$$(x,e)\longmapsto\bigl(x,\operatorname{pr}_2\Phi_\alpha(e)\bigr),\qquad(x,v)\longmapsto\bigl(x,\Phi_\alpha^{-1}(f(x),v)\bigr).$$</div><p>Both are continuous and the former is linear on each fiber; thus <span class="mx">$f^*E$</span> is a rank-<span class="mx">$k$</span> topological vector bundle.</p><p>When <span class="mx">$E$</span> is a smooth vector bundle and <span class="mx">$f$</span> is a smooth map, this construction gives a smooth pullback bundle. For its smooth structure, see <a class="pn-xlink" data-xlink="prop.pullback-bundle-smooth" href="prop.pullback-bundle-smooth.en.html" title="Smooth structure on pullback bundles and composition">Smooth structure on pullback bundles and composition</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>When <span class="mx">$f$</span> is the inclusion <span class="mx">$S\hookrightarrow M$</span> of a subspace (a submanifold in the smooth case), <span class="mx">$f^*E$</span> is the <strong>restriction</strong> of <span class="mx">$E$</span> to <span class="mx">$S$</span>, denoted <span class="mx">$E|_S$</span>. Taking <span class="mx">$f$</span> to be a constant map gives a trivial bundle.</p><p>Pullback goes in the opposite direction to the map. For pullback of differential forms, see <a class="pn-xlink" data-xlink="def.pullback-form-manifold" href="def.pullback-form-manifold.en.html" title="Pullback of differential forms on manifolds">Pullback of differential forms on manifolds</a>; the two constructions act on different objects.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.pullback-bundle-smooth">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.smooth-map.html">光滑映射</a> <span class="plus">+</span> <a href="lem.bundle-structure-from-trivializations.html">由局部纤维坐标构造向量丛</a> <span class="plus">+</span> <a href="lem.matrix-inverse-regularity.html">可逆矩阵取逆的连续性与光滑性</a> <span class="arrow">⟹</span> <a href="prop.pullback-bundle-smooth.html">拉回丛的光滑结构与复合</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.pullback-bundle-smooth.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将局部平凡化拉回并比较复合的坐标</div>
+<div data-conclusion="prop.pullback-bundle-smooth"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:M'\to M$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>，<span class="mx">$E\to M$</span> 为秩 <span class="mx">$k$</span> 的光滑 <span class="mx">$\mathbb K$</span> 向量丛（<span class="mx">$\mathbb K=\mathbb R$</span> 或 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$\mathbb C$</span></a>）。<a class="pn-xlink" data-xlink="def.pullback-bundle" href="def.pullback-bundle.html" title="拉回丛">拉回丛</a> <span class="mx">$f^*E$</span> 有唯一使局部光滑标架 <span class="mx">$s_i$</span> 拉回所得标架 <span class="mx">$x\mapsto(x,s_i(f(x)))$</span> 光滑的<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">光滑向量丛</a>结构，其底层拓扑即拉回丛的子空间拓扑。若原丛的<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>为 <span class="mx">$g_{\alpha\beta}$</span>，则拉回丛的为 <span class="mx">$g_{\alpha\beta}\circ f$</span>。</p><p>对另一光滑映射 <span class="mx">$h:M''\to M'$</span>，有自然的光滑丛同构 <span class="mx">$(f\circ h)^*E\cong h^*(f^*E)$</span>，且 <span class="mx">$\operatorname{id}_M^*E\cong E$</span>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$\Phi_{\alpha,p}:E_p\to\mathbb K^k$</span> 是原丛的局部平凡化在纤维上的线性坐标。对 <span class="mx">$x\in f^{-1}(U_\alpha)$</span>，令 <span class="mx">$L_{\alpha,x}(x,e)=\Phi_{\alpha,f(x)}(e)$</span>。换图为 <span class="mx">$G_{\alpha\beta}(x)=g_{\alpha\beta}(f(x))$</span>，由<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>的复合而光滑。用 <a class="pn-xlink" data-xlink="lem.bundle-structure-from-trivializations" href="lem.bundle-structure-from-trivializations.html" title="由局部纤维坐标构造向量丛">由局部纤维坐标构造向量丛</a> 得到唯一的光滑向量丛结构。依 <a class="pn-xlink" data-xlink="def.pullback-bundle" href="def.pullback-bundle.html" title="拉回丛">拉回丛</a> 的局部平凡化与逆公式，这些局部平凡化原本就是子空间拓扑下的同胚，故所得拓扑不变。在任一光滑丛结构中，指定标架光滑等价于对应坐标平凡化光滑：与任一光滑平凡化比较，变换矩阵的列是该标架的光滑分量，矩阵处处可逆；由 <a class="pn-xlink" data-xlink="lem.matrix-inverse-regularity" href="lem.matrix-inverse-regularity.html" title="可逆矩阵取逆的连续性与光滑性">可逆矩阵取逆的连续性与光滑性</a>，逆矩阵亦光滑。因此唯一性也可表述为诱导标架光滑。</p><p>对于复合，<span class="mx">$h^*(f^*E)$</span> 中元素 <span class="mx">$(y,(h(y),e))$</span> 对应于 <span class="mx">$(f\circ h)^*E$</span> 中 <span class="mx">$(y,e)$</span>；该对应与其逆在诱导局部平凡化下都写成 <span class="mx">$(y,v)\mapsto(y,v)$</span>，故是光滑丛同构。恒等映射情形由 <span class="mx">$(p,e)\mapsto e$</span> 及其逆同理。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.bundle-operations-smooth-pullback">
+  <div class="edge-line"><span class="edge-head"><a href="prop.bundle-operations-smooth.html">丛运算的光滑结构</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 2 条说明拉回与逐纤维运算交换；<a class="pn-xlink" data-xlink="def.pullback-bundle" href="def.pullback-bundle.html" title="拉回丛">拉回丛</a>自身的光滑结构见 <a class="pn-xlink" data-xlink="prop.pullback-bundle-smooth" href="prop.pullback-bundle-smooth.html" title="拉回丛的光滑结构与复合">拉回丛的光滑结构与复合</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complexification-decomposition-pullback">
+  <div class="edge-line"><span class="edge-head"><a href="prop.complexification-decomposition.html">复化丛的分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第四条说明复化与拉回交换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.euler-properties-pullback">
+  <div class="edge-line"><span class="edge-head"><a href="prop.euler-class-properties.html">Euler 类的基本性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然性比较<a class="pn-xlink" data-xlink="def.pullback-bundle" href="def.pullback-bundle.html" title="拉回丛">拉回丛</a>的 <a class="pn-xlink" data-xlink="def.euler-class" href="def.euler-class.html" title="Euler 类">Euler 类</a>与 Euler 类的拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sw-pullback-bundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.stiefel-whitney-class.html">Stiefel–Whitney 类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然性公理比较<a class="pn-xlink" data-xlink="def.pullback-bundle" href="def.pullback-bundle.html" title="拉回丛">拉回丛</a>的类与类的拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-class-pullback-bundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.characteristic-class.html">示性类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然性条件比较<a class="pn-xlink" data-xlink="def.pullback-bundle" href="def.pullback-bundle.html" title="拉回丛">拉回丛</a>的类与类的拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q27-pullback-smooth-pullback">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pullback-bundle-smooth.html">拉回丛的光滑结构与复合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回沿<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>的底层集合和拓扑与拓扑<a class="pn-xlink" data-xlink="def.pullback-bundle" href="def.pullback-bundle.html" title="拉回丛">拉回丛</a>定义一致。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.pullback-bundle-bundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle.html">向量丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原丛为光滑<a class="pn-xlink" data-xlink="def.vector-bundle" href="def.vector-bundle.html" title="向量丛">向量丛</a>且映射光滑时，拉回丛也带有光滑向量丛结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-bundle-transition">
+  <div class="edge-line"><span class="edge-head"><a href="def.transition-function.html">转移函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回丛的<a class="pn-xlink" data-xlink="def.transition-function" href="def.transition-function.html" title="转移函数">转移函数</a>是原转移函数与映射的复合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-bundle-smooth-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-map.html">光滑映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑情形沿底流形之间的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-bundle-topological-vector-bundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-vector-bundle.html">拓扑向量丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回的对象是<a class="pn-xlink" data-xlink="def.topological-vector-bundle" href="def.topological-vector-bundle.html" title="拓扑向量丛">拓扑向量丛</a>，纤维的线性结构取自原丛。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-bundle-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-map.html">连续映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回沿底空间之间的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$f$</span> 进行。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-bundle-subspace-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace-topology.html">子空间拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回丛的全空间取 <span class="mx">$M'\times E$</span> 的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. W. Milnor and J. D. Stasheff, Characteristic Classes (1974), §3, pp. 24–34 (induced bundles and functors on vector spaces)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">72 个</span></h2><ul class="sibs"><li><a href="def.topological-manifold-with-boundary.html">带边拓扑流形</a><span class="lay">layer 9</span></li><li><a href="def.invariant-polynomial.html">不变多项式</a><span class="lay">layer 10</span></li><li><a href="def.manifold-chart.html">图卡</a><span class="lay">layer 19</span></li><li><a href="def.topological-manifold.html">拓扑流形</a><span class="lay">layer 19</span></li><li><a href="prop.maximal-atlas.html">极大图册</a><span class="lay">layer 20</span></li><li><a href="def.embedded-submanifold.html">嵌入子流形</a><span class="lay">layer 21</span></li><li><a href="def.local-trivialization.html">局部平凡化</a><span class="lay">layer 21</span></li><li><a href="def.topological-fiber-bundle.html">拓扑纤维丛</a><span class="lay">layer 22</span></li><li><a href="def.topological-vector-bundle.html">拓扑向量丛</a><span class="lay">layer 23</span></li><li><a href="def.unit-sphere.html">单位球面</a><span class="lay">layer 23</span></li><li><a href="def.continuous-bundle-section.html">丛的连续截面</a><span class="lay">layer 24</span></li><li><a href="def.topological-bundle-operations.html">拓扑向量丛的逐纤维运算</a><span class="lay">layer 24</span></li><li><a href="def.transition-function.html">转移函数</a><span class="lay">layer 24</span></li><li><a href="prop.sphere-atlas.html">球面的球极图册</a><span class="lay">layer 24</span></li><li><a href="def.complexified-bundle.html">复化丛</a><span class="lay">layer 25</span></li><li><a href="def.oriented-vector-bundle.html">定向向量丛</a><span class="lay">layer 25</span></li><li><a href="def.smooth-map.html">光滑映射</a><span class="lay">layer 25</span></li><li><a href="def.boundary-manifold.html">带边流形</a><span class="lay">layer 26</span></li><li><a href="def.fiber-bundle.html">纤维丛</a><span class="lay">layer 26</span></li><li><a href="def.tangent-bundle.html">切丛</a><span class="lay">layer 26</span></li><li><a href="prop.complex-bundle-real-orientation.html">复向量丛的复定向良定义</a><span class="lay">layer 26</span></li><li><a href="prop.sphere-connected.html">单位球面的连通性</a><span class="lay">layer 26</span></li><li><a href="prop.topological-bundle-operations.html">逐纤维运算的连续换图</a><span class="lay">layer 26</span></li><li><a href="def.smooth-partition-unity.html">光滑单位分解的从属条件</a><span class="lay">layer 27</span></li><li><a href="def.tangent-space-with-boundary.html">切空间（含边界点）</a><span class="lay">layer 27</span></li><li><a href="def.vector-bundle.html">向量丛</a><span class="lay">layer 27</span></li><li><a href="def.bundle-operations.html">向量丛的逐纤维运算</a><span class="lay">layer 28</span></li><li><a href="def.bundle-section.html">丛的截面</a><span class="lay">layer 28</span></li><li><a href="def.cotangent-bundle.html">余切丛</a><span class="lay">layer 28</span></li><li><a href="def.manifold-immersion.html">流形间的浸入与淹没</a><span class="lay">layer 28</span></li><li><a href="def.orientable-manifold.html">可定向流形</a><span class="lay">layer 28</span></li><li><a href="def.regular-value-manifold.html">流形映射的正则值</a><span class="lay">layer 28</span></li><li><a href="def.vector-bundle-morphism.html">向量丛同态</a><span class="lay">layer 28</span></li><li><a href="prop.smooth-map-local-composition.html">光滑映射的局部判据与复合</a><span class="lay">layer 28</span></li><li><a href="def.boundary-orientation.html">边界的诱导定向</a><span class="lay">layer 29</span></li><li><a href="def.fiber-metric.html">纤维度量</a><span class="lay">layer 29</span></li><li><a href="def.immersed-submanifold.html">浸入子流形</a><span class="lay">layer 29</span></li><li><a href="def.parallelizable-manifold.html">可平行化流形</a><span class="lay">layer 29</span></li><li><a href="prop.bundle-isomorphism-criterion.html">丛同构的逐纤维判据</a><span class="lay">layer 29</span></li><li><a href="prop.sphere-compact.html">单位球面的闭性与紧性</a><span class="lay">layer 29</span></li><li><a href="def.euler-class.html">Euler 类</a><span class="lay">layer 30</span></li><li><a href="def.stiefel-whitney-class.html">Stiefel–Whitney 类</a><span class="lay">layer 30</span></li><li><a href="prop.bundle-section-frame.html">整体标架判据</a><span class="lay">layer 30</span></li><li><a href="def.pontryagin-class.html">Pontryagin 类</a><span class="lay">layer 31</span></li><li><a href="prop.euler-class-properties.html">Euler 类的基本性质</a><span class="lay">layer 31</span></li><li><a href="prop.invariance-of-dimension.html">维数不变性</a><span class="lay">layer 32</span></li><li><a href="prop.topological-manifold-boundary.html">带边拓扑流形的内在边界</a><span class="lay">layer 32</span></li><li><a href="thm.smooth-partition-unity.html">光滑单位分解</a><span class="lay">layer 33</span></li><li><a href="prop.bundle-metric.html">纤维度量的存在性</a><span class="lay">layer 34</span></li><li><a href="prop.volume-form-orientation.html">体积与定向</a><span class="lay">layer 34</span></li><li><a href="prop.orientable-iff-w1.html">定向与 w1 消失</a><span class="lay">layer 35</span></li><li><a href="prop.parallelizable-criterion.html">可平行化的判据</a><span class="lay">layer 35</span></li><li><a href="lem.bundle-structure-from-trivializations.html">由局部纤维坐标构造向量丛</a><span class="lay">layer 36</span></li><li><a href="prop.tangent-space-boundary-coordinates.html">带边切空间的坐标刻画</a><span class="lay">layer 36</span></li><li><a href="ex.s1-tangent-bundle.html">圆的切丛是平凡丛</a><span class="lay">layer 37</span></li><li><a href="prop.immersion-local-form.html">浸入与淹没的局部标准形</a><span class="lay">layer 37</span></li><li><a href="prop.manifold-boundary.html">边界的流形结构</a><span class="lay">layer 37</span></li><li><a href="prop.manifold-orientation-atlas.html">定向的图册判据</a><span class="lay">layer 37</span></li><li><a href="prop.pullback-bundle-smooth.html">拉回丛的光滑结构与复合</a><span class="lay">layer 37</span></li><li><a href="prop.sphere-manifold.html">单位球面的流形结构</a><span class="lay">layer 37</span></li><li><a href="prop.tangent-bundle-smooth.html">切丛的光滑结构</a><span class="lay">layer 37</span></li><li><a href="thm.hairy-ball.html">毛球定理</a><span class="lay">layer 37</span></li><li><a href="prop.boundary-orientation.html">诱导定向的良定义性</a><span class="lay">layer 38</span></li><li><a href="prop.bundle-operations-smooth.html">丛运算的光滑结构</a><span class="lay">layer 38</span></li><li><a href="prop.embedded-submanifold-structure.html">嵌入子流形的光滑结构</a><span class="lay">layer 38</span></li><li><a href="prop.complexification-decomposition.html">复化丛的分解</a><span class="lay">layer 39</span></li><li><a href="prop.cotangent-bundle-smooth.html">余切丛的换卡公式</a><span class="lay">layer 39</span></li><li><a href="prop.matrix-conjugation-invariants.html">共轭不变多项式的生成元</a><span class="lay">layer 39</span></li><li><a href="thm.regular-value-manifold.html">流形间映射的正则值定理</a><span class="lay">layer 39</span></li><li><a href="prop.real-complexification-classes.html">复化丛的陈类与 Pontryagin 类</a><span class="lay">layer 40</span></li><li><a href="prop.euler-pfaffian.html">Euler 类的 Pfaffian 公式</a><span class="lay">layer 44</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.pullback-bundle">在星图里打开「拉回丛」</a>　·　
+      <a href="../browse/diffgeom.manifold.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.pullback-bundle.md">Markdown 原文</a>　·　
+      <a href="def.pullback-bundle.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.pullback-bundle</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

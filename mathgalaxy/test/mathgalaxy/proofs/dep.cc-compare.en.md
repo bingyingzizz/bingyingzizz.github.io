@@ -1,0 +1,7 @@
+# dep.cc-compare · definition · draft translation
+
+def.chern-class used by thm.chern-curvature-comparison
+
+After changing coefficients of the integral $j$-th Chern class, compare with the coefficient classes of $t^{k-j}$ term by term.
+
+[Chinese original](./dep.cc-compare.md)

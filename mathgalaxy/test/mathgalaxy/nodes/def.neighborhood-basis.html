@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>点与子集的邻域、邻域基（Neighborhoods and neighborhood bases of points and subsets） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X 是拓扑空间， A,N⊆ X 。若存在开集 U 满足 A⊆ U⊆ N ，就称 N 是 A 的邻域。邻域 N 自身是开集时，称它为开邻域。 A 的一族邻域 mathcal N 称为 A 的邻域基，当且仅当 A 的每个邻域都包含 mathcal N 的某个成员。 取 A={x} ，便得到点 x 的邻域与邻域基。… · English: Neighborhoods and neighborhood bases of points and subsets">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.neighborhood-basis.html">
+<link rel="alternate" type="text/markdown" href="def.neighborhood-basis.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.neighborhood-basis.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.neighborhood-basis.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.neighborhood-basis.html">
+<link rel="alternate" hreflang="x-default" href="def.neighborhood-basis.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="点与子集的邻域、邻域基（Neighborhoods and neighborhood bases of points and subsets） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X 是拓扑空间， A,N⊆ X 。若存在开集 U 满足 A⊆ U⊆ N ，就称 N 是 A 的邻域。邻域 N 自身是开集时，称它为开邻域。 A 的一族邻域 mathcal N 称为 A 的邻域基，当且仅当 A 的每个邻域都包含 mathcal N 的某个成员。 取 A={x} ，便得到点 x 的邻域与邻域基。… · English: Neighborhoods and neighborhood bases of points and subsets">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.neighborhood-basis.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.neighborhood-basis.html#concept","name":"邻域与邻域基","alternateName":"Neighborhoods and neighborhood bases of points and subsets","description":"设 X 是拓扑空间， A,N⊆ X 。若存在开集 U 满足 A⊆ U⊆ N ，就称 N 是 A 的邻域。邻域 N 自身是开集时，称它为开邻域。 A 的一族邻域 mathcal N 称为 A 的邻域基，当且仅当 A 的每个邻域都包含 mathcal N 的某个成员。 取 A={x} ，便得到点 x 的邻域与邻域基。…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.neighborhood-basis.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.neighborhood-basis","keywords":"定义, 拓扑, 邻域, 邻域基, 局部基"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"拓扑空间的基本语汇","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html"},{"@type":"ListItem","position":4,"name":"邻域与邻域基","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.neighborhood-basis.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">邻域与邻域基</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.neighborhood-basis.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>邻域与邻域基<span class="en" lang="en">Neighborhoods and neighborhood bases of points and subsets</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.neighborhood-basis">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.neighborhood-basis.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">点与子集的邻域、邻域基</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 3</li><li>拓扑学</li><li>拓扑空间的基本语汇</li></ul>
+    <p class="idline"><code>def.neighborhood-basis</code> · 定义 · 拓扑 · 邻域 · 邻域基 · 局部基</p>
+    <p class="aka"><span class="aka-k">又称</span>邻域<span class="aka-s">·</span>开邻域<span class="aka-s">·</span>闭邻域<span class="aka-s">·</span>邻域基<span class="aka-s">·</span>局部基<span class="aka-s">·</span>点的邻域基<span class="aka-s">·</span>neighborhood<span class="aka-s">·</span>neighborhood base<span class="aka-s">·</span>local basis</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$A,N\subseteq X$</span>。若存在开集 <span class="mx">$U$</span> 满足 <span class="mx">$A\subseteq U\subseteq N$</span>，就称 <span class="mx">$N$</span> 是 <span class="mx">$A$</span> 的<strong>邻域</strong>。邻域 <span class="mx">$N$</span> 自身是开集时，称它为<strong>开邻域</strong>。</p><p><span class="mx">$A$</span> 的一族邻域 <span class="mx">$\mathcal N$</span> 称为 <span class="mx">$A$</span> 的<strong>邻域基</strong>，当且仅当 <span class="mx">$A$</span> 的每个邻域都包含 <span class="mx">$\mathcal N$</span> 的某个成员。</p><p>取 <span class="mx">$A=\{x\}$</span>，便得到点 <span class="mx">$x$</span> 的邻域与邻域基。点的邻域基也称<strong>局部基</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="def.punctured-neighborhood.html">去心邻域</a></section>
+<section class="sec notes"><h2>说明</h2><p>邻域不必开。自身是<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>的邻域称为闭邻域，自身是紧集的邻域称为紧邻域，见 <a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.html" title="局部紧空间">局部紧空间</a>。</p><p>邻域基的成员也不必开。例如闭区间 <span class="mx">$[x-1/n,x+1/n]$</span>（<span class="mx">$n\ge1$</span>）构成<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$x$</span> 的邻域基。拓扑的<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">基</a>则由<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>组成，并同时控制所有点。若 <span class="mx">$\mathcal B$</span> 是拓扑的基，则含 <span class="mx">$x$</span> 的全体<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">基元</a>构成 <span class="mx">$x$</span> 的邻域基，因为 <span class="mx">$x$</span> 的每个邻域都包含一个含 <span class="mx">$x$</span> 的开集，而这个开集是基元之并。</p><p>可数的情形见 <a class="pn-xlink" data-xlink="def.first-countable" href="def.first-countable.html" title="第一可数空间">第一可数空间</a>，<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>拉回邻域基的性质见 <a class="pn-xlink" data-xlink="prop.closed-map-neighborhood-basis" href="prop.closed-map-neighborhood-basis.html" title="闭映射的邻域基">闭映射的邻域基</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and <span class="mx">$A,N\subseteq X$</span>. If there exists an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> <span class="mx">$U$</span> satisfying <span class="mx">$A\subseteq U\subseteq N$</span>, then <span class="mx">$N$</span> is a <strong>neighborhood</strong> of <span class="mx">$A$</span>. A neighborhood <span class="mx">$N$</span> that is open is called an <strong>open neighborhood</strong>.</p><p>A family of neighborhoods of <span class="mx">$A$</span>, denoted <span class="mx">$\mathcal N$</span>, is a <strong>neighborhood basis</strong> for <span class="mx">$A$</span> if and only if every neighborhood of <span class="mx">$A$</span> contains some member of <span class="mx">$\mathcal N$</span>.</p><p>Taking <span class="mx">$A=\{x\}$</span> gives the neighborhoods and neighborhood bases of the point <span class="mx">$x$</span>. A neighborhood basis at a point is also called a <strong>local basis</strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Neighborhoods need not be open. A neighborhood that is <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">closed</a> is called a closed neighborhood, and one that is <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">compact</a> is called a compact neighborhood, see <a class="pn-xlink" data-xlink="def.locally-compact-space" href="def.locally-compact-space.en.html" title="locally compact space">locally compact space</a>.</p><p>Members of a neighborhood basis need not be open either. For example, the closed intervals <span class="mx">$[x-1/n,x+1/n]$</span> (<span class="mx">$n\ge1$</span>) form a neighborhood basis at the <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">real number</a> <span class="mx">$x$</span>. A basis for a topology, by contrast, consists of open sets and controls all points simultaneously. If <span class="mx">$\mathcal B$</span> is a <a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.en.html" title="base and subbase">basis for the topology</a>, all <a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.en.html" title="base and subbase">basis elements</a> containing <span class="mx">$x$</span> form a neighborhood basis at <span class="mx">$x$</span>, since every neighborhood of <span class="mx">$x$</span> contains an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> containing <span class="mx">$x$</span>, and that open set is a union of basis elements.</p><p>For the countable case, see <a class="pn-xlink" data-xlink="def.first-countable" href="def.first-countable.en.html" title="first countable space">first countable space</a>; for pulling back neighborhood bases along <a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.en.html" title="Closed maps">closed maps</a>, see <a class="pn-xlink" data-xlink="prop.closed-map-neighborhood-basis" href="prop.closed-map-neighborhood-basis.en.html" title="neighbourhood basis for closed maps">neighbourhood basis for closed maps</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.closed-closure-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="def.topology.html">拓扑空间与开集</a> <span class="plus">+</span> <a href="prop.de-morgan-sets.html">集合的 De Morgan 律</a> <span class="arrow">⟹</span> <a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.closed-closure-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取补把闭集运算转为开集运算</div>
+<div data-conclusion="prop.closed-closure-laws"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>中，<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>对任意交及有限并封闭，包括空交与空并。<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包"><span class="mx">$\overline A$</span></a> 是包含 <span class="mx">$A$</span> 的最小闭集，且 <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包"><span class="mx">$x\in\overline A$</span></a> 当且仅当 <span class="mx">$x$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都与 <span class="mx">$A$</span> 相交。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="prop.de-morgan-sets" href="prop.de-morgan-sets.html" title="集合的 De Morgan 律">任意交的补是各补集之并</a>，有限并的补是各补集之交，因而这两种<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>运算所得集合的补均开。空交为全空间，空并为<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>。故所有包含 <span class="mx">$A$</span> 的闭集之交本身闭，且按交的定义最小。点 <span class="mx">$x$</span> 不在此交中，等价于存在含 <span class="mx">$A$</span> 但不含 <span class="mx">$x$</span> 的闭集。取补即得到含 <span class="mx">$x$</span> 且与 <span class="mx">$A$</span> 不交的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，这又等价于存在与 <span class="mx">$A$</span> 不交的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，因为每个邻域含一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.normal-locally-closed">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.normal-space.html">正规空间</a> <span class="plus">+</span> <a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a> <span class="arrow">⟹</span> <a href="prop.normal-locally-closed.html">正规空间的邻域里有闭邻域</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.normal-locally-closed.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">分开单点与开邻域的补集</div>
+<div data-conclusion="prop.normal-locally-closed"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规空间</a>，<span class="mx">$x \in X$</span>。则 <span class="mx">$x$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都含一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">闭邻域</a>。</p></div></div>
+  <div class="proof"><p>给定 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a> <span class="mx">$U$</span>，按邻域的定义取<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$V$</span> 使 <span class="mx">$x\in V\subseteq U$</span>。<a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规空间</a>中单点闭，故 <span class="mx">$\{x\}$</span> 与 <span class="mx">$X\setminus V$</span> 是不交<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>。由<a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规性</a>取不交开集 <span class="mx">$W,O$</span> 分别包含它们。闭集 <span class="mx">$X\setminus O$</span> 包含 <span class="mx">$W$</span>，因而也包含 <span class="mx">$\overline W$</span>，于是</p><div class="mx mx-d">$$x\in W\subseteq\overline W\subseteq X\setminus O\subseteq V\subseteq U.$$</div><p>故 <span class="mx">$\overline W$</span> 是含于 <span class="mx">$U$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">闭邻域</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.weak-star-net">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.weak-star-topology.html">弱*拓扑</a> <span class="plus">+</span> <a href="def.topology-base.html">基与子基</a> <span class="plus">+</span> <a href="def.net.html">网</a> <span class="plus">+</span> <a href="def.topology-subbase.html">子基</a> <span class="plus">+</span> <a href="prop.topology-basis-criterion.html">拓扑基的生成判据</a> <span class="plus">+</span> <a href="def.topological-convergence.html">极限（滤子/网）</a> <span class="arrow">⟹</span> <a href="prop.weak-star-net.html">弱星收敛的判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.weak-star-net.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限交缩小半径，再取指标的共同上界</div>
+<div data-conclusion="prop.weak-star-net"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E$</span> 为<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，<a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.html" title="连续对偶空间"><span class="mx">$f\in E^*$</span></a>。在<a class="pn-xlink" data-xlink="def.weak-star-topology" href="def.weak-star-topology.html" title="弱*拓扑">弱星拓扑</a>下，以下集合构成 <span class="mx">$f$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>，其中 <span class="mx">$m\ge1$</span>，<span class="mx">$x_1,\ldots,x_m\in E$</span>，<span class="mx">$\varepsilon&gt;0$</span>：</p><div class="mx mx-d" data-mg-linked-tex="U(f;x_1,\ldots,x_m;\varepsilon)=\{g\in \href{def.dual-banach.html}{E^*}: |\href{def.weak-star-topology.html}{(g-f)(x_j)}|&lt;\varepsilon,\ 1\le j\le m\}." data-mg-part-links="[{&quot;href&quot;:&quot;def.dual-banach.html&quot;,&quot;target&quot;:&quot;def.dual-banach&quot;},{&quot;href&quot;:&quot;def.weak-star-topology.html&quot;,&quot;target&quot;:&quot;def.weak-star-topology&quot;}]">$$U(f;x_1,\ldots,x_m;\varepsilon)=\{g\in E^*: |(g-f)(x_j)|&lt;\varepsilon,\ 1\le j\le m\}.$$</div><p><a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a> <span class="mx">$(f_\alpha)$</span> <a class="pn-xlink" data-xlink="def.weak-star-topology" href="def.weak-star-topology.html" title="弱*拓扑">弱星收敛</a>到 <span class="mx">$f$</span>，当且仅当每个 <span class="mx">$x\in E$</span> 都满足 <span class="mx">$f_\alpha(x)\to f(x)$</span>。</p></div></div>
+  <div class="proof"><p>使所有求值<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>的最弱拓扑必须包含各求值映射下标量<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>。由 <a class="pn-xlink" data-xlink="prop.topology-basis-criterion" href="prop.topology-basis-criterion.html" title="拓扑基的生成判据">拓扑基的生成判据</a>，这些原像生成唯一最粗拓扑；依 <a class="pn-xlink" data-xlink="def.topology-subbase" href="def.topology-subbase.html" title="子基">子基</a>，其有限交全体构成<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">拓扑基</a>。若<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>含 <span class="mx">$f$</span>，则在每个对应开集中取以 <span class="mx">$f(x_j)$</span> 为中心的小<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a>，半径取这些正数的最小值，就得到题中的集合。空交为全空间，可取唯一测试点 <span class="mx">$0$</span>。反之所列集合本身就是有限个开原像的交。</p><p><a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a><a class="pn-xlink" data-xlink="def.weak-star-topology" href="def.weak-star-topology.html" title="弱*拓扑">弱星收敛</a>时，只取单个测试点即得逐点收敛。反之，逐点收敛为每个测试点给出一个起始指标。由<a class="pn-xlink" data-xlink="def.directed-preorder" href="def.directed-preorder.html" title="有向预序集">有向性</a>，这有限个指标有共同上界，其后的项同时满足全部约束。故网最终落入每个<a class="pn-xlink" data-xlink="def.weak-star-topology" href="def.weak-star-topology.html" title="弱*拓扑">弱星邻域</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.closed-map-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="def.continuous-map.html">连续映射</a> <span class="plus">+</span> <a href="def.closed-map.html">闭映射</a> <span class="arrow">⟹</span> <a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.closed-map-neighborhood-basis.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用闭映射构造饱和邻域</div>
+<div data-conclusion="prop.closed-map-neighborhood-basis"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\pi:Y\to X$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>的<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>，<span class="mx">$A\subseteq X$</span>。则当 <span class="mx">$U$</span> 遍历 <span class="mx">$A$</span> 的所有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>时，<span class="mx">$\pi^{-1}(U)$</span> 构成 <span class="mx">$\pi^{-1}(A)$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>，<span class="mx">$A$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>都是 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$\pi^{-1}(A)$</span></a> 的开邻域，所以一般<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>的原像也仍是邻域。反过来，给定 <span class="mx">$\pi^{-1}(A)$</span> 的任一邻域，在其中取开邻域 <span class="mx">$V$</span>。令</p><div class="mx mx-d">$$U := X \setminus \pi(Y \setminus V).$$</div><p>由 <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集与闭包</a> 知 <span class="mx">$Y\setminus V$</span> 闭。<span class="mx">$\pi$</span> <strong>闭</strong>说明 <span class="mx">$\pi(Y\setminus V)$</span> 闭，故 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。逐条验：</p><ul><li><strong><span class="mx">$A \subseteq U$</span></strong>：若 <span class="mx">$a \in A$</span>，则 <span class="mx">$\pi^{-1}(a) \subseteq \pi^{-1}(A) \subseteq V$</span>，故 <span class="mx">$\pi^{-1}(a) \cap (Y\setminus V) = \emptyset$</span>，即 <span class="mx">$a \notin \pi(Y\setminus V)$</span>，于是 <span class="mx">$a \in U$</span>；</li></ul><ul><li><strong><span class="mx">$\pi^{-1}(U) \subseteq V$</span></strong>：若 <span class="mx">$y \in \pi^{-1}(U)$</span>，则 <span class="mx">$\pi(y) \notin \pi(Y\setminus V)$</span>，特别地 <span class="mx">$y \notin Y \setminus V$</span>，即 <span class="mx">$y \in V$</span>。</li></ul><p>于是每个 <span class="mx">$\pi^{-1}(A)$</span> 的开邻域 <span class="mx">$V$</span> 都含着一个形如 <span class="mx">$\pi^{-1}(U)$</span> 的邻域，即这一族构成<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.topological-group-translations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.topological-group.html">拓扑群</a> <span class="plus">+</span> <a href="def.group.html">群</a> <span class="plus">+</span> <a href="prop.product-continuity.html">积拓扑的坐标判据</a> <span class="plus">+</span> <a href="prop.continuous-composition.html">连续映射的复合</a> <span class="plus">+</span> <a href="def.homeomorphism.html">同胚</a> <span class="arrow">⟹</span> <a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.topological-group-translations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">固定乘法的一个变量，再用逆元给出逆映射</div>
+<div data-conclusion="prop.topological-group-translations"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.topological-group" href="def.topological-group.html" title="拓扑群">拓扑群</a>，<span class="mx">$g\in G$</span>。左平移与右平移</p><div class="mx mx-d">$$L_g:G\to G,\quad x\mapsto gx,\qquad R_g:G\to G,\quad x\mapsto xg$$</div><p>都是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，逆映射分别为 <span class="mx">$L_{g^{-1}}$</span> 和 <span class="mx">$R_{g^{-1}}$</span>。</p><p>因此<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$A\subseteq G$</span> 开，当且仅当 <span class="mx">$gA$</span> 开，也当且仅当 <span class="mx">$Ag$</span> 开。把「开」换成「闭」，结论同样成立。<span class="mx">$N$</span> 是单位元 <span class="mx">$e$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，当且仅当 <span class="mx">$gN$</span> 是 <span class="mx">$g$</span> 的邻域，也当且仅当 <span class="mx">$Ng$</span> 是 <span class="mx">$g$</span> 的邻域。</p></div></div>
+  <div class="proof"><p><strong>连续性。</strong> 考虑映射 <span class="mx">$G\to G\times G$</span>，<span class="mx">$x\mapsto(g,x)$</span>。它的两个坐标分别是常值映射和恒等映射，都连续，故由 <a class="pn-xlink" data-xlink="prop.product-continuity" href="prop.product-continuity.html" title="积拓扑的坐标判据">积拓扑的坐标判据</a>，它连续。<span class="mx">$L_g$</span> 是它与乘法 <span class="mx">$G\times G\to G$</span> 的<a class="pn-xlink" data-xlink="prop.continuous-composition" href="prop.continuous-composition.html" title="连续映射的复合">复合</a>，由 <a class="pn-xlink" data-xlink="prop.continuous-composition" href="prop.continuous-composition.html" title="连续映射的复合">连续映射的复合</a>，<span class="mx">$L_g$</span> 连续。对 <span class="mx">$x\mapsto(x,g)$</span> 作同样论证，得 <span class="mx">$R_g$</span> 连续。</p><p><strong>逆映射。</strong> 由结合律，<span class="mx">$L_{g^{-1}}(L_g(x))=g^{-1}(gx)=x$</span>，<span class="mx">$L_g(L_{g^{-1}}(x))=g(g^{-1}x)=x$</span>。同理 <span class="mx">$R_{g^{-1}}$</span> 是 <span class="mx">$R_g$</span> 的逆映射。把连续性用于 <span class="mx">$g^{-1}$</span>，知这些逆映射也连续，所以 <span class="mx">$L_g$</span> 和 <span class="mx">$R_g$</span> 都是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。</p><p><strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>与<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</strong> 有 <span class="mx">$gA=L_g(A)$</span>、<span class="mx">$Ag=R_g(A)$</span>，而同胚及其逆都把<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>映为开集，把<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>映为闭集，这就给出关于开与闭的断言。若 <span class="mx">$N$</span> 是 <span class="mx">$e$</span> 的邻域，取开集 <span class="mx">$U$</span> 使 <span class="mx">$e\in U\subseteq N$</span>，则 <span class="mx">$gU$</span> 开且 <span class="mx">$g\in gU\subseteq gN$</span>，故 <span class="mx">$gN$</span> 是 <span class="mx">$g$</span> 的邻域。反过来，若开集 <span class="mx">$W$</span> 满足 <span class="mx">$g\in W\subseteq gN$</span>，则 <span class="mx">$g^{-1}W$</span> 开且 <span class="mx">$e\in g^{-1}W\subseteq N$</span>。右平移的情形相同。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">32</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.radon-measure-neighborhood">
+  <div class="edge-line"><span class="edge-head"><a href="def.radon-measure.html">Radon 测度</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部有限性要求每点都有<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>有限的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.borel-local-finite-neighborhood">
+  <div class="edge-line"><span class="edge-head"><a href="prop.borel-local-finite.html">局部有限与紧集上有限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部有限性用每一点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>表述。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-closure-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭包的判据检验点 <span class="mx">$x$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>是否与 <span class="mx">$A$</span> 相交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-sequentially-compact">
+  <div class="edge-line"><span class="edge-head"><a href="def.sequentially-compact.html">列紧</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子列收敛要求极限点的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都包含除有限项外的所有项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-basis-ordered-field">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ordered-field-neighborhood-basis.html">有序域的对称邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论说点 <span class="mx">$x$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都包含某个 <span class="mx">$B_\varepsilon(x)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.locally-path-connected-uses-closed-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-path-connected.html">局部道路连通</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>含有包含该点的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，自身不必开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-basis-punctured-neighborhood">
+  <div class="edge-line"><span class="edge-head"><a href="def.punctured-neighborhood.html">去心邻域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先选取包含中心点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，不要求该邻域本身是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.s59-neighborhood-basis-stalk">
+  <div class="edge-line"><span class="edge-head"><a href="def.stalk.html">茎与芽</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指标是该点全部<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>，按反包含排序。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-neighborhood-basis-to-sequential-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.sequential-space.html">序列空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>收敛用点的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>检测。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lch-base-uses-closed-set">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lch-compact-neighborhood-base.html">局部紧 Hausdorff 空间的紧邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论在任意给定的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>中寻找<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">紧邻域</a>。邻域含有包含该点的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，自身不必开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.closedmap-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论说 <span class="mx">$\pi^{-1}(A)$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都包含某个 <span class="mx">$\pi^{-1}(U)$</span>，其中 <span class="mx">$U$</span> 是 <span class="mx">$A$</span> 的邻域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.first-countable-uses-closed-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.first-countable.html">第一可数空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可数局部基要在该点的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>内取到一项，邻域自身不必开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.locally-finite-family-uses-closed-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-finite-family.html">局部有限族</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部有限要求每点有只遇到有限多个成员的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.discrete-neighborhood">
+  <div class="edge-line"><span class="edge-head"><a href="def.discrete-family.html">离散族</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个环境点有至多接触一项的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.base-to-riemann-sphere">
+  <div class="edge-line"><span class="edge-head"><a href="def.riemann-sphere.html">扩充复平面与球极投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限点取通常<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>，无穷远点取集合 <span class="mx">$U_R$</span> 组成的邻域基，由此指定拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-fb-chart">
+  <div class="edge-line"><span class="edge-head"><a href="def.fiber-bundle.html">纤维丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.local-trivialization" href="def.local-trivialization.html" title="局部平凡化">局部平凡化</a>取在底点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>上，无须该开邻域本身就是坐标域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.t0-criteria-uses-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.t0-criteria.html">T₀ 空间的闭包判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一个等价式比较两点的全体<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-t3-shrink">
+  <div class="edge-line"><span class="edge-head"><a href="prop.t3-shrink.html">T₃ 的邻域收缩判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被收缩的 <span class="mx">$W$</span> 是点 <span class="mx">$x$</span> 的任意<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-t0">
+  <div class="edge-line"><span class="edge-head"><a href="def.t0-space.html">T0 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等价说法比较两个不同点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>族。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-t1-criteria">
+  <div class="edge-line"><span class="edge-head"><a href="prop.t1-criteria.html">T₁ 空间的等价判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>后两个判据分别考察不含另一点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>和全体开邻域之交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-kolmogorov">
+  <div class="edge-line"><span class="edge-head"><a href="prop.kolmogorov-quotient.html">Kolmogorov 商的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商的等价关系把<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>族相同的点视作等价。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-compact-normal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.compact-hausdorff-normal.html">紧 Hausdorff 空间正规</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论中的两个不交<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>分别是所给<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-completely-normal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.completely-normal-separated.html">完全正规空间的分离集判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据要求每对分离集有不交的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>，这里是<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-normal-locally-closed">
+  <div class="edge-line"><span class="edge-head"><a href="prop.normal-locally-closed.html">正规空间的邻域里有闭邻域</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论在点的任意<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>中找到一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">闭邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.net-uses-closed-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-convergence.html">极限（滤子/网）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>网须最终落入极限点的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，邻域自身不必开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-weak-star-net-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.weak-star-net.html">弱星收敛的判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所列集合须为<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，且每个邻域都应包含其中一个。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-locally-convex-space-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-convex-space.html">局部凸空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>零的所有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>由凸的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>加细。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-ubp-baire-tvs-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ubp-baire-tvs.html">Baire 拓扑向量空间的一致有界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.equicontinuous" href="def.equicontinuous.html" title="等度连续">等度连续</a>要求给出共同<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">零邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa-closed-set-to-equicontinuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.equicontinuous.html">等度连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$x_0$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>按该定义理解，即包含某个含 <span class="mx">$x_0$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。给定中心点与误差后，同一个邻域须适用于函数族的所有成员。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.neighborhood-basis-for-krull-neighborhoods">
+  <div class="edge-line"><span class="edge-head"><a href="prop.krull-neighborhoods.html">Krull 拓扑的邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论说 <span class="mx">$\sigma$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都包含某个 <span class="mx">$U_K(\sigma)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topological-group-translations-uses-neighborhood">
+  <div class="edge-line"><span class="edge-head"><a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>最后一条把单位元处的条件移到任一点 <span class="mx">$g$</span> 处，条件是集合包含一个含该点的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.neighborhood-basis-profinite-kernel-basis">
+  <div class="edge-line"><span class="edge-head"><a href="lem.profinite-kernel-basis.html">投射核构成单位元邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论说单位元的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都包含某个投射核。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.topology-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>邻域须包含一个含有给定<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>R. Sharifi, Point-Set Topology, Definition 4.1.1, p. 55（只支持点的可数开邻域基，一般子集的定义不在其中）</li><li>Le Stum, An introduction to condensed mathematics, Exercise 8.6, p. 151（使用一般子集的邻域基，未另给定义）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">64 个</span></h2><ul class="sibs"><li><a href="def.topology.html">拓扑空间与开集</a><span class="lay">layer 2</span></li><li><a href="def.closed-set.html">闭集与闭包</a><span class="lay">layer 3</span></li><li><a href="def.subspace-topology.html">子空间拓扑</a><span class="lay">layer 3</span></li><li><a href="def.topology-base.html">基与子基</a><span class="lay">layer 3</span></li><li><a href="def.topology-subbase.html">子基</a><span class="lay">layer 3</span></li><li><a href="def.clopen.html">闭开集</a><span class="lay">layer 4</span></li><li><a href="def.closed-discrete-subgroup.html">闭离散子群</a><span class="lay">layer 4</span></li><li><a href="def.closure.html">拓扑闭包</a><span class="lay">layer 4</span></li><li><a href="def.connected.html">连通与连通分量</a><span class="lay">layer 4</span></li><li><a href="def.interior.html">内部</a><span class="lay">layer 4</span></li><li><a href="def.punctured-neighborhood.html">去心邻域</a><span class="lay">layer 4</span></li><li><a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a><span class="lay">layer 4</span></li><li><a href="prop.topology-basis-criterion.html">拓扑基的生成判据</a><span class="lay">layer 4</span></li><li><a href="def.closed-map.html">闭映射</a><span class="lay">layer 5</span></li><li><a href="def.connected-component.html">连通分量</a><span class="lay">layer 5</span></li><li><a href="def.continuous-map.html">连续映射</a><span class="lay">layer 5</span></li><li><a href="def.dense-subset.html">拓扑稠密性</a><span class="lay">layer 5</span></li><li><a href="def.open-map.html">开映射</a><span class="lay">layer 5</span></li><li><a href="def.quotient-topology.html">商拓扑</a><span class="lay">layer 5</span></li><li><a href="prop.connected-components.html">连通分量的极大性与划分</a><span class="lay">layer 5</span></li><li><a href="prop.interior-laws.html">内部与闭包的对偶</a><span class="lay">layer 5</span></li><li><a href="def.homeomorphism.html">同胚</a><span class="lay">layer 6</span></li><li><a href="def.order-topology.html">序拓扑</a><span class="lay">layer 6</span></li><li><a href="def.product-topology.html">积拓扑</a><span class="lay">layer 6</span></li><li><a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a><span class="lay">layer 6</span></li><li><a href="prop.connected-clopen.html">连通性的闭开集判据</a><span class="lay">layer 6</span></li><li><a href="prop.connected-image-closure.html">连通的像与闭包</a><span class="lay">layer 6</span></li><li><a href="prop.continuity-subbasis.html">连续性的基与子基判据</a><span class="lay">layer 6</span></li><li><a href="prop.continuous-composition.html">连续映射的复合</a><span class="lay">layer 6</span></li><li><a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a><span class="lay">layer 6</span></li><li><a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a><span class="lay">layer 6</span></li><li><a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a><span class="lay">layer 6</span></li><li><a href="prop.subspace-continuity.html">子空间拓扑的映射判据</a><span class="lay">layer 6</span></li><li><a href="def.open-cover.html">覆盖与子覆盖</a><span class="lay">layer 7</span></li><li><a href="def.topological-group.html">拓扑群</a><span class="lay">layer 7</span></li><li><a href="prop.order-topology-basis.html">序拓扑的标准基</a><span class="lay">layer 7</span></li><li><a href="def.closed-subgroup.html">闭子群</a><span class="lay">layer 8</span></li><li><a href="def.compact.html">紧</a><span class="lay">layer 8</span></li><li><a href="def.open-subgroup.html">开子群</a><span class="lay">layer 8</span></li><li><a href="def.sequential-space.html">序列空间</a><span class="lay">layer 8</span></li><li><a href="def.sequentially-compact.html">列紧</a><span class="lay">layer 8</span></li><li><a href="prop.hausdorff-net-unique.html">网的极限唯一性</a><span class="lay">layer 8</span></li><li><a href="prop.product-continuity.html">积拓扑的坐标判据</a><span class="lay">layer 8</span></li><li><a href="def.compact-open-subgroup.html">紧开子群</a><span class="lay">layer 9</span></li><li><a href="def.ordered-field-topology.html">有序域的序拓扑</a><span class="lay">layer 9</span></li><li><a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a><span class="lay">layer 9</span></li><li><a href="prop.subspace-transitive.html">子空间拓扑的传递性</a><span class="lay">layer 9</span></li><li><a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a><span class="lay">layer 9</span></li><li><a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a><span class="lay">layer 10</span></li><li><a href="prop.discrete-hom-open-kernel.html">到离散群的连续同态判据</a><span class="lay">layer 10</span></li><li><a href="prop.ordered-field-neighborhood-basis.html">有序域的对称邻域基</a><span class="lay">layer 10</span></li><li><a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a><span class="lay">layer 11</span></li><li><a href="prop.total-separation.html">全分离与全不连通</a><span class="lay">layer 12</span></li><li><a href="def.locally-path-connected.html">局部道路连通</a><span class="lay">layer 17</span></li><li><a href="ex.sierpinski-space.html">Sierpiński 空间</a><span class="lay">layer 17</span></li><li><a href="prop.open-subgroup-closed.html">开子群必为闭子群</a><span class="lay">layer 19</span></li><li><a href="def.jordan-curve.html">Jordan 曲线</a><span class="lay">layer 20</span></li><li><a href="lem.polygon-diagonal.html">简单多边形的对角线</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-schoenflies.html">Jordan–Schönflies 定理</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-polygon.html">多边形 Jordan 定理</a><span class="lay">layer 22</span></li><li><a href="prop.path-components-vs-connected.html">道路分支与连通分量</a><span class="lay">layer 25</span></li><li><a href="prop.jordan-injection.html">Jordan 曲线的连续单射刻画</a><span class="lay">layer 29</span></li><li><a href="thm.jordan-curve.html">Jordan 曲线定理</a><span class="lay">layer 32</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.neighborhood-basis">在星图里打开「邻域与邻域基」</a>　·　
+      <a href="../browse/topology.general.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.neighborhood-basis.md">Markdown 原文</a>　·　
+      <a href="def.neighborhood-basis.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.neighborhood-basis</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

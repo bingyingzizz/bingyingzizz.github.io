@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>按模数的正因数判别非零类是否可逆 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：剩余类环的单位群 + 域 + 素数 ⟹ 剩余类环的域判据。模 1 时零与单位元重合，故不是域。若 n 是素数，每个非零类的代表元都不被 n 整除，故与 n 互素而可逆，所得非零交换环是域。若 n 为合数，取正因数 a 满足 1&lt;a&lt;n 。则 [a] 非零而 gcd(a,n)=a1…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.zmodn-field.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.zmodn-field</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.zmodn-field</code></p>
+  <h1>按模数的正因数判别非零类是否可逆</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.zmodn-units.html">剩余类环的单位群</a> <span class="op">+</span> <a href="../nodes/def.field.html">域</a> <span class="op">+</span> <a href="../nodes/def.prime.html">素数</a> <span class="op">⟹</span> <a href="../nodes/prop.zmodn-field.html">剩余类环的域判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.zmodn-units.html">剩余类环的单位群</a> <span class="an-en" lang="en">Invertibility criterion for residue classes and the order of the unit group</span> <code>prop.zmodn-units</code>
+  <div class="an-stm"><p>对正<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，单位群 <span class="mx" data-mg-linked-tex="(\href{../nodes/def.zmodn.html}{\mathbb{Z}/n\mathbb{Z}})^{\times} = \{[a] : \href{../nodes/def.gcd.html}{\gcd(a, n)} = 1\}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.zmodn.html&quot;,&quot;target&quot;:&quot;def.zmodn&quot;},{&quot;href&quot;:&quot;../nodes/def.gcd.html&quot;,&quot;target&quot;:&quot;def.gcd&quot;}]">$(\mathbb{Z}/n\mathbb{Z})^{\times} = \{[a] : \gcd(a, n) = 1\}$</span> 有 <a class="pn-xlink" data-xlink="def.euler-phi" href="../nodes/def.euler-phi.html" title="Euler 函数"><span class="mx">$\varphi(n)$</span></a> 个元素。模 <span class="mx">$1$</span> 时取<a class="pn-xlink" data-xlink="ex.trivial-group" href="../nodes/ex.trivial-group.html" title="平凡群">平凡群</a>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.field.html">域</a> <span class="an-en" lang="en">Field</span> <code>def.field</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是一个<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$F$</span> 上的两个<strong><a class="pn-xlink" data-xlink="def.binary-operation" href="../nodes/def.binary-operation.html" title="二元运算">二元运算</a></strong>（即两个函数 <span class="mx">$F \times F \to F$</span>）。称 <span class="mx">$(F, +, \cdot)$</span> 是一个<strong>域</strong>，当且仅当：</p><ul><li><span class="mx">$(F, +)$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>；</li><li><span class="mx">$(F \setminus \{0\}, \cdot)$</span> 是<strong>阿贝尔群</strong>（这里 <span class="mx">$0$</span> 是加法群的单位元）；</li><li><strong>分配律</strong> <span class="mx">$a (b + c) = ab + ac$</span> 和 <span class="mx">$(a+b)c=ac+bc$</span> 对一切 <span class="mx">$a, b, c \in F$</span> 成立。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.prime.html">素数</a> <span class="an-en" lang="en">Prime number</span> <code>def.prime</code>
+  <div class="an-stm"><p>大于 <span class="mx">$1$</span> 的<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a> <span class="mx">$p$</span> 叫<strong>素数</strong>，若它的<a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除">正因数</a>只有 <span class="mx">$1$</span> 与 <span class="mx">$p$</span> 本身。大于 <span class="mx">$1$</span> 且不是素数的整数叫<strong>合数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.zmodn-field.html">剩余类环的域判据</a> <span class="an-en" lang="en">A residue class ring is a field if and only if the modulus is prime</span> <code>prop.zmodn-field</code>
+  <div class="an-stm"><div data-conclusion="prop.zmodn-field"><div lang="zh-CN"><p>设 <span class="mx">$n$</span> 是正<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>。<a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.html" title="剩余类环">剩余类环</a> <a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.html" title="剩余类环"><span class="mx">$\mathbb Z/n\mathbb Z$</span></a> 是<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>当且仅当 <span class="mx">$n$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a>。模素数 <span class="mx">$p$</span> 所得的域记为 <span class="mx">$\mathbb F_p$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.zmodn-field"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$n$</span> be a positive integer. The residue class ring <a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.en.html" title="the ring of residue classes"><span class="mx">$\mathbb Z/n\mathbb Z$</span></a> is a field if and only if <span class="mx">$n$</span> is prime. The field obtained modulo the prime <span class="mx">$p$</span> is denoted by <span class="mx">$\mathbb F_p$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Using positive divisors of the modulus to test invertibility of nonzero classes</h3><div class="proof" lang="en"><p>For modulus <span class="mx">$1$</span>, zero coincides with the identity, so the ring is not a field. If <span class="mx">$n$</span> is prime, each representative of a nonzero class is not divisible by <span class="mx">$n$</span> and is therefore coprime to <span class="mx">$n$</span>. Thus every nonzero class is invertible, so this nonzero commutative ring is a field. If <span class="mx">$n$</span> is composite, take a positive divisor <span class="mx">$a$</span> satisfying <span class="mx">$1&lt;a&lt;n$</span>. Then <a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.en.html" title="the ring of residue classes"><span class="mx">$[a]$</span></a> is nonzero but <a class="pn-xlink" data-xlink="def.gcd" href="../nodes/def.gcd.en.html" title="greatest common divisor"><span class="mx">$\gcd(a,n)=a&gt;1$</span></a>, so it is not invertible.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>模 <span class="mx">$1$</span> 时零与单位元重合，故不是域。若 <span class="mx">$n$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a>，每个非零类的<a class="pn-xlink" data-xlink="def.quotient-set" href="../nodes/def.quotient-set.html" title="商集与等价类">代表元</a>都不被 <span class="mx">$n$</span> <a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除">整除</a>，故与 <span class="mx">$n$</span> <a class="pn-xlink" data-xlink="def.gcd" href="../nodes/def.gcd.html" title="最大公因数">互素</a>而<a class="pn-xlink" data-xlink="prop.zmodn-units" href="../nodes/prop.zmodn-units.html" title="剩余类环的单位群">可逆</a>，所得非零<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换环</a>是域。若 <span class="mx">$n$</span> 为<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">合数</a>，取<a class="pn-xlink" data-xlink="def.divides" href="../nodes/def.divides.html" title="整除">正因数</a> <span class="mx">$a$</span> 满足 <span class="mx">$1&lt;a&lt;n$</span>。则 <a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.html" title="剩余类环"><span class="mx">$[a]$</span></a> 非零而 <a class="pn-xlink" data-xlink="def.gcd" href="../nodes/def.gcd.html" title="最大公因数"><span class="mx">$\gcd(a,n)=a&gt;1$</span></a>，所以它<a class="pn-xlink" data-xlink="prop.zmodn-units" href="../nodes/prop.zmodn-units.html" title="剩余类环的单位群">不可逆</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.zmodn-field">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.zmodn-field.html#e-imp.zmodn-field">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.zmodn-field.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

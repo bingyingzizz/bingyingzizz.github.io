@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复数无穷乘积、绝对收敛与允许零的部分积极限（complex infinite products: convergence, absolute convergence, and partial-product limits that may be zero） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (un)n≥1 是复数列，规定空积 P0=1 ，记部分积 PN=∏n=1^N un 。若 PN 在复数域中收敛到非零极限 P ，称数项无穷乘积 ∏n=1^∞un 收敛，且其值为 P 。 对各因子非零的乘积，若 ∑n≥1|un-1|&lt;∞ ，称它绝对收敛。此条件等价于正项乘积 ∏n(1+|un-1|) 收敛，见… · English: complex infinite products: convergence, absolute convergence, and partial-product limits that may be zero">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.infinite-product-complex.html">
+<link rel="alternate" type="text/markdown" href="def.infinite-product-complex.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.infinite-product-complex.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.infinite-product-complex.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.infinite-product-complex.html">
+<link rel="alternate" hreflang="x-default" href="def.infinite-product-complex.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="复数无穷乘积、绝对收敛与允许零的部分积极限（complex infinite products: convergence, absolute convergence, and partial-product limits that may be zero） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (un)n≥1 是复数列，规定空积 P0=1 ，记部分积 PN=∏n=1^N un 。若 PN 在复数域中收敛到非零极限 P ，称数项无穷乘积 ∏n=1^∞un 收敛，且其值为 P 。 对各因子非零的乘积，若 ∑n≥1|un-1|&lt;∞ ，称它绝对收敛。此条件等价于正项乘积 ∏n(1+|un-1|) 收敛，见… · English: complex infinite products: convergence, absolute convergence, and partial-product limits that may be zero">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.infinite-product-complex.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.infinite-product-complex.html#concept","name":"复数无穷乘积的收敛","alternateName":"complex infinite products: convergence, absolute convergence, and partial-product limits that may be zero","description":"设 (un)n≥1 是复数列，规定空积 P0=1 ，记部分积 PN=∏n=1^N un 。若 PN 在复数域中收敛到非零极限 P ，称数项无穷乘积 ∏n=1^∞un 收敛，且其值为 P 。 对各因子非零的乘积，若 ∑n≥1|un-1|<∞ ，称它绝对收敛。此条件等价于正项乘积 ∏n(1+|un-1|) 收敛，见…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.infinite-product-complex.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.infinite-product-complex","keywords":"无穷乘积, 复数, 绝对收敛"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"数项级数的敛散性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html"},{"@type":"ListItem","position":4,"name":"复数无穷乘积的收敛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.infinite-product-complex.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">复数无穷乘积的收敛</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.infinite-product-complex.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>复数无穷乘积的收敛<span class="en" lang="en">complex infinite products: convergence, absolute convergence, and partial-product limits that may be zero</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.infinite-product-complex">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.infinite-product-complex.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">复数无穷乘积、绝对收敛与允许零的部分积极限</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 23</li><li>数学分析</li><li>复变函数</li><li>数项级数的敛散性</li></ul>
+    <p class="idline"><code>def.infinite-product-complex</code> · 无穷乘积 · 复数 · 绝对收敛</p>
+    <p class="aka"><span class="aka-k">又称</span>复无穷乘积<span class="aka-s">·</span>复数项无穷乘积<span class="aka-s">·</span>complex infinite product<span class="aka-s">·</span>absolute convergence of products</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$(u_n)_{n\ge1}$</span> 是<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数列</a>，规定空积 <span class="mx">$P_0=1$</span>，记部分积 <span class="mx">$P_N=\prod_{n=1}^N u_n$</span>。若 <span class="mx">$P_N$</span> 在<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数域</a>中<a class="pn-xlink" data-xlink="def.metric-convergence" href="def.metric-convergence.html" title="度量收敛">收敛</a>到非零极限 <span class="mx">$P$</span>，称数项无穷乘积 <span class="mx">$\prod_{n=1}^{\infty}u_n$</span> 收敛，且其值为 <span class="mx">$P$</span>。</p><p>对各因子非零的乘积，若 <span class="mx">$\sum_{n\ge1}|u_n-1|&lt;\infty$</span>，称它绝对收敛。此条件等价于正项乘积 <span class="mx">$\prod_n(1+|u_n-1|)$</span> 收敛，见 <a class="pn-xlink" data-xlink="thm.positive-product" href="thm.positive-product.html" title="非负增量无穷乘积判据">非负增量无穷乘积判据</a>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.infinite-product.html">无穷乘积的收敛</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>因子情形就是 <a class="pn-xlink" data-xlink="def.infinite-product" href="def.infinite-product.html" title="无穷乘积的收敛">无穷乘积的收敛</a>。若某个因子为零，完整部分积最终为零；若所有因子非零而部分积趋于零（如 <span class="mx">$u_n=1/2$</span>），也不满足这里数项无穷乘积的非零极限约定。在复函数乘积的局部一致收敛讨论中，可把部分积极限作为函数并允许零值，零点处需要单独考虑零因子与非零尾积；见 <a class="pn-xlink" data-xlink="lem.canonical-product" href="lem.canonical-product.html" title="初等因子乘积的收敛与零点">初等因子乘积的收敛与零点</a>。两个约定应分清。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$(u_n)_{n\ge1}$</span> be a sequence of complex numbers. Set the empty product to <span class="mx">$P_0=1$</span> and denote the partial products by <span class="mx">$P_N=\prod_{n=1}^N u_n$</span>. If <span class="mx">$P_N$</span> converges in the complex field to a nonzero limit <span class="mx">$P$</span>, the numerical infinite product <span class="mx">$\prod_{n=1}^{\infty}u_n$</span> is called convergent, with value <span class="mx">$P$</span>.</p><p>For a product in which every factor is nonzero, if <span class="mx">$\sum_{n\ge1}|u_n-1|&lt;\infty$</span>, it is called absolutely convergent. This condition is equivalent to convergence of the positive-term product <span class="mx">$\prod_n(1+|u_n-1|)$</span>; see <a class="pn-xlink" data-xlink="thm.positive-product" href="thm.positive-product.en.html" title="Infinite products with nonnegative increments">Infinite products with nonnegative increments</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The case of real factors is <a class="pn-xlink" data-xlink="def.infinite-product" href="def.infinite-product.en.html" title="Convergence of infinite products">Convergence of infinite products</a>. If any factor is zero, the full partial products are eventually zero. If all factors are nonzero but the partial products tend to zero (for example <span class="mx">$u_n=1/2$</span>), this also fails the nonzero-limit convention for numerical infinite products used here. In discussions of locally uniform convergence of products of complex functions, the limit of the partial products may be treated as a function taking zero values; zero factors and nonzero tail products must be handled separately at a zero. See <a class="pn-xlink" data-xlink="lem.canonical-product" href="lem.canonical-product.en.html" title="Convergence and zeros of products of elementary factors">Convergence and zeros of products of elementary factors</a>. These two conventions should be distinguished.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.infinite-product-for-canonical-product-growth">
+  <div class="edge-line"><span class="edge-head"><a href="prop.canonical-product-growth.html">固定次数的典范乘积增长估计</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用复函数部分积的局部一致极限；在每个不是指定零点的位置对应非零数项乘积；在指定零点处允许完整乘积为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.infinite-product-for-canonical-product">
+  <div class="edge-line"><span class="edge-head"><a href="lem.canonical-product.html">初等因子乘积的收敛与零点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定点后，去掉有限个零因子的尾积按<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>无穷乘积的非零收敛处理，完整函数积在这些零点可以为零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.infinite-product-to-weierstrass-entire">
+  <div class="edge-line"><span class="edge-head"><a href="thm.weierstrass-product.html">Weierstrass 乘积定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数乘积通过部分积的内闭一致极限定义；指定零点允许极限取零，非零点的尾积为非零数项乘积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.infinite-product-to-hadamard-entire">
+  <div class="edge-line"><span class="edge-head"><a href="thm.hadamard-factorization.html">Hadamard 分解定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>统一次数的初等因子形成局部一致收敛的乘积；指定零点处允许取零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.euler-complex-product">
+  <div class="edge-line"><span class="edge-head"><a href="thm.euler-product.html">Euler 乘积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Euler 乘积是<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>项乘积的非零极限；<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>按因子与1之差的绝对值之和判断。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dirichlet-complex-product">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dirichlet-euler-product.html">Dirichlet L 函数的 Euler 乘积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>右端是<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>的<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>无穷乘积，部分积极限非零。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.complex-infinite-product-complex">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>因子与部分积都属于<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complex-infinite-product-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-convergence.html">度量收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>部分积按通常复数模给出的距离取极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complex-infinite-product-abs">
+  <div class="edge-line"><span class="edge-head"><a href="def.absolute-convergence.html">绝对收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>要求因子与1之差的绝对值级数收敛。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>R. P. Agarwal, K. Perera, S. Pinelas, An Introduction to Complex Analysis (2011), Lecture 42, pp. 281–282, (42.1), Theorems 42.4–42.5（数项收敛及绝对收敛；非零因子条件明确化）, https://homepages.uc.edu/~herronda/complex_analysis/Texts/Intro2ComplexAnalysis.pdf#page=296</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.bernoulli-number.html">伯努利数</a><span class="lay">layer 9</span></li><li><a href="prop.bernoulli-identities.html">Bernoulli 数的生成函数与多项式恒等式</a><span class="lay">layer 15</span></li><li><a href="def.infinite-product.html">无穷乘积的收敛</a><span class="lay">layer 20</span></li><li><a href="def.absolute-convergence.html">绝对收敛</a><span class="lay">layer 22</span></li><li><a href="def.series-positive-negative-part.html">级数的正部与负部</a><span class="lay">layer 22</span></li><li><a href="thm.series-grouping.html">收敛级数的加括号定理</a><span class="lay">layer 22</span></li><li><a href="def.conditional-convergence.html">条件收敛</a><span class="lay">layer 23</span></li><li><a href="thm.product-necessary.html">无穷乘积收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="thm.series-linearity.html">收敛级数的线性组合</a><span class="lay">layer 23</span></li><li><a href="thm.series-term-zero.html">级数收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="prop.root-test-infinitely-often.html">根值判别法的发散准则（无穷多项）</a><span class="lay">layer 24</span></li><li><a href="thm.geometric-series.html">几何级数</a><span class="lay">layer 24</span></li><li><a href="thm.comparison-test.html">比较判别法</a><span class="lay">layer 26</span></li><li><a href="prop.ratio-comparison-test.html">比值比较判别法</a><span class="lay">layer 27</span></li><li><a href="prop.ratio-test-eventual.html">比值判别法（最终控制与上下极限形式）</a><span class="lay">layer 27</span></li><li><a href="thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a><span class="lay">layer 27</span></li><li><a href="thm.cauchy-condensation.html">Cauchy 凝聚判别法</a><span class="lay">layer 27</span></li><li><a href="thm.kummer.html">Kummer 判别法</a><span class="lay">layer 27</span></li><li><a href="thm.root-test.html">根值判别法</a><span class="lay">layer 27</span></li><li><a href="thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a><span class="lay">layer 28</span></li><li><a href="thm.p-series.html">p-级数</a><span class="lay">layer 28</span></li><li><a href="thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.ratio-test.html">比值判别法（d'Alembert）</a><span class="lay">layer 29</span></li><li><a href="thm.riemann-rearrangement.html">Riemann 重排定理</a><span class="lay">layer 29</span></li><li><a href="lem.abel-summation.html">Abel 求和（分部求和）</a><span class="lay">layer 30</span></li><li><a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a><span class="lay">layer 30</span></li><li><a href="lem.abel-inequality.html">Abel 不等式</a><span class="lay">layer 31</span></li><li><a href="thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.integral-test.html">积分判别法</a><span class="lay">layer 31</span></li><li><a href="thm.rearrangement.html">重排不变性</a><span class="lay">layer 31</span></li><li><a href="thm.series-product.html">Cauchy 乘积</a><span class="lay">layer 31</span></li><li><a href="thm.leibniz-alternating-series.html">交错级数的 Leibniz 判别法</a><span class="lay">layer 32</span></li><li><a href="thm.euler-maclaurin.html">欧拉–麦克劳林公式</a><span class="lay">layer 33</span></li><li><a href="prop.log-quadratic-series-criterion.html">对数二次判据</a><span class="lay">layer 35</span></li><li><a href="thm.bertrand-test.html">贝特朗判别法（Bertrand）</a><span class="lay">layer 35</span></li><li><a href="thm.product-log.html">正项无穷乘积的对数判据</a><span class="lay">layer 35</span></li><li><a href="thm.raabe-test.html">拉阿伯判别法（Raabe）</a><span class="lay">layer 35</span></li><li><a href="thm.gauss-test.html">Gauss 判别法</a><span class="lay">layer 36</span></li><li><a href="thm.positive-product.html">非负增量无穷乘积判据</a><span class="lay">layer 36</span></li><li><a href="thm.series-square-and-product-equiconvergence.html">平方项级数与无穷乘积同敛散</a><span class="lay">layer 36</span></li><li><a href="cor.gauss-test-ratio-limit.html">带首项常数的 Gauss 判别法</a><span class="lay">layer 37</span></li><li><a href="thm.infinite-product-absolute-convergence.html">无穷乘积的绝对收敛充分判据</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.infinite-product-complex">在星图里打开「复数无穷乘积的收敛」</a>　·　
+      <a href="../browse/analysis.series.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.infinite-product-complex.md">Markdown 原文</a>　·　
+      <a href="def.infinite-product-complex.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.infinite-product-complex</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

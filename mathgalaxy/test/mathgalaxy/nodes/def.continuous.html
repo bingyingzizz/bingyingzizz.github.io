@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>连续：\varepsilon-\delta 判据（continuous） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f:mathbb R→mathbb R ，两端均取通常拓扑。以下两条等价。 对每个开集 V⊆mathbb R ，原像 f^-1(V) 都是开集。 对每个 x0∈mathbb R 和每个 ε0 ，存在 δ0 ，使对所有 x∈mathbb R 都有 |x-x0|&lt;δ ⟹ |f(x)-f(x0)|&lt;ε. 第一条说… · English: continuous">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous.html">
+<link rel="alternate" type="text/markdown" href="def.continuous.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.continuous.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.continuous.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.continuous.html">
+<link rel="alternate" hreflang="x-default" href="def.continuous.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="连续：\varepsilon-\delta 判据（continuous） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f:mathbb R→mathbb R ，两端均取通常拓扑。以下两条等价。 对每个开集 V⊆mathbb R ，原像 f^-1(V) 都是开集。 对每个 x0∈mathbb R 和每个 ε0 ，存在 δ0 ，使对所有 x∈mathbb R 都有 |x-x0|&lt;δ ⟹ |f(x)-f(x0)|&lt;ε. 第一条说… · English: continuous">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous.html#concept","name":"连续（ε-δ 判据）","alternateName":"continuous","description":"设 f:mathbb R→mathbb R ，两端均取通常拓扑。以下两条等价。 对每个开集 V⊆mathbb R ，原像 f^-1(V) 都是开集。 对每个 x0∈mathbb R 和每个 ε0 ，存在 δ0 ，使对所有 x∈mathbb R 都有 |x-x0|<δ ⟹ |f(x)-f(x0)|<ε. 第一条说…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"连续, ε-δ, 度量空间"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"实数与极限","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real.html"},{"@type":"ListItem","position":4,"name":"连续（ε-δ 判据）","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.real.html">实数与极限</a><span class="sep">›</span><span aria-current="page">连续（ε-δ 判据）</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.continuous.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>连续（ε-δ 判据）<span class="en" lang="en">continuous</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.continuous">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.continuous.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">连续：<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 判据</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 22</li><li>数学分析</li><li>拓扑学</li><li>实数与极限</li></ul>
+    <p class="idline"><code>def.continuous</code> · 连续 · ε-δ · 度量空间</p>
+    <p class="aka"><span class="aka-k">又称</span>连续<span class="aka-s">·</span>continuous<span class="aka-s">·</span>连续函数<span class="aka-s">·</span>连续 ε-δ<span class="aka-s">·</span>ε-δ</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$f:\mathbb R\to\mathbb R$</span>，两端均取<a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">通常拓扑</a>。以下两条等价。</p><ol><li value="1">对每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$V\subseteq\mathbb R$</span>，原像 <span class="mx">$f^{-1}(V)$</span> 都是开集。</li><li value="2">对每个 <span class="mx">$x_0\in\mathbb R$</span> 和每个 <span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$\delta&gt;0$</span>，使对所有 <span class="mx">$x\in\mathbb R$</span> 都有</li></ol><div class="mx mx-d">$$|x-x_0|&lt;\delta\ \Longrightarrow\ |f(x)-f(x_0)|&lt;\varepsilon.$$</div><p>第一条说 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。第二条中若只考察一个固定的 <span class="mx">$x_0$</span>，就得到 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">在该点连续</a>的判据。</p>
+  </section>
+
+  <section class="sec"><h2>一般结论</h2><a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.real-continuity-sequence.html">实函数连续的数列判据</a> · <a href="prop.continuous-arithmetic.html">连续函数的运算</a></section>
+<section class="sec notes"><h2>说明</h2><p>这里允许 <span class="mx">$\delta$</span> 同时依赖于 <span class="mx">$x_0$</span> 和 <span class="mx">$\varepsilon$</span>。若对每个 <span class="mx">$\varepsilon$</span> 都能选到适用于所有 <span class="mx">$x_0$</span> 的同一个 <span class="mx">$\delta$</span>，就得到<a class="pn-xlink" data-xlink="def.uniform-continuity" href="def.uniform-continuity.html" title="一致连续">一致连续</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$f:\mathbb R\to\mathbb R$</span>, both spaces with their usual topologies. The following are equivalent.</p><ol><li value="1">For each <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> <span class="mx">$V\subseteq\mathbb R$</span>, its preimage <span class="mx">$f^{-1}(V)$</span> is open.</li><li value="2">For every <span class="mx">$x_0\in\mathbb R$</span> and every <span class="mx">$\varepsilon&gt;0$</span> there exists <span class="mx">$\delta&gt;0$</span> such that for all <span class="mx">$x\in\mathbb R$</span>,</li></ol><div class="mx mx-d">$$|x-x_0|&lt;\delta\ \Longrightarrow\ |f(x)-f(x_0)|&lt;\varepsilon.$$</div><p>The first says <span class="mx">$f$</span> is a <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.en.html" title="continuous map">continuous map</a>. Restricting the second to one fixed <span class="mx">$x_0$</span> gives the criterion for continuity of <span class="mx">$f$</span> at that point.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Here <span class="mx">$\delta$</span> may depend on both <span class="mx">$x_0$</span> and <span class="mx">$\varepsilon$</span>. If for each <span class="mx">$\varepsilon$</span> a single <span class="mx">$\delta$</span> can be chosen that works for all <span class="mx">$x_0$</span>, one obtains uniform continuity.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ftc-part1">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.integral-linear.html">积分的线性与区间可加</a> <span class="plus">+</span> <a href="prop.integral-order.html">积分的保序与估计</a> <span class="arrow">⟹</span> <a href="thm.ftc-riemann-part1.html">变上限积分的导数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.ftc-part1.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">区间可加 + 基本估计 <span class="mx">$\implies$</span> 变上限积分的导数</div>
+<div data-conclusion="thm.ftc-riemann-part1"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上可积，定义</p><a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.html" title="Riemann 可积"><div class="mx mx-d">$$F(x) := \int_a^x f, \qquad x \in [a, b]$$</div></a><p>则：</p><p><strong>(a)</strong> <span class="mx">$F$</span> 在 <span class="mx">$[a, b]$</span> 上<a class="pn-xlink" data-xlink="def.continuous" href="def.continuous.html" title="连续（ε-δ 判据）">连续</a>；事实上若 <span class="mx">$|f| \le M$</span> 则 <span class="mx">$|F(y) - F(x)| \le M|y - x|$</span>（即 <span class="mx">$F$</span> 是 Lipschitz 的）。</p><p><strong>(b)</strong> 若 <span class="mx">$f$</span> 在 <span class="mx">$x_0 \in (a, b)$</span> 处连续，则 <span class="mx">$F$</span> 在 <span class="mx">$x_0$</span> 处<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">可导</a>，且</p><a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><div class="mx mx-d">$$F'(x_0) = f(x_0)$$</div></a></div></div>
+  <div class="proof"><p>设 <span class="mx">$|f| \le M$</span>。</p><p><strong>(a)</strong> 对 <span class="mx">$x &lt; y$</span>，由<a class="pn-xlink" data-xlink="prop.integral-linear" href="prop.integral-linear.html" title="积分的线性与区间可加">区间可加性</a> <a class="pn-xlink" data-xlink="prop.integral-linear" href="prop.integral-linear.html" title="积分的线性与区间可加"><span class="mx">$F(y) - F(x) = \int_x^y f$</span></a>，再由基本估计 <span class="mx">$|F(y) - F(x)| \le M(y - x)$</span>。</p><p>故 <span class="mx">$F$</span> 是 Lipschitz 的，特别地<a class="pn-xlink" data-xlink="def.continuous" href="def.continuous.html" title="连续（ε-δ 判据）">连续</a>（给定 <span class="mx">$\varepsilon &gt; 0$</span> 取 <span class="mx">$\delta = \varepsilon / M$</span>，<span class="mx">$M = 0$</span> 时平凡）。</p><p><strong>(b)</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 连续，给定 <span class="mx">$\varepsilon &gt; 0$</span>，取 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$|x - x_0| &lt; \delta$</span> 时 <span class="mx">$|f(x) - f(x_0)| &lt; \varepsilon$</span>。则对 <span class="mx">$0 &lt; h &lt; \delta$</span></p><div class="mx mx-d">$$\frac{F(x_0 + h) - F(x_0)}{h} - f(x_0) = \frac{1}{h}\int_{x_0}^{x_0 + h} \bigl( f - f(x_0) \bigr)$$</div><p>（这里用区间可加性与线性性把 <span class="mx">$\int_{x_0}^{x_0+h} f(x_0) = h f(x_0)$</span> 提出来。）右端的绝对值 <span class="mx">$\le \frac{1}{h} \cdot \varepsilon \cdot h = \varepsilon$</span>，由基本估计。</p><p><span class="mx">$h &lt; 0$</span> 时同法（注意商里 <span class="mx">$h$</span> 为负、积分上下限颠倒，两次符号相消）。</p><p>故 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$F'(x_0) = f(x_0)$</span></a>。</p><p>∎</p></div>
+  <div class="edge-note"><p>在已有<a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.html" title="Riemann 可积">可积性</a>的前提下，(b) 只要求 <span class="mx">$f$</span> 在所求导的那一点<a class="pn-xlink" data-xlink="def.continuous" href="def.continuous.html" title="连续（ε-δ 判据）">连续</a>。<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">差商</a>的估计只涉及该点附近的积分。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-eq.real-continuity-epsilon-delta">
+  <div class="edge-line"><span class="edge-head"><a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a>、<a href="def.real-metric-space.html">实数的度量</a>、<a href="def.metric-continuity.html">度量空间的连续</a>、<a href="def.continuous-map.html">连续映射</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/eq.real-continuity-epsilon-delta.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在定义域和值域中代入实数的通常距离</div>
+<div data-conclusion="def.continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:\mathbb R\to\mathbb R$</span>，两端均取<a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">通常拓扑</a>。以下两条等价。</p><ol><li value="1">对每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$V\subseteq\mathbb R$</span>，原像 <span class="mx">$f^{-1}(V)$</span> 都是开集。</li><li value="2">对每个 <span class="mx">$x_0\in\mathbb R$</span> 和每个 <span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$\delta&gt;0$</span>，使对所有 <span class="mx">$x\in\mathbb R$</span> 都有</li></ol><div class="mx mx-d">$$|x-x_0|&lt;\delta\ \Longrightarrow\ |f(x)-f(x_0)|&lt;\varepsilon.$$</div><p>第一条说 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。第二条中若只考察一个固定的 <span class="mx">$x_0$</span>，就得到 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">在该点连续</a>的判据。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">实数的度量</a>，两端的通常拓扑均由 <span class="mx">$d(x,y)=|x-y|$</span> 诱导。固定 <span class="mx">$x_0$</span>，在 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">度量空间的连续</a> 中分别代入</p><div class="mx mx-d">$$d(x,x_0)=|x-x_0|,\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$</div><p>便得到所列的 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 条件。此时只刻画了 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 处的连续性。</p><p>令 <span class="mx">$x_0$</span> 遍历 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a>。由 <a class="pn-xlink" data-xlink="prop.metric-continuity-equiv" href="prop.metric-continuity-equiv.html" title="度量连续与拓扑连续">度量连续与拓扑连续</a>，上述条件在每一点成立，当且仅当每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像都是开集。后者正是 <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> 中的连续性。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.mc-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-continuity.html">度量空间的连续</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定一点后，对每个允许的函数值误差，都要找到一个相应的自变量距离界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.realmetric-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.real-metric-space.html">实数的度量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>通常距离把自变量的距离写成 <span class="mx">$|x-x_0|$</span>，把函数值的距离写成 <span class="mx">$|f(x)-f(x_0)|$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.continuous-specialcase">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-map.html">连续映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一条用<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像刻画整个实轴上的连续性，第二条要求每一点都满足相应的误差条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.abs-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.abs.html">绝对值 |x|</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续的定义把「接近」写成 <span class="mx">$|x - x_0| &lt; \delta$</span> 与 <span class="mx">$|f(x) - f(x_0)| &lt; \varepsilon$</span>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudin, Principles of Mathematical Analysis, Ch. 4</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">2 条</span></h2><ul class="hooks"><li><span class="q">连续所需的 delta</span><span class="also">也看 <a href="def.metric-continuity.html">度量空间的连续</a></span></li><li><span class="q">连续一定可导吗</span><span class="also">也看 <a href="def.derivative.html">导数</a>、<a href="thm.uniform-limit-derivative.html">导数与极限交换</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">25 个</span></h2><ul class="sibs"><li><a href="def.cauchy-sequence.html">Cauchy 列</a><span class="lay">layer 19</span></li><li><a href="def.extended-real.html">扩充实数 [−∞,+∞]</a><span class="lay">layer 19</span></li><li><a href="def.interval.html">区间</a><span class="lay">layer 19</span></li><li><a href="def.sequence-limit.html">数列极限</a><span class="lay">layer 19</span></li><li><a href="def.real-metric-space.html">实数的度量</a><span class="lay">layer 20</span></li><li><a href="def.function-limit.html">函数极限</a><span class="lay">layer 21</span></li><li><a href="def.limsup-liminf.html">数列的上、下极限</a><span class="lay">layer 21</span></li><li><a href="def.series.html">级数收敛</a><span class="lay">layer 21</span></li><li><a href="prop.limit-basic.html">极限的基本性质</a><span class="lay">layer 21</span></li><li><a href="prop.sequence-limit-metric-specialization.html">实数列极限是度量收敛的特例</a><span class="lay">layer 21</span></li><li><a href="def.function-limit-onesided.html">单侧极限</a><span class="lay">layer 22</span></li><li><a href="def.limsup-function.html">函数的上、下极限</a><span class="lay">layer 22</span></li><li><a href="prop.function-limit-filter-equivalence.html">函数极限是沿滤子收敛的特例</a><span class="lay">layer 22</span></li><li><a href="prop.limit-arithmetic.html">极限的四则运算与保序性</a><span class="lay">layer 22</span></li><li><a href="prop.limsup-criterion.html">上下极限与数列收敛</a><span class="lay">layer 22</span></li><li><a href="thm.cesaro-mean-limit.html">Cesàro 平均收敛</a><span class="lay">layer 22</span></li><li><a href="thm.heine-function-limit.html">函数极限的 Heine 判据</a><span class="lay">layer 22</span></li><li><a href="thm.squeeze.html">夹逼定理</a><span class="lay">layer 22</span></li><li><a href="def.derivative.html">导数</a><span class="lay">layer 23</span></li><li><a href="prop.onesided-limit-restriction.html">单侧极限等价于限制定义域后的函数极限</a><span class="lay">layer 23</span></li><li><a href="prop.real-continuity-sequence.html">实函数连续的数列判据</a><span class="lay">layer 23</span></li><li><a href="prop.two-sided-limit.html">双侧极限的单侧判据</a><span class="lay">layer 23</span></li><li><a href="thm.stolz-cesaro.html">Stolz–Cesàro 定理</a><span class="lay">layer 23</span></li><li><a href="def.dini-derivative.html">Dini 导数</a><span class="lay">layer 24</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.continuous">在星图里打开「连续（ε-δ 判据）」</a>　·　
+      <a href="../browse/analysis.real.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.continuous.md">Markdown 原文</a>　·　
+      <a href="def.continuous.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.continuous</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

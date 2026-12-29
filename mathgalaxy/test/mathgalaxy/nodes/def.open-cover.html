@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>集合覆盖、开覆盖与子覆盖（Set covers, open covers, and subcovers） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 A⊆ X ， (Ui)i∈ I 是 X 的子集族。若 A⊆⋃i∈ IUi, 就称它覆盖 A 。当 A=X 时即各成员之并等于 X 。若 X 是拓扑空间且各 Ui 都在 X 中开（闭），就是 A 的开覆盖（闭覆盖）。若 J⊆ I 且 (Uj)j∈ J 仍覆盖 A ，则称它为原覆盖的子覆盖； J 有限时称有限子覆… · English: Set covers, open covers, and subcovers">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-cover.html">
+<link rel="alternate" type="text/markdown" href="def.open-cover.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.open-cover.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.open-cover.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.open-cover.html">
+<link rel="alternate" hreflang="x-default" href="def.open-cover.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="集合覆盖、开覆盖与子覆盖（Set covers, open covers, and subcovers） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 A⊆ X ， (Ui)i∈ I 是 X 的子集族。若 A⊆⋃i∈ IUi, 就称它覆盖 A 。当 A=X 时即各成员之并等于 X 。若 X 是拓扑空间且各 Ui 都在 X 中开（闭），就是 A 的开覆盖（闭覆盖）。若 J⊆ I 且 (Uj)j∈ J 仍覆盖 A ，则称它为原覆盖的子覆盖； J 有限时称有限子覆… · English: Set covers, open covers, and subcovers">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-cover.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-cover.html#concept","name":"覆盖与子覆盖","alternateName":"Set covers, open covers, and subcovers","description":"设 A⊆ X ， (Ui)i∈ I 是 X 的子集族。若 A⊆⋃i∈ IUi, 就称它覆盖 A 。当 A=X 时即各成员之并等于 X 。若 X 是拓扑空间且各 Ui 都在 X 中开（闭），就是 A 的开覆盖（闭覆盖）。若 J⊆ I 且 (Uj)j∈ J 仍覆盖 A ，则称它为原覆盖的子覆盖； J 有限时称有限子覆…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-cover.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.open-cover","keywords":"定义, 覆盖, 开覆盖, 子覆盖"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"拓扑空间的基本语汇","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html"},{"@type":"ListItem","position":4,"name":"覆盖与子覆盖","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.open-cover.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">覆盖与子覆盖</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.open-cover.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>覆盖与子覆盖<span class="en" lang="en">Set covers, open covers, and subcovers</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.open-cover">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.open-cover.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">集合覆盖、开覆盖与子覆盖</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 7</li><li>拓扑学</li><li>拓扑空间的基本语汇</li></ul>
+    <p class="idline"><code>def.open-cover</code> · 定义 · 覆盖 · 开覆盖 · 子覆盖</p>
+    <p class="aka"><span class="aka-k">又称</span>开覆盖<span class="aka-s">·</span>子覆盖<span class="aka-s">·</span>有限子覆盖<span class="aka-s">·</span>闭覆盖<span class="aka-s">·</span>覆盖与子覆盖</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$A\subseteq X$</span>，<span class="mx">$(U_i)_{i\in I}$</span> 是 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集族</a>。若</p><div class="mx mx-d" data-mg-linked-tex="A\href{def.subset.html}{\subseteq}\href{def.union-inter.html}{\bigcup_{i\in I}U_i}," data-mg-part-links="[{&quot;href&quot;:&quot;def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;},{&quot;href&quot;:&quot;def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$$A\subseteq\bigcup_{i\in I}U_i,$$</div><p>就称它覆盖 <span class="mx">$A$</span>。当 <span class="mx">$A=X$</span> 时即各<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">成员之并</a>等于 <span class="mx">$X$</span>。若 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>且各 <span class="mx">$U_i$</span> 都在 <span class="mx">$X$</span> 中开（闭），就是 <span class="mx">$A$</span> 的开覆盖（闭覆盖）。若 <span class="mx">$J\subseteq I$</span> 且 <span class="mx">$(U_j)_{j\in J}$</span> 仍覆盖 <span class="mx">$A$</span>，则称它为原覆盖的子覆盖；<span class="mx">$J$</span> <a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.html" title="有限集与无限集">有限</a>时称有限子覆盖。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>覆盖的成员允许重叠，也不必包含于 <span class="mx">$A$</span>。若 <span class="mx">$A$</span> 带<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>，则以<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">相对开集</a>覆盖 <span class="mx">$A$</span> 是另一种等价的开覆盖方式：将环境开覆盖各项与 <span class="mx">$A$</span> 相交，反过来每个相对开集都是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">环境开集</a>与 <span class="mx">$A$</span> 的交。子覆盖只从原族挑成员，区别于覆盖的加细。<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧性</a>要求每个开覆盖都有有限子覆盖；这不是开覆盖定义的一部分。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$A\subseteq X$</span>, and let <span class="mx">$(U_i)_{i\in I}$</span> be a family of subsets of <span class="mx">$X$</span>. If</p><div class="mx mx-d" data-mg-linked-tex="A\href{def.subset.en.html}{\subseteq}\href{def.union-inter.en.html}{\bigcup_{i\in I}U_i}," data-mg-part-links="[{&quot;href&quot;:&quot;def.subset.en.html&quot;,&quot;target&quot;:&quot;def.subset&quot;},{&quot;href&quot;:&quot;def.union-inter.en.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$$A\subseteq\bigcup_{i\in I}U_i,$$</div><p>then the family is said to cover <span class="mx">$A$</span>. When <span class="mx">$A=X$</span>, this means that the union of its members equals <span class="mx">$X$</span>. If <span class="mx">$X$</span> is a <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">topological space</a> and every <span class="mx">$U_i$</span> is open (closed) in <span class="mx">$X$</span>, the family is an open cover (closed cover) of <span class="mx">$A$</span>. If <span class="mx">$J\subseteq I$</span> and <span class="mx">$(U_j)_{j\in J}$</span> still covers <span class="mx">$A$</span>, it is called a subcover of the original cover; if <span class="mx">$J$</span> is <a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.en.html" title="Finite and infinite sets">finite</a>, it is called a finite subcover.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The members of a cover are allowed to overlap and need not be contained in <span class="mx">$A$</span>. If <span class="mx">$A$</span> carries the <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">subspace topology</a>, covering <span class="mx">$A$</span> by <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">relatively open sets</a> is an equivalent way of giving an open cover: intersect the members of an ambient open cover with <span class="mx">$A$</span>, and conversely each <a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.en.html" title="subspace topology">relatively open set</a> is the intersection of an ambient <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> with <span class="mx">$A$</span>. A subcover only selects members from the original family, unlike a refinement of a cover. <a class="pn-xlink" data-xlink="def.compact" href="def.compact.en.html" title="compact">Compactness</a> requires every open cover to have a <a class="pn-xlink" data-xlink="def.finite-set" href="def.finite-set.en.html" title="Finite and infinite sets">finite</a> subcover; this is not part of the definition of an open cover.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">16</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.open-cover-compact">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact.html">紧</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>紧性量化于任意开覆盖，并要求存在有限子覆盖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-refinement">
+  <div class="edge-line"><span class="edge-head"><a href="def.refinement.html">覆盖的加细</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两族都须覆盖同一空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-shrink">
+  <div class="edge-line"><span class="edge-head"><a href="lem.shrink.html">收缩引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原族与收缩后的族均为同一空间的开覆盖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-paracompact">
+  <div class="edge-line"><span class="edge-head"><a href="def.paracompact.html">仿紧空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对每个开覆盖要求开加细仍覆盖空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-pou">
+  <div class="edge-line"><span class="edge-head"><a href="def.partition-of-unity.html">单位分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单位分解从属于指定的开覆盖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-closed-refinement">
+  <div class="edge-line"><span class="edge-head"><a href="prop.paracompact-closed-refinement.html">闭加细</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>任意给定开覆盖，都要找闭覆盖加细。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-michael">
+  <div class="edge-line"><span class="edge-head"><a href="thm.michael-paracompact.html">Michael 仿紧判别法</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判别法量化于每一个开覆盖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-normal-pou">
+  <div class="edge-line"><span class="edge-head"><a href="prop.normal-partition-unity.html">正规性与单位分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据量化于局部有限开覆盖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-paracompact-pou">
+  <div class="edge-line"><span class="edge-head"><a href="prop.paracompact-partition-unity.html">仿紧性与单位分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据量化于每个开覆盖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-stone-metric">
+  <div class="edge-line"><span class="edge-head"><a href="thm.metric-paracompact.html">Stone 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Stone 定理对<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>任意开覆盖给出开加细。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-lindelof">
+  <div class="edge-line"><span class="edge-head"><a href="def.lindelof-space.html">Lindelöf 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Lindelöf 性要求每个开覆盖存在至多可数的子覆盖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-lebesgue-number">
+  <div class="edge-line"><span class="edge-head"><a href="def.lebesgue-number.html">Lebesgue 数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Lebesgue 数是指定开覆盖的数值判据。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.point-finite-cover">
+  <div class="edge-line"><span class="edge-head"><a href="def.point-finite-family.html">点有限族</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>点有限覆盖还要求集合族覆盖全空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-11-mayer-vietoris-open-cover">
+  <div class="edge-line"><span class="edge-head"><a href="thm.mayer-vietoris.html">Mayer–Vietoris 正合列（de Rham）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>覆盖整个流形。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.smooth-pu-cover">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-partition-unity.html">光滑单位分解的从属条件</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>权函数沿用<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>的指标，每个支撑都包含在对应的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>内。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.smooth-pu-thm-cover">
+  <div class="edge-line"><span class="edge-head"><a href="thm.smooth-partition-unity.html">光滑单位分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定任意<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>，结论按原指标给出权函数。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.open-cover-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>开覆盖和闭覆盖的成员必须分别是环境空间的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>和<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-union">
+  <div class="edge-line"><span class="edge-head"><a href="def.union-inter.html">并集与交集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>覆盖要求被覆盖集合包含于成员之并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace-topology.html">子空间拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>讨论相对开覆盖时使用<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-finite">
+  <div class="edge-line"><span class="edge-head"><a href="def.finite-set.html">有限集与无限集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限子覆盖的指标集合是有限集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-cover-closed">
+  <div class="edge-line"><span class="edge-head"><a href="def.closed-set.html">闭集与闭包</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>闭覆盖的成员是环境空间的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>R. Engelking, General Topology (revised ed.), §1.5, p. 44 (cover of X, open and closed covers)</li><li>R. Sharifi, Point-Set Topology, Definition 3.2.1, p. 42 (subcover of a subset)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">64 个</span></h2><ul class="sibs"><li><a href="def.topology.html">拓扑空间与开集</a><span class="lay">layer 2</span></li><li><a href="def.closed-set.html">闭集与闭包</a><span class="lay">layer 3</span></li><li><a href="def.neighborhood-basis.html">邻域与邻域基</a><span class="lay">layer 3</span></li><li><a href="def.subspace-topology.html">子空间拓扑</a><span class="lay">layer 3</span></li><li><a href="def.topology-base.html">基与子基</a><span class="lay">layer 3</span></li><li><a href="def.topology-subbase.html">子基</a><span class="lay">layer 3</span></li><li><a href="def.clopen.html">闭开集</a><span class="lay">layer 4</span></li><li><a href="def.closed-discrete-subgroup.html">闭离散子群</a><span class="lay">layer 4</span></li><li><a href="def.closure.html">拓扑闭包</a><span class="lay">layer 4</span></li><li><a href="def.connected.html">连通与连通分量</a><span class="lay">layer 4</span></li><li><a href="def.interior.html">内部</a><span class="lay">layer 4</span></li><li><a href="def.punctured-neighborhood.html">去心邻域</a><span class="lay">layer 4</span></li><li><a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a><span class="lay">layer 4</span></li><li><a href="prop.topology-basis-criterion.html">拓扑基的生成判据</a><span class="lay">layer 4</span></li><li><a href="def.closed-map.html">闭映射</a><span class="lay">layer 5</span></li><li><a href="def.connected-component.html">连通分量</a><span class="lay">layer 5</span></li><li><a href="def.continuous-map.html">连续映射</a><span class="lay">layer 5</span></li><li><a href="def.dense-subset.html">拓扑稠密性</a><span class="lay">layer 5</span></li><li><a href="def.open-map.html">开映射</a><span class="lay">layer 5</span></li><li><a href="def.quotient-topology.html">商拓扑</a><span class="lay">layer 5</span></li><li><a href="prop.connected-components.html">连通分量的极大性与划分</a><span class="lay">layer 5</span></li><li><a href="prop.interior-laws.html">内部与闭包的对偶</a><span class="lay">layer 5</span></li><li><a href="def.homeomorphism.html">同胚</a><span class="lay">layer 6</span></li><li><a href="def.order-topology.html">序拓扑</a><span class="lay">layer 6</span></li><li><a href="def.product-topology.html">积拓扑</a><span class="lay">layer 6</span></li><li><a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a><span class="lay">layer 6</span></li><li><a href="prop.connected-clopen.html">连通性的闭开集判据</a><span class="lay">layer 6</span></li><li><a href="prop.connected-image-closure.html">连通的像与闭包</a><span class="lay">layer 6</span></li><li><a href="prop.continuity-subbasis.html">连续性的基与子基判据</a><span class="lay">layer 6</span></li><li><a href="prop.continuous-composition.html">连续映射的复合</a><span class="lay">layer 6</span></li><li><a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a><span class="lay">layer 6</span></li><li><a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a><span class="lay">layer 6</span></li><li><a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a><span class="lay">layer 6</span></li><li><a href="prop.subspace-continuity.html">子空间拓扑的映射判据</a><span class="lay">layer 6</span></li><li><a href="def.topological-group.html">拓扑群</a><span class="lay">layer 7</span></li><li><a href="prop.order-topology-basis.html">序拓扑的标准基</a><span class="lay">layer 7</span></li><li><a href="def.closed-subgroup.html">闭子群</a><span class="lay">layer 8</span></li><li><a href="def.compact.html">紧</a><span class="lay">layer 8</span></li><li><a href="def.open-subgroup.html">开子群</a><span class="lay">layer 8</span></li><li><a href="def.sequential-space.html">序列空间</a><span class="lay">layer 8</span></li><li><a href="def.sequentially-compact.html">列紧</a><span class="lay">layer 8</span></li><li><a href="prop.hausdorff-net-unique.html">网的极限唯一性</a><span class="lay">layer 8</span></li><li><a href="prop.product-continuity.html">积拓扑的坐标判据</a><span class="lay">layer 8</span></li><li><a href="def.compact-open-subgroup.html">紧开子群</a><span class="lay">layer 9</span></li><li><a href="def.ordered-field-topology.html">有序域的序拓扑</a><span class="lay">layer 9</span></li><li><a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a><span class="lay">layer 9</span></li><li><a href="prop.subspace-transitive.html">子空间拓扑的传递性</a><span class="lay">layer 9</span></li><li><a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a><span class="lay">layer 9</span></li><li><a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a><span class="lay">layer 10</span></li><li><a href="prop.discrete-hom-open-kernel.html">到离散群的连续同态判据</a><span class="lay">layer 10</span></li><li><a href="prop.ordered-field-neighborhood-basis.html">有序域的对称邻域基</a><span class="lay">layer 10</span></li><li><a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a><span class="lay">layer 11</span></li><li><a href="prop.total-separation.html">全分离与全不连通</a><span class="lay">layer 12</span></li><li><a href="def.locally-path-connected.html">局部道路连通</a><span class="lay">layer 17</span></li><li><a href="ex.sierpinski-space.html">Sierpiński 空间</a><span class="lay">layer 17</span></li><li><a href="prop.open-subgroup-closed.html">开子群必为闭子群</a><span class="lay">layer 19</span></li><li><a href="def.jordan-curve.html">Jordan 曲线</a><span class="lay">layer 20</span></li><li><a href="lem.polygon-diagonal.html">简单多边形的对角线</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-schoenflies.html">Jordan–Schönflies 定理</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-polygon.html">多边形 Jordan 定理</a><span class="lay">layer 22</span></li><li><a href="prop.path-components-vs-connected.html">道路分支与连通分量</a><span class="lay">layer 25</span></li><li><a href="prop.jordan-injection.html">Jordan 曲线的连续单射刻画</a><span class="lay">layer 29</span></li><li><a href="thm.jordan-curve.html">Jordan 曲线定理</a><span class="lay">layer 32</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.open-cover">在星图里打开「覆盖与子覆盖」</a>　·　
+      <a href="../browse/topology.general.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.open-cover.md">Markdown 原文</a>　·　
+      <a href="def.open-cover.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.open-cover</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

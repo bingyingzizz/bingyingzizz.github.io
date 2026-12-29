@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>平均算子（Averaging Operator A_{r} f）（average operator） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 f ∈ L^1loc ， x ∈ ℝ^n ， r 0 。定义 Ar f(x) := (1)/(m(B(x, r))) ∫B(x, r) f(y) dy 其中 m 是 mathbb R^n 上的 Lebesgue 测度， B(x,r) 是以 x 为心、 r 为半径的欧氏开球； Ar f(x) 是该球上的平均值。 · English: average operator">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.average-operator.html">
+<link rel="alternate" type="text/markdown" href="def.average-operator.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.average-operator.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.average-operator.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.average-operator.html">
+<link rel="alternate" hreflang="x-default" href="def.average-operator.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="平均算子（Averaging Operator A_{r} f）（average operator） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 f ∈ L^1loc ， x ∈ ℝ^n ， r 0 。定义 Ar f(x) := (1)/(m(B(x, r))) ∫B(x, r) f(y) dy 其中 m 是 mathbb R^n 上的 Lebesgue 测度， B(x,r) 是以 x 为心、 r 为半径的欧氏开球； Ar f(x) 是该球上的平均值。 · English: average operator">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.average-operator.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.average-operator.html#concept","name":"平均算子 Aᵣ","alternateName":"average operator","description":"设 f ∈ L^1loc ， x ∈ ℝ^n ， r 0 。定义 Ar f(x) := (1)/(m(B(x, r))) ∫B(x, r) f(y) dy 其中 m 是 mathbb R^n 上的 Lebesgue 测度， B(x,r) 是以 x 为心、 r 为半径的欧氏开球； Ar f(x) 是该球上的平均值。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.average-operator.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.average-operator","keywords":"定义, 平均算子"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"微分定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.differentiation.html"},{"@type":"ListItem","position":4,"name":"平均算子 Aᵣ","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.average-operator.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.differentiation.html">微分定理</a><span class="sep">›</span><span aria-current="page">平均算子 Aᵣ</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.average-operator.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>平均算子 Aᵣ<span class="en" lang="en">average operator</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.average-operator">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.average-operator.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">平均算子（Averaging Operator <span class="mx">$A_{r} f$</span>）</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 28</li><li>实变函数</li><li>数学分析</li><li>微分定理</li></ul>
+    <p class="idline"><code>def.average-operator</code> · 定义 · 平均算子</p>
+    <p class="aka"><span class="aka-k">又称</span>平均算子<span class="aka-s">·</span>average operator</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积"><span class="mx">$f \in L^1_{loc}$</span></a>，<span class="mx">$x \in \mathbb{R}^n$</span>，<span class="mx">$r &gt; 0$</span>。定义</p><div class="mx mx-d" data-mg-linked-tex="A_r f(x) := \frac{1}{\href{def.lebesgue-measure-euclidean.html}{m(B(x, r))}} \href{def.integral-over-set.html}{\int_{B(x, r)} f(y) dy}" data-mg-part-links="[{&quot;href&quot;:&quot;def.lebesgue-measure-euclidean.html&quot;,&quot;target&quot;:&quot;def.lebesgue-measure-euclidean&quot;},{&quot;href&quot;:&quot;def.integral-over-set.html&quot;,&quot;target&quot;:&quot;def.integral-over-set&quot;}]">$$A_r f(x) := \frac{1}{m(B(x, r))} \int_{B(x, r)} f(y) dy$$</div><p>其中 <span class="mx">$m$</span> 是 <span class="mx">$\mathbb R^n$</span> 上的 <a class="pn-xlink" data-xlink="def.lebesgue-measure-euclidean" href="def.lebesgue-measure-euclidean.html" title="欧氏空间的 Lebesgue 测度">Lebesgue 测度</a>，<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间"><span class="mx">$B(x,r)$</span></a> 是以 <span class="mx">$x$</span> 为心、<span class="mx">$r$</span> 为半径的<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">欧氏开球</a>；<span class="mx">$A_r f(x)$</span> 是该球上的<strong>平均值</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="lem.average-continuous.html">平均算子联合连续</a></section>
+<section class="sec notes"><h2>说明</h2><p>平均算子对中心与半径的联合连续性见 <a class="pn-xlink" data-xlink="lem.average-continuous" href="lem.average-continuous.html" title="平均算子联合连续">平均算子联合连续</a>，<a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a>见 <a class="pn-xlink" data-xlink="thm.lebesgue-differentiation" href="thm.lebesgue-differentiation.html" title="Lebesgue 微分定理">Lebesgue 微分定理</a>。例如一维<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>集的<a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">示性函数</a>在原点取一，但所有球平均均为零。</p><p>球平均只依赖于 <span class="mx">$f$</span> 的几乎处处相等类；改变单个点的值不会改变任何球平均。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.en.html" title="locally integrable"><span class="mx">$f \in L^1_{loc}$</span></a>, <span class="mx">$x \in \mathbb{R}^n$</span>, and <span class="mx">$r &gt; 0$</span>. Define</p><div class="mx mx-d" data-mg-linked-tex="A_r f(x) := \frac{1}{\href{def.lebesgue-measure-euclidean.en.html}{m(B(x, r))}} \href{def.integral-over-set.en.html}{\int_{B(x, r)} f(y) dy}" data-mg-part-links="[{&quot;href&quot;:&quot;def.lebesgue-measure-euclidean.en.html&quot;,&quot;target&quot;:&quot;def.lebesgue-measure-euclidean&quot;},{&quot;href&quot;:&quot;def.integral-over-set.en.html&quot;,&quot;target&quot;:&quot;def.integral-over-set&quot;}]">$$A_r f(x) := \frac{1}{m(B(x, r))} \int_{B(x, r)} f(y) dy$$</div><p>where <span class="mx">$m$</span> is Lebesgue measure on <span class="mx">$\mathbb R^n$</span>, and <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space"><span class="mx">$B(x,r)$</span></a> is the Euclidean open ball centered at <span class="mx">$x$</span> with radius <span class="mx">$r$</span>. The quantity <span class="mx">$A_r f(x)$</span> is the <strong>average value</strong> over that ball.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For joint continuity of the averaging operator in the center and radius, see <a class="pn-xlink" data-xlink="lem.average-continuous" href="lem.average-continuous.en.html" title="the averaging operator is jointly continuous">the averaging operator is jointly continuous</a>; for <a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.en.html" title="Almost-everywhere convergence">almost-everywhere convergence</a>, see <a class="pn-xlink" data-xlink="thm.lebesgue-differentiation" href="thm.lebesgue-differentiation.en.html" title="differentiation theorem">differentiation theorem</a>. For example, the <a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.en.html" title="simple function">indicator function</a> of the <a class="pn-xlink" data-xlink="def.rat" href="def.rat.en.html" title="rationals">rational numbers</a> in one dimension takes the value one at the origin, but all its ball averages are zero.</p><p>Ball averages depend only on the almost-everywhere equivalence class of <span class="mx">$f$</span>; changing the value at a single point cannot change any ball average.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.lebesgue-differentiation">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <span class="plus">+</span> <a href="thm.maximal-theorem.html">极大定理</a> <span class="plus">+</span> <a href="thm.approximation-L1.html">L¹ 里的逼近</a> <span class="plus">+</span> <a href="lem.average-continuous.html">平均算子联合连续</a> <span class="plus">+</span> <a href="prop.markov-integral.html">Markov 不等式</a> <span class="plus">+</span> <a href="prop.integral-abs-ineq.html">积分绝对值不等式</a> <span class="plus">+</span> <a href="prop.L1-vector-space.html">L¹ 是向量空间</a> <span class="plus">+</span> <a href="def.integral-complex.html">复函数的积分</a> <span class="plus">+</span> <a href="def.maximal-function.html">极大函数</a> <span class="plus">+</span> <a href="prop.measure-basic.html">测度的基本性质</a> <span class="plus">+</span> <a href="def.locally-integrable.html">局部可积</a> <span class="arrow">⟹</span> <a href="thm.lebesgue-differentiation.html">Lebesgue 微分定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">12 前提</span><a class="edge-perma" href="../proofs/imp.lebesgue-differentiation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">连续函数逼近与极大不等式</div>
+<div data-conclusion="thm.lebesgue-differentiation"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积"><span class="mx">$f \in L^1_{loc}$</span></a>。则</p><div class="mx mx-d" data-mg-linked-tex="\lim_{r\to0} \href{def.average-operator.html}{A_r f(x)} = f(x)\quad \text{for a.e. } x \in \mathbb{R}^n" data-mg-part-links="[{&quot;href&quot;:&quot;def.average-operator.html&quot;,&quot;target&quot;:&quot;def.average-operator&quot;}]">$$\lim_{r\to0} A_r f(x) = f(x)\quad \text{for a.e. } x \in \mathbb{R}^n$$</div></div></div>
+  <div class="proof"><p><strong>① 先局部化。</strong> 由 <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积"><span class="mx">$L^{1}_{loc}$</span></a> 的定义与测度的<a class="pn-xlink" data-xlink="prop.measure-basic" href="prop.measure-basic.html" title="测度的基本性质">可数次可加性</a>，只需对每个 <span class="mx">$N \in \mathbb{N}$</span> 证明在球 <span class="mx">$\{|x| \le N\}$</span> 上<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>成立；把 <span class="mx">$f$</span> 换成 <span class="mx">$f\cdot\chi_{B(0, N+1)}$</span> 不改变该球上半径小于一的局部平均，故可<strong>设 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f \in L^1$</span></a></strong>，并在<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a>上修改使其处处有限。</p><p><strong>② 用<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续函数</a>逼近。</strong> 给定 <span class="mx">$\varepsilon &gt; 0$</span>，由 <a class="pn-xlink" data-xlink="thm.approximation-L1" href="thm.approximation-L1.html" title="L¹ 里的逼近">L¹ 里的逼近</a>，取<strong>连续函数</strong> <span class="mx">$g$</span> 使</p><div class="mx mx-d">$$\int |g(y) - f(y)| dy &lt; \varepsilon$$</div><p><strong>③ 连续函数的平均。</strong> 若 <span class="mx">$g$</span> 连续，则对<strong>每一个</strong> <span class="mx">$x$</span> 都有 <span class="mx">$A_r g(x) \to g(x)$</span>（<span class="mx">$r \to 0$</span>）—— 因为<a class="pn-xlink" data-xlink="def.average-operator" href="def.average-operator.html" title="平均算子 Aᵣ">平均值</a>与中心值之差的模不超过 <span class="mx">$g$</span> 在以 <span class="mx">$x$</span> 为中心的球上与中心值之差的模的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>，后者由连续性趋于零。</p><p><strong>④ 把差值压住。</strong> 对实部与虚部分别使用<a class="pn-xlink" data-xlink="prop.L1-vector-space" href="prop.L1-vector-space.html" title="L¹ 是向量空间">积分线性性</a>，再用<a class="pn-xlink" data-xlink="prop.integral-abs-ineq" href="prop.integral-abs-ineq.html" title="积分绝对值不等式">积分绝对值不等式</a>。对任意 <span class="mx">$x$</span>，</p><div class="mx mx-d" data-mg-linked-tex="\href{def.limsup-filter.html}{\limsup_{r\to0^{+}}} |\href{def.average-operator.html}{A_{r}f(x)} - f(x)| \le \limsup_{r\to0^{+}}\bigl(|A_{r}(f-g)(x)| + |A_{r}g(x)-g(x)| + |(g-f)(x)|\bigr) \le \href{def.maximal-function.html}{H(f-g)(x)} + |f-g|(x)," data-mg-part-links="[{&quot;href&quot;:&quot;def.limsup-filter.html&quot;,&quot;target&quot;:&quot;def.limsup-filter&quot;},{&quot;href&quot;:&quot;def.average-operator.html&quot;,&quot;target&quot;:&quot;def.average-operator&quot;},{&quot;href&quot;:&quot;def.maximal-function.html&quot;,&quot;target&quot;:&quot;def.maximal-function&quot;}]">$$\limsup_{r\to0^{+}} |A_{r}f(x) - f(x)| \le \limsup_{r\to0^{+}}\bigl(|A_{r}(f-g)(x)| + |A_{r}g(x)-g(x)| + |(g-f)(x)|\bigr) \le H(f-g)(x) + |f-g|(x),$$</div><p>（第一项用 <span class="mx" data-mg-linked-tex="|\href{def.average-operator.html}{A_r(f-g)}| \le A_r|f-g| \le \href{def.maximal-function.html}{H(f-g)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.average-operator.html&quot;,&quot;target&quot;:&quot;def.average-operator&quot;},{&quot;href&quot;:&quot;def.maximal-function.html&quot;,&quot;target&quot;:&quot;def.maximal-function&quot;}]">$|A_r(f-g)| \le A_r|f-g| \le H(f-g)$</span>，它对<strong>一切</strong> <span class="mx">$r&gt;0$</span> 成立；第二项由 ③ 得 <span class="mx">$A_r g(x) \to g(x)$</span>（<span class="mx">$r \to 0^{+}$</span>），于是在 <a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><span class="mx">$\limsup$</span></a> 里消失）。⚠️ 这里必须是 <a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><span class="mx">$\limsup_{r\to0^{+}}$</span></a> 而<strong>不是</strong> <a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界"><span class="mx">$\sup_{r&gt;0}$</span></a>：<span class="mx">$r$</span> 大时 <a class="pn-xlink" data-xlink="def.average-operator" href="def.average-operator.html" title="平均算子 Aᵣ"><span class="mx">$A_r g(x)$</span></a> 与 <span class="mx">$g(x)$</span> 没有关系，<span class="mx">$\sup$</span> 版本的上界是假的。</p><p><strong>⑤ 估计坏集。</strong> 令</p><div class="mx mx-d">$$E_{\alpha} = \bigl\{x : \limsup_{r\to0^{+}} |A_{r}f(x) - f(x)| &gt; \alpha\bigr\}$$</div><p>由平均值的<a class="pn-xlink" data-xlink="lem.average-continuous" href="lem.average-continuous.html" title="平均算子联合连续">联合连续性</a>，每个固定半径的平均函数可测；求<a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">上极限</a>时，可先对每个倒数半径界以内的正<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理半径</a>取上确界，再对正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>分母取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">下确界</a>。因此坏集可测。由 ④，<span class="mx">$E_\alpha \subseteq F_{\alpha/2} \cup \{x : H(f-g)(x) &gt; \alpha/2\}$</span>，其中 <span class="mx">$F_{\alpha/2} = \{|f - g| &gt; \alpha/2\}$</span>。于是</p><div class="mx mx-d">$$m(E_\alpha) \le 2\varepsilon / \alpha + 2C\varepsilon / \alpha$$</div><p>（第一项为 <a class="pn-xlink" data-xlink="prop.markov-integral" href="prop.markov-integral.html" title="Markov 不等式">Markov 不等式</a>，第二项用<a class="pn-xlink" data-xlink="thm.maximal-theorem" href="thm.maximal-theorem.html" title="极大定理">极大定理</a>；合并用次可加性。）</p><p><strong>⑥ 令 <span class="mx">$\varepsilon \to 0$</span>。</strong> 右边对<strong>任意</strong> <span class="mx">$\varepsilon &gt; 0$</span> 成立，故 <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集"><span class="mx">$m(E_\alpha) = 0$</span></a> 对一切 <span class="mx">$\alpha &gt; 0$</span> 成立。于是</p><div class="mx mx-d">$$\lim_{r\downarrow0} A_r f(x)=f(x)\qquad\Bigl(\forall x\notin\bigcup_{m=1}^\infty E_{1/m}\Bigr)$$</div><p>而被排除的集合是可数个零集之并，仍是零集。∎</p></div>
+  <div class="edge-note"><p>紧支撑<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续函数</a>在<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">可积函数</a>空间中<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>。<a class="pn-xlink" data-xlink="thm.maximal-theorem" href="thm.maximal-theorem.html" title="极大定理">极大不等式</a>把积分意义下的逼近误差转化为对坏集测度的控制。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.dct-average-continuous">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.dct.html">控制收敛定理</a> <span class="plus">+</span> <a href="prop.ball-volume-scaling.html">欧氏球体积的缩放公式</a> <span class="plus">+</span> <a href="def.locally-integrable.html">局部可积</a> <span class="plus">+</span> <a href="prop.L1-vector-space.html">L¹ 是向量空间</a> <span class="plus">+</span> <a href="def.integral-complex.html">复函数的积分</a> <span class="plus">+</span> <a href="prop.integrability-criteria.html">正负部与实虚部的可积性判据</a> <span class="arrow">⟹</span> <a href="lem.average-continuous.html">平均算子联合连续</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.dct-average-continuous.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">球示性函数的控制收敛</div>
+<div data-conclusion="lem.average-continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积"><span class="mx">$f \in L^1_{loc}$</span></a>。则 <a class="pn-xlink" data-xlink="def.average-operator" href="def.average-operator.html" title="平均算子 Aᵣ"><span class="mx">$A_r f(x)$</span></a> 作为 <span class="mx">$(r, x)$</span> 的函数是<strong><a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">联合连续</a></strong>的。</p></div></div>
+  <div class="proof"><p><strong>① 分解差值。</strong> 取任意 <span class="mx">$(r_k,x_k)\to(r_0,x_0)$</span>，其中半径均为正。由球体积的缩放公式 <a class="pn-xlink" data-xlink="prop.ball-volume-scaling" href="prop.ball-volume-scaling.html" title="欧氏球体积的缩放公式">欧氏球体积的缩放公式</a>，半径为 <span class="mx">$r$</span> 的球体积是单位球体积的 <span class="mx">$r^n$</span> 倍，所以倒数在正半径处连续。把 <a class="pn-xlink" data-xlink="def.average-operator" href="def.average-operator.html" title="平均算子 Aᵣ"><span class="mx">$A_{r}f(x) - A_{r_0}f(x_0)$</span></a> 按球拆成</p><p><span class="mx">$\frac{1}{m(B(x,r))}\int \bigl(\chi_{B(x,r)} - \chi_{B(x_0,r_0)}\bigr) f + \Bigl(\frac{1}{m(B(x,r))} - \frac{1}{m(B(x_0,r_0))}\Bigr) \int_{B(x_0,r_0)} f .$</span></p><p>第二段是「有界系数趋于 <span class="mx">$0$</span> 乘以一个固定常数」，不用定理；第一段要证 <span class="mx">$\int (\chi_{B(x_k,r_k)} - \chi_{B(x_0,r_0)}) f \to 0$</span>。<span class="mx">$f$</span> 只在 <a class="pn-xlink" data-xlink="def.locally-integrable" href="def.locally-integrable.html" title="局部可积"><span class="mx">$L^1_{loc}$</span></a> 里、没有连续性可用，这里使用<a class="pn-xlink" data-xlink="thm.dct" href="thm.dct.html" title="控制收敛定理">控制收敛定理</a>交换极限与积分。</p><p><strong>② 被积函数<a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a>。</strong> 设 <span class="mx">$y \notin \partial B(x_0,r_0)$</span>（球面夹在略大与略小的同心球之间，体积差可任意小，故为<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零测集</a>）。若 <span class="mx">$|y - x_0| &lt; r_0$</span>，取 <span class="mx">$\varepsilon = r_0 - |y - x_0| &gt; 0$</span>，则当 <span class="mx">$|x_k - x_0| &lt; \varepsilon/2$</span>、<span class="mx">$|r_k - r_0| &lt; \varepsilon/2$</span> 时 <span class="mx">$|y - x_k| &lt; r_k$</span>，两侧<a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">示性函数</a>都等于 <span class="mx">$1$</span>；若 <span class="mx">$|y - x_0| &gt; r_0$</span>，改取 <span class="mx">$\varepsilon=|y-x_0|-r_0&gt;0$</span>，同样控制中心和半径的扰动，反三角不等式给出 <span class="mx">$|y-x_k|&gt;r_k$</span>，两侧示性函数都等于 <span class="mx">$0$</span>。于是</p><p><span class="mx" data-mg-linked-tex="\href{def.simple-function.html}{\chi_{B(x_k,r_k)}}(y) \longrightarrow \href{def.simple-function.html}{\chi_{B(x_0,r_0)}}(y) \qquad \text{a.e. } y ." data-mg-part-links="[{&quot;href&quot;:&quot;def.simple-function.html&quot;,&quot;target&quot;:&quot;def.simple-function&quot;},{&quot;href&quot;:&quot;def.simple-function.html&quot;,&quot;target&quot;:&quot;def.simple-function&quot;}]">$\chi_{B(x_k,r_k)}(y) \longrightarrow \chi_{B(x_0,r_0)}(y) \qquad \text{a.e. } y .$</span></p><p><strong>③ 选取统一的可积控制函数，应用控制收敛定理。</strong> <span class="mx">$k$</span> 充分大时 <span class="mx">$r_k &lt; r_0 + 1/2$</span>、<span class="mx">$|x_k - x_0| &lt; 1/2$</span>，于是 <span class="mx">$B(x_k, r_k) \subseteq B(x_0, r_0+1)$</span>，从而</p><p><span class="mx">$|\chi_{B(x_k,r_k)}(y) - \chi_{B(x_0,r_0)}(y)|\,|f(y)| \le \chi_{B(x_0, r_0+1)}(y)\,|f(y)| \in L^1 .$</span></p><p>由<strong>控制收敛定理</strong>（若为复值，亦可分别应用于实部和虚部）得第一段积分趋于 <span class="mx">$0$</span>；再乘上有界系数 <span class="mx">$1/m(B(x_k,r_k)) \to 1/m(B(x_0,r_0)) &gt; 0$</span>，两段合起来即 <span class="mx">$A_{r_k}f(x_k) \to A_{r_0}f(x_0)$</span>。∎</p></div>
+  <div class="edge-note"><p>球的体积随半径连续变化，因此球面是<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零测集</a>。<a class="pn-xlink" data-xlink="thm.dct" href="thm.dct.html" title="控制收敛定理">控制收敛定理</a>只需球外和球内的逐点判断，无须假定 <span class="mx">$f$</span> 本身连续。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.fa-average-diff">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极限中的函数是球平均值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.average-maximal">
+  <div class="edge-line"><span class="edge-head"><a href="def.maximal-function.html">极大函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极大函数就是对 <span class="mx">$A_{r}|f|$</span> 取上确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.average-operator-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="lem.average-continuous.html">平均算子联合连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>引理说的就是<strong>平均算子</strong> <span class="mx">$A_r f(x)$</span> 关于 <span class="mx">$(r, x)$</span> 的连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.average-operator-lebesgue-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.lebesgue-set.html">Lebesgue 集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义里的那个平均 <span class="mx">$\frac{1}{m(B)}\int_B |f(y) - f(x)| dy$</span> 就是<strong>平均算子</strong>的样子。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.diff-average-integral">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-over-set.html">集合上的积分</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>球上取集合积分并除以体积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.metric-space-average-operator">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-space.html">距离空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在以指定点为中心的欧氏开球上取积分。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.locally-integrable-average">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-integrable.html">局部可积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平均算子只在 <span class="mx">$L^{1}_{loc}$</span> 上定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-average-operator">
+  <div class="edge-line"><span class="edge-head"><a href="def.lebesgue-measure-euclidean.html">欧氏空间的 Lebesgue 测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平均值中的 <span class="mx">$m(B(x, r))$</span> 是球的 <strong>Lebesgue 测度</strong>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>G. B. Folland, Real Analysis, 2nd ed., §3.4, p. 96（引理 3.16 前的定义）</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">Lebesgue 微分定理说的是什么</span><span class="also">也看 <a href="thm.lebesgue-differentiation.html">Lebesgue 微分定理</a>、<a href="def.lebesgue-set.html">Lebesgue 集</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">24 个</span></h2><ul class="sibs"><li><a href="def.lower-semicontinuous.html">下半连续函数</a><span class="lay">layer 20</span></li><li><a href="prop.lsc-borel-measurable.html">下半连续函数 Borel 可测</a><span class="lay">layer 23</span></li><li><a href="def.lebesgue-measure-euclidean.html">欧氏空间的 Lebesgue 测度</a><span class="lay">layer 24</span></li><li><a href="def.shrinks-nicely.html">可缩族</a><span class="lay">layer 25</span></li><li><a href="def.regular-measure.html">正则 Borel 测度</a><span class="lay">layer 26</span></li><li><a href="def.locally-integrable.html">局部可积</a><span class="lay">layer 27</span></li><li><a href="def.lebesgue-set.html">Lebesgue 集</a><span class="lay">layer 29</span></li><li><a href="def.maximal-function.html">极大函数</a><span class="lay">layer 29</span></li><li><a href="prop.regular-borel-euclidean.html">欧氏空间中紧集上有限的 Borel 测度正则</a><span class="lay">layer 29</span></li><li><a href="prop.lebesgue-euclidean-boxes.html">Lebesgue 测度的方盒刻画与构造</a><span class="lay">layer 32</span></li><li><a href="prop.regular-density.html">密度测度的正则性与局部可积性</a><span class="lay">layer 32</span></li><li><a href="ex.shrinking-without-volume-bound.html">相对体积退化时微分可失效</a><span class="lay">layer 33</span></li><li><a href="prop.ball-volume-scaling.html">欧氏球体积的缩放公式</a><span class="lay">layer 33</span></li><li><a href="lem.average-continuous.html">平均算子联合连续</a><span class="lay">layer 34</span></li><li><a href="lem.covering.html">覆盖引理</a><span class="lay">layer 34</span></li><li><a href="thm.differentiation-general.html">可缩族的微分定理</a><span class="lay">layer 34</span></li><li><a href="prop.maximal-lsc.html">极大函数的下半连续性</a><span class="lay">layer 35</span></li><li><a href="thm.maximal-theorem.html">极大定理</a><span class="lay">layer 36</span></li><li><a href="thm.lebesgue-differentiation.html">Lebesgue 微分定理</a><span class="lay">layer 37</span></li><li><a href="cor.maximal-dominates.html">极大函数几乎处处控制原函数</a><span class="lay">layer 38</span></li><li><a href="thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a><span class="lay">layer 38</span></li><li><a href="prop.L1-signed.html">L¹(ν) 与全变差</a><span class="lay">layer 39</span></li><li><a href="thm.rn-pointwise.html">Radon–Nikodym 导数的点态公式</a><span class="lay">layer 39</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.average-operator">在星图里打开「平均算子 Aᵣ」</a>　·　
+      <a href="../browse/analysis.differentiation.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.average-operator.md">Markdown 原文</a>　·　
+      <a href="def.average-operator.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.average-operator</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

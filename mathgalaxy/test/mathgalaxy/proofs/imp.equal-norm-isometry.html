@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在差与和之间选取反射方向 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：双线性空间的等距同构 + 双线性型 ⟹ 等二次型值向量的等距变换。对 q(v)≠0 令 sv(z)=z-2β(z,v)v/q(v) 。它将 v 送到 -v ，且 β(sv(z),v)=-β(z,v) ，所以 sv^2=I 。展开 β(sv(z),sv(w)) 时，除 β(z,w)…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.equal-norm-isometry.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.multilinear.html#proofs">多重线性与张量</a><span class="sep">›</span><span aria-current="page">imp.equal-norm-isometry</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.equal-norm-isometry</code></p>
+  <h1>在差与和之间选取反射方向</h1>
+  <p class="pf-rel big"><a href="../nodes/def.form-isometry.html">双线性空间的等距同构</a> <span class="op">+</span> <a href="../nodes/def.bilinear-form.html">双线性型</a> <span class="op">⟹</span> <a href="../nodes/lem.equal-norm-isometry.html">等二次型值向量的等距变换</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.form-isometry.html">双线性空间的等距同构</a> <span class="an-en" lang="en">Isometries of bilinear spaces</span> <code>def.form-isometry</code>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\beta)$</span> 与 <span class="mx">$(W,\gamma)$</span> 是同一域上各自带有<a class="pn-xlink" data-xlink="def.bilinear-form" href="../nodes/def.bilinear-form.html" title="双线性型">双线性型</a>的<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a>。<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="../nodes/def.linear-isomorphism.html" title="线性同构">线性同构</a> <span class="mx">$f:V\to W$</span> 若满足 <span class="mx">$\gamma(fx,fy)=\beta(x,y)$</span> 对所有 <span class="mx">$x,y$</span> 成立，就称为<strong>等距同构</strong>。称 <span class="mx">$f$</span> 是到其像的等距，指 <span class="mx">$V\to f(V)$</span> 对像上的限制型是等距同构。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bilinear-form.html">双线性型</a> <span class="an-en" lang="en">Bilinear form</span> <code>def.bilinear-form</code>
+  <div class="an-stm"><p>设 <span class="mx">$V,W$</span> 为域 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="../nodes/def.vector-space.html" title="向量空间">向量空间</a>。映射 <span class="mx">$B:V\times W\to K$</span> 称为<strong>双线性型</strong>，若固定任一变元后，对另一变元是 <span class="mx">$K$</span>-线性的，即 <span class="mx">$B(v+cv',w)=B(v,w)+cB(v',w),\qquad B(v,w+cw')=B(v,w)+cB(v,w')$</span> 对任意输入及 <span class="mx">$c\in K$</span> 成立。这是一般<a class="pn-xlink" data-xlink="def.bilinear-map" href="../nodes/def.bilinear-map.html" title="双线性映射">双线性映射</a>取 <span class="mx">$R=K$</span>、值域为 <span class="mx">$K$</span> 的情形。若 <span class="mx">$V=W$</span>，通常称 <span class="mx">$V$</span> 上的双线性型；全体记 <span class="mx">$\operatorname{Bil}(V,W;K)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.equal-norm-isometry.html">等二次型值向量的等距变换</a> <span class="an-en" lang="en">Isometry between vectors of equal nonzero quadratic value</span> <code>lem.equal-norm-isometry</code>
+  <div class="an-stm"><div data-conclusion="lem.equal-norm-isometry"><div lang="zh-CN"><p>设域 <span class="mx">$K$</span> 的特征不为二，<span class="mx">$\beta$</span> 是 <span class="mx">$N$</span> 上的<a class="pn-xlink" data-xlink="def.bilinear-form" href="../nodes/def.bilinear-form.html" title="双线性型">对称双线性型</a>，记 <span class="mx">$q(z)=\beta(z,z)$</span>。若 <span class="mx">$q(x)=q(y)\ne0$</span>，则存在 <span class="mx">$N$</span> 的<a class="pn-xlink" data-xlink="def.form-isometry" href="../nodes/def.form-isometry.html" title="双线性空间的等距同构">等距同构</a>把 <span class="mx">$x$</span> 送到 <span class="mx">$y$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.equal-norm-isometry"><strong>Conclusion</strong><div lang="en"><p>Let the field <span class="mx">$K$</span> have characteristic different from two, let <span class="mx">$\beta$</span> be a symmetric bilinear form on <span class="mx">$N$</span>, and write <span class="mx">$q(z)=\beta(z,z)$</span>. If <span class="mx">$q(x)=q(y)\ne0$</span>, then there is an isometric automorphism of <span class="mx">$N$</span> carrying <span class="mx">$x$</span> to <span class="mx">$y$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Choosing either the difference or the sum as the reflection direction</h3><div class="proof" lang="en"><p>For <span class="mx">$q(v)\ne0$</span>, set <span class="mx">$s_v(z)=z-2\beta(z,v)v/q(v)$</span>. It sends <span class="mx">$v$</span> to <span class="mx">$-v$</span>, and <span class="mx">$\beta(s_v(z),v)=-\beta(z,v)$</span>, so <span class="mx">$s_v^2=I$</span>. When we expand <span class="mx">$\beta(s_v(z),s_v(w))$</span>, the sum of the three terms other than <span class="mx">$\beta(z,w)$</span> is</p><div class="mx mx-d">$$(-2-2+4)\frac{\beta(z,v)\beta(w,v)}{q(v)}=0.$$</div><p>Hence <span class="mx">$s_v$</span> is an isometric automorphism.</p><p>If <span class="mx">$q(x-y)\ne0$</span>, then <span class="mx">$q(x-y)=2(q(x)-\beta(x,y))$</span> gives <span class="mx">$s_{x-y}(x)=y$</span>. Otherwise <span class="mx">$q(x+y)=4q(x)\ne0$</span>, and the same computation gives <span class="mx">$s_{x+y}(x)=-y$</span>; then compose with <span class="mx">$-I$</span>, which preserves the bilinear form.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对 <span class="mx">$q(v)\ne0$</span> 令 <span class="mx">$s_v(z)=z-2\beta(z,v)v/q(v)$</span>。它将 <span class="mx">$v$</span> 送到 <span class="mx">$-v$</span>，且 <span class="mx">$\beta(s_v(z),v)=-\beta(z,v)$</span>，所以 <span class="mx">$s_v^2=I$</span>。展开 <span class="mx">$\beta(s_v(z),s_v(w))$</span> 时，除 <span class="mx">$\beta(z,w)$</span> 外的三项之和为</p><div class="mx mx-d">$$(-2-2+4)\frac{\beta(z,v)\beta(w,v)}{q(v)}=0.$$</div><p>故 <span class="mx">$s_v$</span> 是<a class="pn-xlink" data-xlink="def.form-isometry" href="../nodes/def.form-isometry.html" title="双线性空间的等距同构">等距同构</a>。</p><p>若 <span class="mx">$q(x-y)\ne0$</span>，由 <span class="mx">$q(x-y)=2(q(x)-\beta(x,y))$</span> 得 <span class="mx">$s_{x-y}(x)=y$</span>。否则 <span class="mx">$q(x+y)=4q(x)\ne0$</span>，同一计算给 <span class="mx">$s_{x+y}(x)=-y$</span>，再复合保持<a class="pn-xlink" data-xlink="def.bilinear-form" href="../nodes/def.bilinear-form.html" title="双线性型">双线性型</a>的 <span class="mx">$-I$</span> 即可。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.equal-norm-isometry">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.equal-norm-isometry.html#e-imp.equal-norm-isometry">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.multilinear.html#proofs">多重线性与张量 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.equal-norm-isometry.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

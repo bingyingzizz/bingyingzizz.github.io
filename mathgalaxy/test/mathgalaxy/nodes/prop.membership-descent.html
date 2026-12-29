@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正则公理排除无穷隶属下降链与有限隶属循环（Foundation excludes infinite descending membership chains and membership cycles） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在 ZF 中，不存在无穷隶属下降链 x0ni x1ni⋯ ，也不存在长度 n≥1 的有限隶属循环 x0ni x1ni⋯ni xn-1ni x0 。 · English: Foundation excludes infinite descending membership chains and membership cycles">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.membership-descent.html">
+<link rel="alternate" type="text/markdown" href="prop.membership-descent.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.membership-descent.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.membership-descent.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.membership-descent.html">
+<link rel="alternate" hreflang="x-default" href="prop.membership-descent.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="正则公理排除无穷隶属下降链与有限隶属循环（Foundation excludes infinite descending membership chains and membership cycles） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在 ZF 中，不存在无穷隶属下降链 x0ni x1ni⋯ ，也不存在长度 n≥1 的有限隶属循环 x0ni x1ni⋯ni xn-1ni x0 。 · English: Foundation excludes infinite descending membership chains and membership cycles">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.membership-descent.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#4F7CF5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.membership-descent.html#concept","name":"正则公理排除隶属下降链","alternateName":"Foundation excludes infinite descending membership chains and membership cycles","description":"在 ZF 中，不存在无穷隶属下降链 x0ni x1ni⋯ ，也不存在长度 n≥1 的有限隶属循环 x0ni x1ni⋯ni xn-1ni x0 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.membership-descent.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"隶属下降链与良基性, 隶属循环"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"集合论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory"},{"@type":"ListItem","position":3,"name":"ZFC 公理系统","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.zfc.html"},{"@type":"ListItem","position":4,"name":"正则公理排除隶属下降链","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.membership-descent.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#4F7CF5">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#set-theory">集合论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/set.zfc.html">ZFC 公理系统</a><span class="sep">›</span><span aria-current="page">正则公理排除隶属下降链</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.membership-descent.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>正则公理排除隶属下降链<span class="en" lang="en">Foundation excludes infinite descending membership chains and membership cycles</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.membership-descent">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.membership-descent.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">正则公理排除无穷隶属下降链与有限隶属循环</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 4</li><li>集合论</li><li>ZFC 公理系统</li></ul>
+    <p class="idline"><code>prop.membership-descent</code> · 隶属下降链与良基性 · 隶属循环</p>
+    <p class="aka"><span class="aka-k">又称</span>隶属下降链与良基性<span class="aka-s">·</span>隶属下降链<span class="aka-s">·</span>无穷下降链<span class="aka-s">·</span>隶属循环<span class="aka-s">·</span>∈-下降链</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>在 ZF 中，不存在无穷隶属下降链 <span class="mx">$x_0\ni x_1\ni\cdots$</span>，也不存在长度 <span class="mx">$n\ge1$</span> 的有限隶属循环 <span class="mx">$x_0\ni x_1\ni\cdots\ni x_{n-1}\ni x_0$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="thm.noself.html">无自属集合</a></section><section class="sec"><h2>所属主题</h2><a href="ax.found.html">正则公理</a></section>
+<section class="sec notes"><h2>说明</h2><p>证明对链或循环中各项组成的集合使用<a class="pn-xlink" data-xlink="ax.found" href="ax.found.html" title="正则公理">正则公理</a>，不需要任何形式的<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>。循环长度为 <span class="mx">$1$</span> 的情形就是 <a class="pn-xlink" data-xlink="thm.noself" href="thm.noself.html" title="无自属集合">无自属集合</a>。</p><p>反过来，从没有无穷隶属下降链推出正则公理时要用<a class="pn-xlink" data-xlink="def.dependent-choice" href="def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a>，见 <a class="pn-xlink" data-xlink="prop.no-descent-foundation" href="prop.no-descent-foundation.html" title="无隶属下降链推出正则公理">无隶属下降链推出正则公理</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>ZF rules out infinite descending membership chains <span class="mx">$x_0\ni x_1\ni\cdots$</span>. It also rules out finite membership cycles of any length <span class="mx">$n\ge1$</span>, of the form <span class="mx">$x_0\ni x_1\ni\cdots\ni x_{n-1}\ni x_0$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The proof applies the axiom of foundation to the set of terms of the chain or cycle, requiring no form of the axiom of choice. The exclusion of cycles of length <span class="mx">$1$</span> is exactly the assertion that <a class="pn-xlink" data-xlink="thm.noself" href="thm.noself.en.html" title="no set is an element of itself">no set is an element of itself</a>.</p><p>Conversely, deriving foundation from the absence of infinite descending membership chains uses the principle of dependent choice; see <a class="pn-xlink" data-xlink="prop.no-descent-foundation" href="prop.no-descent-foundation.en.html" title="Foundation from the absence of descending membership chains under dependent choice">Foundation from the absence of descending membership chains under dependent choice</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.membership-descent">
+  <div class="edge-line"><span class="edge-head"><a href="ax.found.html">正则公理</a>、<a href="ax.repl.html">替换公理模式</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.membership-descent.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对各项组成的集合取极小元</div>
+<div data-conclusion="prop.membership-descent"><strong>结论</strong><div lang="zh-CN"><p>在 ZF 中，不存在无穷隶属下降链 <span class="mx">$x_0\ni x_1\ni\cdots$</span>，也不存在长度 <span class="mx">$n\ge1$</span> 的有限隶属循环 <span class="mx">$x_0\ni x_1\ni\cdots\ni x_{n-1}\ni x_0$</span>。</p></div></div>
+  <div class="proof"><p><strong>由<a class="pn-xlink" data-xlink="ax.found" href="ax.found.html" title="正则公理">正则公理</a>排除下降链。</strong> 设有这样的序列，即以<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>集为定义域的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">函数</a> <span class="mx">$n\mapsto x_n$</span>。由 <a class="pn-xlink" data-xlink="ax.repl" href="ax.repl.html" title="替换公理模式">替换公理模式</a>，它的<a class="pn-xlink" data-xlink="def.rel" href="def.rel.html" title="关系">值域</a> <span class="mx">$A=\{x_n:n\in\mathbb N\}$</span> 是集合，而且非空。<a class="pn-xlink" data-xlink="ax.found" href="ax.found.html" title="正则公理">正则公理</a> 给出某个 <span class="mx">$x_n\in A$</span> 使 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$x_n\cap A=\emptyset$</span></a>。但 <span class="mx">$x_{n+1}\in x_n$</span> 且 <span class="mx">$x_{n+1}\in A$</span>，矛盾。</p><p><strong>由正则公理排除有限循环。</strong> 设 <span class="mx">$x_0\ni x_1\ni\cdots\ni x_{n-1}\ni x_0$</span>，其中 <span class="mx">$n\ge1$</span>。同理 <span class="mx">$C=\{x_i:i&lt;n\}$</span> 是非空集合。约定 <span class="mx">$x_n=x_0$</span>，则对每个 <span class="mx">$i&lt;n$</span> 都有 <span class="mx">$x_{i+1}\in x_i\cap C$</span>，所以 <span class="mx">$C$</span> 中没有元素与 <span class="mx">$C$</span> 不相交，违反 <a class="pn-xlink" data-xlink="ax.found" href="ax.found.html" title="正则公理">正则公理</a>。</p></div>
+  
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Andrew Marks, Set Theory (Updated January 31, 2026), §2, p.10; Exercise 2.5, p.13</li><li>Thomas Jech, Set Theory, Third Millennium Edition, revised and expanded (Springer, 2003), Ch.5, Lemma 5.5(ii), pp.50–51（任意集合上的二元关系；此处为隶属特例的直接论证）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">13 个</span></h2><ul class="sibs"><li><a href="ax.ext.html">外延公理</a><span class="lay">layer 0</span></li><li><a href="ax.pair.html">配对公理</a><span class="lay">layer 0</span></li><li><a href="ax.power.html">幂集公理</a><span class="lay">layer 1</span></li><li><a href="ax.found.html">正则公理</a><span class="lay">layer 2</span></li><li><a href="ax.sep.html">分离公理模式</a><span class="lay">layer 2</span></li><li><a href="ax.union.html">并集公理</a><span class="lay">layer 2</span></li><li><a href="ax.inf.html">无穷公理</a><span class="lay">layer 3</span></li><li><a href="ax.repl.html">替换公理模式</a><span class="lay">layer 3</span></li><li><a href="prop.no-universal-set.html">不存在包含一切集合的集合</a><span class="lay">layer 3</span></li><li><a href="thm.noself.html">无自属集合</a><span class="lay">layer 3</span></li><li><a href="prop.no-descent-foundation.html">无隶属下降链推出正则公理</a><span class="lay">layer 6</span></li><li><a href="prop.replacement-forms.html">替换公理模式的几种形式</a><span class="lay">layer 10</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.membership-descent">在星图里打开「正则公理排除隶属下降链」</a>　·　
+      <a href="../browse/set.zfc.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.membership-descent.md">Markdown 原文</a>　·　
+      <a href="prop.membership-descent.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.membership-descent</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

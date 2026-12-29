@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bertrand 判别法：比值展开到 1/(n\log n) 项（Bertrand's test） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 an0 ，且存在 β∈ℝ ，使 fracanan+1=1+frac1n+(β)/(nlog n)+o((1)/(nlog n)) (n→∞). 则 β1 时 ∑ an 收敛； β&lt;1 时 ∑ an 发散； β=1 时判别法失效。 · English: Bertrand's test">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bertrand-test.html">
+<link rel="alternate" type="text/markdown" href="thm.bertrand-test.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.bertrand-test.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.bertrand-test.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.bertrand-test.html">
+<link rel="alternate" hreflang="x-default" href="thm.bertrand-test.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Bertrand 判别法：比值展开到 1/(n\log n) 项（Bertrand's test） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 an0 ，且存在 β∈ℝ ，使 fracanan+1=1+frac1n+(β)/(nlog n)+o((1)/(nlog n)) (n→∞). 则 β1 时 ∑ an 收敛； β&lt;1 时 ∑ an 发散； β=1 时判别法失效。 · English: Bertrand's test">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bertrand-test.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bertrand-test.html#concept","name":"贝特朗判别法（Bertrand）","alternateName":"Bertrand's test","description":"设 an0 ，且存在 β∈ℝ ，使 fracanan+1=1+frac1n+(β)/(nlog n)+o((1)/(nlog n)) (n→∞). 则 β1 时 ∑ an 收敛； β<1 时 ∑ an 发散； β=1 时判别法失效。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bertrand-test.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 级数, 收敛判别, Bertrand 判别法"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"数项级数的敛散性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html"},{"@type":"ListItem","position":4,"name":"贝特朗判别法（Bertrand）","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.bertrand-test.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.series.html">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">贝特朗判别法（Bertrand）</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.bertrand-test.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>贝特朗判别法（Bertrand）<span class="en" lang="en">Bertrand's test</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.bertrand-test">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.bertrand-test.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">Bertrand 判别法：比值展开到 <span class="mx">$1/(n\log n)$</span> 项</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 35</li><li>数学分析</li><li>数项级数的敛散性</li></ul>
+    <p class="idline"><code>thm.bertrand-test</code> · 定理 · 级数 · 收敛判别 · Bertrand 判别法</p>
+    <p class="aka"><span class="aka-k">又称</span>Bertrand test<span class="aka-s">·</span>贝特朗判别法<span class="aka-s">·</span>Bertrand 判别法</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$a_n&gt;0$</span>，且存在 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\beta\in\mathbb{R}$</span></a>，使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac1n+\frac{\beta}{n\log n}+o\Bigl(\frac{1}{n\log n}\Bigr)\qquad(n\to\infty).$$</div><p>则 <span class="mx">$\beta&gt;1$</span> 时 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> 收敛；<span class="mx">$\beta&lt;1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；<span class="mx">$\beta=1$</span> 时判别法失效。</p>
+  </section>
+
+  <section class="sec"><h2>一般结论</h2><a href="thm.kummer.html">Kummer 判别法</a></section>
+<section class="sec notes"><h2>说明</h2><p>非临界两支在 <a class="pn-xlink" data-xlink="thm.kummer" href="thm.kummer.html" title="Kummer 判别法">Kummer 判别法</a>中取 <span class="mx">$c_n=n\log n$</span>（<span class="mx">$n\ge2$</span>）即得，临界情形另用例子判断。这里对任意 <span class="mx">$\beta$</span> 都有 <span class="mx">$n(a_n/a_{n+1}-1)\to1$</span>，故 <a class="pn-xlink" data-xlink="thm.raabe-test" href="thm.raabe-test.html" title="拉阿伯判别法（Raabe）">Raabe 判别法</a>无法区分这些情形。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement reviewed · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Suppose <span class="mx">$a_n&gt;0$</span> and there exists <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers"><span class="mx">$\beta\in\mathbb{R}$</span></a> such that</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac1n+\frac{\beta}{n\log n}+o\Bigl(\frac{1}{n\log n}\Bigr)\qquad(n\to\infty).$$</div><p>If <span class="mx">$\beta&gt;1$</span>, the series <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><span class="mx">$\sum a_n$</span></a> converges. If <span class="mx">$\beta&lt;1$</span>, the series <span class="mx">$\sum a_n$</span> diverges. If <span class="mx">$\beta=1$</span>, the test is inconclusive.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The two noncritical cases follow from the Kummer test by taking <span class="mx">$c_n=n\log n$</span> (<span class="mx">$n\ge2$</span>); the critical case is examined separately by examples. Here <span class="mx">$n(a_n/a_{n+1}-1)\to1$</span> for every <span class="mx">$\beta$</span>, so the Raabe test cannot distinguish these cases.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.kummer-bertrand">
+  <div class="edge-line"><span class="edge-head"><a href="thm.kummer.html">Kummer 判别法</a>、<a href="thm.integral-test.html">积分判别法</a>、<a href="thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a>、<a href="prop.log-properties.html">实对数的乘积公式与导数</a>、<a href="thm.mvt.html">Lagrange 中值定理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.kummer-bertrand.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Bertrand 判别法：Kummer 取 <span class="mx">$c_n=n\log n$</span></div>
+<div data-conclusion="thm.bertrand-test"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$a_n&gt;0$</span>，且存在 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\beta\in\mathbb{R}$</span></a>，使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac1n+\frac{\beta}{n\log n}+o\Bigl(\frac{1}{n\log n}\Bigr)\qquad(n\to\infty).$$</div><p>则 <span class="mx">$\beta&gt;1$</span> 时 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> 收敛；<span class="mx">$\beta&lt;1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；<span class="mx">$\beta=1$</span> 时判别法失效。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$\frac{a_n}{a_{n+1}}=1+\frac1n+\frac{\beta}{n\log n}+o\bigl(\frac1{n\log n}\bigr)$</span>，取 <span class="mx">$c_n=n\log n$</span>（<span class="mx">$n\ge2$</span>）。则</p><a class="pn-xlink" data-xlink="thm.kummer" href="thm.kummer.html" title="Kummer 判别法"><div class="mx mx-d">$$K_n=n\log n\cdot\frac{a_n}{a_{n+1}}-(n+1)\log(n+1).$$</div></a><p>由中值定理，<a class="pn-xlink" data-xlink="thm.mvt" href="thm.mvt.html" title="Lagrange 中值定理"><span class="mx">$\log(1+1/n)=1/(n+\theta_n)$</span></a>，其中 <span class="mx">$0&lt;\theta_n&lt;1$</span>，故 <span class="mx">$\log(1+1/n)=1/n+O(1/n^2)$</span>。展开得 <span class="mx">$(n+1)\log(n+1)=n\log n+\log n+1+O(1/n)$</span>，而 <span class="mx">$n\log n\cdot\frac{a_n}{a_{n+1}}=n\log n+\log n+\beta+o(1)$</span>。后式减前式，得 <span class="mx">$K_n=\beta-1+o(1)$</span>。 <span class="mx">$\beta&gt;1$</span>：<a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限"><span class="mx">$\liminf K_n&gt;0$</span></a>，由 Kummer 收敛支得收敛（收敛支不需要 <span class="mx">$\sum1/c_n$</span> 的条件）。 <span class="mx">$\beta&lt;1$</span>：最终 <span class="mx">$K_n\le0$</span>；又 <span class="mx">$\sum1/(n\log n)$</span> 发散（<a class="pn-xlink" data-xlink="thm.integral-test" href="thm.integral-test.html" title="积分判别法">积分判别法</a>，<span class="mx">$\int_2^{N}\frac{dx}{x\log x}=\log\log N-\log\log 2\to\infty$</span>），由发散支得发散。 <span class="mx">$\beta=1$</span>：<span class="mx">$K_n\to0$</span>，两个例子 <span class="mx">$\sum1/(n\log n)$</span> 与 <span class="mx">$\sum1/(n\log n(\log\log n)^2)$</span> 均从 <span class="mx">$n=3$</span> 起算。前者的相邻项比为 <span class="mx">$(n+1)\log(n+1)/(n\log n)$</span>，由上式知 <span class="mx">$\beta=1$</span>。后者的比值多出因子 <span class="mx">$(\log\log(n+1)/\log\log n)^2=1+O(1/(n\log n\log\log n))$</span>（由中值定理），不改变该系数。后者的被积函数为正且递减，原函数为 <span class="mx">$-1/\log\log x$</span>，所以后者由<a class="pn-xlink" data-xlink="thm.integral-test" href="thm.integral-test.html" title="积分判别法">积分判别法</a>收敛，前者发散，故无结论。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.series-to-bertrand-test">
+  <div class="edge-line"><span class="edge-head"><a href="def.series.html">级数收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一阶系数达到临界值后，继续考察对数修正对累加结果的影响。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.log-function-to-bertrand-test">
+  <div class="edge-line"><span class="edge-head"><a href="def.log-function.html">对数函数与 e</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然对数出现在第二阶修正的分母中，决定比较的尺度。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Knopp, Theory and Application of Infinite Series</li><li>Bromwich, An Introduction to the Theory of Infinite Series</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.bernoulli-number.html">伯努利数</a><span class="lay">layer 9</span></li><li><a href="prop.bernoulli-identities.html">Bernoulli 数的生成函数与多项式恒等式</a><span class="lay">layer 15</span></li><li><a href="def.infinite-product.html">无穷乘积的收敛</a><span class="lay">layer 20</span></li><li><a href="def.absolute-convergence.html">绝对收敛</a><span class="lay">layer 22</span></li><li><a href="def.series-positive-negative-part.html">级数的正部与负部</a><span class="lay">layer 22</span></li><li><a href="thm.series-grouping.html">收敛级数的加括号定理</a><span class="lay">layer 22</span></li><li><a href="def.conditional-convergence.html">条件收敛</a><span class="lay">layer 23</span></li><li><a href="def.infinite-product-complex.html">复数无穷乘积的收敛</a><span class="lay">layer 23</span></li><li><a href="thm.product-necessary.html">无穷乘积收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="thm.series-linearity.html">收敛级数的线性组合</a><span class="lay">layer 23</span></li><li><a href="thm.series-term-zero.html">级数收敛的必要条件</a><span class="lay">layer 23</span></li><li><a href="prop.root-test-infinitely-often.html">根值判别法的发散准则（无穷多项）</a><span class="lay">layer 24</span></li><li><a href="thm.geometric-series.html">几何级数</a><span class="lay">layer 24</span></li><li><a href="thm.comparison-test.html">比较判别法</a><span class="lay">layer 26</span></li><li><a href="prop.ratio-comparison-test.html">比值比较判别法</a><span class="lay">layer 27</span></li><li><a href="prop.ratio-test-eventual.html">比值判别法（最终控制与上下极限形式）</a><span class="lay">layer 27</span></li><li><a href="thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a><span class="lay">layer 27</span></li><li><a href="thm.cauchy-condensation.html">Cauchy 凝聚判别法</a><span class="lay">layer 27</span></li><li><a href="thm.kummer.html">Kummer 判别法</a><span class="lay">layer 27</span></li><li><a href="thm.root-test.html">根值判别法</a><span class="lay">layer 27</span></li><li><a href="thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a><span class="lay">layer 28</span></li><li><a href="thm.p-series.html">p-级数</a><span class="lay">layer 28</span></li><li><a href="thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.ratio-test.html">比值判别法（d'Alembert）</a><span class="lay">layer 29</span></li><li><a href="thm.riemann-rearrangement.html">Riemann 重排定理</a><span class="lay">layer 29</span></li><li><a href="lem.abel-summation.html">Abel 求和（分部求和）</a><span class="lay">layer 30</span></li><li><a href="thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a><span class="lay">layer 30</span></li><li><a href="lem.abel-inequality.html">Abel 不等式</a><span class="lay">layer 31</span></li><li><a href="thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.integral-test.html">积分判别法</a><span class="lay">layer 31</span></li><li><a href="thm.rearrangement.html">重排不变性</a><span class="lay">layer 31</span></li><li><a href="thm.series-product.html">Cauchy 乘积</a><span class="lay">layer 31</span></li><li><a href="thm.leibniz-alternating-series.html">交错级数的 Leibniz 判别法</a><span class="lay">layer 32</span></li><li><a href="thm.euler-maclaurin.html">欧拉–麦克劳林公式</a><span class="lay">layer 33</span></li><li><a href="prop.log-quadratic-series-criterion.html">对数二次判据</a><span class="lay">layer 35</span></li><li><a href="thm.product-log.html">正项无穷乘积的对数判据</a><span class="lay">layer 35</span></li><li><a href="thm.raabe-test.html">拉阿伯判别法（Raabe）</a><span class="lay">layer 35</span></li><li><a href="thm.gauss-test.html">Gauss 判别法</a><span class="lay">layer 36</span></li><li><a href="thm.positive-product.html">非负增量无穷乘积判据</a><span class="lay">layer 36</span></li><li><a href="thm.series-square-and-product-equiconvergence.html">平方项级数与无穷乘积同敛散</a><span class="lay">layer 36</span></li><li><a href="cor.gauss-test-ratio-limit.html">带首项常数的 Gauss 判别法</a><span class="lay">layer 37</span></li><li><a href="thm.infinite-product-absolute-convergence.html">无穷乘积的绝对收敛充分判据</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.bertrand-test">在星图里打开「贝特朗判别法（Bertrand）」</a>　·　
+      <a href="../browse/analysis.series.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.bertrand-test.md">Markdown 原文</a>　·　
+      <a href="thm.bertrand-test.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.bertrand-test</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

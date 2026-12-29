@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>反正切型半轴积分（Arctangent integral on the positive half-line） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在反常 Riemann 积分和 Lebesgue 积分两种意义下都有 ∫0^∞(dt)/(1+t^2)=(π)/(2). 反正切主值取在 (-π/2,π/2) 。正切在右端的极限依据 prop.trig-period 中的端点值，正切导数见 prop.trig-quotient-rules。 · English: Arctangent integral on the positive half-line">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.arctan-half-line-integral.html">
+<link rel="alternate" type="text/markdown" href="prop.arctan-half-line-integral.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.arctan-half-line-integral.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.arctan-half-line-integral.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.arctan-half-line-integral.html">
+<link rel="alternate" hreflang="x-default" href="prop.arctan-half-line-integral.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="反正切型半轴积分（Arctangent integral on the positive half-line） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在反常 Riemann 积分和 Lebesgue 积分两种意义下都有 ∫0^∞(dt)/(1+t^2)=(π)/(2). 反正切主值取在 (-π/2,π/2) 。正切在右端的极限依据 prop.trig-period 中的端点值，正切导数见 prop.trig-quotient-rules。 · English: Arctangent integral on the positive half-line">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.arctan-half-line-integral.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.arctan-half-line-integral.html#concept","name":"反正切型半轴积分","alternateName":"Arctangent integral on the positive half-line","description":"在反常 Riemann 积分和 Lebesgue 积分两种意义下都有 ∫0^∞(dt)/(1+t^2)=(π)/(2). 反正切主值取在 (-π/2,π/2) 。正切在右端的极限依据 prop.trig-period 中的端点值，正切导数见 prop.trig-quotient-rules。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.arctan-half-line-integral.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"反常积分, Lebesgue 积分"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"Riemann 积分","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.riemann.html"},{"@type":"ListItem","position":4,"name":"反正切型半轴积分","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.arctan-half-line-integral.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.riemann.html">Riemann 积分</a><span class="sep">›</span><span aria-current="page">反正切型半轴积分</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.arctan-half-line-integral.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>反正切型半轴积分<span class="en" lang="en">Arctangent integral on the positive half-line</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.arctan-half-line-integral">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.arctan-half-line-integral.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 38</li><li>数学分析</li><li>Riemann 积分</li></ul>
+    <p class="idline"><code>prop.arctan-half-line-integral</code> · 反常积分 · Lebesgue 积分</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>在反常 Riemann 积分和 Lebesgue 积分两种意义下都有</p><div class="mx mx-d">$$\int_0^\infty\frac{dt}{1+t^2}=\frac{\pi}{2}.$$</div>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.improper-integral.html">反常积分</a></section>
+<section class="sec notes"><h2>说明</h2><p>反正切主值取在 <span class="mx">$(-\pi/2,\pi/2)$</span>。正切在右端的极限依据 <a class="pn-xlink" data-xlink="prop.trig-period" href="prop.trig-period.html" title="正弦、余弦的周期与 Euler 恒等式">正弦、余弦的周期与 Euler 恒等式</a> 中的端点值，正切导数见 <a class="pn-xlink" data-xlink="prop.trig-quotient-rules" href="prop.trig-quotient-rules.html" title="三角函数的平方恒等式与商的导数">三角函数的平方恒等式与商的导数</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>In both the <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.en.html" title="Improper Integral">improper Riemann integral</a> and <a class="pn-xlink" data-xlink="def.integral-over-set" href="def.integral-over-set.en.html" title="integral over a set">Lebesgue integral</a> senses,</p><div class="mx mx-d">$$\int_0^\infty\frac{dt}{1+t^2}=\frac{\pi}{2}.$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>The principal branch of arctangent takes values in <span class="mx">$(-\pi/2,\pi/2)$</span>. The tangent limit at the right endpoint follows from the endpoint values in <a class="pn-xlink" data-xlink="prop.trig-period" href="prop.trig-period.en.html" title="Trigonometric periodicity and Euler's identity">Trigonometric periodicity and Euler's identity</a>; see <a class="pn-xlink" data-xlink="prop.trig-quotient-rules" href="prop.trig-quotient-rules.en.html" title="Trigonometric square identities and derivatives of quotient functions">Trigonometric square identities and derivatives of quotient functions</a> for the tangent derivative.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.gaussian-integral">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.tonelli.html">Tonelli 定理</a> <span class="plus">+</span> <a href="prop.nonnegative-improper-lebesgue.html">非负连续函数的半轴积分</a> <span class="plus">+</span> <a href="prop.integration-substitution.html">换元积分</a> <span class="plus">+</span> <a href="prop.exp-properties.html">指数函数的加法公式与复导数</a> <span class="plus">+</span> <a href="prop.gaussian-first-moment.html">高斯函数的半轴一阶矩</a> <span class="arrow">⟹</span> <a href="prop.gaussian-integral.html">Gauss 积分</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.gaussian-integral.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">平方后作半轴伸缩，再交换积分次序</div>
+<div data-conclusion="prop.gaussian-integral"><strong>结论</strong><div lang="zh-CN"><div class="mx mx-d">$$\int_{\mathbb R}e^{-\pi x^2}\,dx=1 .$$</div><p>特别地 <span class="mx">$\int_0^\infty e^{-\pi x^2}\,dx=\tfrac12$</span>。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$g(x)=e^{-\pi x^2}&gt;0$</span>（由 <a class="pn-xlink" data-xlink="prop.exp-properties" href="prop.exp-properties.html" title="指数函数的加法公式与复导数">指数函数的加法公式与复导数</a>，实指数是非零<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>的平方且连续），<span class="mx">$J=\int_{(0,\infty)}g\in(0,\infty]$</span>。由 <a class="pn-xlink" data-xlink="prop.nonnegative-improper-lebesgue" href="prop.nonnegative-improper-lebesgue.html" title="非负连续函数的半轴积分">非负连续函数的半轴积分</a>，以下各非负连续函数的半轴积分都可用有限区间的截断积分取极限。</p><p><strong>(a) Tonelli。</strong> 由 <a class="pn-xlink" data-xlink="thm.tonelli" href="thm.tonelli.html" title="Tonelli 定理">Tonelli 定理</a>：<span class="mx">$J^2=\int_0^\infty g(x)\Bigl(\int_0^\infty g(y)\,\mathrm{d}y\Bigr)\mathrm{d}x$</span>。</p><p><strong>(b) 内层换元。</strong> 固定 <span class="mx">$x&gt;0$</span>、<span class="mx">$N&gt;0$</span>。取 <span class="mx">$\varphi(t)=xt$</span> 在 <span class="mx">$[0,N/x]$</span> 上，<a class="pn-xlink" data-xlink="prop.integration-substitution" href="prop.integration-substitution.html" title="换元积分">换元积分</a> 给 <span class="mx">$\int_0^Ng(y)dy=\int_0^{N/x}x\,e^{-\pi x^2t^2}dt$</span>。令 <span class="mx">$N\to\infty$</span>，两边由 <a class="pn-xlink" data-xlink="prop.nonnegative-improper-lebesgue" href="prop.nonnegative-improper-lebesgue.html" title="非负连续函数的半轴积分">非负连续函数的半轴积分</a> 递增收敛，得 <span class="mx">$\int_0^\infty g(y)dy=\int_0^\infty x\,e^{-\pi x^2t^2}dt$</span>（值在 <span class="mx">$(0,\infty]$</span> 内相等）。</p><p><strong>(c)</strong> 由 <a class="pn-xlink" data-xlink="prop.exp-properties" href="prop.exp-properties.html" title="指数函数的加法公式与复导数">指数函数的加法公式与复导数</a>， <span class="mx">$J^2=\int_0^\infty\int_0^\infty x\,e^{-\pi(1+t^2)x^2}\,\mathrm{d}t\,\mathrm{d}x$</span>，被积函数非负，再用 <a class="pn-xlink" data-xlink="thm.tonelli" href="thm.tonelli.html" title="Tonelli 定理">Tonelli 定理</a> 交换顺序：<span class="mx">$J^2=\int_0^\infty\Bigl(\int_0^\infty x\,e^{-\pi(1+t^2)x^2}dx\Bigr)dt$</span>。</p><p><strong>(d) 代入两条半轴积分公式。</strong> 在 <a class="pn-xlink" data-xlink="prop.gaussian-first-moment" href="prop.gaussian-first-moment.html" title="高斯函数的半轴一阶矩">高斯函数的半轴一阶矩</a> 中取 <span class="mx">$a=\pi(1+t^2)$</span>，再用 <a class="pn-xlink" data-xlink="prop.arctan-half-line-integral" href="prop.arctan-half-line-integral.html" title="反正切型半轴积分">反正切型半轴积分</a> 得</p><div class="mx mx-d">$$J^2=\int_0^\infty\frac{dt}{2\pi(1+t^2)}=\frac{1}{2\pi}\cdot\frac{\pi}{2}=\frac14.$$</div><p>故 <span class="mx">$J$</span> 有限且等于 <span class="mx">$1/2$</span>。</p><p><strong>(e) 整条直线。</strong> <span class="mx">$\varphi(t)=-t$</span> 在 <span class="mx">$[-N,0]$</span> 上：<span class="mx">$\int_{-N}^0g=\int_0^Ng$</span>（<a class="pn-xlink" data-xlink="prop.integration-substitution" href="prop.integration-substitution.html" title="换元积分">换元积分</a>）。故 <span class="mx">$\int_{[-N,N]}g=2\int_0^Ng\to2J=1$</span>（分别对正负半轴应用截断公式），即 <span class="mx">$\int_{\mathbb R}e^{-\pi x^2}dx=1$</span>。∎</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.arctan-half-line-integral">
+  <div class="edge-line"><span class="edge-head"><a href="prop.inverse-trig-derivatives.html">反三角函数的导数与端点</a>、<a href="thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a>、<a href="prop.trig-principal-intervals.html">三角函数在主值区间上的双射</a>、<a href="prop.nonnegative-improper-lebesgue.html">非负连续函数的半轴积分</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.arctan-half-line-integral.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">反正切型半轴积分</div>
+<div data-conclusion="prop.arctan-half-line-integral"><strong>结论</strong><div lang="zh-CN"><p>在反常 Riemann 积分和 Lebesgue 积分两种意义下都有</p><div class="mx mx-d">$$\int_0^\infty\frac{dt}{1+t^2}=\frac{\pi}{2}.$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.inverse-trig-derivatives" href="prop.inverse-trig-derivatives.html" title="反三角函数的导数与端点">反三角函数的导数与端点</a>，被积函数在实轴上以 <span class="mx">$\arctan$</span> 为原函数。用 <a class="pn-xlink" data-xlink="thm.ftc-riemann-part2" href="thm.ftc-riemann-part2.html" title="Newton–Leibniz 公式">Newton–Leibniz 公式</a> 得</p><div class="mx mx-d">$$\int_0^R\frac{dt}{1+t^2}=\arctan R-\arctan 0=\arctan R.$$</div><p>由 <a class="pn-xlink" data-xlink="prop.trig-principal-intervals" href="prop.trig-principal-intervals.html" title="三角函数在主值区间上的双射">三角函数在主值区间上的双射</a>，<span class="mx">$\arctan R&lt;\pi/2$</span>，且对任意 <span class="mx">$0&lt;\varepsilon&lt;\pi/2$</span>，只要 <span class="mx">$R&gt;\tan(\pi/2-\varepsilon)$</span>，就有 <span class="mx">$\arctan R&gt;\pi/2-\varepsilon$</span>。故极限为 <span class="mx">$\pi/2$</span>，由 <a class="pn-xlink" data-xlink="prop.nonnegative-improper-lebesgue" href="prop.nonnegative-improper-lebesgue.html" title="非负连续函数的半轴积分">非负连续函数的半轴积分</a> 亦得 Lebesgue 积分值。</p></div>
+  
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Keith Conrad, The Gaussian Integral, Second Proof, p. 2, https://kconrad.math.uconn.edu/blurbs/analysis/gaussianintegral.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">37 个</span></h2><ul class="sibs"><li><a href="def.partition.html">分割</a><span class="lay">layer 20</span></li><li><a href="def.darboux-sum.html">上和与下和</a><span class="lay">layer 21</span></li><li><a href="def.riemann-sum.html">Riemann 和</a><span class="lay">layer 21</span></li><li><a href="def.riemann-integrable.html">Riemann 可积</a><span class="lay">layer 22</span></li><li><a href="prop.darboux-refinement.html">Darboux 和的夹逼与加细单调性</a><span class="lay">layer 22</span></li><li><a href="def.improper-integral.html">反常积分</a><span class="lay">layer 23</span></li><li><a href="thm.darboux-criterion.html">Darboux 判据</a><span class="lay">layer 23</span></li><li><a href="def.antiderivative.html">原函数</a><span class="lay">layer 24</span></li><li><a href="thm.riemann-criterion.html">可积的振幅判据</a><span class="lay">layer 24</span></li><li><a href="prop.integral-linear.html">积分的线性与区间可加</a><span class="lay">layer 25</span></li><li><a href="prop.riemann-product.html">Riemann 可积函数的乘积仍可积</a><span class="lay">layer 25</span></li><li><a href="thm.riemann-lebesgue.html">Riemann–Lebesgue 引理</a><span class="lay">layer 25</span></li><li><a href="prop.integral-order.html">积分的保序与估计</a><span class="lay">layer 26</span></li><li><a href="thm.ftc-riemann-part1.html">变上限积分的导数</a><span class="lay">layer 27</span></li><li><a href="prop.improper-comparison.html">反常积分的比较判敛</a><span class="lay">layer 29</span></li><li><a href="thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a><span class="lay">layer 29</span></li><li><a href="prop.integrable-examples.html">哪些函数可积</a><span class="lay">layer 30</span></li><li><a href="prop.riemann-implies-lebesgue.html">Riemann 可积蕴含 Lebesgue 可积</a><span class="lay">layer 30</span></li><li><a href="prop.antiderivative-constant.html">区间上原函数只差常数</a><span class="lay">layer 31</span></li><li><a href="prop.nonnegative-improper-lebesgue.html">非负连续函数的半轴积分</a><span class="lay">layer 31</span></li><li><a href="thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a><span class="lay">layer 31</span></li><li><a href="thm.mean-value-integral.html">积分中值定理</a><span class="lay">layer 31</span></li><li><a href="prop.integration-by-parts.html">分部积分</a><span class="lay">layer 32</span></li><li><a href="prop.integration-substitution.html">换元积分</a><span class="lay">layer 32</span></li><li><a href="prop.gaussian-first-moment.html">高斯函数的半轴一阶矩</a><span class="lay">layer 33</span></li><li><a href="prop.circle-exponential-orthogonality.html">圆周指数函数的标准正交性</a><span class="lay">layer 37</span></li><li><a href="lem.sine-harmonic-partial-bound.html">正弦调和级数部分和的全局一致界</a><span class="lay">layer 38</span></li><li><a href="prop.dirichlet-kernel-partial-sum.html">Dirichlet 核与 Fourier 部分和的误差公式</a><span class="lay">layer 38</span></li><li><a href="prop.fourier-partial-sum-best-approximation.html">Fourier 部分和的最佳平方逼近</a><span class="lay">layer 38</span></li><li><a href="prop.trigonometric-polynomial-l2-density.html">三角多项式对圆周上 Riemann 可积函数的均方逼近</a><span class="lay">layer 39</span></li><li><a href="thm.fourier-series-differentiable-point.html">可导点处的 Fourier 级数收敛</a><span class="lay">layer 39</span></li><li><a href="thm.fourier-series-divergence-at-point.html">Fourier 级数在一点发散的连续函数</a><span class="lay">layer 39</span></li><li><a href="thm.fourier-series-lipschitz-point.html">Lipschitz 点处的 Fourier 收敛</a><span class="lay">layer 39</span></li><li><a href="cor.fourier-localization.html">Riemann 局部化原理</a><span class="lay">layer 40</span></li><li><a href="cor.fourier-parseval-riemann.html">Riemann 可积函数的 Parseval 等式</a><span class="lay">layer 40</span></li><li><a href="thm.isoperimetric-fourier.html">等周不等式的 Fourier 形式</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.arctan-half-line-integral">在星图里打开「反正切型半轴积分」</a>　·　
+      <a href="../browse/analysis.riemann.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.arctan-half-line-integral.md">Markdown 原文</a>　·　
+      <a href="prop.arctan-half-line-integral.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.arctan-half-line-integral</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

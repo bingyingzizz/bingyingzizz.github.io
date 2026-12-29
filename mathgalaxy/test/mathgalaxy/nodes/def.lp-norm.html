@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L^p 空间与范数、拟范数（Lp norm） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (X,mathcal M,μ) 是测度空间， 0&lt;p&lt;∞ 。对可测函数 f:X→mathbb C ，记 |f|p=(∫X |f|^p dμ)^1/p∈[0,+∞]. 先取使这个量有限的可测函数全体 mathcal L^p ，再把几乎处处相等的函数视为同一个元素，定义 L^p(X,mathcal M,μ)=ma… · English: Lp norm">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lp-norm.html">
+<link rel="alternate" type="text/markdown" href="def.lp-norm.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.lp-norm.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.lp-norm.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.lp-norm.html">
+<link rel="alternate" hreflang="x-default" href="def.lp-norm.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="L^p 空间与范数、拟范数（Lp norm） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (X,mathcal M,μ) 是测度空间， 0&lt;p&lt;∞ 。对可测函数 f:X→mathbb C ，记 |f|p=(∫X |f|^p dμ)^1/p∈[0,+∞]. 先取使这个量有限的可测函数全体 mathcal L^p ，再把几乎处处相等的函数视为同一个元素，定义 L^p(X,mathcal M,μ)=ma… · English: Lp norm">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lp-norm.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lp-norm.html#concept","name":"L^p 空间与（拟）范数","alternateName":"Lp norm","description":"设 (X,mathcal M,μ) 是测度空间， 0<p<∞ 。对可测函数 f:X→mathbb C ，记 |f|p=(∫X |f|^p dμ)^1/p∈[0,+∞]. 先取使这个量有限的可测函数全体 mathcal L^p ，再把几乎处处相等的函数视为同一个元素，定义 L^p(X,mathcal M,μ)=ma…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lp-norm.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.lp-norm","keywords":"定义, Lp, 范数","abstract":"Let $(X,\\mathcal M,\\mu)$ be a measure space and $0<p<\\infty$. For a measurable function $f:X\\to\\mathbb C$, write\n\n$$\\|f\\|_p=\\left(\\int_X |f|^p\\,d\\mu\\right)^{1/p}\\in[0,+\\infty].$$\n\nFirst take the set $\\mathcal L^p$ of all measurable functions for which this quantity is finite, and then identify functions equal almost everywhere, defining\n\n$$L^p(X,\\mathcal M,\\mu)=\\mathcal L^p/{\\sim},\\qquad f\\sim g\\iff \\mu(\\{x:f(x)\\ne g(x)\\})=0.$$\n\nUse representatives to denote equivalence classes, and set $\\|[f]\\|_p=\\|f\\|_p$.\nWhen $p=1$, the resulting space is exactly $L^1$ in `def.integrable`. When $p=\\infty$, use the essential supremum to define the norm instead; see `def.essential-sup`.\n\nFor finite exponents $p\\ge1$, $\\|\\cdot\\|_p$ satisfies the triangle inequality and is a genuine norm, see `thm.minkowski`. When $0<p<1$, it is generally only a quasi-norm satisfying the power estimate `prop.lp-p-triangle`. Completeness in both cases is given by `thm.lp-banach`; see `def.ell-p-space` for the finite-exponent special case with counting measure. Real-valued spaces are defined by replacing the scalar field with the reals.\n\nWhen $0<p<1$, take counting measure on two points, and let $f,g$ be the indicators of the singletons. Then $\\|f+g\\|_p=2^{1/p}>2=\\|f\\|_p+\\|g\\|_p$. On a one-point counting-measure space, $\\|f\\|_p$ is simply the absolute value of the function there, and is a norm for every $p>0$."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"L^p 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.lp.html"},{"@type":"ListItem","position":4,"name":"L^p 空间与（拟）范数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.lp-norm.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.lp.html">L^p 空间</a><span class="sep">›</span><span aria-current="page">L^p 空间与（拟）范数</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.lp-norm.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>L^p 空间与（拟）范数<span class="en" lang="en">Lp norm</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.lp-norm">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.lp-norm.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full"><span class="mx">$L^p$</span> 空间与范数、拟范数</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 23</li><li>实变函数</li><li>数学分析</li><li>L^p 空间</li></ul>
+    <p class="idline"><code>def.lp-norm</code> · 定义 · Lp · 范数</p>
+    <p class="aka"><span class="aka-k">又称</span>Lp 范数<span class="aka-s">·</span>Lp norm<span class="aka-s">·</span>L^p 空间<span class="aka-s">·</span>L^p 范数<span class="aka-s">·</span>Lp 拟范数</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a> 是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度空间</a>，<span class="mx">$0&lt;p&lt;\infty$</span>。对<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a> <span class="mx">$f:X\to\mathbb C$</span>，记</p><div class="mx mx-d" data-mg-linked-tex="\|f\|_p=\left(\href{def.integral-nonneg.html}{\int_X |f|^p\,d\mu}\right)^{1/p}\in[0,+\infty]." data-mg-part-links="[{&quot;href&quot;:&quot;def.integral-nonneg.html&quot;,&quot;target&quot;:&quot;def.integral-nonneg&quot;}]">$$\|f\|_p=\left(\int_X |f|^p\,d\mu\right)^{1/p}\in[0,+\infty].$$</div><p>先取使这个量有限的可测函数全体 <span class="mx">$\mathcal L^p$</span>，再把<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等的函数视为同一个元素，定义</p><div class="mx mx-d" data-mg-linked-tex="L^p(X,\mathcal M,\mu)=\href{def.quotient-set.html}{\mathcal L^p/{\sim}},\qquad f\sim g\iff \href{def.null-set.html}{\mu(\{x:f(x)\ne g(x)\})=0}." data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-set.html&quot;,&quot;target&quot;:&quot;def.quotient-set&quot;},{&quot;href&quot;:&quot;def.null-set.html&quot;,&quot;target&quot;:&quot;def.null-set&quot;}]">$$L^p(X,\mathcal M,\mu)=\mathcal L^p/{\sim},\qquad f\sim g\iff \mu(\{x:f(x)\ne g(x)\})=0.$$</div><p>用代表元记<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价类</a>，令 <span class="mx">$\|[f]\|_p=\|f\|_p$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.integrable.html">可积 / L¹</a> · <a href="def.ell-p-space.html">ℓᵖ 空间</a></section><section class="sec"><h2>进一步的特例</h2><a href="def.ell2-space.html">ℓ²(I)</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.lp-p-triangle.html">小指数 Lᵖ 的 p 次三角不等式</a> · <a href="prop.lq-in-lp-plus-lr.html">L^q 落在 L^p + L^r 里</a> · <a href="prop.lp-inter-lr-in-lq.html">L^p 与 L^r 的交包含于 L^q</a> · <a href="prop.lp-inclusion-finite.html">有限测度下的 Lᵖ 包含关系</a></section>
+<section class="sec notes"><h2>说明</h2><p>当 <span class="mx">$p=1$</span> 时，所得空间正是 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">可积 / L¹</a> 中的 <span class="mx">$L^1$</span>。当 <span class="mx">$p=\infty$</span> 时，改用本性上确界定义<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>，见 <a class="pn-xlink" data-xlink="def.essential-sup" href="def.essential-sup.html" title="本性上确界与 L∞">本性上确界与 L∞</a>。</p><p>有限指数 <span class="mx">$p\ge1$</span> 时，<span class="mx">$\|\cdot\|_p$</span> 满足三角不等式，因而是真正的范数，见 <a class="pn-xlink" data-xlink="thm.minkowski" href="thm.minkowski.html" title="Minkowski 不等式">Minkowski 不等式</a>。当 <span class="mx">$0&lt;p&lt;1$</span> 时，它一般只是<a class="pn-xlink" data-xlink="def.quasi-norm" href="def.quasi-norm.html" title="拟范数与 p-Banach 空间">拟范数</a>，满足 <a class="pn-xlink" data-xlink="prop.lp-p-triangle" href="prop.lp-p-triangle.html" title="小指数 Lᵖ 的 p 次三角不等式">小指数 Lᵖ 的 p 次三角不等式</a> 的幂次估计。两种情形的<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备性</a>见 <a class="pn-xlink" data-xlink="thm.lp-banach" href="thm.lp-banach.html" title="L^p 的完备性">L^p 的完备性</a>。<a class="pn-xlink" data-xlink="def.ell-p-space" href="def.ell-p-space.html" title="ℓᵖ 空间">计数测度的有限指数特例</a>见 <a class="pn-xlink" data-xlink="def.ell-p-space" href="def.ell-p-space.html" title="ℓᵖ 空间">ℓᵖ 空间</a>。实值空间同样定义，只需把标量域换成<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>。</p><p>当 <span class="mx">$0&lt;p&lt;1$</span> 时，在两点集上取计数<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>，令 <span class="mx">$f,g$</span> 分别是两个单点的示性函数。此时 <span class="mx">$\|f+g\|_p=2^{1/p}&gt;2=\|f\|_p+\|g\|_p$</span>。在只有一个点的计数空间上，<span class="mx">$\|f\|_p$</span> 就是该点函数值的绝对值，对每个 <span class="mx">$p&gt;0$</span> 都是范数。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure"><span class="mx">$(X,\mathcal M,\mu)$</span></a> be a measure space and <span class="mx">$0&lt;p&lt;\infty$</span>. For a measurable function <span class="mx">$f:X\to\mathbb C$</span>, write</p><div class="mx mx-d" data-mg-linked-tex="\|f\|_p=\left(\href{def.integral-nonneg.en.html}{\int_X |f|^p\,d\mu}\right)^{1/p}\in[0,+\infty]." data-mg-part-links="[{&quot;href&quot;:&quot;def.integral-nonneg.en.html&quot;,&quot;target&quot;:&quot;def.integral-nonneg&quot;}]">$$\|f\|_p=\left(\int_X |f|^p\,d\mu\right)^{1/p}\in[0,+\infty].$$</div><p>First take the set <span class="mx">$\mathcal L^p$</span> of all measurable functions for which this quantity is finite, and then identify functions equal almost everywhere, defining</p><div class="mx mx-d" data-mg-linked-tex="L^p(X,\mathcal M,\mu)=\href{def.quotient-set.en.html}{\mathcal L^p/{\sim}},\qquad f\sim g\iff \href{def.null-set.en.html}{\mu(\{x:f(x)\ne g(x)\})=0}." data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-set.en.html&quot;,&quot;target&quot;:&quot;def.quotient-set&quot;},{&quot;href&quot;:&quot;def.null-set.en.html&quot;,&quot;target&quot;:&quot;def.null-set&quot;}]">$$L^p(X,\mathcal M,\mu)=\mathcal L^p/{\sim},\qquad f\sim g\iff \mu(\{x:f(x)\ne g(x)\})=0.$$</div><p>Use representatives to denote equivalence classes, and set <span class="mx">$\|[f]\|_p=\|f\|_p$</span>. When <span class="mx">$p=1$</span>, the resulting space is exactly <span class="mx">$L^1$</span> in <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable">integrable</a>. When <span class="mx">$p=\infty$</span>, use the essential supremum to define the norm instead; see <a class="pn-xlink" data-xlink="def.essential-sup" href="def.essential-sup.en.html" title="essential supremum">essential supremum</a>.</p><p>For finite exponents <span class="mx">$p\ge1$</span>, <span class="mx">$\|\cdot\|_p$</span> satisfies the triangle inequality and is a genuine norm, see <a class="pn-xlink" data-xlink="thm.minkowski" href="thm.minkowski.en.html" title="Minkowski">Minkowski</a>. When <span class="mx">$0&lt;p&lt;1$</span>, it is generally only a quasi-norm satisfying the power estimate <a class="pn-xlink" data-xlink="prop.lp-p-triangle" href="prop.lp-p-triangle.en.html" title="The p-power triangle inequality in Lᵖ for small exponents">The p-power triangle inequality in Lᵖ for small exponents</a>. Completeness in both cases is given by <a class="pn-xlink" data-xlink="thm.lp-banach" href="thm.lp-banach.en.html" title="Banach">Banach</a>; see <a class="pn-xlink" data-xlink="def.ell-p-space" href="def.ell-p-space.en.html" title="ℓᵖ spaces">ℓᵖ spaces</a> for the finite-exponent special case with counting measure. Real-valued spaces are defined by replacing the scalar field with the reals.</p><p>When <span class="mx">$0&lt;p&lt;1$</span>, take counting measure on two points, and let <span class="mx">$f,g$</span> be the indicators of the singletons. Then <span class="mx">$\|f+g\|_p=2^{1/p}&gt;2=\|f\|_p+\|g\|_p$</span>. On a one-point counting-measure space, <span class="mx">$\|f\|_p$</span> is simply the absolute value of the function there, and is a norm for every <span class="mx">$p&gt;0$</span>.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure"><span class="mx">$(X,\mathcal M,\mu)$</span></a> be a measure space and <span class="mx">$0&lt;p&lt;\infty$</span>. For a measurable function <span class="mx">$f:X\to\mathbb C$</span>, write</p><div class="mx mx-d" data-mg-linked-tex="\|f\|_p=\left(\href{def.integral-nonneg.en.html}{\int_X |f|^p\,d\mu}\right)^{1/p}\in[0,+\infty]." data-mg-part-links="[{&quot;href&quot;:&quot;def.integral-nonneg.en.html&quot;,&quot;target&quot;:&quot;def.integral-nonneg&quot;}]">$$\|f\|_p=\left(\int_X |f|^p\,d\mu\right)^{1/p}\in[0,+\infty].$$</div><p>First take the set <span class="mx">$\mathcal L^p$</span> of all measurable functions for which this quantity is finite, and then identify functions equal almost everywhere, defining</p><div class="mx mx-d" data-mg-linked-tex="L^p(X,\mathcal M,\mu)=\href{def.quotient-set.en.html}{\mathcal L^p/{\sim}},\qquad f\sim g\iff \href{def.null-set.en.html}{\mu(\{x:f(x)\ne g(x)\})=0}." data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-set.en.html&quot;,&quot;target&quot;:&quot;def.quotient-set&quot;},{&quot;href&quot;:&quot;def.null-set.en.html&quot;,&quot;target&quot;:&quot;def.null-set&quot;}]">$$L^p(X,\mathcal M,\mu)=\mathcal L^p/{\sim},\qquad f\sim g\iff \mu(\{x:f(x)\ne g(x)\})=0.$$</div><p>Use a representative to denote its equivalence class, and set <span class="mx">$\|[f]\|_p=\|f\|_p$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>When <span class="mx">$p=1$</span>, the resulting space is exactly <span class="mx">$L^1$</span> in <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable">integrable</a>. When <span class="mx">$p=\infty$</span>, define the norm using the essential supremum instead; see <a class="pn-xlink" data-xlink="def.essential-sup" href="def.essential-sup.en.html" title="essential supremum">essential supremum</a>.</p><p>For finite exponents <span class="mx">$p\ge1$</span>, <span class="mx">$\|\cdot\|_p$</span> satisfies the triangle inequality, so is a genuine norm; see <a class="pn-xlink" data-xlink="thm.minkowski" href="thm.minkowski.en.html" title="Minkowski">Minkowski</a>. When <span class="mx">$0&lt;p&lt;1$</span>, it is generally only a quasi-norm satisfying the power estimate <a class="pn-xlink" data-xlink="prop.lp-p-triangle" href="prop.lp-p-triangle.en.html" title="The p-power triangle inequality in Lᵖ for small exponents">The p-power triangle inequality in Lᵖ for small exponents</a>. Completeness in both cases is given in <a class="pn-xlink" data-xlink="thm.lp-banach" href="thm.lp-banach.en.html" title="Banach">Banach</a>. The finite-exponent special case for counting measure is in <a class="pn-xlink" data-xlink="def.ell-p-space" href="def.ell-p-space.en.html" title="ℓᵖ spaces">ℓᵖ spaces</a>. Real-valued spaces are defined in the same way, replacing the scalar field by the reals.</p><p>When <span class="mx">$0&lt;p&lt;1$</span>, take counting measure on two points and let <span class="mx">$f,g$</span> be the indicators of the two singletons. Then <span class="mx">$\|f+g\|_p=2^{1/p}&gt;2=\|f\|_p+\|g\|_p$</span>. On a one-point counting-measure space, <span class="mx">$\|f\|_p$</span> is just the absolute value of the function at that point, and is a norm for every <span class="mx">$p&gt;0$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.lp-p-triangle">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quasi-norm.html">拟范数与 p-Banach 空间</a> <span class="plus">+</span> <a href="prop.real-power-laws.html">实指数幂的良定义性与加法律</a> <span class="plus">+</span> <a href="prop.measurable-closure.html">可测函数的封闭性</a> <span class="plus">+</span> <a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="plus">+</span> <a href="prop.integral-zero-iff.html">积分为零 ⟺ 几乎处处为零</a> <span class="plus">+</span> <a href="def.integral-simple.html">简单函数的积分</a> <span class="plus">+</span> <a href="thm.simple-approximation.html">简单函数逼近</a> <span class="plus">+</span> <a href="thm.mct.html">单调收敛定理</a> <span class="arrow">⟹</span> <a href="prop.lp-p-triangle.html">小指数 Lᵖ 的 p 次三角不等式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.lp-p-triangle.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由非负数幂次的次可加性积分</div>
+<div data-conclusion="prop.lp-p-triangle"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a> 是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度空间</a>，<span class="mx">$0&lt;p&lt;1$</span>。对 <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.html" title="L^p 空间与（拟）范数"><span class="mx">$f,g\in L^p$</span></a>，有 <span class="mx">$f+g\in L^p$</span> 且</p><div class="mx mx-d" data-mg-linked-tex="\href{def.lp-norm.html}{\|f+g\|_p^p}\le\|f\|_p^p+\|g\|_p^p." data-mg-part-links="[{&quot;href&quot;:&quot;def.lp-norm.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$$\|f+g\|_p^p\le\|f\|_p^p+\|g\|_p^p.$$</div><p>因此 <span class="mx">$L^p$</span> 上的积分量 <span class="mx">$\|\cdot\|_p$</span> 是满足 <span class="mx">$p$</span> 次三角条件的<a class="pn-xlink" data-xlink="def.quasi-norm" href="def.quasi-norm.html" title="拟范数与 p-Banach 空间">拟范数</a>。</p></div></div>
+  <div class="proof"><p>函数加法与数乘保持<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测性</a>。对非负数 <span class="mx">$a,b$</span>，若 <span class="mx">$a=0$</span> 或 <span class="mx">$b=0$</span>（包括二者皆零），则 <span class="mx">$(a+b)^p=a^p+b^p$</span>。以下设 <span class="mx">$a,b&gt;0$</span>，令 <span class="mx">$t=a/(a+b)\in(0,1)$</span>，由 <a class="pn-xlink" data-xlink="prop.real-power-laws" href="prop.real-power-laws.html" title="实指数幂的良定义性与加法律">实指数幂的良定义性与加法律</a> 对正底数的指数单调性，<span class="mx">$t^p\ge t$</span> 且 <span class="mx">$(1-t)^p\ge 1-t$</span>，相加并乘以 <span class="mx">$(a+b)^p$</span> 即得 <span class="mx">$(a+b)^p\le a^p+b^p$</span>。对<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>模的三角不等式应用这个估计并积分。这里非负 Lebesgue 积分的加法与非负常数齐次性可由下列步骤得到：先按公共可测分割写出 <a class="pn-xlink" data-xlink="def.integral-simple" href="def.integral-simple.html" title="简单函数的积分">简单函数的积分</a> 的有限和，再用 <a class="pn-xlink" data-xlink="thm.simple-approximation" href="thm.simple-approximation.html" title="简单函数逼近">简单函数逼近</a> 取两项各自的逐点递增非负简单函数列，它们的和也逐点递增；对正标量倍乘亦如此（标量为零时直接为零）。最后由 <a class="pn-xlink" data-xlink="thm.mct" href="thm.mct.html" title="单调收敛定理">单调收敛定理</a> 取极限，故</p><div class="mx mx-d">$$\int|f+g|^p\,d\mu\le\int|f|^p\,d\mu+\int|g|^p\,d\mu.$$</div><p>右端有限，故和属于 <span class="mx">$L^p$</span>。标量乘法保持有限性，零集上的改变不影响运算与积分，因此得到<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上的良定义函数。由<a class="pn-xlink" data-xlink="prop.integral-zero-iff" href="prop.integral-zero-iff.html" title="积分为零 ⟺ 几乎处处为零">积分为零判据</a>，<a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.html" title="L^p 空间与（拟）范数"><span class="mx">$\|f\|_p=0$</span></a> 当且仅当 <span class="mx">$f=0$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>；积分的齐次性给出 <span class="mx">$\|cf\|_p=|c|\,\|f\|_p$</span>。幂次不等式再给出 <span class="mx">$\|f+g\|_p\le2^{1/p}(\|f\|_p+\|g\|_p)$</span>，正是<a class="pn-xlink" data-xlink="def.quasi-norm" href="def.quasi-norm.html" title="拟范数与 p-Banach 空间">拟范数</a>的三角条件。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.dense-simple-compact-support">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.simple-approximation.html">简单函数逼近</a> <span class="plus">+</span> <a href="thm.dct.html">控制收敛定理</a> <span class="plus">+</span> <a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="arrow">⟹</span> <a href="prop.dense-simple-compact-support.html">有限测度支撑的简单函数稠密</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.dense-simple-compact-support.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">截断后用简单函数逼近</div>
+<div data-conclusion="prop.dense-simple-compact-support"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a> 是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度空间</a>，<span class="mx">$0 &lt; p &lt; \infty$</span>。<strong><a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度">有限测度</a>支撑的<a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">简单函数</a></strong>在 <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.html" title="L^p 空间与（拟）范数"><span class="mx">$L^p$</span></a> 中<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>。这里的有限测度支撑指函数的非零集<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>有限，无须指定拓扑。</p></div></div>
+  <div class="proof"><p>给定 <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.html" title="L^p 空间与（拟）范数"><span class="mx">$f\in L^p$</span></a>，选取处处有限的可测代表元。要同时控制两个问题。先用水平集排除函数值很小而<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>可能无限的部分，再只在保留的集合上取<a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">简单函数</a>。</p><p>令 <span class="mx">$E_n=\{|f|&gt;1/n\}$</span>。在 <span class="mx">$E_n$</span> 上有 <span class="mx">$1\le n^p|f|^p$</span>，所以</p><div class="mx mx-d">$$\mu(E_n)\le n^p\int_{E_n}|f|^p\,\mathrm d\mu\le n^p\|f\|_p^p&lt;\infty.$$</div><p>由<a class="pn-xlink" data-xlink="thm.simple-approximation" href="thm.simple-approximation.html" title="简单函数逼近">简单函数逼近定理</a>取 <span class="mx">$s_n\to f$</span> 逐点成立，且 <span class="mx">$|s_n|\le |f|$</span>。令 <span class="mx">$g_n=s_n\mathbf1_{E_n}$</span>。它仍只有有限多个值，非零集包含于 <span class="mx">$E_n$</span>。若 <span class="mx">$f(x)\ne0$</span>，则对充分大的 <span class="mx">$n$</span> 有 <span class="mx">$x\in E_n$</span>，所以 <span class="mx">$g_n(x)=s_n(x)\to f(x)$</span>。若 <span class="mx">$f(x)=0$</span>，每个 <span class="mx">$g_n(x)$</span> 都是零。</p><p>因此 <span class="mx">$|f-g_n|^p\to0$</span> 逐点成立，且</p><div class="mx mx-d">$$|f-g_n|^p\le (|f|+|g_n|)^p\le 2^p|f|^p.$$</div><p>右端可积且与指标无关。<a class="pn-xlink" data-xlink="thm.dct" href="thm.dct.html" title="控制收敛定理">支配收敛定理</a>给出 <span class="mx">$\|f-g_n\|_p^p=\int|f-g_n|^p\,\mathrm d\mu\to0$</span>，取 <span class="mx">$p$</span> 次方根即得结论。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.lq-in-lp-plus-lr">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.essential-sup.html">本性上确界与 L∞</a> <span class="plus">+</span> <a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="arrow">⟹</span> <a href="prop.lq-in-lp-plus-lr.html">L^q 落在 L^p + L^r 里</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.lq-in-lp-plus-lr.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按函数值大小截断</div>
+<div data-conclusion="prop.lq-in-lp-plus-lr"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a> 是测度空间，<span class="mx">$0 &lt; p &lt; q &lt; r \le \infty$</span>。以下各空间均取该测度空间。则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.lp-norm.html}{L^q} \subseteq L^p + L^r" data-mg-part-links="[{&quot;href&quot;:&quot;def.lp-norm.html&quot;,&quot;target&quot;:&quot;def.lp-norm&quot;}]">$$L^q \subseteq L^p + L^r$$</div><p>（右边理解为 <span class="mx">$\{ g + h : g \in L^p,\ h \in L^r \}$</span>。）</p></div></div>
+  <div class="proof"><p>取 <a class="pn-xlink" data-xlink="def.lp-norm" href="def.lp-norm.html" title="L^p 空间与（拟）范数"><span class="mx">$f \in L^q$</span></a>，按「大」与「小」把它切开 ——</p><div class="mx mx-d">$$E := \{\, x : |f(x)| &gt; 1 \,\}, \qquad g := f \chi_E, \qquad h := f \chi_{E^c}$$</div><p>当上方指数有限时，</p><div class="mx mx-d">$$|g|^p = |f|^p \chi_E \le |f|^q \chi_E, \qquad |h|^r = |f|^r \chi_{E^c} \le |f|^q \chi_{E^c}$$</div><p>（第二式用到 <span class="mx">$|f| \le 1$</span> 在 <span class="mx">$E^c$</span> 上成立。）于是 <span class="mx">$g \in L^p$</span>、<span class="mx">$h \in L^r$</span>。<span class="mx">$r = \infty$</span> 时 <a class="pn-xlink" data-xlink="def.essential-sup" href="def.essential-sup.html" title="本性上确界与 L∞"><span class="mx">$\|h\|_\infty \le 1$</span></a>，显然。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">18</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.lp46-05">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lp-p-triangle.html">小指数 Lᵖ 的 p 次三角不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分量及其 p 次幂在陈述中直接出现。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-08">
+  <div class="edge-line"><span class="edge-head"><a href="def.ell-p-space.html">ℓᵖ 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限指数计数测度的 Lp 特例。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-33">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riesz-sigma-finite.html">σ-有限测度空间上的 Lᵖ 对偶表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限指数空间及表示密度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp-norm-riesz-representation-lp">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riesz-representation-lp.html">Riesz 表示定理（Lᵖ 空间）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在任意测度空间的有限指数空间上表示连续线性泛函。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-holder">
+  <div class="edge-line"><span class="edge-head"><a href="thm.holder.html">Hölder 不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两侧的积分沿用 <span class="mx">$\|\cdot\|_p$</span> 的记号，可取无穷值。有限时才是相应商空间上的范数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-minkowski">
+  <div class="edge-line"><span class="edge-head"><a href="thm.minkowski.html">Minkowski 不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Minkowski 就是 L^p 范数的三角不等式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-banach">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lp-banach.html">L^p 的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>完备性针对几乎处处相等的等价类，距离由 <span class="mx">$\|\cdot\|_p$</span> 给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-reflexive">
+  <div class="edge-line"><span class="edge-head"><a href="cor.lp-reflexive.html">L^p 自反</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自反性谈的是 L^p 与它的二次对偶。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-norm-dense">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dense-simple-compact-support.html">有限测度支撑的简单函数稠密</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「稠密」是在 <span class="mx">$L^p$</span> 里说的，要用 <span class="mx">$\|\cdot\|_p$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-norm-lq-sum">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lq-in-lp-plus-lr.html">L^q 落在 L^p + L^r 里</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^q \subseteq L^p + L^r$</span> 里的三个空间都是 <span class="mx">$L^p$</span> 型的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-norm-interpolation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lp-inter-lr-in-lq.html">L^p 与 L^r 的交包含于 L^q</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>插值不等式 <span class="mx">$\|f\|_q \le \|f\|_p^{\lambda} \|f\|_r^{1-\lambda}$</span> 全是 <span class="mx">$\|\cdot\|_p$</span> 型的量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-norm-finite">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lp-inclusion-finite.html">有限测度下的 Lᵖ 包含关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论 <span class="mx">$L^q(\mu) \subseteq L^p(\mu)$</span> 里的两个空间都是 <span class="mx">$L^p$</span> 型的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.lp-norm-duality-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.duality-map.html">对偶配对 φ_g</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\varphi_g$</span> 定义在 <span class="mx">$L^p$</span> 上，有界性要靠范数 <span class="mx">$\|f\|_p$</span> 来说。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fourier-well-defined-lp">
+  <div class="edge-line"><span class="edge-head"><a href="prop.fourier-transform-well-defined.html">Schwartz 函数的 Fourier 积分良定</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>变换在每个频率处的绝对值都不超过原函数的 <span class="mx">$L^1$</span> 范数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp-norm-to-integral-affine-real-line">
+  <div class="edge-line"><span class="edge-head"><a href="lem.integral-affine-real-line.html">全实轴上的仿射换元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>仿射换元使一次范数除以斜率的绝对值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp-norm-to-trigonometric-polynomial-l2-density">
+  <div class="edge-line"><span class="edge-head"><a href="prop.trigonometric-polynomial-l2-density.html">三角多项式对圆周上 Riemann 可积函数的均方逼近</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用归一化测度下的平方积分开方度量三角多项式的逼近误差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-norm-fourier-partial-sum-best-approximation">
+  <div class="edge-line"><span class="edge-head"><a href="prop.fourier-partial-sum-best-approximation.html">Fourier 部分和的最佳平方逼近</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以归一化平方积分的平方根度量逼近误差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lp-norm-fourier-parseval-riemann">
+  <div class="edge-line"><span class="edge-head"><a href="cor.fourier-parseval-riemann.html">Riemann 可积函数的 Parseval 等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等式左边是函数的平方范数。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">9</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.lp46-22">
+  <div class="edge-line"><span class="edge-head"><a href="def.quasi-norm.html">拟范数与 p-Banach 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>小指数时的积分量是拟范数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-set-lp-norm">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-set.html">商集与等价类</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>将<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等的<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>取为同一个等价类。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ae-lp-quantity">
+  <div class="edge-line"><span class="edge-head"><a href="def.ae.html">几乎处处</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等价关系是两个代表元<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complex-lp">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^p$</span> 的元素由复值<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a> <span class="mx">$f : X \to \mathbb{C}$</span> 代表，<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等的函数代表同一元素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.realpower-lp-norm">
+  <div class="edge-line"><span class="edge-head"><a href="def.real-power.html">有理指数与实数指数幂</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$|f|$</span> 是 <a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数 ℂ</a> 中的<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>模。<span class="mx">$p$</span> 和 <span class="mx">$1/p$</span> 可为任意正实指数，正底数用<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>幂；对 <span class="mx">$s&gt;0$</span> 补定 <span class="mx">$0^s=0$</span> 和 <span class="mx">$(+\infty)^s=+\infty$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measurable-fn-lp-norm">
+  <div class="edge-line"><span class="edge-head"><a href="def.measurable-function.html">可测函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^p$</span> 的元素要求 <span class="mx">$f$</span> <strong>可测</strong>且 <span class="mx">$\|f\|_p &lt; \infty$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-lp-norm">
+  <div class="edge-line"><span class="edge-head"><a href="def.measure.html">测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\|f\|_p$</span> 里的积分是对<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong> <span class="mx">$\mu$</span> 取的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.nonneg-integral-lp-norm">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-nonneg.html">非负函数的积分</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$\|f\|_p = \left[ \int |f|^p \, \mathrm{d}\mu \right]^{1/p}$</span> 用的是<strong><a class="pn-xlink" data-xlink="def.integral-nonneg" href="def.integral-nonneg.html" title="非负函数的积分">非负函数的积分</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.norm-lpnorm">
+  <div class="edge-line"><span class="edge-head"><a href="def.norm.html">范数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>当 <span class="mx">$1\le p&lt;\infty$</span> 时，在<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等的函数取同一等价类后，<span class="mx">$\|\cdot\|_p$</span> 才在 <span class="mx">$L^p$</span> 上给出<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. K. Hunter, Lecture Notes on Measure Theory, §7.1, Definition 7.1, p. 79</li><li>M. Rosenzweig, Lp Spaces for 0 &lt; p &lt; 1, §1.1, Lemma 1 and Proposition 2</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">Lp 空间是不是完备的</span><span class="also">也看 <a href="thm.lp-banach.html">L^p 的完备性</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">25 个</span></h2><ul class="sibs"><li><a href="def.conjugate-exponents.html">共轭指数</a><span class="lay">layer 20</span></li><li><a href="def.quasi-norm.html">拟范数与 p-Banach 空间</a><span class="lay">layer 22</span></li><li><a href="def.essential-sup.html">本性上确界与 L∞</a><span class="lay">layer 23</span></li><li><a href="def.ell-p-space.html">ℓᵖ 空间</a><span class="lay">layer 24</span></li><li><a href="prop.essential-bound.html">本性上确界本身也是几乎处处上界</a><span class="lay">layer 24</span></li><li><a href="def.duality-map.html">对偶配对 φ_g</a><span class="lay">layer 26</span></li><li><a href="prop.lq-in-lp-plus-lr.html">L^q 落在 L^p + L^r 里</a><span class="lay">layer 29</span></li><li><a href="prop.lp-p-triangle.html">小指数 Lᵖ 的 p 次三角不等式</a><span class="lay">layer 30</span></li><li><a href="thm.linf-properties.html">L^∞ 的性质</a><span class="lay">layer 30</span></li><li><a href="prop.dense-simple-compact-support.html">有限测度支撑的简单函数稠密</a><span class="lay">layer 34</span></li><li><a href="lem.young-inequality.html">Young 不等式</a><span class="lay">layer 36</span></li><li><a href="thm.holder.html">Hölder 不等式</a><span class="lay">layer 37</span></li><li><a href="prop.bounded-functional-gives-lq.html">积分泛函的有界性判据</a><span class="lay">layer 38</span></li><li><a href="prop.duality-isometry.html">对偶等距：范数相等</a><span class="lay">layer 38</span></li><li><a href="prop.lp-inclusion-finite.html">有限测度下的 Lᵖ 包含关系</a><span class="lay">layer 38</span></li><li><a href="prop.lp-inter-lr-in-lq.html">L^p 与 L^r 的交包含于 L^q</a><span class="lay">layer 38</span></li><li><a href="thm.minkowski.html">Minkowski 不等式</a><span class="lay">layer 38</span></li><li><a href="ex.l1-dual-semifinite.html">半有限测度下 L∞ 不一定穷尽 L¹ 的对偶</a><span class="lay">layer 39</span></li><li><a href="prop.ell-p-inclusion.html">ℓ^p 包含于 ℓ^q</a><span class="lay">layer 39</span></li><li><a href="thm.lp-banach.html">L^p 的完备性</a><span class="lay">layer 39</span></li><li><a href="thm.riesz-sigma-finite.html">σ-有限测度空间上的 Lᵖ 对偶表示</a><span class="lay">layer 39</span></li><li><a href="ex.linf-dual-strict.html">单位区间上 L¹ 不能穷尽 L∞ 的对偶</a><span class="lay">layer 40</span></li><li><a href="thm.riesz-representation-lp.html">Riesz 表示定理（Lᵖ 空间）</a><span class="lay">layer 40</span></li><li><a href="cor.lp-reflexive.html">L^p 自反</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.lp-norm">在星图里打开「L^p 空间与（拟）范数」</a>　·　
+      <a href="../browse/analysis.lp.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.lp-norm.md">Markdown 原文</a>　·　
+      <a href="def.lp-norm.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.lp-norm</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

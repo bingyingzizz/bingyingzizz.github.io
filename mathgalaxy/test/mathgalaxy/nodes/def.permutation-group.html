@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>置换、对称群与循环记号（permutation and symmetric group） · 数学星图 MathGalaxy</title>
+<meta name="description" content="集合 X 到自身的双射称为置换。所有置换配备映射复合，记为 Sym(X) ，称为对称群。它的子群称为置换群。当 X={1,…,n} 时记作 Sn 。 循环 (a1 … ak) 把互不相同的 ai 依次送到下一个，最后一个送回 a1 ，其余点不动。长度为二的循环称为换位。对有限集上的置换，不交循环分解中各循环长度组… · English: permutation and symmetric group">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.permutation-group.html">
+<link rel="alternate" type="text/markdown" href="def.permutation-group.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.permutation-group.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.permutation-group.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.permutation-group.html">
+<link rel="alternate" hreflang="x-default" href="def.permutation-group.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="置换、对称群与循环记号（permutation and symmetric group） · 数学星图 MathGalaxy">
+<meta property="og:description" content="集合 X 到自身的双射称为置换。所有置换配备映射复合，记为 Sym(X) ，称为对称群。它的子群称为置换群。当 X={1,…,n} 时记作 Sn 。 循环 (a1 … ak) 把互不相同的 ai 依次送到下一个，最后一个送回 a1 ，其余点不动。长度为二的循环称为换位。对有限集上的置换，不交循环分解中各循环长度组… · English: permutation and symmetric group">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.permutation-group.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.permutation-group.html#concept","name":"置换群与对称群","alternateName":"permutation and symmetric group","description":"集合 X 到自身的双射称为置换。所有置换配备映射复合，记为 Sym(X) ，称为对称群。它的子群称为置换群。当 X={1,…,n} 时记作 Sn 。 循环 (a1 … ak) 把互不相同的 ai 依次送到下一个，最后一个送回 a1 ，其余点不动。长度为二的循环称为换位。对有限集上的置换，不交循环分解中各循环长度组…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.permutation-group.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.permutation-group","keywords":"定义, 代数, 群, 置换"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"群作用与置换","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.group-action.html"},{"@type":"ListItem","position":4,"name":"置换群与对称群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.permutation-group.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.group-action.html">群作用与置换</a><span class="sep">›</span><span aria-current="page">置换群与对称群</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.permutation-group.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>置换群与对称群<span class="en" lang="en">permutation and symmetric group</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.permutation-group">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.permutation-group.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">置换、对称群与循环记号</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 7</li><li>抽象代数</li><li>群作用与置换</li></ul>
+    <p class="idline"><code>def.permutation-group</code> · 定义 · 代数 · 群 · 置换</p>
+    <p class="aka"><span class="aka-k">又称</span>置换群与对称群</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>集合 <span class="mx">$X$</span> 到自身的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>称为<strong>置换</strong>。所有置换配备映射复合，记为 <span class="mx">$\operatorname{Sym}(X)$</span>，称为<strong>对称群</strong>。它的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>称为<strong>置换群</strong>。当 <span class="mx">$X=\{1,\ldots,n\}$</span> 时记作 <span class="mx">$S_n$</span>。</p><p>循环 <span class="mx">$(a_1\,\ldots\,a_k)$</span> 把互不相同的 <span class="mx">$a_i$</span> 依次送到下一个，最后一个送回 <span class="mx">$a_1$</span>，其余点不动。长度为二的循环称为<strong>换位</strong>。对有限集上的置换，不交循环分解中各循环长度组成的多重集称为<strong>循环型</strong>，固定点按长度一计。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.automorphism-group.html">自同构群</a></section><section class="sec"><h2>进一步的特例</h2><a href="def.inner-automorphism.html">内自同构</a></section><section class="sec"><h2>相关性质与结果</h2><a href="lem.prime-transposition.html">素数个点上的传递群与换位</a> · <a href="prop.permutation-cycles.html">循环分解、阶与共轭</a> · <a href="prop.symmetric-group-order.html">对称群的阶</a></section>
+<section class="sec notes"><h2>说明</h2><p>计算置换乘积时，先施行最右边的置换，再依次向左计算。例如 <span class="mx">$(1\,2)(2\,3)$</span> 先把 <span class="mx">$1$</span> 保持不动，再把它送到 <span class="mx">$2$</span>。</p><p><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>的复合仍为双射，复合满足结合律，恒等映射是<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>，每个双射都有<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">逆映射</a>。因此所有置换确实构成群。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">bijection</a> from a set <span class="mx">$X$</span> to itself is called a <strong>permutation</strong>. All permutations, equipped with composition of maps, form the <strong>symmetric <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">group</a></strong>, denoted by <span class="mx">$\operatorname{Sym}(X)$</span>. Its <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.en.html" title="subgroup">subgroups</a> are called <strong>permutation groups</strong>. When <span class="mx">$X=\{1,\ldots,n\}$</span>, the symmetric group is denoted by <span class="mx">$S_n$</span>.</p><p>The cycle <span class="mx">$(a_1\,\ldots\,a_k)$</span> sends the pairwise distinct elements <span class="mx">$a_i$</span> successively to the next element, sends the last back to <span class="mx">$a_1$</span>, and fixes all other points. A cycle of length two is called a <strong>transposition</strong>. For a permutation of a finite set, the multiset of the cycle lengths in its disjoint-cycle decomposition is its <strong>cycle type</strong>, with fixed points counted as cycles of length one.</p><h3>Notes <span class="abs-state">draft</span></h3><p>To compute a product of permutations, apply the rightmost permutation first and proceed to the left. For example, <span class="mx">$(1\,2)(2\,3)$</span> first leaves <span class="mx">$1$</span> fixed and then sends it to <span class="mx">$2$</span>.</p><p>The composite of bijections is again a <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">bijection</a>, composition is associative, the identity map is the identity element, and every bijection has an <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">inverse map</a>. Hence all permutations do indeed form a <a class="pn-xlink" data-xlink="def.group" href="def.group.en.html" title="group">group</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.automorphism-group">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.automorphism-group.html">自同构群</a> <span class="plus">+</span> <a href="def.subgroup.html">子群</a> <span class="plus">+</span> <a href="prop.group-hom-laws.html">群同态保单位元、逆元和整数幂</a> <span class="arrow">⟹</span> <a href="prop.automorphism-group.html">自同构群的复合与取逆</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.automorphism-group.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在置换群中检验子群条件</div>
+<div data-conclusion="prop.automorphism-group"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a> <span class="mx">$G$</span> 的全体<a class="pn-xlink" data-xlink="def.automorphism-group" href="def.automorphism-group.html" title="自同构群">自同构</a>在映射复合下构成<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a> <a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群"><span class="mx">$\operatorname{Sym}(G)$</span></a> 的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <a class="pn-xlink" data-xlink="def.automorphism-group" href="def.automorphism-group.html" title="自同构群"><span class="mx">$\operatorname{Aut}(G)$</span></a>。</p></div></div>
+  <div class="proof"><p>每个<a class="pn-xlink" data-xlink="def.automorphism-group" href="def.automorphism-group.html" title="自同构群">自同构</a>都是<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>。置换的复合具有结合律，恒等映射为单位元，逆置换是双侧逆。恒等映射保乘法，故属于 <span class="mx">$\operatorname{Aut}(G)$</span>。两个自同构的复合仍是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>，且由<a class="pn-xlink" data-xlink="prop.group-hom-laws" href="prop.group-hom-laws.html" title="群同态保单位元、逆元和整数幂">群同态的运算律</a>仍保乘法。由同一结论，自同构的逆映射也是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>。故<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的三个条件都满足。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.action-permutations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.group-action.html">群作用</a> <span class="plus">+</span> <a href="def.group-hom.html">群同态</a> <span class="plus">+</span> <a href="def.stabilizer.html">稳定子</a> <span class="plus">+</span> <a href="lem.group-hom-injective.html">群同态的单射判据</a> <span class="arrow">⟹</span> <a href="prop.action-permutations.html">群作用与置换表示</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.action-permutations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用逆元构造逆置换，再比较两种核</div>
+<div data-conclusion="prop.action-permutations"><strong>结论</strong><div lang="zh-CN"><p>给定 <span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>等价于给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx" data-mg-linked-tex="\rho:G\to\href{def.permutation-group.html}{\operatorname{Sym}(X)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;}]">$\rho:G\to\operatorname{Sym}(X)$</span>，对应关系是 <span class="mx">$\rho(g)(x)=g\cdot x$</span>。在此对应下，<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用的核</a>就是 <span class="mx" data-mg-linked-tex="\href{def.group-kernel.html}{\ker\rho}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\rho$</span>，故<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用忠实</a>当且仅当 <span class="mx">$\rho$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用公理</a>给出 <span class="mx">$\rho(e)=\operatorname{id}_X$</span> 和 <span class="mx">$\rho(gh)=\rho(g)\circ\rho(h)$</span>。取 <span class="mx">$h=g^{-1}$</span> 并交换两者可知 <span class="mx">$\rho(g^{-1})$</span> 是 <span class="mx">$\rho(g)$</span> 的双侧逆，故每个 <span class="mx">$\rho(g)$</span> 的确是<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>。反过来，给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>，令 <span class="mx">$g\cdot x=\rho(g)(x)$</span>。同态保<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>和乘法恰好给出两条作用公理。两次构造逐点互逆。又 <span class="mx">$\rho(g)$</span> 为恒等置换当且仅当 <span class="mx">$g$</span> 固定每一点，即属于所有<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">稳定子</a>的交。由<a class="pn-xlink" data-xlink="lem.group-hom-injective" href="lem.group-hom-injective.html" title="群同态的单射判据">群同态的单射判据</a>即得最后的等价关系。</p></div>
+  <div class="edge-note"><p>给定 <span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">左作用</a>等价于给定<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a> <span class="mx" data-mg-linked-tex="\rho:G\to\href{def.permutation-group.html}{\operatorname{Sym}(X)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;}]">$\rho:G\to\operatorname{Sym}(X)$</span>，对应关系是 <span class="mx">$\rho(g)(x)=g\cdot x$</span>。在此对应下，<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用的核</a>就是 <span class="mx" data-mg-linked-tex="\href{def.group-kernel.html}{\ker\rho}" data-mg-part-links="[{&quot;href&quot;:&quot;def.group-kernel.html&quot;,&quot;target&quot;:&quot;def.group-kernel&quot;}]">$\ker\rho$</span>，故<a class="pn-xlink" data-xlink="def.stabilizer" href="def.stabilizer.html" title="稳定子">作用忠实</a>当且仅当 <span class="mx">$\rho$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.permutation-cycles">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.action-partition.html">轨道构成划分</a> <span class="plus">+</span> <a href="thm.int-division.html">整数的带余除法</a> <span class="plus">+</span> <a href="def.divides.html">整除</a> <span class="plus">+</span> <a href="prop.nat-well-order.html">自然数的良序性</a> <span class="arrow">⟹</span> <a href="prop.permutation-cycles.html">循环分解、阶与共轭</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.permutation-cycles.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从最小返回时间读出循环，再重标号</div>
+<div data-conclusion="prop.permutation-cycles"><strong>结论</strong><div lang="zh-CN"><p>有限集上的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>唯一分解为<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">不交循环</a>的积，所列字母恰好覆盖全集且不重复，固定点各算一个长度为一的循环，允许调整循环次序和各循环起点。<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">置换的阶</a>是循环长度的最小公倍数，即被每个循环长度<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a>的最小正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。空族的最小公倍数为一。<span class="mx" data-mg-linked-tex="\href{def.permutation-group.html}{S_n}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;}]">$S_n$</span> 中两个置换共轭当且仅当<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">循环型</a>相同。</p></div></div>
+  <div class="proof"><p>让<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>加法群按 <span class="mx">$k\cdot x=\sigma^k(x)$</span> 作用。有限性使序列 <span class="mx">$x,\sigma x,\ldots$</span> 有重复项，用<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">逆置换</a>消去共同的幂，得到正的返回时间。设最小正返回时间为 <span class="mx">$d$</span>。前 <span class="mx">$d$</span> 项两两不同，且每隔 <span class="mx">$d$</span> 步重复，故恰给一个<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">轨道</a>上的循环。由 <a class="pn-xlink" data-xlink="prop.action-partition" href="prop.action-partition.html" title="轨道构成划分">轨道构成划分</a>，不同轨道不交，作用在不同轨道上的循环可交换。任一<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">不交循环</a>分解都必须逐个轨道按相同次序行进，故分解唯一到所述选择。</p><p>用<a class="pn-xlink" data-xlink="thm.int-division" href="thm.int-division.html" title="整数的带余除法">整数带余除法</a>把指数除以 <span class="mx">$d$</span>，所得余数与原指数把 <span class="mx">$x$</span> 送到同一点。由最小性，返回 <span class="mx">$x$</span> 当且仅当余数为零。因此一个正幂为恒等，当且仅当每个循环长度都<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a>指数。各长度的乘积是一个正公倍数，由 <a class="pn-xlink" data-xlink="prop.nat-well-order" href="prop.nat-well-order.html" title="自然数的良序性">自然数的良序性</a>，正公倍数中有最小者，这就是<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">置换的阶</a>。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>上只有恒等<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>，所有正指数都满足条件，最小的是一。共轭 <span class="mx">$\tau\sigma\tau^{-1}$</span> 把每个循环中的 <span class="mx">$a$</span> 改记为 <span class="mx">$\tau(a)$</span>，所以保持<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">循环型</a>。反过来，把等长循环配对，再按循环次序把各元素<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">一一对应</a>，就定义了所求的共轭置换 <span class="mx">$\tau$</span>。</p></div>
+  <div class="edge-note"><p>有限集上的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>唯一分解为<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">不交循环</a>的积，所列字母恰好覆盖全集且不重复，固定点各算一个长度为一的循环，允许调整循环次序和各循环起点。<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">置换的阶</a>是循环长度的最小公倍数，即被每个循环长度<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">整除</a>的最小正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。空族的最小公倍数为一。<span class="mx" data-mg-linked-tex="\href{def.permutation-group.html}{S_n}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;}]">$S_n$</span> 中两个置换共轭当且仅当<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">循环型</a>相同。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.symmetric-group-order">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.factorial.html">阶乘</a> <span class="arrow">⟹</span> <a href="prop.symmetric-group-order.html">对称群的阶</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.symmetric-group-order.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">依次选择尚未使用的像</div>
+<div data-conclusion="prop.symmetric-group-order"><strong>结论</strong><div lang="zh-CN"><p>对每个非负<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，<span class="mx" data-mg-linked-tex="|\href{def.permutation-group.html}{S_n}|=\href{def.factorial.html}{n!}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;},{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$|S_n|=n!$</span>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>的元素是从该集合到自身的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。按固定顺序给 <span class="mx">$n$</span> 个元素选择互不重复的像。第一步有 <span class="mx">$n$</span> 种选择，每步比上一步少一种，直到最后只剩一种。每组选择恰好确定一个双射，反之每个双射都恰好出现一次，故总数为 <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{n!}" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$n!$</span>。<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>到自身只有空<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>，对应 <span class="mx" data-mg-linked-tex="\href{def.factorial.html}{0!}=1" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$0!=1$</span>。</p></div>
+  <div class="edge-note"><p>对每个非负<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，<span class="mx" data-mg-linked-tex="|\href{def.permutation-group.html}{S_n}|=\href{def.factorial.html}{n!}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;},{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$|S_n|=n!$</span>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">19</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g10-prop-automorphism-group-permutation-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.automorphism-group.html">自同构群的复合与取逆</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复合与逆运算取自底层集合的对称群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.aut-permutations">
+  <div class="edge-line"><span class="edge-head"><a href="def.automorphism-group.html">自同构群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自同构群由对称群 <span class="mx">$\operatorname{Sym}(G)$</span> 中保持群乘法的置换组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-to-determinant">
+  <div class="edge-line"><span class="edge-head"><a href="def.determinant.html">行列式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>置换指定每行选哪一列，双射性保证各列恰好用一次。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cayley-uses-permutation-group">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cayley.html">Cayley 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左乘给出集合 <span class="mx">$G$</span> 上的置换，嵌入的目标是它的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.alternating-index-uses-permutation-group">
+  <div class="edge-line"><span class="edge-head"><a href="prop.alternating-index.html">交错群的正规性与指数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$S_n$</span> 是全体置换组成的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>，在其中考察偶置换的指数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-jordan-holder">
+  <div class="edge-line"><span class="edge-head"><a href="thm.jordan-holder.html">Jordan–Hölder 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>合成因子允许重排，用指标集的置换把同构的因子配对。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-sn-solvable">
+  <div class="edge-line"><span class="edge-head"><a href="prop.sn-solvable.html">对称群的可解性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐阶考察有限集合上的全体置换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-three-cycles">
+  <div class="edge-line"><span class="edge-head"><a href="prop.three-cycles.html">三循环生成交错群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<a class="pn-xlink" data-xlink="def.alternating-group" href="def.alternating-group.html" title="符号与交错群">偶置换</a>分解成<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">三循环</a>的乘积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-permutation-sign">
+  <div class="edge-line"><span class="edge-head"><a href="prop.permutation-sign.html">置换符号的乘法性与换位奇偶性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>复合与<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">换位</a>分解的长度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-prime-transposition">
+  <div class="edge-line"><span class="edge-head"><a href="lem.prime-transposition.html">素数个点上的传递群与换位</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要判定含<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">换位</a>的传递<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>何时等于整个<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-permutation-cycles">
+  <div class="edge-line"><span class="edge-head"><a href="prop.permutation-cycles.html">循环分解、阶与共轭</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">不交循环</a>的长度计算<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">置换的阶</a>并判定共轭。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-action-permutations">
+  <div class="edge-line"><span class="edge-head"><a href="prop.action-permutations.html">群作用与置换表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个作用元素给出底集上的一个<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-symmetric-group-order">
+  <div class="edge-line"><span class="edge-head"><a href="prop.symmetric-group-order.html">对称群的阶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>计算有限集合到自身的所有<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-alternating">
+  <div class="edge-line"><span class="edge-head"><a href="def.alternating-group.html">符号与交错群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>符号定义在 <span class="mx" data-mg-linked-tex="\href{def.permutation-group.html}{S_n}" data-mg-part-links="[{&quot;href&quot;:&quot;def.permutation-group.html&quot;,&quot;target&quot;:&quot;def.permutation-group&quot;}]">$S_n$</span> 的元素上，交错群是它的核。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.numeric20-48-permutation-matrix-permutation-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.permutation-matrix.html">置换矩阵</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>由有限指标集的置换指定各列的位置。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-permutation-group-polynomial-galois-group-choice">
+  <div class="edge-line"><span class="edge-head"><a href="prop.polynomial-galois-group-choice.html">多项式的 Galois 群与分裂域的选择</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>根的编号把群的<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">作用</a>写成<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">对称群</a>中的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-quintic-unsolvable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.quintic-unsolvable.html">五次方程无通用根式公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把五个根编号后，结论中的 <span class="mx">$S_5$</span> 包含它们的全部置换。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-for-prime-degree-galois-symmetric">
+  <div class="edge-line"><span class="edge-head"><a href="prop.prime-degree-galois-symmetric.html">素数次多项式的两个非实根判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把 <span class="mx">$p$</span> 个根编号后，<span class="mx">$S_p$</span> 表示这些根的所有置换。结论说每个这样的置换都由分裂域的某个自同构实现，且该自同构固定每个<a class="pn-xlink" data-xlink="def.rat" href="def.rat.html" title="有理数 ℚ">有理数</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.permutation-group-exterior-power-finite-free-basis">
+  <div class="edge-line"><span class="edge-head"><a href="thm.exterior-power-finite-free-basis.html">有限自由模外幂的基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>检验楔积基的线性无关性时，子式按置换展开，每一项的符号由置换的奇偶性决定。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.permutation-group-uses-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="def.subgroup.html">子群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>置换群定义为对称群的<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.permutation-group-uses-bijection">
+  <div class="edge-line"><span class="edge-head"><a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>置换要求集合到自身的<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.group-permutation">
+  <div class="edge-line"><span class="edge-head"><a href="def.group.html">群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对称群以复合为群运算。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Lang, Algebra, Ch. I §5</li><li>Dummit–Foote, Abstract Algebra, §3.1</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">56 个</span></h2><ul class="sibs"><li><a href="def.centralizer.html">中心化子</a><span class="lay">layer 6</span></li><li><a href="def.group-action.html">群作用</a><span class="lay">layer 6</span></li><li><a href="def.equivariant-map.html">等变映射</a><span class="lay">layer 7</span></li><li><a href="def.normalizer.html">正规化子</a><span class="lay">layer 7</span></li><li><a href="def.orbit.html">轨道</a><span class="lay">layer 7</span></li><li><a href="def.stabilizer.html">稳定子</a><span class="lay">layer 7</span></li><li><a href="def.alternating-group.html">符号与交错群</a><span class="lay">layer 8</span></li><li><a href="def.torsor.html">群挠集</a><span class="lay">layer 8</span></li><li><a href="lem.stabilizers-in-orbit-conjugate.html">同一轨道上的稳定子共轭</a><span class="lay">layer 8</span></li><li><a href="prop.centralizer-stabilizer.html">共轭作用的稳定子</a><span class="lay">layer 8</span></li><li><a href="lem.left-coset-action.html">左陪集上的作用与稳定子</a><span class="lay">layer 9</span></li><li><a href="prop.action-partition.html">轨道构成划分</a><span class="lay">layer 16</span></li><li><a href="def.cyclic-group.html">循环群</a><span class="lay">layer 17</span></li><li><a href="lem.cyclic-central-quotient.html">中心商循环则交换</a><span class="lay">layer 18</span></li><li><a href="prop.permutation-cycles.html">循环分解、阶与共轭</a><span class="lay">layer 18</span></li><li><a href="prop.symmetric-group-order.html">对称群的阶</a><span class="lay">layer 18</span></li><li><a href="thm.lagrange.html">Lagrange 定理</a><span class="lay">layer 18</span></li><li><a href="def.sylow-subgroup.html">Sylow 子群</a><span class="lay">layer 19</span></li><li><a href="lem.group-hom-injective.html">群同态的单射判据</a><span class="lay">layer 19</span></li><li><a href="lem.prime-transposition.html">素数个点上的传递群与换位</a><span class="lay">layer 19</span></li><li><a href="prop.centralizer-subgroup.html">中心化子是子群</a><span class="lay">layer 19</span></li><li><a href="prop.cyclic-model.html">循环子群与元素的阶</a><span class="lay">layer 19</span></li><li><a href="prop.finite-subgroup-product-cardinality.html">两个有限子群乘积的元素个数</a><span class="lay">layer 19</span></li><li><a href="prop.permutation-sign.html">置换符号的乘法性与换位奇偶性</a><span class="lay">layer 19</span></li><li><a href="prop.stabilizer-subgroup.html">稳定子是子群</a><span class="lay">layer 19</span></li><li><a href="cor.prime-order-cyclic.html">素数阶群的非单位元都是生成元</a><span class="lay">layer 20</span></li><li><a href="prop.action-permutations.html">群作用与置换表示</a><span class="lay">layer 20</span></li><li><a href="prop.cyclic-subgroups.html">循环群的子群</a><span class="lay">layer 20</span></li><li><a href="prop.normalizer-maximal.html">正规化子的最大性</a><span class="lay">layer 20</span></li><li><a href="prop.orbit-coset-bijection.html">轨道与稳定子陪集的双射</a><span class="lay">layer 20</span></li><li><a href="prop.order-of-power.html">幂的阶与循环群的生成元</a><span class="lay">layer 20</span></li><li><a href="prop.three-cycles.html">三循环生成交错群</a><span class="lay">layer 20</span></li><li><a href="thm.subgroup-correspondence.html">子群对应定理</a><span class="lay">layer 20</span></li><li><a href="thm.cayley.html">Cayley 定理</a><span class="lay">layer 21</span></li><li><a href="thm.orbit-stabilizer.html">轨道–稳定子定理</a><span class="lay">layer 21</span></li><li><a href="lem.binomial-prime-power-valuation.html">素数幂二项式系数的赋值</a><span class="lay">layer 22</span></li><li><a href="lem.p-group-fixed-count.html">有限 p 群作用的不动点同余</a><span class="lay">layer 22</span></li><li><a href="prop.alternating-index.html">交错群的正规性与指数</a><span class="lay">layer 22</span></li><li><a href="prop.normalizer-action.html">正规化子对其子群的共轭作用</a><span class="lay">layer 22</span></li><li><a href="thm.burnside.html">Burnside 计数引理</a><span class="lay">layer 22</span></li><li><a href="thm.class-equation.html">类方程</a><span class="lay">layer 22</span></li><li><a href="thm.second-group-iso.html">群的第二同构定理</a><span class="lay">layer 22</span></li><li><a href="thm.third-group-iso.html">群的第三同构定理</a><span class="lay">layer 22</span></li><li><a href="lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a><span class="lay">layer 23</span></li><li><a href="prop.sylow-existence.html">Sylow 子群的存在性</a><span class="lay">layer 23</span></li><li><a href="cor.group-order-prime-square-abelian.html">素数平方阶群是阿贝尔群</a><span class="lay">layer 24</span></li><li><a href="ex.dihedral-class-equation.html">二面体群的类方程</a><span class="lay">layer 24</span></li><li><a href="prop.a5-simple.html">五次交错群的单性</a><span class="lay">layer 24</span></li><li><a href="prop.sylow-containment.html">Sylow 子群的包含性与共轭性</a><span class="lay">layer 24</span></li><li><a href="thm.sylow.html">Sylow 定理</a><span class="lay">layer 25</span></li><li><a href="prop.group-order-132-not-simple.html">132 阶群不是单群</a><span class="lay">layer 26</span></li><li><a href="prop.group-order-pq-normal-sylow.html">pq 阶群的正规 Sylow 子群</a><span class="lay">layer 26</span></li><li><a href="cor.pq-cyclic.html">两素数乘积阶群的循环性判据</a><span class="lay">layer 27</span></li><li><a href="ex.group-order-105-normal-sylow-three-abelian.html">105 阶群与正规的 3 阶子群</a><span class="lay">layer 28</span></li><li><a href="ex.gl3f2-conjugacy-classes.html">GL(3,2) 的六个共轭类</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.permutation-group">在星图里打开「置换群与对称群」</a>　·　
+      <a href="../browse/algebra.group-action.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.permutation-group.md">Markdown 原文</a>　·　
+      <a href="def.permutation-group.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.permutation-group</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="prop.noetherian-acc">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noether 环的升链判据（Ascending chain characterization of Noetherian rings） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 是交换含幺环。以下三条等价。 R 是 Noether 环。 R 作为自身上的左模是 Noether 模。 每条理想升链 I1⊆ I2⊆⋯ 最终稳定。 · English: Ascending chain characterization of Noetherian rings">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.noetherian-acc.html">
+<link rel="alternate" type="text/markdown" href="prop.noetherian-acc.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.noetherian-acc.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.noetherian-acc.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.noetherian-acc.html">
+<link rel="alternate" hreflang="x-default" href="prop.noetherian-acc.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Noether 环的升链判据（Ascending chain characterization of Noetherian rings） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 是交换含幺环。以下三条等价。 R 是 Noether 环。 R 作为自身上的左模是 Noether 模。 每条理想升链 I1⊆ I2⊆⋯ 最终稳定。 · English: Ascending chain characterization of Noetherian rings">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.noetherian-acc.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.noetherian-acc.html#concept","name":"Noether 环的升链判据","alternateName":"Ascending chain characterization of Noetherian rings","description":"设 R 是交换含幺环。以下三条等价。 R 是 Noether 环。 R 作为自身上的左模是 Noether 模。 每条理想升链 I1⊆ I2⊆⋯ 最终稳定。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.noetherian-acc.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"整环与分解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.rings.html"},{"@type":"ListItem","position":4,"name":"Noether 环的升链判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.noetherian-acc.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.rings.html">整环与分解</a><span class="sep">›</span><span aria-current="page">Noether 环的升链判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.noetherian-acc.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Noether 环的升链判据<span class="en" lang="en">Ascending chain characterization of Noetherian rings</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.noetherian-acc">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.noetherian-acc.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 12</li><li>抽象代数</li><li>整环与分解</li></ul>
+    <p class="idline"><code>prop.noetherian-acc</code></p>
+    <p class="aka"><span class="aka-k">又称</span>Ascending chain characterization of Noetherian rings</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>。以下三条等价。</p><ol><li value="1"><span class="mx">$R$</span> 是 <a class="pn-xlink" data-xlink="def.noetherian-ring" href="def.noetherian-ring.html" title="Noether 环">Noether 环</a>。</li><li value="2"><span class="mx">$R$</span> 作为自身上的<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>是 <a class="pn-xlink" data-xlink="def.noetherian-module" href="def.noetherian-module.html" title="Noether 模">Noether 模</a>。</li><li value="3">每条<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>升链 <span class="mx">$I_1\subseteq I_2\subseteq\cdots$</span> 最终稳定。</li></ol>
+  </section>
+
+  <section class="sec"><h2>一般结论</h2><a href="prop.noetherian-module-equivalences.html">Noether 模的等价刻画</a></section><section class="sec"><h2>所属主题</h2><a href="def.noetherian-ring.html">Noether 环</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$R$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">commutative unital ring</a>. The following conditions are equivalent.</p><ol><li value="1"><span class="mx">$R$</span> is a <a class="pn-xlink" data-xlink="def.noetherian-ring" href="def.noetherian-ring.en.html" title="Noetherian ring">Noetherian ring</a>.</li><li value="2"><span class="mx">$R$</span>, as a <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">left module</a> over itself, is a <a class="pn-xlink" data-xlink="def.noetherian-module" href="def.noetherian-module.en.html" title="Noetherian module">Noetherian module</a>.</li><li value="3">Every ascending chain of <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">ideals</a> <span class="mx">$I_1\subseteq I_2\subseteq\cdots$</span> eventually stabilizes.</li></ol></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.noetherian-finitely-generated-module">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="cor.noetherian-finite-sum.html">Noether 模的有限直和</a> <span class="plus">+</span> <a href="prop.noetherian-module-short-exact.html">Noether 性与短正合列</a> <span class="plus">+</span> <a href="def.finitely-generated-module.html">有限生成模</a> <span class="plus">+</span> <a href="def.exact-sequence.html">一般正合列</a> <span class="plus">+</span> <a href="def.module-kernel.html">模同态的核</a> <span class="arrow">⟹</span> <a href="cor.noetherian-finitely-generated-module.html">Noether 环上的有限生成模</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.noetherian-finitely-generated-module.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">短正合列与有限自由表示</div>
+<div data-conclusion="cor.noetherian-finitely-generated-module"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是交换 <a class="pn-xlink" data-xlink="def.noetherian-ring" href="def.noetherian-ring.html" title="Noether 环">Noether 环</a>。每个<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成</a> <span class="mx">$R$</span>-模都是 <a class="pn-xlink" data-xlink="def.noetherian-module" href="def.noetherian-module.html" title="Noether 模">Noether 模</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.noetherian-acc" href="prop.noetherian-acc.html" title="Noether 环的升链判据">环自身的 Noether 模判据</a>，<span class="mx">$R$</span> 是 <a class="pn-xlink" data-xlink="def.noetherian-module" href="def.noetherian-module.html" title="Noether 模">Noether 模</a>。再用 <a class="pn-xlink" data-xlink="cor.noetherian-finite-sum" href="cor.noetherian-finite-sum.html" title="Noether 模的有限直和">Noether 模的有限直和</a>结论，<span class="mx">$R^n$</span> 也有这个性质。</p><p>对<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成模</a> <span class="mx">$M$</span>，选取生成元 <span class="mx">$m_1,\ldots,m_n$</span>。<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a> <span class="mx">$p:R^n\to M$</span> 将 <span class="mx">$(a_i)$</span> 送到 <span class="mx">$\sum_i a_i m_i$</span>，由生成性它是满射。因此 <span class="mx" data-mg-linked-tex="0\to\href{def.module-kernel.html}{\ker} p\to R^n\to M\to0" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-kernel.html&quot;,&quot;target&quot;:&quot;def.module-kernel&quot;}]">$0\to\ker p\to R^n\to M\to0$</span> 是<a class="pn-xlink" data-xlink="def.exact-sequence" href="def.exact-sequence.html" title="一般正合列">短正合列</a>。由<a class="pn-xlink" data-xlink="prop.noetherian-module-short-exact" href="prop.noetherian-module-short-exact.html" title="Noether 性与短正合列">短正合列判据</a>，右端的 <span class="mx">$M$</span> 是 Noether 模。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mg4h1-noetherian-acc">
+  <div class="edge-line"><span class="edge-head"><a href="prop.noetherian-module-equivalences.html">Noether 模的等价刻画</a>、<a href="def.noetherian-ring.html">Noether 环</a>、<a href="def.submodule.html">子模</a>、<a href="def.finitely-generated-module.html">有限生成模</a>、<a href="def.finitely-generated-ideal.html">有限生成理想</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.mg4h1-noetherian-acc.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将模的升链判据用于环自身</div>
+<div data-conclusion="prop.noetherian-acc"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换含幺环</a>。以下三条等价。</p><ol><li value="1"><span class="mx">$R$</span> 是 <a class="pn-xlink" data-xlink="def.noetherian-ring" href="def.noetherian-ring.html" title="Noether 环">Noether 环</a>。</li><li value="2"><span class="mx">$R$</span> 作为自身上的<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>是 <a class="pn-xlink" data-xlink="def.noetherian-module" href="def.noetherian-module.html" title="Noether 模">Noether 模</a>。</li><li value="3">每条<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>升链 <span class="mx">$I_1\subseteq I_2\subseteq\cdots$</span> 最终稳定。</li></ol></div></div>
+  <div class="proof"><p>在左模 <span class="mx">$R$</span> 中，<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>是对左乘封闭的加法<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>。因 <span class="mx">$R$</span> 交换，这恰好是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。元素 <span class="mx">$a_1,\ldots,a_n$</span> 生成的子模为 <span class="mx">$\sum_i Ra_i$</span>，也正是它们生成的理想。因此每个<a class="pn-xlink" data-xlink="def.finitely-generated-ideal" href="def.finitely-generated-ideal.html" title="有限生成理想">理想有限生成</a>等价于每个<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">子模有限生成</a>，而两类升链完全相同。由 <a class="pn-xlink" data-xlink="prop.noetherian-module-equivalences" href="prop.noetherian-module-equivalences.html" title="Noether 模的等价刻画">Noether 模的等价刻画</a>，三条等价。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.noetherian-module-for-noetherian-acc">
+  <div class="edge-line"><span class="edge-head"><a href="def.noetherian-module.html">Noether 模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把环看成自身上的模，子模就是<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.noetherian-ring-for-noetherian-acc">
+  <div class="edge-line"><span class="edge-head"><a href="def.noetherian-ring.html">Noether 环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把每个<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>有限生成改写为理想升链最终稳定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-bf3978551d692efb2218">
+  <div class="edge-line"><span class="edge-head"><a href="def.ideal.html">理想</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>升链以<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>为各项，按包含关系递增，稳定指此后各项相等。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-75b48f71c5c1209d28e1">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring.html">环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据的适用范围是含单位交换环。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>The Stacks Project, Tag 00FM, §10.31, opening paragraph</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">55 个</span></h2><ul class="sibs"><li><a href="def.int-domain.html">整环</a><span class="lay">layer 8</span></li><li><a href="def.polynomial-ring-over-ring.html">交换环上的多项式环</a><span class="lay">layer 8</span></li><li><a href="def.ring-unit.html">环的可逆元</a><span class="lay">layer 8</span></li><li><a href="def.associate-elements.html">相伴元</a><span class="lay">layer 9</span></li><li><a href="def.domain-divisibility.html">整环中的整除</a><span class="lay">layer 9</span></li><li><a href="def.euclidean-domain.html">Euclid 整环</a><span class="lay">layer 9</span></li><li><a href="def.irreducible-element.html">不可约元</a><span class="lay">layer 9</span></li><li><a href="lem.finite-domain-field.html">有限整环是域</a><span class="lay">layer 9</span></li><li><a href="prop.domain-cancellation.html">整环的消去律</a><span class="lay">layer 9</span></li><li><a href="prop.polynomial-over-domain.html">整环上多项式的次数与单位</a><span class="lay">layer 9</span></li><li><a href="def.accp-domain.html">主理想升链条件（ACCP）</a><span class="lay">layer 10</span></li><li><a href="def.bezout-domain.html">Bézout 整环</a><span class="lay">layer 10</span></li><li><a href="def.comaximal.html">互素理想</a><span class="lay">layer 10</span></li><li><a href="def.domain-gcd.html">整环的最大公因子</a><span class="lay">layer 10</span></li><li><a href="def.noetherian-module.html">Noether 模</a><span class="lay">layer 10</span></li><li><a href="def.noetherian-ring.html">Noether 环</a><span class="lay">layer 10</span></li><li><a href="def.pid.html">主理想整环</a><span class="lay">layer 10</span></li><li><a href="def.prime-element.html">素元</a><span class="lay">layer 10</span></li><li><a href="def.ufd.html">唯一分解整环</a><span class="lay">layer 10</span></li><li><a href="prop.associates-principal-ideals.html">相伴元的主理想判据</a><span class="lay">layer 10</span></li><li><a href="prop.field-iff-trivial-ideals.html">域的理想判据</a><span class="lay">layer 10</span></li><li><a href="prop.prime-preimage.html">素理想的逆像</a><span class="lay">layer 10</span></li><li><a href="def.gcd-domain.html">gcd 整环</a><span class="lay">layer 11</span></li><li><a href="def.polynomial-content.html">多项式的容度与本原多项式</a><span class="lay">layer 11</span></li><li><a href="prop.accp-factorization.html">主理想升链条件保证不可约分解</a><span class="lay">layer 11</span></li><li><a href="prop.comaximal-unit.html">互素理想的单位分解</a><span class="lay">layer 11</span></li><li><a href="prop.noetherian-module-equivalences.html">Noether 模的等价刻画</a><span class="lay">layer 11</span></li><li><a href="prop.pid-iff-bezout-accp.html">PID 的 Bézout 与主理想升链刻画</a><span class="lay">layer 11</span></li><li><a href="prop.pid-prime-maximal.html">PID 的非零素理想是极大理想</a><span class="lay">layer 11</span></li><li><a href="prop.prime-irreducible-domain.html">整环中的素元不可约</a><span class="lay">layer 11</span></li><li><a href="prop.ufd-prime-criterion.html">唯一分解的素元判据</a><span class="lay">layer 11</span></li><li><a href="ex.irreducible-not-prime.html">不可约元未必是素元</a><span class="lay">layer 12</span></li><li><a href="prop.bezout-gcd.html">Bézout 整环的二元判据</a><span class="lay">layer 12</span></li><li><a href="prop.euclidean-pid.html">Euclid 整环是主理想整环</a><span class="lay">layer 12</span></li><li><a href="prop.ufd-gcd.html">唯一分解整环是最大公因子整环</a><span class="lay">layer 12</span></li><li><a href="ex.gcd-without-bezout.html">有最大公因子却没有 Bézout 表示</a><span class="lay">layer 13</span></li><li><a href="prop.bezout-irreducible-prime.html">Bézout 整环中的不可约元是素元</a><span class="lay">layer 13</span></li><li><a href="thm.pid-is-ufd.html">主理想整环是唯一分解整环</a><span class="lay">layer 14</span></li><li><a href="prop.primitive-normalization.html">多项式的本原化与数乘唯一性</a><span class="lay">layer 17</span></li><li><a href="lem.gauss-content.html">Gauss 容度引理</a><span class="lay">layer 18</span></li><li><a href="prop.ideal-isomorphism-scalar.html">非零理想的同构判据</a><span class="lay">layer 19</span></li><li><a href="prop.noetherian-module-short-exact.html">Noether 性与短正合列</a><span class="lay">layer 19</span></li><li><a href="prop.primitive-poly-fraction-field.html">本原多项式在分式域上的不可约性</a><span class="lay">layer 19</span></li><li><a href="cor.noetherian-finite-sum.html">Noether 模的有限直和</a><span class="lay">layer 20</span></li><li><a href="def.gaussian-integer-norm.html">Gauss 整数及其范数</a><span class="lay">layer 20</span></li><li><a href="lem.domain-vector-dependence.html">整环上的向量线性相关</a><span class="lay">layer 20</span></li><li><a href="thm.ufd-polynomial-ring.html">UFD 上的多项式环仍是 UFD</a><span class="lay">layer 20</span></li><li><a href="cor.noetherian-finitely-generated-module.html">Noether 环上的有限生成模</a><span class="lay">layer 21</span></li><li><a href="cor.noetherian-quotient-ring.html">Noether 环的商环</a><span class="lay">layer 21</span></li><li><a href="cor.ufd-polynomial-several-variables.html">多元多项式环的唯一分解性</a><span class="lay">layer 21</span></li><li><a href="thm.crt-rings.html">中国剩余定理（环论形式）</a><span class="lay">layer 21</span></li><li><a href="prop.comaximal-product-equals-intersection.html">两两互素理想的积等于交</a><span class="lay">layer 22</span></li><li><a href="prop.eisenstein-integers-euclidean.html">Eisenstein 整数环是 Euclid 整环</a><span class="lay">layer 25</span></li><li><a href="prop.gaussian-integers-euclidean.html">Gauss 整数环是 Euclid 整环</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.noetherian-acc">在星图里打开「Noether 环的升链判据」</a>　·　
+      <a href="../browse/algebra.rings.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.noetherian-acc.md">Markdown 原文</a>　·　
+      <a href="prop.noetherian-acc.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.noetherian-acc</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

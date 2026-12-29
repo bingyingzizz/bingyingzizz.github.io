@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正特征完全域的 Frobenius 判据（Frobenius criterion for perfect fields of positive characteristic） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设域 F 的特征是素数 p 。则 F 是完全域，当且仅当 Frobenius 同态 F→ F, x↦ x^p 是满射，即对每个 a∈ F 都有 b∈ F 使 b^p=a 。 · English: Frobenius criterion for perfect fields of positive characteristic">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.perfect-positive-char-criterion.html">
+<link rel="alternate" type="text/markdown" href="prop.perfect-positive-char-criterion.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.perfect-positive-char-criterion.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.perfect-positive-char-criterion.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.perfect-positive-char-criterion.html">
+<link rel="alternate" hreflang="x-default" href="prop.perfect-positive-char-criterion.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="正特征完全域的 Frobenius 判据（Frobenius criterion for perfect fields of positive characteristic） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设域 F 的特征是素数 p 。则 F 是完全域，当且仅当 Frobenius 同态 F→ F, x↦ x^p 是满射，即对每个 a∈ F 都有 b∈ F 使 b^p=a 。 · English: Frobenius criterion for perfect fields of positive characteristic">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.perfect-positive-char-criterion.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.perfect-positive-char-criterion.html#concept","name":"正特征完全域的 Frobenius 判据","alternateName":"Frobenius criterion for perfect fields of positive characteristic","description":"设域 F 的特征是素数 p 。则 F 是完全域，当且仅当 Frobenius 同态 F→ F, x↦ x^p 是满射，即对每个 a∈ F 都有 b∈ F 使 b^p=a 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.perfect-positive-char-criterion.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"可分性、正规扩张与代数闭包","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.separable-normal.html"},{"@type":"ListItem","position":4,"name":"正特征完全域的 Frobenius 判据","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.perfect-positive-char-criterion.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.separable-normal.html">可分性、正规扩张与代数闭包</a><span class="sep">›</span><span aria-current="page">正特征完全域的 Frobenius 判据</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.perfect-positive-char-criterion.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>正特征完全域的 Frobenius 判据<span class="en" lang="en">Frobenius criterion for perfect fields of positive characteristic</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.perfect-positive-char-criterion">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.perfect-positive-char-criterion.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 30</li><li>抽象代数</li><li>可分性、正规扩张与代数闭包</li></ul>
+    <p class="idline"><code>prop.perfect-positive-char-criterion</code></p>
+    <p class="aka"><span class="aka-k">又称</span>Frobenius criterion for perfect fields</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设域 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>。则 <span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全域</a>，当且仅当 <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态">Frobenius 同态</a> <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态"><span class="mx">$F\to F,\ x\mapsto x^p$</span></a> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，即对每个 <span class="mx">$a\in F$</span> 都有 <span class="mx">$b\in F$</span> 使 <span class="mx">$b^p=a$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.perfect-positive-char.html">正特征完全域</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F$</span> be a field whose characteristic is a prime <span class="mx">$p$</span>. Then <span class="mx">$F$</span> is a <a class="pn-xlink" data-xlink="def.perfect-field" href="def.perfect-field.en.html" title="Perfect field">perfect field</a> if and only if the <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.en.html" title="Frobenius endomorphism">Frobenius homomorphism</a> <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.en.html" title="Frobenius endomorphism"><span class="mx">$F\to F,\ x\mapsto x^p$</span></a> is <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.en.html" title="injective, surjective, bijective">surjective</a>, that is, for every <span class="mx">$a\in F$</span> there is a <span class="mx">$b\in F$</span> such that <span class="mx">$b^p=a$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.finite-field-perfect">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.finite-field-cardinality.html">有限域的元素个数</a> <span class="plus">+</span> <a href="prop.frobenius-endomorphism.html">Frobenius 同态</a> <span class="arrow">⟹</span> <a href="cor.finite-field-perfect.html">有限域是完全域</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.finite-field-perfect.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限集上的 Frobenius 单射必满</div>
+<div data-conclusion="cor.finite-field-perfect"><strong>结论</strong><div lang="zh-CN"><p>每个<a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.html" title="有限域">有限域</a> <span class="mx">$F$</span> 都是<a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全域</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="thm.finite-field-cardinality" href="thm.finite-field-cardinality.html" title="有限域的元素个数">有限域的元素个数公式</a>，<span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为素数 <span class="mx">$p$</span>。<a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态">Frobenius 同态</a> <span class="mx">$a\mapsto a^p$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。它在有限集 <span class="mx">$F$</span> 上的像与 <span class="mx">$F$</span> 元素个数相同，故像就是 <span class="mx">$F$</span>。由 <a class="pn-xlink" data-xlink="prop.perfect-positive-char-criterion" href="prop.perfect-positive-char-criterion.html" title="正特征完全域的 Frobenius 判据">正特征完全域的 Frobenius 判据</a>，<span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全域</a>。</p></div>
+  <div class="edge-note"><p>结论：<a class="pn-xlink" data-xlink="def.finite-field" href="def.finite-field.html" title="有限域">有限域</a> <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为素数 <span class="mx">$p$</span>，且 <span class="mx">$a\mapsto a^p$</span> 是 <span class="mx">$F$</span> 到自身的满射，所以 <span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全域</a>。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.perfect-field-finite-extension">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.frobenius-endomorphism.html">Frobenius 同态</a> <span class="plus">+</span> <a href="thm.steinitz.html">Steinitz 交换引理</a> <span class="arrow">⟹</span> <a href="prop.perfect-field-finite-extension.html">正特征完全域的有限扩张仍是完全域</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.perfect-field-finite-extension.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Frobenius 把一组基映成像域的一组基，比较维数</div>
+<div data-conclusion="prop.perfect-field-finite-extension"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span> 的<a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全域</a>，<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$E/F$</span></a> 是<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">有限扩张</a>。则 <span class="mx">$E$</span> 也是完全域。</p></div></div>
+  <div class="proof"><p>记 <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态"><span class="mx">$\sigma(x)=x^p$</span></a>。由 <a class="pn-xlink" data-xlink="prop.perfect-positive-char-criterion" href="prop.perfect-positive-char-criterion.html" title="正特征完全域的 Frobenius 判据">正特征完全域的 Frobenius 判据</a>，此映射在 <span class="mx">$F$</span> 上<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。扩域 <span class="mx">$E$</span> 也有<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a> <span class="mx">$p$</span>，故由 <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态">Frobenius 同态</a>，它是 <span class="mx">$E$</span> 上的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a><a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>。取 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$E/F$</span></a> 的基 <span class="mx">$v_1,\ldots,v_n$</span>。若 <span class="mx">$\sum_i d_i\sigma(v_i)=0$</span>，其中 <span class="mx">$d_i\in F$</span>，写 <span class="mx">$d_i=\sigma(c_i)$</span>，<span class="mx">$c_i\in F$</span>。则 <span class="mx">$\sigma(\sum_i c_iv_i)=0$</span>，故各 <span class="mx">$c_i=0$</span>，从而各 <span class="mx">$d_i=0$</span>。由 <a class="pn-xlink" data-xlink="thm.steinitz" href="thm.steinitz.html" title="Steinitz 交换引理">Steinitz 交换引理</a>，这 <span class="mx">$n$</span> 个<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>的像可替换原基的全部向量并仍张成 <span class="mx">$E$</span>。像域包含 <span class="mx">$F$</span> 和这些向量，故为 <span class="mx">$E$</span>。再对 <span class="mx">$E$</span> 应用同一判据，得 <span class="mx">$E$</span> 也是<a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全域</a>。</p></div>
+  <div class="edge-note"><p>结论：若 <span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a> <span class="mx">$p$</span> 的<a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全域</a>且 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$E/F$</span></a> 有限，则 <span class="mx">$x\mapsto x^p$</span> 是 <span class="mx">$E$</span> 到自身的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，即 <span class="mx">$E$</span> 也是完全域。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.perfect-positive-char-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.perfect-field-polynomial-criterion.html">完全域的不可约多项式判据</a>、<a href="thm.irreducible-frobenius-form.html">正特征不可约多项式的标准形式</a>、<a href="prop.frobenius-endomorphism.html">Frobenius 同态</a>、<a href="thm.splitting-field-exists.html">分裂域的存在性</a>、<a href="thm.poly-ufd.html">K[x] 是唯一分解整环</a>、<a href="def.irreducible-poly.html">不可约多项式</a>、<a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.perfect-positive-char-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">对特征次幂方程分解因子，对标准形式逐项开根</div>
+<div data-conclusion="prop.perfect-positive-char-criterion"><strong>结论</strong><div lang="zh-CN"><p>设域 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>是<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>。则 <span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全域</a>，当且仅当 <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态">Frobenius 同态</a> <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态"><span class="mx">$F\to F,\ x\mapsto x^p$</span></a> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，即对每个 <span class="mx">$a\in F$</span> 都有 <span class="mx">$b\in F$</span> 使 <span class="mx">$b^p=a$</span>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全</a>。任取 <span class="mx">$a\in F$</span>，由 <a class="pn-xlink" data-xlink="thm.splitting-field-exists" href="thm.splitting-field-exists.html" title="分裂域的存在性">分裂域的存在性</a>，在 <span class="mx">$X^p-a$</span> 的<a class="pn-xlink" data-xlink="def.splitting-field" href="def.splitting-field.html" title="分裂域">分裂域</a>中取一个根 <span class="mx">$\beta$</span>。在该域的多项式环中应用 <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态">Frobenius 同态</a>，得到 <span class="mx">$X^p-a=(X-\beta)^p$</span>。由 <a class="pn-xlink" data-xlink="thm.poly-ufd" href="thm.poly-ufd.html" title="K[x] 是唯一分解整环">K[x] 是唯一分解整环</a>，在 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$F[X]$</span></a> 中可取 <span class="mx">$X^p-a$</span> 的首一<a class="pn-xlink" data-xlink="def.irreducible-poly" href="def.irreducible-poly.html" title="不可约多项式">不可约因子</a> <span class="mx">$u$</span>，且在分裂域中 <span class="mx">$u=(X-\beta)^d$</span>，其中 <span class="mx">$d\ge1$</span>。由 <a class="pn-xlink" data-xlink="prop.perfect-field-polynomial-criterion" href="prop.perfect-field-polynomial-criterion.html" title="完全域的不可约多项式判据">完全域的不可约多项式判据</a>，<span class="mx">$u$</span> 无<a class="pn-xlink" data-xlink="prop.root-bound" href="prop.root-bound.html" title="根的个数不超过次数">重根</a>，故 <span class="mx">$d=1$</span>。比较常数项知 <span class="mx">$\beta\in F$</span>，这就证明了<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>性。</p><p>反之，设 <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态">Frobenius 同态</a>满射。若<a class="pn-xlink" data-xlink="def.irreducible-poly" href="def.irreducible-poly.html" title="不可约多项式">不可约多项式</a> <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$f\in F[x]$</span></a> 有重根，由 <a class="pn-xlink" data-xlink="thm.irreducible-frobenius-form" href="thm.irreducible-frobenius-form.html" title="正特征不可约多项式的标准形式">正特征不可约多项式的标准形式</a> 的重根判据，可写 <span class="mx">$f(x)=\sum_j b_jx^{pj}$</span>。逐个取 <span class="mx">$d_j\in F$</span> 使 <span class="mx">$d_j^p=b_j$</span>。<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">交换环</a> <a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环"><span class="mx">$F[x]$</span></a> 也具有<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a> <span class="mx">$p$</span>，故</p><div class="mx mx-d">$$f(x)=\left(\sum_j d_jx^j\right)^p.$$</div><p>括号内的多项式非常数，且 <span class="mx">$p\ge2$</span>，这与<a class="pn-xlink" data-xlink="def.irreducible-poly" href="def.irreducible-poly.html" title="不可约多项式">不可约性</a>矛盾。故每个<a class="pn-xlink" data-xlink="def.separable-irreducible-polynomial" href="def.separable-irreducible-polynomial.html" title="可分不可约多项式">不可约多项式都可分</a>，再用<a class="pn-xlink" data-xlink="prop.perfect-field-polynomial-criterion" href="prop.perfect-field-polynomial-criterion.html" title="完全域的不可约多项式判据">完全域的不可约多项式判据</a>即得结论。</p></div>
+  <div class="edge-note"><p>结论：设域 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征">特征</a>为<a class="pn-xlink" data-xlink="def.prime" href="def.prime.html" title="素数">素数</a> <span class="mx">$p$</span>。则 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.perfect-positive-char" href="def.perfect-positive-char.html" title="正特征完全域">完全</a>当且仅当 <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态">Frobenius 同态</a> <a class="pn-xlink" data-xlink="prop.frobenius-endomorphism" href="prop.frobenius-endomorphism.html" title="Frobenius 同态"><span class="mx">$x\mapsto x^p$</span></a> 在 <span class="mx">$F$</span> 上<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.perfect-positive-char-for-perfect-positive-char-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="def.perfect-positive-char.html">正特征完全域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据把正特征域上所有代数扩张的可分性归结为域内开根。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-for-perfect-positive-char-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="def.characteristic.html">域的特征</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基域的正特征 <span class="mx">$p$</span> 指定幂映射的指数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bijection-for-perfect-positive-char-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个 <span class="mx">$a$</span> 都要有原像 <span class="mx">$b$</span>，即满足 <span class="mx">$b^p=a$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ring-hom-for-perfect-positive-char-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="def.ring-hom.html">环同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取 <span class="mx">$p$</span> 次幂的映射是从 <span class="mx">$F$</span> 到自身的保幺<a class="pn-xlink" data-xlink="def.ring-hom" href="def.ring-hom.html" title="环同态">环同态</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>MIT, 18.785 Number Theory I, Fall 2025, Lecture 4, Étale algebras, §4.1, p. 5, Theorem 4.19</li><li>J. S. Milne, Fields and Galois Theory (v5.10), Definition 2.23 and Proposition 2.24, p. 33</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">41 个</span></h2><ul class="sibs"><li><a href="def.base-field-embedding.html">固定基域的域嵌入</a><span class="lay">layer 13</span></li><li><a href="def.relative-algebraic-closure.html">相对代数闭包</a><span class="lay">layer 14</span></li><li><a href="def.splitting-field.html">分裂域</a><span class="lay">layer 14</span></li><li><a href="def.algebraic-closure.html">代数闭包</a><span class="lay">layer 15</span></li><li><a href="def.normal-extension.html">正规扩张</a><span class="lay">layer 15</span></li><li><a href="def.separable-polynomial.html">可分多项式</a><span class="lay">layer 15</span></li><li><a href="lem.splitting-field-same-ambient.html">共同扩张内分裂域唯一</a><span class="lay">layer 15</span></li><li><a href="def.normal-closure.html">正规闭包</a><span class="lay">layer 16</span></li><li><a href="def.separable-irreducible-polynomial.html">可分不可约多项式</a><span class="lay">layer 16</span></li><li><a href="lem.splitting-field-stable-under-automorphisms.html">分裂域在基域上的自同构下不变</a><span class="lay">layer 16</span></li><li><a href="thm.multiple-root-gcd.html">重根的最大公因式判据</a><span class="lay">layer 16</span></li><li><a href="cor.irreducible-inseparable.html">不可约多项式的重根判据</a><span class="lay">layer 17</span></li><li><a href="def.separable-element.html">可分代数元</a><span class="lay">layer 17</span></li><li><a href="def.separable-extension.html">可分扩张</a><span class="lay">layer 18</span></li><li><a href="cor.characteristic-zero-separable.html">特征零的代数扩张可分</a><span class="lay">layer 19</span></li><li><a href="def.perfect-field.html">完全域</a><span class="lay">layer 19</span></li><li><a href="def.perfect-positive-char.html">正特征完全域</a><span class="lay">layer 20</span></li><li><a href="cor.frobenius-root-multiplicity.html">正特征下根的精确重数</a><span class="lay">layer 23</span></li><li><a href="lem.isomorphism-extension.html">同构延拓</a><span class="lay">layer 25</span></li><li><a href="thm.splitting-field-exists.html">分裂域的存在性</a><span class="lay">layer 25</span></li><li><a href="thm.algebraic-closure-unique.html">代数闭包的唯一性</a><span class="lay">layer 26</span></li><li><a href="thm.splitting-field-unique.html">分裂域的唯一性</a><span class="lay">layer 26</span></li><li><a href="cor.normal-upstairs.html">正规扩张扩大基域仍正规</a><span class="lay">layer 27</span></li><li><a href="prop.normal-extension-criteria.html">正规扩张的分裂域判据</a><span class="lay">layer 27</span></li><li><a href="prop.separable-intermediate.html">可分扩张传到中间域</a><span class="lay">layer 27</span></li><li><a href="thm.normal-extension-embedding-extends.html">正规代数扩张中的嵌入延拓</a><span class="lay">layer 27</span></li><li><a href="prop.perfect-field-polynomial-criterion.html">完全域的不可约多项式判据</a><span class="lay">layer 28</span></li><li><a href="thm.embedding-count-separable.html">嵌入个数与可分性</a><span class="lay">layer 28</span></li><li><a href="thm.normal-splitting.html">有限正规扩张的分裂域刻画</a><span class="lay">layer 28</span></li><li><a href="cor.char-zero-splitting-galois.html">特征零的分裂域是 Galois 扩张</a><span class="lay">layer 29</span></li><li><a href="cor.separable-finite-intermediate-fields.html">有限可分扩张只有有限个中间域</a><span class="lay">layer 29</span></li><li><a href="prop.relative-algebraic-closure-field.html">相对代数闭包是中间域</a><span class="lay">layer 29</span></li><li><a href="thm.algebraic-closure-exists.html">代数闭包的存在性</a><span class="lay">layer 29</span></li><li><a href="thm.irreducible-frobenius-form.html">正特征不可约多项式的标准形式</a><span class="lay">layer 29</span></li><li><a href="thm.normal-closure-exists-unique.html">正规闭包的存在性</a><span class="lay">layer 29</span></li><li><a href="cor.normal-closure-unique.html">正规闭包的唯一性</a><span class="lay">layer 30</span></li><li><a href="cor.separable-transitivity.html">可分扩张的生成与传递性</a><span class="lay">layer 30</span></li><li><a href="cor.finite-field-perfect.html">有限域是完全域</a><span class="lay">layer 31</span></li><li><a href="prop.perfect-field-finite-extension.html">正特征完全域的有限扩张仍是完全域</a><span class="lay">layer 31</span></li><li><a href="prop.separable-normal-closure.html">有限可分扩张的正规闭包是 Galois 扩张</a><span class="lay">layer 31</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.perfect-positive-char-criterion">在星图里打开「正特征完全域的 Frobenius 判据」</a>　·　
+      <a href="../browse/algebra.separable-normal.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.perfect-positive-char-criterion.md">Markdown 原文</a>　·　
+      <a href="prop.perfect-positive-char-criterion.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.perfect-positive-char-criterion</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

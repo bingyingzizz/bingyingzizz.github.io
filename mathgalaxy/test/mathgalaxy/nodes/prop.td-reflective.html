@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>完全不连通空间是 \mathbf{Top} 的反射子范畴（totally disconnected spaces are a reflective subcategory） · 数学星图 MathGalaxy</title>
+<meta name="description" content="完全不连通空间构成的范畴是 Top 的反射子范畴，反射是 π0 : Top ⟶ Toptd, X ↦ π0(X) 这里 π0(X) 是连通分量的集合，赋予商拓扑。并且 X → π0(X) 是同构 ⟺ X 完全不连通。 · English: totally disconnected spaces are a reflective subcategory">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.td-reflective.html">
+<link rel="alternate" type="text/markdown" href="prop.td-reflective.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.td-reflective.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.td-reflective.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.td-reflective.html">
+<link rel="alternate" hreflang="x-default" href="prop.td-reflective.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="完全不连通空间是 \mathbf{Top} 的反射子范畴（totally disconnected spaces are a reflective subcategory） · 数学星图 MathGalaxy">
+<meta property="og:description" content="完全不连通空间构成的范畴是 Top 的反射子范畴，反射是 π0 : Top ⟶ Toptd, X ↦ π0(X) 这里 π0(X) 是连通分量的集合，赋予商拓扑。并且 X → π0(X) 是同构 ⟺ X 完全不连通。 · English: totally disconnected spaces are a reflective subcategory">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.td-reflective.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.td-reflective.html#concept","name":"完全不连通空间是反射子范畴","alternateName":"totally disconnected spaces are a reflective subcategory","description":"完全不连通空间构成的范畴是 Top 的反射子范畴，反射是 π0 : Top ⟶ Toptd, X ↦ π0(X) 这里 π0(X) 是连通分量的集合，赋予商拓扑。并且 X → π0(X) 是同构 ⟺ X 完全不连通。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.td-reflective.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"范畴论, 反射, 连通分量"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"Stone 与 Stonean","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topo.stone.html"},{"@type":"ListItem","position":4,"name":"完全不连通空间是反射子范畴","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.td-reflective.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topo.stone.html">Stone 与 Stonean</a><span class="sep">›</span><span aria-current="page">完全不连通空间是反射子范畴</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.td-reflective.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>完全不连通空间是反射子范畴<span class="en" lang="en">totally disconnected spaces are a reflective subcategory</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.td-reflective">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.td-reflective.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">完全不连通空间是 <span class="mx">$\mathbf{Top}$</span> 的反射子范畴</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 11</li><li>拓扑学</li><li>Stone 与 Stonean</li></ul>
+    <p class="idline"><code>prop.td-reflective</code> · 范畴论 · 反射 · 连通分量</p>
+    <p class="aka"><span class="aka-k">又称</span>全不连通是反射子范畴<span class="aka-s">·</span>pi_0<span class="aka-s">·</span>Exercise 2.15</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p><a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通空间</a>构成的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是 <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.html" title="拓扑空间范畴 Top"><span class="mx">$\mathbf{Top}$</span></a> 的<strong><a class="pn-xlink" data-xlink="def.reflective-subcategory" href="def.reflective-subcategory.html" title="反射子范畴">反射子范畴</a></strong>，反射是</p><div class="mx mx-d">$$\pi_{0} : \mathbf{Top} \longrightarrow \mathbf{Top}_{\mathrm{td}}, \qquad X \mapsto \pi_{0}(X)$$</div><p>这里 <span class="mx">$\pi_0(X)$</span> 是<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>的集合，赋予<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>。并且 <span class="mx">$X \to \pi_{0}(X)$</span> 是同构 <span class="mx">$\iff$</span> <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通</a>。</p>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="prop.stone-reflective.html">Stone 空间是紧 Hausdorff 空间的反射子范畴</a></section><section class="sec"><h2>所属主题</h2><a href="def.totally-disconnected.html">完全不连通空间</a></section>
+<section class="sec notes"><h2>说明</h2><p>这里的<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a> <span class="mx">$X\to\pi_0(X)$</span> 把每个<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>压成一点，因此每条纤维都连通。一般的商映射未必有这个性质。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>The <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">category</a> of <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.en.html" title="totally disconnected space">totally disconnected spaces</a> is a <strong><a class="pn-xlink" data-xlink="def.reflective-subcategory" href="def.reflective-subcategory.en.html" title="reflective subcategory">reflective subcategory</a></strong> of <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.en.html" title="category of topological spaces"><span class="mx">$\mathbf{Top}$</span></a>, with reflection</p><div class="mx mx-d">$$\pi_{0} : \mathbf{Top} \longrightarrow \mathbf{Top}_{\mathrm{td}}, \qquad X \mapsto \pi_{0}(X)$$</div><p>where <span class="mx">$\pi_0(X)$</span> is the set of <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connected components</a> endowed with the <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.en.html" title="quotient topology">quotient topology</a>. Moreover <span class="mx">$X \to \pi_{0}(X)$</span> is an isomorphism <span class="mx">$\iff$</span> <span class="mx">$X$</span> is <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.en.html" title="totally disconnected space">totally disconnected</a>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.en.html" title="quotient topology">quotient map</a> <span class="mx">$X\to\pi_0(X)$</span> collapses each <a class="pn-xlink" data-xlink="def.connected" href="def.connected.en.html" title="connected">connected component</a> to a point, so each fiber is connected. A general quotient map need not have this property.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.stone-reflective">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.component-clopen.html">连通分量是闭开邻域之交</a> <span class="plus">+</span> <a href="def.stone-space.html">Stone 空间</a> <span class="plus">+</span> <a href="prop.compact-basic-operations.html">紧性的基本操作</a> <span class="plus">+</span> <a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a> <span class="arrow">⟹</span> <a href="prop.stone-reflective.html">Stone 空间是紧 Hausdorff 空间的反射子范畴</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.stone-reflective.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">证明连通分量商仍是紧 Hausdorff 空间，再限制反射</div>
+<div data-conclusion="prop.stone-reflective"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>构成的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是 <a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴"><span class="mx">$\mathbf{CHaus}$</span></a> 的<a class="pn-xlink" data-xlink="def.reflective-subcategory" href="def.reflective-subcategory.html" title="反射子范畴">反射子范畴</a>。反射把<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a> <span class="mx">$S$</span> 送到它的<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>商 <span class="mx">$\pi_0(S)$</span>，这个<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商空间</a>仍紧且 Hausdorff。</p></div></div>
+  <div class="proof"><p>对<a class="pn-xlink" data-xlink="def.chaus" href="def.chaus.html" title="紧 Hausdorff 空间范畴">紧 Hausdorff 空间</a> <span class="mx">$S$</span> 取<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>商 <span class="mx">$q:S\to\pi_0(S)$</span>。由 <a class="pn-xlink" data-xlink="prop.td-reflective" href="prop.td-reflective.html" title="完全不连通空间是反射子范畴">完全不连通空间是反射子范畴</a>，<span class="mx">$\pi_0(S)$</span> <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通</a>。</p><p><strong>限制保持紧性。</strong> <span class="mx">$\pi_0(S)$</span> 是 <span class="mx">$S$</span> 的连续像，由 <a class="pn-xlink" data-xlink="prop.compact-basic-operations" href="prop.compact-basic-operations.html" title="紧性的基本操作">紧性的基本操作</a> 知它紧。</p><p><strong>限制保持 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff</a> 性。</strong> 给定不同分量，选代表点 <span class="mx">$x,y$</span>。由 <a class="pn-xlink" data-xlink="prop.component-clopen" href="prop.component-clopen.html" title="连通分量是闭开邻域之交">连通分量是闭开邻域之交</a>，<span class="mx">$y$</span> 不在含 <span class="mx">$x$</span> 的所有<a class="pn-xlink" data-xlink="def.clopen" href="def.clopen.html" title="闭开集">闭开集</a>的交中，故有闭开集 <span class="mx">$U$</span> 含 <span class="mx">$x$</span> 而不含 <span class="mx">$y$</span>。每个分量连通，完全落在 <span class="mx">$U$</span> 或其补集中，所以 <span class="mx">$U$</span> 与 <span class="mx">$S\setminus U$</span> 都饱和。由 <a class="pn-xlink" data-xlink="prop.quotient-continuity" href="prop.quotient-continuity.html" title="商拓扑的开集与映射判据">商拓扑的开集与映射判据</a>，它们的像是商空间中互补的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，分别含这两个分量。这证明商空间 Hausdorff，因而是 <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>。</p><p><strong>泛性质随之限制。</strong> 设 <span class="mx">$T$</span> 是 Stone 空间。<span class="mx">$T$</span> 完全不连通，由 <a class="pn-xlink" data-xlink="prop.td-reflective" href="prop.td-reflective.html" title="完全不连通空间是反射子范畴">完全不连通空间是反射子范畴</a>，每个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$S\to T$</span> 都唯一经 <span class="mx">$q$</span> 分解为连续映射 <span class="mx">$\pi_0(S)\to T$</span>。上两步已证 <span class="mx">$\pi_0(S)$</span> 是 Stone 空间，而 <span class="mx">$\mathbf{CHaus}$</span> 与 Stone 空间<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>都保留全部连续映射，所以这一分解就在 Stone 空间范畴中进行。因此 <span class="mx">$\pi_0$</span> 限制后给出含入<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.td-reflective">
+  <div class="edge-line"><span class="edge-head"><a href="prop.connected-image-closure.html">连通的像与闭包</a>、<a href="prop.connected-components.html">连通分量的极大性与划分</a>、<a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a>、<a href="def.totally-disconnected.html">完全不连通空间</a>、<a href="def.reflective-subcategory.html">反射子范畴</a>、<a href="def.connected.html">连通与连通分量</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.td-reflective.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">连通分量商的泛性质</div>
+<div data-conclusion="prop.td-reflective"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通空间</a>构成的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是 <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.html" title="拓扑空间范畴 Top"><span class="mx">$\mathbf{Top}$</span></a> 的<strong><a class="pn-xlink" data-xlink="def.reflective-subcategory" href="def.reflective-subcategory.html" title="反射子范畴">反射子范畴</a></strong>，反射是</p><div class="mx mx-d">$$\pi_{0} : \mathbf{Top} \longrightarrow \mathbf{Top}_{\mathrm{td}}, \qquad X \mapsto \pi_{0}(X)$$</div><p>这里 <span class="mx">$\pi_0(X)$</span> 是<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>的集合，赋予<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>。并且 <span class="mx">$X \to \pi_{0}(X)$</span> 是同构 <span class="mx">$\iff$</span> <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通</a>。</p></div></div>
+  <div class="proof"><p>令 <span class="mx">$q:X\to Q$</span> 为<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通分量</a>商，<span class="mx">$Q$</span> 取<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>。<span class="mx">$q$</span> 的纤维恰为 <span class="mx">$X$</span> 的各连通分量。</p><p><strong><span class="mx">$Q$</span> <a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通</a>。</strong> 设 <span class="mx">$B$</span> 是 <span class="mx">$Q$</span> 的一个连通分量。由 <a class="pn-xlink" data-xlink="prop.connected-image-closure" href="prop.connected-image-closure.html" title="连通的像与闭包">连通的像与闭包</a>，<span class="mx">$\overline B$</span> 连通，由极大性 <span class="mx">$B$</span> 闭，所以 <span class="mx">$q^{-1}(B)$</span> 在 <span class="mx">$X$</span> 中闭。</p><p>先证 <span class="mx">$q^{-1}(B)$</span> 连通。假设它是两块不交、非空的相对<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a> <span class="mx">$M,N$</span> 之并，则 <span class="mx">$M,N$</span> 在 <span class="mx">$X$</span> 中闭。每条纤维连通，只能整条落在 <span class="mx">$M$</span> 或 <span class="mx">$N$</span> 中，所以 <span class="mx">$M=q^{-1}(q(M))$</span>、<span class="mx">$N=q^{-1}(q(N))$</span>。由商拓扑的定义，<span class="mx">$q(M),q(N)$</span> 在 <span class="mx">$Q$</span> 中闭。它们不交、非空且并为 <span class="mx">$B$</span>，与 <span class="mx">$B$</span> 连通矛盾。这里取了闭的 <span class="mx">$B$</span>，因为<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>限制到任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>上未必仍是商映射。</p><p>于是 <span class="mx">$q^{-1}(B)$</span> 含于 <span class="mx">$X$</span> 的一个连通分量，也就是一条纤维，故 <span class="mx">$B$</span> 只有一点。</p><p><strong>泛性质。</strong> 设 <span class="mx">$f:X\to Y$</span> 连续，<span class="mx">$Y$</span> 完全不连通。<span class="mx">$f$</span> 把每个连通分量映成 <span class="mx">$Y$</span> 的连通子集，即单点，所以存在唯一的函数 <span class="mx">$g:Q\to Y$</span> 使 <span class="mx">$gq=f$</span>。由 <a class="pn-xlink" data-xlink="prop.quotient-continuity" href="prop.quotient-continuity.html" title="商拓扑的开集与映射判据">商拓扑的开集与映射判据</a>，<span class="mx">$g$</span> 连续。这就是<a class="pn-xlink" data-xlink="def.reflective-subcategory" href="def.reflective-subcategory.html" title="反射子范畴">反射</a>的泛性质。</p><p><strong>同构判据。</strong> 若 <span class="mx">$X$</span> 完全不连通，则 <span class="mx">$q$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>的商映射，即<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。反过来，若 <span class="mx">$q$</span> 是同胚，则 <span class="mx">$X$</span> 与完全不连通的 <span class="mx">$Q$</span> 同胚，故也完全不连通。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.reflective-subcategory-td-reflective">
+  <div class="edge-line"><span class="edge-head"><a href="def.reflective-subcategory.html">反射子范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论要求含入<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>有左伴随。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-topology-td-reflective">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-topology.html">商拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分量集赋<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-top-prop-td-reflective">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-topological-spaces.html">拓扑空间范畴 Top</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把空间送到带<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>的连通分量集，得到<a class="pn-xlink" data-xlink="def.totally-disconnected" href="def.totally-disconnected.html" title="完全不连通空间">完全不连通空间</a>含入<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>的左伴随。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.stone-td-reflective">
+  <div class="edge-line"><span class="edge-head"><a href="def.totally-disconnected.html">完全不连通空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>子范畴由每个连通分量都是单点的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.connected-td-reflective">
+  <div class="edge-line"><span class="edge-head"><a href="def.connected.html">连通与连通分量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>反射 <span class="mx">$\pi_{0}$</span> 就是把每个点送到它的<strong>连通分量</strong>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Le Stum, An introduction to condensed mathematics, Exercise 2.15, p. 47</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">33 个</span></h2><ul class="sibs"><li><a href="def.extremally-disconnected.html">极不连通空间</a><span class="lay">layer 5</span></li><li><a href="def.totally-disconnected.html">完全不连通空间</a><span class="lay">layer 5</span></li><li><a href="def.boolean-algebra.html">布尔代数</a><span class="lay">layer 6</span></li><li><a href="prop.boolean-algebra-laws.html">布尔代数的补元与 De Morgan 律</a><span class="lay">layer 7</span></li><li><a href="def.boolean-ring.html">布尔环</a><span class="lay">layer 8</span></li><li><a href="prop.boolean-ring-laws.html">布尔环的加法与交换律</a><span class="lay">layer 9</span></li><li><a href="def.stone-space.html">Stone 空间</a><span class="lay">layer 10</span></li><li><a href="def.stonean-space.html">Stonean 空间</a><span class="lay">layer 10</span></li><li><a href="prop.boolean-ring-algebra.html">布尔代数与含幺布尔环的对应</a><span class="lay">layer 10</span></li><li><a href="prop.totally-disconnected-subspace.html">全不连通对子空间封闭</a><span class="lay">layer 10</span></li><li><a href="prop.component-clopen.html">连通分量是闭开邻域之交</a><span class="lay">layer 11</span></li><li><a href="prop.inverse-limit-closed-compact.html">逆极限在乘积中闭</a><span class="lay">layer 11</span></li><li><a href="prop.stonean-basic.html">极不连通的基本性质</a><span class="lay">layer 11</span></li><li><a href="prop.stone-reflective.html">Stone 空间是紧 Hausdorff 空间的反射子范畴</a><span class="lay">layer 12</span></li><li><a href="prop.stonean-surjection-section.html">到 Stonean 空间的紧满射有连续截面</a><span class="lay">layer 12</span></li><li><a href="def.profinite.html">投射有限空间</a><span class="lay">layer 13</span></li><li><a href="def.profinite-group.html">投射有限群</a><span class="lay">layer 14</span></li><li><a href="lem.profinite-kernel-basis.html">投射核构成单位元邻域基</a><span class="lay">layer 15</span></li><li><a href="def.profinite-completion.html">群的投射有限完备化</a><span class="lay">layer 16</span></li><li><a href="prop.profinite-closed-subgroup.html">投射有限群的闭子群</a><span class="lay">layer 16</span></li><li><a href="thm.stone-profinite.html">Stone ⟺ 投射有限</a><span class="lay">layer 16</span></li><li><a href="prop.profinite-completion-image.html">投射有限完备化的核与稠密像</a><span class="lay">layer 17</span></li><li><a href="prop.profinite-sets-spaces.html">投射有限集即投射有限空间</a><span class="lay">layer 17</span></li><li><a href="prop.stone-clopen-refinement.html">Stone 空间的闭开加细</a><span class="lay">layer 17</span></li><li><a href="thm.boolean-stone.html">布尔环与 Stone 空间反等价</a><span class="lay">layer 18</span></li><li><a href="def.profinite-integers.html">投射有限整数 ℤ̂</a><span class="lay">layer 19</span></li><li><a href="prop.compact-group-open-subgroup.html">紧群的开子群判据</a><span class="lay">layer 20</span></li><li><a href="prop.profinite-quotient.html">投射有限群的商</a><span class="lay">layer 22</span></li><li><a href="prop.stonean-free-retract.html">自由紧空间的收缩核是 Stonean 空间</a><span class="lay">layer 32</span></li><li><a href="thm.gleason.html">Gleason 定理</a><span class="lay">layer 33</span></li><li><a href="cor.stonean-retract.html">Stonean 是收缩核</a><span class="lay">layer 34</span></li><li><a href="prop.profinite-integers-product.html">投射有限整数的稠密子环与素数分解</a><span class="lay">layer 36</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.td-reflective">在星图里打开「完全不连通空间是反射子范畴」</a>　·　
+      <a href="../browse/topo.stone.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.td-reflective.md">Markdown 原文</a>　·　
+      <a href="prop.td-reflective.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.td-reflective</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

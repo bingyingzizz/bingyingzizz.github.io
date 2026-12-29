@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>商空间 V / U（quotient vector space） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 U 是向量空间 V 的子空间，记 U ⊆ V 。在 V 上定义等价关系 v ∼ v' ⟺ v - v' ∈ U 等价类 v + U := { v + u : u ∈ U } 叫 U 的陪集。全体陪集记 V / U ，在上面定义 (v + U) + (v' + U) := (v + v') + U, c (v… · English: quotient vector space">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.quotient-vs.html">
+<link rel="alternate" type="text/markdown" href="def.quotient-vs.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.quotient-vs.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.quotient-vs.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.quotient-vs.html">
+<link rel="alternate" hreflang="x-default" href="def.quotient-vs.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="商空间 V / U（quotient vector space） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 U 是向量空间 V 的子空间，记 U ⊆ V 。在 V 上定义等价关系 v ∼ v' ⟺ v - v' ∈ U 等价类 v + U := { v + u : u ∈ U } 叫 U 的陪集。全体陪集记 V / U ，在上面定义 (v + U) + (v' + U) := (v + v') + U, c (v… · English: quotient vector space">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.quotient-vs.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.quotient-vs.html#concept","name":"商空间","alternateName":"quotient vector space","description":"设 U 是向量空间 V 的子空间，记 U ⊆ V 。在 V 上定义等价关系 v ∼ v' ⟺ v - v' ∈ U 等价类 v + U := { v + u : u ∈ U } 叫 U 的陪集。全体陪集记 V / U ，在上面定义 (v + U) + (v' + U) := (v + v') + U, c (v…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.quotient-vs.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.quotient-vs","keywords":"定义, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"线性映射与秩","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html"},{"@type":"ListItem","position":4,"name":"商空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.quotient-vs.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html">线性映射与秩</a><span class="sep">›</span><span aria-current="page">商空间</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.quotient-vs.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>商空间<span class="en" lang="en">quotient vector space</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.quotient-vs">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.quotient-vs.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">商空间 <span class="mx">$V / U$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 15</li><li>抽象代数</li><li>线性映射与秩</li></ul>
+    <p class="idline"><code>def.quotient-vs</code> · 定义 · 线性代数</p>
+    <p class="aka"><span class="aka-k">又称</span>商空间</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，记 <a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集"><span class="mx">$U \subseteq V$</span></a>。在 <span class="mx">$V$</span> 上定义<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a></p><div class="mx mx-d">$$v \sim v' \iff v - v' \in U$$</div><p><a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a> <span class="mx">$v + U := \{\, v + u : u \in U \,\}$</span> 叫 <span class="mx">$U$</span> 的<strong>陪集</strong>。全体陪集记 <span class="mx">$V / U$</span>，在上面定义</p><div class="mx mx-d">$$(v + U) + (v' + U) := (v + v') + U, \qquad c\,(v + U) := (cv) + U$$</div><p>所得空间叫<strong>商空间</strong>，自然投影记作 <span class="mx">$\pi(v)=v+U$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.quotient-module.html">商模</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.quotient-dimension-vs.html">商空间的维数</a> · <a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a> · <a href="thm.quotient-universal-vs.html">商空间的万有性质</a></section>
+<section class="sec notes"><h2>说明</h2><p>运算良定义及自然投影的性质见 <a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.html" title="商空间运算与自然投影">商空间运算与自然投影</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$U$</span> be a subspace of the <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> <span class="mx">$V$</span>, written <a class="pn-xlink" data-xlink="def.subset" href="def.subset.en.html" title="subset"><span class="mx">$U \subseteq V$</span></a>. On <span class="mx">$V$</span> define the equivalence relation</p><div class="mx mx-d">$$v \sim v' \iff v - v' \in U$$</div><p>The <a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.en.html" title="Quotient sets and equivalence classes">equivalence class</a> <span class="mx">$v + U := \{\, v + u : u \in U \,\}$</span> is called a <strong>coset</strong> of <span class="mx">$U$</span>. Denote the set of all cosets by <span class="mx">$V / U$</span> and define the operations</p><div class="mx mx-d">$$(v + U) + (v' + U) := (v + v') + U, \qquad c\,(v + U) := (cv) + U$$</div><p>The resulting space is called the <strong>quotient space</strong>. The natural projection is given by <span class="mx">$\pi(v)=v+U$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For the well-definedness of these operations and the properties of the natural projection, see <a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.en.html" title="quotient space operations and the natural projection">quotient space operations and the natural projection</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.quotient-vs-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-module-construction.html">商模的运算与自然投影</a> <span class="plus">+</span> <a href="def.vector-space.html">向量空间</a> <span class="plus">+</span> <a href="def.subspace.html">子空间</a> <span class="plus">+</span> <a href="def.linear-map.html">线性映射</a> <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="arrow">⟹</span> <a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.quotient-vs-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将商模构造应用于域上的模</div>
+<div data-conclusion="prop.quotient-vs-construction"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$U$</span> 是 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，则 <span class="mx">$v\sim w\iff v-w\in U$</span> 是<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>，<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>恰为陪集。<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a> <span class="mx">$V/U$</span> 上的加法和数乘良定义，使其成为 <span class="mx">$K$</span>-向量空间。自然投影 <span class="mx" data-mg-linked-tex="\pi:V\to \href{def.quotient-vs.html}{V/U}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-vs.html&quot;,&quot;target&quot;:&quot;def.quotient-vs&quot;}]">$\pi:V\to V/U$</span> 是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，也是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>，且 <span class="mx" data-mg-linked-tex="\href{def.kernel-image-vs.html}{\ker\pi}=U" data-mg-part-links="[{&quot;href&quot;:&quot;def.kernel-image-vs.html&quot;,&quot;target&quot;:&quot;def.kernel-image-vs&quot;}]">$\ker\pi=U$</span>。</p></div></div>
+  <div class="proof"><p>由于 <span class="mx">$0\in U$</span>，且 <span class="mx">$U$</span> 对取负和加法封闭，按差属于 <span class="mx">$U$</span> 定义的关系具有自反性、对称性与传递性。<span class="mx">$w-v\in U$</span> 当且仅当 <span class="mx">$w=v+u$</span> 对某个 <span class="mx">$u\in U$</span> 成立，故<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>正是<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>。</p><p>域 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>正是左 <span class="mx">$K$</span>-模，<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a> <span class="mx">$U$</span> 对加法及标量乘法封闭，由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a>，乘以 <span class="mx">$-1$</span> 就是取负，故 <span class="mx">$U$</span> 也对取负封闭，是<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。由 <a class="pn-xlink" data-xlink="prop.quotient-module-construction" href="prop.quotient-module-construction.html" title="商模的运算与自然投影">商模的运算与自然投影</a>，陪集上的两种运算良定义，所得模即<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a> <span class="mx">$V/U$</span>。<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">商模</a>投影保持加法和数乘，即为<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，且它<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>、<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>为 <span class="mx">$U$</span>。</p></div>
+  <div class="edge-note"><p>按差属于<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>定义的<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>以<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>为<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">等价类</a>。<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>运算良定义，自然投影是满<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>恰为被商去的子空间。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.jordan-canonical-form">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.primary-decomposition.html">根子空间分解</a> <span class="plus">+</span> <a href="thm.vsbasis.html">基扩充定理</a> <span class="arrow">⟹</span> <a href="thm.jordan-canonical-form.html">Jordan 标准形</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.jordan-canonical-form.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">根子空间分解 + 幂零块 <span class="mx">$\implies$</span> Jordan 标准形</div>
+<div data-conclusion="thm.jordan-canonical-form"><strong>结论</strong><div lang="zh-CN"><p>若有限维算子 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>在域 <span class="mx">$K$</span> 上分裂，就存在由 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块">Jordan 链</a>拼成的基。在这组基下，<span class="mx">$T$</span> 的矩阵由 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块">Jordan 块</a>沿对角线排成。<span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.diagonalizable" href="def.diagonalizable.html" title="可对角化">可对角化</a>当且仅当所有块的大小均为一。</p></div></div>
+  <div class="proof"><p>零空间取空基。其余情形由<a class="pn-xlink" data-xlink="thm.primary-decomposition" href="thm.primary-decomposition.html" title="根子空间分解">主分解定理</a> <span class="mx">$V=\bigoplus_i V_i$</span>，其中 <span class="mx">$V_i=\ker(T-\lambda_iI)^{m_i}$</span> 对 <span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.invariant-subspace" href="def.invariant-subspace.html" title="不变子空间">不变</a>，且 <span class="mx">$N_i=(T-\lambda_i I)|_{V_i}$</span> <a class="pn-xlink" data-xlink="def.nilpotent" href="def.nilpotent.html" title="幂零">幂零</a>。</p><p><strong>逐层选链。</strong> 固定 <span class="mx">$W=V_i$</span>、<span class="mx">$N=N_i$</span>。记 <span class="mx">$K_j=\ker N^j$</span>，取最小正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$s$</span> 使 <span class="mx">$K_s=W$</span>，<span class="mx">$K_0=0$</span>。对 <span class="mx">$2\le j\le s$</span>，<span class="mx">$N$</span> 诱导单射</p><div class="mx mx-d">$$K_j/K_{j-1}\longrightarrow K_{j-1}/K_{j-2},\qquad [v]\longmapsto[Nv].$$</div><p>这是因为 <span class="mx">$NK_{j-1}\subseteq K_{j-2}$</span>，且 <span class="mx">$Nv\in K_{j-2}$</span> 蕴含 <span class="mx">$N^{j-1}v=0$</span>。</p><p>在最高层<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>中取基并选代表集 <span class="mx">$B_s\subset K_s$</span>。若已有 <span class="mx">$B_j$</span> 代表第 <span class="mx">$j$</span> 层的一组商基，则 <span class="mx">$NB_j$</span> 在下一层商中的像<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>。由<a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a>将这些像扩充为商基，保留 <span class="mx">$NB_j$</span> 本身作为已有部分的代表，只对新增基向量另选代表，得到 <span class="mx">$B_{j-1}$</span>。如此降至第一层。</p><p><strong>基与块。</strong> 从下往上，<span class="mx">$B_1\cup\cdots\cup B_j$</span> 是 <span class="mx">$K_j$</span> 的基：模去 <span class="mx">$K_{j-1}$</span> 后，<span class="mx">$B_j$</span> 的像既生成商空间又线性无关，余下的生成性与无关性由前一层给出。令 <span class="mx">$B_{s+1}=\emptyset$</span>。每个 <span class="mx">$v\in B_j\setminus NB_{j+1}$</span> 发起一条链，按 <span class="mx">$N^{j-1}v,\ldots,Nv,v$</span> 排列。因层间映射在基向量上单射，每个元素至多有一个上一层前驱，故这些链不交且穷尽所有代表。<span class="mx">$N$</span> 把首向量送到零，把其余向量送到前一个，矩阵恰为上移位块，加回标量部分便得到 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块">Jordan 块</a>。</p><p>拼合各 <span class="mx">$V_i$</span> 的基即得 Jordan 形。若 <span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.diagonalizable" href="def.diagonalizable.html" title="可对角化">可对角化</a>，则在特征基中 <span class="mx">$(T-\lambda_iI)^{m_i}$</span> 正好在特征值为 <span class="mx">$\lambda_i$</span> 的坐标上为零，因此 <span class="mx">$V_i=\ker(T-\lambda_iI)$</span>，各 <span class="mx">$N_i=0$</span>。这等价于所有链长均为一，此时所得矩阵本身就是对角阵。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">10</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.quotient-for-universal-vs">
+  <div class="edge-line"><span class="edge-head"><a href="thm.quotient-universal-vs.html">商空间的万有性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分解的第一步是把向量送到它所在的<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-for-first-iso-vs">
+  <div class="edge-line"><span class="edge-head"><a href="thm.first-iso-vs.html">向量空间的第一同构定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同构将核的每个<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>送到代表元的像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-vs-for-quotient-dimension-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-dimension-vs.html">商空间的维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先由<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a> <span class="mx">$U$</span> 构造<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a> <span class="mx">$V/U$</span>，再计算其维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-vs-for-subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>在选定的补空间中恰有一个代表元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-vs-construction-quotient-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>的运算以<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>为对象，需要验证换代表元并不改变运算结果。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-vs-for-symmetric-power">
+  <div class="edge-line"><span class="edge-head"><a href="def.symmetric-power.html">对称幂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从张量幂中商去交换因子次序产生的差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-vs-for-exterior-power">
+  <div class="edge-line"><span class="edge-head"><a href="def.exterior-power.html">外幂</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商去由含重复因子的纯张量张成的子空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-complemented-quotient">
+  <div class="edge-line"><span class="edge-head"><a href="thm.complemented-subspace-criterion.html">可补子空间的判别</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>右逆为每个陪集线性地选取代表元。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.category-of-vector-spaces-uses-quotient-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-vector-spaces.html">向量空间范畴 Vect</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个平行<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的余等化子是把陪域对两映射之差的像取商所得的空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-rep-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-representation.html">商表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商表示的底空间由原空间对不变子空间取商得到。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.19-equivalence-relation-quotient-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.equivalence-relation.html">等价关系</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个向量的差落在指定<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>时，二者在这个<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>下等价。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-subset-quotient-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.subset.html">子集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>是原空间的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，允许等于整个空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotientset-quotientvs">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-set.html">商集与等价类</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按差属于<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>定义<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>，所有陪集构成相应的<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">商集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-quotient-vs-subspace">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace.html">子空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>构造商空间时，<span class="mx">$U \subseteq V$</span> 须为线性<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-quotient-vs-vector-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>商空间 <span class="mx">$V/U$</span> 由陪集上的加法与数乘成为 <span class="mx">$K$</span>-<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 3.99, 3.101–3.104</li><li>Hoffman–Kunze, Linear Algebra, Ch. 3</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">34 个</span></h2><ul class="sibs"><li><a href="def.linear-map.html">线性映射</a><span class="lay">layer 9</span></li><li><a href="def.direct-sum.html">直和与补空间</a><span class="lay">layer 10</span></li><li><a href="def.dual-space.html">对偶空间</a><span class="lay">layer 10</span></li><li><a href="def.idempotent.html">幂等</a><span class="lay">layer 10</span></li><li><a href="def.image-vs.html">线性映射的像</a><span class="lay">layer 10</span></li><li><a href="def.kernel-image-vs.html">线性映射的核</a><span class="lay">layer 10</span></li><li><a href="def.linear-isomorphism.html">线性同构</a><span class="lay">layer 10</span></li><li><a href="def.annihilator.html">零化子</a><span class="lay">layer 11</span></li><li><a href="def.dual-map.html">对偶映射</a><span class="lay">layer 11</span></li><li><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a><span class="lay">layer 11</span></li><li><a href="prop.linear-hom-operations.html">线性映射的运算</a><span class="lay">layer 11</span></li><li><a href="prop.linear-inverse.html">线性同构的逆</a><span class="lay">layer 11</span></li><li><a href="def.dual-basis.html">对偶基</a><span class="lay">layer 12</span></li><li><a href="def.nullity.html">零化度</a><span class="lay">layer 12</span></li><li><a href="def.rank.html">秩</a><span class="lay">layer 12</span></li><li><a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a><span class="lay">layer 12</span></li><li><a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a><span class="lay">layer 20</span></li><li><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a><span class="lay">layer 20</span></li><li><a href="prop.dual-basis-expansion.html">对偶基展开与对偶空间的维数</a><span class="lay">layer 21</span></li><li><a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a><span class="lay">layer 21</span></li><li><a href="prop.isomorphism-dimension.html">同构的维数判据</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a><span class="lay">layer 21</span></li><li><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a><span class="lay">layer 22</span></li><li><a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a><span class="lay">layer 22</span></li><li><a href="thm.quotient-universal-vs.html">商空间的万有性质</a><span class="lay">layer 22</span></li><li><a href="prop.quotient-dimension-vs.html">商空间的维数</a><span class="lay">layer 23</span></li><li><a href="thm.first-iso-vs.html">向量空间的第一同构定理</a><span class="lay">layer 23</span></li><li><a href="thm.rank-nullity.html">秩-零化度定理</a><span class="lay">layer 24</span></li><li><a href="cor.linear-full-rank.html">秩与单满射判据</a><span class="lay">layer 25</span></li><li><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a><span class="lay">layer 26</span></li><li><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a><span class="lay">layer 27</span></li><li><a href="prop.dual-rank.html">对偶映射的像与秩</a><span class="lay">layer 28</span></li><li><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.quotient-vs">在星图里打开「商空间」</a>　·　
+      <a href="../browse/algebra.linmap.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.quotient-vs.md">Markdown 原文</a>　·　
+      <a href="def.quotient-vs.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.quotient-vs</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

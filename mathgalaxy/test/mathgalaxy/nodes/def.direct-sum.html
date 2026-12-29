@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>直和 V = U \oplus W 与补空间（direct sum and complement） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 U,W 为向量空间 V 的子空间。记 U+W={u+w:u∈ U, w∈ W} 。若 U+W=V 且 U∩ W={0} ，称 V 是二者的内部直和，记作 V=U⊕ W 。此时称 W 是 U 在 V 中的补空间。 · English: direct sum and complement">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.direct-sum.html">
+<link rel="alternate" type="text/markdown" href="def.direct-sum.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.direct-sum.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.direct-sum.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.direct-sum.html">
+<link rel="alternate" hreflang="x-default" href="def.direct-sum.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="直和 V = U \oplus W 与补空间（direct sum and complement） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 U,W 为向量空间 V 的子空间。记 U+W={u+w:u∈ U, w∈ W} 。若 U+W=V 且 U∩ W={0} ，称 V 是二者的内部直和，记作 V=U⊕ W 。此时称 W 是 U 在 V 中的补空间。 · English: direct sum and complement">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.direct-sum.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.direct-sum.html#concept","name":"直和与补空间","alternateName":"direct sum and complement","description":"设 U,W 为向量空间 V 的子空间。记 U+W={u+w:u∈ U, w∈ W} 。若 U+W=V 且 U∩ W={0} ，称 V 是二者的内部直和，记作 V=U⊕ W 。此时称 W 是 U 在 V 中的补空间。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.direct-sum.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.direct-sum","keywords":"定义, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"线性映射与秩","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html"},{"@type":"ListItem","position":4,"name":"直和与补空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.direct-sum.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.linmap.html">线性映射与秩</a><span class="sep">›</span><span aria-current="page">直和与补空间</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.direct-sum.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>直和与补空间<span class="en" lang="en">direct sum and complement</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.direct-sum">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.direct-sum.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">直和 <span class="mx">$V = U \oplus W$</span> 与补空间</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 10</li><li>抽象代数</li><li>线性映射与秩</li></ul>
+    <p class="idline"><code>def.direct-sum</code> · 定义 · 线性代数</p>
+    <p class="aka"><span class="aka-k">又称</span>直和与补空间<span class="aka-s">·</span>⊕<span class="aka-s">·</span>直和 ⊕</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$U,W$</span> 为<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。记 <span class="mx">$U+W=\{u+w:u\in U,\ w\in W\}$</span>。若 <span class="mx">$U+W=V$</span> 且 <span class="mx" data-mg-linked-tex="\href{def.union-inter.html}{U\cap W}=\{0\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$U\cap W=\{0\}$</span>，称 <span class="mx">$V$</span> 是二者的<strong>内部直和</strong>，记作 <span class="mx">$V=U\oplus W$</span>。此时称 <span class="mx">$W$</span> 是 <span class="mx">$U$</span> 在 <span class="mx">$V$</span> 中的<strong>补空间</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.module-internal-direct-sum.html">模的内直和</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a> · <a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a></section>
+<section class="sec notes"><h2>说明</h2><p>在非零空间中，取 <span class="mx">$U=W=V$</span> 时和是全空间，交却非零。取 <span class="mx">$U=W=\{0\}$</span> 时交为零，和却不是全空间。见 <a class="pn-xlink" data-xlink="prop.direct-sum-criterion" href="prop.direct-sum-criterion.html" title="直和的唯一分解判据">直和的唯一分解判据</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$U,W$</span> be subspaces of the <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> <span class="mx">$V$</span>. Write <span class="mx">$U+W=\{u+w:u\in U,\ w\in W\}$</span>. If <span class="mx">$U+W=V$</span> and <span class="mx" data-mg-linked-tex="\href{def.union-inter.en.html}{U\cap W}=\{0\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.union-inter.en.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$U\cap W=\{0\}$</span>, then <span class="mx">$V$</span> is called their <strong>internal direct sum</strong>, written <span class="mx">$V=U\oplus W$</span>. In this case <span class="mx">$W$</span> is called a <strong>complement</strong> of <span class="mx">$U$</span> in <span class="mx">$V$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>In a nonzero space, taking <span class="mx">$U=W=V$</span> gives the whole space as the sum but a nonzero intersection. Taking <span class="mx">$U=W=\{0\}$</span> gives zero intersection but a sum smaller than the whole space. See <a class="pn-xlink" data-xlink="prop.direct-sum-criterion" href="prop.direct-sum-criterion.en.html" title="unique decomposition criterion for direct sums">unique decomposition criterion for direct sums</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.direct-sum-criterion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.linear-isomorphism.html">线性同构</a> <span class="arrow">⟹</span> <a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.direct-sum-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">分别检验加法映射的满射性与单射性</div>
+<div data-conclusion="prop.direct-sum-criterion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$U,W$</span> 是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>。以下三件事等价：<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间"><span class="mx">$V=U\oplus W$</span></a>；每个 <span class="mx">$v\in V$</span> 唯一写成 <span class="mx">$u+w$</span>，其中 <span class="mx">$u\in U,w\in W$</span>；<a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积">笛卡尔积</a>上的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx" data-mg-linked-tex="S:\href{def.cartesian-product.html}{U\times W}\to V" data-mg-part-links="[{&quot;href&quot;:&quot;def.cartesian-product.html&quot;,&quot;target&quot;:&quot;def.cartesian-product&quot;}]">$S:U\times W\to V$</span>，<span class="mx">$(u,w)\mapsto u+w$</span> 是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，其中 <a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积"><span class="mx">$U\times W$</span></a> 按分量作加法和数乘。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.cartesian-product" href="def.cartesian-product.html" title="笛卡尔积">直积</a>中的运算逐分量进行，故 <span class="mx">$S(u,w)=u+w$</span> 线性。它的像是 <span class="mx">$U+W$</span>，所以<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>恰好表示每个向量都有分解。若 <span class="mx">$u_1+w_1=u_2+w_2$</span>，则 <span class="mx">$u_1-u_2=w_2-w_1\in U\cap W$</span>。交为零就得到两组分量相同。反之，若有非零的 <span class="mx">$z\in U\cap W$</span>，则 <span class="mx">$(z,-z)$</span> 和 <span class="mx">$(0,0)$</span> 同时映到零，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射性</a>失败。因此两项<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">直和</a>条件合起来恰是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射性</a>，也就是分解存在且唯一。由于加法映射线性，它为双射也就等价于它是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。</p></div>
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>构成全空间的<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">直和</a>，恰好当每个向量的分解存在且唯一，也等价于加法映射是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">9</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.direct-sum-for-direct-sum-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把两个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">直和</a>分解改写为每个向量分解的存在性与唯一性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-for-subspace-complement">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">补空间</a>须与给定<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>交为零，且二者之和填满全空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-for-thm-spectral-theorem">
+  <div class="edge-line"><span class="edge-head"><a href="thm.spectral-theorem.html">谱定理（实对称）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>实<a class="pn-xlink" data-xlink="def.self-adjoint-operator" href="def.self-adjoint-operator.html" title="自伴算子">自伴算子</a>的各<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">特征子空间</a>给出全空间的直和分解。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-for-orthogonal-splitting">
+  <div class="edge-line"><span class="edge-head"><a href="prop.orthogonal-splitting.html">有限维子空间的正交分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>直和保证两个分量分别唯一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-for-orthogonal-projection">
+  <div class="edge-line"><span class="edge-head"><a href="def.orthogonal-projection.html">正交投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>沿<a class="pn-xlink" data-xlink="def.orthogonal-complement" href="def.orthogonal-complement.html" title="正交补">正交补</a>取直和分解中的第一个分量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-for-form-splitting">
+  <div class="edge-line"><span class="edge-head"><a href="prop.form-splitting.html">非退化子空间的正交分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正交分解要求每个向量都能唯一写成两个分量之和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.direct-sum-for-idempotent-splitting">
+  <div class="edge-line"><span class="edge-head"><a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有序<a class="pn-xlink" data-xlink="def.direct-sum" href="def.direct-sum.html" title="直和与补空间">直和</a>的两个分量由投影及其互补投影分别取出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-complemented-subspace-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.complemented-subspace.html">可补子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>代数互补就是两个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>构成整个空间的内部直和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dsum-directsum">
+  <div class="edge-line"><span class="edge-head"><a href="def.direct-sum-representation.html">表示的直和</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>的内部直和在底空间上是线性子空间的直和。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.19-vector-space-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内部直和在同一<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>内取两个分量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-union-inter-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.union-inter.html">并集与交集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>只含零向量，保证分量唯一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-directsum">
+  <div class="edge-line"><span class="edge-head"><a href="def.subspace.html">子空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>直和的两个条件（和等于 <span class="mx">$V$</span>、交为零）都是<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>层面的陈述。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 1.41, 1.46</li><li>Hoffman–Kunze, Linear Algebra, Ch. 3</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">34 个</span></h2><ul class="sibs"><li><a href="def.linear-map.html">线性映射</a><span class="lay">layer 9</span></li><li><a href="def.dual-space.html">对偶空间</a><span class="lay">layer 10</span></li><li><a href="def.idempotent.html">幂等</a><span class="lay">layer 10</span></li><li><a href="def.image-vs.html">线性映射的像</a><span class="lay">layer 10</span></li><li><a href="def.kernel-image-vs.html">线性映射的核</a><span class="lay">layer 10</span></li><li><a href="def.linear-isomorphism.html">线性同构</a><span class="lay">layer 10</span></li><li><a href="def.annihilator.html">零化子</a><span class="lay">layer 11</span></li><li><a href="def.dual-map.html">对偶映射</a><span class="lay">layer 11</span></li><li><a href="prop.direct-sum-criterion.html">直和的唯一分解判据</a><span class="lay">layer 11</span></li><li><a href="prop.linear-hom-operations.html">线性映射的运算</a><span class="lay">layer 11</span></li><li><a href="prop.linear-inverse.html">线性同构的逆</a><span class="lay">layer 11</span></li><li><a href="def.dual-basis.html">对偶基</a><span class="lay">layer 12</span></li><li><a href="def.nullity.html">零化度</a><span class="lay">layer 12</span></li><li><a href="def.rank.html">秩</a><span class="lay">layer 12</span></li><li><a href="prop.dual-map-laws.html">对偶映射的线性与反变性</a><span class="lay">layer 12</span></li><li><a href="def.quotient-vs.html">商空间</a><span class="lay">layer 15</span></li><li><a href="prop.kernel-image-vs.html">线性映射的核、像与单满射判据</a><span class="lay">layer 20</span></li><li><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a><span class="lay">layer 20</span></li><li><a href="prop.dual-basis-expansion.html">对偶基展开与对偶空间的维数</a><span class="lay">layer 21</span></li><li><a href="prop.idempotent-splitting.html">幂等算子与有序直和分解</a><span class="lay">layer 21</span></li><li><a href="prop.isomorphism-dimension.html">同构的维数判据</a><span class="lay">layer 21</span></li><li><a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a><span class="lay">layer 21</span></li><li><a href="prop.dual-map-transpose.html">对偶映射的矩阵是转置矩阵</a><span class="lay">layer 22</span></li><li><a href="prop.subspace-complement.html">补空间的存在与商空间的实现</a><span class="lay">layer 22</span></li><li><a href="thm.quotient-universal-vs.html">商空间的万有性质</a><span class="lay">layer 22</span></li><li><a href="prop.quotient-dimension-vs.html">商空间的维数</a><span class="lay">layer 23</span></li><li><a href="thm.first-iso-vs.html">向量空间的第一同构定理</a><span class="lay">layer 23</span></li><li><a href="thm.rank-nullity.html">秩-零化度定理</a><span class="lay">layer 24</span></li><li><a href="cor.linear-full-rank.html">秩与单满射判据</a><span class="lay">layer 25</span></li><li><a href="prop.evaluation-bidual.html">求值映射与代数双对偶</a><span class="lay">layer 26</span></li><li><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a><span class="lay">layer 27</span></li><li><a href="prop.dual-rank.html">对偶映射的像与秩</a><span class="lay">layer 28</span></li><li><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.direct-sum">在星图里打开「直和与补空间」</a>　·　
+      <a href="../browse/algebra.linmap.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.direct-sum.md">Markdown 原文</a>　·　
+      <a href="def.direct-sum.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.direct-sum</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

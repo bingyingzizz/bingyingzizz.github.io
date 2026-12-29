@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>向量空间的代数基（Hamel 基）（basis） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K 是域， V 是 K 上的向量空间， S ⊆ V 。 若 S 线性无关且生成 V ，即 spanS=V ，则称 S 为 V 的一组基（代数基或 Hamel 基）。 · English: basis">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vs.html">
+<link rel="alternate" type="text/markdown" href="def.vs.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.vs.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.vs.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.vs.html">
+<link rel="alternate" hreflang="x-default" href="def.vs.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="向量空间的代数基（Hamel 基）（basis） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K 是域， V 是 K 上的向量空间， S ⊆ V 。 若 S 线性无关且生成 V ，即 spanS=V ，则称 S 为 V 的一组基（代数基或 Hamel 基）。 · English: basis">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vs.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vs.html#concept","name":"代数基","alternateName":"basis","description":"设 K 是域， V 是 K 上的向量空间， S ⊆ V 。 若 S 线性无关且生成 V ，即 spanS=V ，则称 S 为 V 的一组基（代数基或 Hamel 基）。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vs.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.vs","keywords":"定义, 线性代数","abstract":"Let $K$ be a field, $V$ a vector space over $K$, and $S \\subseteq V$.\n\nIf $S$ is linearly independent and spans $V$, i.e. $\\operatorname{span}S=V$, then $S$ is called a **basis** (algebraic or Hamel basis) of $V$.\nThe definitions of linear independence and linear span are given in `def.linear-independence` and `def.linear-span`, respectively. See `prop.basis-unique-expansion` for the characterization of a basis by unique expansion. This includes the empty basis of the zero vector space; a complete orthonormal family permits norm limits and is not a substitute for the algebraic basis defined here."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"向量空间与基","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html"},{"@type":"ListItem","position":4,"name":"代数基","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.vs.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.vectorspace.html">向量空间与基</a><span class="sep">›</span><span aria-current="page">代数基</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.vs.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>代数基<span class="en" lang="en">basis</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.vs">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.vs.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">向量空间的代数基（Hamel 基）</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 10</li><li>抽象代数</li><li>向量空间与基</li></ul>
+    <p class="idline"><code>def.vs</code> · 定义 · 线性代数</p>
+    <p class="aka"><span class="aka-k">又称</span>基<span class="aka-s">·</span>Hamel 基<span class="aka-s">·</span>代数基<span class="aka-s">·</span>basis</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<span class="mx">$V$</span> 是 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$S \subseteq V$</span>。</p><p>若 <span class="mx">$S$</span> <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>且<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">生成</a> <span class="mx">$V$</span>，即 <span class="mx">$\operatorname{span}S=V$</span>，则称 <span class="mx">$S$</span> 为 <span class="mx">$V$</span> 的一组<strong>基</strong>（代数基或 Hamel 基）。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.basis-unique-expansion.html">基的唯一表示判据</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>和<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性张成</a>的定义分别见 <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>、<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性张成</a>。基的唯一表示判据见 <a class="pn-xlink" data-xlink="prop.basis-unique-expansion" href="prop.basis-unique-expansion.html" title="基的唯一表示判据">基的唯一表示判据</a>。零<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的空基也包括在内；完备标准正交族允许范数极限，不能代替这里的代数基。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (abstract draft · statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Abstract <span class="abs-state">draft</span></h3><p>Let <span class="mx">$K$</span> be a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a>, <span class="mx">$V$</span> a <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> over <span class="mx">$K$</span>, and <span class="mx">$S \subseteq V$</span>.</p><p>If <span class="mx">$S$</span> is <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.en.html" title="Linear independence">linearly independent</a> and <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.en.html" title="linear span">spans</a> <span class="mx">$V$</span>, i.e. <span class="mx">$\operatorname{span}S=V$</span>, then <span class="mx">$S$</span> is called a <strong>basis</strong> (algebraic or Hamel basis) of <span class="mx">$V$</span>. The definitions of <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.en.html" title="Linear independence">linear independence</a> and <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.en.html" title="linear span">linear span</a> are given in <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.en.html" title="Linear independence">Linear independence</a> and <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.en.html" title="linear span">linear span</a>, respectively. See <a class="pn-xlink" data-xlink="prop.basis-unique-expansion" href="prop.basis-unique-expansion.en.html" title="Unique-expansion criterion for a basis">Unique-expansion criterion for a basis</a> for the characterization of a basis by unique expansion. This includes the empty basis of the zero vector space; a complete orthonormal family permits norm limits and is not a substitute for the algebraic basis defined here.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$K$</span> be a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a>, <span class="mx">$V$</span> a <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> over <span class="mx">$K$</span>, and <span class="mx">$S \subseteq V$</span>.</p><p>If <span class="mx">$S$</span> is <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.en.html" title="Linear independence">linearly independent</a> and <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.en.html" title="linear span">spans</a> <span class="mx">$V$</span>, i.e. <span class="mx">$\operatorname{span}S=V$</span>, then <span class="mx">$S$</span> is called a <strong>basis</strong> (algebraic or Hamel basis) of <span class="mx">$V$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The definitions of <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.en.html" title="Linear independence">linear independence</a> and <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.en.html" title="linear span">linear span</a> are given in <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.en.html" title="Linear independence">Linear independence</a> and <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.en.html" title="linear span">linear span</a>, respectively. See <a class="pn-xlink" data-xlink="prop.basis-unique-expansion" href="prop.basis-unique-expansion.en.html" title="Unique-expansion criterion for a basis">Unique-expansion criterion for a basis</a> for the characterization of a basis by unique expansion. This includes the empty basis of the zero <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a>; a complete orthonormal family permits norm limits and is not a substitute for the algebraic basis defined here.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.basis-unique-expansion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.vector-space.html">向量空间</a> <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="arrow">⟹</span> <a href="prop.basis-unique-expansion.html">基的唯一表示判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.basis-unique-expansion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较两组系数之差</div>
+<div data-conclusion="prop.basis-unique-expansion"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>，当且仅当每个 <span class="mx">$v\in V$</span> 恰有一族标量 <span class="mx">$(a_s)_{s\in S}$</span> 满足 <span class="mx">$v=\sum_{s\in S}a_s\,s$</span> 且支撑 <span class="mx">$\{s\in S:a_s\ne 0\}$</span> 有限。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>，<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">生成性</a>保证表示存在：合并重复向量的系数，并让未出现的向量取系数零。设</p><div class="mx mx-d">$$\sum_{s\in S}a_s\,s=\sum_{s\in S}b_s\,s,$$</div><p>两族系数的支撑都有限。在两个支撑的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a> <span class="mx">$F$</span> 上，补入的零系数项由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a> 都是零向量。再由同一命题的负号公式与<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">分配律</a>，两式相减得 <span class="mx">$\sum_{s\in F}(a_s-b_s)s=0$</span>。<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关性</a>迫使对应系数相等。</p><p>反之，表示存在说明 <span class="mx">$S$</span> 生成 <span class="mx">$V$</span>。若 <span class="mx">$S$</span> 中有限多个两两不同的向量满足一个<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性关系</a>，把其余系数取为零，就得到零向量的一个表示。全零系数族也表示零向量，由唯一性，该关系的系数全为零。故 <span class="mx">$S$</span> 线性无关，从而是基。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p><a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>，当且仅当每个 <span class="mx">$v\in V$</span> 恰有一族标量 <span class="mx">$(a_s)_{s\in S}$</span> 满足 <span class="mx">$v=\sum_{s\in S}a_s\,s$</span> 且支撑 <span class="mx">$\{s\in S:a_s\ne 0\}$</span> 有限。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.zorn-to-basis">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.zorn.html">Zorn 引理</a> <span class="plus">+</span> <a href="prop.independence-finite-character.html">线性无关集族具有有限特征</a> <span class="plus">+</span> <a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a> <span class="plus">+</span> <a href="def.linear-independence.html">线性无关</a> <span class="plus">+</span> <a href="def.linear-span.html">线性张成</a> <span class="arrow">⟹</span> <a href="thm.vsbasis.html">基扩充定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.zorn-to-basis.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在给定生成集中取极大线性无关集</div>
+<div data-conclusion="thm.vsbasis"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$S\subseteq G\subseteq V$</span>，其中 <span class="mx">$S$</span> <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>，<span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">生成</a> <span class="mx">$V$</span>。则存在 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a> <span class="mx">$B$</span> 满足 <span class="mx">$S\subseteq B\subseteq G$</span>。</p></div></div>
+  <div class="proof"><p>按包含关系排列所有满足 <span class="mx">$S\subseteq A\subseteq G$</span> 的<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关集</a> <span class="mx">$A$</span>。其中有 <span class="mx">$S$</span>，它也是空链的<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上界</a>。</p><p>取一条<a class="pn-xlink" data-xlink="def.chain" href="def.chain.html" title="链">非空链</a>，其并 <span class="mx">$U$</span> 仍夹在 <span class="mx">$S$</span> 与 <span class="mx">$G$</span> 之间。由 <a class="pn-xlink" data-xlink="prop.independence-finite-character" href="prop.independence-finite-character.html" title="线性无关集族具有有限特征">线性无关集族具有有限特征</a>，<span class="mx">$U$</span> <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>，故是所需的上界。</p><p>由 <a class="pn-xlink" data-xlink="lem.zorn" href="lem.zorn.html" title="Zorn 引理">Zorn 引理</a> 取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">极大元</a> <span class="mx">$B$</span>。若 <span class="mx">$g\in G$</span> 不在 <span class="mx">$B$</span> 的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">张成空间</a>中，则 <span class="mx">$B\cup\{g\}$</span> 的每个<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性关系</a>中，<span class="mx">$g$</span> 的系数必为零，否则由 <a class="pn-xlink" data-xlink="prop.vector-scalar-laws" href="prop.vector-scalar-laws.html" title="零标量、零向量与非零数乘">零标量、零向量与非零数乘</a> 可乘该系数的逆，把 <span class="mx">$g$</span> 写成 <span class="mx">$B$</span> 中向量的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性组合</a>。其余系数也由 <span class="mx">$B$</span> 的线性无关性全为零。于是 <span class="mx">$B\cup\{g\}$</span> 线性无关且仍包含于 <span class="mx">$G$</span>，与极大性矛盾。故 <span class="mx">$G$</span> 中每个向量都是 <span class="mx">$B$</span> 中向量的线性组合。<span class="mx">$V$</span> 的每个向量又是 <span class="mx">$G$</span> 中有限多个向量的线性组合，逐个代入并合并系数，便写成 <span class="mx">$B$</span> 中向量的线性组合。所以 <span class="mx">$B$</span> <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">生成</a> <span class="mx">$V$</span>，它是所求的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>。</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p>设 <span class="mx">$V$</span> 是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$S\subseteq G\subseteq V$</span>，其中 <span class="mx">$S$</span> <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>，<span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">生成</a> <span class="mx">$V$</span>。则存在 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a> <span class="mx">$B$</span> 满足 <span class="mx">$S\subseteq B\subseteq G$</span>。</p><p>同样的方法能证明每个非零<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺交换环</a>都有<a class="pn-xlink" data-xlink="def.maximal-ideal" href="def.maximal-ideal.html" title="极大理想">极大理想</a>，每个偏序集都有极大反链。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.weak-star-metrizable">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.metric-ball-basis.html">度量开球基与分离性</a> <span class="plus">+</span> <a href="prop.weak-star-net.html">弱星收敛的判据</a> <span class="plus">+</span> <a href="def.countable-choice.html">可数选择公理</a> <span class="plus">+</span> <a href="prop.finite-dimensional-subspace-closed.html">有限维子空间的闭性</a> <span class="plus">+</span> <a href="thm.hahn-banach.html">Hahn–Banach 定理</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="plus">+</span> <a href="prop.banach-hamel-uncountable.html">无限维 Banach 空间的代数基不可数</a> <span class="arrow">⟹</span> <a href="prop.weak-star-metrizable.html">全对偶空间的弱星可度量性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.weak-star-metrizable.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限坐标分离与可数加权距离</div>
+<div data-conclusion="prop.weak-star-metrizable"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E$</span> 是实或复<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>。整个<a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.html" title="连续对偶空间">连续对偶</a> <a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.html" title="连续对偶空间"><span class="mx">$E^*$</span></a> 的<a class="pn-xlink" data-xlink="def.weak-star-topology" href="def.weak-star-topology.html" title="弱*拓扑">弱星拓扑</a><a class="pn-xlink" data-xlink="def.metrizable" href="def.metrizable.html" title="可度量化空间">可度量</a>，当且仅当它<a class="pn-xlink" data-xlink="def.first-countable" href="def.first-countable.html" title="第一可数空间">第一可数</a>，也当且仅当 <span class="mx">$E$</span> 有<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">代数基</a>。若 <span class="mx">$E$</span> 是 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，这些条件等价于 <span class="mx">$E$</span> <a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">有限维</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.metrizable" href="def.metrizable.html" title="可度量化空间">可度量</a>时，由<a class="pn-xlink" data-xlink="prop.metric-ball-basis" href="prop.metric-ball-basis.html" title="度量开球基与分离性">度量开球基</a>可知<a class="pn-xlink" data-xlink="def.first-countable" href="def.first-countable.html" title="第一可数空间">第一可数</a>。反过来，取零泛函处的<a class="pn-xlink" data-xlink="def.first-countable" href="def.first-countable.html" title="第一可数空间">可数局部基</a>。由<a class="pn-xlink" data-xlink="prop.weak-star-net" href="prop.weak-star-net.html" title="弱星收敛的判据">弱星邻域判据</a>和<a class="pn-xlink" data-xlink="def.countable-choice" href="def.countable-choice.html" title="可数选择公理">可数选择</a>，给每个基<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>选一个包含在其中的有限求值条件组。把每组写成有限列表，按组号依次列出，得到<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a>个测试向量。</p><p>给定 <span class="mx">$x\in E$</span>，邻域 <span class="mx">$|f(x)|&lt;1$</span> 包含一个基邻域。设对应条件组的向量<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">张成</a> <span class="mx">$F$</span>。若 <span class="mx">$x\notin F$</span>，由<a class="pn-xlink" data-xlink="prop.finite-dimensional-subspace-closed" href="prop.finite-dimensional-subspace-closed.html" title="有限维子空间的闭性">有限维子空间的闭性</a>，<span class="mx">$d=\inf_{y\in F}\|x-y\|&gt;0$</span>。在 <span class="mx">$F+\mathbb K x$</span> 上令 <span class="mx">$u(y+tx)=t$</span>。分解唯一，且 <span class="mx">$\|y+tx\|\ge |t|d$</span>，故 <span class="mx">$u$</span> 有界。由 <a class="pn-xlink" data-xlink="thm.hahn-banach" href="thm.hahn-banach.html" title="Hahn–Banach 定理">Hahn–Banach 定理</a>延拓为 <a class="pn-xlink" data-xlink="def.dual-banach" href="def.dual-banach.html" title="连续对偶空间"><span class="mx">$f\in E^*$</span></a>，它满足该组全部零点约束，却有 <span class="mx">$f(x)=1$</span>，矛盾。因此所有测试向量张成 <span class="mx">$E$</span>。逐项舍去已由先前项张成的向量，就得到至多可数的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">代数基</a>。</p><p>反之，零空间的对偶为单点。其余情形将基列为 <span class="mx">$(x_n)_{n\ge1}$</span>，有限时允许重复。令</p><div class="mx mx-d" data-mg-linked-tex="d(f,g)=\href{def.series.html}{\sum}_{n\ge1}2^{-n}\min\{1,|\href{def.weak-star-topology.html}{(f-g)(x_n)}|\}." data-mg-part-links="[{&quot;href&quot;:&quot;def.series.html&quot;,&quot;target&quot;:&quot;def.series&quot;},{&quot;href&quot;:&quot;def.weak-star-topology.html&quot;,&quot;target&quot;:&quot;def.weak-star-topology&quot;}]">$$d(f,g)=\sum_{n\ge1}2^{-n}\min\{1,|(f-g)(x_n)|\}.$$</div><p>截断保持非负数的次可加性，故满足三角不等式。对称性显然，若距离为零，则在基上相同，因而处处相同。<a class="pn-xlink" data-xlink="thm.geometric-series" href="thm.geometric-series.html" title="几何级数">几何级数</a>给出前 <span class="mx">$N$</span> 项后的尾和至多 <span class="mx">$2^{-N}$</span>。给定半径 <span class="mx">$r&gt;0$</span>，先使尾和小于 <span class="mx">$r/2$</span>，再限制前 <span class="mx">$N$</span> 个坐标差的模都小于 <span class="mx">$r/2$</span>，就得到包含于距离球的<a class="pn-xlink" data-xlink="def.weak-star-topology" href="def.weak-star-topology.html" title="弱*拓扑">弱星邻域</a>。反向由第 <span class="mx">$n$</span> 项可知每个基向量处的求值对该距离<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>，任一向量的求值是有限个此类求值的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性组合</a>，故也连续。两种拓扑相同。</p><p>若 <span class="mx">$E$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>，由<a class="pn-xlink" data-xlink="prop.banach-hamel-uncountable" href="prop.banach-hamel-uncountable.html" title="无限维 Banach 空间的代数基不可数">无限维 Banach 空间的代数基不可数</a>，至多可数的基只能是有限基。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.banach-hamel-uncountable">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.linear-span.html">线性张成</a> <span class="plus">+</span> <a href="def.banach-space.html">Banach 空间</a> <span class="plus">+</span> <a href="thm.baire.html">Baire 纲定理</a> <span class="plus">+</span> <a href="prop.finite-dimensional-subspace-closed.html">有限维子空间的闭性</a> <span class="arrow">⟹</span> <a href="prop.banach-hamel-uncountable.html">无限维 Banach 空间的代数基不可数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.banach-hamel-uncountable.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将可数张成写成无处稠密闭集的并</div>
+<div data-conclusion="prop.banach-hamel-uncountable"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.vector-space-dimension" href="def.vector-space-dimension.html" title="向量空间的维数">无限维</a>实或复 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a> <span class="mx">$E$</span> 的任一 <a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">Hamel 基</a>都<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">不可数</a>。</p></div></div>
+  <div class="proof"><p>若基能列为 <span class="mx">$e_1,e_2,\ldots$</span>，令 <span class="mx">$F_n$</span> 为前 <span class="mx">$n$</span> 项的<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">张成空间</a>。由 <a class="pn-xlink" data-xlink="prop.finite-dimensional-subspace-closed" href="prop.finite-dimensional-subspace-closed.html" title="有限维子空间的闭性">有限维子空间的闭性</a>，每个 <span class="mx">$F_n$</span> 都闭。它是真<a class="pn-xlink" data-xlink="def.subspace" href="def.subspace.html" title="子空间">子空间</a>，若含<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a>，平移后含原点的开球，再缩放便得整个 <span class="mx">$E$</span>，矛盾。故各 <span class="mx">$F_n$</span> <a class="pn-xlink" data-xlink="def.nowhere-dense" href="def.nowhere-dense.html" title="无处稠密">无处稠密</a>。<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">代数基</a>只作有限和，故 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$E=\bigcup_n F_n$</span></a>，违反完备度量空间的 <a class="pn-xlink" data-xlink="thm.baire" href="thm.baire.html" title="Baire 纲定理">Baire 纲定理</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.character-table-rows">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.character-class-function.html">特征标的共轭不变性</a> <span class="plus">+</span> <a href="thm.character-orthogonality.html">不可约特征标的正交性</a> <span class="plus">+</span> <a href="def.character-inner-product.html">特征标配对</a> <span class="arrow">⟹</span> <a href="prop.character-table-rows.html">特征标表的加权行正交关系</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.character-table-rows.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先把对群元素的求和按共轭类合并</div>
+<div data-conclusion="prop.character-table-rows"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 为有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.algebraically-closed" href="def.algebraically-closed.html" title="代数闭域">代数闭域</a>且<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">群阶</a>（群的元素个数）在其中可逆。下式中的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>均取其在 <span class="mx">$F$</span> 中的像。令 <span class="mx">$g_j$</span> 代表<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭类</a> <span class="mx">$C_j$</span>。对不同同构类的<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约表示</a>取代表，记其<a class="pn-xlink" data-xlink="def.group-character" href="def.group-character.html" title="群特征标">特征标</a>为 <a class="pn-xlink" data-xlink="def.group-character" href="def.group-character.html" title="群特征标"><span class="mx">$\chi_i$</span></a>，则</p><div class="mx mx-d" data-mg-linked-tex="\sum_j \href{def.orbit.html}{|C_j|}\href{def.group-character.html}{\chi_i(g_j)}\href{def.group-character.html}{\chi_k(g_j^{-1})}=|G|\delta_{ik}." data-mg-part-links="[{&quot;href&quot;:&quot;def.orbit.html&quot;,&quot;target&quot;:&quot;def.orbit&quot;},{&quot;href&quot;:&quot;def.group-character.html&quot;,&quot;target&quot;:&quot;def.group-character&quot;},{&quot;href&quot;:&quot;def.group-character.html&quot;,&quot;target&quot;:&quot;def.group-character&quot;}]">$$\sum_j |C_j|\chi_i(g_j)\chi_k(g_j^{-1})=|G|\delta_{ik}.$$</div><p>特别地，<a class="pn-xlink" data-xlink="def.character-table" href="def.character-table.html" title="特征标表">特征标表</a>的行<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="prop.character-class-function" href="prop.character-class-function.html" title="特征标的共轭不变性">群特征标是类函数</a>。若 <span class="mx">$g=h g_jh^{-1}$</span>，则 <span class="mx">$g^{-1}=h g_j^{-1}h^{-1}$</span>，所以<a class="pn-xlink" data-xlink="def.character-inner-product" href="def.character-inner-product.html" title="特征标配对">配对</a>中对应的乘积在整个<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭类</a> <span class="mx">$C_j$</span> 上恒定。每类取一个代表，乘以这一类的大小，便得到<a class="pn-xlink" data-xlink="thm.character-orthogonality" href="thm.character-orthogonality.html" title="不可约特征标的正交性">不可约特征标的正交性</a>公式乘以 <span class="mx">$|G|$</span> 后的形式。</p><p>若各行以系数 <span class="mx">$a_i$</span> <a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">线性组合</a>为零，就有 <span class="mx">$\sum_i a_i\chi_i(g_j)=0$</span> 对每个 <span class="mx">$j$</span> 成立。乘以 <span class="mx">$|C_j|\chi_k(g_j^{-1})$</span>，对 <span class="mx">$j$</span> 求和，左端为 <span class="mx">$|G|a_k$</span>。因为 <span class="mx">$|G|$</span> 在 <span class="mx">$F$</span> 中可逆，每个 <span class="mx">$a_k$</span> 都为零。</p></div>
+  <div class="edge-note"><p>设 <span class="mx">$G$</span> 为有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.algebraically-closed" href="def.algebraically-closed.html" title="代数闭域">代数闭域</a>且<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">群阶</a>（群的元素个数）在其中可逆。下式中的<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>均取其在 <span class="mx">$F$</span> 中的像。令 <span class="mx">$g_j$</span> 代表<a class="pn-xlink" data-xlink="def.orbit" href="def.orbit.html" title="轨道">共轭类</a> <span class="mx">$C_j$</span>。对不同同构类的<a class="pn-xlink" data-xlink="def.irreducible-representation" href="def.irreducible-representation.html" title="不可约表示">不可约表示</a>取代表，记其特征标为 <span class="mx">$\chi_i$</span>，则</p><div class="mx mx-d" data-mg-linked-tex="\sum_j \href{def.orbit.html}{|C_j|}\href{def.group-character.html}{\chi_i(g_j)}\href{def.group-character.html}{\chi_k(g_j^{-1})}=|G|\delta_{ik}." data-mg-part-links="[{&quot;href&quot;:&quot;def.orbit.html&quot;,&quot;target&quot;:&quot;def.orbit&quot;},{&quot;href&quot;:&quot;def.group-character.html&quot;,&quot;target&quot;:&quot;def.group-character&quot;},{&quot;href&quot;:&quot;def.group-character.html&quot;,&quot;target&quot;:&quot;def.group-character&quot;}]">$$\sum_j |C_j|\chi_i(g_j)\chi_k(g_j^{-1})=|G|\delta_{ik}.$$</div><p>特别地，<a class="pn-xlink" data-xlink="def.character-table" href="def.character-table.html" title="特征标表">特征标表</a>的行线性无关。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.mg4h1-tower-degree-support">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.dimension.html">维数良定义</a> <span class="plus">+</span> <a href="thm.steinitz.html">Steinitz 交换引理</a> <span class="arrow">⟹</span> <a href="thm.tower-degree.html">有限扩张的塔式次数公式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.mg4h1-tower-degree-support.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">两层的基逐对相乘，反向限制线性无关组的长度</div>
+<div data-conclusion="thm.tower-degree"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E$</span> 是<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">域扩张</a> <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 的<a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张">中间域</a>。则 <span class="mx">$K/F$</span> 有限，当且仅当 <span class="mx">$E/F$</span> 与 <span class="mx">$K/E$</span> 都有限。此时 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$[K:F]=[K:E][E:F]$</span></a>。</p></div></div>
+  <div class="proof"><p><strong>两层有限推出整体有限。</strong> 取 <span class="mx">$E/F$</span> 的一组<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a> <span class="mx">$a_1,\ldots,a_r$</span> 与 <span class="mx">$K/E$</span> 的一组基 <span class="mx">$b_1,\ldots,b_s$</span>。任取 <span class="mx">$x\in K$</span>，写 <span class="mx">$x=\sum_j e_jb_j$</span>，其中 <span class="mx">$e_j\in E$</span>，再写 <span class="mx">$e_j=\sum_i c_{ij}a_i$</span>，其中 <span class="mx">$c_{ij}\in F$</span>。于是 <span class="mx">$x=\sum_{i,j}c_{ij}a_ib_j$</span>，所以各 <span class="mx">$a_ib_j$</span> 在 <span class="mx">$F$</span> 上<a class="pn-xlink" data-xlink="def.linear-span" href="def.linear-span.html" title="线性张成">张成</a> <span class="mx">$K$</span>。</p><p>若 <span class="mx">$\sum_{i,j}c_{ij}a_ib_j=0$</span>，其中 <span class="mx">$c_{ij}\in F$</span>，则 <span class="mx">$\sum_j\bigl(\sum_i c_{ij}a_i\bigr)b_j=0$</span>。由各 <span class="mx">$b_j$</span> 在 <span class="mx">$E$</span> 上<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>，对每个 <span class="mx">$j$</span> 都有 <span class="mx">$\sum_i c_{ij}a_i=0$</span>。再由各 <span class="mx">$a_i$</span> 在 <span class="mx">$F$</span> 上线性无关，全部 <span class="mx">$c_{ij}=0$</span>。因此这 <span class="mx">$rs$</span> 个乘积构成 <span class="mx">$K$</span> 的一组 <span class="mx">$F$</span>-基。由<a class="pn-xlink" data-xlink="thm.dimension" href="thm.dimension.html" title="维数良定义">维数良定义</a>，<span class="mx">$[K:F]=rs=[K:E][E:F]$</span>。</p><p><strong>整体有限推出两层有限。</strong> 设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$[K:F]=n&lt;\infty$</span></a>。取 <span class="mx">$E$</span> 的一组 <span class="mx">$F$</span>-基。它的任意有限<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>在 <span class="mx">$K$</span> 中仍在 <span class="mx">$F$</span> 上线性无关，由 <a class="pn-xlink" data-xlink="thm.steinitz" href="thm.steinitz.html" title="Steinitz 交换引理">Steinitz 交换引理</a>，至多含 <span class="mx">$n$</span> 个元素。因此这组基有限，即 <span class="mx">$E/F$</span> 有限。再取 <span class="mx">$K$</span> 的一组 <span class="mx">$E$</span>-基。<span class="mx">$K$</span> 的 <span class="mx">$n$</span> 元 <span class="mx">$F$</span>-基也在 <span class="mx">$E$</span> 上张成 <span class="mx">$K$</span>，故由 <a class="pn-xlink" data-xlink="thm.steinitz" href="thm.steinitz.html" title="Steinitz 交换引理">Steinitz 交换引理</a>，这组 <span class="mx">$E$</span>-基的任意有限子集同样至多含 <span class="mx">$n$</span> 个元素。因此 <span class="mx">$K/E$</span> 有限。</p></div>
+  <div class="edge-note"><p>整个扩张有限等价于塔中两层都有限，此时 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$[K:F]=[K:E][E:F]$</span></a>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">30</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.basis-unique-expansion-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.basis-unique-expansion.html">基的唯一表示判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基要求生成且线性无关。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-vector-space-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space-dimension.html">向量空间的维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>维数数的是一组基中的向量，有限维指有一组有限基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-basis-count">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两条结论分别从线性无关和生成出发，得到同一张表是基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="thm.dimension.html">维数良定义</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同一个空间可以有不同的线性无关生成集，须证明选哪组基都得到同一维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-coordinate">
+  <div class="edge-line"><span class="edge-head"><a href="def.coordinate.html">坐标</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给基指定排列顺序后，每个基向量的系数才有确定的坐标位置。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vs-dual-basis-expansion">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dual-basis-expansion.html">对偶基展开与对偶空间的维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要验证这组泛函是<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>，须证明它们线性无关且张成整个<a class="pn-xlink" data-xlink="def.dual-space" href="def.dual-space.html" title="对偶空间">对偶空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vs-annihilator-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.annihilator-dimension.html">零化子的维数与二重零化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>适配后的<a class="pn-xlink" data-xlink="def.dual-basis" href="def.dual-basis.html" title="对偶基">对偶基</a>向量中，后面一段是<a class="pn-xlink" data-xlink="def.annihilator" href="def.annihilator.html" title="零化子">零化子</a>的一组<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.19-vs-idempotent-diagonal">
+  <div class="edge-line"><span class="edge-head"><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把像与核各自的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>依次拼接，作为表示算子的基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-isomorphism-dimension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.isomorphism-dimension.html">同构的维数判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>选择两组<a class="pn-xlink" data-xlink="def.equinumerous" href="def.equinumerous.html" title="等势">等势</a>的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>，将基向量逐一配对并线性延拓。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-linear-extension-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.linear-extension-basis.html">由基上的值确定线性映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个向量有唯一的有限<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>展开，所以只需指定基向量的像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-det-exists-unique">
+  <div class="edge-line"><span class="edge-head"><a href="thm.det-exists-unique.html">行列式的存在唯一性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用有序基展开每个变元，规范化条件指定该基按原次序代入时的值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-polynomial-quotient-basis">
+  <div class="edge-line"><span class="edge-head"><a href="prop.polynomial-quotient-basis.html">多项式商环的余式基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>低次幂的剩余类线性无关且张成整个商空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-def-diagonalizable">
+  <div class="edge-line"><span class="edge-head"><a href="def.diagonalizable.html">可对角化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>须组成整个空间的一组基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-orthogonality">
+  <div class="edge-line"><span class="edge-head"><a href="def.orthonormal-basis-algebraic.html">代数标准正交基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标准正交基还须张成整个空间。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-orthonormal-coordinates">
+  <div class="edge-line"><span class="edge-head"><a href="prop.orthonormal-coordinates.html">标准正交组的坐标与范数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标准正交组线性无关，因而是它所张成空间的一组基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-symmetric-monomials">
+  <div class="edge-line"><span class="edge-head"><a href="prop.symmetric-monomials.html">对称幂的单项式基与维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原空间的一组基决定各次<a class="pn-xlink" data-xlink="def.symmetric-power" href="def.symmetric-power.html" title="对称幂">对称幂</a>的单项式基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-exterior-basis-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.exterior-basis-vs.html">外幂的基与维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基向量按严格递增的指标取外积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tensor-vs-basis-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-vs-basis.html">纯张量映射的双线性与张量积维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>维数由基的基数给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bilinear-tensor">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-product-vs.html">张量积（向量空间）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两组基的指标对用来标记形式基向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-vs-vectorbundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle.html">向量丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每根纤维是 <span class="mx">$\mathbb K$</span> 上的 <span class="mx">$k$</span> 维<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，秩就是基的元素个数，转移函数取值于 <span class="mx">$\operatorname{GL}(k,\mathbb K)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.frame-bundle-uses-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.frame-bundle.html">帧丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>帧是纤维的有序基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-weak-star-metrizable-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.weak-star-metrizable.html">全对偶空间的弱星可度量性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">代数基</a>只允许有限线性组合，不能用稠密张成替代。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fa48-norm-equiv-finite-dim-vs">
+  <div class="edge-line"><span class="edge-head"><a href="thm.norm-equiv-finite-dim.html">有限维范数等价</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>坐标取自选定的基，每个向量按这组基展开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.banach-hamel-uncountable-vs">
+  <div class="edge-line"><span class="edge-head"><a href="prop.banach-hamel-uncountable.html">无限维 Banach 空间的代数基不可数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">代数基</a>只允许有限线性组合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.c04-orient-basis">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space-orientation.html">向量空间的定向</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正维时对有序基作比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.110-vs-thm-character-basis">
+  <div class="edge-line"><span class="edge-head"><a href="thm.character-basis.html">不可约特征标是类函数空间的基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论要求不可约特征标同时线性无关并生成<a class="pn-xlink" data-xlink="def.class-function" href="def.class-function.html" title="类函数">类函数</a>空间，因而是一组基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.basis-vs">
+  <div class="edge-line"><span class="edge-head"><a href="thm.vsbasis.html">基扩充定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「每个向量空间有基」中的「基」由线性无关与生成两个概念定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mg4h1-9d7f8fc64729a3006a1d">
+  <div class="edge-line"><span class="edge-head"><a href="thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>将生成元从零次幂开始的连续幂取作<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>，就能用基的大小计算维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q26-r2-section-basis">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-bundle-section.html">丛的连续截面</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续标架在每根纤维上给出一组基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vs-for-quaternion-algebra">
+  <div class="edge-line"><span class="edge-head"><a href="def.quaternion-algebra.html">广义四元数代数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指定的四个基元保证每个四元数都有唯一的坐标展开。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.q05-basis-span">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-span.html">线性张成</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基必须生成整个<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q05-basis-independent">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-independence.html">线性无关</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基必须是线性无关集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.field.html">域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「设 <span class="mx">$K$</span> 是域，<span class="mx">$V$</span> 是 <span class="mx">$K$</span> 上的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>」—— 向量空间的<strong>系数</strong>取自一个域。（取 <span class="mx">$K = \mathbb{R}$</span> 就是最常用的实向量空间。）</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.vectorspace-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基、<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>和张成均以<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>及其线性组合为基础。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.subset-vs">
+  <div class="edge-line"><span class="edge-head"><a href="def.subset.html">子集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>、生成和基都是对<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$S$</span> 定义的。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., §§2A–2B（原书为实、复数域上的有限向量表；这里的集合与任意域表述采用有限支撑定义）</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">向量空间为什么一定有基</span><span class="also">也看 <a href="thm.vsbasis.html">基扩充定理</a>、<a href="lem.zorn.html">Zorn 引理</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">22 个</span></h2><ul class="sibs"><li><a href="def.vector-space.html">向量空间</a><span class="lay">layer 8</span></li><li><a href="def.linear-independence.html">线性无关</a><span class="lay">layer 9</span></li><li><a href="def.linear-span.html">线性张成</a><span class="lay">layer 9</span></li><li><a href="def.subspace.html">子空间</a><span class="lay">layer 9</span></li><li><a href="prop.independence-finite-character.html">线性无关集族具有有限特征</a><span class="lay">layer 10</span></li><li><a href="def.coordinate.html">坐标</a><span class="lay">layer 11</span></li><li><a href="def.vector-space-dimension.html">向量空间的维数</a><span class="lay">layer 11</span></li><li><a href="def.vector-space-orientation.html">向量空间的定向</a><span class="lay">layer 11</span></li><li><a href="prop.vector-scalar-laws.html">零标量、零向量与非零数乘</a><span class="lay">layer 18</span></li><li><a href="prop.basis-unique-expansion.html">基的唯一表示判据</a><span class="lay">layer 19</span></li><li><a href="prop.subspace-criterion.html">子空间判据</a><span class="lay">layer 19</span></li><li><a href="thm.steinitz.html">Steinitz 交换引理</a><span class="lay">layer 19</span></li><li><a href="thm.vsbasis.html">基扩充定理</a><span class="lay">layer 19</span></li><li><a href="cor.subspace-chain-union.html">子空间链的并</a><span class="lay">layer 20</span></li><li><a href="def.conjugate-vector-space.html">共轭向量空间</a><span class="lay">layer 20</span></li><li><a href="lem.infinite-field-finite-subspace-union.html">无限域上有限个真子空间不能覆盖全空间</a><span class="lay">layer 20</span></li><li><a href="prop.coordinate-isomorphism.html">坐标同构</a><span class="lay">layer 20</span></li><li><a href="prop.finite-dimensional-basis-count.html">有限维空间中按个数判定基</a><span class="lay">layer 20</span></li><li><a href="prop.subspace-intersection-span.html">子空间的交与张成</a><span class="lay">layer 20</span></li><li><a href="thm.dimension.html">维数良定义</a><span class="lay">layer 20</span></li><li><a href="prop.vector-space-orientation-top-form.html">顶次余向量与定向</a><span class="lay">layer 28</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.vs">在星图里打开「代数基」</a>　·　
+      <a href="../browse/algebra.vectorspace.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.vs.md">Markdown 原文</a>　·　
+      <a href="def.vs.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.vs</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

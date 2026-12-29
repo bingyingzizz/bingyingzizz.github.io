@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>离散族局部有限 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：离散族 ⟹ 局部有限族。每点都有至多遇到一个成员的开邻域，它当然只遇到有限多个成员。反向不成立，实线上两个不同但相交的开区间构成有限族，在交集内每一点的所有邻域都遇到两个成员。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/dep.pcp-discrete-lf.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解</a><span class="sep">›</span><span aria-current="page">dep.pcp-discrete-lf</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>dep.pcp-discrete-lf</code></p>
+  <h1>离散族局部有限</h1>
+  <p class="pf-rel big"><a href="../nodes/def.discrete-family.html">离散族</a> <span class="op">⟹</span> <a href="../nodes/def.locally-finite-family.html">局部有限族</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.discrete-family.html">离散族</a> <span class="an-en" lang="en">Discrete Family of Sets</span> <code>def.discrete-family</code>
+  <div class="an-stm"><p><span class="mx">$X$</span> 的一族<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$\mathcal{A} = \{ A_{s} \}_{s \in S}$</span> 叫<strong>离散的</strong>，如果每个点都有<strong><a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a></strong>至多与<strong>一个</strong>成员相交：对每个 <span class="mx">$x \in X$</span> 都存在<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U \ni x$</span>，使</p><div class="mx mx-d" data-mg-linked-tex="\href{../nodes/def.cardinal.html}{\#}\{\, s \in S : \href{../nodes/def.union-inter.html}{U \cap A_{s}} \ne \emptyset \,\} \le 1." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.cardinal.html&quot;,&quot;target&quot;:&quot;def.cardinal&quot;},{&quot;href&quot;:&quot;../nodes/def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$$\#\{\, s \in S : U \cap A_{s} \ne \emptyset \,\} \le 1.$$</div><p>例如实线上的<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>单点族是离散族，每个半径小于 <span class="mx">$1/2$</span> 的开区间至多遇到一个整数。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.locally-finite-family.html">局部有限族</a> <span class="an-en" lang="en">Locally Finite Family</span> <code>def.locally-finite-family</code>
+  <div class="an-stm"><div data-conclusion="def.locally-finite-family"><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$\mathcal{A} = \{ A_{s} \}_{s \in S}$</span> 是 <span class="mx">$X$</span> 的一族<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。<span class="mx">$\mathcal{A}$</span> 叫<strong>局部有限的</strong>，如果每个点都有<strong><a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a></strong>只与<strong><a class="pn-xlink" data-xlink="def.finite-set" href="../nodes/def.finite-set.html" title="有限集与无限集">有限多个</a></strong>成员相交：对每个 <span class="mx">$x \in X$</span> 都存在<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U \ni x$</span>，使</p><div class="mx mx-d" data-mg-linked-tex="\{\, s \in S : \href{../nodes/def.union-inter.html}{U \cap A_{s}} \ne \emptyset \,\}\ \href{../nodes/def.finite-set.html}{\text{finite}}." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.union-inter.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;},{&quot;href&quot;:&quot;../nodes/def.finite-set.html&quot;,&quot;target&quot;:&quot;def.finite-set&quot;}]">$$\{\, s \in S : U \cap A_{s} \ne \emptyset \,\}\ \text{finite}.$$</div><p>若只要求每个点属于有限多个成员，则得到 <a class="pn-xlink" data-xlink="def.point-finite-family" href="../nodes/def.point-finite-family.html" title="点有限族">点有限族</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="def.locally-finite-family"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$X$</span> be a <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.en.html" title="topology">topological space</a> and <span class="mx">$\mathcal{A} = \{ A_{s} \}_{s \in S}$</span> a family of subsets of <span class="mx">$X$</span>. We call <span class="mx">$\mathcal{A}$</span> <strong>locally finite</strong> if every point has an <strong>open neighborhood</strong> meeting only <strong>finitely many</strong> members: for every <span class="mx">$x \in X$</span> there is an open set <span class="mx">$U \ni x$</span> such that</p><div class="mx mx-d" data-mg-linked-tex="\{\, s \in S : \href{../nodes/def.union-inter.en.html}{U \cap A_{s}} \ne \emptyset \,\}\ \href{../nodes/def.finite-set.en.html}{\text{finite}}." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.union-inter.en.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;},{&quot;href&quot;:&quot;../nodes/def.finite-set.en.html&quot;,&quot;target&quot;:&quot;def.finite-set&quot;}]">$$\{\, s \in S : U \cap A_{s} \ne \emptyset \,\}\ \text{finite}.$$</div><p>Requiring only that each point belong to finitely many members gives <a class="pn-xlink" data-xlink="def.point-finite-family" href="../nodes/def.point-finite-family.en.html" title="Point-finite family">Point-finite family</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Discrete families are locally finite</h3><div class="proof" lang="en"><p>Each point has an <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">open neighborhood</a> meeting at most one member, and hence meeting only finitely many members. The converse fails: two distinct <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.en.html" title="interval">open intervals</a> that <a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.en.html" title="union and intersection">intersect</a> on the real line form a <a class="pn-xlink" data-xlink="def.finite-set" href="../nodes/def.finite-set.en.html" title="Finite and infinite sets">finite</a> family, but every <a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.en.html" title="Neighborhoods and neighborhood bases">neighborhood</a> of a point in their <a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.en.html" title="union and intersection">intersection</a> meets both members.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>每点都有至多遇到一个成员的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>，它当然只遇到有限多个成员。反向不成立，实线上两个不同但<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">相交</a>的开区间构成有限族，在<a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.html" title="并集与交集">交集</a>内每一点的所有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都遇到两个成员。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.pcp-discrete-lf">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.locally-finite-family.html#e-dep.pcp-discrete-lf">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.pcp-discrete-lf.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

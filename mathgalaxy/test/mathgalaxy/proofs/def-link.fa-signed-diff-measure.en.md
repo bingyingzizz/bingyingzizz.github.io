@@ -1,0 +1,7 @@
+# def-link.fa-signed-diff-measure · definition · draft translation
+
+def.measure used by prop.measure-difference-signed
+
+Both terms are positive measures.
+
+[Chinese original](./def-link.fa-signed-diff-measure.md)

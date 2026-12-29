@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>取第一个被移向左侧的元素 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：良序集 + 序同构 + 良序初始段 ⟹ 良序的初始段引理。真初始段的形式。 设 I 是真初始段，取 a 为非空集 L∖ I 的最小元。若 x≺ a ，由 a 的最小性得 x∈ I 。反之设 x∈ I 。若 a≼ x ，则 a=x 或 a≺ x ，两种情形都推出 a∈ I ，矛盾。由…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.wellorder-initial-segment.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/order.structure.html#proofs">序结构</a><span class="sep">›</span><span aria-current="page">imp.wellorder-initial-segment</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.wellorder-initial-segment</code></p>
+  <h1>取第一个被移向左侧的元素</h1>
+  <p class="pf-rel big"><a href="../nodes/def.wellorder.html">良序集</a> <span class="op">+</span> <a href="../nodes/def.order-iso.html">序同构</a> <span class="op">+</span> <a href="../nodes/def.initial-segment.html">良序初始段</a> <span class="op">⟹</span> <a href="../nodes/lem.wellorder-initial-segment.html">良序的初始段引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.wellorder.html">良序集</a> <span class="an-en" lang="en">Well-order</span> <code>def.wellorder</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.total-order" href="../nodes/def.total-order.html" title="全序集">全序集</a> <span class="mx">$(W,\preceq)$</span> 是<strong>良序集</strong>，如果每个非空<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>都有最小元，即</p><div class="mx mx-d">$$\forall A\subseteq W\ (A\ne\emptyset\implies\exists a\in A\ \forall x\in A,\ a\preceq x).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.order-iso.html">序同构</a> <span class="an-en" lang="en">Order isomorphism</span> <code>def.order-iso</code>
+  <div class="an-stm"><p>设 <span class="mx">$(A,\preceq)$</span> 与 <span class="mx">$(B,\sqsubseteq)$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>。<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a> <span class="mx">$f : A \to B$</span> 称为<strong>序同构</strong>，当且仅当</p><div class="mx mx-d">$$\forall a, b \in A\; ( a \preceq b \iff f(a) \sqsubseteq f(b) )$$</div><p>即 <span class="mx">$f$</span> 与 <span class="mx">$f^{-1}$</span> <strong>都<a class="pn-xlink" data-xlink="def.order-preserving" href="../nodes/def.order-preserving.html" title="保序映射">保序</a></strong>。此时称 <span class="mx">$A$</span> 与 <span class="mx">$B$</span> <strong>序同构</strong>，记 <span class="mx">$A \cong B$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.initial-segment.html">良序初始段</a> <span class="an-en" lang="en">Initial segments of well-ordered sets</span> <code>def.initial-segment</code>
+  <div class="an-stm"><p>设 <span class="mx">$(L,\preceq)$</span> 是<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">良序集</a>，<span class="mx">$\prec$</span> 是相应的<a class="pn-xlink" data-xlink="def.strict-order" href="../nodes/def.strict-order.html" title="严格偏序">严格序</a>。若<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$I\subseteq L$</span> 满足：对任意 <span class="mx">$x,y\in L$</span>，<span class="mx">$x\prec y$</span> 且 <span class="mx">$y\in I$</span> 蕴含 <span class="mx">$x\in I$</span>，就称 <span class="mx">$I$</span> 为<strong>初始段</strong>（带限制的序）。若 <span class="mx">$I\ne L$</span>，则称为<strong>真初始段</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.wellorder-initial-segment.html">良序的初始段引理</a> <span class="an-en" lang="en">Initial-segment lemma for well-orders</span> <code>lem.wellorder-initial-segment</code>
+  <div class="an-stm"><div data-conclusion="lem.wellorder-initial-segment"><div lang="zh-CN"><p>设 <span class="mx">$(L,\preceq)$</span> 是<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">良序集</a>，<span class="mx">$\prec$</span> 是相应的<a class="pn-xlink" data-xlink="def.strict-order" href="../nodes/def.strict-order.html" title="严格偏序">严格序</a>。</p><ol><li value="1">每个<a class="pn-xlink" data-xlink="def.initial-segment" href="../nodes/def.initial-segment.html" title="良序初始段">真初始段</a> <span class="mx">$I\subset L$</span> 都形如 <span class="mx">$L_{&lt;a}=\{x\in L:x\prec a\}$</span>，其中 <span class="mx">$a$</span> 是 <span class="mx">$L\setminus I$</span> 的最小元。</li><li value="2"><span class="mx">$L$</span> 不与它的任何真初始段<a class="pn-xlink" data-xlink="def.order-iso" href="../nodes/def.order-iso.html" title="序同构">序同构</a>。</li></ol></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.wellorder-initial-segment"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$(L,\preceq)$</span> be a well-ordered set with corresponding strict order <span class="mx">$\prec$</span>.</p><ol><li value="1">Every proper initial segment <span class="mx">$I\subset L$</span> has the form <span class="mx">$L_{&lt;a}=\{x\in L:x\prec a\}$</span>, where <span class="mx">$a$</span> is the least element of <span class="mx">$L\setminus I$</span>.</li><li value="2"><span class="mx">$L$</span> is not order-isomorphic to any of its proper initial segments.</li></ol></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Choose the first element moved to the left</h3><div class="proof" lang="en"><p><strong>Form of a proper initial segment.</strong> Let <span class="mx">$I$</span> be a proper initial segment and take <span class="mx">$a$</span> to be the least element of the nonempty set <span class="mx">$L\setminus I$</span>. If <span class="mx">$x\prec a$</span>, minimality of <span class="mx">$a$</span> gives <span class="mx">$x\in I$</span>. Conversely, suppose <span class="mx">$x\in I$</span>. If <span class="mx">$a\preceq x$</span>, then <span class="mx">$a=x$</span> or <span class="mx">$a\prec x$</span>; both cases imply <span class="mx">$a\in I$</span>, a contradiction. Comparability gives <span class="mx">$x\prec a$</span>. Hence <span class="mx">$I=L_{&lt;a}$</span>.</p><p><strong>Nonexistence of an order isomorphism.</strong> If there is an order isomorphism <span class="mx">$h:L\to L_{&lt;a}$</span>, then <span class="mx">$h(a)\prec a$</span>. By well-ordering, the set <span class="mx">$\{x\in L:h(x)\prec x\}$</span> has a least element <span class="mx">$b$</span>. By <span class="mx">$h(b)\prec b$</span> and strict order preservation, <span class="mx">$h(h(b))\prec h(b)$</span>. Thus <span class="mx">$h(b)$</span> also belongs to that set but is smaller than <span class="mx">$b$</span>, a contradiction.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.initial-segment" href="../nodes/def.initial-segment.html" title="良序初始段">真初始段</a>的形式。</strong> 设 <span class="mx">$I$</span> 是真初始段，取 <span class="mx">$a$</span> 为非空集 <span class="mx">$L\setminus I$</span> 的最小元。若 <span class="mx">$x\prec a$</span>，由 <span class="mx">$a$</span> 的最小性得 <span class="mx">$x\in I$</span>。反之设 <span class="mx">$x\in I$</span>。若 <span class="mx">$a\preceq x$</span>，则 <span class="mx">$a=x$</span> 或 <span class="mx">$a\prec x$</span>，两种情形都推出 <span class="mx">$a\in I$</span>，矛盾。由<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">可比性</a>得 <span class="mx">$x\prec a$</span>。因此 <span class="mx">$I=L_{&lt;a}$</span>。</p><p><strong>不存在<a class="pn-xlink" data-xlink="def.order-iso" href="../nodes/def.order-iso.html" title="序同构">序同构</a>。</strong> 若有序同构 <span class="mx">$h:L\to L_{&lt;a}$</span>，则 <span class="mx">$h(a)\prec a$</span>。由<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">良序性</a>，集合 <span class="mx">$\{x\in L:h(x)\prec x\}$</span> 有最小元 <span class="mx">$b$</span>。由 <span class="mx">$h(b)\prec b$</span> 和<a class="pn-xlink" data-xlink="def.order-preserving" href="../nodes/def.order-preserving.html" title="保序映射">严格保序性</a>，<span class="mx">$h(h(b))\prec h(b)$</span>。于是 <span class="mx">$h(b)$</span> 也属于该集合却比 <span class="mx">$b$</span> 小，矛盾。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.wellorder-initial-segment">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.wellorder-initial-segment.html#e-imp.wellorder-initial-segment">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/order.structure.html#proofs">序结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.wellorder-initial-segment.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

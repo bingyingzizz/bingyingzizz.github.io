@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>\operatorname{ord}_{n}(a) \mid \varphi(n)（the order divides the totient） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 n≥1 为整数， a 为整数且 gcd(a, n) = 1 。则模阶存在，且 ordn(a) mid φ(n) 。 这里 ordn(a) 是幂序列的最小正周期， φ(n) 是单位群的阶。循环子群的阶与周期的关系见 prop.cyclic-model。取 φ(n) 为周期的倍数即得 a^φ(n)≡1pmod n… · English: the order divides the totient">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.order-divides-phi.html">
+<link rel="alternate" type="text/markdown" href="thm.order-divides-phi.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.order-divides-phi.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.order-divides-phi.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.order-divides-phi.html">
+<link rel="alternate" hreflang="x-default" href="thm.order-divides-phi.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="\operatorname{ord}_{n}(a) \mid \varphi(n)（the order divides the totient） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 n≥1 为整数， a 为整数且 gcd(a, n) = 1 。则模阶存在，且 ordn(a) mid φ(n) 。 这里 ordn(a) 是幂序列的最小正周期， φ(n) 是单位群的阶。循环子群的阶与周期的关系见 prop.cyclic-model。取 φ(n) 为周期的倍数即得 a^φ(n)≡1pmod n… · English: the order divides the totient">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.order-divides-phi.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#6E8B3D">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.order-divides-phi.html#concept","name":"阶整除 Euler 函数","alternateName":"the order divides the totient","description":"设 n≥1 为整数， a 为整数且 gcd(a, n) = 1 。则模阶存在，且 ordn(a) mid φ(n) 。 这里 ordn(a) 是幂序列的最小正周期， φ(n) 是单位群的阶。循环子群的阶与周期的关系见 prop.cyclic-model。取 φ(n) 为周期的倍数即得 a^φ(n)≡1pmod n…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.order-divides-phi.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"数论, 原根, 定理"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number"},{"@type":"ListItem","position":3,"name":"二次剩余与原根","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.quadratic.html"},{"@type":"ListItem","position":4,"name":"阶整除 Euler 函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.order-divides-phi.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#6E8B3D">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#number">数论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/number.quadratic.html">二次剩余与原根</a><span class="sep">›</span><span aria-current="page">阶整除 Euler 函数</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.order-divides-phi.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>阶整除 Euler 函数<span class="en" lang="en">the order divides the totient</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.order-divides-phi">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.order-divides-phi.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full"><span class="mx">$\operatorname{ord}_{n}(a) \mid \varphi(n)$</span></p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 20</li><li>数论</li><li>二次剩余与原根</li></ul>
+    <p class="idline"><code>thm.order-divides-phi</code> · 数论 · 原根 · 定理</p>
+    <p class="aka"><span class="aka-k">又称</span>阶整除 φ(n)<span class="aka-s">·</span>阶整除群阶</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$n\ge1$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>，<span class="mx">$a$</span> 为整数且 <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数"><span class="mx">$\gcd(a, n) = 1$</span></a>。则模阶存在，且 <span class="mx" data-mg-linked-tex="\href{def.order-mod-n.html}{\operatorname{ord}_{n}(a)} \mid \href{def.euler-phi.html}{\varphi(n)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.order-mod-n.html&quot;,&quot;target&quot;:&quot;def.order-mod-n&quot;},{&quot;href&quot;:&quot;def.euler-phi.html&quot;,&quot;target&quot;:&quot;def.euler-phi&quot;}]">$\operatorname{ord}_{n}(a) \mid \varphi(n)$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.order-mod-n.html">模 n 的阶</a></section>
+<section class="sec notes"><h2>说明</h2><p>这里 <a class="pn-xlink" data-xlink="def.order-mod-n" href="def.order-mod-n.html" title="模 n 的阶"><span class="mx">$\operatorname{ord}_{n}(a)$</span></a> 是幂序列的最小正周期，<a class="pn-xlink" data-xlink="def.euler-phi" href="def.euler-phi.html" title="Euler 函数"><span class="mx">$\varphi(n)$</span></a> 是单位群的阶。循环<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>的阶与周期的关系见 <a class="pn-xlink" data-xlink="prop.cyclic-model" href="prop.cyclic-model.html" title="循环子群与元素的阶">循环子群与元素的阶</a>。取 <span class="mx">$\varphi(n)$</span> 为周期的<a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除">倍数</a>即得 <a class="pn-xlink" data-xlink="thm.euler-theorem" href="thm.euler-theorem.html" title="Euler 定理"><span class="mx">$a^{\varphi(n)}\equiv1\pmod n$</span></a>，见 <a class="pn-xlink" data-xlink="thm.euler-theorem" href="thm.euler-theorem.html" title="Euler 定理">Euler 定理</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$n\ge1$</span> be an integer and <span class="mx">$a$</span> an integer with <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.en.html" title="greatest common divisor"><span class="mx">$\gcd(a, n) = 1$</span></a>. Then the modular order exists and <span class="mx" data-mg-linked-tex="\href{def.order-mod-n.en.html}{\operatorname{ord}_{n}(a)} \mid \href{def.euler-phi.en.html}{\varphi(n)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.order-mod-n.en.html&quot;,&quot;target&quot;:&quot;def.order-mod-n&quot;},{&quot;href&quot;:&quot;def.euler-phi.en.html&quot;,&quot;target&quot;:&quot;def.euler-phi&quot;}]">$\operatorname{ord}_{n}(a) \mid \varphi(n)$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>Here <a class="pn-xlink" data-xlink="def.order-mod-n" href="def.order-mod-n.en.html" title="multiplicative order modulo n"><span class="mx">$\operatorname{ord}_{n}(a)$</span></a> is the least positive period of the power sequence, and <a class="pn-xlink" data-xlink="def.euler-phi" href="def.euler-phi.en.html" title="Euler totient function"><span class="mx">$\varphi(n)$</span></a> is the order of the unit group. For the relation between the order of a cyclic <a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.en.html" title="subgroup">subgroup</a> and the period, see <a class="pn-xlink" data-xlink="prop.cyclic-model" href="prop.cyclic-model.en.html" title="Cyclic subgroups and orders of elements">Cyclic subgroups and orders of elements</a>. Taking <span class="mx">$\varphi(n)$</span> as a <a class="pn-xlink" data-xlink="def.divides" href="def.divides.en.html" title="divisibility">multiple</a> of the period gives <a class="pn-xlink" data-xlink="thm.euler-theorem" href="thm.euler-theorem.en.html" title="Euler theorem"><span class="mx">$a^{\varphi(n)}\equiv1\pmod n$</span></a>. See <a class="pn-xlink" data-xlink="thm.euler-theorem" href="thm.euler-theorem.en.html" title="Euler theorem">Euler theorem</a>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.nt-order-phi">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lagrange.html">Lagrange 定理</a>、<a href="prop.zmodn-units.html">剩余类环的单位群</a>、<a href="prop.cyclic-model.html">循环子群与元素的阶</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.nt-order-phi.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限单位群的循环子群与 Lagrange 定理</div>
+<div data-conclusion="thm.order-divides-phi"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$n\ge1$</span> 为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>，<span class="mx">$a$</span> 为整数且 <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数"><span class="mx">$\gcd(a, n) = 1$</span></a>。则模阶存在，且 <span class="mx" data-mg-linked-tex="\href{def.order-mod-n.html}{\operatorname{ord}_{n}(a)} \mid \href{def.euler-phi.html}{\varphi(n)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.order-mod-n.html&quot;,&quot;target&quot;:&quot;def.order-mod-n&quot;},{&quot;href&quot;:&quot;def.euler-phi.html&quot;,&quot;target&quot;:&quot;def.euler-phi&quot;}]">$\operatorname{ord}_{n}(a) \mid \varphi(n)$</span>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.zmodn-units" href="prop.zmodn-units.html" title="剩余类环的单位群">剩余类环的单位群</a>，<a class="pn-xlink" data-xlink="prop.zmodn-units" href="prop.zmodn-units.html" title="剩余类环的单位群"><span class="mx">$G=(\mathbb Z/n\mathbb Z)^\times$</span></a> 是含 <a class="pn-xlink" data-xlink="def.euler-phi" href="def.euler-phi.html" title="Euler 函数"><span class="mx">$\varphi(n)$</span></a> 个元素的<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">有限群</a>，且 <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.html" title="最大公因数"><span class="mx">$\gcd(a,n)=1$</span></a> 保证 <span class="mx">$[a]\in G$</span>。若 <span class="mx">$n=1$</span>，<span class="mx">$G$</span> 为平凡群，<a class="pn-xlink" data-xlink="def.order-mod-n" href="def.order-mod-n.html" title="模 n 的阶"><span class="mx">$\operatorname{ord}_1(a)=\varphi(1)=1$</span></a>。</p><p>若 <span class="mx">$n\ge2$</span>，<span class="mx">$G$</span> 有限，故 <span class="mx">$[a]$</span> 的两个不同的非负次幂相等；乘较低次幂的<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">逆元</a>，得到某个正次幂为<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">单位元</a>。最小这样的正指数 <a class="pn-xlink" data-xlink="def.order-mod-n" href="def.order-mod-n.html" title="模 n 的阶"><span class="mx">$k=\operatorname{ord}_n(a)$</span></a> 存在。由 <a class="pn-xlink" data-xlink="prop.cyclic-model" href="prop.cyclic-model.html" title="循环子群与元素的阶">循环子群与元素的阶</a>，<a class="pn-xlink" data-xlink="def.cyclic-group" href="def.cyclic-group.html" title="循环群">循环子群</a> <a class="pn-xlink" data-xlink="def.cyclic-group" href="def.cyclic-group.html" title="循环群"><span class="mx">$H=\langle[a]\rangle$</span></a> 的阶为 <span class="mx">$k$</span>。<a class="pn-xlink" data-xlink="thm.lagrange" href="thm.lagrange.html" title="Lagrange 定理">Lagrange 定理</a>给出 <a class="pn-xlink" data-xlink="thm.lagrange" href="thm.lagrange.html" title="Lagrange 定理"><span class="mx">$|H|\mid |G|$</span></a>，也就是 <a class="pn-xlink" data-xlink="def.divides" href="def.divides.html" title="整除"><span class="mx">$k\mid\varphi(n)$</span></a>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.orddivphi-order">
+  <div class="edge-line"><span class="edge-head"><a href="def.order-mod-n.html">模 n 的阶</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述用 <span class="mx">$\operatorname{ord}_n(a)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.orddivphi-phi">
+  <div class="edge-line"><span class="edge-head"><a href="def.euler-phi.html">Euler 函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论是 <span class="mx">$\operatorname{ord}_n(a)\mid\varphi(n)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.orddivphi-gcd">
+  <div class="edge-line"><span class="edge-head"><a href="def.gcd.html">最大公因数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>前提 <span class="mx">$\gcd(a,n)=1$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.orddivphi-divides">
+  <div class="edge-line"><span class="edge-head"><a href="def.divides.html">整除</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论断言乘法阶整除 Euler 函数值。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>T. M. Apostol, Introduction to Analytic Number Theory, Ch. 10 (Primitive Roots)</li><li>F. Al-Faisal, PMATH 340 Elementary Number Theory (2026-09-14), Proposition 17.6, p. 94, https://www.math.uwaterloo.ca/~f2alfais/notes/pm340-notes.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">14 个</span></h2><ul class="sibs"><li><a href="def.order-mod-n.html">模 n 的阶</a><span class="lay">layer 19</span></li><li><a href="def.quadratic-residue.html">二次剩余</a><span class="lay">layer 19</span></li><li><a href="def.legendre-symbol.html">Legendre 符号</a><span class="lay">layer 20</span></li><li><a href="def.primitive-root.html">原根</a><span class="lay">layer 20</span></li><li><a href="def.discrete-log.html">离散对数</a><span class="lay">layer 21</span></li><li><a href="def.jacobi-symbol.html">Jacobi 符号</a><span class="lay">layer 21</span></li><li><a href="prop.quadratic-residue-count.html">模奇素数的二次剩余计数</a><span class="lay">layer 21</span></li><li><a href="thm.euler-criterion.html">Euler 判别法</a><span class="lay">layer 22</span></li><li><a href="lem.gauss-qr.html">Gauss 引理（二次剩余）</a><span class="lay">layer 23</span></li><li><a href="prop.legendre-multiplicativity.html">Legendre 符号的完全积性</a><span class="lay">layer 23</span></li><li><a href="thm.primitive-root-exists.html">模素数有原根</a><span class="lay">layer 23</span></li><li><a href="thm.quadratic-reciprocity.html">二次互反律</a><span class="lay">layer 24</span></li><li><a href="thm.jacobi-laws.html">Jacobi 符号的计算法则</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.order-divides-phi">在星图里打开「阶整除 Euler 函数」</a>　·　
+      <a href="../browse/number.quadratic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.order-divides-phi.md">Markdown 原文</a>　·　
+      <a href="thm.order-divides-phi.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.order-divides-phi</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

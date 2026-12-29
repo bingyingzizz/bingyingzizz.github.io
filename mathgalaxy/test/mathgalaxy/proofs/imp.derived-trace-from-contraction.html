@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对照分量公式与对角和 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：缩并 + 迹 ⟹ 一上一下两个指标的缩并与迹。取 (1,1) 型张量场 T （ r = s = 1 ），缩并 C^1 1T 是 (0,0) 型 —— 一个函数。在卡里它是 (C^1 1T)p = ∑a=1^n T^a a. 它就是迹。 把 T 在某点的分量写成矩阵 A = (T^i…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.derived-trace-from-contraction.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.derived-trace-from-contraction</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.derived-trace-from-contraction</code></p>
+  <h1>对照分量公式与对角和</h1>
+  <p class="pf-rel big"><a href="../nodes/def.tensor-contraction.html">缩并</a> <span class="op">+</span> <a href="../nodes/def.trace.html">迹</a> <span class="op">⟹</span> <a href="../nodes/prop.trace-contraction.html">一上一下两个指标的缩并与迹</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tensor-contraction.html">缩并</a> <span class="an-en" lang="en">Contraction of a tensor</span> <code>def.tensor-contraction</code>
+  <div class="an-stm"><p>缩并把张量的一个上标与一个下标配对求和，得到少两阶的张量。矩阵的<a class="pn-xlink" data-xlink="def.trace" href="../nodes/def.trace.html" title="迹">取迹</a>是它的特例。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.trace.html">迹</a> <span class="an-en" lang="en">Trace</span> <code>def.trace</code>
+  <div class="an-stm"><p>对方阵 <span class="mx">$A = (a_{ij}) \in M_n(K)$</span>，定义<strong>迹</strong>为对角线之和：</p><div class="mx mx-d">$$\operatorname{tr} A := \sum_{i=1}^{n} a_{ii}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.trace-contraction.html">一上一下两个指标的缩并与迹</a> <span class="an-en" lang="en">Contraction of a (1,1)-tensor equals its trace</span> <code>prop.trace-contraction</code>
+  <div class="an-stm"><div data-conclusion="prop.trace-contraction"><div lang="zh-CN"><p>对光滑流形上的 <span class="mx">$(1,1)$</span> 型<a class="pn-xlink" data-xlink="def.tensor-field" href="../nodes/def.tensor-field.html" title="张量场">张量场</a>，在任一点<a class="pn-xlink" data-xlink="def.tensor-contraction" href="../nodes/def.tensor-contraction.html" title="缩并">缩并</a>所得的标量等于该点分量矩阵的迹。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.trace-contraction"><strong>Conclusion</strong><div lang="en"><p>For a tensor field of type <span class="mx">$(1,1)$</span> on a smooth manifold, contraction at a point yields the trace of the component matrix there.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Compare the component formula with the diagonal sum</h3><div class="proof" lang="en"><p>Take a tensor field <span class="mx">$T$</span> of type <span class="mx">$(1,1)$</span> (<span class="mx">$r = s = 1$</span>). The contraction <span class="mx">$\mathrm{C}^{1}_{\,1}T$</span> has type <span class="mx">$(0,0)$</span>, a function. In a chart it is</p><div class="mx mx-d">$$\bigl(\mathrm{C}^{1}_{\,1}T\bigr)_{p} = \sum_{a=1}^{n} T^{a}_{\ a}.$$</div><p><strong>This is the trace.</strong> Write the components of <span class="mx">$T$</span> at a point as a matrix <span class="mx">$A = (T^{i}_{\ j})$</span> (row <span class="mx">$i$</span> is the upper index and column <span class="mx">$j$</span> the lower index). The preceding formula is exactly <span class="mx">$\sum_{a} A_{aa} = \operatorname{tr} A$</span>. Thus contraction in type <span class="mx">$r = s = 1$</span> reduces to taking the trace.</p></div><div class="proof" lang="en"><p>At a point, contracting a tensor of type <span class="mx">$(1,1)$</span> gives the trace of its component matrix there.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$(1,1)$</span> 型<a class="pn-xlink" data-xlink="def.tensor-field" href="../nodes/def.tensor-field.html" title="张量场">张量场</a> <span class="mx">$T$</span>（<span class="mx">$r = s = 1$</span>），<a class="pn-xlink" data-xlink="def.tensor-contraction" href="../nodes/def.tensor-contraction.html" title="缩并">缩并</a> <span class="mx">$\mathrm{C}^{1}_{\,1}T$</span> 是 <span class="mx">$(0,0)$</span> 型 —— 一个函数。在卡里它是</p><div class="mx mx-d">$$\bigl(\mathrm{C}^{1}_{\,1}T\bigr)_{p} = \sum_{a=1}^{n} T^{a}_{\ a}.$$</div><p><strong>它就是迹。</strong> 把 <span class="mx">$T$</span> 在某点的分量写成矩阵 <span class="mx">$A = (T^{i}_{\ j})$</span>（第 <span class="mx">$i$</span> 行是上标、第 <span class="mx">$j$</span> 列是下标），则上式正是 <span class="mx">$\sum_{a} A_{aa} = \operatorname{tr} A$</span>。所以「缩并」在 <span class="mx">$r = s = 1$</span> 这一格上退化成取迹。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><span class="mx">$(1,1)$</span> 型张量在一点的<a class="pn-xlink" data-xlink="def.tensor-contraction" href="../nodes/def.tensor-contraction.html" title="缩并">缩并</a>就是该点分量矩阵的迹。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-trace-from-contraction">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.trace-contraction.html#e-imp.derived-trace-from-contraction">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-trace-from-contraction.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

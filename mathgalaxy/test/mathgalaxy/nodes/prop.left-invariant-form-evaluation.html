@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在单位元处求值确定左不变形式（Evaluation at the identity determines left-invariant forms） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 G 为 n 维 Lie 群， 0≤ k≤ n 。单位元处求值给出左不变 k 形式空间到 ⋀^k Te^G 的线性同构，其维数为 binom nk 。逆映射将 α 送到 ωg=(mathrm d(Lg^-1)g)^α 。 · English: Evaluation at the identity determines left-invariant forms">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.left-invariant-form-evaluation.html">
+<link rel="alternate" type="text/markdown" href="prop.left-invariant-form-evaluation.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.left-invariant-form-evaluation.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.left-invariant-form-evaluation.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.left-invariant-form-evaluation.html">
+<link rel="alternate" hreflang="x-default" href="prop.left-invariant-form-evaluation.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="在单位元处求值确定左不变形式（Evaluation at the identity determines left-invariant forms） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 G 为 n 维 Lie 群， 0≤ k≤ n 。单位元处求值给出左不变 k 形式空间到 ⋀^k Te^G 的线性同构，其维数为 binom nk 。逆映射将 α 送到 ωg=(mathrm d(Lg^-1)g)^α 。 · English: Evaluation at the identity determines left-invariant forms">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.left-invariant-form-evaluation.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.left-invariant-form-evaluation.html#concept","name":"左不变形式的求值同构","alternateName":"Evaluation at the identity determines left-invariant forms","description":"设 G 为 n 维 Lie 群， 0≤ k≤ n 。单位元处求值给出左不变 k 形式空间到 ⋀^k Te^G 的线性同构，其维数为 binom nk 。逆映射将 α 送到 ωg=(mathrm d(Lg^-1)g)^α 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.left-invariant-form-evaluation.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"Lie 群, 左不变形式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"Lie 群","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.lieg.html"},{"@type":"ListItem","position":4,"name":"左不变形式的求值同构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.left-invariant-form-evaluation.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.lieg.html">Lie 群</a><span class="sep">›</span><span aria-current="page">左不变形式的求值同构</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.left-invariant-form-evaluation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>左不变形式的求值同构<span class="en" lang="en">Evaluation at the identity determines left-invariant forms</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.left-invariant-form-evaluation">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.left-invariant-form-evaluation.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">在单位元处求值确定左不变形式</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 38</li><li>微分几何</li><li>Lie 群</li></ul>
+    <p class="idline"><code>prop.left-invariant-form-evaluation</code> · Lie 群 · 左不变形式</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$G$</span> 为 <span class="mx">$n$</span> 维 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a>，<span class="mx">$0\le k\le n$</span>。单位元处求值给出<a class="pn-xlink" data-xlink="def.left-invariant-form" href="def.left-invariant-form.html" title="左不变形式">左不变</a> <span class="mx">$k$</span> 形式空间到 <a class="pn-xlink" data-xlink="def.exterior-power" href="def.exterior-power.html" title="外幂"><span class="mx">$\bigwedge^k T_e^*G$</span></a> 的<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，其维数为 <span class="mx" data-mg-linked-tex="\href{def.binomial-coefficient.html}{\binom nk}" data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$\binom nk$</span>。逆映射将 <span class="mx">$\alpha$</span> 送到 <span class="mx">$\omega_g=(\mathrm d(L_{g^{-1}})_g)^*\alpha$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.left-invariant-form.html">左不变形式</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$G$</span> be an <span class="mx">$n$</span>-dimensional <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.en.html" title="Lie Group">Lie group</a> and <span class="mx">$0\le k\le n$</span>. Evaluation at the identity gives a <a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.en.html" title="linear isomorphism">linear isomorphism</a> from the space of left-invariant <span class="mx">$k$</span>-forms to <a class="pn-xlink" data-xlink="def.exterior-power" href="def.exterior-power.en.html" title="exterior power"><span class="mx">$\bigwedge^k T_e^*G$</span></a>, of dimension <span class="mx" data-mg-linked-tex="\href{def.binomial-coefficient.en.html}{\binom nk}" data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.en.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$\binom nk$</span>. The inverse sends <span class="mx">$\alpha$</span> to <span class="mx">$\omega_g=(\mathrm d(L_{g^{-1}})_g)^*\alpha$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mf2-maurer-cartan">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.left-invariant-fields.html">左不变场的求值与括号</a> <span class="plus">+</span> <a href="prop.exterior-derivative-one-form.html">一形式外微分的括号公式</a> <span class="arrow">⟹</span> <a href="thm.maurer-cartan.html">Maurer–Cartan 方程</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.mf2-maurer-cartan.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在左不变标架上计算外微分</div>
+<div data-conclusion="thm.maurer-cartan"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.left-invariant-form" href="def.left-invariant-form.html" title="左不变形式">左不变余标架</a>的<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">外微分</a>完全由 <a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>的结构常数决定。</p><p>设 <span class="mx">$G$</span> 是 <span class="mx">$n$</span> 维 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a>，<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间"><span class="mx">$\mathfrak{g} = T_{e}G$</span></a> 带有 Lie 群的 Lie 代数结构（<a class="pn-xlink" data-xlink="prop.left-invariant-fields" href="prop.left-invariant-fields.html" title="左不变场的求值与括号">左不变场的求值与括号</a>），<span class="mx">$e_{1},\ldots,e_{n}$</span> 是 <span class="mx">$\mathfrak{g}$</span> 的基，<span class="mx">$\tilde e_1,\ldots,\tilde e_n$</span> 是它们生成的<a class="pn-xlink" data-xlink="def.left-invariant-field" href="def.left-invariant-field.html" title="左不变向量场">左不变向量场</a>，<span class="mx">$\omega^{1},\ldots,\omega^{n}$</span> 是对偶的左不变余标架。<strong>结构常数</strong>由</p><div class="mx mx-d">$$[e_{j},e_{k}] = \sum_{i=1}^{n} c^{i}_{\ jk}\,e_{i}$$</div><p>定义（等价地用左不变向量场写：<span class="mx">$[\tilde e_{j},\tilde e_{k}] = \sum_{i}c^{i}_{\ jk}\tilde e_{i}$</span>）。则</p><div class="mx mx-d">$$\mathrm{d}\omega^{i} = -\frac{1}{2}\sum_{j,k=1}^{n} c^{i}_{\ jk}\,\omega^{j}\wedge\omega^{k}\qquad (i = 1,\ldots,n).$$</div><p><span class="mx">$\mathfrak{g}$</span>-值 <span class="mx">$1$</span>-形式 <span class="mx">$\omega := \sum_{i}\omega^{i}e_{i} \in \Omega^{1}(G;\mathfrak{g})$</span> 叫 <strong>Maurer–Cartan 形式</strong>。它与基的选取无关，因为 <span class="mx">$\omega_g(v)=\mathrm d(L_{g^{-1}})_g(v)$</span>。对两个 <span class="mx">$\mathfrak g$</span>-值 <span class="mx">$1$</span>-形式约定</p><div class="mx mx-d">$$[\alpha\wedge\beta](X,Y):=[\alpha(X),\beta(Y)]-[\alpha(Y),\beta(X)],$$</div><p>特别地 <span class="mx">$[\omega\wedge\omega](X,Y)=2\,[\omega(X),\omega(Y)]$</span>。于是上面 <span class="mx">$n$</span> 个等式合写为 <strong>Maurer–Cartan 方程</strong></p><div class="mx mx-d">$$\mathrm{d}\omega + \frac{1}{2}[\omega\wedge\omega] = 0.$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.exterior-derivative-one-form" href="prop.exterior-derivative-one-form.html" title="一形式外微分的括号公式">一形式外微分的括号公式</a>，对<a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.html" title="微分形式">光滑一形式</a> <span class="mx">$\theta$</span> 与<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">光滑向量场</a> <span class="mx">$X,Y$</span> 有</p><div class="mx mx-d" data-mg-linked-tex="\href{def.exterior-derivative-manifold.html}{\mathrm d\theta}(X,Y)=X(\theta(Y))-Y(\theta(X))-\theta(\href{def.lie-bracket.html}{[X,Y]})." data-mg-part-links="[{&quot;href&quot;:&quot;def.exterior-derivative-manifold.html&quot;,&quot;target&quot;:&quot;def.exterior-derivative-manifold&quot;},{&quot;href&quot;:&quot;def.lie-bracket.html&quot;,&quot;target&quot;:&quot;def.lie-bracket&quot;}]">$$\mathrm d\theta(X,Y)=X(\theta(Y))-Y(\theta(X))-\theta([X,Y]).$$</div><p>令 <span class="mx">$E_j(g)=\mathrm d(L_g)_e(e_j)$</span>。由左不变性，<span class="mx">$\omega^i_g(E_j(g))=\omega^i_e(e_j)=\delta^i_j$</span> 为常数。又<a class="pn-xlink" data-xlink="def.left-invariant-field" href="def.left-invariant-field.html" title="左不变向量场">左不变场</a>在括号下封闭，所以 <span class="mx">$[E_j,E_k]=\sum_a c^a_{\ jk}E_a$</span>。代入上式得</p><div class="mx mx-d">$$\mathrm d\omega^i(E_j,E_k)=-\omega^i([E_j,E_k])=-c^i_{\ jk}.$$</div><p>而</p><div class="mx mx-d">$$-\tfrac12\sum_{a,b}c^i_{\ ab}(\omega^a\wedge\omega^b)(E_j,E_k)
+=-\tfrac12(c^i_{\ jk}-c^i_{\ kj})=-c^i_{\ jk}.$$</div><p>这些场在每点构成基，故两边作为二形式相等。</p><p><strong><a class="pn-xlink" data-xlink="def.lie-algebra" href="def.lie-algebra.html" title="Lie 代数">Lie 代数</a>值形式。</strong> 对 <span class="mx">$v\in T_gG$</span>，<span class="mx">$\omega^i_g(v)=\omega^i_e\bigl(\mathrm d(L_{g^{-1}})_g(v)\bigr)$</span>，乘 <span class="mx">$e_i$</span> 后求和即得 <span class="mx">$\omega_g(v)=\mathrm d(L_{g^{-1}})_g(v)$</span>。按约定，</p><div class="mx mx-d">$$[\omega\wedge\omega](X,Y)=2\sum_{j,k}\omega^j(X)\omega^k(Y)[e_j,e_k]=\sum_{j,k}(\omega^j\wedge\omega^k)(X,Y)[e_j,e_k],$$</div><p>第二个等号用到 <span class="mx">$[e_j,e_k]$</span> 对 <span class="mx">$j,k$</span> 反称。将分量等式乘 <span class="mx">$e_i$</span> 再求和，右边成为 <span class="mx">$-\tfrac12[\omega\wedge\omega]$</span>，即得 Maurer–Cartan 方程。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.lieg-orientable">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.lie-group.html">Lie 群</a> <span class="plus">+</span> <a href="prop.volume-form-orientation.html">体积与定向</a> <span class="plus">+</span> <a href="def.orientable-manifold.html">可定向流形</a> <span class="arrow">⟹</span> <a href="prop.lie-group-orientable.html">Lie 群可定向</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.lieg-orientable.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">左平移一个非零顶次交替形式</div>
+<div data-conclusion="prop.lie-group-orientable"><strong>结论</strong><div lang="zh-CN"><p>每个 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a> <span class="mx">$G$</span> 都是<a class="pn-xlink" data-xlink="def.orientable-manifold" href="def.orientable-manifold.html" title="可定向流形">可定向流形</a>，无须假设 <span class="mx">$G$</span> 紧致或连通。</p><p>设 <span class="mx">$n=\dim G\ge1$</span>，<span class="mx">$\mathfrak g=T_eG$</span>。取非零顶次交替形式 <span class="mx">$\alpha\in\bigwedge^n\mathfrak g^*$</span>，令 <span class="mx">$\omega_g=(\mathrm d(L_{g^{-1}})_g)^*\alpha$</span>。则 <span class="mx">$\omega$</span> 是处处非零的<a class="pn-xlink" data-xlink="def.left-invariant-form" href="def.left-invariant-form.html" title="左不变形式">左不变形式</a>，它给出的定向在每个左平移下不变。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$\dim G=0$</span>，由 <a class="pn-xlink" data-xlink="def.orientable-manifold" href="def.orientable-manifold.html" title="可定向流形">可定向流形</a> 的零维约定，<span class="mx">$G$</span> 可定向。</p><p>设 <span class="mx">$n=\dim G\ge1$</span>。<span class="mx">$\bigwedge^{n}\mathfrak{g}^{\ast}$</span> 是一维空间，取其中任一非零元素 <span class="mx">$\alpha$</span>。由 <a class="pn-xlink" data-xlink="prop.left-invariant-form-evaluation" href="prop.left-invariant-form-evaluation.html" title="左不变形式的求值同构">左不变形式的求值同构</a>，<span class="mx">$\omega_g=(\mathrm d(L_{g^{-1}})_g)^*\alpha$</span> 是光滑的左不变 <span class="mx">$n$</span>-形式。</p><p><strong>处处非零。</strong> <span class="mx">$L_{g^{-1}}$</span> 是<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">微分同胚</a>且把 <span class="mx">$g$</span> 送到 <span class="mx">$e$</span>，故 <span class="mx">$\mathrm{d}(L_{g^{-1}})_{g} : T_{g}G \to T_{e}G$</span> 是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。它诱导的拉回是一维空间之间的线性同构 <span class="mx">$\bigwedge^{n}T_{e}^{\ast}G\to\bigwedge^{n}T_{g}^{\ast}G$</span>，把非零元 <span class="mx">$\alpha$</span> 送到非零元 <span class="mx">$\omega_g$</span>。</p><p><strong>给出定向。</strong> 由 <a class="pn-xlink" data-xlink="prop.volume-form-orientation" href="prop.volume-form-orientation.html" title="体积与定向">体积与定向</a>，处处非零的 <span class="mx">$n$</span>-形式 <span class="mx">$\omega$</span> 确定 <span class="mx">$G$</span> 的一个定向。又 <span class="mx">$L_h^*\omega=\omega$</span>，故每个左平移都保持这个定向。∎</p></div>
+  <div class="edge-note"><p>在单位元处选取非零顶次交替形式 <span class="mx">$\to$</span> 左平移得到处处非零的顶次形式 <span class="mx">$\to$</span> 由定向判据得到可定向性。这个构造无需紧性、连通性或<a class="pn-xlink" data-xlink="def.riemannian-metric" href="def.riemannian-metric.html" title="Riemann 度量">黎曼度量</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.lieg-evaluation">
+  <div class="edge-line"><span class="edge-head"><a href="def.left-invariant-form.html">左不变形式</a>、<a href="def.lie-group.html">Lie 群</a>、<a href="prop.pullback-form-manifold.html">拉回的光滑性与运算律</a>、<a href="prop.differential-chain-rule.html">切映射的链式法则</a>、<a href="thm.exterior-power-finite-free-basis.html">有限自由模外幂的基</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.lieg-evaluation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">沿逆元左平移拉回单位元处的交错型</div>
+<div data-conclusion="prop.left-invariant-form-evaluation"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 为 <span class="mx">$n$</span> 维 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a>，<span class="mx">$0\le k\le n$</span>。单位元处求值给出<a class="pn-xlink" data-xlink="def.left-invariant-form" href="def.left-invariant-form.html" title="左不变形式">左不变</a> <span class="mx">$k$</span> 形式空间到 <a class="pn-xlink" data-xlink="def.exterior-power" href="def.exterior-power.html" title="外幂"><span class="mx">$\bigwedge^k T_e^*G$</span></a> 的<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，其维数为 <span class="mx" data-mg-linked-tex="\href{def.binomial-coefficient.html}{\binom nk}" data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$\binom nk$</span>。逆映射将 <span class="mx">$\alpha$</span> 送到 <span class="mx">$\omega_g=(\mathrm d(L_{g^{-1}})_g)^*\alpha$</span>。</p></div></div>
+  <div class="proof"><p>对<a class="pn-xlink" data-xlink="def.left-invariant-form" href="def.left-invariant-form.html" title="左不变形式">左不变形式</a>，在 <span class="mx">$g$</span> 处使用 <span class="mx">$L_{g^{-1}}^*\omega=\omega$</span> 即得逆映射公式。反过来，按该式定义的形式光滑，因为群乘法及取逆光滑，左平移的微分在坐标中由乘法对第二个变量的偏导数组成。由 <span class="mx">$L_{(hg)^{-1}}\circ L_h=L_{g^{-1}}$</span> 及链式法则，<span class="mx">$L_h^*\omega$</span> 在 <span class="mx">$g$</span> 处等于 <span class="mx">$\omega_g$</span>。又 <span class="mx">$L_e$</span> 为恒等映射，故求值与上述构造互逆，二者显然线性。由<a class="pn-xlink" data-xlink="thm.exterior-power-finite-free-basis" href="thm.exterior-power-finite-free-basis.html" title="有限自由模外幂的基">有限自由模外幂的基</a>定理，取<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>域上的<a class="pn-xlink" data-xlink="def.cotangent-bundle" href="def.cotangent-bundle.html" title="余切丛">余切空间</a>，递增的 <span class="mx">$k$</span> 元指标恰给出 <span class="mx" data-mg-linked-tex="\href{def.binomial-coefficient.html}{\binom nk}" data-mg-part-links="[{&quot;href&quot;:&quot;def.binomial-coefficient.html&quot;,&quot;target&quot;:&quot;def.binomial-coefficient&quot;}]">$\binom nk$</span> 个基向量。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.rework30-binomial-coefficient-left-invariant-form-evaluation">
+  <div class="edge-line"><span class="edge-head"><a href="def.binomial-coefficient.html">二项式系数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.left-invariant-form" href="def.left-invariant-form.html" title="左不变形式">左不变形式</a>空间维数用<a class="pn-xlink" data-xlink="def.binomial-coefficient" href="def.binomial-coefficient.html" title="二项式系数">二项式系数</a>表达。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-evaluation">
+  <div class="edge-line"><span class="edge-head"><a href="def.left-invariant-form.html">左不变形式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左平移保持形式不变，因而单位元处的值决定各点的值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-evaluation-power">
+  <div class="edge-line"><span class="edge-head"><a href="def.exterior-power.html">外幂</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单位元处的取值是 <span class="mx">$T_eG$</span> 上的交错 <span class="mx">$k$</span> 线性型，属于余切空间 <span class="mx">$T_e^*G$</span> 的 <span class="mx">$k$</span> 次<a class="pn-xlink" data-xlink="def.exterior-power" href="def.exterior-power.html" title="外幂">外幂</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-group-evaluation">
+  <div class="edge-line"><span class="edge-head"><a href="def.lie-group.html">Lie 群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题对 <span class="mx">$n$</span> 维 <a class="pn-xlink" data-xlink="def.lie-group" href="def.lie-group.html" title="Lie 群">Lie 群</a>陈述，逆映射公式用到按 <span class="mx">$g^{-1}$</span> 的左平移。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Tu, An Introduction to Manifolds, 2nd ed., §18.8, (18.6), Proposition 18.14 and the isomorphism following it, pp. 207–208</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">14 个</span></h2><ul class="sibs"><li><a href="def.lie-group.html">Lie 群</a><span class="lay">layer 26</span></li><li><a href="def.left-invariant-field.html">左不变向量场</a><span class="lay">layer 28</span></li><li><a href="def.lie-subgroup.html">Lie 子群</a><span class="lay">layer 29</span></li><li><a href="def.left-invariant-form.html">左不变形式</a><span class="lay">layer 31</span></li><li><a href="prop.lie-inverse-smooth.html">取逆映射的光滑性</a><span class="lay">layer 37</span></li><li><a href="prop.lie-group-orientable.html">Lie 群可定向</a><span class="lay">layer 39</span></li><li><a href="prop.left-invariant-fields.html">左不变场的求值与括号</a><span class="lay">layer 41</span></li><li><a href="prop.lie-group-hom-differential.html">Lie 群同态的微分</a><span class="lay">layer 42</span></li><li><a href="prop.lie-group-parallelizable.html">Lie 群可平行化</a><span class="lay">layer 42</span></li><li><a href="thm.maurer-cartan.html">Maurer–Cartan 方程</a><span class="lay">layer 42</span></li><li><a href="thm.lie-subgroup-subalgebra.html">子代数对应的连通 Lie 子群</a><span class="lay">layer 43</span></li><li><a href="thm.lie-hom-integration.html">Lie 代数同态的积分</a><span class="lay">layer 44</span></li><li><a href="thm.lie-third.html">Lie 第三定理</a><span class="lay">layer 44</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.left-invariant-form-evaluation">在星图里打开「左不变形式的求值同构」</a>　·　
+      <a href="../browse/diffgeom.lieg.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.left-invariant-form-evaluation.md">Markdown 原文</a>　·　
+      <a href="prop.left-invariant-form-evaluation.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.left-invariant-form-evaluation</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

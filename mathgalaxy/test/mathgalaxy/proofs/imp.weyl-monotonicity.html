@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在同一子空间上比较两个 Rayleigh 商 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Courant–Fischer 极小极大原理 ⟹ Weyl 单调性。由半正定性， RB(x)-RA(x)=x^†(B-A)x/(x^†x)≥0 。对同一个 k 维子空间的非零向量分别取最小值，不等号方向不变。再对所有这样的子空间取最大值，由 Courant–Fischer 原理即得…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.weyl-monotonicity.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.weyl-monotonicity</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.weyl-monotonicity</code></p>
+  <h1>在同一子空间上比较两个 Rayleigh 商</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.courant-fischer.html">Courant–Fischer 极小极大原理</a> <span class="op">⟹</span> <a href="../nodes/cor.weyl-monotonicity.html">Weyl 单调性</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.courant-fischer.html">Courant–Fischer 极小极大原理</a> <span class="an-en" lang="en">Courant–Fischer Minimax Principle</span> <code>thm.courant-fischer</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是 <span class="mx">$n$</span> 阶 <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="../nodes/def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">Hermite 矩阵</a>，<a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.html" title="特征值与特征向量">特征值</a>按重数排列为 <span class="mx">$\lambda_1\ge\cdots\ge\lambda_n$</span>。对 <span class="mx">$1\le k\le n$</span>，令 <span class="mx">$S,T$</span> 遍历指定维数的复<a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.html" title="子空间">子空间</a>，则</p><div class="mx mx-d" data-mg-linked-tex="\lambda_k=\max_{\dim S=k}\min_{0\ne x\in S}\href{../nodes/def.rayleigh-quotient.html}{R_A(x)}=\min_{\dim T=n-k+1}\max_{0\ne x\in T}R_A(x)." data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.rayleigh-quotient.html&quot;,&quot;target&quot;:&quot;def.rayleigh-quotient&quot;}]">$$\lambda_k=\max_{\dim S=k}\min_{0\ne x\in S}R_A(x)=\min_{\dim T=n-k+1}\max_{0\ne x\in T}R_A(x).$$</div><p>实对称矩阵取实子空间时同样成立。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.weyl-monotonicity.html">Weyl 单调性</a> <span class="an-en" lang="en">Weyl monotonicity</span> <code>cor.weyl-monotonicity</code>
+  <div class="an-stm"><div data-conclusion="cor.weyl-monotonicity"><div lang="zh-CN"><p>设 <span class="mx">$A,B$</span> 是同阶 <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="../nodes/def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">Hermite 矩阵</a>或同阶<a class="pn-xlink" data-xlink="def.hermitian-matrix" href="../nodes/def.hermitian-matrix.html" title="Hermite 矩阵与对称矩阵">实对称矩阵</a>。若 <span class="mx">$B-A$</span> <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="../nodes/def.positive-definite-matrix.html" title="正定矩阵">半正定</a>，则按降序计重数排列时，每个 <span class="mx">$k$</span> 都有 <span class="mx" data-mg-linked-tex="\href{../nodes/def.eigenvalue.html}{\lambda_k(A)}\le\lambda_k(B)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.eigenvalue.html&quot;,&quot;target&quot;:&quot;def.eigenvalue&quot;}]">$\lambda_k(A)\le\lambda_k(B)$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="cor.weyl-monotonicity"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$A,B$</span> be matrices of the same size, either both <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="../nodes/def.hermitian-matrix.en.html" title="Hermitian / Symmetric Matrix">Hermitian</a> or both <a class="pn-xlink" data-xlink="def.hermitian-matrix" href="../nodes/def.hermitian-matrix.en.html" title="Hermitian / Symmetric Matrix">real symmetric</a>. If <span class="mx">$B-A$</span> is <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="../nodes/def.positive-definite-matrix.en.html" title="Positive Definite Matrix">positive semidefinite</a>, then, with <a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvalues</a> listed in nonincreasing order and counted with multiplicity, for each index <span class="mx">$k$</span> we have <span class="mx" data-mg-linked-tex="\href{../nodes/def.eigenvalue.en.html}{\lambda_k(A)}\le\lambda_k(B)" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.eigenvalue.en.html&quot;,&quot;target&quot;:&quot;def.eigenvalue&quot;}]">$\lambda_k(A)\le\lambda_k(B)$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Compare the two Rayleigh quotients on the same subspace</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="../nodes/def.positive-definite-matrix.en.html" title="Positive Definite Matrix">positive semidefiniteness</a>, <span class="mx" data-mg-linked-tex="\href{../nodes/def.rayleigh-quotient.en.html}{R_B(x)}-R_A(x)=x^{\dagger}(B-A)x/(x^{\dagger}x)\ge0" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.rayleigh-quotient.en.html&quot;,&quot;target&quot;:&quot;def.rayleigh-quotient&quot;}]">$R_B(x)-R_A(x)=x^{\dagger}(B-A)x/(x^{\dagger}x)\ge0$</span>. Taking the minima over nonzero vectors in the same <span class="mx">$k$</span>-dimensional <a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.en.html" title="subspace">subspace</a> preserves the inequality. Then maximize over all such <a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.en.html" title="subspace">subspaces</a> and apply the <a class="pn-xlink" data-xlink="thm.courant-fischer" href="../nodes/thm.courant-fischer.en.html" title="Courant–Fischer Minimax">Courant–Fischer principle</a> to obtain the conclusion.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由<a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="../nodes/def.positive-definite-matrix.html" title="正定矩阵">半正定性</a>，<span class="mx" data-mg-linked-tex="\href{../nodes/def.rayleigh-quotient.html}{R_B(x)}-R_A(x)=x^{\dagger}(B-A)x/(x^{\dagger}x)\ge0" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.rayleigh-quotient.html&quot;,&quot;target&quot;:&quot;def.rayleigh-quotient&quot;}]">$R_B(x)-R_A(x)=x^{\dagger}(B-A)x/(x^{\dagger}x)\ge0$</span>。对同一个 <span class="mx">$k$</span> 维<a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.html" title="子空间">子空间</a>的非零向量分别取最小值，不等号方向不变。再对所有这样的子空间取最大值，由 <a class="pn-xlink" data-xlink="thm.courant-fischer" href="../nodes/thm.courant-fischer.html" title="Courant–Fischer 极小极大原理">Courant–Fischer 原理</a>即得结论。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.weyl-monotonicity">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.weyl-monotonicity.html#e-imp.weyl-monotonicity">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.weyl-monotonicity.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分部求和后利用单调性把差分和裂项 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Abel 求和（分部求和） ⟹ Abel 不等式。在 lem.abel-summation 中以 bk 作被累加项、 ak 作权，得 ∑k=1^makbk=Bmam-∑k=1^m-1Bk(ak+1-ak). 由单调性，各差 ak+1-ak 同号，故 ∑k=1^m-1lvert ak…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.abel-inequality.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.abel-inequality</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.abel-inequality</code></p>
+  <h1>分部求和后利用单调性把差分和裂项</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.abel-summation.html">Abel 求和（分部求和）</a> <span class="op">⟹</span> <a href="../nodes/lem.abel-inequality.html">Abel 不等式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.abel-summation.html">Abel 求和（分部求和）</a> <span class="an-en" lang="en">Abel summation</span> <code>lem.abel-summation</code>
+  <div class="an-stm"><p>设 <span class="mx">$(a_n),(b_n)$</span> 为数列，<a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛"><span class="mx">$A_n=\sum_{k=1}^{n}a_k$</span></a>（<span class="mx">$A_0=0$</span>）。则对 <span class="mx">$n\ge1$</span>，</p><div class="mx mx-d">$$\sum_{k=1}^{n}a_kb_k=A_nb_n-\sum_{k=1}^{n-1}A_k(b_{k+1}-b_k).$$</div><p><strong>推论（Dirichlet 判别法）</strong>：若 <span class="mx">$A_n$</span> 有界、<span class="mx">$b_n$</span> 单调递减且 <span class="mx">$b_n\to0$</span>，则 <a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛"><span class="mx">$\sum a_nb_n$</span></a> 收敛。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.abel-inequality.html">Abel 不等式</a> <span class="an-en" lang="en">Abel inequality</span> <code>lem.abel-inequality</code>
+  <div class="an-stm"><div data-conclusion="lem.abel-inequality"><div lang="zh-CN"><p>设 <span class="mx">$m\ge1$</span>，<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$a_1,\ldots,a_m$</span> 单调（不增或不减），<span class="mx">$b_1,\ldots,b_m$</span> 为实数，<span class="mx">$B_k=\sum_{i=1}^{k}b_i$</span>，且 <span class="mx">$M\ge0$</span> 满足 <span class="mx">$\lvert B_k\rvert\le M$</span>（<span class="mx">$1\le k\le m$</span>）。则</p><div class="mx mx-d">$$\Bigl\lvert\sum_{i=1}^{m}a_ib_i\Bigr\rvert\le M\bigl(\lvert a_1\rvert+2\lvert a_m\rvert\bigr).$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.abel-inequality"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$m\ge1$</span>, let the real numbers <span class="mx">$a_1,\ldots,a_m$</span> be monotone (nonincreasing or nondecreasing), let <span class="mx">$b_1,\ldots,b_m$</span> be real numbers, <span class="mx">$B_k=\sum_{i=1}^{k}b_i$</span>, and let <span class="mx">$M\ge0$</span> satisfy <span class="mx">$\lvert B_k\rvert\le M$</span> (<span class="mx">$1\le k\le m$</span>). Then</p><div class="mx mx-d">$$\Bigl\lvert\sum_{i=1}^{m}a_ib_i\Bigr\rvert\le M\bigl(\lvert a_1\rvert+2\lvert a_m\rvert\bigr).$$</div></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>After summation by parts, use monotonicity to telescope the sum of differences</h3><div class="proof" lang="en"><p>In <a class="pn-xlink" data-xlink="lem.abel-summation" href="../nodes/lem.abel-summation.en.html" title="Abel summation">Abel summation</a> sum the terms <span class="mx">$b_k$</span> with weights <span class="mx">$a_k$</span> to obtain</p><div class="mx mx-d">$$\sum_{k=1}^{m}a_kb_k=B_ma_m-\sum_{k=1}^{m-1}B_k(a_{k+1}-a_k).$$</div><p>By monotonicity the differences <span class="mx">$a_{k+1}-a_k$</span> all have the same weak sign, so <span class="mx">$\sum_{k=1}^{m-1}\lvert a_{k+1}-a_k\rvert=\lvert a_m-a_1\rvert$</span>. Thus the absolute value of the left side is bounded by</p><div class="mx mx-d">$$M\lvert a_m\rvert+M\lvert a_m-a_1\rvert\le M\bigl(\lvert a_1\rvert+2\lvert a_m\rvert\bigr).$$</div><p>∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>在 <a class="pn-xlink" data-xlink="lem.abel-summation" href="../nodes/lem.abel-summation.html" title="Abel 求和（分部求和）">Abel 求和（分部求和）</a> 中以 <span class="mx">$b_k$</span> 作被累加项、<span class="mx">$a_k$</span> 作权，得</p><div class="mx mx-d">$$\sum_{k=1}^{m}a_kb_k=B_ma_m-\sum_{k=1}^{m-1}B_k(a_{k+1}-a_k).$$</div><p>由单调性，各差 <span class="mx">$a_{k+1}-a_k$</span> 同号，故 <span class="mx">$\sum_{k=1}^{m-1}\lvert a_{k+1}-a_k\rvert=\lvert a_m-a_1\rvert$</span>。于是左端的绝对值不超过</p><div class="mx mx-d">$$M\lvert a_m\rvert+M\lvert a_m-a_1\rvert\le M\bigl(\lvert a_1\rvert+2\lvert a_m\rvert\bigr).$$</div><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.abel-inequality">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.abel-inequality.html#e-imp.abel-inequality">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.abel-inequality.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

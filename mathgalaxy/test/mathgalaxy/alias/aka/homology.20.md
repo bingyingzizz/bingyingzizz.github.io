@@ -1,0 +1,32 @@
+# 别名 → 节点 · 同调代数
+根 `../../`　·　索引 `../../alias.md`　·　问法在 `../homology.md`
+
+- Exercise 7.47 | 切赫上同调 → prop.cech-interval-vanishing
+
+- Exercise 7.48 | 切赫上同调 → prop.cech-h1-equals-h1
+
+- Exercise 7.49 → prop.acyclic-equivalent-conditions
+
+- Exercise 7.54 → prop.cohomology-functoriality
+
+- Exercise 7.55 → prop.derived-pushforward-composition
+
+- Exercise 7.56 | 勒雷谱序列 → thm.leray-spectral-sequence
+
+- Exercise 7.22 | 导出函子 → prop.derived-functor-kan-extension
+
+- Exercise 7.36 → prop.cohomology-via-associated-sheaf
+
+- Exercise 7.42 → prop.cohomology-presheaf-H
+
+- Exercise 7.28 → prop.spectral-sequence-page-picture
+
+- 正合偶给出谱序列 → thm.exact-couple-spectral
+
+- 谱序列的态射 | 谱序列态射 → def.spectral-sequence-morphism
+
+- 谱序列比较定理 | 谱序列的比较定理 → prop.spectral-sequence-comparison
+
+- 上同调的诱导过滤 | 同调上的诱导过滤 → prop.induced-cohomology-filtration
+
+> 续见 alias/aka/homology.21.md

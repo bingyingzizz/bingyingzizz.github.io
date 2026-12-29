@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交换有限求和次序 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：迹 + 矩阵 ⟹ 迹的线性、循环性与相似不变性。对角元之和对矩阵加法和数乘均线性。由 tr(AB)=∑i,jAijBji=∑j,iBjiAij=tr(BA) 得二因子交换式。用 BC 代替 B 得三因子循环式，故 tr(P^-1AP)=tr(APP^-1)=trA 。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.trace-basic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.trace-basic</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.trace-basic</code></p>
+  <h1>交换有限求和次序</h1>
+  <p class="pf-rel big"><a href="../nodes/def.trace.html">迹</a> <span class="op">+</span> <a href="../nodes/def.matrix.html">矩阵</a> <span class="op">⟹</span> <a href="../nodes/prop.trace-basic.html">迹的线性、循环性与相似不变性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.trace.html">迹</a> <span class="an-en" lang="en">Trace</span> <code>def.trace</code>
+  <div class="an-stm"><p>对方阵 <span class="mx">$A = (a_{ij}) \in M_n(K)$</span>，定义<strong>迹</strong>为对角线之和：</p><div class="mx mx-d">$$\operatorname{tr} A := \sum_{i=1}^{n} a_{ii}$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.matrix.html">矩阵</a> <span class="an-en" lang="en">Matrix</span> <code>def.matrix</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a>，例如一个<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>，<span class="mx">$m, n \ge 1$</span>。一个 <span class="mx">$m \times n$</span> 的<strong>矩阵</strong>是 <span class="mx">$K$</span> 中元素排成的长方形阵列</p><div class="mx mx-d">$$A = (a_{ij}) = \begin{pmatrix} a_{11} &amp; \cdots &amp; a_{1n} \\ \vdots &amp; &amp; \vdots \\ a_{m1} &amp; \cdots &amp; a_{mn} \end{pmatrix}, \qquad a_{ij} \in K$$</div><p>（<span class="mx">$i$</span> 是行指标、<span class="mx">$j$</span> 是列指标，都从 <span class="mx">$1$</span> 数起。）全体 <span class="mx">$m \times n$</span> 矩阵记 <span class="mx">$M_{m \times n}(K)$</span>，方阵记 <span class="mx">$M_n(K) := M_{n \times n}(K)$</span>。</p><p><span class="mx">$A$</span> 的第 <span class="mx">$j$</span> <strong>列</strong>是 <span class="mx">$K^{m}$</span> 中的列，第 <span class="mx">$i$</span> <strong>行</strong>是 <span class="mx">$K^{n}$</span> 中的行。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.trace-basic.html">迹的线性、循环性与相似不变性</a> <span class="an-en" lang="en">Linearity, cyclicity and similarity invariance of trace</span> <code>prop.trace-basic</code>
+  <div class="an-stm"><div data-conclusion="prop.trace-basic"><div lang="zh-CN"><p>域 <span class="mx">$K$</span> 上同阶方阵的迹是线性函数，且 <span class="mx">$\operatorname{tr}(AB)=\operatorname{tr}(BA)$</span>，<span class="mx">$\operatorname{tr}(ABC)=\operatorname{tr}(BCA)$</span>。<a class="pn-xlink" data-xlink="def.invertible-matrix" href="../nodes/def.invertible-matrix.html" title="可逆矩阵">可逆矩阵</a> <span class="mx">$P$</span> 满足 <span class="mx">$\operatorname{tr}(P^{-1}AP)=\operatorname{tr}A$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.trace-basic"><strong>Conclusion</strong><div lang="en"><p>Trace is a linear function of square matrices of the same size over a field <span class="mx">$K$</span>, with <span class="mx">$\operatorname{tr}(AB)=\operatorname{tr}(BA)$</span>, <span class="mx">$\operatorname{tr}(ABC)=\operatorname{tr}(BCA)$</span>. An invertible matrix <span class="mx">$P$</span> satisfies <span class="mx">$\operatorname{tr}(P^{-1}AP)=\operatorname{tr}A$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Interchange the order of finite summation</h3><div class="proof" lang="en"><p>The sum of diagonal entries is linear under matrix addition and scalar multiplication. By <span class="mx">$\operatorname{tr}(AB)=\sum_{i,j}A_{ij}B_{ji}=\sum_{j,i}B_{ji}A_{ij}=\operatorname{tr}(BA)$</span> obtain the two-factor interchange identity. Replacing <span class="mx">$B$</span> by <span class="mx">$BC$</span> yields the three-factor cyclic identity, hence <span class="mx">$\operatorname{tr}(P^{-1}AP)=\operatorname{tr}(APP^{-1})=\operatorname{tr}A$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对角元之和对矩阵加法和数乘均线性。由 <span class="mx">$\operatorname{tr}(AB)=\sum_{i,j}A_{ij}B_{ji}=\sum_{j,i}B_{ji}A_{ij}=\operatorname{tr}(BA)$</span> 得二因子交换式。用 <span class="mx">$BC$</span> 代替 <span class="mx">$B$</span> 得三因子循环式，故 <span class="mx">$\operatorname{tr}(P^{-1}AP)=\operatorname{tr}(APP^{-1})=\operatorname{tr}A$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.trace-basic">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.trace-basic.html#e-imp.trace-basic">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.trace-basic.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

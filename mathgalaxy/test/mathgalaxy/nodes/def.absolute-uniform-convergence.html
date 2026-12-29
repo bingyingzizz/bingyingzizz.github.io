@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐项取绝对值后的函数项级数一致收敛（Absolute uniform convergence） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 un 是集合 X 上的实值或复值函数。若级数 ∑|un(x)| 的部分和在 X 上一致收敛，则称 ∑ un 在 X 上绝对一致收敛。 这与存在可求和的数项控制列有区别。例如在正整数集上令 un(n)=1/n ，其他点取零。模的级数在第 N 项以后的尾和处处不超过 1/(N+1) ，但任意控制列都满足 Mn≥1… · English: Absolute uniform convergence">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.absolute-uniform-convergence.html">
+<link rel="alternate" type="text/markdown" href="def.absolute-uniform-convergence.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.absolute-uniform-convergence.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.absolute-uniform-convergence.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.absolute-uniform-convergence.html">
+<link rel="alternate" hreflang="x-default" href="def.absolute-uniform-convergence.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="逐项取绝对值后的函数项级数一致收敛（Absolute uniform convergence） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 un 是集合 X 上的实值或复值函数。若级数 ∑|un(x)| 的部分和在 X 上一致收敛，则称 ∑ un 在 X 上绝对一致收敛。 这与存在可求和的数项控制列有区别。例如在正整数集上令 un(n)=1/n ，其他点取零。模的级数在第 N 项以后的尾和处处不超过 1/(N+1) ，但任意控制列都满足 Mn≥1… · English: Absolute uniform convergence">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.absolute-uniform-convergence.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.absolute-uniform-convergence.html#concept","name":"绝对一致收敛","alternateName":"Absolute uniform convergence","description":"设 un 是集合 X 上的实值或复值函数。若级数 ∑|un(x)| 的部分和在 X 上一致收敛，则称 ∑ un 在 X 上绝对一致收敛。 这与存在可求和的数项控制列有区别。例如在正整数集上令 un(n)=1/n ，其他点取零。模的级数在第 N 项以后的尾和处处不超过 1/(N+1) ，但任意控制列都满足 Mn≥1…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.absolute-uniform-convergence.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.absolute-uniform-convergence","keywords":"定义, 一致收敛, 绝对收敛, 函数项级数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"函数列、幂级数与初等函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html"},{"@type":"ListItem","position":4,"name":"绝对一致收敛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.absolute-uniform-convergence.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.uniform.html">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">绝对一致收敛</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.absolute-uniform-convergence.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>绝对一致收敛<span class="en" lang="en">Absolute uniform convergence</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.absolute-uniform-convergence">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.absolute-uniform-convergence.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">逐项取绝对值后的函数项级数一致收敛</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 23</li><li>数学分析</li><li>函数列、幂级数与初等函数</li></ul>
+    <p class="idline"><code>def.absolute-uniform-convergence</code> · 定义 · 一致收敛 · 绝对收敛 · 函数项级数</p>
+    <p class="aka"><span class="aka-k">又称</span>Absolute uniform convergence</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$u_n$</span> 是集合 <span class="mx">$X$</span> 上的实值或<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">复值函数</a>。若级数 <a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛"><span class="mx">$\sum|u_n(x)|$</span></a> 的<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a>在 <span class="mx">$X$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，则称 <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum u_n$</span></a> 在 <span class="mx">$X$</span> 上<strong>绝对一致收敛</strong>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>这与存在可求和的数项<a class="pn-xlink" data-xlink="prop.weierstrass-m-test" href="prop.weierstrass-m-test.html" title="Weierstrass 判别法">控制列</a>有区别。例如在正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>集上令 <span class="mx">$u_n(n)=1/n$</span>，其他点取零。模的级数在第 <span class="mx">$N$</span> 项以后的尾和处处不超过 <span class="mx">$1/(N+1)$</span>，但任意控制列都满足 <a class="pn-xlink" data-xlink="prop.weierstrass-m-test" href="prop.weierstrass-m-test.html" title="Weierstrass 判别法"><span class="mx">$M_n\ge1/n$</span></a>，故其和发散。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$u_n$</span> be real-valued or <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function">complex-valued functions</a> on a set <span class="mx">$X$</span>. If the partial sums of the series <a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.en.html" title="absolute convergence"><span class="mx">$\sum|u_n(x)|$</span></a> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">converge uniformly</a> on <span class="mx">$X$</span>, we say that <a class="pn-xlink" data-xlink="def.series" href="def.series.en.html" title="series"><span class="mx">$\sum u_n$</span></a> has <strong>absolute uniform convergence</strong> on <span class="mx">$X$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>This condition differs from the existence of a summable majorant. For example, on the <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">positive integers</a> let <span class="mx">$u_n(n)=1/n$</span> and set the function equal to zero elsewhere. The tail of the series of absolute values after term <span class="mx">$N$</span> is everywhere at most <span class="mx">$1/(N+1)$</span>. Yet every majorant satisfies <a class="pn-xlink" data-xlink="prop.weierstrass-m-test" href="prop.weierstrass-m-test.en.html" title="Weierstrass M-test"><span class="mx">$M_n\ge1/n$</span></a>, so its series diverges.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.weierstrass-m-test">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <span class="plus">+</span> <a href="prop.uniform-cauchy-criterion.html">实值函数列的一致 Cauchy 准则</a> <span class="plus">+</span> <a href="prop.complex-triangle.html">模长的三角不等式</a> <span class="plus">+</span> <a href="def.complex.html">复数 ℂ</a> <span class="plus">+</span> <a href="thm.comparison-test.html">比较判别法</a> <span class="plus">+</span> <a href="thm.triangle.html">三角不等式</a> <span class="arrow">⟹</span> <a href="prop.weierstrass-m-test.html">Weierstrass 判别法</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.weierstrass-m-test.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用数项级数的尾和一致控制函数项级数</div>
+<div data-conclusion="prop.weierstrass-m-test"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f_n$</span> 是集合 <span class="mx">$X$</span> 上的实值或复值函数，<span class="mx">$|f_n(x)| \le M_n$</span> 对一切 <span class="mx">$x \in X$</span> 成立，且<strong><a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">非负项级数</a></strong> <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum M_n$</span></a> 收敛。则函数项级数</p><div class="mx mx-d" data-mg-linked-tex="\href{def.series.html}{\sum_{n=1}^{\infty} f_n(x)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.series.html&quot;,&quot;target&quot;:&quot;def.series&quot;}]">$$\sum_{n=1}^{\infty} f_n(x)$$</div><p>在 <span class="mx">$X$</span> 上<strong><a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a></strong>。它在每一点都<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>，而且 <span class="mx">$\sum |f_n(x)|$</span> 在 <span class="mx">$X$</span> 上一致收敛，即原级数<a class="pn-xlink" data-xlink="def.absolute-uniform-convergence" href="def.absolute-uniform-convergence.html" title="绝对一致收敛">绝对一致收敛</a>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$|f_n(x)| \le M_n$</span>、<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$\sum M_n$</span></a> 收敛。记<a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛">部分和</a> <a class="pn-xlink" data-xlink="def.series" href="def.series.html" title="级数收敛"><span class="mx">$S_N(x) := \sum_{n \le N} f_n(x)$</span></a>。</p><p>对 <span class="mx">$N' &gt; N$</span>，</p><div class="mx mx-d">$$|S_{N'}(x) - S_N(x)| \le \sum_{n = N+1}^{N'} |f_n(x)| \le \sum_{n = N+1}^{N'} M_n$$</div><p>右端与 <span class="mx">$x$</span> 无关。由数项级数的 Cauchy 准则，<span class="mx">$N$</span> 足够大时它可任意小。实值情形中，部分和构成<a class="pn-xlink" data-xlink="def.uniform-cauchy" href="def.uniform-cauchy.html" title="一致 Cauchy 列">一致 Cauchy 列</a>，由 <a class="pn-xlink" data-xlink="prop.uniform-cauchy-criterion" href="prop.uniform-cauchy-criterion.html" title="实值函数列的一致 Cauchy 准则">实值函数列的一致 Cauchy 准则</a> 得<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>。复值情形中，实部和虚部的尾和绝对值都不超过原尾和的模，因而两者分别一致收敛。由<a class="pn-xlink" data-xlink="prop.complex-triangle" href="prop.complex-triangle.html" title="模长的三角不等式">模长的三角不等式</a>，复值误差不超过两个分量的误差绝对值之和，故原级数也一致收敛。</p><p>固定 <span class="mx">$x$</span> 后，由<a class="pn-xlink" data-xlink="thm.comparison-test" href="thm.comparison-test.html" title="比较判别法">比较判别法</a>得<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>。进一步，把 <span class="mx">$f_n$</span> 换成 <span class="mx">$|f_n|$</span>，同一尾和估计仍成立，所以模的级数一致收敛。</p></div>
+  <div class="edge-note"><p>证明的要害是「右端与 <span class="mx">$x$</span> 无关」这一步：把 <span class="mx">$x$</span> 从估计里彻底消掉，就得到了一致性。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.absolute-uniform-convergence-weierstrass-m">
+  <div class="edge-line"><span class="edge-head"><a href="prop.weierstrass-m-test.html">Weierstrass 判别法</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>相同的控制项也保证模的级数<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.u36-complex-absolute-uniform-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>复值项先取模，再按实值级数检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-abs-absolute-uniform-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.abs.html">绝对值 |x|</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>实值项先逐项取绝对值，再形成部分和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.uniform-convergence-absolute-uniform-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.uniform-convergence.html">一致收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模的部分和须在整个定义域上用同一截断指标控制误差。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.series-absolute-uniform-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.series.html">级数收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先把各项换成模，再从首项累加到同一截断位置。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.absolute-convergence-absolute-uniform-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.absolute-convergence.html">绝对收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在每个点考察<a class="pn-xlink" data-xlink="def.absolute-convergence" href="def.absolute-convergence.html" title="绝对收敛">绝对收敛</a>时要对各项取模，这里还要求这些模的级数<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>W. Rudin, Principles of Mathematical Analysis, 3rd ed., Definition 7.7（对模的级数应用一致收敛的定义）及 Theorem 7.10（可求和的控制列给出充分条件）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">46 个</span></h2><ul class="sibs"><li><a href="def.formal-power-series.html">形式幂级数</a><span class="lay">layer 8</span></li><li><a href="prop.formal-series-laws.html">形式幂级数的运算</a><span class="lay">layer 9</span></li><li><a href="thm.lagrange-inversion.html">Lagrange 反演公式</a><span class="lay">layer 18</span></li><li><a href="def.pointwise-convergence.html">逐点收敛</a><span class="lay">layer 21</span></li><li><a href="def.power-series.html">幂级数</a><span class="lay">layer 22</span></li><li><a href="def.uniform-convergence.html">一致收敛</a><span class="lay">layer 22</span></li><li><a href="def.compact-interval-uniform-convergence.html">内闭一致收敛</a><span class="lay">layer 23</span></li><li><a href="def.exp-function.html">指数函数</a><span class="lay">layer 23</span></li><li><a href="def.trig-function.html">正弦与余弦</a><span class="lay">layer 23</span></li><li><a href="def.uniform-cauchy.html">一致 Cauchy 列</a><span class="lay">layer 23</span></li><li><a href="thm.dini.html">Dini 定理</a><span class="lay">layer 23</span></li><li><a href="thm.uniform-limit-continuous.html">一致收敛保连续</a><span class="lay">layer 23</span></li><li><a href="def.log-function.html">对数函数与 e</a><span class="lay">layer 24</span></li><li><a href="def.pi.html">圆周率 π</a><span class="lay">layer 24</span></li><li><a href="prop.uniform-sup-criterion.html">一致收敛与一致 Cauchy 的上确界判据</a><span class="lay">layer 24</span></li><li><a href="thm.uniform-limit-integral.html">积分与极限交换</a><span class="lay">layer 27</span></li><li><a href="thm.convergence-radius.html">收敛半径</a><span class="lay">layer 28</span></li><li><a href="lem.power-series-calculus-radius.html">幂级数逐项微分与积分的半径不变性</a><span class="lay">layer 29</span></li><li><a href="prop.trig-series-radius.html">正弦与余弦的收敛半径</a><span class="lay">layer 29</span></li><li><a href="prop.uniform-cauchy-criterion.html">实值函数列的一致 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="thm.uniform-cauchy-series.html">函数项级数一致收敛的 Cauchy 准则</a><span class="lay">layer 29</span></li><li><a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a><span class="lay">layer 30</span></li><li><a href="prop.exp-convergence.html">指数级数在全平面绝对收敛</a><span class="lay">layer 30</span></li><li><a href="prop.weierstrass-m-test.html">Weierstrass 判别法</a><span class="lay">layer 30</span></li><li><a href="ex.continuous-nowhere-differentiable-base4.html">处处不可导的连续函数</a><span class="lay">layer 31</span></li><li><a href="lem.abel-means-bounded-partial-sums.html">Abel 平均有界时的部分和有界性</a><span class="lay">layer 31</span></li><li><a href="thm.abel-endpoint.html">Abel 第二定理</a><span class="lay">layer 31</span></li><li><a href="thm.complex-power-series-derivative.html">复幂级数的逐项求导</a><span class="lay">layer 31</span></li><li><a href="thm.euler-formula.html">Euler 公式</a><span class="lay">layer 31</span></li><li><a href="thm.radius-ratio-bounds.html">收敛半径的比值上下界</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-abel-dirichlet.html">一致收敛的 Abel 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-dirichlet-test.html">一致收敛的 Dirichlet 判别法</a><span class="lay">layer 31</span></li><li><a href="thm.uniform-limit-derivative.html">导数与极限交换</a><span class="lay">layer 31</span></li><li><a href="prop.exp-properties.html">指数函数的加法公式与复导数</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-analytic.html">幂级数的逐项运算</a><span class="lay">layer 32</span></li><li><a href="thm.power-series-uniform-on-convergence-interval.html">幂级数在收敛区间内闭区间上的一致收敛</a><span class="lay">layer 32</span></li><li><a href="cor.power-series-integral-at-convergent-endpoints.html">含收敛端点的幂级数逐项积分</a><span class="lay">layer 33</span></li><li><a href="prop.exp-real-range.html">实指数函数的单调性与值域</a><span class="lay">layer 33</span></li><li><a href="prop.power-series-endpoint-derivative.html">导数级数在端点收敛时的单侧导数</a><span class="lay">layer 33</span></li><li><a href="prop.trig-derivatives.html">正弦与余弦的复导数</a><span class="lay">layer 33</span></li><li><a href="prop.log-properties.html">实对数的乘积公式与导数</a><span class="lay">layer 34</span></li><li><a href="prop.pi-exists.html">余弦的首个正零点</a><span class="lay">layer 34</span></li><li><a href="cor.abel-alternating-harmonic.html">交错调和级数的和</a><span class="lay">layer 35</span></li><li><a href="prop.trig-period.html">正弦、余弦的周期与 Euler 恒等式</a><span class="lay">layer 35</span></li><li><a href="prop.sine-harmonic-series-local-uniform.html">正弦调和级数的内闭一致收敛</a><span class="lay">layer 37</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.absolute-uniform-convergence">在星图里打开「绝对一致收敛」</a>　·　
+      <a href="../browse/analysis.uniform.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.absolute-uniform-convergence.md">Markdown 原文</a>　·　
+      <a href="def.absolute-uniform-convergence.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.absolute-uniform-convergence</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

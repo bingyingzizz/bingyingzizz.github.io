@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写出两张图卡的逆并计算换图 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单位球面 + 图卡 + 子空间拓扑的映射判据 ⟹ 球面的球极图册。两极是闭单点，去极开集覆盖球面。用 ε=1,-1 分别表示去北极和去南极。按 def.unit-sphere 有 |y|^2=1-t^2 ，故 u=y/(1-ε t) 满足 |u|^2=(1+ε t)/(1-ε t)…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.sphere-atlas.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">imp.sphere-atlas</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sphere-atlas</code></p>
+  <h1>写出两张图卡的逆并计算换图</h1>
+  <p class="pf-rel big"><a href="../nodes/def.unit-sphere.html">单位球面</a> <span class="op">+</span> <a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">+</span> <a href="../nodes/prop.subspace-continuity.html">子空间拓扑的映射判据</a> <span class="op">⟹</span> <a href="../nodes/prop.sphere-atlas.html">球面的球极图册</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.unit-sphere.html">单位球面</a> <span class="an-en" lang="en">Unit n-sphere</span> <code>def.unit-sphere</code>
+  <div class="an-stm"><p>设 <span class="mx">$n$</span> 为非负<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>。在带<a class="pn-xlink" data-xlink="def.induced-norm" href="../nodes/def.induced-norm.html" title="诱导范数与距离">欧氏距离</a>的 <span class="mx">$\mathbb R^{n+1}$</span> 中，<strong><span class="mx">$n$</span> 维单位球面</strong>是</p><div class="mx mx-d">$$S^n=\{x=(x_1,\ldots,x_{n+1}):\|x\|^2=x_1^2+\cdots+x_{n+1}^2=1\},$$</div><p>赋予<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="an-en" lang="en">Chart and Transition Maps</span> <code>def.manifold-chart</code>
+  <div class="an-stm"><p>图卡给一块<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>上的点指定坐标。两个坐标邻域相交时，转移映射描述同一点的两组坐标之间的关系。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.subspace-continuity.html">子空间拓扑的映射判据</a> <span class="an-en" lang="en">Mapping criterion for the subspace topology</span> <code>prop.subspace-continuity</code>
+  <div class="an-stm"><p>设 <span class="mx">$Y\subseteq X$</span>，含入映射为 <span class="mx">$i$</span>。<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>是使 <span class="mx">$i$</span> 连续的最粗拓扑，且 <span class="mx">$f:Z\to Y$</span> 连续当且仅当 <span class="mx">$i\circ f$</span> 连续。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sphere-atlas.html">球面的球极图册</a> <span class="an-en" lang="en">Stereographic atlas</span> <code>prop.sphere-atlas</code>
+  <div class="an-stm"><div data-conclusion="prop.sphere-atlas"><div lang="zh-CN"><p>设 <span class="mx">$n\ge0$</span> 为<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>，<span class="mx">$N=(0,1)$</span>，<span class="mx">$S=(0,-1)$</span>，其中首分量是 <span class="mx">$\mathbb R^n$</span> 中的零向量。对 <span class="mx" data-mg-linked-tex="(y,t)\in \href{../nodes/def.unit-sphere.html}{S^n}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.unit-sphere.html&quot;,&quot;target&quot;:&quot;def.unit-sphere&quot;}]">$(y,t)\in S^n$</span>，下列两张<a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.html" title="图卡">图卡</a>组成<a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.html" title="图卡">光滑图册</a>。</p><div class="mx mx-d">$$\varphi_N:S^n\setminus\{N\}\to\mathbb R^n,\quad (y,t)\mapsto y/(1-t),$$</div><div class="mx mx-d">$$\varphi_S:S^n\setminus\{S\}\to\mathbb R^n,\quad (y,t)\mapsto y/(1+t).$$</div><p>交叠处的<a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.html" title="图卡">转移映射</a>是 <span class="mx">$u\mapsto u/\|u\|^2$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.sphere-atlas"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$n\ge0$</span> be an <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.en.html" title="integers">integer</a>, <span class="mx">$N=(0,1)$</span> and <span class="mx">$S=(0,-1)$</span>, where the first component is the zero vector in <span class="mx">$\mathbb R^n$</span>. For <span class="mx" data-mg-linked-tex="(y,t)\in \href{../nodes/def.unit-sphere.en.html}{S^n}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.unit-sphere.en.html&quot;,&quot;target&quot;:&quot;def.unit-sphere&quot;}]">$(y,t)\in S^n$</span>, the following two charts form a <a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.en.html" title="Chart">smooth atlas</a>.</p><div class="mx mx-d">$$\varphi_N:S^n\setminus\{N\}\to\mathbb R^n,\quad (y,t)\mapsto y/(1-t),$$</div><div class="mx mx-d">$$\varphi_S:S^n\setminus\{S\}\to\mathbb R^n,\quad (y,t)\mapsto y/(1+t).$$</div><p>On the overlap the <a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.en.html" title="Chart">transition map</a> is <span class="mx">$u\mapsto u/\|u\|^2$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Writing the inverses of the two charts and computing the transition map</h3><div class="proof" lang="en"><p>The two poles are closed singletons, and their open complements cover the sphere. Use <span class="mx">$\varepsilon=1,-1$</span> to denote respectively omission of the north and south poles. By <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.en.html" title="unit n-sphere">unit n-sphere</a>, <span class="mx">$\|y\|^2=1-t^2$</span>, so that <span class="mx">$u=y/(1-\varepsilon t)$</span> satisfies <span class="mx">$\|u\|^2=(1+\varepsilon t)/(1-\varepsilon t)$</span>. Solving gives the inverse formula</p><div class="mx mx-d">$$u\longmapsto\frac{(2u,\varepsilon(\|u\|^2-1))}{1+\|u\|^2}.$$</div><p>Since <span class="mx">$4s+(s-1)^2=(1+s)^2$</span> with <span class="mx">$s=\|u\|^2$</span>, the resulting point lies on the sphere and differs from the omitted pole. Substitution in the original formula returns <span class="mx">$u$</span>. The denominators in both directions are nonzero, and by <a class="pn-xlink" data-xlink="prop.subspace-continuity" href="../nodes/prop.subspace-continuity.en.html" title="Continuity criterion for subspace topology">Continuity criterion for subspace topology</a> the maps are continuous. Switching to the other chart gives <span class="mx">$u/\|u\|^2$</span>, which is smooth on the punctured space and is its own inverse. When <span class="mx">$n=0$</span> each chart maps a singleton to <span class="mx">$\mathbb R^0$</span> and the overlap is empty. The conclusion follows from <a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.en.html" title="Chart">Chart</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>两极是闭单点，去极<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">开集</a>覆盖球面。用 <span class="mx">$\varepsilon=1,-1$</span> 分别表示去北极和去南极。按 <a class="pn-xlink" data-xlink="def.unit-sphere" href="../nodes/def.unit-sphere.html" title="单位球面">单位球面</a> 有 <span class="mx">$\|y\|^2=1-t^2$</span>，故 <span class="mx">$u=y/(1-\varepsilon t)$</span> 满足 <span class="mx">$\|u\|^2=(1+\varepsilon t)/(1-\varepsilon t)$</span>。解得逆式</p><div class="mx mx-d">$$u\longmapsto\frac{(2u,\varepsilon(\|u\|^2-1))}{1+\|u\|^2}.$$</div><p>因 <span class="mx">$4s+(s-1)^2=(1+s)^2$</span>，其中 <span class="mx">$s=\|u\|^2$</span>，所得点在球面上且异于所去的极点。代回原式得 <span class="mx">$u$</span>。两方向的分母都不为零，按 <a class="pn-xlink" data-xlink="prop.subspace-continuity" href="../nodes/prop.subspace-continuity.html" title="子空间拓扑的映射判据">子空间拓扑的映射判据</a> 均连续。换到另一张卡时得到 <span class="mx">$u/\|u\|^2$</span>，在去心空间光滑且自逆。<span class="mx">$n=0$</span> 时每张卡把单点送到 <span class="mx">$\mathbb R^0$</span>，交叠为空。由 <a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.html" title="图卡">图卡</a> 得结论。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sphere-atlas">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.sphere-atlas.html#e-imp.sphere-atlas">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sphere-atlas.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

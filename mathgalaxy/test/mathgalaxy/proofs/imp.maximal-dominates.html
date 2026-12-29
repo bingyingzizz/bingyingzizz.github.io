@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在微分点取小半径极限 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lebesgue 微分定理 + 极大函数 ⟹ 极大函数几乎处处控制原函数。对局部可积的 |f| 用 Lebesgue 微分定理。在例外零集之外， Ar|f|(x)→|f(x)| 。每个平均值均不超过 Hf(x) ，故极限也不超过它。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.maximal-dominates.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.differentiation.html#proofs">微分定理</a><span class="sep">›</span><span aria-current="page">imp.maximal-dominates</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.maximal-dominates</code></p>
+  <h1>在微分点取小半径极限</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <span class="op">+</span> <a href="../nodes/def.maximal-function.html">极大函数</a> <span class="op">⟹</span> <a href="../nodes/cor.maximal-dominates.html">极大函数几乎处处控制原函数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <span class="an-en" lang="en">Differentiation theorem</span> <code>thm.lebesgue-differentiation</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.locally-integrable" href="../nodes/def.locally-integrable.html" title="局部可积"><span class="mx">$f \in L^1_{loc}$</span></a>。则</p><div class="mx mx-d" data-mg-linked-tex="\lim_{r\to0} \href{../nodes/def.average-operator.html}{A_r f(x)} = f(x)\quad \text{for a.e. } x \in \mathbb{R}^n" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.average-operator.html&quot;,&quot;target&quot;:&quot;def.average-operator&quot;}]">$$\lim_{r\to0} A_r f(x) = f(x)\quad \text{for a.e. } x \in \mathbb{R}^n$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.maximal-function.html">极大函数</a> <span class="an-en" lang="en">Maximal function</span> <code>def.maximal-function</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.locally-integrable" href="../nodes/def.locally-integrable.html" title="局部可积"><span class="mx">$f \in L^1_{loc}$</span></a>。定义</p><div class="mx mx-d" data-mg-linked-tex="Hf(x) := \href{../nodes/def.bound.html}{\sup_{r &gt; 0}} \frac{1}{\href{../nodes/def.lebesgue-measure-euclidean.html}{m(B(x, r))}} \int_{B(x, r)} |f(y)| dy = \sup_{r &gt; 0} \href{../nodes/def.average-operator.html}{A_r |f|(x)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.bound.html&quot;,&quot;target&quot;:&quot;def.bound&quot;},{&quot;href&quot;:&quot;../nodes/def.lebesgue-measure-euclidean.html&quot;,&quot;target&quot;:&quot;def.lebesgue-measure-euclidean&quot;},{&quot;href&quot;:&quot;../nodes/def.average-operator.html&quot;,&quot;target&quot;:&quot;def.average-operator&quot;}]">$$Hf(x) := \sup_{r &gt; 0} \frac{1}{m(B(x, r))} \int_{B(x, r)} |f(y)| dy = \sup_{r &gt; 0} A_r |f|(x)$$</div><p>称为 <span class="mx">$f$</span> 的有心 <strong>Hardy–Littlewood 极大函数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.maximal-dominates.html">极大函数几乎处处控制原函数</a> <span class="an-en" lang="en">The maximal function dominates the absolute value of the original function almost everywhere</span> <code>cor.maximal-dominates</code>
+  <div class="an-stm"><div data-conclusion="cor.maximal-dominates"><div lang="zh-CN"><p>若 <a class="pn-xlink" data-xlink="def.locally-integrable" href="../nodes/def.locally-integrable.html" title="局部可积"><span class="mx">$f\in L^1_{\rm loc}(\mathbb R^n)$</span></a>，则 <span class="mx" data-mg-linked-tex="\href{../nodes/def.maximal-function.html}{Hf}\ge \href{../nodes/def.complex.html}{|f|}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.maximal-function.html&quot;,&quot;target&quot;:&quot;def.maximal-function&quot;},{&quot;href&quot;:&quot;../nodes/def.complex.html&quot;,&quot;target&quot;:&quot;def.complex&quot;}]">$Hf\ge |f|$</span> <a class="pn-xlink" data-xlink="def.ae" href="../nodes/def.ae.html" title="几乎处处">几乎处处</a>成立。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="cor.maximal-dominates"><strong>Conclusion</strong><div lang="en"><p>If <a class="pn-xlink" data-xlink="def.locally-integrable" href="../nodes/def.locally-integrable.en.html" title="locally integrable"><span class="mx">$f\in L^1_{\rm loc}(\mathbb R^n)$</span></a>, then <span class="mx" data-mg-linked-tex="\href{../nodes/def.maximal-function.en.html}{Hf}\ge \href{../nodes/def.complex.en.html}{|f|}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.maximal-function.en.html&quot;,&quot;target&quot;:&quot;def.maximal-function&quot;},{&quot;href&quot;:&quot;../nodes/def.complex.en.html&quot;,&quot;target&quot;:&quot;def.complex&quot;}]">$Hf\ge |f|$</span> holds <a class="pn-xlink" data-xlink="def.ae" href="../nodes/def.ae.en.html" title="almost everywhere">almost everywhere</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Taking the small-radius limit at differentiation points</h3><div class="proof" lang="en"><p>Apply the <a class="pn-xlink" data-xlink="thm.lebesgue-differentiation" href="../nodes/thm.lebesgue-differentiation.en.html" title="differentiation theorem">Lebesgue differentiation theorem</a> to the <a class="pn-xlink" data-xlink="def.locally-integrable" href="../nodes/def.locally-integrable.en.html" title="locally integrable">locally integrable</a> function <span class="mx">$|f|$</span>. Outside the <a class="pn-xlink" data-xlink="def.null-set" href="../nodes/def.null-set.en.html" title="null set">exceptional null set</a>, <a class="pn-xlink" data-xlink="def.average-operator" href="../nodes/def.average-operator.en.html" title="average operator"><span class="mx">$A_r|f|(x)\to|f(x)|$</span></a>. Each average is bounded above by <a class="pn-xlink" data-xlink="def.maximal-function" href="../nodes/def.maximal-function.en.html" title="maximal function"><span class="mx">$Hf(x)$</span></a>, so the limit is bounded above by it as well.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对<a class="pn-xlink" data-xlink="def.locally-integrable" href="../nodes/def.locally-integrable.html" title="局部可积">局部可积</a>的 <span class="mx">$|f|$</span> 用 <a class="pn-xlink" data-xlink="thm.lebesgue-differentiation" href="../nodes/thm.lebesgue-differentiation.html" title="Lebesgue 微分定理">Lebesgue 微分定理</a>。在例外<a class="pn-xlink" data-xlink="def.null-set" href="../nodes/def.null-set.html" title="零集">零集</a>之外，<a class="pn-xlink" data-xlink="def.average-operator" href="../nodes/def.average-operator.html" title="平均算子 Aᵣ"><span class="mx">$A_r|f|(x)\to|f(x)|$</span></a>。每个<a class="pn-xlink" data-xlink="def.average-operator" href="../nodes/def.average-operator.html" title="平均算子 Aᵣ">平均值</a>均不超过 <a class="pn-xlink" data-xlink="def.maximal-function" href="../nodes/def.maximal-function.html" title="极大函数"><span class="mx">$Hf(x)$</span></a>，故极限也不超过它。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.maximal-dominates">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.maximal-dominates.html#e-imp.maximal-dominates">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.differentiation.html#proofs">微分定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.maximal-dominates.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

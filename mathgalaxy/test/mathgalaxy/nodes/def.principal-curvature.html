@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>主曲率与主方向（Principal Curvatures） · 数学星图 MathGalaxy</title>
+<meta name="description" content="给定单位法向 n ，由 prop.weingarten-self-adjoint，切向量空间上的形算子 W 自伴，因而由谱定理有一组单位正交特征向量。它的两个实特征值（按重数计）按大小记为 k1≥ k2 ，称为主曲率。非零特征向量张成的方向称为主方向。当 k1=k2 时称该点为脐点，此时每个切方向都是主方向。坐标… · English: Principal Curvatures">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.principal-curvature.html">
+<link rel="alternate" type="text/markdown" href="def.principal-curvature.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.principal-curvature.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.principal-curvature.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.principal-curvature.html">
+<link rel="alternate" hreflang="x-default" href="def.principal-curvature.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="主曲率与主方向（Principal Curvatures） · 数学星图 MathGalaxy">
+<meta property="og:description" content="给定单位法向 n ，由 prop.weingarten-self-adjoint，切向量空间上的形算子 W 自伴，因而由谱定理有一组单位正交特征向量。它的两个实特征值（按重数计）按大小记为 k1≥ k2 ，称为主曲率。非零特征向量张成的方向称为主方向。当 k1=k2 时称该点为脐点，此时每个切方向都是主方向。坐标… · English: Principal Curvatures">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.principal-curvature.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.principal-curvature.html#concept","name":"主曲率","alternateName":"Principal Curvatures","description":"给定单位法向 n ，由 prop.weingarten-self-adjoint，切向量空间上的形算子 W 自伴，因而由谱定理有一组单位正交特征向量。它的两个实特征值（按重数计）按大小记为 k1≥ k2 ，称为主曲率。非零特征向量张成的方向称为主方向。当 k1=k2 时称该点为脐点，此时每个切方向都是主方向。坐标…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.principal-curvature.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.principal-curvature","keywords":"定义, 微分几何, 主曲率, 主方向, 特征值"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"曲面论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.surface.html"},{"@type":"ListItem","position":4,"name":"主曲率","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.principal-curvature.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.surface.html">曲面论</a><span class="sep">›</span><span aria-current="page">主曲率</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.principal-curvature.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>主曲率<span class="en" lang="en">Principal Curvatures</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.principal-curvature">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.principal-curvature.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">主曲率与主方向</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 29</li><li>微分几何</li><li>曲面论</li></ul>
+    <p class="idline"><code>def.principal-curvature</code> · 定义 · 微分几何 · 主曲率 · 主方向 · 特征值</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>给定单位法向 <span class="mx">$n$</span>，由 <a class="pn-xlink" data-xlink="prop.weingarten-self-adjoint" href="prop.weingarten-self-adjoint.html" title="形算子的自伴性">形算子的自伴性</a>，切向量空间上的<a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换">形算子</a> <span class="mx">$W$</span> <a class="pn-xlink" data-xlink="def.self-adjoint-operator" href="def.self-adjoint-operator.html" title="自伴算子">自伴</a>，因而由<a class="pn-xlink" data-xlink="thm.spectral-theorem" href="thm.spectral-theorem.html" title="谱定理（实对称）">谱定理</a>有一组<a class="pn-xlink" data-xlink="def.orthonormal-family" href="def.orthonormal-family.html" title="标准正交族">单位正交</a><a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>。它的两个实<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>（按重数计）按大小记为 <span class="mx">$k_1\ge k_2$</span>，称为<strong>主曲率</strong>。非零特征向量张成的方向称为<strong>主方向</strong>。当 <span class="mx">$k_1=k_2$</span> 时称该点为<strong>脐点</strong>，此时每个切方向都是主方向。坐标计算见 <a class="pn-xlink" data-xlink="prop.surface-curvature-coordinates" href="prop.surface-curvature-coordinates.html" title="主曲率的坐标计算">主曲率的坐标计算</a>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>沿一个固定的主方向反转法向，主曲率变号。如果还要求按大小排列，新的有序数对就是 <span class="mx">$(-k_2,-k_1)$</span>。</p><p>在非脐点，两个主方向彼此正交。<a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">法曲率</a>在这两个方向上分别取最大值和最小值，详见 <a class="pn-xlink" data-xlink="thm.euler-formula-surface" href="thm.euler-formula-surface.html" title="Euler 公式">Euler 公式</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Given a unit normal <span class="mx">$n$</span>, by <a class="pn-xlink" data-xlink="prop.weingarten-self-adjoint" href="prop.weingarten-self-adjoint.en.html" title="Self-adjointness of the shape operator">Self-adjointness of the shape operator</a> the <a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.en.html" title="Weingarten Map">shape operator</a> <span class="mx">$W$</span> on the tangent vector space is self-adjoint. The <a class="pn-xlink" data-xlink="thm.spectral-theorem" href="thm.spectral-theorem.en.html" title="spectral theorem for real symmetric operators">spectral theorem</a> therefore gives an <a class="pn-xlink" data-xlink="def.orthonormal-family" href="def.orthonormal-family.en.html" title="Orthonormal family">orthonormal</a> eigenbasis. Its two real <a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvalues</a>, counted with multiplicity and ordered as <span class="mx">$k_1\ge k_2$</span>, are called the <strong>principal curvatures</strong>. Directions spanned by nonzero <a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvectors</a> are the <strong>principal directions</strong>. If <span class="mx">$k_1=k_2$</span>, the point is called an <strong>umbilic</strong>, and every tangent direction is principal. For coordinate computations see <a class="pn-xlink" data-xlink="prop.surface-curvature-coordinates" href="prop.surface-curvature-coordinates.en.html" title="coordinate formulas for surface curvatures">coordinate formulas for surface curvatures</a>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>Reversing the normal changes the sign of the principal curvature along each fixed principal direction. If the curvatures are also ordered by size, the new ordered pair is <span class="mx">$(-k_2,-k_1)$</span>.</p><p>At a nonumbilic point the two principal directions are orthogonal. Normal curvature attains its maximum and minimum in these directions, respectively. See <a class="pn-xlink" data-xlink="thm.euler-formula-surface" href="thm.euler-formula-surface.en.html" title="Euler's Formula">Euler's Formula</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.dg-curvature-coordinates">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.first-form-coordinates.html">第一基本形式的坐标表示</a> <span class="plus">+</span> <a href="prop.second-form-coordinates.html">第二基本形式的坐标表示</a> <span class="plus">+</span> <a href="prop.weingarten-self-adjoint.html">形算子的自伴性</a> <span class="plus">+</span> <a href="thm.spectral-theorem.html">谱定理（实对称）</a> <span class="plus">+</span> <a href="def.mean-curvature.html">平均曲率</a> <span class="arrow">⟹</span> <a href="prop.surface-curvature-coordinates.html">主曲率的坐标计算</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.dg-curvature-coordinates.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较两基本形式的矩阵，展开特征方程</div>
+<div data-conclusion="prop.surface-curvature-coordinates"><strong>结论</strong><div lang="zh-CN"><p>设两基本形式在同一参数基下的矩阵依次为 <span class="mx">$g=\left(\begin{smallmatrix}E&amp;F\\ F&amp;G\end{smallmatrix}\right)$</span>、<span class="mx">$h=\left(\begin{smallmatrix}L&amp;M\\ M&amp;N\end{smallmatrix}\right)$</span>。<a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换">形算子</a> <span class="mx">$W$</span> 的矩阵是 <span class="mx">$g^{-1}h$</span>。<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主曲率</a>（按重数计）为 <span class="mx">$\det(h-tg)=0$</span> 的两个实根，并且</p><div class="mx mx-d" data-mg-linked-tex="\href{def.mean-curvature.html}{H}=\tfrac12\href{def.trace.html}{\operatorname{tr}W}=\frac{EN-2FM+GL}{2(EG-F^2)},\qquad K=\href{def.determinant.html}{\det W}=\frac{LN-M^2}{EG-F^2}." data-mg-part-links="[{&quot;href&quot;:&quot;def.mean-curvature.html&quot;,&quot;target&quot;:&quot;def.mean-curvature&quot;},{&quot;href&quot;:&quot;def.trace.html&quot;,&quot;target&quot;:&quot;def.trace&quot;},{&quot;href&quot;:&quot;def.determinant.html&quot;,&quot;target&quot;:&quot;def.determinant&quot;}]">$$H=\tfrac12\operatorname{tr}W=\frac{EN-2FM+GL}{2(EG-F^2)},\qquad K=\det W=\frac{LN-M^2}{EG-F^2}.$$</div><p>其中 <span class="mx">$K$</span> 是两个主曲率之积；<a class="pn-xlink" data-xlink="thm.gauss-equation" href="thm.gauss-equation.html" title="Gauss 方程">Gauss 方程</a>把它与<a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">内蕴曲率</a>联系起来。法向反转后，有序主曲率对变成 <span class="mx">$(-k_2,-k_1)$</span>，<span class="mx">$H$</span> 变号，<span class="mx">$K$</span> 不变。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$A$</span> 是 <span class="mx">$W$</span> 在<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">参数基</a>下的矩阵。由<a class="pn-xlink" data-xlink="prop.weingarten-self-adjoint" href="prop.weingarten-self-adjoint.html" title="形算子的自伴性">自伴性</a>，<span class="mx">$II(v,w)=I(v,Ww)$</span>，故 <span class="mx">$h=gA$</span>。因 <span class="mx">$g$</span> <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">正定</a>可逆，<span class="mx">$A=g^{-1}h$</span>。由<a class="pn-xlink" data-xlink="thm.spectral-theorem" href="thm.spectral-theorem.html" title="谱定理（实对称）">谱定理</a>，存在正交单位<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a>基，故特征根实且<a class="pn-xlink" data-xlink="def.trace" href="def.trace.html" title="迹">迹</a>与<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>分别为两根之和与积。再算</p><div class="mx mx-d">$$\det(h-tg)=\det g\det(A-tI_2)=(EG-F^2)t^2-(EN-2FM+GL)t+LN-M^2.$$</div><p>比较系数即得两式。法向反转时 <span class="mx">$W=-\mathrm dn$</span> 变号，故两根同时取负后需交换次序。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.dg-rodrigues">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.weingarten-self-adjoint.html">形算子的自伴性</a> <span class="plus">+</span> <a href="def.weingarten-map.html">Weingarten 变换</a> <span class="plus">+</span> <a href="def.normal-curvature.html">法曲率</a> <span class="arrow">⟹</span> <a href="thm.rodrigues.html">Rodrigues 定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.dg-rodrigues.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用单位切圆上的方向导数判定主方向</div>
+<div data-conclusion="thm.rodrigues"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$v\in T_pU$</span> 非零，记这个方向的<a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">法曲率</a>为 <span class="mx">$k=k_n(v)$</span>。下列三条等价。</p><ol><li value="1"><span class="mx">$\mathrm{d}r(v)$</span> 是<strong><a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a></strong>，对应的<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主曲率</a>就是 <span class="mx">$k$</span>；</li><li value="2"><a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换"><span class="mx">$\mathrm{d}n(v) = -k\,\mathrm{d}r(v)$</span></a>，即 <span class="mx">$W(\mathrm{d}r(v)) = k\,\mathrm{d}r(v)$</span>；</li><li value="3"><span class="mx">$k_{n}$</span> 在 <span class="mx">$v$</span> 方向取驻值。</li></ol></div></div>
+  <div class="proof"><p>记 <span class="mx">$X=\mathrm dr_p(v)\ne0$</span>，<span class="mx">$x=X/\|X\|$</span>。若 <span class="mx">$W(X)=\lambda X$</span>，则 <span class="mx">$k=\langle Wx,x\rangle=\lambda$</span>。由 <span class="mx">$W(\mathrm dr_p(v))=-\mathrm dn_p(v)$</span>，条件 (1) 与 (2) 等价。</p><p>取任意垂直于 <span class="mx">$x$</span> 的单位切向量 <span class="mx">$y$</span>。在切平面的单位圆上令 <span class="mx">$x(t)=x\cos t+y\sin t$</span>。<a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换">形算子</a><a class="pn-xlink" data-xlink="prop.weingarten-self-adjoint" href="prop.weingarten-self-adjoint.html" title="形算子的自伴性">自伴</a>，故</p><div class="mx mx-d">$$\left.\frac{\mathrm d}{\mathrm dt}\right|_{t=0}
+\langle Wx(t),x(t)\rangle=2\langle Wx,y\rangle.$$</div><p><a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">法曲率</a>只依赖方向。它在 <span class="mx">$v$</span> 的方向取驻值，当且仅当 <span class="mx">$Wx$</span> 没有垂直于 <span class="mx">$x$</span> 的分量，即 <span class="mx">$Wx=\langle Wx,x\rangle x=kx$</span>。这正是 (2)。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.dg-euler">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.weingarten-self-adjoint.html">形算子的自伴性</a> <span class="plus">+</span> <a href="thm.spectral-theorem.html">谱定理（实对称）</a> <span class="plus">+</span> <a href="def.normal-curvature.html">法曲率</a> <span class="arrow">⟹</span> <a href="thm.euler-formula-surface.html">Euler 公式</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.dg-euler.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">谱定理 <span class="mx">$\implies$</span> Euler 公式</div>
+<div data-conclusion="thm.euler-formula-surface"><strong>结论</strong><div lang="zh-CN"><p>取<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a>标架：<span class="mx">$e_{1}, e_{2}$</span> 是单位正交主方向，<span class="mx">$W(e_{i}) = k_{i}e_{i}$</span>。设单位向量 <span class="mx">$V = \cos\theta\,e_{1}+\sin\theta\,e_{2}$</span>，则</p><div class="mx mx-d" data-mg-linked-tex="\href{def.normal-curvature.html}{k_{n}(V)} = \href{def.principal-curvature.html}{k_{1}}\cos^{2}\theta+\href{def.principal-curvature.html}{k_{2}}\sin^{2}\theta ." data-mg-part-links="[{&quot;href&quot;:&quot;def.normal-curvature.html&quot;,&quot;target&quot;:&quot;def.normal-curvature&quot;},{&quot;href&quot;:&quot;def.principal-curvature.html&quot;,&quot;target&quot;:&quot;def.principal-curvature&quot;},{&quot;href&quot;:&quot;def.principal-curvature.html&quot;,&quot;target&quot;:&quot;def.principal-curvature&quot;}]">$$k_{n}(V) = k_{1}\cos^{2}\theta+k_{2}\sin^{2}\theta .$$</div></div></div>
+  <div class="proof"><p>由形算子的自伴性和<a class="pn-xlink" data-xlink="thm.spectral-theorem" href="thm.spectral-theorem.html" title="谱定理（实对称）">实对称矩阵谱定理</a>可取单位正交<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a>标架。主方向标架下 <span class="mx">$W(e_{1}) = k_{1}e_{1}$</span>、<span class="mx">$W(e_{2}) = k_{2}e_{2}$</span>，且 <span class="mx">$e_{1}\perp e_{2}$</span>、<span class="mx">$\lVert e_{1}\rVert = \lVert e_{2}\rVert = 1$</span>。</p><p>设单位向量 <span class="mx">$V = \cos\theta\,e_{1}+\sin\theta\,e_{2}$</span>，则由<a class="pn-xlink" data-xlink="def.normal-curvature" href="def.normal-curvature.html" title="法曲率">法曲率</a>的 <a class="pn-xlink" data-xlink="def.rayleigh-quotient" href="def.rayleigh-quotient.html" title="Rayleigh 商">Rayleigh 商</a>定义，</p><div class="mx mx-d">$$k_{n}(V) = \langle W(V), V\rangle = \Bigl\langle k_{1}\cos\theta\,e_{1}+k_{2}\sin\theta\,e_{2},\ \cos\theta\,e_{1}+\sin\theta\,e_{2}\Bigr\rangle = k_{1}\cos^{2}\theta+k_{2}\sin^{2}\theta .$$</div><p>最后一步只用 <span class="mx">$e_{1}, e_{2}$</span> 的<a class="pn-xlink" data-xlink="def.orthonormal-family" href="def.orthonormal-family.html" title="标准正交族">单位正交性</a>：<span class="mx">$\langle e_{1}, e_{2}\rangle = 0$</span> 把交叉项消掉。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.dg-curvlines">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.weingarten-self-adjoint.html">形算子的自伴性</a> <span class="plus">+</span> <a href="def.first-fundamental-form.html">第一基本形式</a> <span class="plus">+</span> <a href="def.second-fundamental-form.html">第二基本形式</a> <span class="plus">+</span> <a href="prop.surface-curvature-coordinates.html">主曲率的坐标计算</a> <span class="arrow">⟹</span> <a href="prop.curvature-lines.html">曲率线网</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.dg-curvlines.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在参数基下写出主方向的特征方程</div>
+<div data-conclusion="prop.curvature-lines"><strong>结论</strong><div lang="zh-CN"><p>一条<a class="pn-xlink" data-xlink="def.regular-curve" href="def.regular-curve.html" title="正则曲线">正则曲线</a>的切向量处处沿<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a>时，称它为<strong>曲率线</strong>。若两族坐标曲线都是曲率线，就称这个参数网为<strong>曲率线网</strong>。</p><p>在没有<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">脐点</a>的参数区域上，参数网是曲率线网当且仅当<a class="pn-xlink" data-xlink="def.first-fundamental-form" href="def.first-fundamental-form.html" title="第一基本形式">第一基本形式</a>和<a class="pn-xlink" data-xlink="def.second-fundamental-form" href="def.second-fundamental-form.html" title="第二基本形式">第二基本形式</a>同时没有交叉项，即</p><div class="mx mx-d">$$F=M=0.$$</div><p>此时沿 <span class="mx">$r_u,r_v$</span> 的<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主曲率</a>分别是 <span class="mx">$k_u=L/E$</span> 和 <span class="mx">$k_v=N/G$</span>。</p><p>一般地，正则曲线 <span class="mx">$t\mapsto r(u(t),v(t))$</span> 是曲率线当且仅当</p><div class="mx mx-d">$$(EM-FL)\dot u^2+(EN-GL)\dot u\dot v+(FN-GM)\dot v^2=0.$$</div></div></div>
+  <div class="proof"><p>设 <span class="mx">$g,h$</span> 是两基本形式在基 <span class="mx">$r_u,r_v$</span> 下的矩阵。由 <a class="pn-xlink" data-xlink="prop.surface-curvature-coordinates" href="prop.surface-curvature-coordinates.html" title="主曲率的坐标计算">主曲率的坐标计算</a>，<a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换">形算子</a>的矩阵为 <span class="mx">$g^{-1}h$</span>。对非零列向量 <span class="mx">$a=(\dot u,\dot v)^{\mathsf T}$</span>，曲线切向量沿<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a>当且仅当存在 <span class="mx">$k$</span> 使 <span class="mx">$ha=kga$</span>。因 <span class="mx">$g$</span> <a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">正定</a>，<span class="mx">$ga\ne0$</span>，所以存在这样的 <span class="mx">$k$</span> 当且仅当 <span class="mx">$ga$</span> 与 <span class="mx">$ha$</span> 共线。将<a class="pn-xlink" data-xlink="def.determinant" href="def.determinant.html" title="行列式">行列式</a>展开，</p><div class="mx mx-d">$$0=\det(ga,ha)=(E\dot u+F\dot v)(M\dot u+N\dot v)
+ -(F\dot u+G\dot v)(L\dot u+M\dot v),$$</div><p>即得曲率线的微分方程。</p><p>若 <span class="mx">$F=M=0$</span>，则 <span class="mx">$g^{-1}h$</span> 为对角矩阵，对角元为 <span class="mx">$L/E,N/G$</span>。这两个坐标方向都是主方向。</p><p>反过来，若两条坐标方向都是主方向，记对应的<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主曲率</a>为 <span class="mx">$k_u,k_v$</span>。由 <span class="mx">$W$</span> <a class="pn-xlink" data-xlink="prop.weingarten-self-adjoint" href="prop.weingarten-self-adjoint.html" title="形算子的自伴性">自伴</a>，</p><div class="mx mx-d">$$k_uF=\langle W(r_u),r_v\rangle=M=\langle r_u,W(r_v)\rangle=k_vF.$$</div><p>在非<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">脐点</a>，<span class="mx">$r_u,r_v$</span> <a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>，故 <span class="mx">$k_u\ne k_v$</span>。于是 <span class="mx">$F=0$</span>，继而 <span class="mx">$M=0$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.dg-principal-curvlines">
+  <div class="edge-line"><span class="edge-head"><a href="prop.curvature-lines.html">曲率线网</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>曲率线的每一条切线都沿<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.surface-curvature-principal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.surface-curvature-coordinates.html">主曲率的坐标计算</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>广义特征方程的两个实根是<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主曲率</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-principal-H">
+  <div class="edge-line"><span class="edge-head"><a href="def.mean-curvature.html">平均曲率</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$H$</span> 与 <span class="mx">$K$</span> 是 <span class="mx">$k_{1}, k_{2}$</span> 的对称函数，而 <span class="mx">$k_{i}$</span> 正是<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主曲率</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-principal-euler">
+  <div class="edge-line"><span class="edge-head"><a href="thm.euler-formula-surface.html">Euler 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Euler 公式里的 <span class="mx">$k_{1}, k_{2}$</span> 与 <span class="mx">$\theta$</span> 分别是<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主曲率</a>与相对<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a>的夹角。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-principal-rodrigues">
+  <div class="edge-line"><span class="edge-head"><a href="thm.rodrigues.html">Rodrigues 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Rodrigues 公式用法向量的微分刻画<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a>，等价于该方向上的非零切向量是 <span class="mx">$W$</span> 的特征向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.principal-liouville">
+  <div class="edge-line"><span class="edge-head"><a href="thm.liouville-formula.html">Liouville 公式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>球面纬线反例利用球面上两<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主曲率</a>相等，区分主曲率与标架转动项。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.principal-sphere-curvature">
+  <div class="edge-line"><span class="edge-head"><a href="ex.sphere-curvature.html">球面的曲率</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>球面上<a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换">形算子</a>的两个<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>相等，所以每个切方向都是<a class="pn-xlink" data-xlink="def.principal-curvature" href="def.principal-curvature.html" title="主曲率">主方向</a>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.dg-ext-eigen">
+  <div class="edge-line"><span class="edge-head"><a href="def.eigenvalue.html">特征值与特征向量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>主曲率就是<a class="pn-xlink" data-xlink="def.weingarten-map" href="def.weingarten-map.html" title="Weingarten 变换">形算子</a> <span class="mx">$W$</span> 的实<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>；主方向由非零<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>张成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-W-principal">
+  <div class="edge-line"><span class="edge-head"><a href="def.weingarten-map.html">Weingarten 变换</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>主曲率定义为 <span class="mx">$W$</span> 的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>；只有 <span class="mx">$W$</span> 自伴，才有正交的主方向可言。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>M. P. do Carmo, Differential Geometry of Curves and Surfaces (Prentice-Hall, 1976), §3-2, Definition 4, p. 144</li><li>L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §5.3, Proposition 5.6</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">28 个</span></h2><ul class="sibs"><li><a href="def.regular-surface.html">曲面与参数化</a><span class="lay">layer 27</span></li><li><a href="def.first-fundamental-form.html">第一基本形式</a><span class="lay">layer 28</span></li><li><a href="def.ruled-surface.html">直纹面</a><span class="lay">layer 28</span></li><li><a href="def.weingarten-map.html">Weingarten 变换</a><span class="lay">layer 28</span></li><li><a href="def.area-element.html">面积元</a><span class="lay">layer 29</span></li><li><a href="def.second-fundamental-form.html">第二基本形式</a><span class="lay">layer 29</span></li><li><a href="def.developable-surface.html">可展曲面</a><span class="lay">layer 30</span></li><li><a href="def.mean-curvature.html">平均曲率</a><span class="lay">layer 30</span></li><li><a href="def.normal-curvature.html">法曲率</a><span class="lay">layer 30</span></li><li><a href="def.orientable-surface.html">R³ 中的可定向曲面</a><span class="lay">layer 30</span></li><li><a href="prop.surface-area-change.html">曲面面积元的 Gram 公式与换卡律</a><span class="lay">layer 30</span></li><li><a href="ex.cylinder-first-form.html">圆柱的第一基本形式</a><span class="lay">layer 31</span></li><li><a href="prop.first-form-coordinates.html">第一基本形式的坐标表示</a><span class="lay">layer 31</span></li><li><a href="prop.surface-orientation.html">曲面定向的三种等价描述</a><span class="lay">layer 31</span></li><li><a href="lem.flat-matrix-system.html">平坦矩阵方程的整体解</a><span class="lay">layer 32</span></li><li><a href="thm.meusnier.html">Meusnier 定理</a><span class="lay">layer 33</span></li><li><a href="thm.codazzi-mainardi.html">Codazzi–Mainardi 方程</a><span class="lay">layer 34</span></li><li><a href="prop.weingarten-self-adjoint.html">形算子的自伴性</a><span class="lay">layer 35</span></li><li><a href="thm.gauss-equation.html">Gauss 方程</a><span class="lay">layer 35</span></li><li><a href="prop.second-form-coordinates.html">第二基本形式的坐标表示</a><span class="lay">layer 36</span></li><li><a href="thm.rodrigues.html">Rodrigues 定理</a><span class="lay">layer 36</span></li><li><a href="prop.developable-flat.html">可展曲面的零曲率判据</a><span class="lay">layer 38</span></li><li><a href="prop.surface-curvature-coordinates.html">主曲率的坐标计算</a><span class="lay">layer 40</span></li><li><a href="thm.euler-formula-surface.html">Euler 公式</a><span class="lay">layer 40</span></li><li><a href="prop.curvature-lines.html">曲率线网</a><span class="lay">layer 41</span></li><li><a href="thm.developable-iff-flat.html">直纹曲面的可展判据</a><span class="lay">layer 41</span></li><li><a href="thm.fundamental-theorem-surfaces.html">曲面论基本定理</a><span class="lay">layer 46</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.principal-curvature">在星图里打开「主曲率」</a>　·　
+      <a href="../browse/diffgeom.surface.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.principal-curvature.md">Markdown 原文</a>　·　
+      <a href="def.principal-curvature.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.principal-curvature</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

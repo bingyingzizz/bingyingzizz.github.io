@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐面算行列式 \implies 代数边界就是诱导定向的边界 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：方块链边界算子 + 边界的诱导定向 ⟹ 边界的符号约定。在 x^i=α 处取外向向量 (2α-1)ei 。把它排在剩余坐标向量 e1,…,widehat ei,…,en 之前，所得矩阵相对标准基的行列式为 (2α-1)(-1)^i-1=(-1)^i+α 。由外向在前的规则，这就是面…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.spivak-boundary-sign.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">imp.spivak-boundary-sign</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.spivak-boundary-sign</code></p>
+  <h1>逐面算行列式 <span class="mx">$\implies$</span> 代数边界就是诱导定向的边界</h1>
+  <p class="pf-rel big"><a href="../nodes/def.boundary-operator.html">方块链边界算子</a> <span class="op">+</span> <a href="../nodes/def.boundary-orientation.html">边界的诱导定向</a> <span class="op">⟹</span> <a href="../nodes/prop.boundary-sign-convention.html">边界的符号约定</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.boundary-operator.html">方块链边界算子</a> <span class="an-en" lang="en">Boundary Operator</span> <code>def.boundary-operator</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：「把<a class="pn-xlink" data-xlink="def.singular-cube" href="../nodes/def.singular-cube.html" title="奇异方块">方块</a>的一个面取出来」这件事有统一的写法：固定某个坐标为此端或彼端，再乘一个符号，全部加起来就是边界。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.boundary-orientation.html">边界的诱导定向</a> <span class="an-en" lang="en">Induced orientation of the boundary</span> <code>def.boundary-orientation</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维光滑<a class="pn-xlink" data-xlink="def.boundary-manifold" href="../nodes/def.boundary-manifold.html" title="带边流形">带边流形</a>，<span class="mx">$n\ge1$</span>，<a class="pn-xlink" data-xlink="def.boundary-manifold" href="../nodes/def.boundary-manifold.html" title="带边流形">图卡</a>取值于 <span class="mx">$\{x^n\le0\}$</span>。<span class="mx">$M$</span> 的<strong>定向</strong>是在每个<a class="pn-xlink" data-xlink="def.tangent-space-with-boundary" href="../nodes/def.tangent-space-with-boundary.html" title="切空间（含边界点）">切空间</a> <a class="pn-xlink" data-xlink="def.tangent-space-with-boundary" href="../nodes/def.tangent-space-with-boundary.html" title="切空间（含边界点）"><span class="mx">$T_pM$</span></a> 上选取一个定向，使每点附近都有处处为正的连续标架。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.boundary-sign-convention.html">边界的符号约定</a> <span class="an-en" lang="en">Sign Convention for Boundaries</span> <code>prop.boundary-sign-convention</code>
+  <div class="an-stm"><div data-conclusion="prop.boundary-sign-convention"><div lang="zh-CN"><p>取标准定向的 <span class="mx">$I^n=[0,1]^n$</span>，<span class="mx">$n\ge1$</span>。第 <span class="mx">$(i,\alpha)$</span> 个面 <span class="mx">$x^i=\alpha$</span> 按剩余坐标的原次序参数化。在面的相对内部，<a class="pn-xlink" data-xlink="def.boundary-orientation" href="../nodes/def.boundary-orientation.html" title="边界的诱导定向">诱导边界定向</a>按外向向量在前规定，则该参数化相对于<a class="pn-xlink" data-xlink="def.boundary-orientation" href="../nodes/def.boundary-orientation.html" title="边界的诱导定向">诱导定向</a>的符号为 <span class="mx">$(-1)^{i+\alpha}$</span>。因此按诱导定向取各面的带符号和，恰给出方块的代数边界。</p><p>若一个<a class="pn-xlink" data-xlink="def.manifold-chart" href="../nodes/def.manifold-chart.html" title="图卡">保向局部参数化</a>将该面的一段相对内部映到定向<a class="pn-xlink" data-xlink="def.boundary-manifold" href="../nodes/def.boundary-manifold.html" title="带边流形">带边流形</a>的边界，并将内侧映到流形内侧，且在该处微分可逆，则在这一片上同样适用此符号。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.boundary-sign-convention"><strong>Conclusion</strong><div lang="en"><p>Give <span class="mx">$I^n=[0,1]^n$</span> its standard orientation, with <span class="mx">$n\ge1$</span>. Parametrize face <span class="mx">$(i,\alpha)$</span> given by <span class="mx">$x^i=\alpha$</span> using the remaining coordinates in their original order. On the relative interior of the face use the outward-vector-first boundary orientation. Then the sign of this parametrization relative to the induced orientation is <span class="mx">$(-1)^{i+\alpha}$</span>. Thus the signed sum of faces with induced orientations is precisely the algebraic boundary of the cube.</p><p>The same sign applies if an orientation-preserving local parametrization maps a patch of the relative interior of this face to the boundary of an oriented manifold with boundary, takes the interior side to the interior side and has invertible differential there.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Computing determinants face by face <span class="mx">$\implies$</span> the algebraic boundary agrees with the boundary with its induced orientation</h3><div class="proof" lang="en"><p>On the face <span class="mx">$x^i=\alpha$</span> take the <a class="pn-xlink" data-xlink="def.boundary-orientation" href="../nodes/def.boundary-orientation.en.html" title="Induced boundary orientation">outward vector</a> <span class="mx">$(2\alpha-1)e_i$</span>. Placing it before the remaining coordinate vectors <span class="mx">$e_1,\ldots,\widehat e_i,\ldots,e_n$</span> gives a matrix with <a class="pn-xlink" data-xlink="def.determinant" href="../nodes/def.determinant.en.html" title="determinant">determinant</a> <span class="mx">$(2\alpha-1)(-1)^{i-1}=(-1)^{i+\alpha}$</span> relative to the <a class="pn-xlink" data-xlink="def.coordinate" href="../nodes/def.coordinate.en.html" title="coordinates">standard basis</a>. By the <a class="pn-xlink" data-xlink="def.boundary-orientation" href="../nodes/def.boundary-orientation.en.html" title="Induced boundary orientation">outward-first convention</a>, this is the orientation sign of the face, in agreement with its coefficient in the <a class="pn-xlink" data-xlink="def.boundary-operator" href="../nodes/def.boundary-operator.en.html" title="Boundary Operator">boundary operator</a>. In dimension one the two endpoints carry a minus sign and a plus sign, respectively. For an orientation-preserving local parametrization that preserves the interior side, the invertible derivative sends outward vectors to outward vectors and preserves the ambient orientation. Thus the same test applies.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>在 <span class="mx">$x^i=\alpha$</span> 处取<a class="pn-xlink" data-xlink="def.boundary-orientation" href="../nodes/def.boundary-orientation.html" title="边界的诱导定向">外向向量</a> <span class="mx">$(2\alpha-1)e_i$</span>。把它排在剩余坐标向量 <span class="mx">$e_1,\ldots,\widehat e_i,\ldots,e_n$</span> 之前，所得矩阵相对<a class="pn-xlink" data-xlink="def.coordinate" href="../nodes/def.coordinate.html" title="坐标">标准基</a>的<a class="pn-xlink" data-xlink="def.determinant" href="../nodes/def.determinant.html" title="行列式">行列式</a>为 <span class="mx">$(2\alpha-1)(-1)^{i-1}=(-1)^{i+\alpha}$</span>。由<a class="pn-xlink" data-xlink="def.boundary-orientation" href="../nodes/def.boundary-orientation.html" title="边界的诱导定向">外向在前</a>的规则，这就是面的定向符号，与<a class="pn-xlink" data-xlink="def.boundary-operator" href="../nodes/def.boundary-operator.html" title="方块链边界算子">边界算子</a>的系数一致。一维时两个端点分别取负号与正号。保向且保内侧的局部参数化，其可逆导数把外向向量送到外向向量，保持环境定向，故保留同一判据。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.spivak-boundary-sign">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.boundary-sign-convention.html#e-imp.spivak-boundary-sign">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.spivak-boundary-sign.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

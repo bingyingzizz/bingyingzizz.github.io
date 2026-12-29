@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在环境空间中考察连通子集 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：子空间拓扑 + 子空间拓扑的传递性 + 闭开集 + 完全不连通空间 + 连通与连通分量 ⟹ 全不连通对子空间封闭。若 C⊆ Y⊆ X ，则从 Y 和从 X 诱导到 C 的拓扑相同。故 Y 中的每个非空连通子集在 X 中仍连通，只能包含在 X 的一个单点连通分量内。又若 K 在 X…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.totally-disconnected-subspace.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.stone.html#proofs">Stone 与 Stonean</a><span class="sep">›</span><span aria-current="page">imp.totally-disconnected-subspace</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.totally-disconnected-subspace</code></p>
+  <h1>在环境空间中考察连通子集</h1>
+  <p class="pf-rel big"><a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="op">+</span> <a href="../nodes/prop.subspace-transitive.html">子空间拓扑的传递性</a> <span class="op">+</span> <a href="../nodes/def.clopen.html">闭开集</a> <span class="op">+</span> <a href="../nodes/def.totally-disconnected.html">完全不连通空间</a> <span class="op">+</span> <a href="../nodes/def.connected.html">连通与连通分量</a> <span class="op">⟹</span> <a href="../nodes/prop.totally-disconnected-subspace.html">全不连通对子空间封闭</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">5</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="an-en" lang="en">Subspace topology</span> <code>def.subspace-topology</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集"><span class="mx">$(X, \mathcal{T})$</span></a> 是<a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$Y \subseteq X$</span>。<span class="mx">$Y$</span> 上的<strong>子空间拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, U \cap Y : U \in \mathcal{T} \,\}$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.subspace-transitive.html">子空间拓扑的传递性</a> <span class="an-en" lang="en">Transitivity of the subspace topology</span> <code>prop.subspace-transitive</code>
+  <div class="an-stm"><p>设 <span class="mx">$A\subseteq Y\subseteq X$</span>，其中 <span class="mx">$Y$</span> 取<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。从 <span class="mx">$Y$</span> 或从 <span class="mx">$X$</span> 诱导到 <span class="mx">$A$</span> 的拓扑相同。特别地，<span class="mx">$A$</span> 在这两个环境中的<a class="pn-xlink" data-xlink="def.compact" href="../nodes/def.compact.html" title="紧">紧性</a>一致。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.clopen.html">闭开集</a> <span class="an-en" lang="en">Clopen</span> <code>def.clopen</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$K\subseteq X$</span> 同时开且闭时称为<strong>闭开集</strong>，等价地，<span class="mx">$K$</span> 和 <span class="mx">$X\setminus K$</span> 都开。若两者均非空，就给出 <span class="mx">$X$</span> 的一个<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">分离</a>。</p><p>若对任意两个不同点，都有闭开集包含其中一点而不含另一点，就称空间 <span class="mx">$X$</span> <strong>全分离</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.totally-disconnected.html">完全不连通空间</a> <span class="an-en" lang="en">Totally disconnected space</span> <code>def.totally-disconnected</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 称为<strong>完全不连通的</strong>，也称<strong>全不连通的</strong>，如果它的<strong>每个<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">连通分量</a>都是单点</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.connected.html">连通与连通分量</a> <span class="an-en" lang="en">Connected</span> <code>def.connected</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 叫<strong>不连通的</strong>，如果它可以写成两个不交非空开集之并 <span class="mx">$X = U \sqcup V$</span>，这样的 <span class="mx">$U,V$</span> 称为 <span class="mx">$X$</span> 的一个<strong>分离</strong>；否则叫<strong>连通的</strong>。<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$A\subseteq X$</span> <strong>连通</strong>，是指 <span class="mx">$A$</span> 取<a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>后连通。</p><p>包含 <span class="mx">$x$</span> 的<strong>连通分量</strong> <span class="mx">$C(x)$</span> 定义为所有含 <span class="mx">$x$</span> 的连通子集的并。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.totally-disconnected-subspace.html">全不连通对子空间封闭</a> <span class="an-en" lang="en">Total disconnectedness passes to subspaces</span> <code>prop.totally-disconnected-subspace</code>
+  <div class="an-stm"><div data-conclusion="prop.totally-disconnected-subspace"><div lang="zh-CN"><p><strong><a class="pn-xlink" data-xlink="def.totally-disconnected" href="../nodes/def.totally-disconnected.html" title="完全不连通空间">全不连通</a></strong>空间的<strong><a class="pn-xlink" data-xlink="def.subspace-topology" href="../nodes/def.subspace-topology.html" title="子空间拓扑">子空间</a></strong>仍全不连通；同样地，<a class="pn-xlink" data-xlink="def.clopen" href="../nodes/def.clopen.html" title="闭开集">闭开集</a>限制到子空间上仍是闭开集。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.totally-disconnected-subspace"><strong>Conclusion</strong><div lang="en"><p>Every <strong>subspace</strong> of a <strong>totally disconnected</strong> space is totally disconnected. Likewise, the restriction of a clopen set to a subspace is clopen.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Viewing connected subsets in the ambient space</h3><div class="proof" lang="en"><p>If <span class="mx">$C\subseteq Y\subseteq X$</span>, then <span class="mx">$Y$</span> and <span class="mx">$X$</span> induce the same topology on <span class="mx">$C$</span>. Thus each nonempty connected <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> of <span class="mx">$Y$</span> stays connected in <span class="mx">$X$</span> and lies in a singleton connected component of <span class="mx">$X$</span>. Also, if <span class="mx">$K$</span> is both closed and open in <span class="mx">$X$</span> then <span class="mx">$K\cap Y$</span> and <span class="mx">$Y\setminus K$</span> are open in <span class="mx">$Y$</span>, so <span class="mx">$K\cap Y$</span> is clopen.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$C\subseteq Y\subseteq X$</span>，则从 <span class="mx">$Y$</span> 和从 <span class="mx">$X$</span> 诱导到 <span class="mx">$C$</span> 的<a class="pn-xlink" data-xlink="prop.subspace-transitive" href="../nodes/prop.subspace-transitive.html" title="子空间拓扑的传递性">拓扑相同</a>。故 <span class="mx">$Y$</span> 中的每个非空<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">连通子集</a>在 <span class="mx">$X$</span> 中仍连通，只能包含在 <span class="mx">$X$</span> 的一个单点<a class="pn-xlink" data-xlink="def.connected" href="../nodes/def.connected.html" title="连通与连通分量">连通分量</a>内。又若 <span class="mx">$K$</span> 在 <span class="mx">$X$</span> 中既闭又开，则 <span class="mx">$K\cap Y$</span> 和 <span class="mx">$Y\setminus K$</span> 都在 <span class="mx">$Y$</span> 中开，故 <span class="mx">$K\cap Y$</span> <a class="pn-xlink" data-xlink="def.clopen" href="../nodes/def.clopen.html" title="闭开集">闭开</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.totally-disconnected-subspace">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.totally-disconnected-subspace.html#e-imp.totally-disconnected-subspace">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.stone.html#proofs">Stone 与 Stonean 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.totally-disconnected-subspace.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

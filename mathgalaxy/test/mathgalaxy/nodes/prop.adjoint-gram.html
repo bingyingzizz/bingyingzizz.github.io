@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一般基下的伴随矩阵公式（Adjoint matrix formula in a general basis） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设两个非零有限维内积空间之间的线性映射 T:V→ W 的矩阵为 A ，定义域和值域所选基的 Gram 矩阵分别为 G,H 。则 [T^ast]=G^-1A^†H 。若 V=W 且两边取相同的基，保内积的条件是 A^†GA=G 。 · English: Adjoint matrix formula in a general basis">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.adjoint-gram.html">
+<link rel="alternate" type="text/markdown" href="prop.adjoint-gram.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.adjoint-gram.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.adjoint-gram.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.adjoint-gram.html">
+<link rel="alternate" hreflang="x-default" href="prop.adjoint-gram.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="一般基下的伴随矩阵公式（Adjoint matrix formula in a general basis） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设两个非零有限维内积空间之间的线性映射 T:V→ W 的矩阵为 A ，定义域和值域所选基的 Gram 矩阵分别为 G,H 。则 [T^ast]=G^-1A^†H 。若 V=W 且两边取相同的基，保内积的条件是 A^†GA=G 。 · English: Adjoint matrix formula in a general basis">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.adjoint-gram.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.adjoint-gram.html#concept","name":"一般基下的伴随矩阵公式","alternateName":"Adjoint matrix formula in a general basis","description":"设两个非零有限维内积空间之间的线性映射 T:V→ W 的矩阵为 A ，定义域和值域所选基的 Gram 矩阵分别为 G,H 。则 [T^ast]=G^-1A^†H 。若 V=W 且两边取相同的基，保内积的条件是 A^†GA=G 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.adjoint-gram.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"一般基下的伴随矩阵公式, 线性代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"多重线性与张量","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html"},{"@type":"ListItem","position":4,"name":"一般基下的伴随矩阵公式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.adjoint-gram.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.multilinear.html">多重线性与张量</a><span class="sep">›</span><span aria-current="page">一般基下的伴随矩阵公式</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.adjoint-gram.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>一般基下的伴随矩阵公式<span class="en" lang="en">Adjoint matrix formula in a general basis</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.adjoint-gram">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.adjoint-gram.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 27</li><li>抽象代数</li><li>多重线性与张量</li></ul>
+    <p class="idline"><code>prop.adjoint-gram</code> · 一般基下的伴随矩阵公式 · 线性代数</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设两个非零有限维内积空间之间的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$T:V\to W$</span> 的矩阵为 <span class="mx">$A$</span>，定义域和值域所选基的 <a class="pn-xlink" data-xlink="def.gram-matrix" href="def.gram-matrix.html" title="Gram 矩阵">Gram 矩阵</a>分别为 <span class="mx">$G,H$</span>。则 <span class="mx" data-mg-linked-tex="[T^{\ast}]=G^{-1}\href{def.conjugate-transpose.html}{A^{\dagger}}H" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$[T^{\ast}]=G^{-1}A^{\dagger}H$</span>。若 <span class="mx">$V=W$</span> 且两边取相同的基，<a class="pn-xlink" data-xlink="prop.linear-isometry-inner-product" href="prop.linear-isometry-inner-product.html" title="内积空间线性等距的判据">保内积</a>的条件是 <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.html}{A^{\dagger}}GA=G" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A^{\dagger}GA=G$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.operator-adjoint.html">伴随算子</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let a <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> <span class="mx">$T:V\to W$</span> between two nonzero finite-dimensional inner product spaces have matrix <span class="mx">$A$</span>, and let the Gram matrices of the chosen bases of the domain and codomain be <span class="mx">$G,H$</span>, respectively. Then <span class="mx" data-mg-linked-tex="[T^{\ast}]=G^{-1}\href{def.conjugate-transpose.en.html}{A^{\dagger}}H" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.en.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$[T^{\ast}]=G^{-1}A^{\dagger}H$</span>. If <span class="mx">$V=W$</span> and the same basis is chosen on both sides, the condition for preserving the inner product is <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.en.html}{A^{\dagger}}GA=G" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.en.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A^{\dagger}GA=G$</span>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.adjoint-gram">
+  <div class="edge-line"><span class="edge-head"><a href="prop.finite-adjoint.html">有限维伴随的存在唯一性</a>、<a href="prop.gram-coordinates.html">内积的坐标与 Gram 矩阵换基</a>、<a href="prop.gram-positive.html">Gram 矩阵的正定性与线性无关</a>、<a href="prop.matrix-invertibility.html">方阵可逆的秩与核判据</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.adjoint-gram.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将伴随恒等式写成坐标等式</div>
+<div data-conclusion="prop.adjoint-gram"><strong>结论</strong><div lang="zh-CN"><p>设两个非零有限维内积空间之间的<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$T:V\to W$</span> 的矩阵为 <span class="mx">$A$</span>，定义域和值域所选基的 <a class="pn-xlink" data-xlink="def.gram-matrix" href="def.gram-matrix.html" title="Gram 矩阵">Gram 矩阵</a>分别为 <span class="mx">$G,H$</span>。则 <span class="mx" data-mg-linked-tex="[T^{\ast}]=G^{-1}\href{def.conjugate-transpose.html}{A^{\dagger}}H" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$[T^{\ast}]=G^{-1}A^{\dagger}H$</span>。若 <span class="mx">$V=W$</span> 且两边取相同的基，<a class="pn-xlink" data-xlink="prop.linear-isometry-inner-product" href="prop.linear-isometry-inner-product.html" title="内积空间线性等距的判据">保内积</a>的条件是 <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.html}{A^{\dagger}}GA=G" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A^{\dagger}GA=G$</span>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.finite-adjoint" href="prop.finite-adjoint.html" title="有限维伴随的存在唯一性">有限维伴随的存在唯一性</a>，记其矩阵为 <span class="mx">$B$</span>。由<a class="pn-xlink" data-xlink="prop.gram-coordinates" href="prop.gram-coordinates.html" title="内积的坐标与 Gram 矩阵换基">内积的坐标公式</a>，<a class="pn-xlink" data-xlink="def.operator-adjoint" href="def.operator-adjoint.html" title="伴随算子">伴随恒等式</a>及其共轭给出</p><div class="mx mx-d" data-mg-linked-tex="\href{def.conjugate-transpose.html}{y^{\dagger}}HAx=(By)^{\dagger}Gx,\qquad \href{def.conjugate-transpose.html}{x^{\dagger}}\href{def.conjugate-transpose.html}{A^{\dagger}}Hy=\href{def.conjugate-transpose.html}{x^{\dagger}}GBy." data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$$y^{\dagger}HAx=(By)^{\dagger}Gx,\qquad x^{\dagger}A^{\dagger}Hy=x^{\dagger}GBy.$$</div><p>令 <span class="mx">$x,y$</span> 逐个取坐标向量，得 <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.html}{A^{\dagger}}H=GB" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$A^{\dagger}H=GB$</span>。基向量<a class="pn-xlink" data-xlink="def.linear-independence" href="def.linear-independence.html" title="线性无关">线性无关</a>，故 <a class="pn-xlink" data-xlink="def.gram-matrix" href="def.gram-matrix.html" title="Gram 矩阵">Gram 矩阵</a><a class="pn-xlink" data-xlink="def.positive-definite-matrix" href="def.positive-definite-matrix.html" title="正定矩阵">正定</a>；若 <span class="mx">$Gc=0$</span>，则 <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.html}{c^{\dagger}}Gc=0" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$c^{\dagger}Gc=0$</span> 推出 <span class="mx">$c=0$</span>，故由<a class="pn-xlink" data-xlink="prop.matrix-invertibility" href="prop.matrix-invertibility.html" title="方阵可逆的秩与核判据">方阵可逆的秩与核判据</a><a class="pn-xlink" data-xlink="def.invertible-matrix" href="def.invertible-matrix.html" title="可逆矩阵">可逆</a>。解得 <span class="mx" data-mg-linked-tex="B=G^{-1}\href{def.conjugate-transpose.html}{A^{\dagger}}H" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$B=G^{-1}A^{\dagger}H$</span>。同一组基下，保内积等价于 <span class="mx" data-mg-linked-tex="\href{def.conjugate-transpose.html}{y^{\dagger}}\href{def.conjugate-transpose.html}{A^{\dagger}}GAx=\href{def.conjugate-transpose.html}{y^{\dagger}}Gx" data-mg-part-links="[{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;},{&quot;href&quot;:&quot;def.conjugate-transpose.html&quot;,&quot;target&quot;:&quot;def.conjugate-transpose&quot;}]">$y^{\dagger}A^{\dagger}GAx=y^{\dagger}Gx$</span> 对一切 <span class="mx">$x,y$</span> 成立，逐项比较即得结论。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.ml14-isometry-to-adjoint-gram">
+  <div class="edge-line"><span class="edge-head"><a href="def.isometry.html">线性等距映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>最后一项刻画同一有限维实或复内积空间的保内积<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>，复情形并非双线性型等距。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gram-matrix-for-adjoint-gram">
+  <div class="edge-line"><span class="edge-head"><a href="def.gram-matrix.html">Gram 矩阵</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两组基各自的 <a class="pn-xlink" data-xlink="def.gram-matrix" href="def.gram-matrix.html" title="Gram 矩阵">Gram 矩阵</a>修正了非标准正交坐标下的内积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.operator-adjoint-for-adjoint-gram">
+  <div class="edge-line"><span class="edge-head"><a href="def.operator-adjoint.html">伴随算子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把伴随的配对恒等式写成坐标形式，就能解出反向映射的矩阵。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.conjugate-transpose-for-adjoint-gram">
+  <div class="edge-line"><span class="edge-head"><a href="def.conjugate-transpose.html">共轭转置</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原映射矩阵取<a class="pn-xlink" data-xlink="def.conjugate-transpose" href="def.conjugate-transpose.html" title="共轭转置">共轭转置</a>后，还须在两侧乘相应的 <a class="pn-xlink" data-xlink="def.gram-matrix" href="def.gram-matrix.html" title="Gram 矩阵">Gram 矩阵</a>或其逆。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., §7A, 7.9, p. 232（标准正交基情形。一般基下的公式由内积的坐标表达式直接推出）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">61 个</span></h2><ul class="sibs"><li><a href="def.bilinear-form.html">双线性型</a><span class="lay">layer 10</span></li><li><a href="def.bilinear-map.html">双线性映射</a><span class="lay">layer 10</span></li><li><a href="def.multilinear-map.html">多线性映射</a><span class="lay">layer 10</span></li><li><a href="def.algebraic-perfect-pairing.html">代数完美配对</a><span class="lay">layer 11</span></li><li><a href="def.alternating-map.html">交错多线性映射</a><span class="lay">layer 11</span></li><li><a href="def.form-orthogonal-complement.html">双线性型的正交补</a><span class="lay">layer 11</span></li><li><a href="def.isotropic-vector.html">迷向向量</a><span class="lay">layer 11</span></li><li><a href="def.nondegenerate-form.html">双线性型的非退化性</a><span class="lay">layer 11</span></li><li><a href="def.tensor-product-vs.html">张量积（向量空间）</a><span class="lay">layer 11</span></li><li><a href="def.form-isometry.html">双线性空间的等距同构</a><span class="lay">layer 12</span></li><li><a href="def.isotropic-subspace.html">迷向子空间</a><span class="lay">layer 12</span></li><li><a href="def.matrix-of-bilinear-form.html">双线性型的矩阵</a><span class="lay">layer 12</span></li><li><a href="def.symplectic-form.html">辛形式</a><span class="lay">layer 12</span></li><li><a href="def.hyperbolic-plane.html">双曲平面</a><span class="lay">layer 13</span></li><li><a href="def.lagrangian-subspace.html">Lagrange 子空间</a><span class="lay">layer 13</span></li><li><a href="def.symplectic-basis.html">辛基</a><span class="lay">layer 13</span></li><li><a href="lem.equal-norm-isometry.html">等二次型值向量的等距变换</a><span class="lay">layer 13</span></li><li><a href="def.symplectic-matrix.html">辛矩阵与辛群</a><span class="lay">layer 14</span></li><li><a href="def.exterior-power.html">外幂</a><span class="lay">layer 16</span></li><li><a href="def.symmetric-power.html">对称幂</a><span class="lay">layer 16</span></li><li><a href="def.exterior-algebra.html">外代数</a><span class="lay">layer 17</span></li><li><a href="def.symmetric-algebra.html">对称代数</a><span class="lay">layer 17</span></li><li><a href="def.exterior-power-module.html">交换环上模的外幂</a><span class="lay">layer 18</span></li><li><a href="def.symmetric-algebra-module.html">交换环上模的对称代数</a><span class="lay">layer 18</span></li><li><a href="def.symmetric-power-module.html">交换环上模的对称幂</a><span class="lay">layer 18</span></li><li><a href="prop.tensor-vs-basis.html">纯张量映射的双线性与张量积维数</a><span class="lay">layer 20</span></li><li><a href="def.congruent-matrices.html">合同矩阵</a><span class="lay">layer 21</span></li><li><a href="def.gram-matrix.html">Gram 矩阵</a><span class="lay">layer 21</span></li><li><a href="prop.form-coordinates.html">双线性型的坐标与合同换基</a><span class="lay">layer 22</span></li><li><a href="def.inertia-index.html">惯性指数</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-module-universal-and-operations.html">模外幂的泛性质与运算</a><span class="lay">layer 23</span></li><li><a href="prop.gram-positive.html">Gram 矩阵的正定性与线性无关</a><span class="lay">layer 23</span></li><li><a href="thm.tensor-universal-property.html">张量积的万有性质</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-universal-vs.html">外幂的万有性质与诱导映射</a><span class="lay">layer 24</span></li><li><a href="prop.symmetric-algebra-components-universal.html">对称代数的齐次分量与万有性质</a><span class="lay">layer 24</span></li><li><a href="prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a><span class="lay">layer 24</span></li><li><a href="thm.exterior-power-direct-sum.html">直和的外幂分解</a><span class="lay">layer 24</span></li><li><a href="thm.exterior-power-finite-free-basis.html">有限自由模外幂的基</a><span class="lay">layer 24</span></li><li><a href="prop.determinant-finite-free-top-exterior.html">顶外幂给出的行列式</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-basis-vs.html">外幂的基与维数</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-complementary-perfect-pairing.html">互补次数外幂的完美配对</a><span class="lay">layer 25</span></li><li><a href="prop.exterior-graded-product.html">外积的良定义与分次交换律</a><span class="lay">layer 25</span></li><li><a href="prop.gram-coordinates.html">内积的坐标与 Gram 矩阵换基</a><span class="lay">layer 25</span></li><li><a href="prop.symmetric-power-finite-free-basis.html">有限自由模对称幂的单项式基</a><span class="lay">layer 25</span></li><li><a href="prop.form-splitting.html">非退化子空间的正交分解</a><span class="lay">layer 26</span></li><li><a href="prop.symmetric-monomials.html">对称幂的单项式基与维数</a><span class="lay">layer 26</span></li><li><a href="prop.symplectic-group.html">辛矩阵与辛基的变换</a><span class="lay">layer 26</span></li><li><a href="thm.det-as-exterior.html">行列式 = 最高外幂上的作用</a><span class="lay">layer 26</span></li><li><a href="thm.lagrange-identity.html">Lagrange 恒等式</a><span class="lay">layer 26</span></li><li><a href="lem.witt-extension.html">Witt 延拓引理</a><span class="lay">layer 27</span></li><li><a href="prop.symplectic-determinant.html">辛矩阵的行列式为一</a><span class="lay">layer 27</span></li><li><a href="thm.sylvester-law-inertia.html">惯性定理</a><span class="lay">layer 27</span></li><li><a href="thm.symplectic-normal-form.html">辛标准形定理</a><span class="lay">layer 27</span></li><li><a href="cor.inertia-rank.html">惯性指数与秩、定性</a><span class="lay">layer 28</span></li><li><a href="prop.form-complement-dimension.html">正交补的维数与二重正交补</a><span class="lay">layer 28</span></li><li><a href="prop.gram-determinant.html">Gram 行列式与正交化</a><span class="lay">layer 28</span></li><li><a href="thm.witt-cancellation.html">Witt 消去定理</a><span class="lay">layer 28</span></li><li><a href="prop.lagrangian-criteria.html">Lagrange 子空间判据</a><span class="lay">layer 29</span></li><li><a href="thm.witt-decomposition.html">Witt 分解定理</a><span class="lay">layer 29</span></li><li><a href="cor.witt-index.html">Witt 指标与双曲平面的个数</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.adjoint-gram">在星图里打开「一般基下的伴随矩阵公式」</a>　·　
+      <a href="../browse/algebra.multilinear.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.adjoint-gram.md">Markdown 原文</a>　·　
+      <a href="prop.adjoint-gram.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.adjoint-gram</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

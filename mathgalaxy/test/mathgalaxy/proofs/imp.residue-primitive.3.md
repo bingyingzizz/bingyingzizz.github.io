@@ -1,0 +1,6 @@
+# 去心圆盘上的原函数判据
+`imp.residue-primitive` · 推出 · strong 边 · 根 `../`
+
+`thm.ftc-riemann-part2` Newton–Leibniz 公式 + `thm.laurent` Laurent 展开定理 + `thm.complex-power-series-derivative` 复幂级数的逐项求导 + `lem.power-series-calculus-radius` 幂级数逐项微分与积分的半径不变性 + `thm.convergence-radius` 收敛半径 + `prop.residue-laurent-coefficient` 留数与 Laurent 展开的负一次项 + `def.contour-integral` 复围道积分 + `prop.complex-differentiable-continuous` 复可微蕴含连续 → `prop.residue-primitive` 去心圆盘上的原函数判据
+
+的半径为无穷大。由幂级数逐项积分的半径不变性，式中两部分的形式原函数分别在上述范围内收敛，可用复幂级数的逐项求导定理。后一部分带负号，且 $(1/(w+h)-1/w)/h=-1/(w(w+h))\to-1/w^2$。将复合差商分解为两个差商的乘积，便得到 $\sum_{k\ge2}c_{-k}w^{-k}$。合并正幂部分并用 $c_{-1}=0$，即得 $F'=f$。

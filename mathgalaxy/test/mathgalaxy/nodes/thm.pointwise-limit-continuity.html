@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>连续函数点态极限的连续点集（points of continuity of a pointwise limit） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X 是 Baire 空间， E 是度量空间，连续映射列 fn:X→ E 逐点收敛到 f 。则 f 的全体连续点组成的集合 cont(f) 是 X 中的稠密 Gδ 集。 · English: points of continuity of a pointwise limit">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.pointwise-limit-continuity.html">
+<link rel="alternate" type="text/markdown" href="thm.pointwise-limit-continuity.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.pointwise-limit-continuity.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.pointwise-limit-continuity.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.pointwise-limit-continuity.html">
+<link rel="alternate" hreflang="x-default" href="thm.pointwise-limit-continuity.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="连续函数点态极限的连续点集（points of continuity of a pointwise limit） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X 是 Baire 空间， E 是度量空间，连续映射列 fn:X→ E 逐点收敛到 f 。则 f 的全体连续点组成的集合 cont(f) 是 X 中的稠密 Gδ 集。 · English: points of continuity of a pointwise limit">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.pointwise-limit-continuity.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.pointwise-limit-continuity.html#concept","name":"连续点集是稠密 Gδ 集","alternateName":"points of continuity of a pointwise limit","description":"设 X 是 Baire 空间， E 是度量空间，连续映射列 fn:X→ E 逐点收敛到 f 。则 f 的全体连续点组成的集合 cont(f) 是 X 中的稠密 Gδ 集。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.pointwise-limit-continuity.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"Baire 纲, 连续"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"Baire 纲与三大定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.baire.html"},{"@type":"ListItem","position":4,"name":"连续点集是稠密 Gδ 集","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.pointwise-limit-continuity.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.baire.html">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">连续点集是稠密 Gδ 集</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.pointwise-limit-continuity.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>连续点集是稠密 Gδ 集<span class="en" lang="en">points of continuity of a pointwise limit</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.pointwise-limit-continuity">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.pointwise-limit-continuity.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">连续函数点态极限的连续点集</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 23</li><li>泛函分析</li><li>Baire 纲与三大定理</li></ul>
+    <p class="idline"><code>thm.pointwise-limit-continuity</code> · Baire 纲 · 连续</p>
+    <p class="aka"><span class="aka-k">又称</span>连续点集<span class="aka-s">·</span>Baire-Osgood<span class="aka-s">·</span>逐点极限连续点</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X$</span> 是 <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.html" title="Baire 空间">Baire 空间</a>，<span class="mx">$E$</span> 是<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>列 <span class="mx">$f_n:X\to E$</span> <a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a>到 <span class="mx">$f$</span>。则 <span class="mx">$f$</span> 的全体连续点组成的集合 <span class="mx" data-mg-linked-tex="\href{def.continuous-map.html}{\operatorname{cont}(f)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.continuous-map.html&quot;,&quot;target&quot;:&quot;def.continuous-map&quot;}]">$\operatorname{cont}(f)$</span> 是 <span class="mx">$X$</span> 中的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a> <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.html" title="Gδ 集与 Fσ 集"><span class="mx">$G_\delta$</span></a> 集。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点极限</a>可能有间断点。例如 <span class="mx">$x^n$</span> 在 <span class="mx">$[0,1]$</span> 上的逐点极限恰在 <span class="mx">$1$</span> 处不连续。连续点集为 <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.html" title="Gδ 集与 Fσ 集"><span class="mx">$G_\delta$</span></a> 只涉及局部振幅，<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>性则使用 <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.html" title="Baire 空间">Baire 性</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$X$</span> be a Baire space and <span class="mx">$E$</span> a <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.en.html" title="metric space">metric space</a>. Suppose a sequence of continuous maps <span class="mx">$f_n:X\to E$</span> converges pointwise to <span class="mx">$f$</span>. Then the set of all points of continuity of <span class="mx">$f$</span>, denoted by <span class="mx" data-mg-linked-tex="\href{def.continuous-map.en.html}{\operatorname{cont}(f)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.continuous-map.en.html&quot;,&quot;target&quot;:&quot;def.continuous-map&quot;}]">$\operatorname{cont}(f)$</span>, is a dense <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.en.html" title="G-delta and F-sigma sets"><span class="mx">$G_\delta$</span></a> set in <span class="mx">$X$</span>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>A pointwise limit can have discontinuities. For example, the pointwise limit of <span class="mx">$x^n$</span> on <span class="mx">$[0,1]$</span> is discontinuous precisely at <span class="mx">$1$</span>. That the set of continuity points is a <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.en.html" title="G-delta and F-sigma sets"><span class="mx">$G_\delta$</span></a> set follows from local oscillation alone. Density uses the Baire property.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fa-baire-pointwise">
+  <div class="edge-line"><span class="edge-head"><a href="lem.countable-closed-cover.html">闭覆盖的内点</a>、<a href="def.baire-space.html">Baire 空间</a>、<a href="cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a>、<a href="prop.cauchy-subsequence-limit.html">Cauchy 列的子列极限</a>、<a href="def.pointwise-convergence.html">逐点收敛</a>、<a href="def.continuous-map.html">连续映射</a>、<a href="def.metric-space.html">距离空间</a>、<a href="def.g-delta.html">Gδ 集与 Fσ 集</a>、<a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a>、<a href="def.interior.html">内部</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">10 前提</span><a class="edge-perma" href="../proofs/imp.fa-baire-pointwise.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先在稠密集上控制尾项，再用像的直径刻画连续点</div>
+<div data-conclusion="thm.pointwise-limit-continuity"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是 <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.html" title="Baire 空间">Baire 空间</a>，<span class="mx">$E$</span> 是<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>列 <span class="mx">$f_n:X\to E$</span> <a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a>到 <span class="mx">$f$</span>。则 <span class="mx">$f$</span> 的全体连续点组成的集合 <span class="mx" data-mg-linked-tex="\href{def.continuous-map.html}{\operatorname{cont}(f)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.continuous-map.html&quot;,&quot;target&quot;:&quot;def.continuous-map&quot;}]">$\operatorname{cont}(f)$</span> 是 <span class="mx">$X$</span> 中的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a> <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.html" title="Gδ 集与 Fσ 集"><span class="mx">$G_\delta$</span></a> 集。</p></div></div>
+  <div class="proof"><p>记靶空间的度量为 <span class="mx">$d$</span>。对正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$k,n$</span> 令</p><div class="mx mx-d">$$F_{n,k}=\bigcap_{i,j\ge n}\{x:d(f_i(x),f_j(x))\le1/k\}.$$</div><p>由三角不等式，</p><div class="mx mx-d">$$|d(a,b)-d(a',b')|\le d(a,a')+d(b,b').$$</div><p>所以 <span class="mx">$f_i,f_j$</span> 连续时，<span class="mx">$x\mapsto d(f_i(x),f_j(x))$</span> 连续。于是 <span class="mx">$F_{n,k}$</span> 是<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>的交，仍闭。对每个 <span class="mx">$x$</span>，<a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a>给出 <span class="mx">$f_n(x)\to f(x)$</span>，而<a class="pn-xlink" data-xlink="prop.cauchy-subsequence-limit" href="prop.cauchy-subsequence-limit.html" title="Cauchy 列的子列极限">收敛列是 Cauchy 列</a>，故固定 <span class="mx">$k$</span> 时这些闭集覆盖 <span class="mx">$X$</span>。由<a class="pn-xlink" data-xlink="lem.countable-closed-cover" href="lem.countable-closed-cover.html" title="闭覆盖的内点">可数闭覆盖引理</a>，<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部"><span class="mx">$O_k=\bigcup_n\operatorname{int}F_{n,k}$</span></a> 开且<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>。因 <span class="mx">$X$</span> 是 <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.html" title="Baire 空间">Baire 空间</a>，<span class="mx">$O=\bigcap_k O_k$</span> 稠密。</p><p>取 <span class="mx">$x\in O$</span> 和 <span class="mx">$\varepsilon&gt;0$</span>，由<a class="pn-xlink" data-xlink="cor.archimedean-epsilon" href="cor.archimedean-epsilon.html" title="Archimedes 的 ε 形式与取整">阿基米德性质</a>选 <span class="mx">$3/k&lt;\varepsilon$</span>。再由 <span class="mx">$x\in O_k$</span> 取下标 <span class="mx">$n$</span> 及含 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U\subseteq F_{n,k}$</span>。对每个 <span class="mx">$y\in U$</span> 固定 <span class="mx">$i=n$</span>，令 <span class="mx">$j\to\infty$</span>，由距离的连续性得 <span class="mx">$d(f(y),f_n(y))\le1/k$</span>。再缩小 <span class="mx">$U$</span> 使 <span class="mx">$d(f_n(y),f_n(x))&lt;1/k$</span>，由三角不等式得 <span class="mx">$d(f(y),f(x))&lt;\varepsilon$</span>。故连续点集包含 <span class="mx">$O$</span>。</p><p>为说明整个连续点集也是 <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.html" title="Gδ 集与 Fσ 集"><span class="mx">$G_\delta$</span></a>，令 <span class="mx">$A_k$</span> 是所有满足 <span class="mx">$\operatorname{diam}f(U)\le1/k$</span> 的非空开集 <span class="mx">$U$</span> 的并，即只取像中任意两点相距不超过 <span class="mx">$1/k$</span> 的开集。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续点</a>有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>映入半径 <span class="mx">$1/(2k)$</span> 的球，故属于每个 <span class="mx">$A_k$</span>。反过来，属于所有 <span class="mx">$A_k$</span> 的点有像直径任意小的开邻域，故为连续点。于是 <span class="mx" data-mg-linked-tex="\href{def.continuous-map.html}{\operatorname{cont}(f)}=\bigcap_k A_k" data-mg-part-links="[{&quot;href&quot;:&quot;def.continuous-map.html&quot;,&quot;target&quot;:&quot;def.continuous-map&quot;}]">$\operatorname{cont}(f)=\bigcap_k A_k$</span>。</p></div>
+  <div class="edge-note"><p>两端误差均由 <span class="mx">$F_{n,k}$</span> 上的<a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点极限</a>估计控制，中间一项由 <span class="mx">$f_n$</span> 的连续性控制。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.fa-baire-space-thm.pointwise-limit-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="def.baire-space.html">Baire 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>使用可数个稠密<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>之交稠密这一性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-metric-space-thm.pointwise-limit-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="def.metric-space.html">距离空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标空间取度量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-continuous-map-thm.pointwise-limit-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-map.html">连续映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数族中的映射均连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-gdelta">
+  <div class="edge-line"><span class="edge-head"><a href="def.g-delta.html">Gδ 集与 Fσ 集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用像的直径分别控制每个精度下的振幅，连续点集正是所得<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的可数交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.baire-pointwise-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.pointwise-convergence.html">逐点收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在每个固定的 <span class="mx">$x$</span> 处，函数值序列在目标<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>中收敛，速度可依赖于 <span class="mx">$x$</span>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>A. Freire, Notes on Baire’s Theorem, pp. 5–6, Theorem and Lemma（讲义设 Hausdorff，用闭覆盖证明稠密性。这里不需分离性，另用像的直径刻画所有连续点）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.baire-space.html">Baire 空间</a><span class="lay">layer 4</span></li><li><a href="def.g-delta.html">Gδ 集与 Fσ 集</a><span class="lay">layer 4</span></li><li><a href="def.nowhere-dense.html">无处稠密</a><span class="lay">layer 5</span></li><li><a href="thm.baire-open-subset.html">Baire 的开子集是 Baire</a><span class="lay">layer 5</span></li><li><a href="def.meager-set.html">第一纲 / 第二纲</a><span class="lay">layer 6</span></li><li><a href="def.residual-set.html">剩余集</a><span class="lay">layer 7</span></li><li><a href="prop.baire-characterizations.html">Baire 空间的等价刻画</a><span class="lay">layer 8</span></li><li><a href="def.topological-vector-space.html">拓扑向量空间</a><span class="lay">layer 9</span></li><li><a href="lem.countable-closed-cover.html">闭覆盖的内点</a><span class="lay">layer 9</span></li><li><a href="def.locally-convex-space.html">局部凸空间</a><span class="lay">layer 10</span></li><li><a href="thm.locally-compact-baire.html">局部紧 Hausdorff 是 Baire</a><span class="lay">layer 12</span></li><li><a href="prop.tvs-linear-subspace.html">拓扑向量空间的线性子空间</a><span class="lay">layer 20</span></li><li><a href="prop.metric-gdelta.html">度量空间中闭集是 Gδ 集，开集是 Fσ 集</a><span class="lay">layer 21</span></li><li><a href="def.f-space.html">F 空间与 Fréchet 空间</a><span class="lay">layer 22</span></li><li><a href="thm.baire.html">Baire 纲定理</a><span class="lay">layer 22</span></li><li><a href="cor.ubp-resonance.html">共振集是稠密 Gδ 集</a><span class="lay">layer 25</span></li><li><a href="thm.open-mapping-banach.html">开映射定理（Banach 版）</a><span class="lay">layer 25</span></li><li><a href="thm.open-mapping-f-space.html">F 空间开映射定理</a><span class="lay">layer 25</span></li><li><a href="thm.ubp.html">共鸣定理</a><span class="lay">layer 25</span></li><li><a href="thm.ubp-baire-tvs.html">Baire 拓扑向量空间的一致有界</a><span class="lay">layer 25</span></li><li><a href="cor.ubp-pointwise-limit.html">逐点极限的范数界</a><span class="lay">layer 26</span></li><li><a href="thm.bilinear-jointly-continuous.html">分别连续双线性映射联合连续</a><span class="lay">layer 26</span></li><li><a href="thm.bounded-inverse.html">逆算子定理</a><span class="lay">layer 26</span></li><li><a href="thm.closed-graph-f-space.html">F 空间闭图像定理</a><span class="lay">layer 26</span></li><li><a href="thm.closed-graph.html">闭图像定理</a><span class="lay">layer 27</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.pointwise-limit-continuity">在星图里打开「连续点集是稠密 Gδ 集」</a>　·　
+      <a href="../browse/fa.baire.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.pointwise-limit-continuity.md">Markdown 原文</a>　·　
+      <a href="thm.pointwise-limit-continuity.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.pointwise-limit-continuity</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

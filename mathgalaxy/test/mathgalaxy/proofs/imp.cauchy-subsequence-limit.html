@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用三角不等式比较尾项 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：距离空间 + 度量收敛 + 完备 ⟹ Cauchy 列的子列极限。给定 ε0 。若 xn→ x ，取 N 使 n≥ N 时 d(xn,x)&lt;ε/2 。由三角不等式， m,n≥ N 时有 d(xm,xn)≤ d(xm,x)+d(x,xn)&lt;ε ，故它是 Cauchy 列。 再设 (x…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.cauchy-subsequence-limit.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metric.html#proofs">度量空间</a><span class="sep">›</span><span aria-current="page">imp.cauchy-subsequence-limit</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cauchy-subsequence-limit</code></p>
+  <h1>用三角不等式比较尾项</h1>
+  <p class="pf-rel big"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">+</span> <a href="../nodes/def.metric-convergence.html">度量收敛</a> <span class="op">+</span> <a href="../nodes/def.complete.html">完备</a> <span class="op">⟹</span> <a href="../nodes/prop.cauchy-subsequence-limit.html">Cauchy 列的子列极限</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-space.html">距离空间</a> <span class="an-en" lang="en">Metric space</span> <code>def.metric-space</code>
+  <div class="an-stm"><p><strong>距离空间</strong>是一对 <span class="mx">$(X,d)$</span>：<span class="mx">$X$</span> 是集合，<span class="mx">$d : X \times X \to [0, +\infty )$</span> 是 <span class="mx">$X$</span> 上的<strong>距离</strong>，满足</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-convergence.html">度量收敛</a> <span class="an-en" lang="en">Convergence of sequences in metric spaces</span> <code>def.metric-convergence</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间"><span class="mx">$(X,d)$</span></a> 是<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$(x_n)$</span> 是 <span class="mx">$X$</span> 中的序列，<span class="mx">$x\in X$</span>。若</p><div class="mx mx-d">$$\forall\varepsilon&gt;0,\ \exists N,\ \forall n\ge N:\quad d(x_n,x)&lt;\varepsilon,$$</div><p>就称 <span class="mx">$(x_n)$</span> <strong>收敛到</strong> <span class="mx">$x$</span>，记作 <span class="mx">$x_n\to x$</span>，并称 <span class="mx">$x$</span> 为它的<strong>极限</strong>。若存在这样的 <span class="mx">$x\in X$</span>，就称 <span class="mx">$(x_n)$</span> 在 <span class="mx">$X$</span> 中<strong>收敛</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complete.html">完备</a> <span class="an-en" lang="en">Complete</span> <code>def.complete</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间"><span class="mx">$(X, d)$</span></a> 是<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">距离空间</a>。<span class="mx">$X$</span> 中的序列 <span class="mx">$\{x_{n}\}$</span> 是 <strong>Cauchy 列</strong>，当且仅当</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0, \exists N : m, n \ge N \implies d(x_m, x_n) &lt; \varepsilon$$</div><p>称 <span class="mx">$X$</span> <strong>完备</strong>，当且仅当 <span class="mx">$X$</span> 中每个 Cauchy 列都在 <span class="mx">$X$</span> 中<a class="pn-xlink" data-xlink="def.metric-convergence" href="../nodes/def.metric-convergence.html" title="度量收敛">收敛</a>：</p><div class="mx mx-d">$$\{x_n\}\ \text{Cauchy} \implies \exists x \in X : x_n \to x$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cauchy-subsequence-limit.html">Cauchy 列的子列极限</a> <span class="an-en" lang="en">A Cauchy sequence with a convergent subsequence converges to the same limit</span> <code>prop.cauchy-subsequence-limit</code>
+  <div class="an-stm"><div data-conclusion="prop.cauchy-subsequence-limit"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>中的<a class="pn-xlink" data-xlink="def.metric-convergence" href="../nodes/def.metric-convergence.html" title="度量收敛">收敛列</a>是 <a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.html" title="完备">Cauchy 列</a>。若一个 Cauchy 列有子列收敛到 <span class="mx">$x$</span>，则全列收敛到 <span class="mx">$x$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.cauchy-subsequence-limit"><strong>Conclusion</strong><div lang="en"><p>Every <a class="pn-xlink" data-xlink="def.metric-convergence" href="../nodes/def.metric-convergence.en.html" title="Metric convergence">convergent sequence</a> in a <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space">metric space</a> is Cauchy. If a <a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.en.html" title="complete">Cauchy sequence</a> has a subsequence converging to <span class="mx">$x$</span>, then the whole sequence <a class="pn-xlink" data-xlink="def.metric-convergence" href="../nodes/def.metric-convergence.en.html" title="Metric convergence">converges</a> to <span class="mx">$x$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Compare tail terms using the triangle inequality</h3><div class="proof" lang="en"><p>Given <span class="mx">$\varepsilon&gt;0$</span>, if <a class="pn-xlink" data-xlink="def.metric-convergence" href="../nodes/def.metric-convergence.en.html" title="Metric convergence"><span class="mx">$x_n\to x$</span></a>, choose <span class="mx">$N$</span> such that when <span class="mx">$n\ge N$</span> we have <span class="mx">$d(x_n,x)&lt;\varepsilon/2$</span>. By the <a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.en.html" title="metric space">triangle inequality</a>, for <span class="mx">$m,n\ge N$</span>, <span class="mx">$d(x_m,x_n)\le d(x_m,x)+d(x,x_n)&lt;\varepsilon$</span>; hence the sequence is <a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.en.html" title="complete">Cauchy</a>.</p><p>Now suppose <span class="mx">$(x_n)$</span> is Cauchy and its subsequence satisfies <span class="mx">$x_{n_k}\to x$</span>. Choose <span class="mx">$N$</span> so that terms with both indices at least <span class="mx">$N$</span> are less than <span class="mx">$\varepsilon/2$</span> apart. Then fix <span class="mx">$n_k\ge N$</span> such that <span class="mx">$d(x_{n_k},x)&lt;\varepsilon/2$</span>. Hence for <span class="mx">$n\ge N$</span> we have <span class="mx">$d(x_n,x)\le d(x_n,x_{n_k})+d(x_{n_k},x)&lt;\varepsilon$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>给定 <span class="mx">$\varepsilon&gt;0$</span>。若 <a class="pn-xlink" data-xlink="def.metric-convergence" href="../nodes/def.metric-convergence.html" title="度量收敛"><span class="mx">$x_n\to x$</span></a>，取 <span class="mx">$N$</span> 使 <span class="mx">$n\ge N$</span> 时 <span class="mx">$d(x_n,x)&lt;\varepsilon/2$</span>。由<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">三角不等式</a>，<span class="mx">$m,n\ge N$</span> 时有 <span class="mx">$d(x_m,x_n)\le d(x_m,x)+d(x,x_n)&lt;\varepsilon$</span>，故它是 <a class="pn-xlink" data-xlink="def.complete" href="../nodes/def.complete.html" title="完备">Cauchy 列</a>。</p><p>再设 <span class="mx">$(x_n)$</span> 是 Cauchy 列，且子列 <span class="mx">$x_{n_k}\to x$</span>。先取 <span class="mx">$N$</span> 使任意两个下标至少为 <span class="mx">$N$</span> 的项相距小于 <span class="mx">$\varepsilon/2$</span>，再固定 <span class="mx">$n_k\ge N$</span> 使 <span class="mx">$d(x_{n_k},x)&lt;\varepsilon/2$</span>。于是 <span class="mx">$n\ge N$</span> 时有 <span class="mx">$d(x_n,x)\le d(x_n,x_{n_k})+d(x_{n_k},x)&lt;\varepsilon$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cauchy-subsequence-limit">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cauchy-subsequence-limit.html#e-imp.cauchy-subsequence-limit">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metric.html#proofs">度量空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cauchy-subsequence-limit.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

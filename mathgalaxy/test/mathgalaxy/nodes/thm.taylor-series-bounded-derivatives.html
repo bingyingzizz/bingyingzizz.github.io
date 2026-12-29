@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>导数一致有界时的 Taylor 展开（Taylor expansion under uniformly bounded derivatives） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 δ0 ，实值函数 f 在 I=(x0-δ,x0+δ) 上无穷次可导，且存在常数 M≥0 使 |f^(n)(x)|≤ M 对一切整数 n≥0 与 x∈ I 成立。则 f 在 x0 处的 Taylor 级数在 I 上一致收敛到 f 。 · English: Taylor expansion under uniformly bounded derivatives">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.taylor-series-bounded-derivatives.html">
+<link rel="alternate" type="text/markdown" href="thm.taylor-series-bounded-derivatives.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.taylor-series-bounded-derivatives.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.taylor-series-bounded-derivatives.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.taylor-series-bounded-derivatives.html">
+<link rel="alternate" hreflang="x-default" href="thm.taylor-series-bounded-derivatives.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="导数一致有界时的 Taylor 展开（Taylor expansion under uniformly bounded derivatives） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 δ0 ，实值函数 f 在 I=(x0-δ,x0+δ) 上无穷次可导，且存在常数 M≥0 使 |f^(n)(x)|≤ M 对一切整数 n≥0 与 x∈ I 成立。则 f 在 x0 处的 Taylor 级数在 I 上一致收敛到 f 。 · English: Taylor expansion under uniformly bounded derivatives">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.taylor-series-bounded-derivatives.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3AA8D8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.taylor-series-bounded-derivatives.html#concept","name":"导数一致有界时的 Taylor 展开","alternateName":"Taylor expansion under uniformly bounded derivatives","description":"设 δ0 ，实值函数 f 在 I=(x0-δ,x0+δ) 上无穷次可导，且存在常数 M≥0 使 |f^(n)(x)|≤ M 对一切整数 n≥0 与 x∈ I 成立。则 f 在 x0 处的 Taylor 级数在 I 上一致收敛到 f 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.taylor-series-bounded-derivatives.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"数学分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis"},{"@type":"ListItem","position":3,"name":"微分中值定理与 Taylor","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.mvt.html"},{"@type":"ListItem","position":4,"name":"导数一致有界时的 Taylor 展开","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.taylor-series-bounded-derivatives.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#3AA8D8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis">数学分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.mvt.html">微分中值定理与 Taylor</a><span class="sep">›</span><span aria-current="page">导数一致有界时的 Taylor 展开</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.taylor-series-bounded-derivatives.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>导数一致有界时的 Taylor 展开<span class="en" lang="en">Taylor expansion under uniformly bounded derivatives</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.taylor-series-bounded-derivatives">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.taylor-series-bounded-derivatives.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 31</li><li>数学分析</li><li>微分中值定理与 Taylor</li></ul>
+    <p class="idline"><code>thm.taylor-series-bounded-derivatives</code> · 定理</p>
+    <p class="aka"><span class="aka-k">又称</span>Taylor expansion under uniformly bounded derivatives</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$\delta&gt;0$</span>，<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a> <span class="mx">$f$</span> 在 <span class="mx">$I=(x_0-\delta,x_0+\delta)$</span> 上<a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k">无穷次可导</a>，且存在常数 <span class="mx">$M\ge0$</span> 使 <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k"><span class="mx">$|f^{(n)}(x)|\le M$</span></a> 对一切<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n\ge0$</span> 与 <span class="mx">$x\in I$</span> 成立。则 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 处的 <a class="pn-xlink" data-xlink="def.taylor-series-remainder" href="def.taylor-series-remainder.html" title="Taylor 级数与余项">Taylor 级数</a>在 <span class="mx">$I$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到 <span class="mx">$f$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.taylor-series-remainder.html">Taylor 级数与余项</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$\delta&gt;0$</span>. Suppose the <a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.en.html" title="function">real-valued function</a> <span class="mx">$f$</span> is infinitely differentiable on <span class="mx">$I=(x_0-\delta,x_0+\delta)$</span> and there is a constant <span class="mx">$M\ge0$</span> such that <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.en.html" title="higher derivatives and C-k functions"><span class="mx">$|f^{(n)}(x)|\le M$</span></a> for every <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integer</a> <span class="mx">$n\ge0$</span> and every <span class="mx">$x\in I$</span>. Then the Taylor series of <span class="mx">$f$</span> about <span class="mx">$x_0$</span> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence">converges uniformly</a> on <span class="mx">$I$</span> to <span class="mx">$f$</span>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.taylor-series-bounded-derivatives">
+  <div class="edge-line"><span class="edge-head"><a href="thm.taylor.html">Taylor 公式</a>、<a href="def.taylor-series-remainder.html">Taylor 级数与余项</a>、<a href="cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a>、<a href="thm.ratio-test.html">比值判别法（d'Alembert）</a>、<a href="thm.series-term-zero.html">级数收敛的必要条件</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.taylor-series-bounded-derivatives.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">估计 Lagrange 余项</div>
+<div data-conclusion="thm.taylor-series-bounded-derivatives"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\delta&gt;0$</span>，<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a> <span class="mx">$f$</span> 在 <span class="mx">$I=(x_0-\delta,x_0+\delta)$</span> 上<a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k">无穷次可导</a>，且存在常数 <span class="mx">$M\ge0$</span> 使 <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k"><span class="mx">$|f^{(n)}(x)|\le M$</span></a> 对一切<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n\ge0$</span> 与 <span class="mx">$x\in I$</span> 成立。则 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 处的 <a class="pn-xlink" data-xlink="def.taylor-series-remainder" href="def.taylor-series-remainder.html" title="Taylor 级数与余项">Taylor 级数</a>在 <span class="mx">$I$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到 <span class="mx">$f$</span>。</p></div></div>
+  <div class="proof"><p><span class="mx">$x=x_0$</span> 时误差恒为零。固定 <span class="mx">$x\in I$</span>，<span class="mx">$x\ne x_0$</span>。<a class="pn-xlink" data-xlink="thm.taylor" href="thm.taylor.html" title="Taylor 公式">Lagrange 余项</a>形式给出 <span class="mx">$\xi$</span> 介于两点之间，使 <span class="mx">$n$</span> 阶 <a class="pn-xlink" data-xlink="def.taylor-series-remainder" href="def.taylor-series-remainder.html" title="Taylor 级数与余项">Taylor 多项式</a>的误差为 <span class="mx" data-mg-linked-tex="f^{(n+1)}(\xi)(x-x_0)^{n+1}/\href{def.factorial.html}{(n+1)!}" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$f^{(n+1)}(\xi)(x-x_0)^{n+1}/(n+1)!$</span>。因此对所有 <span class="mx">$x\in I$</span>，误差的绝对值都不超过 <span class="mx" data-mg-linked-tex="b_n=M\delta^{n+1}/\href{def.factorial.html}{(n+1)!}" data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$b_n=M\delta^{n+1}/(n+1)!$</span>。</p><p>若 <span class="mx">$M=0$</span>，误差恒为零。若 <span class="mx">$M&gt;0$</span>，由<a class="pn-xlink" data-xlink="cor.archimedean-epsilon" href="cor.archimedean-epsilon.html" title="Archimedes 的 ε 形式与取整">阿基米德性质</a>，<span class="mx">$b_{n+1}/b_n=\delta/(n+2)\to0$</span>。由<a class="pn-xlink" data-xlink="thm.ratio-test" href="thm.ratio-test.html" title="比值判别法（d'Alembert）">比值判别法</a>，<span class="mx">$\sum_{n\ge 0}b_n$</span> 收敛，故其<a class="pn-xlink" data-xlink="thm.series-term-zero" href="thm.series-term-zero.html" title="级数收敛的必要条件">通项趋于零</a>。由于上界与 <span class="mx">$x$</span> 无关，收敛在整个 <span class="mx">$I$</span> 上一致。 ∎</p></div>
+  <div class="edge-note"><p><strong>结论。</strong></p><p>设 <span class="mx">$\delta&gt;0$</span>，<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a> <span class="mx">$f$</span> 在 <span class="mx">$I=(x_0-\delta,x_0+\delta)$</span> 上<a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k">无穷次可导</a>，且存在常数 <span class="mx">$M\ge0$</span> 使 <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.html" title="高阶导数与 C^k"><span class="mx">$|f^{(n)}(x)|\le M$</span></a> 对一切<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n\ge0$</span> 与 <span class="mx">$x\in I$</span> 成立。则 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 处的 <a class="pn-xlink" data-xlink="def.taylor-series-remainder" href="def.taylor-series-remainder.html" title="Taylor 级数与余项">Taylor 级数</a>在 <span class="mx">$I$</span> 上<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到 <span class="mx">$f$</span>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.taylor-series-remainder-taylor-series-bounded-derivatives">
+  <div class="edge-line"><span class="edge-head"><a href="def.taylor-series-remainder.html">Taylor 级数与余项</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>利用各阶导数的共同上界控制截断余项，证明它随阶数增加趋于零。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.higher-derivative-to-taylor-series-bounded-derivatives">
+  <div class="edge-line"><span class="edge-head"><a href="def.higher-derivative.html">高阶导数与 C^k</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同一常数必须对区间内所有点和所有阶数的导数同时给出上界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.uniform-taylor-bounded">
+  <div class="edge-line"><span class="edge-head"><a href="def.uniform-convergence.html">一致收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定误差后，截断阶数可对整个区间统一选取。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>W. Rudin, Principles of Mathematical Analysis, 3rd ed., Theorem 5.15, pp. 110–111 (Lagrange remainder estimate)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">23 个</span></h2><ul class="sibs"><li><a href="def.convex-function.html">凸函数</a><span class="lay">layer 21</span></li><li><a href="def.local-extremum.html">局部极值</a><span class="lay">layer 21</span></li><li><a href="prop.convex-secant-slopes.html">凸函数的割线斜率判据</a><span class="lay">layer 22</span></li><li><a href="thm.finite-jensen.html">有限 Jensen 不等式</a><span class="lay">layer 22</span></li><li><a href="def.higher-derivative.html">高阶导数与 C^k</a><span class="lay">layer 24</span></li><li><a href="thm.fermat.html">Fermat 引理</a><span class="lay">layer 24</span></li><li><a href="def.taylor-series-remainder.html">Taylor 级数与余项</a><span class="lay">layer 25</span></li><li><a href="prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a><span class="lay">layer 26</span></li><li><a href="thm.derivative-rules.html">求导法则</a><span class="lay">layer 27</span></li><li><a href="thm.rolle.html">Rolle 中值定理</a><span class="lay">layer 29</span></li><li><a href="thm.cauchy-mvt.html">Cauchy 中值定理</a><span class="lay">layer 30</span></li><li><a href="thm.mvt.html">Lagrange 中值定理</a><span class="lay">layer 30</span></li><li><a href="thm.taylor.html">Taylor 公式</a><span class="lay">layer 30</span></li><li><a href="cor.constant-iff-zero-derivative.html">导数为零 ⟺ 常函数</a><span class="lay">layer 31</span></li><li><a href="prop.derivative-monotone.html">导数符号 ⟹ 单调性</a><span class="lay">layer 31</span></li><li><a href="thm.lhopital.html">L'Hôpital 法则</a><span class="lay">layer 31</span></li><li><a href="prop.taylor-peano.html">Taylor 公式（Peano 余项）</a><span class="lay">layer 32</span></li><li><a href="thm.convex-criterion.html">凸性的导数判据</a><span class="lay">layer 32</span></li><li><a href="thm.taylor-integral-remainder.html">Taylor 公式（积分余项）</a><span class="lay">layer 33</span></li><li><a href="thm.elementary-derivatives.html">初等函数的导数</a><span class="lay">layer 35</span></li><li><a href="thm.wallis-product.html">Wallis 乘积公式</a><span class="lay">layer 37</span></li><li><a href="thm.stirling-with-remainder.html">带余项的 Stirling 公式</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.taylor-series-bounded-derivatives">在星图里打开「导数一致有界时的 Taylor 展开」</a>　·　
+      <a href="../browse/analysis.mvt.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.taylor-series-bounded-derivatives.md">Markdown 原文</a>　·　
+      <a href="thm.taylor-series-bounded-derivatives.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.taylor-series-bounded-derivatives</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐元展开生成元 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有限生成模 + 标量限制 + 模 ⟹ 标量限制保持有限生成。设 S=∑i=1^kf(R)si （ si∈ S ）、 N=∑j=1^lSnj （ nj∈ N ）。取 n∈ N ，写 n=∑jtjnj ， tj∈ S ；再写 tj=∑if(rij)si ， rij∈ R 。由 N 是…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.scalar-restriction-fg.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.module.html#proofs">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">imp.scalar-restriction-fg</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.scalar-restriction-fg</code></p>
+  <h1>逐元展开生成元</h1>
+  <p class="pf-rel big"><a href="../nodes/def.finitely-generated-module.html">有限生成模</a> <span class="op">+</span> <a href="../nodes/def.scalar-restriction.html">标量限制</a> <span class="op">+</span> <a href="../nodes/def.module.html">模</a> <span class="op">⟹</span> <a href="../nodes/prop.scalar-restriction-fg.html">标量限制保持有限生成</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.finitely-generated-module.html">有限生成模</a> <span class="an-en" lang="en">Finitely generated module</span> <code>def.finitely-generated-module</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a>，<span class="mx">$M$</span> 为其<a class="pn-xlink" data-xlink="def.module" href="../nodes/def.module.html" title="模">含幺左模</a>。若存在有限多个元素 <span class="mx">$m_1,\cdots,m_k\in M$</span>（允许 <span class="mx">$k=0$</span>），使得</p><div class="mx mx-d">$$M = Am_1+\cdots+Am_k,$$</div><p>即每个 <span class="mx">$m\in M$</span> 都能写成 <span class="mx">$m=a_1m_1+\cdots+a_km_k$</span>（<span class="mx">$a_i\in A$</span>），则称 <span class="mx">$M$</span> 是<strong>有限生成</strong>的，称 <span class="mx">$m_1,\cdots,m_k$</span> 为一组生成元。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.scalar-restriction.html">标量限制</a> <span class="an-en" lang="en">Restriction of Scalars</span> <code>def.scalar-restriction</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : R \to S$</span> 是<a class="pn-xlink" data-xlink="def.ring-hom" href="../nodes/def.ring-hom.html" title="环同态">含幺环同态</a>（<span class="mx">$f(1) = 1$</span>）。给定左 <span class="mx">$S$</span>-模 <span class="mx">$P$</span>，定义左 <span class="mx">$R$</span>-模 <span class="mx">$f_{\ast} P$</span>：<strong>加法群完全不变</strong>，作用改为</p><div class="mx mx-d">$$r \cdot p := f(r)\, p .$$</div><p>这叫 <span class="mx">$P$</span> 沿 <span class="mx">$f$</span> 的<strong>标量限制</strong>（restriction of scalars）。态射上取恒等（<span class="mx">$S$</span>-<a class="pn-xlink" data-xlink="def.module-hom" href="../nodes/def.module-hom.html" title="模同态">线性映射</a>当然是 <span class="mx">$R$</span>-线性的），得到<a class="pn-xlink" data-xlink="def.functor" href="../nodes/def.functor.html" title="函子">函子</a></p><div class="mx mx-d">$$f_{\ast} : S\text{-}\mathbf{Mod} \longrightarrow R\text{-}\mathbf{Mod}.$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.module.html">模</a> <span class="an-en" lang="en">Module</span> <code>def.module</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺环</a>、<span class="mx">$M$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>。称 <span class="mx">$M$</span> 是一个<strong>左 <span class="mx">$A$</span>-模</strong>，如果给定了一个映射</p><div class="mx mx-d">$$A \times M \longrightarrow M, \qquad (a, m) \longmapsto a \cdot m,$$</div><p>满足 <span class="mx">$a(bm) = (ab)m$</span>、<span class="mx">$(a + b)m = am + bm$</span>、<span class="mx">$a(m + n) = am + an$</span>、<span class="mx">$1 \cdot m = m$</span>。</p><p><strong>右 <span class="mx">$A$</span>-模</strong>把作用写在右边，要求 <span class="mx">$(ma)b=m(ab)$</span>、<span class="mx">$m(a+b)=ma+mb$</span>、<span class="mx">$(m+n)a=ma+na$</span>、<span class="mx">$m1=m$</span>。未指明左右时，模指左模。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.scalar-restriction-fg.html">标量限制保持有限生成</a> <span class="an-en" lang="en">Restriction of scalars preserves finite generation</span> <code>prop.scalar-restriction-fg</code>
+  <div class="an-stm"><div data-conclusion="prop.scalar-restriction-fg"><div lang="zh-CN"><p>设 <span class="mx">$f:R\to S$</span> 是含幺环同态（<span class="mx">$f(1_R)=1_S$</span>），<span class="mx">$S$</span> 通过 <span class="mx">$r\cdot s:=f(r)s$</span> 成为左 <span class="mx">$R$</span>-模。若 <span class="mx">$S$</span> 作为左 <span class="mx">$R$</span>-模<strong>有限生成</strong>，且 <span class="mx">$N$</span> 是有限生成的左 <span class="mx">$S$</span>-模，则<a class="pn-xlink" data-xlink="def.scalar-restriction" href="../nodes/def.scalar-restriction.html" title="标量限制">标量限制</a> <span class="mx">$f_*N$</span>（加法群不变，<span class="mx">$r\cdot n:=f(r)n$</span>）是有限生成的左 <span class="mx">$R$</span>-模。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.scalar-restriction-fg"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$f:R\to S$</span> be a unital <a class="pn-xlink" data-xlink="def.ring-hom" href="../nodes/def.ring-hom.en.html" title="ring hom">ring homomorphism</a> (<span class="mx">$f(1_R)=1_S$</span>), and make <span class="mx">$S$</span> a left <span class="mx">$R$</span>-module via <span class="mx">$r\cdot s:=f(r)s$</span>. If <span class="mx">$S$</span> is <strong>finitely generated</strong> as a left <span class="mx">$R$</span>-module and <span class="mx">$N$</span> is a finitely generated left <span class="mx">$S$</span>-module, then the restriction of scalars <span class="mx">$f_*N$</span> (the additive group is unchanged, <span class="mx">$r\cdot n:=f(r)n$</span>) is a finitely generated left <span class="mx">$R$</span>-module.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Expand each element in terms of the generators</h3><div class="proof" lang="en"><p>Suppose <span class="mx">$S=\sum_{i=1}^kf(R)s_i$</span> with <span class="mx">$s_i\in S$</span> and <span class="mx">$N=\sum_{j=1}^lSn_j$</span> with <span class="mx">$n_j\in N$</span>. Given <span class="mx">$n\in N$</span>, write <span class="mx">$n=\sum_jt_jn_j$</span> with <span class="mx">$t_j\in S$</span> and then <span class="mx">$t_j=\sum_if(r_{ij})s_i$</span> with <span class="mx">$r_{ij}\in R$</span>. Since <span class="mx">$N$</span> is an <span class="mx">$S$</span>-module,</p><div class="mx mx-d">$$n=\sum_{i,j}\bigl(f(r_{ij})s_i\bigr)n_j=\sum_{i,j}f(r_{ij})\,(s_in_j)=\sum_{i,j}r_{ij}\cdot(s_in_j),$$</div><p>where the last equality uses the <span class="mx">$R$</span>-action on <span class="mx">$f_*N$</span>. Thus the <span class="mx">$kl$</span> elements <span class="mx">$s_in_j$</span> generate <span class="mx">$f_*N$</span> as an <span class="mx">$R$</span>-module. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$S=\sum_{i=1}^kf(R)s_i$</span>（<span class="mx">$s_i\in S$</span>）、<span class="mx">$N=\sum_{j=1}^lSn_j$</span>（<span class="mx">$n_j\in N$</span>）。取 <span class="mx">$n\in N$</span>，写 <span class="mx">$n=\sum_jt_jn_j$</span>，<span class="mx">$t_j\in S$</span>；再写 <span class="mx">$t_j=\sum_if(r_{ij})s_i$</span>，<span class="mx">$r_{ij}\in R$</span>。由 <span class="mx">$N$</span> 是 <span class="mx">$S$</span>-模，</p><div class="mx mx-d">$$n=\sum_{i,j}\bigl(f(r_{ij})s_i\bigr)n_j=\sum_{i,j}f(r_{ij})\,(s_in_j)=\sum_{i,j}r_{ij}\cdot(s_in_j),$$</div><p>最后一个等号的作用是 <span class="mx">$f_*N$</span> 的 <span class="mx">$R$</span>-作用。所以 <span class="mx">$kl$</span> 个元素 <span class="mx">$s_in_j$</span> 生成 <span class="mx">$f_*N$</span> 作为 <span class="mx">$R$</span>-模。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.scalar-restriction-fg">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.scalar-restriction-fg.html#e-imp.scalar-restriction-fg">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.module.html#proofs">模的张量积与标量限制 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.scalar-restriction-fg.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把矩阵幂的线性关系写成齐次方程组 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：算子极小多项式的存在唯一性与整除判据 + 行简化阶梯形的存在唯一性 ⟹ 扩域保持矩阵的极小多项式。设 d=degμA 。零维时两边的极小多项式均为 1 。否则 I,A,…,A^d-1 在 K 上线性无关，否则把非平凡关系的最高次系数归一，就有次数更低的首一零化多项式。 将这些矩阵按…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.minimal-scalar-extension.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.minimal-scalar-extension</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.minimal-scalar-extension</code></p>
+  <h1>把矩阵幂的线性关系写成齐次方程组</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a> <span class="op">+</span> <a href="../nodes/thm.rref-unique.html">行简化阶梯形的存在唯一性</a> <span class="op">⟹</span> <a href="../nodes/prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a> <span class="an-en" lang="en">Existence, uniqueness and divisibility criterion for the minimal polynomial of an operator</span> <code>prop.operator-minimal-polynomial</code>
+  <div class="an-stm"><p>有限维线性算子 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.minimal-poly" href="../nodes/def.minimal-poly.html" title="极小多项式">极小多项式</a>存在且唯一。其零化<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">理想</a>满足</p><div class="mx mx-d">$$I_T=\{f\in K[x]:f(T)=0\}=(\mu_T).$$</div><p>特别地，<span class="mx">$f(T)=0$</span> 当且仅当 <span class="mx">$\mu_T\mid f$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rref-unique.html">行简化阶梯形的存在唯一性</a> <span class="an-en" lang="en">Existence and uniqueness of reduced row echelon form</span> <code>thm.rref-unique</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 为<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>。每个 <span class="mx" data-mg-linked-tex="A\in \href{../nodes/def.matrix.html}{M_{m\times n}(K)}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.matrix.html&quot;,&quot;target&quot;:&quot;def.matrix&quot;}]">$A\in M_{m\times n}(K)$</span> 都能经有限次<a class="pn-xlink" data-xlink="def.elementary-matrix" href="../nodes/def.elementary-matrix.html" title="初等变换与初等矩阵">初等行变换</a>化为唯一的<a class="pn-xlink" data-xlink="def.reduced-row-echelon-form" href="../nodes/def.reduced-row-echelon-form.html" title="行简化阶梯形">行简化阶梯形</a> <span class="mx">$R$</span>。按 <span class="mx">$R$</span> 的<a class="pn-xlink" data-xlink="def.row-echelon-form" href="../nodes/def.row-echelon-form.html" title="行阶梯形">主元列</a>下标选取的 <span class="mx">$A$</span> 的各列构成 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.column-space" href="../nodes/def.column-space.html" title="列空间">列空间</a>的一组<a class="pn-xlink" data-xlink="def.vs" href="../nodes/def.vs.html" title="代数基">基</a>，<a class="pn-xlink" data-xlink="def.row-echelon-form" href="../nodes/def.row-echelon-form.html" title="行阶梯形">主元数</a>等于 <a class="pn-xlink" data-xlink="def.rank" href="../nodes/def.rank.html" title="秩"><span class="mx">$\operatorname{rank}A$</span></a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a> <span class="an-en" lang="en">Scalar extension preserves the minimal polynomial of a matrix</span> <code>prop.minimal-scalar-extension</code>
+  <div class="an-stm"><div data-conclusion="prop.minimal-scalar-extension"><div lang="zh-CN"><p>设 <span class="mx">$L/K$</span> 是<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">域扩张</a>。将 <span class="mx">$A\in M_n(K)$</span> 看作 <span class="mx">$L$</span> 上的矩阵，其<a class="pn-xlink" data-xlink="def.minimal-poly" href="../nodes/def.minimal-poly.html" title="极小多项式">极小多项式</a>仍是原来的 <span class="mx">$\mu_A$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.minimal-scalar-extension"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$L/K$</span> be a <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.en.html" title="field extension">field extension</a>. When <span class="mx">$A\in M_n(K)$</span> is viewed as a matrix over <span class="mx">$L$</span>, its <a class="pn-xlink" data-xlink="def.minimal-poly" href="../nodes/def.minimal-poly.en.html" title="minimal polynomial">minimal polynomial</a> remains <span class="mx">$\mu_A$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Write linear relations among matrix powers as a homogeneous linear system</h3><div class="proof" lang="en"><p>Let <span class="mx">$d=\deg\mu_A$</span>. In dimension zero both minimal polynomials are <span class="mx">$1$</span>. Otherwise <span class="mx">$I,A,\ldots,A^{d-1}$</span> are linearly independent over <span class="mx">$K$</span>; a nontrivial relation, normalized by its leading coefficient, would yield a monic annihilating polynomial of smaller degree.</p><p>List these matrices column by column in the same order as vectors of length <span class="mx">$n^2$</span>, forming a matrix of <span class="mx">$d$</span> columns. By the <a class="pn-xlink" data-xlink="thm.rref-unique" href="../nodes/thm.rref-unique.en.html" title="uniqueness of reduced row echelon form">reduced row echelon form theorem</a>, every column is a <a class="pn-xlink" data-xlink="def.row-echelon-form" href="../nodes/def.row-echelon-form.en.html" title="row echelon form">pivot column</a>. The original elimination steps are still valid over <span class="mx">$L$</span> and give the same echelon form. Thus the <span class="mx">$d$</span> columns are also independent over <span class="mx">$L$</span>. The original monic polynomial still annihilates the matrix; minimality of degree and uniqueness give the result.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$d=\deg\mu_A$</span>。零维时两边的<a class="pn-xlink" data-xlink="def.minimal-poly" href="../nodes/def.minimal-poly.html" title="极小多项式">极小多项式</a>均为 <span class="mx">$1$</span>。否则 <span class="mx">$I,A,\ldots,A^{d-1}$</span> 在 <span class="mx">$K$</span> 上线性无关，否则把非平凡关系的最高次系数归一，就有次数更低的首一零化多项式。</p><p>将这些矩阵按同一顺序逐列排成长度 <span class="mx">$n^2$</span> 的列向量，组成一个有 <span class="mx">$d$</span> 列的矩阵。由<a class="pn-xlink" data-xlink="thm.rref-unique" href="../nodes/thm.rref-unique.html" title="行简化阶梯形的存在唯一性">行简化阶梯形定理</a>，它的每一列都是<a class="pn-xlink" data-xlink="def.row-echelon-form" href="../nodes/def.row-echelon-form.html" title="行阶梯形">主元列</a>。原消元步骤在 <span class="mx">$L$</span> 上仍然合法，得到同一阶梯形，所以这 <span class="mx">$d$</span> 列在 <span class="mx">$L$</span> 上也无关。原来的首一多项式仍使矩阵取零，由最低次数和唯一性即得结论。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.minimal-scalar-extension">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.minimal-scalar-extension.html#e-imp.minimal-scalar-extension">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.minimal-scalar-extension.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

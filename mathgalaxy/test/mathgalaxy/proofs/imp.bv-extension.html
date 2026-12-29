@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把分点截到原区间 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有界变差函数 ⟹ 有界变差函数的限制与常值延拓。若 a=b ，常值延拓的全变差与单点区间变差均为零。以下设 a&lt;b 。区间分割本身也是实轴上以 b 结尾的分割，故限制后变差不超过原全变差。对延拓函数任一分割，把每个点 t 换成 min(b,max(a,t)) ，对应函数值不变。去掉…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.bv-extension.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">imp.bv-extension</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.bv-extension</code></p>
+  <h1>把分点截到原区间</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bounded-variation.html">有界变差函数</a> <span class="op">⟹</span> <a href="../nodes/prop.bv-extension.html">有界变差函数的限制与常值延拓</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bounded-variation.html">有界变差函数</a> <span class="an-en" lang="en">Bounded variation</span> <code>def.bounded-variation</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathbb{R} \to \mathbb{C}$</span>。定义它的<strong>全变差函数</strong></p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.bv-extension.html">有界变差函数的限制与常值延拓</a> <span class="an-en" lang="en">Restriction and constant extension of functions of bounded variation</span> <code>prop.bv-extension</code>
+  <div class="an-stm"><div data-conclusion="prop.bv-extension"><div lang="zh-CN"><p>设 <span class="mx">$a\le b$</span> 为有限<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>。实轴上的 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$BV$</span></a> 函数限制到 <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间"><span class="mx">$[a,b]$</span></a> 后仍<a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数">有界变差</a>。反之，将 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$f\in BV([a,b])$</span></a> 在两侧分别以 <span class="mx">$f(a),f(b)$</span> 延拓为 <span class="mx">$H$</span>，则 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_H(+\infty)=\operatorname{Var}_{[a,b]}(f)$</span></a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.bv-extension"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$a\le b$</span> be finite <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.en.html" title="real numbers">real numbers</a>. Restricting a <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$BV$</span></a> function on the real line to <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.en.html" title="interval"><span class="mx">$[a,b]$</span></a> preserves <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation">bounded variation</a>. Conversely, extend <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$f\in BV([a,b])$</span></a> on the left and right by the constants <span class="mx">$f(a),f(b)$</span>, respectively, obtaining <span class="mx">$H$</span>. Then <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_H(+\infty)=\operatorname{Var}_{[a,b]}(f)$</span></a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Clamping the partition points to the original interval</h3><div class="proof" lang="en"><p>If <span class="mx">$a=b$</span>, both the <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation">total variation</a> of the constant extension and the singleton <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation">interval variation</a> are zero. Now suppose <span class="mx">$a&lt;b$</span>. An <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation">interval partition</a> is itself a <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation">partition</a> on the real line ending at <span class="mx">$b$</span>, so the variation after restriction is no greater than the original total variation. For any partition of the extended function, replace each point <span class="mx">$t$</span> by <span class="mx">$\min(b,\max(a,t))$</span>; the corresponding function values do not change. Removing repeated points and adding the two endpoints can only increase the sum of increments. Thus the total variation is no greater than the original interval variation. The reverse inequality follows from the restriction result.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$a=b$</span>，常值延拓的<a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数">全变差</a>与<a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数">单点区间变差</a>均为零。以下设 <span class="mx">$a&lt;b$</span>。<a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数">区间分割</a>本身也是实轴上以 <span class="mx">$b$</span> 结尾的分割，故限制后变差不超过原全变差。对延拓函数任一分割，把每个点 <span class="mx">$t$</span> 换成 <span class="mx">$\min(b,\max(a,t))$</span>，对应函数值不变。去掉重复分点后再补上两端点，变差和只增不减，故全变差不超过原<a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数">区间变差</a>。反向由限制结论得到。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bv-extension">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.bv-extension.html#e-imp.bv-extension">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bv-extension.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

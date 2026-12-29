@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>连续与紧性（Continuity and Compactness）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="连续与紧性 / Continuity and Compactness：10 个概念。造出「连续函数长什么样」：紧集上有界、取到最值、一致连续；介值定理与零点定理。反函数的连续性、初等函数的合法性都挂在这里。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.continuity.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">连续与紧性</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>连续与紧性 <span lang="en">Continuity and Compactness</span></h1>
+  <p class="lede">造出「连续函数长什么样」：紧集上有界、取到最值、一致连续；介值定理与零点定理。反函数的连续性、初等函数的合法性都挂在这里。</p>
+  <p class="at-meta"><code>analysis.continuity</code> · 10 个概念 concepts · 11 个证明页 proof pages ·
+    <a href="../#c=analysis.continuity">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.uniform-continuity">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.uniform-continuity.html">一致连续</a><span class="an-en" lang="en">Uniform continuity</span><code>def.uniform-continuity</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X,d)$</span> 和 <span class="mx">$(Y,\rho)$</span> 是<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>。称映射 <span class="mx">$f:X\to Y$</span> <strong>一致连续</strong>，若</p><div class="mx mx-d">$$\forall\,\varepsilon&gt;0\quad\exists\,\delta&gt;0\quad\forall\,x,x'\in X,\quad
+d(x,x')&lt;\delta\ \Longrightarrow\ \rho(f(x),f(x'))&lt;\varepsilon.$$</div><p>在<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>上使用通常的距离 <span class="mx">$d(x,x')=|x-x'|$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.metric-continuity.html">度量空间的连续</a></p>
+</li>
+<li class="an" id="prop.continuous-arithmetic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.continuous-arithmetic.html">连续函数的运算</a><span class="an-en" lang="en">Arithmetic of continuous functions</span><code>prop.continuous-arithmetic</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$D\subseteq\mathbb R$</span>，<span class="mx">$f,g:D\to\mathbb R$</span> 在 <span class="mx">$x_0\in D$</span> 连续，<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$c \in \mathbb{R}$</span></a>。则下列函数在 <span class="mx">$x_0$</span> 连续：</p><div class="mx mx-d">$$f + g, \quad f - g, \quad cf, \quad fg, \quad |f|;$$</div><p>若 <span class="mx">$g(x_0)\ne0$</span>，则定义在 <span class="mx">$\{x\in D:g(x)\ne0\}$</span> 上的 <span class="mx">$f/g$</span> 在 <span class="mx">$x_0$</span> 连续。</p><p>对于复合，设 <span class="mx">$f:D\to E$</span>、<span class="mx">$g:E\to\mathbb R$</span>，其中 <span class="mx">$E\subseteq\mathbb R$</span>。若 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 连续，<span class="mx">$g$</span> 在 <span class="mx">$f(x_0)$</span> 连续，则 <span class="mx">$g\circ f$</span> 在 <span class="mx">$x_0$</span> 连续。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> + <a href="../nodes/def.function-limit.html">函数极限</a> + <a href="../nodes/def.limit-point.html">聚点</a> + <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <a class="pf" href="../proofs/imp.continuous-arithmetic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a></p>
+</li>
+<li class="an" id="prop.continuous-bounded-on-compact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a><span class="an-en" lang="en">Continuous on a compact set implies bounded</span><code>prop.continuous-bounded-on-compact</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>（例如 <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb{R}$</span></a> 中的<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">闭区间</a> <span class="mx">$[a, b]$</span>），<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上有界：存在 <span class="mx">$M$</span> 使 <span class="mx">$|f(x)| \le M$</span> 对一切 <span class="mx">$x \in X$</span> 成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> + <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <a class="pf" href="../proofs/imp.compact-sequential-bounded.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.compact.html">紧</a> + <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> + <a href="../nodes/prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> + <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <a class="pf" href="../proofs/imp.heineborel-bounded.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> · <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="prop.discontinuity-types">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.discontinuity-types.html">间断点分类</a><span class="an-en" lang="en">Classification of discontinuities</span><code>prop.discontinuity-types</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 是在 <span class="mx">$x_0$</span> 的某个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="../nodes/def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>上有定义的<a class="pn-xlink" data-xlink="def.number-function" href="../nodes/def.number-function.html" title="函数">实值函数</a>，且在 <span class="mx">$x_0$</span> 处不连续。若<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限">左右极限</a>都存在且有限，则为第一类间断：两极限相等为可去间断，不相等为跳跃间断。若至少一个<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限">单侧极限</a>不存在或为无穷，则为第二类间断。只有可去间断能通过改变该点的函数值消除，且新值必须取两侧极限的公共值。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.function-limit-onesided.html">单侧极限</a> + <a href="../nodes/prop.two-sided-limit.html">双侧极限的单侧判据</a> + <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <a class="pf" href="../proofs/imp.discontinuity-types.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> · <a href="../nodes/def.function-limit-onesided.html">单侧极限</a></p>
+</li>
+<li class="an" id="prop.monotone-jumps">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.monotone-jumps.html">单调函数的跳跃间断点至多可数</a><span class="an-en" lang="en">Countability of jump discontinuities of monotone functions</span><code>prop.monotone-jumps</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f:I\to\mathbb R$</span> 在<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a> <span class="mx">$I$</span> 上单调。每个<a class="pn-xlink" data-xlink="def.interior" href="../nodes/def.interior.html" title="内部">内点</a> <span class="mx">$x$</span> 处的<a class="pn-xlink" data-xlink="def.function-limit-onesided" href="../nodes/def.function-limit-onesided.html" title="单侧极限">左右极限</a>都存在且有限，<span class="mx">$f(x)$</span> 介于二者之间。内点处的间断只能是<a class="pn-xlink" data-xlink="prop.discontinuity-types" href="../nodes/prop.discontinuity-types.html" title="间断点分类">跳跃间断</a>，且这样的点<a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.html" title="可数与不可数">至多可数</a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> + <a href="../nodes/lem.archimedean.html">Archimedes 性质</a> + <a href="../nodes/prop.two-sided-limit.html">双侧极限的单侧判据</a> + <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> + <a href="../nodes/prop.at-most-countable-criteria.html">至多可数集的判据</a> <a class="pf" href="../proofs/imp.monotone-jumps.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function-limit-onesided.html">单侧极限</a> · <a href="../nodes/def.interval.html">区间</a> · <a href="../nodes/def.countable.html">可数与不可数</a> · <a href="../nodes/def.metric-continuity.html">度量空间的连续</a></p>
+</li>
+<li class="an" id="thm.ivt">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ivt.html">介值定理</a><span class="an-en" lang="en">Intermediate value theorem</span><code>thm.ivt</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，<span class="mx">$c$</span> 是介于 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> 之间的<strong>任意</strong><a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>。则存在 <span class="mx">$\xi \in [a, b]$</span> 使</p><div class="mx mx-d">$$f(\xi) = c$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> + <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <a class="pf" href="../proofs/imp.ivt.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.interval.html">区间</a> · <a href="../nodes/def.metric-continuity.html">度量空间的连续</a></p>
+</li>
+<li class="an" id="cor.zero-point">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.zero-point.html">零点定理</a><span class="an-en" lang="en">Bolzano's theorem</span><code>cor.zero-point</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上<a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续</a>，且 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> <strong>异号</strong>（<span class="mx">$f(a) f(b) &lt; 0$</span>）。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f(\xi) = 0$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ivt.html">介值定理</a> <a class="pf" href="../proofs/imp.zero-point.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.interval.html">区间</a> · <a href="../nodes/def.metric-continuity.html">度量空间的连续</a></p>
+</li>
+<li class="an" id="thm.evt">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.evt.html">最值定理</a><span class="an-en" lang="en">Extreme value theorem</span><code>thm.evt</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>非空</strong>的紧<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> <strong>取到</strong>最大值与最小值：存在 <span class="mx">$x_{\min}, x_{\max} \in X$</span>，使对一切 <span class="mx">$x \in X$</span> 有</p><div class="mx mx-d">$$f(x_{\min}) \le f(x) \le f(x_{\max})$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a> + <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> + <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> + <a href="../nodes/thm.squeeze.html">夹逼定理</a> + <a href="../nodes/prop.limit-basic.html">极限的基本性质</a> + <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <a class="pf" href="../proofs/imp.bounded-evt.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.metric-continuity.html">度量空间的连续</a></p>
+</li>
+<li class="an" id="thm.monotone-inverse">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.monotone-inverse.html">反函数连续</a><span class="an-en" lang="en">Continuity of the inverse of a strictly monotone function</span><code>thm.monotone-inverse</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">区间</a> <span class="mx">$I$</span> 上<strong>严格单调</strong>且<a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续</a>。则</p><ul><li><span class="mx">$f(I)$</span> 是一个区间（<span class="mx">$f$</span> 把区间映成区间）；</li><li><a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射"><span class="mx">$f : I \to f(I)$</span></a> 是<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a>，其反函数 <span class="mx">$f^{-1} : f(I) \to I$</span> 也连续，而且<strong>同向</strong>单调（<span class="mx">$f$</span> 增则 <span class="mx">$f^{-1}$</span> 增）。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ivt.html">介值定理</a> <a class="pf" href="../proofs/imp.monotone-inverse.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.interval.html">区间</a> · <a href="../nodes/def.metric-continuity.html">度量空间的连续</a></p>
+</li>
+<li class="an" id="thm.uniform-continuity-compact">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a><span class="an-en" lang="en">Continuous on a compact set implies uniformly continuous</span><code>thm.uniform-continuity-compact</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X,d)$</span> 是紧<a class="pn-xlink" data-xlink="def.metric-space" href="../nodes/def.metric-space.html" title="距离空间">度量空间</a>，<span class="mx">$(Y,\rho)$</span> 是度量空间，<span class="mx">$f : X \to Y$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上<strong><a class="pn-xlink" data-xlink="def.uniform-continuity" href="../nodes/def.uniform-continuity.html" title="一致连续">一致连续</a></strong>。</p><p>特别地：<a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间">闭区间</a> <span class="mx">$[a, b]$</span> 上的实值或复值<a class="pn-xlink" data-xlink="def.metric-continuity" href="../nodes/def.metric-continuity.html" title="度量空间的连续">连续函数</a>一致连续。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.lebesgue-number.html">Lebesgue 数引理</a> + <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> + <a href="../nodes/def.uniform-continuity.html">一致连续</a> + <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <a class="pf" href="../proofs/imp.uniform-lebesgue-number.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> + <a href="../nodes/def.uniform-continuity.html">一致连续</a> + <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> + <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <a class="pf" href="../proofs/imp.uniform-compact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> · <a href="../nodes/def.uniform-continuity.html">一致连续</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">11</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.monotone-jumps.html">imp.monotone-jumps</a> <span class="pf-rel"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">+</span> <a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="op">+</span> <a href="../nodes/prop.two-sided-limit.html">双侧极限的单侧判据</a> <span class="op">+</span> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">+</span> <a href="../nodes/prop.at-most-countable-criteria.html">至多可数集的判据</a> <span class="op">⟹</span> <a href="../nodes/prop.monotone-jumps.html">单调函数的跳跃间断点至多可数</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.uniform-lebesgue-number.html">imp.uniform-lebesgue-number</a> <span class="pf-rel"><a href="../nodes/lem.lebesgue-number.html">Lebesgue 数引理</a> <span class="op">+</span> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">+</span> <a href="../nodes/def.uniform-continuity.html">一致连续</a> <span class="op">+</span> <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="op">⟹</span> <a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.compact-sequential-bounded.html">imp.compact-sequential-bounded</a> <span class="pf-rel"><a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="op">+</span> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bounded-evt.html">imp.bounded-evt</a> <span class="pf-rel"><a href="../nodes/prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a> <span class="op">+</span> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">+</span> <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="op">+</span> <a href="../nodes/thm.squeeze.html">夹逼定理</a> <span class="op">+</span> <a href="../nodes/prop.limit-basic.html">极限的基本性质</a> <span class="op">+</span> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">⟹</span> <a href="../nodes/thm.evt.html">最值定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ivt.html">imp.ivt</a> <span class="pf-rel"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">+</span> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">⟹</span> <a href="../nodes/thm.ivt.html">介值定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.zero-point.html">imp.zero-point</a> <span class="pf-rel"><a href="../nodes/thm.ivt.html">介值定理</a> <span class="op">⟹</span> <a href="../nodes/cor.zero-point.html">零点定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.uniform-compact.html">imp.uniform-compact</a> <span class="pf-rel"><a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="op">+</span> <a href="../nodes/def.uniform-continuity.html">一致连续</a> <span class="op">+</span> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">+</span> <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="op">⟹</span> <a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.monotone-inverse.html">imp.monotone-inverse</a> <span class="pf-rel"><a href="../nodes/thm.ivt.html">介值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.monotone-inverse.html">反函数连续</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.heineborel-bounded.html">imp.heineborel-bounded</a> <span class="pf-rel"><a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> <span class="op">+</span> <a href="../nodes/prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> <span class="op">+</span> <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.continuous-arithmetic.html">imp.continuous-arithmetic</a> <span class="pf-rel"><a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">+</span> <a href="../nodes/def.function-limit.html">函数极限</a> <span class="op">+</span> <a href="../nodes/def.limit-point.html">聚点</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-arithmetic.html">连续函数的运算</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.discontinuity-types.html">imp.discontinuity-types</a> <span class="pf-rel"><a href="../nodes/def.function-limit-onesided.html">单侧极限</a> <span class="op">+</span> <a href="../nodes/prop.two-sided-limit.html">双侧极限的单侧判据</a> <span class="op">+</span> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">⟹</span> <a href="../nodes/prop.discontinuity-types.html">间断点分类</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.completeness.html">← 实数完备性的等价刻画</a><a href="./">目录 Atlas</a><a href="analysis.mvt.html">微分中值定理与 Taylor →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

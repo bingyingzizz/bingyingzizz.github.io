@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考察生成向量的像 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：特征值与特征向量 + 不变子空间 ⟹ 特征向量与不变直线。若 Tv=λ v ，则 T(cv)=cλ v∈ Kv ，故直线不变。反过来，不变性给出 Tv∈ Kv ，即存在 λ 使 Tv=λ v 。因 v≠0 ，这正是特征向量条件。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.eigenline.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.eigenline</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.eigenline</code></p>
+  <h1>考察生成向量的像</h1>
+  <p class="pf-rel big"><a href="../nodes/def.eigenvalue.html">特征值与特征向量</a> <span class="op">+</span> <a href="../nodes/def.invariant-subspace.html">不变子空间</a> <span class="op">⟹</span> <a href="../nodes/prop.eigenline.html">特征向量与不变直线</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.eigenvalue.html">特征值与特征向量</a> <span class="an-en" lang="en">Eigenvalue and eigenvector</span> <code>def.eigenvalue</code>
+  <div class="an-stm"><p>设 <span class="mx">$T:V\to V$</span> 是域 <span class="mx">$K$</span> 上的线性算子。若存在非零向量 <span class="mx">$v$</span> 满足 <span class="mx">$T(v)=\lambda v$</span>，则称 <span class="mx">$\lambda\in K$</span> 为 <span class="mx">$T$</span> 的<strong>特征值</strong>，称这样的 <span class="mx">$v$</span> 为属于 <span class="mx">$\lambda$</span> 的<strong>特征向量</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.invariant-subspace.html">不变子空间</a> <span class="an-en" lang="en">Invariant subspace</span> <code>def.invariant-subspace</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 线性。子空间 <span class="mx">$U \subseteq V$</span> 叫 <span class="mx">$T$</span>-<strong>不变</strong>的，当且仅当</p><div class="mx mx-d">$$T(U) \subseteq U$$</div><p>即 <span class="mx">$u \in U \implies T(u) \in U$</span>。此时 <span class="mx">$T$</span> 限制在 <span class="mx">$U$</span> 上给出一个<a class="pn-xlink" data-xlink="def.linear-map" href="../nodes/def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$T|_U : U \to U$</span>。</p><p><span class="mx">$\{0\}$</span> 与 <span class="mx">$V$</span> 永远是 <span class="mx">$T$</span>-不变的（<strong>平凡</strong>不变子空间）；<span class="mx">$T$</span> 的核与像也都是 <span class="mx">$T$</span>-不变的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.eigenline.html">特征向量与不变直线</a> <span class="an-en" lang="en">Eigenvectors and invariant lines</span> <code>prop.eigenline</code>
+  <div class="an-stm"><div data-conclusion="prop.eigenline"><div lang="zh-CN"><p>对线性算子 <span class="mx">$T$</span> 和非零向量 <span class="mx">$v$</span>，<span class="mx">$v$</span> 是<a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.html" title="特征值与特征向量">特征向量</a>当且仅当直线 <span class="mx">$Kv$</span> 是 <span class="mx">$T$</span> 的<a class="pn-xlink" data-xlink="def.invariant-subspace" href="../nodes/def.invariant-subspace.html" title="不变子空间">不变子空间</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.eigenline"><strong>Conclusion</strong><div lang="en"><p>For a linear operator <span class="mx">$T$</span> and nonzero vector <span class="mx">$v$</span>, <span class="mx">$v$</span> is an <a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvector</a> if and only if the line <span class="mx">$Kv$</span> is an invariant subspace of <span class="mx">$T$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Consider the image of a generating vector</h3><div class="proof" lang="en"><p>If <span class="mx">$Tv=\lambda v$</span>, then <span class="mx">$T(cv)=c\lambda v\in Kv$</span>, so the line is <a class="pn-xlink" data-xlink="def.invariant-subspace" href="../nodes/def.invariant-subspace.en.html" title="invariant subspace">invariant</a>. Conversely <a class="pn-xlink" data-xlink="def.invariant-subspace" href="../nodes/def.invariant-subspace.en.html" title="invariant subspace">invariance</a> gives <span class="mx">$Tv\in Kv$</span>, meaning there exists <span class="mx">$\lambda$</span> with <span class="mx">$Tv=\lambda v$</span>. Since <span class="mx">$v\ne0$</span>, this is exactly the <a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvector</a> condition.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$Tv=\lambda v$</span>，则 <span class="mx">$T(cv)=c\lambda v\in Kv$</span>，故直线不变。反过来，不变性给出 <span class="mx">$Tv\in Kv$</span>，即存在 <span class="mx">$\lambda$</span> 使 <span class="mx">$Tv=\lambda v$</span>。因 <span class="mx">$v\ne0$</span>，这正是<a class="pn-xlink" data-xlink="def.eigenvalue" href="../nodes/def.eigenvalue.html" title="特征值与特征向量">特征向量</a>条件。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.eigenline">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.eigenline.html#e-imp.eigenline">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.eigenline.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

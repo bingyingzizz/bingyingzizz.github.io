@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>算子范数无界时，取值无界的点构成稠密的 G_\delta 集（the resonance set is a dense G-delta） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 E 为 Banach 空间， F 为同一标量域上的赋范空间， (un)n≥1 是有界线性算子列， un∈ B(E,F) 。若 supn|un|=+∞ ，则共振集 R := { x ∈ E : supn |un(x)| = ∞ } 在 E 中稠密且为 Gδ 集，其补集为第一纲集。 · English: the resonance set is a dense G-delta">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.ubp-resonance.html">
+<link rel="alternate" type="text/markdown" href="cor.ubp-resonance.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="cor.ubp-resonance.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="cor.ubp-resonance.en.html">
+<link rel="alternate" hreflang="zh-CN" href="cor.ubp-resonance.html">
+<link rel="alternate" hreflang="x-default" href="cor.ubp-resonance.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="算子范数无界时，取值无界的点构成稠密的 G_\delta 集（the resonance set is a dense G-delta） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 E 为 Banach 空间， F 为同一标量域上的赋范空间， (un)n≥1 是有界线性算子列， un∈ B(E,F) 。若 supn|un|=+∞ ，则共振集 R := { x ∈ E : supn |un(x)| = ∞ } 在 E 中稠密且为 Gδ 集，其补集为第一纲集。 · English: the resonance set is a dense G-delta">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.ubp-resonance.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.ubp-resonance.html#concept","name":"共振集是稠密 Gδ 集","alternateName":"the resonance set is a dense G-delta","description":"设 E 为 Banach 空间， F 为同一标量域上的赋范空间， (un)n≥1 是有界线性算子列， un∈ B(E,F) 。若 supn|un|=+∞ ，则共振集 R := { x ∈ E : supn |un(x)| = ∞ } 在 E 中稠密且为 Gδ 集，其补集为第一纲集。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.ubp-resonance.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"泛函分析, 三大定理, Baire 纲"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"Baire 纲与三大定理","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.baire.html"},{"@type":"ListItem","position":4,"name":"共振集是稠密 Gδ 集","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.ubp-resonance.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.baire.html">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">共振集是稠密 Gδ 集</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="cor.ubp-resonance.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>共振集是稠密 Gδ 集<span class="en" lang="en">the resonance set is a dense G-delta</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=cor.ubp-resonance">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="cor.ubp-resonance.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">算子范数无界时，取值无界的点构成稠密的 <span class="mx">$G_\delta$</span> 集</p>
+    <ul class="facts"><li>推论</li><li>依赖深度 layer 25</li><li>泛函分析</li><li>Baire 纲与三大定理</li></ul>
+    <p class="idline"><code>cor.ubp-resonance</code> · 泛函分析 · 三大定理 · Baire 纲</p>
+    <p class="aka"><span class="aka-k">又称</span>共振集<span class="aka-s">·</span>共鸣集<span class="aka-s">·</span>发散点稠密</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$E$</span> 为 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，<span class="mx">$F$</span> 为同一标量域上的<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，<span class="mx">$(u_n)_{n\ge1}$</span> 是<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界线性算子</a>列，<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$u_n\in B(E,F)$</span></a>。若 <span class="mx" data-mg-linked-tex="\href{def.bound.html}{\sup}_n\href{prop.operator-norm.html}{\|u_n\|}=+\infty" data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.html&quot;,&quot;target&quot;:&quot;def.bound&quot;},{&quot;href&quot;:&quot;prop.operator-norm.html&quot;,&quot;target&quot;:&quot;prop.operator-norm&quot;}]">$\sup_n\|u_n\|=+\infty$</span>，则共振集</p><div class="mx mx-d" data-mg-linked-tex="R := \Bigl\{ x \in E : \href{def.bound.html}{\sup}_n \href{def.norm.html}{\|u_n(x)\|} = \infty \Bigr\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.html&quot;,&quot;target&quot;:&quot;def.bound&quot;},{&quot;href&quot;:&quot;def.norm.html&quot;,&quot;target&quot;:&quot;def.norm&quot;}]">$$R := \Bigl\{ x \in E : \sup_n \|u_n(x)\| = \infty \Bigr\}$$</div><p>在 <span class="mx">$E$</span> 中<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>且为 <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.html" title="Gδ 集与 Fσ 集"><span class="mx">$G_\delta$</span></a> 集，其补集为<a class="pn-xlink" data-xlink="def.meager-set" href="def.meager-set.html" title="第一纲 / 第二纲">第一纲集</a>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>共振集是<a class="pn-xlink" data-xlink="def.residual-set" href="def.residual-set.html" title="剩余集">剩余集</a>，不能由此推出测度意义的<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>。例如取集中在零向量的单位点质量，因 <span class="mx">$u_n(0)=0$</span>，共振集的测度为零。</p><p>应用于 Fourier 级数时，要在固定点得到发散，须考察在该点取部分和值的泛函列。只知部分和算子的<a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)">一致范数</a>无界，直接得到的是某些函数的部分和在一致范数下无界。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$E$</span> be a <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.en.html" title="Banach Space">Banach space</a>, <span class="mx">$F$</span> a <a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.en.html" title="Normed Space">normed space</a> over the same scalar field, and <span class="mx">$(u_n)_{n\ge1}$</span> a sequence of <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.en.html" title="bounded operator and operator norm">bounded linear operators</a>, with <a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.en.html" title="bounded operator and operator norm"><span class="mx">$u_n\in B(E,F)$</span></a>. If <span class="mx" data-mg-linked-tex="\href{def.bound.en.html}{\sup}_n\href{prop.operator-norm.en.html}{\|u_n\|}=+\infty" data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.en.html&quot;,&quot;target&quot;:&quot;def.bound&quot;},{&quot;href&quot;:&quot;prop.operator-norm.en.html&quot;,&quot;target&quot;:&quot;prop.operator-norm&quot;}]">$\sup_n\|u_n\|=+\infty$</span>, then the resonance set</p><div class="mx mx-d" data-mg-linked-tex="R := \Bigl\{ x \in E : \href{def.bound.en.html}{\sup}_n \href{def.norm.en.html}{\|u_n(x)\|} = \infty \Bigr\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.en.html&quot;,&quot;target&quot;:&quot;def.bound&quot;},{&quot;href&quot;:&quot;def.norm.en.html&quot;,&quot;target&quot;:&quot;def.norm&quot;}]">$$R := \Bigl\{ x \in E : \sup_n \|u_n(x)\| = \infty \Bigr\}$$</div><p>is <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.en.html" title="closed set and closure">dense</a> in <span class="mx">$E$</span> and is a <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.en.html" title="G-delta and F-sigma sets"><span class="mx">$G_\delta$</span></a> set; its complement is <a class="pn-xlink" data-xlink="def.meager-set" href="def.meager-set.en.html" title="meager and residual sets">meager</a>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The resonance set is residual, which does not imply resonance almost everywhere in the measure-theoretic sense. For the unit point mass at the zero vector, <span class="mx">$u_n(0)=0$</span> makes the resonance set null.</p><p>To obtain divergence of Fourier series at a fixed point, consider the functionals evaluating partial sums there. Unboundedness of the uniform operator norms of the partial sum operators directly gives only that some functions have partial sums unbounded in the uniform norm.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fa-ubp-resonance">
+  <div class="edge-line"><span class="edge-head"><a href="thm.baire.html">Baire 纲定理</a>、<a href="thm.linear-continuous-bounded.html">连续 ⟺ 有界</a>、<a href="prop.operator-norm.html">算子范数与最小有界常数</a>、<a href="def.norm.html">范数</a>、<a href="def.g-delta.html">Gδ 集与 Fσ 集</a>、<a href="def.nowhere-dense.html">无处稠密</a>、<a href="def.meager-set.html">第一纲 / 第二纲</a>、<a href="def.residual-set.html">剩余集</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.fa-ubp-resonance.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">证明每个阈值对应的开集都稠密</div>
+<div data-conclusion="cor.ubp-resonance"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E$</span> 为 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，<span class="mx">$F$</span> 为同一标量域上的<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，<span class="mx">$(u_n)_{n\ge1}$</span> 是<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子">有界线性算子</a>列，<a class="pn-xlink" data-xlink="def.bounded-operator" href="def.bounded-operator.html" title="有界线性算子"><span class="mx">$u_n\in B(E,F)$</span></a>。若 <span class="mx" data-mg-linked-tex="\href{def.bound.html}{\sup}_n\href{prop.operator-norm.html}{\|u_n\|}=+\infty" data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.html&quot;,&quot;target&quot;:&quot;def.bound&quot;},{&quot;href&quot;:&quot;prop.operator-norm.html&quot;,&quot;target&quot;:&quot;prop.operator-norm&quot;}]">$\sup_n\|u_n\|=+\infty$</span>，则共振集</p><div class="mx mx-d" data-mg-linked-tex="R := \Bigl\{ x \in E : \href{def.bound.html}{\sup}_n \href{def.norm.html}{\|u_n(x)\|} = \infty \Bigr\}" data-mg-part-links="[{&quot;href&quot;:&quot;def.bound.html&quot;,&quot;target&quot;:&quot;def.bound&quot;},{&quot;href&quot;:&quot;def.norm.html&quot;,&quot;target&quot;:&quot;def.norm&quot;}]">$$R := \Bigl\{ x \in E : \sup_n \|u_n(x)\| = \infty \Bigr\}$$</div><p>在 <span class="mx">$E$</span> 中<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>且为 <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.html" title="Gδ 集与 Fσ 集"><span class="mx">$G_\delta$</span></a> 集，其补集为<a class="pn-xlink" data-xlink="def.meager-set" href="def.meager-set.html" title="第一纲 / 第二纲">第一纲集</a>。</p></div></div>
+  <div class="proof"><p>对每个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$k$</span>，令</p><div class="mx mx-d" data-mg-linked-tex="\Omega_k=\bigcup_{n\ge1}\{x\in E:\href{def.norm.html}{\|u_nx\|}&gt;k\}." data-mg-part-links="[{&quot;href&quot;:&quot;def.norm.html&quot;,&quot;target&quot;:&quot;def.norm&quot;}]">$$\Omega_k=\bigcup_{n\ge1}\{x\in E:\|u_nx\|&gt;k\}.$$</div><p><a class="pn-xlink" data-xlink="thm.linear-continuous-bounded" href="thm.linear-continuous-bounded.html" title="连续 ⟺ 有界">有界线性算子连续</a>，故每个 <span class="mx">$u_n$</span> 连续。由<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>的三角不等式，<span class="mx">$|\|y\|-\|z\||\le\|y-z\|$</span>，故范数连续。因此各 <span class="mx">$\Omega_k$</span> 开，而 <span class="mx">$R=\bigcap_{k\ge1}\Omega_k$</span> 是可数个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的交，即 <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.html" title="Gδ 集与 Fσ 集"><span class="mx">$G_\delta$</span></a> 集。</p><p>若某个 <span class="mx">$\Omega_k$</span> 不<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>，则有<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a> <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间"><span class="mx">$B(x_0,r)$</span></a> 与它不交。对任意单位向量 <span class="mx">$v$</span>，球内两点 <span class="mx">$x_0$</span> 与 <span class="mx">$x_0+(r/2)v$</span> 对每个 <span class="mx">$n$</span> 都满足</p><div class="mx mx-d">$$\frac r2\|u_nv\|\le\|u_n(x_0+(r/2)v)\|+\|u_nx_0\|\le2k.$$</div><p>范数无界排除了 <span class="mx">$E=\{0\}$</span>。由<a class="pn-xlink" data-xlink="prop.operator-norm" href="prop.operator-norm.html" title="算子范数与最小有界常数">算子范数的单位球面公式</a>，对单位向量取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>，得所有 <span class="mx" data-mg-linked-tex="\href{prop.operator-norm.html}{\|u_n\|}\le4k/r" data-mg-part-links="[{&quot;href&quot;:&quot;prop.operator-norm.html&quot;,&quot;target&quot;:&quot;prop.operator-norm&quot;}]">$\|u_n\|\le4k/r$</span>，矛盾。</p><p>所以各 <span class="mx">$\Omega_k$</span> 都稠密。由 <span class="mx">$E$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>和 <a class="pn-xlink" data-xlink="thm.baire" href="thm.baire.html" title="Baire 纲定理">Baire 纲定理</a>，它们的交稠密。每个补集 <span class="mx">$E\setminus\Omega_k$</span> 闭且<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部">内部</a>为空，故<a class="pn-xlink" data-xlink="def.nowhere-dense" href="def.nowhere-dense.html" title="无处稠密">无处稠密</a>。它们的并 <span class="mx">$E\setminus R$</span> 为<a class="pn-xlink" data-xlink="def.meager-set" href="def.meager-set.html" title="第一纲 / 第二纲">第一纲</a>集。 依 <a class="pn-xlink" data-xlink="def.residual-set" href="def.residual-set.html" title="剩余集">剩余集</a>，<span class="mx">$R$</span> 为 <span class="mx">$E$</span> 中的<a class="pn-xlink" data-xlink="def.residual-set" href="def.residual-set.html" title="剩余集">剩余集</a>。</p></div>
+  <div class="edge-note"><p>无界不要求 <span class="mx" data-mg-linked-tex="\href{def.norm.html}{\|u_nx\|}" data-mg-part-links="[{&quot;href&quot;:&quot;def.norm.html&quot;,&quot;target&quot;:&quot;def.norm&quot;}]">$\|u_nx\|$</span> 趋于无穷。例如在实轴上取 <span class="mx">$u_{2m}x=mx$</span>、<span class="mx">$u_{2m-1}x=0$</span>，每个非零点都属于共振集，但奇数项恒为零。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.51-cor.ubp-resonance-normed-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.normed-space.html">赋范空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>值域仅要求赋范即可估计取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-bounded-operator-cor.ubp-resonance">
+  <div class="edge-line"><span class="edge-head"><a href="def.bounded-operator.html">有界线性算子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个算子各自有界，假设是它们在闭单位球上的范数没有共同上界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-banach-space-cor.ubp-resonance">
+  <div class="edge-line"><span class="edge-head"><a href="def.banach-space.html">Banach 空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义域完备，故可在其中对各个阈值对应的稠密<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>应用 Baire 纲定理。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-g-delta-cor.ubp-resonance">
+  <div class="edge-line"><span class="edge-head"><a href="def.g-delta.html">Gδ 集与 Fσ 集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>规定必须超过的阈值，把共振集表示为相应<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的可数交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.meager-set-to-ubp-resonance">
+  <div class="edge-line"><span class="edge-head"><a href="def.meager-set.html">第一纲 / 第二纲</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取值有界的点构成第一纲集，故共振集是<a class="pn-xlink" data-xlink="def.residual-set" href="def.residual-set.html" title="剩余集">剩余集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.k08-residual-resonance">
+  <div class="edge-line"><span class="edge-head"><a href="def.residual-set.html">剩余集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>共振集的补集第一纲，所以是<a class="pn-xlink" data-xlink="def.residual-set" href="def.residual-set.html" title="剩余集">剩余集</a>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>W. Rudin, Functional Analysis, Theorem 2.5（对取值有界的点集用逆否命题。此处直接写出稠密开集及其可数交）</li><li>M. Drake, MIT 18.102, notes by S. Das (2024), §13.3, Theorem 13.14, p. 69（球上有界推出算子范数有界的估计）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.baire-space.html">Baire 空间</a><span class="lay">layer 4</span></li><li><a href="def.g-delta.html">Gδ 集与 Fσ 集</a><span class="lay">layer 4</span></li><li><a href="def.nowhere-dense.html">无处稠密</a><span class="lay">layer 5</span></li><li><a href="thm.baire-open-subset.html">Baire 的开子集是 Baire</a><span class="lay">layer 5</span></li><li><a href="def.meager-set.html">第一纲 / 第二纲</a><span class="lay">layer 6</span></li><li><a href="def.residual-set.html">剩余集</a><span class="lay">layer 7</span></li><li><a href="prop.baire-characterizations.html">Baire 空间的等价刻画</a><span class="lay">layer 8</span></li><li><a href="def.topological-vector-space.html">拓扑向量空间</a><span class="lay">layer 9</span></li><li><a href="lem.countable-closed-cover.html">闭覆盖的内点</a><span class="lay">layer 9</span></li><li><a href="def.locally-convex-space.html">局部凸空间</a><span class="lay">layer 10</span></li><li><a href="thm.locally-compact-baire.html">局部紧 Hausdorff 是 Baire</a><span class="lay">layer 12</span></li><li><a href="prop.tvs-linear-subspace.html">拓扑向量空间的线性子空间</a><span class="lay">layer 20</span></li><li><a href="prop.metric-gdelta.html">度量空间中闭集是 Gδ 集，开集是 Fσ 集</a><span class="lay">layer 21</span></li><li><a href="def.f-space.html">F 空间与 Fréchet 空间</a><span class="lay">layer 22</span></li><li><a href="thm.baire.html">Baire 纲定理</a><span class="lay">layer 22</span></li><li><a href="thm.pointwise-limit-continuity.html">连续点集是稠密 Gδ 集</a><span class="lay">layer 23</span></li><li><a href="thm.open-mapping-banach.html">开映射定理（Banach 版）</a><span class="lay">layer 25</span></li><li><a href="thm.open-mapping-f-space.html">F 空间开映射定理</a><span class="lay">layer 25</span></li><li><a href="thm.ubp.html">共鸣定理</a><span class="lay">layer 25</span></li><li><a href="thm.ubp-baire-tvs.html">Baire 拓扑向量空间的一致有界</a><span class="lay">layer 25</span></li><li><a href="cor.ubp-pointwise-limit.html">逐点极限的范数界</a><span class="lay">layer 26</span></li><li><a href="thm.bilinear-jointly-continuous.html">分别连续双线性映射联合连续</a><span class="lay">layer 26</span></li><li><a href="thm.bounded-inverse.html">逆算子定理</a><span class="lay">layer 26</span></li><li><a href="thm.closed-graph-f-space.html">F 空间闭图像定理</a><span class="lay">layer 26</span></li><li><a href="thm.closed-graph.html">闭图像定理</a><span class="lay">layer 27</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=cor.ubp-resonance">在星图里打开「共振集是稠密 Gδ 集」</a>　·　
+      <a href="../browse/fa.baire.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="cor.ubp-resonance.md">Markdown 原文</a>　·　
+      <a href="cor.ubp-resonance.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>cor.ubp-resonance</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

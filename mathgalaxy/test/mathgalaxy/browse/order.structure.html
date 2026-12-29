@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>序结构（Order Structures）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="序结构 / Order Structures：22 个概念。造出「偏序集」这套舞台：链、上界、极大元、良序、有限特征。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/order.structure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#order-theory">序理论</a><span class="sep">›</span><span aria-current="page">序结构</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#2FA96B">
+  <p class="eyebrow">序理论 · Order Theory · 星团 cluster</p>
+  <h1>序结构 <span lang="en">Order Structures</span></h1>
+  <p class="lede">造出「偏序集」这套舞台：链、上界、极大元、良序、有限特征。</p>
+  <p class="at-meta"><code>order.structure</code> · 22 个概念 concepts · 7 个证明页 proof pages ·
+    <a href="../#c=order.structure">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.preorder">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.preorder.html">预序</a><span class="an-en" lang="en">Preorder</span><code>def.preorder</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>集合 <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">二元关系</a> <span class="mx">$\preceq$</span> 若满足 <span class="mx">$a\preceq a$</span>，且 <span class="mx">$a\preceq b,\ b\preceq c$</span> 蕴含 <span class="mx">$a\preceq c$</span>，就称为<strong>预序</strong>。允许不同的元素彼此都在对方之前。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rel.html">关系</a></p>
+</li>
+<li class="an" id="def.strict-order">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.strict-order.html">严格偏序</a><span class="an-en" lang="en">Strict partial order (irreflexive order)</span><code>def.strict-order</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>集合 <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">二元关系</a> <span class="mx">$\prec$</span> 称为<strong>严格偏序</strong>，若它满足非自反性 <span class="mx">$\forall x\in A,\ \neg(x\prec x)$</span> 和传递性：若 <span class="mx">$x\prec y$</span> 且 <span class="mx">$y\prec z$</span>，则 <span class="mx">$x\prec z$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rel.html">关系</a></p>
+</li>
+<li class="an" id="def.directed-preorder">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.directed-preorder.html">有向预序集</a><span class="an-en" lang="en">Directed preorder (directed set)</span><code>def.directed-preorder</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(D,\le)$</span> 是非空<a class="pn-xlink" data-xlink="def.preorder" href="../nodes/def.preorder.html" title="预序">预序集</a>。若对任意 <span class="mx">$a,b\in D$</span>，都存在 <span class="mx">$c\in D$</span> 使 <span class="mx">$a\le c$</span> 且 <span class="mx">$b\le c$</span>，则称 <span class="mx">$(D,\le)$</span> 为<strong>有向预序集</strong>，也简称<strong>有向集</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.preorder.html">预序</a></p>
+</li>
+<li class="an" id="def.order-preserving">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.order-preserving.html">保序映射</a><span class="an-en" lang="en">Order-preserving maps (weakly monotone)</span><code>def.order-preserving</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(A,\preceq)$</span>、<span class="mx">$(B,\sqsubseteq)$</span> 是<a class="pn-xlink" data-xlink="def.preorder" href="../nodes/def.preorder.html" title="预序">预序集</a>。<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a> <span class="mx">$f:A\to B$</span> 称为<strong>保序映射</strong>，若对任意 <span class="mx">$a,b\in A$</span>，</p><div class="mx mx-d">$$a\preceq b\implies f(a)\sqsubseteq f(b).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.preorder.html">预序</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.poset">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.poset.html">偏序集</a><span class="an-en" lang="en">Partial order</span><code>def.poset</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\preceq$</span> 是集合 <span class="mx">$A$</span> 上的<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">二元关系</a>。<span class="mx">$\preceq$</span> 是 <strong><span class="mx">$A$</span> 上的偏序</strong>，当且仅当：</p><ul><li><strong>自反</strong>：<span class="mx">$\forall x \in A, x \preceq x$</span>；</li><li><strong>反对称</strong>：<span class="mx">$\forall x, y \in A ( x \preceq y \wedge y \preceq x \to x = y )$</span>；</li><li><strong>传递</strong>：<span class="mx">$\forall x, y, z \in A ( x \preceq y \wedge y \preceq z \to x \preceq z )$</span>。</li></ul><p>称 <span class="mx">$(A, \preceq)$</span> 为<strong>偏序集</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.preorder.html">预序</a> · <a href="../nodes/def.rel.html">关系</a></p>
+</li>
+<li class="an" id="def.bound">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bound.html">界与确界</a><span class="an-en" lang="en">Least upper bound</span><code>def.bound</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>，<span class="mx">$S \subseteq P$</span>，<span class="mx">$u, l, m \in P$</span>。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.chain">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.chain.html">链</a><span class="an-en" lang="en">Chain</span><code>def.chain</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>，<span class="mx">$C \subseteq P$</span>。</p><p><strong><span class="mx">$C$</span> 是链</strong>（也叫全序<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>），当且仅当 <span class="mx">$C$</span> 中任意两个元素都可比：</p><div class="mx mx-d">$$\forall x, y \in C ( x \preceq y \vee  y \preceq x )$$</div><p><strong><span class="mx">$C$</span> 是反链</strong>，当且仅当 <span class="mx">$C$</span> 中任意两个不同元素都不可比。</p><p>按这两个定义，<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅"><span class="mx">$\emptyset$</span></a> 与单点集既是链，也是反链。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.extremal-element">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.extremal-element.html">极大元、极小元与最大元、最小元</a><span class="an-en" lang="en">Maximal, minimal, greatest and least elements</span><code>def.extremal-element</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P,\preceq)$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>，<span class="mx" data-mg-linked-tex="S\href{../nodes/def.subset.html}{\subseteq} P" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$S\subseteq P$</span>，<span class="mx">$m\in S$</span>。</p><ul><li><span class="mx">$m$</span> 是 <span class="mx">$S$</span> 的<strong>极大元</strong>：<span class="mx">$\forall x\in S\ (m\preceq x\implies x=m)$</span>。</li><li><span class="mx">$m$</span> 是 <span class="mx">$S$</span> 的<strong>最大元</strong>：<span class="mx">$\forall x\in S\ (x\preceq m)$</span>。</li><li><span class="mx">$m$</span> 是 <span class="mx">$S$</span> 的<strong>极小元</strong>：<span class="mx">$\forall x\in S\ (x\preceq m\implies x=m)$</span>。</li><li><span class="mx">$m$</span> 是 <span class="mx">$S$</span> 的<strong>最小元</strong>：<span class="mx">$\forall x\in S\ (m\preceq x)$</span>。</li></ul><p>定义均相对于 <span class="mx">$S$</span> 的限制序；取 <span class="mx">$S=P$</span> 就得到整个偏序集的对应概念。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/def.poset.html">偏序集</a></p>
+</li>
+<li class="an" id="def.order-iso">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.order-iso.html">序同构</a><span class="an-en" lang="en">Order isomorphism</span><code>def.order-iso</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(A,\preceq)$</span> 与 <span class="mx">$(B,\sqsubseteq)$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>。<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a> <span class="mx">$f : A \to B$</span> 称为<strong>序同构</strong>，当且仅当</p><div class="mx mx-d">$$\forall a, b \in A\; ( a \preceq b \iff f(a) \sqsubseteq f(b) )$$</div><p>即 <span class="mx">$f$</span> 与 <span class="mx">$f^{-1}$</span> <strong>都<a class="pn-xlink" data-xlink="def.order-preserving" href="../nodes/def.order-preserving.html" title="保序映射">保序</a></strong>。此时称 <span class="mx">$A$</span> 与 <span class="mx">$B$</span> <strong>序同构</strong>，记 <span class="mx">$A \cong B$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> · <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.order-preserving.html">保序映射</a></p>
+</li>
+<li class="an" id="def.total-order">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.total-order.html">全序集</a><span class="an-en" lang="en">Totally ordered set (linear order)</span><code>def.total-order</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a> <span class="mx">$(A,\preceq)$</span> 若满足任意 <span class="mx">$x,y\in A$</span> 可比，即</p><div class="mx mx-d">$$x\preceq y\lor y\preceq x,$$</div><p>则称为<strong>全序集</strong>（线性序集），称 <span class="mx">$\preceq$</span> 为全序。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a></p>
+</li>
+<li class="an" id="def.directed-poset">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.directed-poset.html">有向偏序集</a><span class="an-en" lang="en">Directed partially ordered set</span><code>def.directed-poset</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(D,\le)$</span> 是非空<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>。若其中任意两个元素都有<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">共同上界</a>，则称 <span class="mx">$(D,\le)$</span> 为<strong>有向偏序集</strong>。等价地，它是其次序满足<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">反对称性</a>的<a class="pn-xlink" data-xlink="def.directed-preorder" href="../nodes/def.directed-preorder.html" title="有向预序集">有向预序集</a>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.bound.html">界与确界</a></p>
+</li>
+<li class="an" id="def.finchar">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.finchar.html">有限特征</a><span class="an-en" lang="en">Finite character</span><code>def.finchar</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>记 <span class="mx">$[X]^{&lt;\omega}$</span> 为集合 <span class="mx">$X$</span> 的全体有限<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>，包括<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>。</p><p>集合族 <span class="mx">$\mathcal A$</span> 称为具有<strong>有限特征</strong>，若对每个集合 <span class="mx">$X$</span> 都有</p><div class="mx mx-d">$$X \in \mathcal{A} \iff \forall\, Y \in [X]^{&lt;\omega},\ Y \in \mathcal{A}$$</div><p>因此既要能由全体有限子集的归属推出自身的归属，也要满足逆向。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.chain.html">链</a></p>
+</li>
+<li class="an" id="def.sup-inf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.sup-inf.html">确界</a><span class="an-en" lang="en">Least upper bounds and greatest lower bounds in a partially ordered set</span><code>def.sup-inf</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P,\preceq)$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>，<span class="mx" data-mg-linked-tex="S\href{../nodes/def.subset.html}{\subseteq} P" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.subset.html&quot;,&quot;target&quot;:&quot;def.subset&quot;}]">$S\subseteq P$</span>。若 <span class="mx">$u\in P$</span> 是 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上界</a>，且对 <span class="mx">$S$</span> 的每个上界 <span class="mx">$v$</span> 都有 <span class="mx">$u\preceq v$</span>，就称 <span class="mx">$u$</span> 为 <span class="mx">$S$</span> 的<strong>上确界</strong>，记为 <span class="mx">$\sup S$</span>。即上界集合的<a class="pn-xlink" data-xlink="def.extremal-element" href="../nodes/def.extremal-element.html" title="极大元、极小元与最大元、最小元">最小元</a>。</p><p>若 <span class="mx">$l\in P$</span> 是 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">下界</a>，且对 <span class="mx">$S$</span> 的每个下界 <span class="mx">$v$</span> 都有 <span class="mx">$v\preceq l$</span>，就称 <span class="mx">$l$</span> 为 <span class="mx">$S$</span> 的<strong>下确界</strong>，记为 <span class="mx">$\inf S$</span>。即下界集合的<a class="pn-xlink" data-xlink="def.extremal-element" href="../nodes/def.extremal-element.html" title="极大元、极小元与最大元、最小元">最大元</a>。</p><p>上下界的含义见 <a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">界与确界</a>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/def.extremal-element.html">极大元、极小元与最大元、最小元</a> · <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.bound.html">界与确界</a></p>
+</li>
+<li class="an" id="def.wellorder">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.wellorder.html">良序集</a><span class="an-en" lang="en">Well-order</span><code>def.wellorder</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.total-order" href="../nodes/def.total-order.html" title="全序集">全序集</a> <span class="mx">$(W,\preceq)$</span> 是<strong>良序集</strong>，如果每个非空<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>都有最小元，即</p><div class="mx mx-d">$$\forall A\subseteq W\ (A\ne\emptyset\implies\exists a\in A\ \forall x\in A,\ a\preceq x).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.total-order.html">全序集</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="prop.bound-laws">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.bound-laws.html">确界的唯一性与极大元判据</a><span class="an-en" lang="en">Uniqueness of suprema and infima and criteria for greatest and least elements</span><code>prop.bound-laws</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a> <span class="mx">$P$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>。若 <span class="mx">$S$</span> 有<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上确界</a>，则上确界唯一。<span class="mx">$S$</span> 有属于自身的上确界，当且仅当 <span class="mx">$S$</span> 有<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">最大元</a>，此时两者相等。<span class="mx">$S$</span> 的最大元一定是 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">极大元</a>。若 <span class="mx">$S$</span> 按限制的序是<a class="pn-xlink" data-xlink="def.total-order" href="../nodes/def.total-order.html" title="全序集">全序集</a>，则 <span class="mx">$S$</span> 的极大元一定是最大元。<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">下确界</a>、最小元与极小元满足对偶结论。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bound.html">界与确界</a> + <a href="../nodes/def.poset.html">偏序集</a> + <a href="../nodes/def.total-order.html">全序集</a> <a class="pf" href="../proofs/imp.bound-laws.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.bound.html">界与确界</a></p>
+</li>
+<li class="an" id="prop.strict-order">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.strict-order.html">严格偏序与非严格偏序的对应</a><span class="an-en" lang="en">Correspondence between strict and non-strict partial orders</span><code>prop.strict-order</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>对<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a> <span class="mx">$(A,\preceq)$</span>，令 <span class="mx">$x\prec y$</span> 当且仅当 <span class="mx">$x\preceq y$</span> 且 <span class="mx">$x\ne y$</span>，得到<a class="pn-xlink" data-xlink="def.strict-order" href="../nodes/def.strict-order.html" title="严格偏序">严格偏序</a>。反之，给严格偏序添上所有相等对，即令 <span class="mx">$x\preceq y$</span> 当且仅当 <span class="mx">$x\prec y$</span> 或 <span class="mx">$x=y$</span>，就得到偏序。两种操作互逆。此时 <span class="mx">$\preceq$</span> 是<a class="pn-xlink" data-xlink="def.total-order" href="../nodes/def.total-order.html" title="全序集">全序</a>，当且仅当任意两个不同的元素 <span class="mx">$x,y$</span> 都满足 <span class="mx">$x\prec y$</span> 或 <span class="mx">$y\prec x$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.poset.html">偏序集</a> + <a href="../nodes/def.rel.html">关系</a> + <a href="../nodes/def.strict-order.html">严格偏序</a> + <a href="../nodes/def.total-order.html">全序集</a> <a class="pf" href="../proofs/imp.strict-order.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rel.html">关系</a> · <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.strict-order.html">严格偏序</a> · <a href="../nodes/def.total-order.html">全序集</a></p>
+</li>
+<li class="an" id="prop.total-order-embedding">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.total-order-embedding.html">全序集上的保序单射</a><span class="an-en" lang="en">Order-preserving injections from totally ordered sets</span><code>prop.total-order-embedding</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>从<a class="pn-xlink" data-xlink="def.total-order" href="../nodes/def.total-order.html" title="全序集">全序集</a>到<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>的<a class="pn-xlink" data-xlink="def.order-preserving" href="../nodes/def.order-preserving.html" title="保序映射">保序</a><a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射</a>是到其像的<a class="pn-xlink" data-xlink="def.order-iso" href="../nodes/def.order-iso.html" title="序同构">序同构</a>，其中像带有限制的序。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.poset.html">偏序集</a> + <a href="../nodes/def.order-iso.html">序同构</a> + <a href="../nodes/def.total-order.html">全序集</a> + <a href="../nodes/def.order-preserving.html">保序映射</a> <a class="pf" href="../proofs/imp.total-order-embedding.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> · <a href="../nodes/def.order-iso.html">序同构</a> · <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.total-order.html">全序集</a> · <a href="../nodes/def.order-preserving.html">保序映射</a></p>
+</li>
+<li class="an" id="def.initial-segment">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.initial-segment.html">良序初始段</a><span class="an-en" lang="en">Initial segments of well-ordered sets</span><code>def.initial-segment</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(L,\preceq)$</span> 是<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">良序集</a>，<span class="mx">$\prec$</span> 是相应的<a class="pn-xlink" data-xlink="def.strict-order" href="../nodes/def.strict-order.html" title="严格偏序">严格序</a>。若<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a> <span class="mx">$I\subseteq L$</span> 满足：对任意 <span class="mx">$x,y\in L$</span>，<span class="mx">$x\prec y$</span> 且 <span class="mx">$y\in I$</span> 蕴含 <span class="mx">$x\in I$</span>，就称 <span class="mx">$I$</span> 为<strong>初始段</strong>（带限制的序）。若 <span class="mx">$I\ne L$</span>，则称为<strong>真初始段</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.wellorder.html">良序集</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="prop.finite-character-union">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.finite-character-union.html">有限特征族对取子集与链并封闭</a><span class="an-en" lang="en">Families of finite character are closed under subsets and unions of chains</span><code>prop.finite-character-union</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal A$</span> 非空且有<a class="pn-xlink" data-xlink="def.finchar" href="../nodes/def.finchar.html" title="有限特征">有限特征</a>，则其每个成员的任意<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>仍在 <span class="mx">$\mathcal A$</span> 中，且任一按<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">包含关系</a><a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.html" title="链">成链</a>的子族 <span class="mx">$\mathcal C$</span> 均有 <span class="mx">$\bigcup\mathcal C\in\mathcal A$</span>，包括空链。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.finchar.html">有限特征</a> + <a href="../nodes/def.chain.html">链</a> + <a href="../nodes/def.union-inter.html">并集与交集</a> <a class="pf" href="../proofs/imp.finite-character-union.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.union-inter.html">并集与交集</a> · <a href="../nodes/def.chain.html">链</a> · <a href="../nodes/def.finchar.html">有限特征</a></p>
+</li>
+<li class="an" id="prop.wellorder-descent">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.wellorder-descent.html">良序与严格递减序列</a><span class="an-en" lang="en">Well-orders and strictly decreasing sequences</span><code>prop.wellorder-descent</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>在 ZF 中，<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">良序集</a>没有无穷严格递减序列。若再假设<a class="pn-xlink" data-xlink="def.dependent-choice" href="../nodes/def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a>，则没有无穷严格递减序列的<a class="pn-xlink" data-xlink="def.total-order" href="../nodes/def.total-order.html" title="全序集">全序集</a>必为良序集。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.wellorder.html">良序集</a> + <a href="../nodes/def.total-order.html">全序集</a> + <a href="../nodes/def.dependent-choice.html">依赖选择原理</a> <a class="pf" href="../proofs/imp.wellorder-descent.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dependent-choice.html">依赖选择原理</a> · <a href="../nodes/def.wellorder.html">良序集</a> · <a href="../nodes/def.total-order.html">全序集</a></p>
+</li>
+<li class="an" id="lem.wellorder-initial-segment">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.wellorder-initial-segment.html">良序的初始段引理</a><span class="an-en" lang="en">Initial-segment lemma for well-orders</span><code>lem.wellorder-initial-segment</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(L,\preceq)$</span> 是<a class="pn-xlink" data-xlink="def.wellorder" href="../nodes/def.wellorder.html" title="良序集">良序集</a>，<span class="mx">$\prec$</span> 是相应的<a class="pn-xlink" data-xlink="def.strict-order" href="../nodes/def.strict-order.html" title="严格偏序">严格序</a>。</p><ol><li value="1">每个<a class="pn-xlink" data-xlink="def.initial-segment" href="../nodes/def.initial-segment.html" title="良序初始段">真初始段</a> <span class="mx">$I\subset L$</span> 都形如 <span class="mx">$L_{&lt;a}=\{x\in L:x\prec a\}$</span>，其中 <span class="mx">$a$</span> 是 <span class="mx">$L\setminus I$</span> 的最小元。</li><li value="2"><span class="mx">$L$</span> 不与它的任何真初始段<a class="pn-xlink" data-xlink="def.order-iso" href="../nodes/def.order-iso.html" title="序同构">序同构</a>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.wellorder.html">良序集</a> + <a href="../nodes/def.order-iso.html">序同构</a> + <a href="../nodes/def.initial-segment.html">良序初始段</a> <a class="pf" href="../proofs/imp.wellorder-initial-segment.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.wellorder.html">良序集</a> · <a href="../nodes/def.order-iso.html">序同构</a> · <a href="../nodes/def.initial-segment.html">良序初始段</a></p>
+</li>
+<li class="an" id="prop.real-sup-approximation">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.real-sup-approximation.html">实数上确界的逼近判据</a><span class="an-en" lang="en">Approximation criterion for suprema of real sets</span><code>prop.real-sup-approximation</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$u\in\mathbb R$</span> 是 <span class="mx">$S\subseteq\mathbb R$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上界</a>。则 <a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界"><span class="mx">$u=\sup S$</span></a> 当且仅当每个 <span class="mx">$\varepsilon&gt;0$</span> 都有 <span class="mx">$s\in S$</span> 满足 <span class="mx">$u-\varepsilon&lt;s$</span>。对偶地，设 <span class="mx">$l\in\mathbb R$</span> 是 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">下界</a>，则 <a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界"><span class="mx">$l=\inf S$</span></a> 当且仅当每个 <span class="mx">$\varepsilon&gt;0$</span> 都有 <span class="mx">$s\in S$</span> 满足 <span class="mx">$s&lt;l+\varepsilon$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bound.html">界与确界</a> + <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <a class="pf" href="../proofs/imp.real-sup-approximation.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.bound.html">界与确界</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">7</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.strict-order.html">imp.strict-order</a> <span class="pf-rel"><a href="../nodes/def.poset.html">偏序集</a> <span class="op">+</span> <a href="../nodes/def.rel.html">关系</a> <span class="op">+</span> <a href="../nodes/def.strict-order.html">严格偏序</a> <span class="op">+</span> <a href="../nodes/def.total-order.html">全序集</a> <span class="op">⟹</span> <a href="../nodes/prop.strict-order.html">严格偏序与非严格偏序的对应</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bound-laws.html">imp.bound-laws</a> <span class="pf-rel"><a href="../nodes/def.bound.html">界与确界</a> <span class="op">+</span> <a href="../nodes/def.poset.html">偏序集</a> <span class="op">+</span> <a href="../nodes/def.total-order.html">全序集</a> <span class="op">⟹</span> <a href="../nodes/prop.bound-laws.html">确界的唯一性与极大元判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.real-sup-approximation.html">imp.real-sup-approximation</a> <span class="pf-rel"><a href="../nodes/def.bound.html">界与确界</a> <span class="op">+</span> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">⟹</span> <a href="../nodes/prop.real-sup-approximation.html">实数上确界的逼近判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.finite-character-union.html">imp.finite-character-union</a> <span class="pf-rel"><a href="../nodes/def.finchar.html">有限特征</a> <span class="op">+</span> <a href="../nodes/def.chain.html">链</a> <span class="op">+</span> <a href="../nodes/def.union-inter.html">并集与交集</a> <span class="op">⟹</span> <a href="../nodes/prop.finite-character-union.html">有限特征族对取子集与链并封闭</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.wellorder-initial-segment.html">imp.wellorder-initial-segment</a> <span class="pf-rel"><a href="../nodes/def.wellorder.html">良序集</a> <span class="op">+</span> <a href="../nodes/def.order-iso.html">序同构</a> <span class="op">+</span> <a href="../nodes/def.initial-segment.html">良序初始段</a> <span class="op">⟹</span> <a href="../nodes/lem.wellorder-initial-segment.html">良序的初始段引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.wellorder-descent.html">imp.wellorder-descent</a> <span class="pf-rel"><a href="../nodes/def.wellorder.html">良序集</a> <span class="op">+</span> <a href="../nodes/def.total-order.html">全序集</a> <span class="op">+</span> <a href="../nodes/def.dependent-choice.html">依赖选择原理</a> <span class="op">⟹</span> <a href="../nodes/prop.wellorder-descent.html">良序与严格递减序列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.total-order-embedding.html">imp.total-order-embedding</a> <span class="pf-rel"><a href="../nodes/def.poset.html">偏序集</a> <span class="op">+</span> <a href="../nodes/def.order-iso.html">序同构</a> <span class="op">+</span> <a href="../nodes/def.total-order.html">全序集</a> <span class="op">+</span> <a href="../nodes/def.order-preserving.html">保序映射</a> <span class="op">⟹</span> <a href="../nodes/prop.total-order-embedding.html">全序集上的保序单射</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="set.ordinal.html">← 序数与超限</a><a href="./">目录 Atlas</a><a href="order.choice.html">选择原理 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>算子模的表示矩阵与不变因子（Presentation matrix and invariant factors of an operator module） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 K 为域， A∈ Mn(K) ，令 R=K[x] ，在 VA=K^n 上规定 xv=Av 。若 d1mid⋯mid ds 是 xI-A 的非常数首一不变因子，则有 R 模同构 VA≅ R^n/(xI-A)R^n≅⨁i=1^s R/(di). 这串多项式也正是由算子模 VA 的同构类唯一确定的首一不变因子。 · English: Presentation matrix and invariant factors of an operator module">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.operator-presentation.html">
+<link rel="alternate" type="text/markdown" href="prop.operator-presentation.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.operator-presentation.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.operator-presentation.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.operator-presentation.html">
+<link rel="alternate" hreflang="x-default" href="prop.operator-presentation.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="算子模的表示矩阵与不变因子（Presentation matrix and invariant factors of an operator module） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 K 为域， A∈ Mn(K) ，令 R=K[x] ，在 VA=K^n 上规定 xv=Av 。若 d1mid⋯mid ds 是 xI-A 的非常数首一不变因子，则有 R 模同构 VA≅ R^n/(xI-A)R^n≅⨁i=1^s R/(di). 这串多项式也正是由算子模 VA 的同构类唯一确定的首一不变因子。 · English: Presentation matrix and invariant factors of an operator module">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.operator-presentation.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.operator-presentation.html#concept","name":"算子模的表示矩阵与不变因子","alternateName":"Presentation matrix and invariant factors of an operator module","description":"设 K 为域， A∈ Mn(K) ，令 R=K[x] ，在 VA=K^n 上规定 xv=Av 。若 d1mid⋯mid ds 是 xI-A 的非常数首一不变因子，则有 R 模同构 VA≅ R^n/(xI-A)R^n≅⨁i=1^s R/(di). 这串多项式也正是由算子模 VA 的同构类唯一确定的首一不变因子。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.operator-presentation.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"线性代数, 算子模的表示矩阵与不变因子"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"算子模的表示矩阵与不变因子","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.operator-presentation.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">算子模的表示矩阵与不变因子</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.operator-presentation.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>算子模的表示矩阵与不变因子<span class="en" lang="en">Presentation matrix and invariant factors of an operator module</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.operator-presentation">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.operator-presentation.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 29</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
+    <p class="idline"><code>prop.operator-presentation</code> · 线性代数 · 算子模的表示矩阵与不变因子</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$K$</span> 为域，<span class="mx">$A\in M_n(K)$</span>，令 <span class="mx">$R=K[x]$</span>，在 <span class="mx">$V_A=K^n$</span> 上规定 <span class="mx">$xv=Av$</span>。若 <span class="mx">$d_1\mid\cdots\mid d_s$</span> 是 <span class="mx">$xI-A$</span> 的非常数首一<a class="pn-xlink" data-xlink="def.invariant-factor" href="def.invariant-factor.html" title="Smith 标准形与不变因子">不变因子</a>，则有 <span class="mx">$R$</span> <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同构</a></p><div class="mx mx-d">$$V_A\cong R^n/(xI-A)R^n\cong\bigoplus_{i=1}^s R/(d_i).$$</div><p>这串多项式也正是由算子模 <span class="mx">$V_A$</span> 的同构类<a class="pn-xlink" data-xlink="thm.pid-fg-module-structure" href="thm.pid-fg-module-structure.html" title="PID 上有限生成模的结构">唯一确定的首一不变因子</a>。</p>
+  </section>
+
+  
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$K$</span> be a field, <span class="mx">$A\in M_n(K)$</span>, set <span class="mx">$R=K[x]$</span>, and prescribe <span class="mx">$xv=Av$</span> on <span class="mx">$V_A=K^n$</span>. If <span class="mx">$d_1\mid\cdots\mid d_s$</span> are the nonconstant monic invariant factors of <span class="mx">$xI-A$</span>, there is an isomorphism of <span class="mx">$R$</span>-modules</p><div class="mx mx-d">$$V_A\cong R^n/(xI-A)R^n\cong\bigoplus_{i=1}^s R/(d_i).$$</div><p>These polynomials are exactly the monic invariant factors uniquely determined by the isomorphism class of the operator module <span class="mx">$V_A$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.rational-canonical-form-proof">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a> <span class="plus">+</span> <a href="thm.change-of-basis.html">基变换与相似</a> <span class="plus">+</span> <a href="thm.smith-normal-form.html">Smith 标准形</a> <span class="arrow">⟹</span> <a href="thm.rational-canonical-form.html">有理标准形</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.rational-canonical-form-proof.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在循环直和项上选余式基，再比较换基前后的不变因子</div>
+<div data-conclusion="thm.rational-canonical-form"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵"><span class="mx">$A\in M_n(K)$</span></a>，<a class="pn-xlink" data-xlink="def.invariant-factor" href="def.invariant-factor.html" title="Smith 标准形与不变因子"><span class="mx">$d_1\mid\cdots\mid d_s$</span></a> 是 <a class="pn-xlink" data-xlink="def.invariant-factor" href="def.invariant-factor.html" title="Smith 标准形与不变因子"><span class="mx">$xI-A$</span></a> 的非常数首一<a class="pn-xlink" data-xlink="def.invariant-factor" href="def.invariant-factor.html" title="Smith 标准形与不变因子">不变因子</a>。则</p><div class="mx mx-d">$$A\sim\operatorname{diag}(C_{d_1},\ldots,C_{d_s}),$$</div><p>其中 <span class="mx">$C_{d_i}$</span> 是 <span class="mx">$d_i$</span> 的<a class="pn-xlink" data-xlink="def.companion-matrix" href="def.companion-matrix.html" title="友矩阵">友矩阵</a>。两个同阶矩阵<a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>当且仅当这串多项式相同。零维时取空直和。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.operator-presentation" href="prop.operator-presentation.html" title="算子模的表示矩阵与不变因子">算子模的表示定理</a>，<span class="mx">$V_A$</span> 分解为各 <span class="mx">$K[x]/(d_i)$</span> 的直和。由<a class="pn-xlink" data-xlink="prop.companion-cyclic" href="prop.companion-cyclic.html" title="友矩阵的循环向量与两个多项式">友矩阵的循环基描述</a>，在每个直和项上选余式基，乘 <span class="mx">$x$</span> 的矩阵为 <span class="mx">$C_{d_i}$</span>。把这些基拼合并沿模同构送到 <span class="mx">$V_A$</span>，得到 <span class="mx">$A$</span> 的一组新坐标。由<a class="pn-xlink" data-xlink="thm.change-of-basis" href="thm.change-of-basis.html" title="基变换与相似">换基定理</a>得到所述<a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>关系。</p><p>若 <span class="mx">$B=P^{-1}AP$</span>，则 <span class="mx">$xI-B=P^{-1}(xI-A)P$</span>。两侧乘子也是多项式环上的可逆矩阵，由 <a class="pn-xlink" data-xlink="thm.smith-normal-form" href="thm.smith-normal-form.html" title="Smith 标准形">Smith 标准形</a>的唯一性，首一<a class="pn-xlink" data-xlink="def.invariant-factor" href="def.invariant-factor.html" title="Smith 标准形与不变因子">不变因子</a>相同。反过来相同的因子给出同一分块矩阵，故两矩阵相似。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.operator-presentation">
+  <div class="edge-line"><span class="edge-head"><a href="thm.first-iso-module.html">模的第一同构定理</a>、<a href="thm.smith-normal-form.html">Smith 标准形</a>、<a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a>、<a href="prop.monic-ideal-generator.html">多项式理想的唯一首一生成元</a>、<a href="prop.char-poly-basic.html">特征多项式的系数与根</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.operator-presentation.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先消去向量多项式中的变量，再作 Smith 变换</div>
+<div data-conclusion="prop.operator-presentation"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 为域，<span class="mx">$A\in M_n(K)$</span>，令 <span class="mx">$R=K[x]$</span>，在 <span class="mx">$V_A=K^n$</span> 上规定 <span class="mx">$xv=Av$</span>。若 <span class="mx">$d_1\mid\cdots\mid d_s$</span> 是 <span class="mx">$xI-A$</span> 的非常数首一<a class="pn-xlink" data-xlink="def.invariant-factor" href="def.invariant-factor.html" title="Smith 标准形与不变因子">不变因子</a>，则有 <span class="mx">$R$</span> <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同构</a></p><div class="mx mx-d">$$V_A\cong R^n/(xI-A)R^n\cong\bigoplus_{i=1}^s R/(d_i).$$</div><p>这串多项式也正是由算子模 <span class="mx">$V_A$</span> 的同构类<a class="pn-xlink" data-xlink="thm.pid-fg-module-structure" href="thm.pid-fg-module-structure.html" title="PID 上有限生成模的结构">唯一确定的首一不变因子</a>。</p></div></div>
+  <div class="proof"><p>定义 <span class="mx">$\Phi:R^n\to V_A$</span>，<span class="mx">$\sum_j x^jv_j\mapsto\sum_j A^jv_j$</span>，其中 <span class="mx">$v_j\in K^n$</span>。常向量说明它满射，乘 <span class="mx">$x$</span> 转成作用 <span class="mx">$A$</span>，故为<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>。显然 <span class="mx">$(xI-A)R^n$</span> 在<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核">核</a>内。反过来对 <span class="mx">$j&gt;0$</span>，</p><div class="mx mx-d">$$x^jv-A^jv=(xI-A)\sum_{k=0}^{j-1}x^{j-1-k}A^kv.$$</div><p>因此每个向量多项式模去<a class="pn-xlink" data-xlink="def.module-image" href="def.module-image.html" title="模同态的像">像</a>后等于它的 <span class="mx">$\Phi$</span> 值。核中元素都落在该像内，由<a class="pn-xlink" data-xlink="thm.first-iso-module" href="thm.first-iso-module.html" title="模的第一同构定理">模的第一同构定理</a>得到第一个同构。</p><p>多项式环是整环，由<a class="pn-xlink" data-xlink="prop.monic-ideal-generator" href="prop.monic-ideal-generator.html" title="多项式理想的唯一首一生成元">首一生成元定理</a>每个非零理想都是主理想，零理想由零生成。故可用 <a class="pn-xlink" data-xlink="thm.smith-normal-form" href="thm.smith-normal-form.html" title="Smith 标准形">Smith 标准形</a>。右乘可逆矩阵不改变像，左乘可逆矩阵将像和环境自由模同时同构地变换，<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">商模</a>随之同构。因 <a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式"><span class="mx">$\det(xI-A)$</span></a> 是首一多项式，标准形没有零对角元。对角矩阵的商逐坐标为 <span class="mx">$R/(d)$</span>，单位对应的商为零，留下所列非常数因子。</p><p>常向量中的标准基已生成 <span class="mx">$V_A$</span>，故这是<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成模</a>。上式的各 <span class="mx">$d_i$</span> 均非零、非单位且按整除排列。由 <a class="pn-xlink" data-xlink="thm.pid-fg-module-structure" href="thm.pid-fg-module-structure.html" title="PID 上有限生成模的结构">PID 上有限生成模的结构</a>，它们生成的主理想依次由 <span class="mx">$V_A$</span> 的同构类唯一确定。同一非零理想的首一生成元唯一，所以这些 <span class="mx">$d_i$</span> 也逐项唯一。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.module-hom-for-prop-operator-presentation">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-hom.html">模同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论中的两个同构都是多项式环上的模同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-image-for-prop-operator-presentation">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-image.html">模同态的像</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示矩阵的像是关系子模，按它取商得到算子模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-for-operator-presentation">
+  <div class="edge-line"><span class="edge-head"><a href="def.module.html">模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用矩阵作用规定不定元的作用。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-module-for-operator-presentation">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-module.html">商模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模去表示矩阵的像，得到算子对应的模。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.invariant-factor-for-operator-presentation">
+  <div class="edge-line"><span class="edge-head"><a href="def.invariant-factor.html">Smith 标准形与不变因子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从表示矩阵的对角标准形读取非平凡循环因子。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>D. S. Dummit and R. M. Foote, Abstract Algebra, 3rd ed., §12.1, Theorem 9, pp. 466–467（模不变因子的唯一性）；§12.2, Theorem 21, p. 479（表示矩阵的 Smith 形，原书将证明留作习题，此处用向量多项式消元证明商模同构）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.trace.html">迹</a><span class="lay">layer 9</span></li><li><a href="def.companion-matrix.html">友矩阵</a><span class="lay">layer 10</span></li><li><a href="def.cyclic-subspace.html">循环子空间</a><span class="lay">layer 10</span></li><li><a href="def.eigenvalue.html">特征值与特征向量</a><span class="lay">layer 10</span></li><li><a href="def.jordan-block.html">Jordan 块</a><span class="lay">layer 10</span></li><li><a href="def.minimal-poly.html">极小多项式</a><span class="lay">layer 10</span></li><li><a href="def.nilpotent.html">幂零</a><span class="lay">layer 10</span></li><li><a href="def.char-poly.html">特征多项式</a><span class="lay">layer 11</span></li><li><a href="def.invariant-subspace.html">不变子空间</a><span class="lay">layer 11</span></li><li><a href="def.similarity.html">相似</a><span class="lay">layer 11</span></li><li><a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a><span class="lay">layer 11</span></li><li><a href="def.eigenspace.html">特征子空间</a><span class="lay">layer 12</span></li><li><a href="def.invariant-factor.html">Smith 标准形与不变因子</a><span class="lay">layer 12</span></li><li><a href="prop.eigenline.html">特征向量与不变直线</a><span class="lay">layer 12</span></li><li><a href="def.diagonalizable.html">可对角化</a><span class="lay">layer 13</span></li><li><a href="def.elementary-divisor.html">初等因子（矩阵）</a><span class="lay">layer 13</span></li><li><a href="def.generalized-eigenvector.html">广义特征向量</a><span class="lay">layer 13</span></li><li><a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a><span class="lay">layer 21</span></li><li><a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a><span class="lay">layer 21</span></li><li><a href="thm.cayley-hamilton.html">Cayley–Hamilton 定理</a><span class="lay">layer 22</span></li><li><a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a><span class="lay">layer 23</span></li><li><a href="cor.pid-elementary-divisor-form.html">PID 上有限生成模的初等因子形式</a><span class="lay">layer 24</span></li><li><a href="prop.char-poly-basic.html">特征多项式的系数与根</a><span class="lay">layer 28</span></li><li><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a><span class="lay">layer 29</span></li><li><a href="prop.cyclic-annihilator.html">循环子空间的基与向量零化理想</a><span class="lay">layer 30</span></li><li><a href="prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a><span class="lay">layer 30</span></li><li><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a><span class="lay">layer 30</span></li><li><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a><span class="lay">layer 30</span></li><li><a href="prop.similar-minimal.html">相似矩阵有相同的极小多项式</a><span class="lay">layer 30</span></li><li><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a><span class="lay">layer 30</span></li><li><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a><span class="lay">layer 31</span></li><li><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a><span class="lay">layer 31</span></li><li><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a><span class="lay">layer 31</span></li><li><a href="prop.trace-contraction.html">一上一下两个指标的缩并与迹</a><span class="lay">layer 31</span></li><li><a href="thm.diagonalizable.html">可对角化判据</a><span class="lay">layer 31</span></li><li><a href="thm.primary-decomposition.html">根子空间分解</a><span class="lay">layer 32</span></li><li><a href="thm.rational-canonical-form.html">有理标准形</a><span class="lay">layer 32</span></li><li><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a><span class="lay">layer 33</span></li><li><a href="thm.jordan-canonical-form.html">Jordan 标准形</a><span class="lay">layer 33</span></li><li><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a><span class="lay">layer 34</span></li><li><a href="cor.jordan-uniqueness.html">Jordan 型的唯一性</a><span class="lay">layer 34</span></li><li><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.operator-presentation">在星图里打开「算子模的表示矩阵与不变因子」</a>　·　
+      <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.operator-presentation.md">Markdown 原文</a>　·　
+      <a href="prop.operator-presentation.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.operator-presentation</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分别展开二倍元与两元素和的平方 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：布尔环 + 环 ⟹ 布尔环的加法与交换律。由幂等性和分配律， 2x=(2x)^2=4x^2=4x ，故 2x=0 。于是每个元素是自身的加法逆元，任一非零元素的加法阶为二。 展开 x+y=(x+y)^2=x^2+xy+yx+y^2 ，代入 x^2=x 和 y^2=y 并消去，得 x…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.boolean-ring-laws.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.stone.html#proofs">Stone 与 Stonean</a><span class="sep">›</span><span aria-current="page">imp.boolean-ring-laws</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.boolean-ring-laws</code></p>
+  <h1>分别展开二倍元与两元素和的平方</h1>
+  <p class="pf-rel big"><a href="../nodes/def.boolean-ring.html">布尔环</a> <span class="op">+</span> <a href="../nodes/def.ring.html">环</a> <span class="op">⟹</span> <a href="../nodes/prop.boolean-ring-laws.html">布尔环的加法与交换律</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.boolean-ring.html">布尔环</a> <span class="an-en" lang="en">Boolean ring</span> <code>def.boolean-ring</code>
+  <div class="an-stm"><p><strong>布尔环</strong>是一个<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">环</a> <span class="mx">$B$</span>，其中每个元素都<strong>幂等</strong>：</p><div class="mx mx-d">$$\forall x \in B,\qquad x^{2} = x.$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ring.html">环</a> <span class="an-en" lang="en">Ring</span> <code>def.ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$A$</span> 上的两个<strong><a class="pn-xlink" data-xlink="def.binary-operation" href="../nodes/def.binary-operation.html" title="二元运算">二元运算</a></strong>。称 <span class="mx">$(A, +, \cdot)$</span> 是一个<strong>环</strong>，当且仅当：</p><ul><li><span class="mx">$(A, +)$</span> 是<strong><a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a></strong>；</li><li><span class="mx">$(A, \cdot)$</span> 满足<strong>结合律</strong>（不要求单位元，也不要求交换）；</li><li><strong>分配律</strong> <span class="mx">$a(b + c) = ab + ac$</span>、<span class="mx">$(a + b)c = ac + bc$</span> 成立。</li></ul><p>乘法交换的环叫<strong>交换环</strong>。有乘法单位元 <span class="mx">$1 \ne 0$</span> 的环叫<strong>含幺环</strong>，不要求乘法交换。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.boolean-ring-laws.html">布尔环的加法与交换律</a> <span class="an-en" lang="en">Commutativity and additive exponent in Boolean rings</span> <code>prop.boolean-ring-laws</code>
+  <div class="an-stm"><div data-conclusion="prop.boolean-ring-laws"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.boolean-ring" href="../nodes/def.boolean-ring.html" title="布尔环">布尔环</a> <span class="mx">$B$</span> 中任意 <span class="mx">$x,y$</span> 满足 <span class="mx">$2x=0$</span>、<span class="mx">$xy=yx$</span>。因此非零布尔环的<a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">加法群</a>指数为二。若有乘法单位元，则 <span class="mx">$x(1+x)=0$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.boolean-ring-laws"><strong>Conclusion</strong><div lang="en"><p>In a <a class="pn-xlink" data-xlink="def.boolean-ring" href="../nodes/def.boolean-ring.en.html" title="Boolean ring">Boolean ring</a> <span class="mx">$B$</span> any <span class="mx">$x,y$</span> satisfy <span class="mx">$2x=0$</span>, <span class="mx">$xy=yx$</span>. Thus the <a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.en.html" title="abelian group">additive group</a> of a nonzero Boolean ring has exponent two. If it has a multiplicative identity, then <span class="mx">$x(1+x)=0$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Expand the square of a doubled element and then the square of a sum</h3><div class="proof" lang="en"><p>By idempotence and distributivity, <span class="mx">$2x=(2x)^2=4x^2=4x$</span>, hence <span class="mx">$2x=0$</span>. Thus each element is its own additive inverse and each nonzero element has additive order two.</p><p>Expand <span class="mx">$x+y=(x+y)^2=x^2+xy+yx+y^2$</span>, substitute <span class="mx">$x^2=x$</span> and <span class="mx">$y^2=y$</span> and cancel to get <span class="mx">$xy+yx=0$</span>, i.e. <span class="mx">$xy=-yx=yx$</span>. If there is an identity then <span class="mx">$x(1+x)=x+x^2=2x=0$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由幂等性和分配律，<span class="mx">$2x=(2x)^2=4x^2=4x$</span>，故 <span class="mx">$2x=0$</span>。于是每个元素是自身的加法逆元，任一非零元素的加法阶为二。</p><p>展开 <span class="mx">$x+y=(x+y)^2=x^2+xy+yx+y^2$</span>，代入 <span class="mx">$x^2=x$</span> 和 <span class="mx">$y^2=y$</span> 并消去，得 <span class="mx">$xy+yx=0$</span>，即 <span class="mx">$xy=-yx=yx$</span>。若存在单位元，则 <span class="mx">$x(1+x)=x+x^2=2x=0$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.boolean-ring-laws">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.boolean-ring-laws.html#e-imp.boolean-ring-laws">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.stone.html#proofs">Stone 与 Stonean 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.boolean-ring-laws.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

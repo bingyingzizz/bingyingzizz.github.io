@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="def.regular-surface">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正则曲面、切平面与 Gauss 映射（Regular Surface and Gauss Map） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 U⊆mathbb R^2 是开集， r:U→mathbb R^3 是 C^2 映射。若每个参数点 p=(u,v) 都满足 ru(p)× rv(p)≠0, 就称 r 是正则参数曲面。全微分 mathrm drp:TpU→mathbb R^3 把 ∂u,∂v 分别送到 ru(p),rv(p) 。其像是这一支的切向… · English: Regular Surface and Gauss Map">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.regular-surface.html">
+<link rel="alternate" type="text/markdown" href="def.regular-surface.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.regular-surface.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.regular-surface.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.regular-surface.html">
+<link rel="alternate" hreflang="x-default" href="def.regular-surface.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="正则曲面、切平面与 Gauss 映射（Regular Surface and Gauss Map） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 U⊆mathbb R^2 是开集， r:U→mathbb R^3 是 C^2 映射。若每个参数点 p=(u,v) 都满足 ru(p)× rv(p)≠0, 就称 r 是正则参数曲面。全微分 mathrm drp:TpU→mathbb R^3 把 ∂u,∂v 分别送到 ru(p),rv(p) 。其像是这一支的切向… · English: Regular Surface and Gauss Map">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.regular-surface.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.regular-surface.html#concept","name":"曲面与参数化","alternateName":"Regular Surface and Gauss Map","description":"设 U⊆mathbb R^2 是开集， r:U→mathbb R^3 是 C^2 映射。若每个参数点 p=(u,v) 都满足 ru(p)× rv(p)≠0, 就称 r 是正则参数曲面。全微分 mathrm drp:TpU→mathbb R^3 把 ∂u,∂v 分别送到 ru(p),rv(p) 。其像是这一支的切向…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.regular-surface.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.regular-surface","keywords":"定义, 微分几何, 曲面, 参数化, Gauss 映射"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"曲面论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.surface.html"},{"@type":"ListItem","position":4,"name":"曲面与参数化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.regular-surface.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.surface.html">曲面论</a><span class="sep">›</span><span aria-current="page">曲面与参数化</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.regular-surface.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>曲面与参数化<span class="en" lang="en">Regular Surface and Gauss Map</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.regular-surface">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.regular-surface.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">正则曲面、切平面与 Gauss 映射</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 27</li><li>微分几何</li><li>曲面论</li></ul>
+    <p class="idline"><code>def.regular-surface</code> · 定义 · 微分几何 · 曲面 · 参数化 · Gauss 映射</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$U\subseteq\mathbb R^2$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，<span class="mx">$r:U\to\mathbb R^3$</span> 是 <span class="mx">$C^2$</span> 映射。若每个参数点 <span class="mx">$p=(u,v)$</span> 都满足</p><div class="mx mx-d" data-mg-linked-tex="\href{def.cross-product.html}{r_u(p)\times r_v(p)}\ne0," data-mg-part-links="[{&quot;href&quot;:&quot;def.cross-product.html&quot;,&quot;target&quot;:&quot;def.cross-product&quot;}]">$$r_u(p)\times r_v(p)\ne0,$$</div><p>就称 <span class="mx">$r$</span> 是<strong>正则参数曲面</strong>。<a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">全微分</a> <span class="mx" data-mg-linked-tex="\mathrm dr_p:\href{def.tangent-space-manifold.html}{T_pU}\to\mathbb R^3" data-mg-part-links="[{&quot;href&quot;:&quot;def.tangent-space-manifold.html&quot;,&quot;target&quot;:&quot;def.tangent-space-manifold&quot;}]">$\mathrm dr_p:T_pU\to\mathbb R^3$</span> 把 <span class="mx">$\partial_u,\partial_v$</span> 分别送到 <span class="mx">$r_u(p),r_v(p)$</span>。其像是这一支的切向量空间，平移到 <span class="mx">$r(p)$</span> 就得到切平面。</p><p>按参数的次序选取单位法向量</p><div class="mx mx-d">$$n(p)=\frac{r_u(p)\times r_v(p)}{\|r_u(p)\times r_v(p)\|}.$$</div><p>映射 <span class="mx" data-mg-linked-tex="n:U\to \href{ex.sphere.html}{S^2}" data-mg-part-links="[{&quot;href&quot;:&quot;ex.sphere.html&quot;,&quot;target&quot;:&quot;ex.sphere&quot;}]">$n:U\to S^2$</span> 称为 <strong>Gauss 映射</strong>。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p><strong>参数点和像点。</strong> 若 <span class="mx">$r$</span> 是到像的<a class="pn-xlink" data-xlink="def.submersion-immersion" href="def.submersion-immersion.html" title="浸入 / 淹没 / 嵌入">嵌入</a>，每个像点都有唯一的切平面。即使参数化多对一，这一性质也可能成立。圆柱参数化</p><div class="mx mx-d">$$r(u,v)=(\cos u,\sin u,v),\qquad (u,v)\in\mathbb R^2$$</div><p>沿 <span class="mx">$u$</span> 方向反复覆盖圆柱。同一像点的各个原像给出相同的切平面。</p><p>另一种情形是 <span class="mx">$r(u,v)=(\sin u,\sin 2u,v)$</span>。在 <span class="mx">$(0,0)$</span> 与 <span class="mx">$(\pi,0)$</span> 处，像点相同，<span class="mx">$r_v$</span> 都等于 <span class="mx">$(0,0,1)$</span>，而 <span class="mx">$r_u$</span> 分别为 <span class="mx">$(1,2,0)$</span> 和 <span class="mx">$(-1,2,0)$</span>。这两支的切平面不同。</p><p>计算一支曲面的几何量时，用 <span class="mx">$\mathrm dr_p$</span> 将参数域的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>与该支的切向量空间等同。选定 <span class="mx">$e_3=n$</span> 后，交换参数次序会反转法向。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$U\subseteq\mathbb R^2$</span> be an <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> and let <span class="mx">$r:U\to\mathbb R^3$</span> be a <span class="mx">$C^2$</span> map. If each parameter point <span class="mx">$p=(u,v)$</span> satisfies</p><div class="mx mx-d" data-mg-linked-tex="\href{def.cross-product.en.html}{r_u(p)\times r_v(p)}\ne0," data-mg-part-links="[{&quot;href&quot;:&quot;def.cross-product.en.html&quot;,&quot;target&quot;:&quot;def.cross-product&quot;}]">$$r_u(p)\times r_v(p)\ne0,$$</div><p>then <span class="mx">$r$</span> is called a <strong>regular parametrized surface</strong>. The total differential <span class="mx" data-mg-linked-tex="\mathrm dr_p:\href{def.tangent-space-manifold.en.html}{T_pU}\to\mathbb R^3" data-mg-part-links="[{&quot;href&quot;:&quot;def.tangent-space-manifold.en.html&quot;,&quot;target&quot;:&quot;def.tangent-space-manifold&quot;}]">$\mathrm dr_p:T_pU\to\mathbb R^3$</span> sends <span class="mx">$\partial_u,\partial_v$</span> respectively to <span class="mx">$r_u(p),r_v(p)$</span>. Its image is the tangent vector space of this branch; translating it to <span class="mx">$r(p)$</span> gives the tangent plane.</p><p>Choose the unit normal in the parameter order:</p><div class="mx mx-d">$$n(p)=\frac{r_u(p)\times r_v(p)}{\|r_u(p)\times r_v(p)\|}.$$</div><p>The map <span class="mx" data-mg-linked-tex="n:U\to \href{ex.sphere.en.html}{S^2}" data-mg-part-links="[{&quot;href&quot;:&quot;ex.sphere.en.html&quot;,&quot;target&quot;:&quot;ex.sphere&quot;}]">$n:U\to S^2$</span> is called the <strong>Gauss map</strong>.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p><strong>Parameter points and image points.</strong> If <span class="mx">$r$</span> is an embedding onto its image, each image point has a unique tangent plane. This may hold even for a many-to-one parametrization. The cylinder parametrization</p><div class="mx mx-d">$$r(u,v)=(\cos u,\sin u,v),\qquad (u,v)\in\mathbb R^2$$</div><p>covers the cylinder repeatedly in the <span class="mx">$u$</span> direction. All preimages of a given image point give the same tangent plane.</p><p>Another possibility occurs for <span class="mx">$r(u,v)=(\sin u,\sin 2u,v)$</span>. The parameters <span class="mx">$(0,0)$</span> and <span class="mx">$(\pi,0)$</span> have the same image, and <span class="mx">$r_v$</span> equals <span class="mx">$(0,0,1)$</span> at both, whereas <span class="mx">$r_u$</span> takes the values <span class="mx">$(1,2,0)$</span> and <span class="mx">$(-1,2,0)$</span> respectively. The branches have different tangent planes.</p><p>When computing geometric quantities on one branch, use <span class="mx">$\mathrm dr_p$</span> to identify the tangent space of the parameter domain with the space of tangent vectors to that branch. With the convention <span class="mx">$e_3=n$</span>, interchanging the parameters reverses the normal.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.adapted-frame">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.adapted-frame.html">适配标架</a> <span class="plus">+</span> <a href="def.moving-frame.html">活动标架</a> <span class="plus">+</span> <a href="def.connection-form.html">联络形式</a> <span class="arrow">⟹</span> <a href="lem.adapted-frame.html">适配标架的余标架展开</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.adapted-frame.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">适配标架的切向分量构成余标架</div>
+<div data-conclusion="lem.adapted-frame"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$(e_1,e_2,e_3)$</span> 是沿<a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">正则曲面片</a>的<a class="pn-xlink" data-xlink="def.adapted-frame" href="def.adapted-frame.html" title="适配标架">适配标架</a>，<span class="mx">$e_3=n$</span> 为单位法向。则 <span class="mx">$\omega^3=0$</span>，且 <span class="mx">$\omega^1,\omega^2$</span> 在每一点构成参数域余切空间的基，即 <span class="mx">$(\omega^1,\omega^2)$</span> 是参数域的余标架。因此存在唯一系数 <span class="mx">$c_{ij}$</span> 使</p><div class="mx mx-d" data-mg-linked-tex="\href{def.connection-form.html}{\omega^i_{\ 3}}=\sum_{j=1}^2 c_{ij}\href{def.moving-frame.html}{\omega^j},\qquad i=1,2." data-mg-part-links="[{&quot;href&quot;:&quot;def.connection-form.html&quot;,&quot;target&quot;:&quot;def.connection-form&quot;},{&quot;href&quot;:&quot;def.moving-frame.html&quot;,&quot;target&quot;:&quot;def.moving-frame&quot;}]">$$\omega^i_{\ 3}=\sum_{j=1}^2 c_{ij}\omega^j,\qquad i=1,2.$$</div></div></div>
+  <div class="proof"><p>对参数域向量 <span class="mx">$v$</span>，<span class="mx">$\mathrm dr(v)$</span> 与 <span class="mx">$n$</span> 正交，故 <span class="mx">$\omega^3(v)=0$</span>。正则性使 <span class="mx">$\mathrm dr$</span> 成为到<a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">切平面</a>的<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>。设 <span class="mx">$v_j$</span> 为 <span class="mx">$e_j$</span> 的原像（<span class="mx">$j=1,2$</span>），则 <span class="mx">$\omega^i(v_j)=\delta^i_j$</span>，故这两个形式构成<a class="pn-xlink" data-xlink="def.dual-basis" href="def.dual-basis.html" title="对偶基">对偶基</a>。取 <span class="mx">$c_{ij}=\omega^i_{\ 3}(v_j)$</span> 即得唯一展开。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.dg-frame-exists">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.adapted-frame.html">适配标架</a> <span class="plus">+</span> <a href="prop.cross-product-laws.html">叉积的运算律</a> <span class="arrow">⟹</span> <a href="prop.adapted-frame-exists.html">曲面片上适配标架的存在性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.dg-frame-exists.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用参数切向量和叉积构造适配标架</div>
+<div data-conclusion="prop.adapted-frame-exists"><strong>结论</strong><div lang="zh-CN"><p>每个 <span class="mx">$C^k$</span> <a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">正则参数曲面片</a> <span class="mx">$r:U\to\mathbb R^3$</span>（<span class="mx">$k\ge2$</span>）在整个参数域上都有 <span class="mx">$C^{k-1}$</span> <a class="pn-xlink" data-xlink="def.adapted-frame" href="def.adapted-frame.html" title="适配标架">适配标架</a>，其第三个向量为按参数次序确定的单位法向。</p></div></div>
+  <div class="proof"><p>取 <span class="mx">$e_1=r_u/\|r_u\|$</span>，<span class="mx">$e_3=n=(r_u\times r_v)/\|r_u\times r_v\|$</span>，再取 <span class="mx">$e_2=n\times e_1$</span>。正则性保证两处分母在 <span class="mx">$U$</span> 上处处非零。由 <a class="pn-xlink" data-xlink="prop.cross-product-laws" href="prop.cross-product-laws.html" title="叉积的运算律">叉积的运算律</a>，<span class="mx">$n$</span> 与 <span class="mx">$r_u,r_v$</span> 都正交，<span class="mx">$e_2$</span> 是与 <span class="mx">$n,e_1$</span> 都正交的单位向量。于是三个向量逐点标准正交，前两个张成<a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">切平面</a>，第三个是指定的单位法向，满足<a class="pn-xlink" data-xlink="def.adapted-frame" href="def.adapted-frame.html" title="适配标架">适配标架</a>的条件。对 <span class="mx">$C^k$</span> 曲面片，一阶偏导为 <span class="mx">$C^{k-1}$</span>，<a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积">叉积</a>及除以非零范数保持这一正则性。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">16</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.adapted-regular-surface">
+  <div class="edge-line"><span class="edge-head"><a href="def.adapted-frame.html">适配标架</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则曲面片在每个参数点给出切平面和单位法向。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.surface-II-regular">
+  <div class="edge-line"><span class="edge-head"><a href="def.second-fundamental-form.html">第二基本形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所选单位法向和位置微分来自同一支正则参数曲面。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.surface-meusnier-regular">
+  <div class="edge-line"><span class="edge-head"><a href="thm.meusnier.html">Meusnier 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理在选定局部正则曲面的一支上比较曲线和曲面法向。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-surface-frame">
+  <div class="edge-line"><span class="edge-head"><a href="def.moving-frame.html">活动标架</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则参数曲面片给出位置映射 <span class="mx">$r$</span> 和切平面。活动标架沿 <span class="mx">$r$</span> 取值，只有适配时才要求前两个向量张成切平面。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-I-regular">
+  <div class="edge-line"><span class="edge-head"><a href="def.first-fundamental-form.html">第一基本形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则性使两个参数切向量张成切平面，可以把环境<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>限制到该平面。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-regular-W">
+  <div class="edge-line"><span class="edge-head"><a href="def.weingarten-map.html">Weingarten 变换</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则曲面片提供局部单位法向和切平面，法向微分在其上取负号。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-exists-regular">
+  <div class="edge-line"><span class="edge-head"><a href="prop.adapted-frame-exists.html">曲面片上适配标架的存在性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>参数偏导线性无关，逐次正交化时不会出现零向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-patch-fundamental">
+  <div class="edge-line"><span class="edge-head"><a href="thm.fundamental-theorem-surfaces.html">曲面论基本定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>浸入与单位法向均按有序参数坐标解释。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.def-area-element-regular-surface">
+  <div class="edge-line"><span class="edge-head"><a href="def.area-element.html">面积元</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两条参数偏导处处线性无关，因此<a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积">叉积</a>的模处处为正。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-surface-orient">
+  <div class="edge-line"><span class="edge-head"><a href="def.orientable-surface.html">R³ 中的可定向曲面</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一张覆盖全曲面的坐标卡就能给出定向。使用多张卡时，关键是各卡的定向能否在重叠处相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.tu-surface-projected">
+  <div class="edge-line"><span class="edge-head"><a href="prop.surface-induced-connection.html">曲面的切向投影联络</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>光滑嵌入曲面在每点有确定的切平面。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cyl-regsurf">
+  <div class="edge-line"><span class="edge-head"><a href="ex.cylinder-first-form.html">圆柱的第一基本形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>圆柱是正则曲面的标准例子（参数化 <span class="mx">$r(u,v)$</span> 的 <span class="mx">$r_{u} \times r_{v} \ne 0$</span>）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-rs-surf">
+  <div class="edge-line"><span class="edge-head"><a href="def.ruled-surface.html">直纹面</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>直纹面是正则曲面的一种（要求参数化正则）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-ds-regular">
+  <div class="edge-line"><span class="edge-head"><a href="def.developable-surface.html">可展曲面</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可展性在光滑正则曲面的每个点附近检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-dif-plane">
+  <div class="edge-line"><span class="edge-head"><a href="thm.developable-iff-flat.html">直纹曲面的可展判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>沿母线比较各参数点处由两条切向量张成的切平面。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-cgc-regular">
+  <div class="edge-line"><span class="edge-head"><a href="thm.constant-gauss-curvature.html">常 Gauss 曲率曲面</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定的曲面是欧氏三维空间中的光滑正则曲面。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.cross-regular-surface">
+  <div class="edge-line"><span class="edge-head"><a href="def.cross-product.html">叉积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两条参数偏导的<a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积">叉积</a>非零给出正则性，归一化后给出单位法向。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-ext-inner">
+  <div class="edge-line"><span class="edge-head"><a href="def.inner-product.html">内积</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>归一化<a class="pn-xlink" data-xlink="def.cross-product" href="def.cross-product.html" title="叉积">叉积</a>时，<span class="mx">$\lVert r_u\times r_v\rVert$</span> 是由环境欧氏<a class="pn-xlink" data-xlink="def.inner-product" href="def.inner-product.html" title="内积">内积</a>确定的长度。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dg-ext-differential">
+  <div class="edge-line"><span class="edge-head"><a href="def.total-differential.html">可微与全微分</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">位置微分</a> <span class="mx">$\mathrm{d}r$</span> 就是 <span class="mx">$r$</span> 的<a class="pn-xlink" data-xlink="def.total-differential" href="def.total-differential.html" title="可微与全微分">全微分</a>；后面 <span class="mx">$\mathrm{d}r = \sum_{i}\omega^{i}e_{i}$</span> 里的 <span class="mx">$\mathrm{d}$</span> 是同一个算子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.regsurf-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.submersion-immersion.html">浸入 / 淹没 / 嵌入</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则参数化的微分在每一点都单射，因此参数化是浸入。这是局部条件，不保证整个像是嵌入曲面。</p></div>
+</li></ul>
+<h3 class="kind-h">类比 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-e186.analogy">
+  <div class="edge-line"><span class="edge-head"><a href="def.closed-surface.html">闭曲面</a></span><span class="kind">类比</span></div>
+  <div class="edge-title">抽象闭曲面与正则参数曲面</div>
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.closed-surface" href="def.closed-surface.html" title="闭曲面">闭曲面</a> 中的曲面是非空、<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>、连通、无边界的拓扑二维流形，不要求指定外部空间。<a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">曲面与参数化</a> 的正则参数曲面则是从平面<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>到三维欧氏空间的浸入。每个参数点附近可取嵌入曲面片，整体上却可能多重覆盖或自交。</p><p>单位球面（<a class="pn-xlink" data-xlink="ex.sphere" href="ex.sphere.html" title="球面 S²">球面 S²</a>）在欧氏空间中有诱导度量与曲率。只保留其拓扑时，它给出抽象闭曲面的一个例子。</p></div>
+</li>
+<li class="edge weak" data-kind="analogy" id="e-ana.topo-regsurf">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-manifold.html">拓扑流形</a></span><span class="kind">类比</span></div>
+  <div class="edge-title">「曲面」的两个意思：内蕴的流形 <span class="mx">$\leftrightarrow$</span> <span class="mx">$\mathbb{R}^{3}$</span> 里的参数曲面</div>
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.topological-manifold" href="def.topological-manifold.html" title="拓扑流形">拓扑流形</a> 不要求嵌入外部空间。<a class="pn-xlink" data-xlink="def.regular-surface" href="def.regular-surface.html" title="曲面与参数化">曲面与参数化</a> 给出 <span class="mx">$C^2$</span> 浸入。由 <a class="pn-xlink" data-xlink="cor.rank-theorem" href="cor.rank-theorem.html" title="常秩定理">常秩定理</a>，每个参数点附近可限制为嵌入，其像是二维拓扑流形，并有诱导的 <span class="mx">$C^2$</span> 结构。不同分支可在同一像点具有不同切平面，具体例子见正则参数曲面的备注。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>M. P. do Carmo, Differential Geometry of Curves and Surfaces (Prentice-Hall, 1976), §2-2, Definition 1, pp. 52–53 (embedded charts), and Exercise 10, p. 66 (self-intersection)</li><li>L. W. Tu, Differential Geometry: Connections, Curvature, and Characteristic Classes (GTM 275), §§5.1–5.2 (unit normal)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">28 个</span></h2><ul class="sibs"><li><a href="def.first-fundamental-form.html">第一基本形式</a><span class="lay">layer 28</span></li><li><a href="def.ruled-surface.html">直纹面</a><span class="lay">layer 28</span></li><li><a href="def.weingarten-map.html">Weingarten 变换</a><span class="lay">layer 28</span></li><li><a href="def.area-element.html">面积元</a><span class="lay">layer 29</span></li><li><a href="def.principal-curvature.html">主曲率</a><span class="lay">layer 29</span></li><li><a href="def.second-fundamental-form.html">第二基本形式</a><span class="lay">layer 29</span></li><li><a href="def.developable-surface.html">可展曲面</a><span class="lay">layer 30</span></li><li><a href="def.mean-curvature.html">平均曲率</a><span class="lay">layer 30</span></li><li><a href="def.normal-curvature.html">法曲率</a><span class="lay">layer 30</span></li><li><a href="def.orientable-surface.html">R³ 中的可定向曲面</a><span class="lay">layer 30</span></li><li><a href="prop.surface-area-change.html">曲面面积元的 Gram 公式与换卡律</a><span class="lay">layer 30</span></li><li><a href="ex.cylinder-first-form.html">圆柱的第一基本形式</a><span class="lay">layer 31</span></li><li><a href="prop.first-form-coordinates.html">第一基本形式的坐标表示</a><span class="lay">layer 31</span></li><li><a href="prop.surface-orientation.html">曲面定向的三种等价描述</a><span class="lay">layer 31</span></li><li><a href="lem.flat-matrix-system.html">平坦矩阵方程的整体解</a><span class="lay">layer 32</span></li><li><a href="thm.meusnier.html">Meusnier 定理</a><span class="lay">layer 33</span></li><li><a href="thm.codazzi-mainardi.html">Codazzi–Mainardi 方程</a><span class="lay">layer 34</span></li><li><a href="prop.weingarten-self-adjoint.html">形算子的自伴性</a><span class="lay">layer 35</span></li><li><a href="thm.gauss-equation.html">Gauss 方程</a><span class="lay">layer 35</span></li><li><a href="prop.second-form-coordinates.html">第二基本形式的坐标表示</a><span class="lay">layer 36</span></li><li><a href="thm.rodrigues.html">Rodrigues 定理</a><span class="lay">layer 36</span></li><li><a href="prop.developable-flat.html">可展曲面的零曲率判据</a><span class="lay">layer 38</span></li><li><a href="prop.surface-curvature-coordinates.html">主曲率的坐标计算</a><span class="lay">layer 40</span></li><li><a href="thm.euler-formula-surface.html">Euler 公式</a><span class="lay">layer 40</span></li><li><a href="prop.curvature-lines.html">曲率线网</a><span class="lay">layer 41</span></li><li><a href="thm.developable-iff-flat.html">直纹曲面的可展判据</a><span class="lay">layer 41</span></li><li><a href="thm.fundamental-theorem-surfaces.html">曲面论基本定理</a><span class="lay">layer 46</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.regular-surface">在星图里打开「曲面与参数化」</a>　·　
+      <a href="../browse/diffgeom.surface.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.regular-surface.md">Markdown 原文</a>　·　
+      <a href="def.regular-surface.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.regular-surface</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

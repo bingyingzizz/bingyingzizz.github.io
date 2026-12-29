@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把有限个元素放到同一个链成员中 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有限特征 + 链 + 并集与交集 ⟹ 有限特征族对取子集与链并封闭。若 B⊆ A∈mathcal A ，则 B 的每个有限子集也是 A 的有限子集，故属于 mathcal A 。再用 def.finchar 即得 B∈mathcal A 。由非空性特别有 ∅∈mathcal A 。…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.finite-character-union.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/order.structure.html#proofs">序结构</a><span class="sep">›</span><span aria-current="page">imp.finite-character-union</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.finite-character-union</code></p>
+  <h1>把有限个元素放到同一个链成员中</h1>
+  <p class="pf-rel big"><a href="../nodes/def.finchar.html">有限特征</a> <span class="op">+</span> <a href="../nodes/def.chain.html">链</a> <span class="op">+</span> <a href="../nodes/def.union-inter.html">并集与交集</a> <span class="op">⟹</span> <a href="../nodes/prop.finite-character-union.html">有限特征族对取子集与链并封闭</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.finchar.html">有限特征</a> <span class="an-en" lang="en">Finite character</span> <code>def.finchar</code>
+  <div class="an-stm"><p>记 <span class="mx">$[X]^{&lt;\omega}$</span> 为集合 <span class="mx">$X$</span> 的全体有限<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>，包括<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>。</p><p>集合族 <span class="mx">$\mathcal A$</span> 称为具有<strong>有限特征</strong>，若对每个集合 <span class="mx">$X$</span> 都有</p><div class="mx mx-d">$$X \in \mathcal{A} \iff \forall\, Y \in [X]^{&lt;\omega},\ Y \in \mathcal{A}$$</div><p>因此既要能由全体有限子集的归属推出自身的归属，也要满足逆向。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chain.html">链</a> <span class="an-en" lang="en">Chain</span> <code>def.chain</code>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集">偏序集</a>，<span class="mx">$C \subseteq P$</span>。</p><p><strong><span class="mx">$C$</span> 是链</strong>（也叫全序<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>），当且仅当 <span class="mx">$C$</span> 中任意两个元素都可比：</p><div class="mx mx-d">$$\forall x, y \in C ( x \preceq y \vee  y \preceq x )$$</div><p><strong><span class="mx">$C$</span> 是反链</strong>，当且仅当 <span class="mx">$C$</span> 中任意两个不同元素都不可比。</p><p>按这两个定义，<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅"><span class="mx">$\emptyset$</span></a> 与单点集既是链，也是反链。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.union-inter.html">并集与交集</a> <span class="an-en" lang="en">Union and intersection</span> <code>def.union-inter</code>
+  <div class="an-stm"><p>对集合族 <span class="mx">$\mathcal A$</span>，<strong>并集</strong>由至少属于一个成员的元素组成。对非空族 <span class="mx">$\mathcal A$</span>，<strong>交集</strong>由属于每个成员的元素组成。</p><div class="mx mx-d">$$x\in\bigcup\mathcal A\iff\exists A\in\mathcal A,\ x\in A,$$</div><div class="mx mx-d">$$x\in\bigcap\mathcal A\iff\forall A\in\mathcal A,\ x\in A.$$</div><p>二元情形记作 <span class="mx">$A\cup B=\bigcup\{A,B\}$</span> 和 <span class="mx">$A\cap B=\bigcap\{A,B\}$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.finite-character-union.html">有限特征族对取子集与链并封闭</a> <span class="an-en" lang="en">Families of finite character are closed under subsets and unions of chains</span> <code>prop.finite-character-union</code>
+  <div class="an-stm"><div data-conclusion="prop.finite-character-union"><div lang="zh-CN"><p>若 <span class="mx">$\mathcal A$</span> 非空且有<a class="pn-xlink" data-xlink="def.finchar" href="../nodes/def.finchar.html" title="有限特征">有限特征</a>，则其每个成员的任意<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>仍在 <span class="mx">$\mathcal A$</span> 中，且任一按<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">包含关系</a><a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.html" title="链">成链</a>的子族 <span class="mx">$\mathcal C$</span> 均有 <span class="mx">$\bigcup\mathcal C\in\mathcal A$</span>，包括空链。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.finite-character-union"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx">$\mathcal A$</span> is nonempty and has <a class="pn-xlink" data-xlink="def.finchar" href="../nodes/def.finchar.en.html" title="finite character">finite character</a>, every <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> of any of its members also belongs to <span class="mx">$\mathcal A$</span>, and every subfamily <span class="mx">$\mathcal C$</span> that is a <a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.en.html" title="chain">chain</a> under <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">inclusion</a> satisfies <span class="mx" data-mg-linked-tex="\href{../nodes/def.union-inter.en.html}{\bigcup\mathcal C}\in\mathcal A" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.union-inter.en.html&quot;,&quot;target&quot;:&quot;def.union-inter&quot;}]">$\bigcup\mathcal C\in\mathcal A$</span>, including the <a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.en.html" title="chain">empty chain</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Place finitely many elements in a single member of the chain</h3><div class="proof" lang="en"><p>If <span class="mx">$B\subseteq A\in\mathcal A$</span>, every <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">finite subset</a> of <span class="mx">$B$</span> is also a finite subset of <span class="mx">$A$</span>, and thus belongs to <span class="mx">$\mathcal A$</span>. Applying <a class="pn-xlink" data-xlink="def.finchar" href="../nodes/def.finchar.en.html" title="finite character">finite character</a> gives <span class="mx">$B\in\mathcal A$</span>. In particular, by nonemptiness we have <span class="mx">$\emptyset\in\mathcal A$</span>.</p><p>Suppose <span class="mx">$F\subseteq\bigcup\mathcal C$</span> is finite and nonempty. Process the finitely many elements of <span class="mx">$F$</span> successively. First choose a chain member containing the first element. Each time an element is added, take the larger of the member containing that element and the member already obtained. By <a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.en.html" title="chain">chain</a>, the larger member can be retained at every comparison. After finitely many steps the resulting member contains all of <span class="mx">$F$</span>, hence <span class="mx">$F\in\mathcal A$</span>. The empty <a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.en.html" title="subset">subset</a> has already been handled, so <a class="pn-xlink" data-xlink="def.finchar" href="../nodes/def.finchar.en.html" title="finite character">finite character</a> implies that the <a class="pn-xlink" data-xlink="def.union-inter" href="../nodes/def.union-inter.en.html" title="union and intersection">union of the chain</a> also belongs to the family.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$B\subseteq A\in\mathcal A$</span>，则 <span class="mx">$B$</span> 的每个有限<a class="pn-xlink" data-xlink="def.subset" href="../nodes/def.subset.html" title="子集">子集</a>也是 <span class="mx">$A$</span> 的有限子集，故属于 <span class="mx">$\mathcal A$</span>。再用 <a class="pn-xlink" data-xlink="def.finchar" href="../nodes/def.finchar.html" title="有限特征">有限特征</a> 即得 <span class="mx">$B\in\mathcal A$</span>。由非空性特别有 <span class="mx">$\emptyset\in\mathcal A$</span>。</p><p>设 <span class="mx">$F\subseteq\bigcup\mathcal C$</span> 有限非空。依次处理 <span class="mx">$F$</span> 的有限个元素，先取一个含首元素的链成员，每增加一个元素，就取含该元素的成员与已有成员中较大的那个。由 <a class="pn-xlink" data-xlink="def.chain" href="../nodes/def.chain.html" title="链">链</a>，每次比较都能保留较大的成员。有限次后所得成员包含整个 <span class="mx">$F$</span>，因而 <span class="mx">$F\in\mathcal A$</span>。空子集已处理，故再用<a class="pn-xlink" data-xlink="def.finchar" href="../nodes/def.finchar.html" title="有限特征">有限特征</a>得链并仍属于该族。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.finite-character-union">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.finite-character-union.html#e-imp.finite-character-union">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/order.structure.html#proofs">序结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.finite-character-union.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

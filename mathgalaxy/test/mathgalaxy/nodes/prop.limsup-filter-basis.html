@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>滤子基约简及网的尾部确界公式（Reduction to a filter basis and the tail formulas for nets） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 mathcal F 为集合 X 上的滤子（不含空集）， f:X→mathbb R ，并设 mathcal B⊆mathcal F 是滤子基，即每个 A∈mathcal F 都包含某个 B∈mathcal B 。则上、下极限可经滤子基计算： limsupx→mathcal Ff(x)=infB∈mathcal… · English: Reduction to a filter basis and the tail formulas for nets">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.limsup-filter-basis.html">
+<link rel="alternate" type="text/markdown" href="prop.limsup-filter-basis.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.limsup-filter-basis.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.limsup-filter-basis.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.limsup-filter-basis.html">
+<link rel="alternate" hreflang="x-default" href="prop.limsup-filter-basis.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="滤子基约简及网的尾部确界公式（Reduction to a filter basis and the tail formulas for nets） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 mathcal F 为集合 X 上的滤子（不含空集）， f:X→mathbb R ，并设 mathcal B⊆mathcal F 是滤子基，即每个 A∈mathcal F 都包含某个 B∈mathcal B 。则上、下极限可经滤子基计算： limsupx→mathcal Ff(x)=infB∈mathcal… · English: Reduction to a filter basis and the tail formulas for nets">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.limsup-filter-basis.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.limsup-filter-basis.html#concept","name":"上下极限可沿滤子基计算","alternateName":"Reduction to a filter basis and the tail formulas for nets","description":"设 mathcal F 为集合 X 上的滤子（不含空集）， f:X→mathbb R ，并设 mathcal B⊆mathcal F 是滤子基，即每个 A∈mathcal F 都包含某个 B∈mathcal B 。则上、下极限可经滤子基计算： limsupx→mathcal Ff(x)=infB∈mathcal…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.limsup-filter-basis.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"滤子基, 上极限, 下极限, 网"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"收敛与紧性","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.convergence.html"},{"@type":"ListItem","position":4,"name":"上下极限可沿滤子基计算","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.limsup-filter-basis.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.convergence.html">收敛与紧性</a><span class="sep">›</span><span aria-current="page">上下极限可沿滤子基计算</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.limsup-filter-basis.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>上下极限可沿滤子基计算<span class="en" lang="en">Reduction to a filter basis and the tail formulas for nets</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.limsup-filter-basis">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.limsup-filter-basis.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">滤子基约简及网的尾部确界公式</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 21</li><li>拓扑学</li><li>数学分析</li><li>收敛与紧性</li></ul>
+    <p class="idline"><code>prop.limsup-filter-basis</code> · 滤子基 · 上极限 · 下极限 · 网</p>
+    <p class="aka"><span class="aka-k">又称</span>滤子基计算上下极限<span class="aka-s">·</span>网的尾部确界公式</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子"><span class="mx">$\mathcal F$</span></a> 为集合 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>（不含<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>），<span class="mx">$f:X\to\overline{\mathbb R}$</span>，并设 <span class="mx">$\mathcal B\subseteq\mathcal F$</span> 是<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子基</a>，即每个 <span class="mx">$A\in\mathcal F$</span> 都包含某个 <span class="mx">$B\in\mathcal B$</span>。则<a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">上、下极限</a>可经滤子基计算：</p><div class="mx mx-d">$$\limsup_{x\to\mathcal F}f(x)=\inf_{B\in\mathcal B}\sup_{x\in B}f(x),\qquad
+\liminf_{x\to\mathcal F}f(x)=\sup_{B\in\mathcal B}\inf_{x\in B}f(x).$$</div><p>特别地，对非空<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">有向指标集</a> <span class="mx">$D$</span> 上的扩充实值网 <a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网"><span class="mx">$u:D\to\overline{\mathbb R}$</span></a>，</p><div class="mx mx-d">$$\limsup_\lambda u_\lambda=\inf_{\lambda\in D}\sup_{\mu\ge\lambda}u_\mu,\qquad
+\liminf_\lambda u_\lambda=\sup_{\lambda\in D}\inf_{\mu\ge\lambda}u_\mu.$$</div>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.limsup-filter.html">上、下极限（滤子/网）</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.filter" href="def.filter.en.html" title="Filter and Ultrafilter"><span class="mx">$\mathcal F$</span></a> be a filter on a set <span class="mx">$X$</span> not containing the <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a>, let <span class="mx">$f:X\to\overline{\mathbb R}$</span>, and let <span class="mx">$\mathcal B\subseteq\mathcal F$</span> be a filter basis, meaning that every <span class="mx">$A\in\mathcal F$</span> contains some <span class="mx">$B\in\mathcal B$</span>. The limit superior and limit inferior can then be computed using the filter basis:</p><div class="mx mx-d">$$\limsup_{x\to\mathcal F}f(x)=\inf_{B\in\mathcal B}\sup_{x\in B}f(x),\qquad
+\liminf_{x\to\mathcal F}f(x)=\sup_{B\in\mathcal B}\inf_{x\in B}f(x).$$</div><p>In particular, for a nonempty directed index set <span class="mx">$D$</span> and an extended-real-valued net <a class="pn-xlink" data-xlink="def.net" href="def.net.en.html" title="Net"><span class="mx">$u:D\to\overline{\mathbb R}$</span></a>,</p><div class="mx mx-d">$$\limsup_\lambda u_\lambda=\inf_{\lambda\in D}\sup_{\mu\ge\lambda}u_\mu,\qquad
+\liminf_\lambda u_\lambda=\sup_{\lambda\in D}\inf_{\mu\ge\lambda}u_\mu.$$</div></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.limsup-sequence-filter-specialization">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <span class="plus">+</span> <a href="def.limsup-liminf.html">数列的上、下极限</a> <span class="plus">+</span> <a href="def.filter.html">滤子</a> <span class="arrow">⟹</span> <a href="prop.limsup-sequence-filter-specialization.html">数列上下极限是尾滤子特例</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.limsup-sequence-filter-specialization.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">自然数尾滤子与基约简</div>
+<div data-conclusion="prop.limsup-sequence-filter-specialization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$(x_n)$</span> 为扩充实数列，令 <a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子"><span class="mx">$\mathcal F_\mathbb N$</span></a> 为<a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集">自然数</a>尾集生成的<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">尾滤子</a>，并把 <span class="mx">$n\mapsto x_n$</span> 视为 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> 上的函数。则<a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">一般滤子上下极限</a>恰等于<a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限">数列上下极限</a>：</p><div class="mx mx-d">$$\limsup_{n\to\mathcal F_\mathbb N}x_n=\inf_n\sup_{k\ge n}x_k=\limsup_{n\to\infty}x_n,$$</div><div class="mx mx-d">$$\liminf_{n\to\mathcal F_\mathbb N}x_n=\sup_n\inf_{k\ge n}x_k=\liminf_{n\to\infty}x_n.$$</div></div></div>
+  <div class="proof"><p>对 <span class="mx">$n\in\mathbb N$</span> 令 <span class="mx">$T_n=\{k\in\mathbb N:k\ge n\}$</span>。这些尾集都非空，且 <span class="mx">$T_{\max(m,n)}=T_m\cap T_n$</span>。由 <a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>，包含某个尾集的所有<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>构成<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>，以这些尾集为滤子基。</p><p>把 <span class="mx">$k\mapsto x_k$</span> 作为函数，由 <a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">上、下极限（滤子/网）</a> 及 <a class="pn-xlink" data-xlink="prop.limsup-filter-basis" href="prop.limsup-filter-basis.html" title="上下极限可沿滤子基计算">上下极限可沿滤子基计算</a>，沿该滤子取上、下极限时，外层只须遍历这些尾集。代入便得到 <span class="mx">$\inf_n\sup_{k\ge n}x_k$</span> 与 <span class="mx">$\sup_n\inf_{k\ge n}x_k$</span>，恰是 <a class="pn-xlink" data-xlink="def.limsup-liminf" href="def.limsup-liminf.html" title="数列的上、下极限">数列的上、下极限</a> 的两个定义。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.limsup-function-filter-specialization">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <span class="plus">+</span> <a href="def.limsup-function.html">函数的上、下极限</a> <span class="plus">+</span> <a href="def.filter.html">滤子</a> <span class="plus">+</span> <a href="def.limit-point.html">聚点</a> <span class="arrow">⟹</span> <a href="prop.limsup-function-filter-specialization.html">函数上下极限是邻域滤子特例</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.limsup-function-filter-specialization.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">邻域范围生成滤子并约简确界</div>
+<div data-conclusion="prop.limsup-function-filter-specialization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:E\to\overline{\mathbb R}$</span>，<span class="mx">$E\subseteq\mathbb R$</span>。对 <a class="pn-xlink" data-xlink="def.limsup-function" href="def.limsup-function.html" title="函数的上、下极限">函数的上、下极限</a> 的每一种趋近方式，满足该定义的<a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.html" title="聚点">聚点</a>或无界性条件。令 <span class="mx">$\mathcal A$</span> 为相应<a class="pn-xlink" data-xlink="def.punctured-neighborhood" href="def.punctured-neighborhood.html" title="去心邻域">去心邻域</a>、单侧邻域或无穷远范围组成的族，令 <a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子"><span class="mx">$\mathcal F_\mathcal A$</span></a> 为它生成的<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>。则该<a class="pn-xlink" data-xlink="def.limsup-function" href="def.limsup-function.html" title="函数的上、下极限">函数的上、下极限</a>分别为</p><a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）"><div class="mx mx-d">$$\inf_{A\in\mathcal F_\mathcal A}\sup_{x\in A}f(x),\qquad
+\sup_{A\in\mathcal F_\mathcal A}\inf_{x\in A}f(x).$$</div></a></div></div>
+  <div class="proof"><p>对有限趋近点，按 <a class="pn-xlink" data-xlink="def.limit-point" href="def.limit-point.html" title="聚点">聚点</a> 及 <a class="pn-xlink" data-xlink="def.limsup-function" href="def.limsup-function.html" title="函数的上、下极限">函数的上、下极限</a> 的相应聚点条件，去心邻域范围 <span class="mx">$E\cap\{x:0&lt;|x-a|&lt;r\}$</span> 或单侧的 <span class="mx">$E\cap(a,a+r)$</span>、<span class="mx">$E\cap(a-r,a)$</span> 都非空，并且两个半径范围的交等于较小半径的范围。对无穷远方向，相应范围 <span class="mx">$E\cap(M,+\infty)$</span> 或 <span class="mx">$E\cap(-\infty,-M)$</span> 由无界性保证非空，两者的交等于较大 <span class="mx">$M$</span> 对应的范围。</p><p>所以每种相应族 <span class="mx">$\mathcal A$</span> 都由非空集组成，且任意两成员有共同包含于其交的成员。由 <a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>，所有包含某个成员的 <span class="mx">$E$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>构成<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a> <span class="mx">$\mathcal F_\mathcal A$</span>，且 <span class="mx">$\mathcal A$</span> 为其滤子基。按照 <a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">上、下极限（滤子/网）</a> 与 <a class="pn-xlink" data-xlink="prop.limsup-filter-basis" href="prop.limsup-filter-basis.html" title="上下极限可沿滤子基计算">上下极限可沿滤子基计算</a>，沿 <span class="mx">$\mathcal F_\mathcal A$</span> 的两层确界公式只须在外层遍历 <span class="mx">$\mathcal A$</span>。分别代入上述范围，恰好得到 <a class="pn-xlink" data-xlink="def.limsup-function" href="def.limsup-function.html" title="函数的上、下极限">函数的上、下极限</a> 中的双侧、单侧及无穷远公式。这里没有从空邻域生成滤子的情形。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.limsup-filter-basis">
+  <div class="edge-line"><span class="edge-head"><a href="def.limsup-filter.html">上、下极限（滤子/网）</a>、<a href="def.filter.html">滤子</a>、<a href="def.bound.html">界与确界</a>、<a href="def.extended-real.html">扩充实数 [−∞,+∞]</a>、<a href="def.net.html">网</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.limsup-filter-basis.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">确界的包含单调性与有向尾集</div>
+<div data-conclusion="prop.limsup-filter-basis"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子"><span class="mx">$\mathcal F$</span></a> 为集合 <span class="mx">$X$</span> 上的<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>（不含<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>），<span class="mx">$f:X\to\overline{\mathbb R}$</span>，并设 <span class="mx">$\mathcal B\subseteq\mathcal F$</span> 是<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子基</a>，即每个 <span class="mx">$A\in\mathcal F$</span> 都包含某个 <span class="mx">$B\in\mathcal B$</span>。则<a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">上、下极限</a>可经滤子基计算：</p><div class="mx mx-d">$$\limsup_{x\to\mathcal F}f(x)=\inf_{B\in\mathcal B}\sup_{x\in B}f(x),\qquad
+\liminf_{x\to\mathcal F}f(x)=\sup_{B\in\mathcal B}\inf_{x\in B}f(x).$$</div><p>特别地，对非空<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">有向指标集</a> <span class="mx">$D$</span> 上的扩充实值网 <a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网"><span class="mx">$u:D\to\overline{\mathbb R}$</span></a>，</p><div class="mx mx-d">$$\limsup_\lambda u_\lambda=\inf_{\lambda\in D}\sup_{\mu\ge\lambda}u_\mu,\qquad
+\liminf_\lambda u_\lambda=\sup_{\lambda\in D}\inf_{\mu\ge\lambda}u_\mu.$$</div></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.limsup-filter" href="def.limsup-filter.html" title="上、下极限（滤子/网）">上、下极限（滤子/网）</a>，沿 <span class="mx">$\mathcal F$</span> 的上极限是对所有 <span class="mx">$A\in\mathcal F$</span> 的 <span class="mx">$\sup_{x\in A}f(x)$</span> 取下确界。因为 <span class="mx">$\mathcal B\subseteq\mathcal F$</span>，改为只取 <span class="mx">$B\in\mathcal B$</span> 后的下确界不小于原来的下确界。另一方面，对每个 <span class="mx">$A$</span> 存在 <span class="mx">$B\subseteq A$</span>，由确界的定义，</p><div class="mx mx-d">$$\sup_{x\in B}f(x)\le\sup_{x\in A}f(x).$$</div><p>故 <span class="mx">$\inf_{B\in\mathcal B}\sup_{x\in B}f(x)$</span> 不大于每个 <span class="mx">$\sup_{x\in A}f(x)$</span>，从而不大于原下确界。这给出上极限等式。对下极限，利用 <span class="mx">$\inf_{x\in B}f(x)\ge\inf_{x\in A}f(x)$</span> 和包含关系所得的相反方向不等式，同理得到第二个等式。所有比较都在扩充实数系中进行，不需要对无穷值做加减法。</p><p>对网，按 <a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a>，<span class="mx">$D$</span> 非空且每两个指标有共同上界。每个 <span class="mx">$T_\lambda=\{\mu\in D:\mu\ge\lambda\}$</span> 含 <span class="mx">$\lambda$</span>，而若 <span class="mx">$\nu$</span> 是 <span class="mx">$\lambda,\kappa$</span> 的共同上界，则 <span class="mx">$T_\nu\subseteq T_\lambda\cap T_\kappa$</span>。因此所有含某个尾集的 <span class="mx">$D$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，按 <a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a> 构成不含<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>的<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>，且各尾集构成其滤子基。将前面的结果应用到该基即得两条网公式。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.limsup-basis-general">
+  <div class="edge-line"><span class="edge-head"><a href="def.limsup-filter.html">上、下极限（滤子/网）</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较一般定义中遍历<a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>全部成员的确界与只遍历滤子基的确界。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-basis-filter">
+  <div class="edge-line"><span class="edge-head"><a href="def.filter.html">滤子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.filter" href="def.filter.html" title="滤子">滤子</a>基包含在滤子中且每个成员含一个基成员。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-basis-bound">
+  <div class="edge-line"><span class="edge-head"><a href="def.bound.html">界与确界</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用确界的含入单调性证明外层确界可约简。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-basis-extended">
+  <div class="edge-line"><span class="edge-head"><a href="def.extended-real.html">扩充实数 [−∞,+∞]</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内外两层确界均取扩充实数值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.limsup-basis-net">
+  <div class="edge-line"><span class="edge-head"><a href="def.net.html">网</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有向指标集上的网通过非空尾集基得到尾部公式。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>D. H. Fremlin, Measure Theory, Vol. 2, online Appendix (version 3.8.2015), §2A3S(f)–(g), PDF pp. 18–19 (filter definition and specializations), https://www1.essex.ac.uk/maths/people/fremlin/chap2a.pdf</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">35 个</span></h2><ul class="sibs"><li><a href="def.net.html">网</a><span class="lay">layer 4</span></li><li><a href="def.filter.html">滤子</a><span class="lay">layer 6</span></li><li><a href="def.topological-convergence.html">极限（滤子/网）</a><span class="lay">layer 7</span></li><li><a href="def.first-countable.html">第一可数空间</a><span class="lay">layer 8</span></li><li><a href="def.lindelof-space.html">Lindelöf 空间</a><span class="lay">layer 8</span></li><li><a href="def.second-countable.html">第二可数空间</a><span class="lay">layer 8</span></li><li><a href="prop.net-continuity.html">连续性的网判据</a><span class="lay">layer 8</span></li><li><a href="prop.net-tail-filter-convergence.html">网与尾滤子的收敛等价</a><span class="lay">layer 8</span></li><li><a href="prop.ultrafilter-extension.html">超滤子扩张与互补集判据</a><span class="lay">layer 8</span></li><li><a href="def.compactification.html">紧化</a><span class="lay">layer 9</span></li><li><a href="def.locally-compact-space.html">局部紧空间</a><span class="lay">layer 9</span></li><li><a href="lem.alexander-subbase.html">Alexander 子基引理</a><span class="lay">layer 9</span></li><li><a href="prop.compact-basic-operations.html">紧性的基本操作</a><span class="lay">layer 9</span></li><li><a href="prop.compact-fip.html">紧性的有限交判据</a><span class="lay">layer 9</span></li><li><a href="prop.first-countable-closure.html">第一可数空间的闭包判据</a><span class="lay">layer 9</span></li><li><a href="prop.hausdorff-filter-limit-unique.html">Hausdorff 空间中滤子极限唯一</a><span class="lay">layer 9</span></li><li><a href="prop.net-compactness.html">紧性的收敛子网判据</a><span class="lay">layer 9</span></li><li><a href="prop.net-universal-ultrafilter.html">万有网与超滤子</a><span class="lay">layer 9</span></li><li><a href="prop.second-countable-consequences.html">第二可数空间的可分性与 Lindelöf 性</a><span class="lay">layer 9</span></li><li><a href="prop.ultrafilter-compactness.html">紧性的超滤子判据</a><span class="lay">layer 9</span></li><li><a href="def.one-point-compactification.html">一点紧化</a><span class="lay">layer 10</span></li><li><a href="prop.quotient-of-compact.html">紧空间的商紧</a><span class="lay">layer 10</span></li><li><a href="thm.tykhonov.html">Tychonoff 定理</a><span class="lay">layer 10</span></li><li><a href="prop.compactification-order.html">紧化的支配序</a><span class="lay">layer 11</span></li><li><a href="prop.lch-compact-neighborhood-base.html">局部紧 Hausdorff 空间的紧邻域基</a><span class="lay">layer 11</span></li><li><a href="prop.one-point-hausdorff.html">一点紧化的分离性</a><span class="lay">layer 11</span></li><li><a href="prop.ordered-field-convergence.html">有序域的收敛判据</a><span class="lay">layer 11</span></li><li><a href="prop.compact-vs-sequential.html">紧与列紧的双向反例</a><span class="lay">layer 16</span></li><li><a href="def.limsup-filter.html">上、下极限（滤子/网）</a><span class="lay">layer 20</span></li><li><a href="prop.metric-countability.html">度量空间的三种可数性</a><span class="lay">layer 20</span></li><li><a href="prop.limsup-sequence-filter-specialization.html">数列上下极限是尾滤子特例</a><span class="lay">layer 22</span></li><li><a href="prop.limsup-function-filter-specialization.html">函数上下极限是邻域滤子特例</a><span class="lay">layer 23</span></li><li><a href="prop.hausdorff-compactification.html">Hausdorff 紧化的存在判据</a><span class="lay">layer 29</span></li><li><a href="prop.compactification-extremes.html">最小与最大的 Hausdorff 紧化</a><span class="lay">layer 30</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.limsup-filter-basis">在星图里打开「上下极限可沿滤子基计算」</a>　·　
+      <a href="../browse/topology.convergence.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.limsup-filter-basis.md">Markdown 原文</a>　·　
+      <a href="prop.limsup-filter-basis.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.limsup-filter-basis</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

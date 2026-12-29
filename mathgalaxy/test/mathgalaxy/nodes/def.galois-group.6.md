@@ -1,0 +1,14 @@
+# Galois 群　`def.galois-group`　·　续页（第 6 页）
+[在星图里打开](../#n=def.galois-group)　·　第 1 页 [nodes/def.galois-group.md](./def.galois-group.md)　·　上一页 [nodes/def.galois-group.5.md](./def.galois-group.5.md)
+
+## 它能推出什么 / 谁在用它（续）
+- 被 [`thm.galois-correspondence`](../nodes/thm.galois-correspondence.md) Galois 基本定理 用
+- 被 [`thm.radical-solvable`](../nodes/thm.radical-solvable.md) 根式可解与 Galois 群可解 用
+- ～弱边 [`def.vector-space`](../nodes/def.vector-space.md) 向量空间
+- 被 [`def.fixed-field`](../nodes/def.fixed-field.md) 不动域 用
+- 被 [`thm.quintic-unsolvable`](../nodes/thm.quintic-unsolvable.md) 五次方程无通用根式公式 用
+- 被 [`prop.cyclotomic-embedding`](../nodes/prop.cyclotomic-embedding.md) 添入单位根的 Galois 群 用
+- ～弱边 [`def.fundamental-group`](../nodes/def.fundamental-group.md) 基本群
+- 被 [`def.cyclic-extension`](../nodes/def.cyclic-extension.md) 循环扩张 用
+
+> 续见 [nodes/def.galois-group.7.md](./def.galois-group.7.md)

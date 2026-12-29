@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限测度与有限测度空间（Finite measures and finite measure spaces） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (X,mathcal M,μ) 是测度空间。若 μ(X)&lt;∞ ，则称 μ 为有限测度，并称该空间为有限测度空间。 对可测集 E∈mathcal M ，若 μ(E)&lt;∞ ，则称 E 为有限测度集。 · English: Finite measures and finite measure spaces">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.finite-measure.html">
+<link rel="alternate" type="text/markdown" href="def.finite-measure.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.finite-measure.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.finite-measure.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.finite-measure.html">
+<link rel="alternate" hreflang="x-default" href="def.finite-measure.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="有限测度与有限测度空间（Finite measures and finite measure spaces） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (X,mathcal M,μ) 是测度空间。若 μ(X)&lt;∞ ，则称 μ 为有限测度，并称该空间为有限测度空间。 对可测集 E∈mathcal M ，若 μ(E)&lt;∞ ，则称 E 为有限测度集。 · English: Finite measures and finite measure spaces">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.finite-measure.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.finite-measure.html#concept","name":"有限测度","alternateName":"Finite measures and finite measure spaces","description":"设 (X,mathcal M,μ) 是测度空间。若 μ(X)<∞ ，则称 μ 为有限测度，并称该空间为有限测度空间。 对可测集 E∈mathcal M ，若 μ(E)<∞ ，则称 E 为有限测度集。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.finite-measure.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.finite-measure","keywords":"定义, 有限测度"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"测度的构造","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measure.html"},{"@type":"ListItem","position":4,"name":"有限测度","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.finite-measure.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measure.html">测度的构造</a><span class="sep">›</span><span aria-current="page">有限测度</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.finite-measure.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>有限测度<span class="en" lang="en">Finite measures and finite measure spaces</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.finite-measure">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.finite-measure.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">有限测度与有限测度空间</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 21</li><li>实变函数</li><li>数学分析</li><li>测度的构造</li></ul>
+    <p class="idline"><code>def.finite-measure</code> · 定义 · 有限测度</p>
+    <p class="aka"><span class="aka-k">又称</span>有限测度</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度"><span class="mx">$(X,\mathcal M,\mu)$</span></a> 是<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度空间</a>。若 <span class="mx">$\mu(X)&lt;\infty$</span>，则称 <span class="mx">$\mu$</span> 为<strong>有限测度</strong>，并称该空间为<strong>有限测度空间</strong>。</p><p>对<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数"><span class="mx">$E\in\mathcal M$</span></a>，若 <span class="mx">$\mu(E)&lt;\infty$</span>，则称 <span class="mx">$E$</span> 为<strong>有限测度集</strong>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.sigma-finite-measure.html">σ-有限测度</a></section>
+<section class="sec notes"><h2>说明</h2><p>由<a class="pn-xlink" data-xlink="prop.measure-basic" href="prop.measure-basic.html" title="测度的基本性质">单调性</a>，有限测度空间中的每个<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a>都是有限测度集。全空间<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>无穷时，仍可以有许多有限测度集，例如实直线配 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>时的<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">有界区间</a>。所以“有限测度集”只限制这一个集合的测度，并不说明 <span class="mx">$\mu$</span> 是有限测度。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure"><span class="mx">$(X,\mathcal M,\mu)$</span></a> be a <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure">measure space</a>. If <span class="mx">$\mu(X)&lt;\infty$</span>, then <span class="mx">$\mu$</span> is a <strong>finite <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure">measure</a></strong>, and the space a <strong>finite measure space</strong>.</p><p>For a <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra">measurable set</a> <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra"><span class="mx">$E\in\mathcal M$</span></a>, if <span class="mx">$\mu(E)&lt;\infty$</span>, then <span class="mx">$E$</span> is called a <strong>set of finite measure</strong>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>By <a class="pn-xlink" data-xlink="prop.measure-basic" href="prop.measure-basic.en.html" title="basic properties of measures">monotonicity</a> every <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra">measurable set</a> of a finite <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure">measure space</a> has finite <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure">measure</a>. Even if the whole space has infinite measure, many subsets can have finite measure, for instance <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">bounded intervals</a> in the real line with <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.en.html" title="Lebesgue–Stieltjes">Lebesgue measure</a>. Thus a set of finite measure restricts only the measure of this particular set and does not imply that <span class="mx">$\mu$</span> is finite.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.measure-finiteness">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.sigma-finite-measure.html">σ-有限测度</a> <span class="plus">+</span> <a href="def.semifinite-measure.html">半有限测度</a> <span class="plus">+</span> <a href="prop.measure-basic.html">测度的基本性质</a> <span class="plus">+</span> <a href="prop.countable-union.html">至多可数集的可数并</a> <span class="plus">+</span> <a href="thm.real-uncountable.html">ℝ 不可数</a> <span class="arrow">⟹</span> <a href="prop.measure-finiteness.html">有限、σ-有限与半有限的关系</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.measure-finiteness.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将无穷测度集与覆盖逐项相交</div>
+<div data-conclusion="prop.measure-finiteness"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度">有限测度</a>必为 <a class="pn-xlink" data-xlink="def.sigma-finite-measure" href="def.sigma-finite-measure.html" title="σ-有限测度"><span class="mx">$\sigma$</span></a><a class="pn-xlink" data-xlink="def.sigma-finite-measure" href="def.sigma-finite-measure.html" title="σ-有限测度">-有限测度</a>，<span class="mx">$\sigma$</span>-有限测度必为<a class="pn-xlink" data-xlink="def.semifinite-measure" href="def.semifinite-measure.html" title="半有限测度">半有限测度</a>。两个逆命题都不成立。</p></div></div>
+  <div class="proof"><p><strong>两个蕴含。</strong> 若 <span class="mx">$\mu(X)&lt;\infty$</span>，在覆盖中每一项都取 <span class="mx">$X$</span>，便知 <span class="mx">$\mu$</span> 是 <span class="mx" data-mg-linked-tex="\href{def.sigma-finite-measure.html}{\sigma}" data-mg-part-links="[{&quot;href&quot;:&quot;def.sigma-finite-measure.html&quot;,&quot;target&quot;:&quot;def.sigma-finite-measure&quot;}]">$\sigma$</span>-有限的。若 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$X=\bigcup_n X_n$</span></a> 且 <span class="mx">$\mu(X_n)&lt;\infty$</span>，则当 <span class="mx">$\mu(E)=\infty$</span> 时，<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$E\cap X_n$</span></a> 各有<a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度">有限测度</a>，且不能全是<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">零集</a>，否则<a class="pn-xlink" data-xlink="prop.measure-basic" href="prop.measure-basic.html" title="测度的基本性质">可数次可加</a>不等式给出 <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集"><span class="mx">$\mu(E)=0$</span></a>。任取一个测度为正的 <span class="mx">$E\cap X_n$</span>，即得<a class="pn-xlink" data-xlink="def.semifinite-measure" href="def.semifinite-measure.html" title="半有限测度">半有限</a>性所需的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p><p><strong>逆命题的反例。</strong> 在<a class="pn-xlink" data-xlink="def.power-set" href="def.power-set.html" title="幂集 𝒫(X)">幂集</a>上取计数测度，即有限集取元素个数，无限集取正无穷。它是测度：若不交并为有限集，则只有有限项非空，按元素计数即可。若不交并为无限集，则或有一项无限，或有无穷多项非空，两边均为无穷。</p><p>在 <a class="pn-xlink" data-xlink="def.omega" href="def.omega.html" title="自然数与归纳集"><span class="mx">$\mathbb N$</span></a> 上，全集由可数个单点集覆盖，但测度无穷，故计数测度 <span class="mx" data-mg-linked-tex="\href{def.sigma-finite-measure.html}{\sigma}" data-mg-part-links="[{&quot;href&quot;:&quot;def.sigma-finite-measure.html&quot;,&quot;target&quot;:&quot;def.sigma-finite-measure&quot;}]">$\sigma$</span>-有限而不有限。在 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a> 上，每个无限集都含单点，故计数测度半有限。有限测度集恰为有限集，由 <a class="pn-xlink" data-xlink="prop.countable-union" href="prop.countable-union.html" title="至多可数集的可数并">至多可数集的可数并</a>，可数个有限集的并至多可数，而 <span class="mx">$\mathbb R$</span> 不可数，故它不是 <span class="mx" data-mg-linked-tex="\href{def.sigma-finite-measure.html}{\sigma}" data-mg-part-links="[{&quot;href&quot;:&quot;def.sigma-finite-measure.html&quot;,&quot;target&quot;:&quot;def.sigma-finite-measure&quot;}]">$\sigma$</span>-有限的。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.signed-finiteness">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.signed-measure.html">符号测度</a> <span class="plus">+</span> <a href="thm.jordan-decomposition.html">Jordan 分解定理</a> <span class="plus">+</span> <a href="prop.total-variation-basics.html">全变差的基本性质</a> <span class="plus">+</span> <a href="def.sigma-finite-measure.html">σ-有限测度</a> <span class="arrow">⟹</span> <a href="prop.signed-finiteness.html">符号测度与全变差的有限性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.signed-finiteness.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较正负变差的和与差</div>
+<div data-conclusion="prop.signed-finiteness"><strong>结论</strong><div lang="zh-CN"><p>对<a class="pn-xlink" data-xlink="def.signed-measure" href="def.signed-measure.html" title="符号测度">符号测度</a> <span class="mx">$\nu$</span> 和任一<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <span class="mx">$E$</span>，<span class="mx">$|\nu(E)|&lt;\infty$</span> 当且仅当 <a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差"><span class="mx">$|\nu|(E)&lt;\infty$</span></a>。因此 <span class="mx">$\nu$</span> 有限（或 <span class="mx">$\sigma$</span>-有限）当且仅当 <a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差"><span class="mx">$|\nu|$</span></a> 有限（或 <span class="mx">$\sigma$</span>-有限）。</p></div></div>
+  <div class="proof"><p>令 <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.html" title="Jordan 分解定理"><span class="mx">$a=\nu^+(E)$</span></a>、<span class="mx">$b=\nu^-(E)$</span>。由 <a class="pn-xlink" data-xlink="thm.jordan-decomposition" href="thm.jordan-decomposition.html" title="Jordan 分解定理">Jordan 分解</a>，至少有一个变差在全集上有限，所以 <span class="mx">$a,b$</span> 至少一个有限。于是 <span class="mx">$|a-b|$</span> 有限当且仅当二者都有限，也就是 <a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差"><span class="mx">$a+b=|\nu|(E)$</span></a> 有限。对全集应用此结论并用<a class="pn-xlink" data-xlink="def.measure-total-variation" href="def.measure-total-variation.html" title="测度的全变差">全变差</a>的单调性得到有限性的等价。对覆盖中的每一项应用它，即得 <span class="mx">$\sigma$</span>-有限性的等价。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">8</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.measure-space-finite">
+  <div class="edge-line"><span class="edge-head"><a href="def.measure-space.html">测度空间的有限性条件</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一种条件要求全空间的<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-finiteness-finite">
+  <div class="edge-line"><span class="edge-head"><a href="prop.measure-finiteness.html">有限、σ-有限与半有限的关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一个蕴含的假设，也是第一个逆命题中不成立的结论。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-space-almost-uniform-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="prop.almost-uniform-convergence.html">近一致收敛与其他收敛方式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从<a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a>得到<a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度收敛</a>要加总测度有限的条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.measure-space-egorov">
+  <div class="edge-line"><span class="edge-head"><a href="thm.egorov.html">Егоров 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>全集的<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.finite-measure-signed-finiteness">
+  <div class="edge-line"><span class="edge-head"><a href="prop.signed-finiteness.html">符号测度与全变差的有限性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论断言正测度 <span class="mx">$|\nu|$</span> 有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.finite-measure-singular-or-lower-bound">
+  <div class="edge-line"><span class="edge-head"><a href="lem.singular-or-lower-bound.html">要么奇异、要么有下界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个测度都要求有限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lp46-scope-06">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dense-simple-compact-support.html">有限测度支撑的简单函数稠密</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">简单函数</a>非零集须有<a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度">有限测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.measure-space-lp-finite">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lp-inclusion-finite.html">有限测度下的 Lᵖ 包含关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>前提 <span class="mx">$\mu(X) &lt; \infty$</span> 用的是<strong><a class="pn-xlink" data-xlink="def.finite-measure" href="def.finite-measure.html" title="有限测度">有限测度</a></strong>这个概念。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.finite-measure-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.measure.html">测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件加在测度空间的总<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a> <span class="mx">$\mu(X)$</span> 上。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Rudi Weikard, Real Analysis, MA 645/646 (2024), §2.1.4, p. 11（有限与 σ 有限）</li><li>G. B. Folland, Real Analysis, 2nd ed. (1999), §1.3, p. 25</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">30 个</span></h2><ul class="sibs"><li><a href="def.measure.html">测度</a><span class="lay">layer 20</span></li><li><a href="def.outer-measure.html">外测度</a><span class="lay">layer 20</span></li><li><a href="def.premeasure.html">预测度</a><span class="lay">layer 20</span></li><li><a href="def.caratheodory-measurable.html">μ*-可测集</a><span class="lay">layer 21</span></li><li><a href="def.finitely-additive.html">有限可加测度</a><span class="lay">layer 21</span></li><li><a href="def.lebesgue-outer-measure.html">Lebesgue 外测度</a><span class="lay">layer 21</span></li><li><a href="def.null-set.html">零集</a><span class="lay">layer 21</span></li><li><a href="def.radon-measure.html">Radon 测度</a><span class="lay">layer 21</span></li><li><a href="def.semifinite-measure.html">半有限测度</a><span class="lay">layer 21</span></li><li><a href="def.semifinite-part.html">半有限部分</a><span class="lay">layer 21</span></li><li><a href="def.sigma-finite-measure.html">σ-有限测度</a><span class="lay">layer 21</span></li><li><a href="prop.measure-basic.html">测度的基本性质</a><span class="lay">layer 21</span></li><li><a href="prop.outer-measure-induced.html">可数覆盖诱导的外测度</a><span class="lay">layer 21</span></li><li><a href="def.ae.html">几乎处处</a><span class="lay">layer 22</span></li><li><a href="def.complete-measure.html">完备测度</a><span class="lay">layer 22</span></li><li><a href="def.measure-space.html">测度空间的有限性条件</a><span class="lay">layer 22</span></li><li><a href="prop.borel-local-finite.html">局部有限与紧集上有限</a><span class="lay">layer 22</span></li><li><a href="prop.semifinite-part.html">半有限部分的基本性质</a><span class="lay">layer 22</span></li><li><a href="def.lebesgue-stieltjes.html">Lebesgue–Stieltjes 测度</a><span class="lay">layer 23</span></li><li><a href="thm.caratheodory.html">Carathéodory 定理</a><span class="lay">layer 23</span></li><li><a href="thm.completion.html">测度完备化定理</a><span class="lay">layer 23</span></li><li><a href="prop.caratheodory-extension.html">Carathéodory 扩张定理</a><span class="lay">layer 24</span></li><li><a href="thm.caratheodory-uniqueness.html">Carathéodory 扩张的唯一性</a><span class="lay">layer 25</span></li><li><a href="prop.measure-finiteness.html">有限、σ-有限与半有限的关系</a><span class="lay">layer 27</span></li><li><a href="prop.ls-premeasure.html">半开区间增量给出的预测度</a><span class="lay">layer 29</span></li><li><a href="thm.ls-exists.html">分布函数与 Borel 测度的对应</a><span class="lay">layer 30</span></li><li><a href="prop.lebesgue-outer-measure.html">Lebesgue 外测度与 Lebesgue 测度</a><span class="lay">layer 31</span></li><li><a href="prop.ls-atom.html">单点质量等于分布函数的跳跃量</a><span class="lay">layer 31</span></li><li><a href="thm.riesz-markov.html">Riesz–Markov 表示</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.finite-measure">在星图里打开「有限测度」</a>　·　
+      <a href="../browse/analysis.measure.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.finite-measure.md">Markdown 原文</a>　·　
+      <a href="def.finite-measure.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.finite-measure</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

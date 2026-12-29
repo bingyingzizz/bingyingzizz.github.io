@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>比值极限不为一时用比值判别法，等于一时用 Gauss 判别法 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：比值判别法（最终控制与上下极限形式） + Gauss 判别法 ⟹ 带首项常数的 Gauss 判别法。因 an/an+10 且趋于 λ ，故 λ≥0 。 若 λ=0 ，则 an/an+1→0 ，于是最终 an+1/an≥1 ，由 prop.ratio-test-eventual 级数…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.gauss-test-ratio-limit.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.gauss-test-ratio-limit</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.gauss-test-ratio-limit</code></p>
+  <h1>比值极限不为一时用比值判别法，等于一时用 Gauss 判别法</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.ratio-test-eventual.html">比值判别法（最终控制与上下极限形式）</a> <span class="op">+</span> <a href="../nodes/thm.gauss-test.html">Gauss 判别法</a> <span class="op">⟹</span> <a href="../nodes/cor.gauss-test-ratio-limit.html">带首项常数的 Gauss 判别法</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ratio-test-eventual.html">比值判别法（最终控制与上下极限形式）</a> <span class="an-en" lang="en">Ratio test, eventual-bound and upper/lower limit forms</span> <code>prop.ratio-test-eventual</code>
+  <div class="an-stm"><p>设 <span class="mx">$u_n&gt;0$</span>（<span class="mx">$n\ge1$</span>），记 <span class="mx">$D_n=u_{n+1}/u_n$</span>。</p><ol><li value="1">若存在 <span class="mx">$q\in(0,1)$</span> 与 <span class="mx">$N$</span> 使 <span class="mx">$D_n\le q$</span>（<span class="mx">$n\ge N$</span>），则 <span class="mx">$\sum u_n$</span> 收敛。</li><li value="2">若存在 <span class="mx">$N$</span> 使 <span class="mx">$D_n\ge1$</span>（<span class="mx">$n\ge N$</span>），则 <span class="mx">$\sum u_n$</span> 发散。</li><li value="3">若 <a class="pn-xlink" data-xlink="def.limsup-liminf" href="../nodes/def.limsup-liminf.html" title="数列的上、下极限"><span class="mx">$\limsup_{n\to\infty}D_n&lt;1$</span></a>，则 <span class="mx">$\sum u_n$</span> 收敛；若 <span class="mx">$\liminf_{n\to\infty}D_n&gt;1$</span>，则 <span class="mx">$\sum u_n$</span> 发散。</li></ol></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.gauss-test.html">Gauss 判别法</a> <span class="an-en" lang="en">Gauss's test</span> <code>thm.gauss-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$a_n&gt;0$</span>，且存在 <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ"><span class="mx">$\mu\in\mathbb{R}$</span></a> 与 <span class="mx">$\delta&gt;0$</span>，使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac{\mu}{n}+O\Bigl(\frac{1}{n^{1+\delta}}\Bigr)\qquad(n\to\infty).$$</div><p>则 <span class="mx">$\mu&gt;1$</span> 时 <a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛"><span class="mx">$\sum a_n$</span></a> 收敛；<span class="mx">$\mu\le1$</span> 时 <span class="mx">$\sum a_n$</span> 发散。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.gauss-test-ratio-limit.html">带首项常数的 Gauss 判别法</a> <span class="an-en" lang="en">Gauss test with a leading constant</span> <code>cor.gauss-test-ratio-limit</code>
+  <div class="an-stm"><div data-conclusion="cor.gauss-test-ratio-limit"><div lang="zh-CN"><p>设 <span class="mx">$a_n&gt;0$</span>，且存在<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$\lambda,\mu$</span> 使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=\lambda+\frac{\mu}{n}+O\Bigl(\frac{1}{n^{2}}\Bigr)\qquad(n\to\infty).$$</div><p>则：</p><ol><li value="1"><span class="mx">$\lambda&gt;1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；</li><li value="2"><span class="mx">$\lambda&lt;1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；</li><li value="3"><span class="mx">$\lambda=1$</span> 时，<span class="mx">$\mu&gt;1$</span> 则收敛，<span class="mx">$\mu\le1$</span> 则发散。</li></ol></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="cor.gauss-test-ratio-limit"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$a_n&gt;0$</span>, and suppose there are real numbers <span class="mx">$\lambda,\mu$</span> such that</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=\lambda+\frac{\mu}{n}+O\Bigl(\frac{1}{n^{2}}\Bigr)\qquad(n\to\infty).$$</div><p>Then:</p><ol><li value="1">if <span class="mx">$\lambda&gt;1$</span>, then <span class="mx">$\sum a_n$</span> converges;</li><li value="2">if <span class="mx">$\lambda&lt;1$</span>, then <span class="mx">$\sum a_n$</span> diverges;</li><li value="3">if <span class="mx">$\lambda=1$</span>, then the series converges when <span class="mx">$\mu&gt;1$</span> and diverges when <span class="mx">$\mu\le1$</span>.</li></ol></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Use the ratio test when the limiting ratio differs from one and Gauss&#39;s test when it equals one</h3><div class="proof" lang="en"><p>Since <span class="mx">$a_n/a_{n+1}&gt;0$</span> and it tends to <span class="mx">$\lambda$</span>, we have <span class="mx">$\lambda\ge0$</span>.</p><p>If <span class="mx">$\lambda=0$</span>, then <span class="mx">$a_n/a_{n+1}\to0$</span>, hence eventually <span class="mx">$a_{n+1}/a_n\ge1$</span>; by <a class="pn-xlink" data-xlink="prop.ratio-test-eventual" href="../nodes/prop.ratio-test-eventual.en.html" title="Ratio test, eventual-bound and upper/lower limit forms">Ratio test, eventual-bound and upper/lower limit forms</a> the series diverges.</p><p>If <span class="mx">$\lambda&gt;0$</span>, then <span class="mx">$a_{n+1}/a_n\to1/\lambda$</span>. When <span class="mx">$\lambda&gt;1$</span>, <span class="mx">$1/\lambda&lt;1$</span>, so the series converges; when <span class="mx">$0&lt;\lambda&lt;1$</span>, <span class="mx">$1/\lambda&gt;1$</span>, so the series diverges (both use the ratio test).</p><p>If <span class="mx">$\lambda=1$</span>, the hypothesis is precisely that of <a class="pn-xlink" data-xlink="thm.gauss-test" href="../nodes/thm.gauss-test.en.html" title="Gauss's test">Gauss's test</a> (take <span class="mx">$\delta=1$</span>), so the series converges when <span class="mx">$\mu&gt;1$</span> and diverges when <span class="mx">$\mu\le1$</span>. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>因 <span class="mx">$a_n/a_{n+1}&gt;0$</span> 且趋于 <span class="mx">$\lambda$</span>，故 <span class="mx">$\lambda\ge0$</span>。</p><p>若 <span class="mx">$\lambda=0$</span>，则 <span class="mx">$a_n/a_{n+1}\to0$</span>，于是最终 <span class="mx">$a_{n+1}/a_n\ge1$</span>，由 <a class="pn-xlink" data-xlink="prop.ratio-test-eventual" href="../nodes/prop.ratio-test-eventual.html" title="比值判别法（最终控制与上下极限形式）">比值判别法（最终控制与上下极限形式）</a> 级数发散。</p><p>若 <span class="mx">$\lambda&gt;0$</span>，则 <span class="mx">$a_{n+1}/a_n\to1/\lambda$</span>。当 <span class="mx">$\lambda&gt;1$</span> 时 <span class="mx">$1/\lambda&lt;1$</span>，<a class="pn-xlink" data-xlink="def.series" href="../nodes/def.series.html" title="级数收敛">级数收敛</a>；当 <span class="mx">$0&lt;\lambda&lt;1$</span> 时 <span class="mx">$1/\lambda&gt;1$</span>，级数发散（两种情形都用<a class="pn-xlink" data-xlink="prop.ratio-test-eventual" href="../nodes/prop.ratio-test-eventual.html" title="比值判别法（最终控制与上下极限形式）">比值判别法</a>）。</p><p>若 <span class="mx">$\lambda=1$</span>，假设正是 <a class="pn-xlink" data-xlink="thm.gauss-test" href="../nodes/thm.gauss-test.html" title="Gauss 判别法">Gauss 判别法</a> 的条件（取 <span class="mx">$\delta=1$</span>），故 <span class="mx">$\mu&gt;1$</span> 时收敛，<span class="mx">$\mu\le1$</span> 时发散。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.gauss-test-ratio-limit">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.gauss-test-ratio-limit.html#e-imp.gauss-test-ratio-limit">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.gauss-test-ratio-limit.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

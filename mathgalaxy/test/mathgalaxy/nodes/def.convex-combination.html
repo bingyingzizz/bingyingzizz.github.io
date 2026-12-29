@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>凸组合：系数非负且和为 1 的有限线性组合（convex combination） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 V 是实向量空间， n≥1 ， x1,…,xn∈ V 。取实数 λi≥0 满足 ∑i=1^nλi=1 。称下式为这些点的一个凸组合。 ∑i=1^nλi xi. · English: convex combination">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-combination.html">
+<link rel="alternate" type="text/markdown" href="def.convex-combination.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.convex-combination.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.convex-combination.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.convex-combination.html">
+<link rel="alternate" hreflang="x-default" href="def.convex-combination.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="凸组合：系数非负且和为 1 的有限线性组合（convex combination） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 V 是实向量空间， n≥1 ， x1,…,xn∈ V 。取实数 λi≥0 满足 ∑i=1^nλi=1 。称下式为这些点的一个凸组合。 ∑i=1^nλi xi. · English: convex combination">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-combination.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-combination.html#concept","name":"凸组合","alternateName":"convex combination","description":"设 V 是实向量空间， n≥1 ， x1,…,xn∈ V 。取实数 λi≥0 满足 ∑i=1^nλi=1 。称下式为这些点的一个凸组合。 ∑i=1^nλi xi.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-combination.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.convex-combination","keywords":"泛函分析, 凸集, 凸组合"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"Hilbert 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html"},{"@type":"ListItem","position":4,"name":"凸组合","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-combination.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">凸组合</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.convex-combination.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>凸组合<span class="en" lang="en">convex combination</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.convex-combination">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.convex-combination.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">凸组合：系数非负且和为 1 的有限线性组合</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 9</li><li>泛函分析</li><li>Hilbert 空间</li></ul>
+    <p class="idline"><code>def.convex-combination</code> · 泛函分析 · 凸集 · 凸组合</p>
+    <p class="aka"><span class="aka-k">又称</span>凸组合</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$V$</span> 是实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$n\ge1$</span>，<span class="mx">$x_1,\ldots,x_n\in V$</span>。取<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$\lambda_i\ge0$</span> 满足 <span class="mx">$\sum_{i=1}^n\lambda_i=1$</span>。称下式为这些点的一个<strong>凸组合</strong>。</p><div class="mx mx-d">$$\sum_{i=1}^n\lambda_i x_i.$$</div>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>取两个权重 <span class="mx">$1-t,t$</span>，其中 <span class="mx">$0\le t\le1$</span>，所得的点恰好遍历两点间的线段。凸组合只含有限项，无须给<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>指定拓扑。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$V$</span> be a real <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a>, <span class="mx">$n\ge1$</span>, and <span class="mx">$x_1,\ldots,x_n\in V$</span>. Choose real numbers <span class="mx">$\lambda_i\ge0$</span> satisfying <span class="mx">$\sum_{i=1}^n\lambda_i=1$</span>. The following sum is a <strong>convex combination</strong> of these points.</p><div class="mx mx-d">$$\sum_{i=1}^n\lambda_i x_i.$$</div><h3>Notes <span class="abs-state">reviewed</span></h3><p>The two weights <span class="mx">$1-t,t$</span> with <span class="mx">$0\le t\le1$</span> give precisely the points on the segment joining the two points. A convex combination contains only finitely many terms, so the <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> needs no topology.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.subdivision-mesh">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.barycentric-subdivision.html">重心重分</a> <span class="plus">+</span> <a href="def.simplicial-complex.html">单纯复形</a> <span class="plus">+</span> <a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a> <span class="plus">+</span> <a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a> <span class="arrow">⟹</span> <a href="lem.subdivision-mesh.html">重分网径估计</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.subdivision-mesh.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按重心坐标分层，再估计嵌套面重心的距离</div>
+<div data-conclusion="lem.subdivision-mesh"><strong>结论</strong><div lang="zh-CN"><p>给有限非空的 <span class="mx">$d$</span> 维<a class="pn-xlink" data-xlink="def.simplicial-complex" href="def.simplicial-complex.html" title="单纯复形">单纯复形</a> <span class="mx">$K$</span> 作欧氏分片仿射实现。网径是各单形直径的最大值。将重分顶点送到相应面的重心并逐片仿射延拓，得到同胚 <a class="pn-xlink" data-xlink="def.barycentric-subdivision" href="def.barycentric-subdivision.html" title="重心重分"><span class="mx">$|K^{(1)}|\to |K|$</span></a>。按原空间中的距离计算，</p><div class="mx mx-d">$$\operatorname{mesh}(K^{(1)})\le\frac{d}{d+1}\operatorname{mesh}(K).$$</div></div></div>
+  <div class="proof"><p><strong>覆盖与唯一性。</strong> 设点的正重心坐标依次为 <span class="mx">$t_1\ge\cdots\ge t_k&gt;0$</span>，令 <span class="mx">$t_{k+1}=0$</span>。记前 <span class="mx">$i$</span> 个顶点张成的面为 <span class="mx">$F_i$</span>，其重心为 <a class="pn-xlink" data-xlink="def.barycentric-subdivision" href="def.barycentric-subdivision.html" title="重心重分"><span class="mx">$b_i$</span></a>。则</p><div class="mx mx-d">$$x=\sum_{i=1}^k i(t_i-t_{i+1})b_i.$$</div><p>系数非负，和为一，第 <span class="mx">$j$</span> 个坐标为 <span class="mx">$\sum_{i\ge j}(t_i-t_{i+1})=t_j$</span>。并列坐标之间的系数为零。反过来，嵌套面重心的正<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>中，越早进入面链的顶点坐标越大，同一步进入的坐标相等。因此正系数对应的面恰是各坐标层的上水平集，系数也被上式唯一确定。逐片仿射映射在公共面上一致，<a class="pn-xlink" data-xlink="prop.pasting-closed-cover" href="prop.pasting-closed-cover.html" title="有限闭覆盖的粘贴引理">有限闭覆盖</a>保证<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>，由 <a class="pn-xlink" data-xlink="prop.homeomorphism-criteria" href="prop.homeomorphism-criteria.html" title="连续双射的同胚判据">连续双射的同胚判据</a>，<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧空间</a>到 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>的连续<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>即<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。</p><p><strong>直径。</strong> 若 <span class="mx">$F\subset G$</span> 的顶点数为 <span class="mx">$a&lt;b$</span>，则 <a class="pn-xlink" data-xlink="def.barycentric-subdivision" href="def.barycentric-subdivision.html" title="重心重分"><span class="mx">$b_G$</span></a> 是 <a class="pn-xlink" data-xlink="def.barycentric-subdivision" href="def.barycentric-subdivision.html" title="重心重分"><span class="mx">$b_F$</span></a> 与其余顶点平均值的<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>，权为 <span class="mx">$a/b$</span> 和 <span class="mx">$1-a/b$</span>。二者重心之距至多为原单形直径的 <span class="mx">$1-a/b\le d/(d+1)$</span> 倍。任意两点之差是顶点差的凸组合（两组重心坐标两两相乘），故直径由顶点对控制。零维时直径本来就是零。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.convex-finite-combinations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.convex-set.html">凸集</a> <span class="arrow">⟹</span> <a href="prop.convex-finite-combinations.html">凸集的有限凸组合判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.convex-finite-combinations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">分离最后一项，对其余权重归一化</div>
+<div data-conclusion="prop.convex-finite-combinations"><strong>结论</strong><div lang="zh-CN"><p>实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$C$</span> 是<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a>，当且仅当 <span class="mx">$C$</span> 中任意有限个点的每个<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>都属于 <span class="mx">$C$</span>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$C$</span> 凸。对<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>的项数 <span class="mx">$n$</span> 归纳。只有一项时，权重必为一。设结论对 <span class="mx">$n-1$</span> 项成立，取 <span class="mx">$x_1,\ldots,x_n\in C$</span> 及非负实权重 <span class="mx">$\lambda_i$</span>，其和为一。记 <span class="mx">$t=\lambda_n$</span>。</p><p>若 <span class="mx">$t=1$</span>，其余权重全为零，所得点是 <span class="mx">$x_n$</span>。若 <span class="mx">$t&lt;1$</span>，前 <span class="mx">$n-1$</span> 个权重之和为 <span class="mx">$1-t&gt;0$</span>，所以由归纳假设有</p><div class="mx mx-d">$$y=\sum_{i=1}^{n-1}\frac{\lambda_i}{1-t}x_i\in C.$$</div><p>原来的点是 <span class="mx">$(1-t)y+tx_n$</span>，由<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸性</a>仍在 <span class="mx">$C$</span> 中。</p><p>反过来，对任意 <span class="mx">$x,y\in C$</span> 取权重 <span class="mx">$1-t,t$</span>，其中 <span class="mx">$0\le t\le1$</span>。两项凸组合都在 <span class="mx">$C$</span> 中，故 <span class="mx">$C$</span> 凸。若 <span class="mx">$C$</span> 为空，两侧的全称条件都成立。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.combination-jensen">
+  <div class="edge-line"><span class="edge-head"><a href="thm.finite-jensen.html">有限 Jensen 不等式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>非负权重之和为一，因而加权和是给定各点的<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.convex-criterion-combination">
+  <div class="edge-line"><span class="edge-head"><a href="prop.convex-finite-combinations.html">凸集的有限凸组合判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>的权重非负且和为一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e172.definition">
+  <div class="edge-line"><span class="edge-head"><a href="prop.convex-hull-combinations.html">凸包的有限凸组合刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>刻画<a class="pn-xlink" data-xlink="def.convex-hull" href="def.convex-hull.html" title="凸包">凸包</a>时只允许有限个非负权重，且权重之和为一。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-e171.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>凸组合在实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>中用向量加法和数乘定义，系数非负且和为一。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>John A. Gubner, ECE 735 Course Notes (2020), §2.5, p. 20, Closure under n-term Convex Combinations</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.convex-set.html">凸集</a><span class="lay">layer 9</span></li><li><a href="def.star-shaped-at-point.html">关于一点的星形集</a><span class="lay">layer 9</span></li><li><a href="def.convex-hull.html">凸包</a><span class="lay">layer 10</span></li><li><a href="def.star-shaped.html">星形集</a><span class="lay">layer 10</span></li><li><a href="prop.convex-finite-combinations.html">凸集的有限凸组合判据</a><span class="lay">layer 10</span></li><li><a href="prop.convex-hull-combinations.html">凸包的有限凸组合刻画</a><span class="lay">layer 11</span></li><li><a href="thm.convex-star-shaped-every-point.html">凸集在每一点处星形</a><span class="lay">layer 11</span></li><li><a href="thm.polarization.html">极化恒等式</a><span class="lay">layer 23</span></li><li><a href="def.hilbert-space.html">Hilbert 空间</a><span class="lay">layer 24</span></li><li><a href="def.orthonormal-set.html">完备标准正交族</a><span class="lay">layer 24</span></li><li><a href="thm.parallelogram-inner-product.html">平行四边形法则</a><span class="lay">layer 24</span></li><li><a href="def.partial-isometry.html">部分等距</a><span class="lay">layer 25</span></li><li><a href="def.unitary-operator.html">酉算子</a><span class="lay">layer 25</span></li><li><a href="prop.orthogonal-family-summation.html">正交族的可求和判据</a><span class="lay">layer 25</span></li><li><a href="thm.bessel-parseval.html">Bessel 与 Parseval</a><span class="lay">layer 25</span></li><li><a href="thm.hilbert-uniformly-convex.html">Hilbert 空间一致凸</a><span class="lay">layer 25</span></li><li><a href="thm.projection-convex.html">凸闭集的最近点</a><span class="lay">layer 25</span></li><li><a href="prop.unitary-partial.html">酉算子是部分等距</a><span class="lay">layer 26</span></li><li><a href="thm.projection-subspace.html">闭子空间的正交投影</a><span class="lay">layer 26</span></li><li><a href="thm.orthonormal-basis-exists.html">正交基存在</a><span class="lay">layer 27</span></li><li><a href="thm.riesz-hilbert.html">Riesz 表示定理（Hilbert 空间）</a><span class="lay">layer 27</span></li><li><a href="thm.adjoint-hilbert.html">Hilbert 空间上伴随的存在与范数</a><span class="lay">layer 28</span></li><li><a href="thm.lax-milgram.html">Lax–Milgram 定理</a><span class="lay">layer 28</span></li><li><a href="prop.partial-isometry-criteria.html">部分等距的等价判据</a><span class="lay">layer 29</span></li><li><a href="prop.unitary-criteria.html">酉算子的等价判据</a><span class="lay">layer 29</span></li><li><a href="thm.separable-hilbert-is-l2.html">Hilbert 空间的正交基坐标</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.convex-combination">在星图里打开「凸组合」</a>　·　
+      <a href="../browse/fa.hilbert.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.convex-combination.md">Markdown 原文</a>　·　
+      <a href="def.convex-combination.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.convex-combination</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

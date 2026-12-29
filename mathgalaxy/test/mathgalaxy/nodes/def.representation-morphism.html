@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>表示同态（Morphism of Representations） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 (V,θ) 、 (W,φ) 是 A 的表示。表示同态又称交织映射，是满足 h(θ(a)v)=φ(a)h(v) (a∈ A, v∈ V) 的 F -线性映射 h:V→ W 。写成作用记号就是 h(av)=ah(v) 。对群表示则要求 h(gv)=gh(v) 。表示间的双射交织映射称为表示同构。自交织映射组成的代… · English: Morphism of Representations">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.representation-morphism.html">
+<link rel="alternate" type="text/markdown" href="def.representation-morphism.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.representation-morphism.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.representation-morphism.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.representation-morphism.html">
+<link rel="alternate" hreflang="x-default" href="def.representation-morphism.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="表示同态（Morphism of Representations） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 (V,θ) 、 (W,φ) 是 A 的表示。表示同态又称交织映射，是满足 h(θ(a)v)=φ(a)h(v) (a∈ A, v∈ V) 的 F -线性映射 h:V→ W 。写成作用记号就是 h(av)=ah(v) 。对群表示则要求 h(gv)=gh(v) 。表示间的双射交织映射称为表示同构。自交织映射组成的代… · English: Morphism of Representations">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.representation-morphism.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.representation-morphism.html#concept","name":"表示同态","alternateName":"Morphism of Representations","description":"设 (V,θ) 、 (W,φ) 是 A 的表示。表示同态又称交织映射，是满足 h(θ(a)v)=φ(a)h(v) (a∈ A, v∈ V) 的 F -线性映射 h:V→ W 。写成作用记号就是 h(av)=ah(v) 。对群表示则要求 h(gv)=gh(v) 。表示间的双射交织映射称为表示同构。自交织映射组成的代…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.representation-morphism.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.representation-morphism","keywords":"表示论, 抽象代数"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"群与代数表示","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.representation.html"},{"@type":"ListItem","position":4,"name":"表示同态","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.representation-morphism.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.representation.html">群与代数表示</a><span class="sep">›</span><span aria-current="page">表示同态</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.representation-morphism.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>表示同态<span class="en" lang="en">Morphism of Representations</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.representation-morphism">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.representation-morphism.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 12</li><li>抽象代数</li><li>群与代数表示</li></ul>
+    <p class="idline"><code>def.representation-morphism</code> · 表示论 · 抽象代数</p>
+    <p class="aka"><span class="aka-k">又称</span>表示同态<span class="aka-s">·</span>intertwiner<span class="aka-s">·</span>缠结算子<span class="aka-s">·</span>A-线性映射</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$(V,\theta)$</span>、<span class="mx">$(W,\varphi)$</span> 是 <span class="mx">$A$</span> 的表示。<strong>表示同态</strong>又称<strong>交织映射</strong>，是满足</p><div class="mx mx-d">$$h(\theta(a)v)=\varphi(a)h(v)\qquad(a\in A,\ v\in V)$$</div><p>的 <span class="mx">$F$</span>-<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$h:V\to W$</span>。写成作用记号就是 <span class="mx">$h(av)=ah(v)$</span>。对<a class="pn-xlink" data-xlink="def.group-representation" href="def.group-representation.html" title="有限群表示">群表示</a>则要求 <span class="mx">$h(gv)=gh(v)$</span>。表示间的双射交织映射称为表示同构。自交织映射组成的代数记作 <span class="mx">$\operatorname{End}_A(V)$</span>，其乘法为复合。固定 <span class="mx">$A$</span> 后，以 <span class="mx">$A$</span> 的表示为对象、交织映射为态射，得到表示<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a> <span class="mx">$\mathrm{Rep}_A$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.linear-map.html">线性映射</a></section>
+<section class="sec notes"><h2>说明</h2><p>含幺表示与模同态的关系见 <a class="pn-xlink" data-xlink="prop.unital-representation-module" href="prop.unital-representation-module.html" title="含幺表示与左模的对应">含幺表示与左模的对应</a>。对不可约表示，非零交织映射见 <a class="pn-xlink" data-xlink="thm.schur-lemma" href="thm.schur-lemma.html" title="Schur 引理">Schur 引理</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$(V,\theta)$</span> and <span class="mx">$(W,\varphi)$</span> be representations of <span class="mx">$A$</span>. A <strong>representation homomorphism</strong>, also called an <strong>intertwining map</strong>, is a map satisfying</p><div class="mx mx-d">$$h(\theta(a)v)=\varphi(a)h(v)\qquad(a\in A,\ v\in V)$$</div><p>where the <a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.en.html" title="linear map">linear map</a> is over <span class="mx">$F$</span> and is denoted by <span class="mx">$h:V\to W$</span>. In action notation this reads <span class="mx">$h(av)=ah(v)$</span>. For <a class="pn-xlink" data-xlink="def.group-representation" href="def.group-representation.en.html" title="Group rep">group representations</a> the condition is <span class="mx">$h(gv)=gh(v)$</span>. A bijective intertwining map between representations is called an isomorphism of representations. The algebra of self-intertwining maps is denoted by <span class="mx">$\operatorname{End}_A(V)$</span>, with composition as multiplication. Fixing <span class="mx">$A$</span>, the representations of <span class="mx">$A$</span> as objects and intertwining maps as morphisms form the <a class="pn-xlink" data-xlink="def.category" href="def.category.en.html" title="category">category</a> of representations <span class="mx">$\mathrm{Rep}_A$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>For the relation between unital representations and module homomorphisms see <a class="pn-xlink" data-xlink="prop.unital-representation-module" href="prop.unital-representation-module.en.html" title="Correspondence between unital representations and left modules">Correspondence between unital representations and left modules</a>. For nonzero intertwining maps between irreducible representations see <a class="pn-xlink" data-xlink="thm.schur-lemma" href="thm.schur-lemma.en.html" title="Schur lemma">Schur lemma</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.tensor-representation-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.tensor-universal-property.html">张量积的万有性质</a> <span class="plus">+</span> <a href="def.g-module.html">群模</a> <span class="plus">+</span> <a href="def.tensor-representation.html">张量积表示</a> <span class="plus">+</span> <a href="def.functor.html">函子</a> <span class="arrow">⟹</span> <a href="prop.tensor-representation-construction.html">张量积表示的良定义与函子性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.tensor-representation-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">按双线性泛性质延拓并在纯张量上检验复合</div>
+<div data-conclusion="prop.tensor-representation-construction"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 为任意<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 为<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，<span class="mx">$(V,\rho),(W,\sigma)$</span> 是以 <span class="mx">$F$</span> 为系数的左<a class="pn-xlink" data-xlink="def.g-module" href="def.g-module.html" title="群模">群模</a>（允许任意维数，包括零空间）。对每个 <span class="mx">$g\in G$</span>，存在唯一<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx" data-mg-linked-tex="\tau(g):\href{def.tensor-product-vs.html}{V\otimes_F W}\to \href{def.tensor-product-vs.html}{V\otimes_F W}" data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;},{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;}]">$\tau(g):V\otimes_F W\to V\otimes_F W$</span> 满足 <span class="mx">$\tau(g)(v\otimes w)=\rho(g)v\otimes\sigma(g)w$</span>；它可逆，且 <span class="mx" data-mg-linked-tex="\tau:G\to\operatorname{GL}(\href{def.tensor-product-vs.html}{V\otimes_F W})" data-mg-part-links="[{&quot;href&quot;:&quot;def.tensor-product-vs.html&quot;,&quot;target&quot;:&quot;def.tensor-product-vs&quot;}]">$\tau:G\to\operatorname{GL}(V\otimes_F W)$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。若靶空间也带有同一群在 <span class="mx">$F$</span> 上的左群模结构，且 <span class="mx">$f:V\to V',q:W\to W'$</span> 是<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织映射</a>，则 <span class="mx">$f\otimes q$</span> 是<a class="pn-xlink" data-xlink="def.tensor-representation" href="def.tensor-representation.html" title="张量积表示">张量积表示</a>间的交织映射。此构造对两个变量组成<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">二元函子</a>。</p></div></div>
+  <div class="proof"><p>固定 <span class="mx">$g$</span>。映射 <span class="mx">$(v,w)\mapsto\rho(g)v\otimes\sigma(g)w$</span> 对两个变量分别线性；由<a class="pn-xlink" data-xlink="thm.tensor-universal-property" href="thm.tensor-universal-property.html" title="张量积的万有性质">张量积的万有性质</a>唯一延拓为<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a> <span class="mx">$\tau(g)$</span>。在<a class="pn-xlink" data-xlink="def.tensor-product-vs" href="def.tensor-product-vs.html" title="张量积（向量空间）">纯张量</a>上有 <span class="mx">$\tau(1)(v\otimes w)=v\otimes w$</span>，且</p><div class="mx mx-d">$$\tau(g)\tau(h)(v\otimes w)=\rho(gh)v\otimes\sigma(gh)w=\tau(gh)(v\otimes w).$$</div><p>纯张量张成张量积（亦可直接用泛性质的唯一性），故 <span class="mx">$\tau(1)=\operatorname{id}$</span> 且 <span class="mx">$\tau(g)\tau(h)=\tau(gh)$</span>。特别地，<span class="mx">$\tau(g^{-1})$</span> 是 <span class="mx">$\tau(g)$</span> 的双侧逆，故得到左<a class="pn-xlink" data-xlink="def.g-module" href="def.g-module.html" title="群模">群模结构</a>。</p><p>同理，由双线性映射 <span class="mx">$(v,w)\mapsto f(v)\otimes q(w)$</span> 唯一确定 <span class="mx">$f\otimes q$</span>。令 <span class="mx">$\tau'$</span> 为靶<a class="pn-xlink" data-xlink="def.tensor-representation" href="def.tensor-representation.html" title="张量积表示">张量积表示</a>的作用，由<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织条件</a>，</p><div class="mx mx-d">$$(f\otimes q)\tau(g)(v\otimes w)=f(\rho(g)v)\otimes q(\sigma(g)w)=\tau'(g)(f(v)\otimes q(w)).$$</div><p>再次利用纯张量张成，得到 <span class="mx">$(f\otimes q)\tau(g)=\tau'(g)(f\otimes q)$</span>。对零表示同样适用，公式给出零空间上的唯一线性算子，其恒等即零算子。</p><p>再对可复合交织映射 <span class="mx">$f':V'\to V'',q':W'\to W''$</span> 在纯张量上检验，有</p><div class="mx mx-d" data-mg-linked-tex="\href{def.functor.html}{\operatorname{id}_V\otimes\operatorname{id}_W=\operatorname{id}_{V\otimes W}},\qquad \href{def.functor.html}{(f'\otimes q')(f\otimes q)=(f'f)\otimes(q'q)}." data-mg-part-links="[{&quot;href&quot;:&quot;def.functor.html&quot;,&quot;target&quot;:&quot;def.functor&quot;},{&quot;href&quot;:&quot;def.functor.html&quot;,&quot;target&quot;:&quot;def.functor&quot;}]">$$\operatorname{id}_V\otimes\operatorname{id}_W=\operatorname{id}_{V\otimes W},\qquad (f'\otimes q')(f\otimes q)=(f'f)\otimes(q'q).$$</div><p>纯张量张成全空间，故等式对所有向量成立，所述构造确为<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">二元函子</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.direct-sum-representation-universal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.direct-sum-representation.html">表示的直和</a> <span class="arrow">⟹</span> <a href="prop.direct-sum-representation-universal.html">直和表示的泛性质</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.direct-sum-representation-universal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">利用有限支撑逐项延拓交织映射</div>
+<div data-conclusion="prop.direct-sum-representation-universal"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$(V_i)_{i\in I}$</span> 与 <span class="mx">$U$</span> 均为同一代数的表示，或均为同一群的表示。记 <span class="mx" data-mg-linked-tex="\iota_i:V_i\to\href{def.direct-sum-representation.html}{\bigoplus_j V_j}" data-mg-part-links="[{&quot;href&quot;:&quot;def.direct-sum-representation.html&quot;,&quot;target&quot;:&quot;def.direct-sum-representation&quot;}]">$\iota_i:V_i\to\bigoplus_j V_j$</span> 为<a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.html" title="表示的直和">分量嵌入</a>。给定一族<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织映射</a> <span class="mx">$f_i:V_i\to U$</span>，存在唯一的交织映射 <span class="mx" data-mg-linked-tex="f:\href{def.direct-sum-representation.html}{\bigoplus_i V_i}\to U" data-mg-part-links="[{&quot;href&quot;:&quot;def.direct-sum-representation.html&quot;,&quot;target&quot;:&quot;def.direct-sum-representation&quot;}]">$f:\bigoplus_i V_i\to U$</span> 使 <span class="mx">$f\iota_i=f_i$</span>。因此<a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.html" title="表示的直和">直和</a>连同分量嵌入是<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">表示范畴</a>中的<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">余积</a>。</p></div></div>
+  <div class="proof"><p>各<a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.html" title="表示的直和">分量嵌入</a>都<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织</a>，因为作用逐分量计算。每个向量 <span class="mx">$v=(v_i)$</span> 都等于有限和 <span class="mx">$\sum_i\iota_i(v_i)$</span>，所以<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>若满足指定限制，只能取</p><div class="mx mx-d">$$f(v)=\sum_i f_i(v_i).$$</div><p>这个和只有有限项非零。对两个向量取支撑的并，即可在同一个有限指标集内逐项使用线性，故 <span class="mx">$f$</span> 线性。对任一代数元素或群元素 <span class="mx">$a$</span>，</p><div class="mx mx-d">$$f(av)=\sum_i f_i(av_i)=\sum_i a f_i(v_i)=a f(v).$$</div><p>因此 <span class="mx">$f$</span> 交织，且代入 <span class="mx">$\iota_i(v_i)$</span> 就得到 <span class="mx">$f_i(v_i)$</span>。若 <span class="mx">$I$</span> 为空，上述空和给出从零表示出发的唯一映射。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.quotient-representation-construction">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.quotient-vs-construction.html">商空间运算与自然投影</a> <span class="plus">+</span> <a href="def.subrepresentation.html">子表示</a> <span class="plus">+</span> <a href="prop.unital-representation-module.html">含幺表示与左模的对应</a> <span class="plus">+</span> <a href="prop.quotient-module-construction.html">商模的运算与自然投影</a> <span class="arrow">⟹</span> <a href="prop.quotient-representation-construction.html">商表示的良定义与投影</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.quotient-representation-construction.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">利用子表示的不变性把作用传到陪集</div>
+<div data-conclusion="prop.quotient-representation-construction"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$W$</span> 是表示 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>。<a class="pn-xlink" data-xlink="def.quotient-representation" href="def.quotient-representation.html" title="商表示">商表示</a> <a class="pn-xlink" data-xlink="def.quotient-representation" href="def.quotient-representation.html" title="商表示"><span class="mx">$V/W$</span></a> 的作用良定义，<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">自然投影</a> <span class="mx" data-mg-linked-tex="\pi:V\to \href{def.quotient-representation.html}{V/W}" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-representation.html&quot;,&quot;target&quot;:&quot;def.quotient-representation&quot;}]">$\pi:V\to V/W$</span> 是满的<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织映射</a>，<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>为 <span class="mx">$W$</span>。若 <span class="mx">$f:V\to U$</span> 是交织映射且 <span class="mx">$f(W)=0$</span>，则存在唯一的交织映射 <span class="mx" data-mg-linked-tex="\bar f:\href{def.quotient-representation.html}{V/W}\to U" data-mg-part-links="[{&quot;href&quot;:&quot;def.quotient-representation.html&quot;,&quot;target&quot;:&quot;def.quotient-representation&quot;}]">$\bar f:V/W\to U$</span> 满足 <span class="mx">$\bar f\pi=f$</span>。对含幺代数表示，这一构造对应于<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a><a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">取商</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="prop.quotient-vs-construction" href="prop.quotient-vs-construction.html" title="商空间运算与自然投影">商空间的构造</a>，<span class="mx">$\pi(v)=v+W$</span> 是<a class="pn-xlink" data-xlink="def.kernel-image-vs" href="def.kernel-image-vs.html" title="线性映射的核">核</a>为 <span class="mx">$W$</span> 的满<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>。对任一作用算子 <span class="mx">$T$</span>，若 <span class="mx">$v-v'\in W$</span>，由<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">不变性</a>有 <span class="mx">$Tv-Tv'=T(v-v')\in W$</span>，所以 <span class="mx">$\bar T(v+W)=Tv+W$</span> 不依赖代表元。<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">陪集</a>运算给出 <span class="mx">$\bar T$</span> 的线性，且 <span class="mx">$\bar T\pi=\pi T$</span>，这正是<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织条件</a>。</p><p>在任意陪集上计算可得 <span class="mx">$\overline{S+T}=\bar S+\bar T$</span>、<span class="mx">$\overline{cT}=c\bar T$</span>、<span class="mx">$\overline{ST}=\bar S\bar T$</span>，恒等算子诱导恒等算子。于是代数作用仍线性且保乘法。对<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>，<span class="mx">$g^{-1}$</span> 诱导的算子就是 <span class="mx">$g$</span> 诱导的算子的逆，群乘法也保持。</p><p>若 <span class="mx">$f(W)=0$</span>，则 <span class="mx">$v-v'\in W$</span> 推出 <span class="mx">$f(v)=f(v')$</span>，故 <span class="mx">$\bar f(v+W)=f(v)$</span> 良定义。由陪集运算知它线性，由 <span class="mx">$\bar f(av+W)=f(av)=af(v)$</span> 知它<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">交织</a>，群表示同理。投影满射保证 <span class="mx">$\bar f$</span> 唯一。</p><p>若原代数表示含幺，单位元在商上仍作用为恒等。由<a class="pn-xlink" data-xlink="prop.unital-representation-module" href="prop.unital-representation-module.html" title="含幺表示与左模的对应">含幺表示与左模的对应</a>，<span class="mx">$W$</span> 是<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>，而<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">商模</a>的作用同样为 <span class="mx">$a(v+W)=av+W$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.algebra-character-laws">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a> <span class="plus">+</span> <a href="cor.idempotent-diagonal.html">幂等算子的对角形</a> <span class="plus">+</span> <a href="prop.quotient-representation-construction.html">商表示的良定义与投影</a> <span class="plus">+</span> <a href="thm.vsbasis.html">基扩充定理</a> <span class="plus">+</span> <a href="def.direct-sum-representation.html">表示的直和</a> <span class="arrow">⟹</span> <a href="prop.algebra-character-laws.html">代数特征标的同构不变性与可加性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.algebra-character-laws.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取适配子表示的基，再分别对角块求迹</div>
+<div data-conclusion="prop.algebra-character-laws"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 为有限维 <span class="mx">$A$</span>-表示，作用记为 <span class="mx">$\theta$</span>。<a class="pn-xlink" data-xlink="def.character" href="def.character.html" title="代数的特征标">特征标</a>是 <span class="mx">$A$</span> 上的线性函数，<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">同构表示</a>的特征标相同。对<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a> <span class="mx">$W$</span> 有</p><div class="mx mx-d" data-mg-linked-tex="\href{def.character.html}{\chi_V}=\href{def.character.html}{\chi_W}+\href{def.character.html}{\chi_{V/W}}." data-mg-part-links="[{&quot;href&quot;:&quot;def.character.html&quot;,&quot;target&quot;:&quot;def.character&quot;},{&quot;href&quot;:&quot;def.character.html&quot;,&quot;target&quot;:&quot;def.character&quot;},{&quot;href&quot;:&quot;def.character.html&quot;,&quot;target&quot;:&quot;def.character&quot;}]">$$\chi_V=\chi_W+\chi_{V/W}.$$</div><p>特别地，<a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.html" title="表示的直和">直和</a>的特征标等于各项特征标之和。<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">单位元</a>处有 <span class="mx" data-mg-linked-tex="\href{def.character.html}{\chi_V(1_A)}=\href{def.rank.html}{\operatorname{rank}(\theta(1_A))}\cdot1_F" data-mg-part-links="[{&quot;href&quot;:&quot;def.character.html&quot;,&quot;target&quot;:&quot;def.character&quot;},{&quot;href&quot;:&quot;def.rank.html&quot;,&quot;target&quot;:&quot;def.rank&quot;}]">$\chi_V(1_A)=\operatorname{rank}(\theta(1_A))\cdot1_F$</span>。</p></div></div>
+  <div class="proof"><p>作用映射和<a class="pn-xlink" data-xlink="def.trace" href="def.trace.html" title="迹">迹</a>都线性，故其复合线性。若 <span class="mx">$T:V\to U$</span> 是<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">表示同构</a>，则对每个 <span class="mx">$a$</span>，两作用<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">矩阵</a>以 <span class="mx">$T$</span> 共轭，由<a class="pn-xlink" data-xlink="prop.trace-basic" href="prop.trace-basic.html" title="迹的线性、循环性与相似不变性">迹的相似不变性</a>得特征标相同。</p><p>取 <span class="mx">$W$</span> 的<a class="pn-xlink" data-xlink="def.vs" href="def.vs.html" title="代数基">基</a>并扩充到 <span class="mx">$V$</span> 的基，新增向量的陪集构成<a class="pn-xlink" data-xlink="def.quotient-vs" href="def.quotient-vs.html" title="商空间">商空间</a>的基。因 <span class="mx">$W$</span> 稳定，<span class="mx">$\theta(a)$</span> 为<a class="pn-xlink" data-xlink="def.matrix" href="def.matrix.html" title="矩阵">分块上三角矩阵</a>。左上块是 <span class="mx">$W$</span> 上的作用，右下块是<a class="pn-xlink" data-xlink="def.quotient-representation" href="def.quotient-representation.html" title="商表示">商表示</a>的作用，沿对角线求和就得到公式。<a class="pn-xlink" data-xlink="def.direct-sum-representation" href="def.direct-sum-representation.html" title="表示的直和">直和</a>时取一个直和项为 <span class="mx">$W$</span>，商表示与剩余直和项的直和同构。有限维时非零项只有有限多个，逐项使用此式即得直和的可加性。</p><p>由保乘法得 <span class="mx">$\theta(1_A)^2=\theta(1_A)$</span>。由<a class="pn-xlink" data-xlink="cor.idempotent-diagonal" href="cor.idempotent-diagonal.html" title="幂等算子的对角形">幂等算子的对角形</a>，矩阵的非零对角元恰有<a class="pn-xlink" data-xlink="def.rank" href="def.rank.html" title="秩">秩</a>那么多个，且都为一。<a class="pn-xlink" data-xlink="def.algebra-representation" href="def.algebra-representation.html" title="代数的线性表示">含幺</a>时秩就是 <span class="mx">$\dim_F V$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.iso-factor">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.indecomposable-representation.html">不可分解表示</a> <span class="arrow">⟹</span> <a href="lem.iso-factorization.html">同构因子引理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.iso-factor.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由复合可逆分解中间表示</div>
+<div data-conclusion="lem.iso-factorization"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 是非零表示，<span class="mx">$W$</span> 是<a class="pn-xlink" data-xlink="def.indecomposable-representation" href="def.indecomposable-representation.html" title="不可分解表示">不可分解表示</a>，<span class="mx">$\alpha:W\to V$</span>、<span class="mx">$\beta:V\to W$</span> 是 <span class="mx">$A$</span>-<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">线性映射</a>，且 <span class="mx">$\alpha\circ\beta$</span> 是 <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.representation-morphism" href="def.representation-morphism.html" title="表示同态">自同构</a>。则 <span class="mx">$\alpha,\beta$</span> 是同构。</p></div></div>
+  <div class="proof"><p>令 <span class="mx">$U=\operatorname{im}\beta$</span>，<span class="mx">$K=\ker\alpha$</span>。对任意 <span class="mx">$w\in W$</span>，取 <span class="mx">$v=(\alpha\beta)^{-1}\alpha(w)$</span>，则 <span class="mx">$w-\beta(v)\in K$</span>。若 <span class="mx">$\beta(v)\in K$</span>，则 <span class="mx">$\alpha\beta(v)=0$</span>，由<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>性 <span class="mx">$v=0$</span>。所以 <span class="mx">$W=U\oplus K$</span>。两项都是<a class="pn-xlink" data-xlink="def.subrepresentation" href="def.subrepresentation.html" title="子表示">子表示</a>。因 <span class="mx">$V\ne0$</span> 且 <span class="mx">$\alpha\beta$</span> 可逆，<span class="mx">$U\ne0$</span>，<a class="pn-xlink" data-xlink="def.indecomposable-representation" href="def.indecomposable-representation.html" title="不可分解表示">不可分解性</a>迫使 <span class="mx">$K=0$</span>。故 <span class="mx">$\alpha$</span> 单射且 <span class="mx">$U=W$</span>，即 <span class="mx">$\beta$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。又因复合可逆，<span class="mx">$\alpha$</span> 满射且 <span class="mx">$\beta$</span> 单射。两者的逆仍交织，故二者都是同构。</p></div>
+  <div class="edge-note"><p>结论：<span class="mx">$V\ne0$</span>、<span class="mx">$W$</span> 不可分解，且 <span class="mx">$\alpha\beta$</span> 是 <span class="mx">$V$</span> 的自同构时，<span class="mx">$\alpha:W\to V$</span> 与 <span class="mx">$\beta:V\to W$</span> 都是同构。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.character-inner-product-hom">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.fixed-space-dimension.html">不动点维数与特征标</a> <span class="plus">+</span> <a href="prop.character-operations.html">特征标的运算</a> <span class="plus">+</span> <a href="prop.module-dual-tensor-hom.html">对偶张量到 Hom 的自然映射</a> <span class="plus">+</span> <a href="def.g-module.html">群模</a> <span class="plus">+</span> <a href="prop.projective-module-summand.html">投射模的直和项判据</a> <span class="plus">+</span> <a href="def.character-inner-product.html">特征标配对</a> <span class="arrow">⟹</span> <a href="prop.character-inner-product-hom.html">特征标配对与 Hom 维数</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.character-inner-product-hom.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在 Hom 空间上平均，取等变映射</div>
+<div data-conclusion="prop.character-inner-product-hom"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 是有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 为<a class="pn-xlink" data-xlink="def.field" href="def.field.html" title="域">域</a>，且 <span class="mx">$|G|\cdot1_F\ne0$</span>，<span class="mx">$V_1,V_2$</span> 是<a class="pn-xlink" data-xlink="def.group-representation" href="def.group-representation.html" title="有限群表示">有限维表示</a>，<a class="pn-xlink" data-xlink="def.group-character" href="def.group-character.html" title="群特征标">特征标</a>分别为 <span class="mx">$\chi_{V_1},\chi_{V_2}$</span>。则在 <span class="mx">$F$</span> 中</p><div class="mx mx-d" data-mg-linked-tex="\href{def.character-inner-product.html}{\langle\chi_{V_1},\chi_{V_2}\rangle}=\bigl(\dim_F\href{def.representation-morphism.html}{\operatorname{Hom}_G(V_1,V_2)}\bigr)\cdot1_F;" data-mg-part-links="[{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;},{&quot;href&quot;:&quot;def.representation-morphism.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;}]">$$\langle\chi_{V_1},\chi_{V_2}\rangle=\bigl(\dim_F\operatorname{Hom}_G(V_1,V_2)\bigr)\cdot1_F;$$</div><p><a class="pn-xlink" data-xlink="def.characteristic" href="def.characteristic.html" title="域的特征"><span class="mx">$\operatorname{char}F=0$</span></a> 时即 <span class="mx" data-mg-linked-tex="\href{def.character-inner-product.html}{\langle\chi_{V_1},\chi_{V_2}\rangle}=\dim_F\href{def.representation-morphism.html}{\operatorname{Hom}_G(V_1,V_2)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;},{&quot;href&quot;:&quot;def.representation-morphism.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;}]">$\langle\chi_{V_1},\chi_{V_2}\rangle=\dim_F\operatorname{Hom}_G(V_1,V_2)$</span>。</p></div></div>
+  <div class="proof"><p>在 <span class="mx">$W=\operatorname{Hom}_F(V_1,V_2)$</span> 上定义 <span class="mx">$(g\cdot T)(v)=gT(g^{-1}v)$</span>。单位元作用为恒等，且 <span class="mx">$g\cdot(h\cdot T)$</span> 在 <span class="mx">$v$</span> 处的值为 <span class="mx">$ghT(h^{-1}g^{-1}v)$</span>，故这是<a class="pn-xlink" data-xlink="def.g-module" href="def.g-module.html" title="群模">群作用</a>。<span class="mx">$g\cdot T=T$</span> 等价于对每个 <span class="mx">$v$</span> 有 <span class="mx">$T(gv)=gT(v)$</span>，所以 <span class="mx" data-mg-linked-tex="\href{def.invariant-functor.html}{W^G}=\href{def.representation-morphism.html}{\operatorname{Hom}_G(V_1,V_2)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.invariant-functor.html&quot;,&quot;target&quot;:&quot;def.invariant-functor&quot;},{&quot;href&quot;:&quot;def.representation-morphism.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;}]">$W^G=\operatorname{Hom}_G(V_1,V_2)$</span>。</p><p>域上有限维<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>是<a class="pn-xlink" data-xlink="def.free-module-standard" href="def.free-module-standard.html" title="标准自由模">有限自由模</a>，由<a class="pn-xlink" data-xlink="prop.projective-module-summand" href="prop.projective-module-summand.html" title="投射模的直和项判据">投射模的直和项判据</a>（取自身为自由模）可知它是<a class="pn-xlink" data-xlink="def.projective-object" href="def.projective-object.html" title="投射 / 内射对象">有限生成投射模</a>。因此可用<a class="pn-xlink" data-xlink="prop.module-dual-tensor-hom" href="prop.module-dual-tensor-hom.html" title="对偶张量到 Hom 的自然映射">对偶张量到 Hom 的自然同构</a>，<span class="mx">$\ell\otimes w$</span> 对应 <span class="mx">$v\mapsto\ell(v)w$</span>。将这个映射按 <span class="mx">$g$</span> 变换，得到 <span class="mx">$v\mapsto\ell(g^{-1}v)gw$</span>，正对应 <span class="mx">$(g\ell)\otimes(gw)$</span>。故这个同构保持群作用。由<a class="pn-xlink" data-xlink="prop.character-operations" href="prop.character-operations.html" title="特征标的运算">张量积与对偶的特征标公式</a>，</p><div class="mx mx-d">$$\chi_W(g)=\chi_{V_1}(g^{-1})\chi_{V_2}(g).$$</div><p>对 <span class="mx">$W$</span> 用<a class="pn-xlink" data-xlink="lem.fixed-space-dimension" href="lem.fixed-space-dimension.html" title="不动点维数与特征标">不动点维数引理</a>，并以 <span class="mx">$h=g^{-1}$</span> 换元，得到</p><div class="mx mx-d" data-mg-linked-tex="(\dim_F \href{def.invariant-functor.html}{W^G})\cdot1_F=\frac1{|G|}\sum_h\chi_{V_1}(h)\chi_{V_2}(h^{-1})=\href{def.character-inner-product.html}{\langle\chi_{V_1},\chi_{V_2}\rangle}." data-mg-part-links="[{&quot;href&quot;:&quot;def.invariant-functor.html&quot;,&quot;target&quot;:&quot;def.invariant-functor&quot;},{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;}]">$$(\dim_F W^G)\cdot1_F=\frac1{|G|}\sum_h\chi_{V_1}(h)\chi_{V_2}(h^{-1})=\langle\chi_{V_1},\chi_{V_2}\rangle.$$</div></div>
+  <div class="edge-note"><p>设 <span class="mx">$G$</span> 是有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>，<span class="mx">$F$</span> 为域，且 <span class="mx">$|G|\cdot1_F\ne0$</span>，<span class="mx">$V_1,V_2$</span> 是有限维表示，特征标分别为 <span class="mx">$\chi_{V_1},\chi_{V_2}$</span>。则在 <span class="mx">$F$</span> 中</p><div class="mx mx-d" data-mg-linked-tex="\href{def.character-inner-product.html}{\langle\chi_{V_1},\chi_{V_2}\rangle}=\bigl(\dim_F\href{def.representation-morphism.html}{\operatorname{Hom}_G(V_1,V_2)}\bigr)\cdot1_F;" data-mg-part-links="[{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;},{&quot;href&quot;:&quot;def.representation-morphism.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;}]">$$\langle\chi_{V_1},\chi_{V_2}\rangle=\bigl(\dim_F\operatorname{Hom}_G(V_1,V_2)\bigr)\cdot1_F;$$</div><p><span class="mx">$\operatorname{char}F=0$</span> 时即 <span class="mx" data-mg-linked-tex="\href{def.character-inner-product.html}{\langle\chi_{V_1},\chi_{V_2}\rangle}=\dim_F\href{def.representation-morphism.html}{\operatorname{Hom}_G(V_1,V_2)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.character-inner-product.html&quot;,&quot;target&quot;:&quot;def.character-inner-product&quot;},{&quot;href&quot;:&quot;def.representation-morphism.html&quot;,&quot;target&quot;:&quot;def.representation-morphism&quot;}]">$\langle\chi_{V_1},\chi_{V_2}\rangle=\dim_F\operatorname{Hom}_G(V_1,V_2)$</span>。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">16</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.21-07">
+  <div class="edge-line"><span class="edge-head"><a href="prop.group-algebra-representation.html">群表示与群代数的含幺表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对应保持交织映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-ind-intertwiner">
+  <div class="edge-line"><span class="edge-head"><a href="def.induction-restriction-representation.html">诱导表示与限制表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>作用在交织映射上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-frob-intertwiner">
+  <div class="edge-line"><span class="edge-head"><a href="prop.frobenius-reciprocity.html">Frobenius 互反性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两边 Hom 都是相应群的线性交织映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.21-intertwiner-to-tensor-construction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-representation-construction.html">张量积表示的良定义与函子性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个因子及张量积之间的映射均要求与<a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.html" title="群作用">群作用</a>相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dsum-rep-morphism">
+  <div class="edge-line"><span class="edge-head"><a href="prop.direct-sum-representation-universal.html">直和表示的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>给定的各分量映射和延拓后的映射都要求与作用相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.schur-scalar-morphism">
+  <div class="edge-line"><span class="edge-head"><a href="cor.schur-scalar.html">代数闭域上的 Schur 推论</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里考察的是与所有代数作用算子交换的线性自映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-rep-intertwiner">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-representation-construction.html">商表示的良定义与投影</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>投影与每个作用算子交换，因而是表示间的交织映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.representation-morphism-for-iso-factorization">
+  <div class="edge-line"><span class="edge-head"><a href="lem.iso-factorization.html">同构因子引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>互相反向的两个映射都必须与代数作用相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.representation-morphism-for-indecomposable-endomorphism">
+  <div class="edge-line"><span class="edge-head"><a href="cor.indecomposable-endomorphism.html">不可分解表示的自同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只考虑与表示作用交换的线性自映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.representation-morphism-for-fitting-decomposition">
+  <div class="edge-line"><span class="edge-head"><a href="prop.fitting-decomposition.html">Fitting 分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>反复复合的是保持代数作用的自映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.representation-morphism-for-burnside-surjectivity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.burnside-surjectivity.html">半单表示的双中心化子定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>与代数作用交换的算子正是表示的自同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.representation-morphism-for-character-inner-product-hom">
+  <div class="edge-line"><span class="edge-head"><a href="prop.character-inner-product-hom.html">特征标配对与 Hom 维数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等式右边计算所有等变<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>构成的空间的维数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.representation-morphism-for-algebra-character-laws">
+  <div class="edge-line"><span class="edge-head"><a href="prop.algebra-character-laws.html">代数特征标的同构不变性与可加性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示同构使每个代数元素对应的矩阵相似。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.representation-morphism-for-unital-representation-module">
+  <div class="edge-line"><span class="edge-head"><a href="prop.unital-representation-module.html">含幺表示与左模的对应</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>等变映射恰好是对应的<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.intertwiner-for-determination">
+  <div class="edge-line"><span class="edge-head"><a href="cor.group-character-determines.html">群特征标决定表示</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示同构要求存在线性双射，且它与每个群元素的作用相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.schur-rmorph">
+  <div class="edge-line"><span class="edge-head"><a href="thm.schur-lemma.html">Schur 引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论陈述的是表示之间的同态</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.intertwiner-category">
+  <div class="edge-line"><span class="edge-head"><a href="def.category.html">范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>固定代数后，把表示作为对象，交织映射作为态射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.intertwiner-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-representation.html">有限群表示</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在群表示之间，交织映射要与每个群元素的作用相容。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.rmorph-arep">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebra-representation.html">代数的线性表示</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同态的定义域与靶都是表示</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.rmorph-linear">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-map.html">线性映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示同态（intertwiner）首先是<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a></p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>P. Etingof et al., Introduction to representation theory, arXiv:0901.0827v5, Definition 1.13, p. 8（含幺表示）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.group-representation.html">有限群表示</a><span class="lay">layer 11</span></li><li><a href="def.character.html">代数的特征标</a><span class="lay">layer 12</span></li><li><a href="def.dual-representation.html">对偶表示</a><span class="lay">layer 12</span></li><li><a href="def.subrepresentation.html">子表示</a><span class="lay">layer 12</span></li><li><a href="def.tensor-representation.html">张量积表示</a><span class="lay">layer 12</span></li><li><a href="def.direct-sum-representation.html">表示的直和</a><span class="lay">layer 13</span></li><li><a href="def.irreducible-representation.html">不可约表示</a><span class="lay">layer 13</span></li><li><a href="def.semisimple-representation.html">半单表示</a><span class="lay">layer 14</span></li><li><a href="ex.regular-representation.html">正则表示</a><span class="lay">layer 14</span></li><li><a href="prop.direct-sum-representation-universal.html">直和表示的泛性质</a><span class="lay">layer 14</span></li><li><a href="prop.group-algebra-representation.html">群表示与群代数的含幺表示</a><span class="lay">layer 15</span></li><li><a href="thm.semisimple-characterizations.html">半单表示的等价刻画</a><span class="lay">layer 15</span></li><li><a href="def.quotient-representation.html">商表示</a><span class="lay">layer 16</span></li><li><a href="def.exterior-power-representation.html">外平方表示</a><span class="lay">layer 17</span></li><li><a href="def.symmetric-power-representation.html">对称平方表示</a><span class="lay">layer 17</span></li><li><a href="def.induction-restriction-representation.html">诱导表示与限制表示</a><span class="lay">layer 18</span></li><li><a href="prop.quotient-representation-construction.html">商表示的良定义与投影</a><span class="lay">layer 22</span></li><li><a href="prop.frobenius-reciprocity.html">Frobenius 互反性</a><span class="lay">layer 23</span></li><li><a href="prop.semisimple-subquotient.html">半单表示的子与商</a><span class="lay">layer 23</span></li><li><a href="thm.maschke.html">Maschke 定理</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-representation-construction.html">张量积表示的良定义与函子性</a><span class="lay">layer 24</span></li><li><a href="cor.group-algebra-wedderburn.html">群代数的 Wedderburn 分解</a><span class="lay">layer 25</span></li><li><a href="cor.regular-character-decomposition.html">正则特征标的分解</a><span class="lay">layer 26</span></li><li><a href="thm.four-dimensional-division-quaternion.html">四维中心除代数是四元数代数</a><span class="lay">layer 26</span></li><li><a href="prop.algebra-character-laws.html">代数特征标的同构不变性与可加性</a><span class="lay">layer 31</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.representation-morphism">在星图里打开「表示同态」</a>　·　
+      <a href="../browse/algebra.representation.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.representation-morphism.md">Markdown 原文</a>　·　
+      <a href="def.representation-morphism.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.representation-morphism</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

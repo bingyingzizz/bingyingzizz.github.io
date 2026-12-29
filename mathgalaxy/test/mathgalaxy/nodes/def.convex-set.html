@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>凸集：包含任意两点之间的整条线段（convex set） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 V 是实向量空间， C ⊆ V 。称 C 为凸集，若对任意 x, y ∈ C 、 t ∈ [0,1] ， (1-t)x + ty ∈ C. 等价地： C 包含任意两点之间的整条线段。 · English: convex set">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-set.html">
+<link rel="alternate" type="text/markdown" href="def.convex-set.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.convex-set.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.convex-set.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.convex-set.html">
+<link rel="alternate" hreflang="x-default" href="def.convex-set.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="凸集：包含任意两点之间的整条线段（convex set） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 V 是实向量空间， C ⊆ V 。称 C 为凸集，若对任意 x, y ∈ C 、 t ∈ [0,1] ， (1-t)x + ty ∈ C. 等价地： C 包含任意两点之间的整条线段。 · English: convex set">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-set.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#2C7FA8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-set.html#concept","name":"凸集","alternateName":"convex set","description":"设 V 是实向量空间， C ⊆ V 。称 C 为凸集，若对任意 x, y ∈ C 、 t ∈ [0,1] ， (1-t)x + ty ∈ C. 等价地： C 包含任意两点之间的整条线段。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-set.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.convex-set","keywords":"泛函分析, 凸集, 凸组合"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"泛函分析","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis"},{"@type":"ListItem","position":3,"name":"Hilbert 空间","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html"},{"@type":"ListItem","position":4,"name":"凸集","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convex-set.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#2C7FA8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#functional-analysis">泛函分析</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/fa.hilbert.html">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">凸集</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.convex-set.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>凸集<span class="en" lang="en">convex set</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.convex-set">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.convex-set.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">凸集：包含任意两点之间的整条线段</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 9</li><li>泛函分析</li><li>Hilbert 空间</li></ul>
+    <p class="idline"><code>def.convex-set</code> · 泛函分析 · 凸集 · 凸组合</p>
+    <p class="aka"><span class="aka-k">又称</span>凸集</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$V$</span> 是实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$C \subseteq V$</span>。称 <span class="mx">$C$</span> 为<strong>凸集</strong>，若对任意 <span class="mx">$x, y \in C$</span>、<span class="mx">$t \in [0,1]$</span>，</p><div class="mx mx-d">$$(1-t)x + ty \in C.$$</div><p>等价地：<span class="mx">$C$</span> 包含任意两点之间的整条线段。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="thm.convex-star-shaped-every-point.html">凸集在每一点处星形</a> · <a href="prop.convex-finite-combinations.html">凸集的有限凸组合判据</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>也满足这个条件。线段上的点恰好是两个端点的<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>。任意有限个点的情形见 <a class="pn-xlink" data-xlink="prop.convex-finite-combinations" href="prop.convex-finite-combinations.html" title="凸集的有限凸组合判据">凸集的有限凸组合判据</a>。</p><p>凸性只涉及加法与<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>乘法。<a class="pn-xlink" data-xlink="def.hilbert-space" href="def.hilbert-space.html" title="Hilbert 空间">Hilbert 空间</a>里的最近点问题还要考虑<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭性</a>，见 <a class="pn-xlink" data-xlink="thm.projection-convex" href="thm.projection-convex.html" title="凸闭集的最近点">凸闭集的最近点</a>。例如 <span class="mx">$(0,1)$</span> 是凸集，却没有离 <span class="mx">$0$</span> 最近的点。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$V$</span> be a real <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> and <span class="mx">$C \subseteq V$</span>. The set <span class="mx">$C$</span> is <strong>convex</strong> if for every <span class="mx">$x, y \in C$</span> and <span class="mx">$t \in [0,1]$</span>,</p><div class="mx mx-d">$$(1-t)x + ty \in C.$$</div><p>Equivalently, <span class="mx">$C$</span> contains the entire line segment joining any two of its points.</p><h3>Notes <span class="abs-state">reviewed</span></h3><p>The <a class="pn-xlink" data-xlink="def.empty" href="def.empty.en.html" title="empty set">empty set</a> also satisfies this condition. The points on a segment are precisely the convex combinations of its two endpoints. For the case of any finite number of points, see <a class="pn-xlink" data-xlink="prop.convex-finite-combinations" href="prop.convex-finite-combinations.en.html" title="Finite convex combination criterion">Finite convex combination criterion</a>.</p><p>Convexity uses only addition and multiplication by real scalars. For nearest points in a Hilbert space, closedness also matters, as in <a class="pn-xlink" data-xlink="thm.projection-convex" href="thm.projection-convex.en.html" title="nearest point in a closed convex set">nearest point in a closed convex set</a>. For example, <span class="mx">$(0,1)$</span> is convex but has no point nearest to <span class="mx">$0$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.convex-star-shaped-every-point">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.star-shaped-at-point.html">关于一点的星形集</a> <span class="plus">+</span> <a href="def.star-shaped.html">星形集</a> <span class="arrow">⟹</span> <a href="thm.convex-star-shaped-every-point.html">凸集在每一点处星形</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.convex-star-shaped-every-point.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">凸集在每一点处星形</div>
+<div data-conclusion="thm.convex-star-shaped-every-point"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$V$</span> 是实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>，<span class="mx">$C \subseteq V$</span> 是<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a>。则对每个 <span class="mx">$x_{0} \in C$</span>，<span class="mx">$C$</span> 关于 <span class="mx">$x_{0}$</span> <a class="pn-xlink" data-xlink="def.star-shaped-at-point" href="def.star-shaped-at-point.html" title="关于一点的星形集">星形</a>。</p><p>特别地，非空凸集是<a class="pn-xlink" data-xlink="def.star-shaped" href="def.star-shaped.html" title="星形集">星形集</a>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$C$</span> 凸、<span class="mx">$x_{0} \in C$</span>。任取 <span class="mx">$y \in C$</span> 与 <span class="mx">$t \in [0,1]$</span>，由<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸性</a> <span class="mx">$(1-t)x_{0}+ty \in C$</span>；这正是关于 <span class="mx">$x_{0}$</span> <a class="pn-xlink" data-xlink="def.star-shaped-at-point" href="def.star-shaped-at-point.html" title="关于一点的星形集">星形</a>的定义，故每个 <span class="mx">$x_{0} \in C$</span> 都是星点。若 <span class="mx">$C$</span> 非空，就能取到这样的点，故 <span class="mx">$C$</span> 是<a class="pn-xlink" data-xlink="def.star-shaped" href="def.star-shaped.html" title="星形集">星形集</a>。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.convex-finite-combinations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.convex-combination.html">凸组合</a> <span class="arrow">⟹</span> <a href="prop.convex-finite-combinations.html">凸集的有限凸组合判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.convex-finite-combinations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">分离最后一项，对其余权重归一化</div>
+<div data-conclusion="prop.convex-finite-combinations"><strong>结论</strong><div lang="zh-CN"><p>实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a> <span class="mx">$C$</span> 是<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a>，当且仅当 <span class="mx">$C$</span> 中任意有限个点的每个<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>都属于 <span class="mx">$C$</span>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$C$</span> 凸。对<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>的项数 <span class="mx">$n$</span> 归纳。只有一项时，权重必为一。设结论对 <span class="mx">$n-1$</span> 项成立，取 <span class="mx">$x_1,\ldots,x_n\in C$</span> 及非负实权重 <span class="mx">$\lambda_i$</span>，其和为一。记 <span class="mx">$t=\lambda_n$</span>。</p><p>若 <span class="mx">$t=1$</span>，其余权重全为零，所得点是 <span class="mx">$x_n$</span>。若 <span class="mx">$t&lt;1$</span>，前 <span class="mx">$n-1$</span> 个权重之和为 <span class="mx">$1-t&gt;0$</span>，所以由归纳假设有</p><div class="mx mx-d">$$y=\sum_{i=1}^{n-1}\frac{\lambda_i}{1-t}x_i\in C.$$</div><p>原来的点是 <span class="mx">$(1-t)y+tx_n$</span>，由<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸性</a>仍在 <span class="mx">$C$</span> 中。</p><p>反过来，对任意 <span class="mx">$x,y\in C$</span> 取权重 <span class="mx">$1-t,t$</span>，其中 <span class="mx">$0\le t\le1$</span>。两项凸组合都在 <span class="mx">$C$</span> 中，故 <span class="mx">$C$</span> 凸。若 <span class="mx">$C$</span> 为空，两侧的全称条件都成立。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.convex-hull-combinations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.convex-hull.html">凸包</a> <span class="plus">+</span> <a href="prop.convex-finite-combinations.html">凸集的有限凸组合判据</a> <span class="arrow">⟹</span> <a href="prop.convex-hull-combinations.html">凸包的有限凸组合刻画</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.convex-hull-combinations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">拼接两组权重，再用凸集的封闭性</div>
+<div data-conclusion="prop.convex-hull-combinations"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$S$</span> 是实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。<a class="pn-xlink" data-xlink="def.convex-hull" href="def.convex-hull.html" title="凸包"><span class="mx">$\operatorname{conv}(S)$</span></a> 是包含 <span class="mx">$S$</span> 的最小<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a>，恰由 <span class="mx">$S$</span> 中的点的全体有限<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>组成。特别地，<span class="mx">$\operatorname{conv}(\emptyset)=\emptyset$</span>。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$D$</span> 为 <span class="mx">$S$</span> 中的点的全体有限<a class="pn-xlink" data-xlink="def.convex-combination" href="def.convex-combination.html" title="凸组合">凸组合</a>构成的集合。单项权重取一就得到 <span class="mx">$S\subseteq D$</span>。由 <a class="pn-xlink" data-xlink="prop.convex-finite-combinations" href="prop.convex-finite-combinations.html" title="凸集的有限凸组合判据">凸集的有限凸组合判据</a>，每个包含 <span class="mx">$S$</span> 的<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a>都包含 <span class="mx">$D$</span>，取交得到 <a class="pn-xlink" data-xlink="def.convex-hull" href="def.convex-hull.html" title="凸包"><span class="mx">$D\subseteq\operatorname{conv}(S)$</span></a>。</p><p>任取 <span class="mx">$u,v\in D$</span>，分别用权重 <span class="mx">$(\lambda_i)$</span> 和 <span class="mx">$(\mu_j)$</span> 表示。对 <span class="mx">$0\le t\le1$</span>，将两列点依次排在一起，赋予权重 <span class="mx">$(1-t)\lambda_i$</span> 和 <span class="mx">$t\mu_j$</span>。它们非负，总和为 <span class="mx">$(1-t)+t=1$</span>，所给的点就是 <span class="mx">$(1-t)u+tv$</span>。于是 <span class="mx">$D$</span> 凸。</p><p>因此 <span class="mx">$D$</span> 本身参加定义<a class="pn-xlink" data-xlink="def.convex-hull" href="def.convex-hull.html" title="凸包">凸包</a>的交，故 <span class="mx">$\operatorname{conv}(S)\subseteq D$</span>。两者相等，且这是包含 <span class="mx">$S$</span> 的最小凸集。若 <span class="mx">$S$</span> 为空，就取不到任何非空有限列，故 <span class="mx">$D$</span> 也为空。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fa-norm-metric">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="plus">+</span> <a href="def.metric-space.html">距离空间</a> <span class="arrow">⟹</span> <a href="prop.norm-induces-metric.html">范数诱导的距离</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.fa-norm-metric.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用差向量定义距离，再由原点距离恢复范数</div>
+<div data-conclusion="prop.norm-induces-metric"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E$</span> 是实或复<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范空间</a>，令 <span class="mx">$d(x,y)=\|x-y\|$</span>。这是一个平移不变且绝对齐次的距离，即</p><div class="mx mx-d">$$d(x+z,y+z)=d(x,y),\qquad d(\lambda x,\lambda y)=|\lambda|d(x,y).$$</div><p>它的<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">开球</a>、闭球都是<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a>。</p><p>反之，实或复<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>上的距离只要平移不变且绝对齐次，便由唯一的<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a> <span class="mx">$\|x\|=d(x,0)$</span> 诱导。</p></div></div>
+  <div class="proof"><p>正定性给出 <span class="mx">$d(x,y)=0\iff x=y$</span>。因 <span class="mx">$\|-v\|=\|v\|$</span>，距离对称。将 <span class="mx">$x-z=(x-y)+(y-z)$</span> 代入<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数三角不等式</a>得到<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离三角不等式</a>。平移不改变差，数乘则使差的<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>乘以标量的模。</p><p>对任意 <span class="mx">$t\in[0,1]$</span>，</p><div class="mx mx-d">$$\|(1-t)u+tv-x\|\le(1-t)\|u-x\|+t\|v-x\|.$$</div><p>若两点到 <span class="mx">$x$</span> 的距离都小于 <span class="mx">$r$</span>，右端也小于 <span class="mx">$r$</span>。把严格不等式改为不超过 <span class="mx">$r$</span>，就得到闭球的情形。这正是<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸性</a>的两点条件。</p><p>反过来，令 <span class="mx">$p(x)=d(x,0)$</span>。<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离公理</a>给出正定性，距离的齐次性给出 <a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数"><span class="mx">$p(\lambda x)=|\lambda|p(x)$</span></a>。由三角不等式和平移不变性，</p><div class="mx mx-d">$$p(x+y)\le d(x+y,y)+d(y,0)=p(x)+p(y).$$</div><p>故 <span class="mx">$p$</span> 是范数，且 <span class="mx">$d(x,y)=d(x-y,0)=p(x-y)$</span>。任何诱导该距离的范数在 <span class="mx">$x$</span> 上都必须等于 <span class="mx">$d(x,0)$</span>，故唯一。</p></div>
+  <div class="edge-note"><p>反向只用平移不变性与绝对齐次性，球凸无须另加。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.polygon-diagonal">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.jordan-curve.html">Jordan 曲线</a> <span class="arrow">⟹</span> <a href="lem.polygon-diagonal.html">简单多边形的对角线</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.polygon-diagonal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取最低顶点，看三角形 <span class="mx">$vab$</span> 内部的顶点，选离 <span class="mx">$ab$</span> 最远者</div>
+<div data-conclusion="lem.polygon-diagonal"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$P=v_0v_1\cdots v_{n-1}$</span> 是<a class="pn-xlink" data-xlink="def.jordan-curve" href="def.jordan-curve.html" title="Jordan 曲线">简单闭多边形</a>。选取坐标使各顶点高度互异。对不在 <span class="mx">$P$</span> 上且高度不同于各顶点的点，向左作水平射线，记与 <span class="mx">$P$</span> 的交点数模 <span class="mx">$2$</span> 为 <span class="mx">$\Phi$</span>。在其余补集点以邻近高度的值延拓。令 <span class="mx">$K=P\cup\{\Phi=1\}$</span>。</p><p>若 <span class="mx">$n\ge4$</span>，则存在两个不相邻顶点 <span class="mx">$v_i,v_j$</span>，使闭线段 <span class="mx">$[v_i,v_j]$</span> 与 <span class="mx">$P$</span> 的交恰为两个端点，且开线段 <span class="mx">$(v_i,v_j)$</span> 位于 <a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部"><span class="mx">$\operatorname{int}K$</span></a>。称这样的线段为内对角线。</p></div></div>
+  <div class="proof"><p><strong>约定。</strong> <span class="mx">$P=v_0\cdots v_{n-1}$</span>（<span class="mx">$n\ge4$</span>）是<a class="pn-xlink" data-xlink="def.jordan-curve" href="def.jordan-curve.html" title="Jordan 曲线">简单闭多边形</a>，<span class="mx">$K=P\cup\{\Phi=1\}$</span> 由射线交点的奇偶性定义，不用 Jordan 曲线定理，<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部"><span class="mx">$\operatorname{int}K$</span></a> 为其<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部">内部</a>。对角线指连接不相邻顶点、开线段落在 <span class="mx">$\operatorname{int}K$</span> 内且与 <span class="mx">$P$</span> 只交于端点的线段。</p><p><strong>基本事实（来自内部的奇偶定义）。</strong> 先旋转坐标轴使所有顶点高度互异。对边界外的点，在非顶点高度数水平向左射线与各边的交点，奇数表示内部。这个奇偶值就是 <span class="mx">$\Phi$</span>，它在边界之外局部不变：经过顶点高度时，若顶点在射线左方，则两条邻边贡献从零变二、从二变零或始终为一；若在右方则无影响。故在顶点高度也由邻近高度一致确定，且跨过边的内点时奇偶翻转。于是 <span class="mx">$\{\Phi=1\}$</span> 与 <span class="mx">$\{\Phi=0\}$</span> 都开，前者包含于 <span class="mx">$\operatorname{int}K$</span>，后者是 <span class="mx">$K$</span> 的补集。因此 (F1) 若<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a> <span class="mx">$C$</span> 与 <span class="mx">$P$</span> 不交，则 <span class="mx">$C\subseteq\operatorname{int}K$</span> 或 <span class="mx">$C\cap K=\emptyset$</span>，因为 <span class="mx">$\Phi$</span> 沿 <span class="mx">$C$</span> 中任意两点之间的线段局部不变，故为常值。(F2) 在唯一的最低顶点 <span class="mx">$v$</span> 处，内角小于 <span class="mx">$\pi$</span>，且 <span class="mx">$v$</span> 附近位于邻边 <span class="mx">$va,vb$</span> 所夹角内的点属于 <span class="mx">$\operatorname{int}K$</span>：在略高于最低点的水平线上只有两条邻边与之相交，二交点之间正是奇数区域。</p><p><strong>情形 1：闭三角形 <span class="mx">$vab$</span> 中除 <span class="mx">$v,a,b$</span> 外没有顶点。</strong> 开三角形 <span class="mx">$\Delta$</span> 内没有 <span class="mx">$P$</span> 的点：除两条侧边外，若一条边遇到开三角形，取它与闭三角形交出的线段。线段两端只能在底边 <span class="mx">$[a,b]$</span> 上，因为内部无顶点，而两条侧边只允许在 <span class="mx">$a,b$</span> 处接触。于是整段都在底边上，矛盾。开三角形 <span class="mx">$\Delta$</span> 是凸集，由 (F1)、(F2)，<span class="mx">$\Delta\subseteq\operatorname{int}K$</span>。若一条边遇到 <span class="mx">$(a,b)$</span>，横穿会进入开三角形，沿底边重合则要么在 <span class="mx">$(a,b)$</span> 有端点，要么包含整个底边。前者与假设矛盾，后者由简单性迫使 <span class="mx">$a,b$</span> 相邻，与 <span class="mx">$n\ge4$</span> 矛盾。所以 <span class="mx">$(a,b)$</span> 上每一点都不在 <span class="mx">$P$</span> 上，又是 <span class="mx">$\Delta$</span> 中点列的极限，由 <span class="mx">$\Phi$</span> 局部不变，该点处仍有 <span class="mx">$\Phi=1$</span>，故属于 <span class="mx">$\operatorname{int}K$</span>。<span class="mx">$n\ge4$</span> 保证 <span class="mx">$a,b$</span> 不相邻（否则 <span class="mx">$P$</span> 是三角形）。所以 <span class="mx">$ab$</span> 是对角线。</p><p><strong>情形 2：闭三角形 <span class="mx">$vab$</span> 中除 <span class="mx">$v,a,b$</span> 外有顶点。</strong> 在这些顶点中取到直线 <span class="mx">$ab$</span> 距离最大者 <span class="mx">$w$</span>。设 <span class="mx">$T_w$</span> 为以 <span class="mx">$v$</span> 为顶点、以过 <span class="mx">$w$</span> 且平行于 <span class="mx">$ab$</span> 的线段为底的三角形（顶点 <span class="mx">$v$</span>，底边端点在 <span class="mx">$va,vb$</span> 上）。</p><p><span class="mx">$T_w$</span> 的开内部不含 <span class="mx">$P$</span> 的点：<span class="mx">$T_w$</span> 内部不含顶点（除 <span class="mx">$v$</span> 外，比 <span class="mx">$w$</span> 离 <span class="mx">$ab$</span> 更远的顶点不在 <span class="mx">$\triangle vab$</span> 内）；一条边进入 <span class="mx">$T_w$</span> 内部，只能穿过底边（侧边是 <span class="mx">$va,vb$</span> 的一部分，不能穿过），而直线段穿入后无法再从底边穿出，必须在内部有端点，矛盾；若边沿底边所在直线，则不进入内部。所以 <span class="mx">$T_w$</span> 的开内部是与 <span class="mx">$P$</span> 不交的凸集，由 (F1)、(F2) 属于 <span class="mx">$\operatorname{int}K$</span>。</p><p>开线段 <span class="mx">$(v,w)$</span> 位于 <span class="mx">$T_w$</span> 的开内部（<span class="mx">$w$</span> 在底边上，不是底边端点：底边端点在 <span class="mx">$va,vb$</span> 上，那里没有顶点，因为边 <span class="mx">$va,vb$</span> 的内部不含顶点），故 <span class="mx">$(v,w)\subseteq\operatorname{int}K$</span>，与 <span class="mx">$P$</span> 只交于端点。<span class="mx">$w\ne a,b$</span> 且 <span class="mx">$v$</span> 的邻居只有 <span class="mx">$a,b$</span>，所以 <span class="mx">$v,w$</span> 不相邻，<span class="mx">$vw$</span> 是对角线。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.projection-convex">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.hilbert-space.html">Hilbert 空间</a> <span class="plus">+</span> <a href="ax.choice.html">选择公理</a> <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="def.inner-product.html">内积</a> <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="plus">+</span> <a href="thm.cauchy-schwarz.html">Cauchy–Schwarz 不等式</a> <span class="plus">+</span> <a href="thm.parallelogram-inner-product.html">平行四边形法则</a> <span class="plus">+</span> <a href="def.sup-inf.html">确界</a> <span class="arrow">⟹</span> <a href="thm.projection-convex.html">凸闭集的最近点</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">9 前提</span><a class="edge-perma" href="../proofs/imp.projection-convex.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">平行四边形法则与变分不等式 <span class="mx">$\implies$</span> 凸闭集投影</div>
+<div data-conclusion="thm.projection-convex"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$H$</span> 是 <a class="pn-xlink" data-xlink="def.hilbert-space" href="def.hilbert-space.html" title="Hilbert 空间">Hilbert 空间</a>，<span class="mx">$C \subseteq H$</span> 非空、<strong><a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸</a></strong>、<strong><a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭</a></strong>。则</p><ol><li value="1">每个 <span class="mx">$x \in H$</span> 有<strong>唯一</strong>的 <span class="mx">$y = P_C(x) \in C$</span> 使 <span class="mx">$\|x - y\| = d(x, C)$</span>；</li><li value="2">对 <span class="mx">$y\in H$</span>：<span class="mx">$y = P_C(x)$</span> <span class="mx">$\iff$</span> <span class="mx">$y\in C$</span> 且 <span class="mx">$\operatorname{Re}\langle x - y, z - y\rangle \le 0$</span> 对一切 <span class="mx">$z \in C$</span>；</li><li value="3"><span class="mx">$\|P_C(x) - P_C(x')\| \le \|x - x'\|$</span>（非扩张）；</li><li value="4"><span class="mx">$P_C \circ P_C = P_C$</span>。</li></ol></div></div>
+  <div class="proof"><p>记 <span class="mx">$d=d(x,C)$</span>。</p><p><strong>(1) 存在与唯一。</strong> 对每个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>，因 <span class="mx">$d$</span> 是所有<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a> <span class="mx">$\|x-z\|$</span>（<span class="mx">$z\in C$</span>）的<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">下确界</a>，而 <span class="mx">$\sqrt{d^2+1/n}&gt;d$</span>，故存在到 <span class="mx">$x$</span> 的距离小于该数的点。由<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>逐项选取 <span class="mx">$y_n\in C$</span> 使 <span class="mx">$\|x-y_n\|^2\le d^2+1/n$</span>。<span class="mx">$\tfrac{y_n+y_m}2\in C$</span>，由 <a class="pn-xlink" data-xlink="thm.parallelogram-inner-product" href="thm.parallelogram-inner-product.html" title="平行四边形法则">平行四边形法则</a> 的正向结论，即<a class="pn-xlink" data-xlink="thm.parallelogram-inner-product" href="thm.parallelogram-inner-product.html" title="平行四边形法则">平行四边形法则</a></p><div class="mx mx-d">$$\|y_n - y_m\|^2 = 2\|x - y_n\|^2 + 2\|x - y_m\|^2 - 4\Bigl\| x - \tfrac{y_n + y_m}{2} \Bigr\|^2 \le \frac2n+\frac2m .$$</div><p>故 <span class="mx">$(y_n)$</span> 是 <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="def.metric-cauchy-sequence.html" title="度量 Cauchy 列">Cauchy 列</a>；<span class="mx">$H$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>给出极限 <span class="mx">$y$</span>，<span class="mx">$C$</span> 闭给出 <span class="mx">$y\in C$</span>，由<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">三角不等式</a>，<span class="mx">$|\|x-y_n\|-\|x-y\||\le\|y_n-y\|$</span>，故 <span class="mx">$\|x-y\|=d$</span>。若 <span class="mx">$y,y'$</span> 都是最近点，同一恒等式给出 <span class="mx">$\|y-y'\|^2\le 4d^2-4d^2=0$</span>。</p><p><strong>(2) 变分刻画。</strong> 设 <span class="mx">$y=P_C(x)$</span>，则 <span class="mx">$y\in C$</span>。对 <span class="mx">$z\in C$</span>、<span class="mx">$t\in(0,1]$</span>，<span class="mx">$y+t(z-y)\in C$</span>，故</p><div class="mx mx-d">$$d^2\le\|x-y-t(z-y)\|^2=d^2-2t\operatorname{Re}\langle x-y,z-y\rangle+t^2\|z-y\|^2 .$$</div><p>除以 <span class="mx">$t&gt;0$</span> 得 <span class="mx">$2\operatorname{Re}\langle x-y,z-y\rangle\le t\|z-y\|^2$</span>，令 <span class="mx">$t\to0^+$</span>。反之设 <span class="mx">$y\in C$</span> 满足不等式，则对 <span class="mx">$z\in C$</span></p><div class="mx mx-d">$$\|x-z\|^2=\|x-y\|^2-2\operatorname{Re}\langle x-y,z-y\rangle+\|z-y\|^2\ge\|x-y\|^2,$$</div><p>故 <span class="mx">$y$</span> 是最近点，由唯一性 <span class="mx">$y=P_C(x)$</span>。</p><p><strong>(3) 非扩张。</strong> 记 <span class="mx">$y=P_C(x)$</span>、<span class="mx">$y'=P_C(x')$</span>。在 (2) 中分别取 <span class="mx">$z=y'$</span> 与 <span class="mx">$z=y$</span> 并相加，</p><div class="mx mx-d">$$\operatorname{Re}\langle (x-y)-(x'-y'),\,y'-y\rangle\le0,$$</div><p>即 <span class="mx">$\|y-y'\|^2\le\operatorname{Re}\langle x-x',y-y'\rangle\le\|x-x'\|\,\|y-y'\|$</span>（<a class="pn-xlink" data-xlink="thm.cauchy-schwarz" href="thm.cauchy-schwarz.html" title="Cauchy–Schwarz 不等式">Cauchy–Schwarz</a>），故 <span class="mx">$\|y-y'\|\le\|x-x'\|$</span>。</p><p><strong>(4)</strong> <span class="mx">$x\in C$</span> 时 <span class="mx">$d=0$</span>，<span class="mx">$P_C(x)=x$</span>；而 <span class="mx">$P_C$</span> 的值在 <span class="mx">$C$</span> 中。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-def-link.thm.convex-star-shaped-every-point-convex-set">
+  <div class="edge-line"><span class="edge-head"><a href="thm.convex-star-shaped-every-point.html">凸集在每一点处星形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设集合包含任意两点间的线段。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e164.definition">
+  <div class="edge-line"><span class="edge-head"><a href="thm.projection-convex.html">凸闭集的最近点</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>投影定理的核心假设：凸、闭、非空。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e168.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.convex-hull.html">凸包</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>凸包定义为包含 <span class="mx">$S$</span> 的最小<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a>，直接用凸集概念。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.convex-criterion-set">
+  <div class="edge-line"><span class="edge-head"><a href="prop.convex-finite-combinations.html">凸集的有限凸组合判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>凸性要求集合包含其中任意两点之间的线段。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.convex-hull-minimal-set">
+  <div class="edge-line"><span class="edge-head"><a href="prop.convex-hull-combinations.html">凸包的有限凸组合刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>最小性针对所有包含给定点集的<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-norm-ball-convex">
+  <div class="edge-line"><span class="edge-head"><a href="prop.norm-induces-metric.html">范数诱导的距离</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>凸性对开球和闭球均成立，复空间按实<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>看待。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-locally-convex-space-convex-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.locally-convex-space.html">局部凸空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部基中每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>是<a class="pn-xlink" data-xlink="def.convex-set" href="def.convex-set.html" title="凸集">凸集</a>（复空间按实标量）。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-e163.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-space.html">向量空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>凸集是<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>；凸性只用仿射结构，不用范数。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>John A. Gubner, ECE 735 Course Notes (2020), §2.5, pp. 19–20</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">27 个</span></h2><ul class="sibs"><li><a href="def.convex-combination.html">凸组合</a><span class="lay">layer 9</span></li><li><a href="def.star-shaped-at-point.html">关于一点的星形集</a><span class="lay">layer 9</span></li><li><a href="def.convex-hull.html">凸包</a><span class="lay">layer 10</span></li><li><a href="def.star-shaped.html">星形集</a><span class="lay">layer 10</span></li><li><a href="prop.convex-finite-combinations.html">凸集的有限凸组合判据</a><span class="lay">layer 10</span></li><li><a href="prop.convex-hull-combinations.html">凸包的有限凸组合刻画</a><span class="lay">layer 11</span></li><li><a href="thm.convex-star-shaped-every-point.html">凸集在每一点处星形</a><span class="lay">layer 11</span></li><li><a href="thm.polarization.html">极化恒等式</a><span class="lay">layer 23</span></li><li><a href="def.hilbert-space.html">Hilbert 空间</a><span class="lay">layer 24</span></li><li><a href="def.orthonormal-set.html">完备标准正交族</a><span class="lay">layer 24</span></li><li><a href="thm.parallelogram-inner-product.html">平行四边形法则</a><span class="lay">layer 24</span></li><li><a href="def.partial-isometry.html">部分等距</a><span class="lay">layer 25</span></li><li><a href="def.unitary-operator.html">酉算子</a><span class="lay">layer 25</span></li><li><a href="prop.orthogonal-family-summation.html">正交族的可求和判据</a><span class="lay">layer 25</span></li><li><a href="thm.bessel-parseval.html">Bessel 与 Parseval</a><span class="lay">layer 25</span></li><li><a href="thm.hilbert-uniformly-convex.html">Hilbert 空间一致凸</a><span class="lay">layer 25</span></li><li><a href="thm.projection-convex.html">凸闭集的最近点</a><span class="lay">layer 25</span></li><li><a href="prop.unitary-partial.html">酉算子是部分等距</a><span class="lay">layer 26</span></li><li><a href="thm.projection-subspace.html">闭子空间的正交投影</a><span class="lay">layer 26</span></li><li><a href="thm.orthonormal-basis-exists.html">正交基存在</a><span class="lay">layer 27</span></li><li><a href="thm.riesz-hilbert.html">Riesz 表示定理（Hilbert 空间）</a><span class="lay">layer 27</span></li><li><a href="thm.adjoint-hilbert.html">Hilbert 空间上伴随的存在与范数</a><span class="lay">layer 28</span></li><li><a href="thm.lax-milgram.html">Lax–Milgram 定理</a><span class="lay">layer 28</span></li><li><a href="prop.partial-isometry-criteria.html">部分等距的等价判据</a><span class="lay">layer 29</span></li><li><a href="prop.unitary-criteria.html">酉算子的等价判据</a><span class="lay">layer 29</span></li><li><a href="thm.separable-hilbert-is-l2.html">Hilbert 空间的正交基坐标</a><span class="lay">layer 33</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.convex-set">在星图里打开「凸集」</a>　·　
+      <a href="../browse/fa.hilbert.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.convex-set.md">Markdown 原文</a>　·　
+      <a href="def.convex-set.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.convex-set</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

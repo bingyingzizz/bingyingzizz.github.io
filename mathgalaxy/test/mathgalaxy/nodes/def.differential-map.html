@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>切映射（微分）（Differential of a Smooth Map） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 F : N → M 光滑， p ∈ N 。定义 dFp : TpN ⟶ TF(p)M, dFp([γ]) := [F ∘ γ], 即「过 p 的曲线 γ 」所在的类送到「过 F(p) 的曲线 F ∘ γ 」所在的类。 dFp 叫 F 在 p 的切映射（也叫微分、微分映射）。 让 p 跑遍 N 得到一个切丛之间… · English: Differential of a Smooth Map">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.differential-map.html">
+<link rel="alternate" type="text/markdown" href="def.differential-map.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.differential-map.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.differential-map.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.differential-map.html">
+<link rel="alternate" hreflang="x-default" href="def.differential-map.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="切映射（微分）（Differential of a Smooth Map） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 F : N → M 光滑， p ∈ N 。定义 dFp : TpN ⟶ TF(p)M, dFp([γ]) := [F ∘ γ], 即「过 p 的曲线 γ 」所在的类送到「过 F(p) 的曲线 F ∘ γ 」所在的类。 dFp 叫 F 在 p 的切映射（也叫微分、微分映射）。 让 p 跑遍 N 得到一个切丛之间… · English: Differential of a Smooth Map">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.differential-map.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C2703F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.differential-map.html#concept","name":"切映射","alternateName":"Differential of a Smooth Map","description":"设 F : N → M 光滑， p ∈ N 。定义 dFp : TpN ⟶ TF(p)M, dFp([γ]) := [F ∘ γ], 即「过 p 的曲线 γ 」所在的类送到「过 F(p) 的曲线 F ∘ γ 」所在的类。 dFp 叫 F 在 p 的切映射（也叫微分、微分映射）。 让 p 跑遍 N 得到一个切丛之间…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.differential-map.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.differential-map","keywords":"定义, 微分流形, 切映射, 微分, 链式法则, Jacobi 矩阵"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"微分几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom"},{"@type":"ListItem","position":3,"name":"向量场与 Lie 结构","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html"},{"@type":"ListItem","position":4,"name":"切映射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.differential-map.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C2703F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#diffgeom">微分几何</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/diffgeom.vector.html">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">切映射</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.differential-map.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>切映射<span class="en" lang="en">Differential of a Smooth Map</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.differential-map">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.differential-map.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">切映射（微分）</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 27</li><li>微分几何</li><li>向量场与 Lie 结构</li></ul>
+    <p class="idline"><code>def.differential-map</code> · 定义 · 微分流形 · 切映射 · 微分 · 链式法则 · Jacobi 矩阵</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$F : N \to M$</span> <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑</a>，<span class="mx">$p \in N$</span>。定义</p><div class="mx mx-d">$$\mathrm{d}F_{p} : T_{p}N \longrightarrow T_{F(p)}M,\qquad \mathrm{d}F_{p}([\gamma]) := [F \circ \gamma],$$</div><p>即「过 <span class="mx">$p$</span> 的曲线 <span class="mx">$\gamma$</span>」所在的类送到「过 <span class="mx">$F(p)$</span> 的曲线 <span class="mx">$F \circ \gamma$</span>」所在的类。<span class="mx">$\mathrm{d}F_{p}$</span> 叫 <span class="mx">$F$</span> 在 <span class="mx">$p$</span> 的<strong>切映射</strong>（也叫<strong>微分</strong>、微分映射）。 让 <span class="mx">$p$</span> 跑遍 <span class="mx">$N$</span> 得到一个<a class="pn-xlink" data-xlink="def.tangent-bundle" href="def.tangent-bundle.html" title="切丛">切丛</a>之间的映射 <span class="mx">$\mathrm{d}F : TN \to TM$</span>，<span class="mx">$v \mapsto \mathrm{d}F_{\pi(v)}(v)$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.differential-chain-rule.html">切映射的链式法则</a></section>
+<section class="sec notes"><h2>说明</h2><p>切映射与代表曲线的选取无关。这一良定义性、线性、坐标表示与<a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">链式法则</a>见 <a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.html" title="切映射的链式法则">切映射的链式法则</a>。</p><p>对<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a> <span class="mx">$F:N\to M$</span>，<a class="pn-xlink" data-xlink="prop.tangent-space-coordinates" href="prop.tangent-space-coordinates.html" title="切空间的坐标基与导子刻画">导子表示</a>为 <span class="mx">$(\mathrm dF_p v)(f)=v(f\circ F)$</span>。指定基点时，<span class="mx">$(N,p)\mapsto T_pN$</span>、<span class="mx">$F:(N,p)\to(M,q)\mapsto\mathrm dF_p$</span> 构成<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>，要求 <span class="mx">$F(p)=q$</span>。不指定基点时，切函子把流形送到<a class="pn-xlink" data-xlink="def.tangent-bundle" href="def.tangent-bundle.html" title="切丛">切丛</a>，把 <span class="mx">$F$</span> 送到覆盖 <span class="mx">$F$</span> 的切映射。</p><p>对实值函数 <span class="mx">$f$</span>，经 <span class="mx">$T_{f(p)}\mathbb R\cong\mathbb R$</span> 识别，切映射就是<a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.html" title="微分形式">一阶形式</a> <span class="mx">$\mathrm df$</span> 在 <span class="mx">$p$</span> 的值。<a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.html" title="流形上的外微分">外微分</a>的平方为零涉及交替性和<a class="pn-xlink" data-xlink="thm.mixed-partials" href="thm.mixed-partials.html" title="混合偏导相等">混合偏导可交换</a>，不能只从链式法则推出。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F : N \to M$</span> be smooth, with <span class="mx">$p \in N$</span>. Define</p><div class="mx mx-d">$$\mathrm{d}F_{p} : T_{p}N \longrightarrow T_{F(p)}M,\qquad \mathrm{d}F_{p}([\gamma]) := [F \circ \gamma],$$</div><p>That is, the equivalence class of a curve through <span class="mx">$p$</span>, represented by <span class="mx">$\gamma$</span>, is mapped to the class of its image curve through <span class="mx">$F(p)$</span>, represented by <span class="mx">$F \circ \gamma$</span>. The map <span class="mx">$\mathrm{d}F_{p}$</span> is the <strong>tangent map</strong> (also called the <strong>differential</strong>) of <span class="mx">$F$</span> at <span class="mx">$p$</span>. As <span class="mx">$p$</span> ranges over <span class="mx">$N$</span>, this gives a map of tangent bundles <span class="mx">$\mathrm{d}F : TN \to TM$</span>, <span class="mx">$v \mapsto \mathrm{d}F_{\pi(v)}(v)$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The tangent map is independent of the choice of representative curve. For well-definedness, linearity, the coordinate expression, and the chain rule, see <a class="pn-xlink" data-xlink="prop.differential-chain-rule" href="prop.differential-chain-rule.en.html" title="Chain rule for the differential">Chain rule for the differential</a>.</p><p>For a smooth map <span class="mx">$F:N\to M$</span>, the derivation description is <span class="mx">$(\mathrm dF_p v)(f)=v(f\circ F)$</span>. With chosen base points, <span class="mx">$(N,p)\mapsto T_pN$</span> and <span class="mx">$F:(N,p)\to(M,q)\mapsto\mathrm dF_p$</span> define a <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a>, requiring <span class="mx">$F(p)=q$</span>. Without chosen base points, the tangent functor sends manifolds to tangent bundles and <span class="mx">$F$</span> to the tangent map covering <span class="mx">$F$</span>.</p><p>For a real-valued function <span class="mx">$f$</span>, under the identification <span class="mx">$T_{f(p)}\mathbb R\cong\mathbb R$</span> the tangent map is the value of the <a class="pn-xlink" data-xlink="def.form-on-manifold" href="def.form-on-manifold.en.html" title="Differential Form">one-form</a> <span class="mx">$\mathrm df$</span> at <span class="mx">$p$</span>. The fact that the <a class="pn-xlink" data-xlink="def.exterior-derivative-manifold" href="def.exterior-derivative-manifold.en.html" title="Exterior derivative on manifolds">exterior derivative</a> squares to zero uses alternation and commutation of <a class="pn-xlink" data-xlink="thm.mixed-partials" href="thm.mixed-partials.en.html" title="Mixed Partials">mixed partial derivatives</a>; it does not follow from the chain rule alone.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.mf-diff-chain-rule">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.smooth-map.html">光滑映射</a> <span class="plus">+</span> <a href="prop.tangent-space-coordinates.html">切空间的坐标基与导子刻画</a> <span class="plus">+</span> <a href="def.jacobian.html">Jacobi 矩阵</a> <span class="plus">+</span> <a href="thm.chain-rule-multi.html">多元链式法则</a> <span class="plus">+</span> <a href="prop.smooth-map-local-composition.html">光滑映射的局部判据与复合</a> <span class="arrow">⟹</span> <a href="prop.differential-chain-rule.html">切映射的链式法则</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.mf-diff-chain-rule.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在坐标中对代表曲线求导，再复合像曲线</div>
+<div data-conclusion="prop.differential-chain-rule"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$F:N\to M$</span> 与 <span class="mx">$G:M\to P$</span> <a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑</a>，<span class="mx">$p\in N$</span>。 取<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">图卡</a> <span class="mx">$(U,\varphi)$</span>、<span class="mx">$(V,\psi)$</span>，使 <span class="mx">$p\in U$</span> 且 <span class="mx">$F(U)\subseteq V$</span>。在相应<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">坐标基</a>下，<span class="mx">$\mathrm{d}F_{p}$</span> 的矩阵就是 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">局部表示</a>的 <a class="pn-xlink" data-xlink="def.jacobian" href="def.jacobian.html" title="Jacobi 矩阵">Jacobi 矩阵</a>：</p><div class="mx mx-d">$$\Bigl[\mathrm{d}F_{p}\Bigr]_{\varphi,\psi} = \Bigl(\frac{\partial (\psi \circ F \circ \varphi^{-1})^{i}}{\partial x^{j}}(x)\Bigr)_{i,j},\qquad x = \varphi(p).$$</div><p><span class="mx">$\mathrm{d}F_{p}$</span> 良定义且<a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性</a>，并满足<strong>链式法则</strong></p><div class="mx mx-d">$$\mathrm{d}(G \circ F)_{p} = \mathrm{d}G_{F(p)} \circ \mathrm{d}F_{p},\qquad \mathrm{d}(\operatorname{id}_{N})_{p} = \operatorname{id}_{T_{p}N}.$$</div></div></div>
+  <div class="proof"><p>缩小<a class="pn-xlink" data-xlink="def.manifold-chart" href="def.manifold-chart.html" title="图卡">源图卡</a>使 <span class="mx">$F(U)\subseteq V$</span>。记 <span class="mx">$x=\varphi(p)$</span>，<span class="mx">$\widehat F=\psi\circ F\circ\varphi^{-1}$</span>。由<a class="pn-xlink" data-xlink="def.smooth-map" href="def.smooth-map.html" title="光滑映射">光滑映射</a>的定义，<span class="mx">$\widehat F$</span> 在 <span class="mx">$x$</span> 附近光滑。</p><p>对 <span class="mx">$v=[\gamma]\in T_pN$</span>，令 <span class="mx">$\xi=(\varphi\circ\gamma)'(0)$</span>。由<a class="pn-xlink" data-xlink="thm.chain-rule-multi" href="thm.chain-rule-multi.html" title="多元链式法则">多元链式法则</a>，</p><div class="mx mx-d">$$(\psi\circ F\circ\gamma)'(0)=D\widehat F(x)\,\xi.$$</div><p>右侧仅依赖于 <span class="mx">$\xi$</span>，因此相切的曲线有相切的像。换卡时坐标速度由<a class="pn-xlink" data-xlink="def.smooth-manifold" href="def.smooth-manifold.html" title="光滑流形">转移映射</a>的导数变换，速度相等性不变。由 <a class="pn-xlink" data-xlink="prop.tangent-space-coordinates" href="prop.tangent-space-coordinates.html" title="切空间的坐标基与导子刻画">切空间的坐标基与导子刻画</a>，源和目标的坐标速度映射都是<a class="pn-xlink" data-xlink="def.linear-isomorphism" href="def.linear-isomorphism.html" title="线性同构">线性同构</a>，故上式也证明 <span class="mx">$\mathrm dF_p$</span> 线性。</p><p>令 <span class="mx">$\xi$</span> 为第 <span class="mx">$j$</span> 个<a class="pn-xlink" data-xlink="def.coordinate" href="def.coordinate.html" title="坐标">标准基向量</a>，例如取 <span class="mx">$\gamma(t)=\varphi^{-1}(x+t\xi)$</span>，其中 <span class="mx">$|t|$</span> 充分小。像曲线速度的第 <span class="mx">$i$</span> 个坐标是 <span class="mx">$\partial_j\widehat F^i(x)$</span>，这正是 <a class="pn-xlink" data-xlink="def.jacobian" href="def.jacobian.html" title="Jacobi 矩阵">Jacobi 矩阵</a>的第 <span class="mx">$(i,j)$</span> 元。</p><p>最后，由 <a class="pn-xlink" data-xlink="prop.smooth-map-local-composition" href="prop.smooth-map-local-composition.html" title="光滑映射的局部判据与复合">光滑映射的局部判据与复合</a>，复合 <span class="mx">$G\circ F$</span> 光滑；直接对曲线取像得到</p><div class="mx mx-d">$$\mathrm d(G\circ F)_p(v)=[G\circ(F\circ\gamma)]=\mathrm dG_{F(p)}(\mathrm dF_p(v)).$$</div><p>恒等映射保持每个曲线类。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">17</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mf-diff-rule">
+  <div class="edge-line"><span class="edge-head"><a href="prop.differential-chain-rule.html">切映射的链式法则</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较复合映射的微分与两个<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a><a class="pn-xlink" data-xlink="def.linear-map" href="def.linear-map.html" title="线性映射">线性映射</a>的复合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.related-fields-differential">
+  <div class="edge-line"><span class="edge-head"><a href="def.related-vector-fields.html">相关向量场</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>把源流形上的取值送到像点的切空间，再与目标<a class="pn-xlink" data-xlink="def.vector-field" href="def.vector-field.html" title="向量场">向量场</a>的取值比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.commuting-flows-differential">
+  <div class="edge-line"><span class="edge-head"><a href="prop.commuting-flows.html">交换向量场与流</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二个条件用流的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>把向量场的取值送到像点。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.contraction-laws-differential">
+  <div class="edge-line"><span class="edge-head"><a href="prop.tensor-contraction-laws.html">缩并的良定义性与运算律</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部微分同胚的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>及其逆在两点的切空间之间互逆地搬运切向量；二者的对偶映射分别在相反方向搬运余切向量。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf2-diff-integral">
+  <div class="edge-line"><span class="edge-head"><a href="def.integral-manifold.html">积分流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>条件写成 <span class="mx">$\mathrm{d}i_{p}(T_{p}N) = \mathcal{D}_{i(p)}$</span>，用的是<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>的像 —— 不写下 <span class="mx">$\mathrm{d}i$</span>，就无法把「<span class="mx">$N$</span> 的切空间」搬到 <span class="mx">$M$</span> 里比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf2-differential-liform">
+  <div class="edge-line"><span class="edge-head"><a href="def.left-invariant-form.html">左不变形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在点 <span class="mx">$g$</span>，左平移 <span class="mx">$L_{g^{-1}}$</span> 的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>把该点切向量送到单位元处，用它的对偶延拓余标架。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-field-differential">
+  <div class="edge-line"><span class="edge-head"><a href="def.left-invariant-field.html">左不变向量场</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左平移 <span class="mx">$L_g$</span> 的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>把 <span class="mx">$h$</span> 处的切向量 <span class="mx">$X_h$</span> 送到 <span class="mx">$gh$</span> 处，再与 <span class="mx">$X_{gh}$</span> 比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-homdiff-differential">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lie-group-hom-differential.html">Lie 群同态的微分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>诱导的映射就是 <span class="mx">$\varphi$</span> 在单位元处的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-subalgebra-differential">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lie-subgroup-subalgebra.html">子代数对应的连通 Lie 子群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用包含映射在单位元处的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>把 <span class="mx">$\operatorname{Lie}(H)$</span> 放进 <span class="mx">$\operatorname{Lie}(G)$</span>，再与 <span class="mx">$\mathfrak h$</span> 比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lieg-integration-differential">
+  <div class="edge-line"><span class="edge-head"><a href="thm.lie-hom-integration.html">Lie 代数同态的积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$F$</span> 在单位元处的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>须等于预先给定的 <span class="mx">$u$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lie-derivative-differential">
+  <div class="edge-line"><span class="edge-head"><a href="def.lie-derivative.html">Lie 导数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>流的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>及其逆把张量的自变量在 <span class="mx">$p$</span> 与 <span class="mx">$\varphi_t(p)$</span> 之间搬运。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q25-pull-diff">
+  <div class="edge-line"><span class="edge-head"><a href="def.tensor-pullback.html">张量场的拉回</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>向量槽用<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>，余向量槽用它的逆作预合成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf3-pbm-dmap">
+  <div class="edge-line"><span class="edge-head"><a href="def.pullback-form-manifold.html">流形上微分形式的拉回</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义式里把<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a> <span class="mx">$\mathrm{d}F_{p}$</span> 塞进形式 <span class="mx">$\omega$</span> 的槽里 —— 没有它写不出这个式子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.sm-canonical-differential">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cotangent-symplectic.html">余切丛的典范辛形式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>典范一形式先用投影的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>把切向量送到底空间，再由余向量取值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lsm-differential-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.lagrangian-submanifold.html">Lagrange 子流形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>浸入条件是<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>在源流形的每一点都单射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.manifold-immersion-differential">
+  <div class="edge-line"><span class="edge-head"><a href="def.manifold-immersion.html">流形间的浸入与淹没</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个定义分别要求<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>在每点是单射或满射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.regular-value-manifold-differential">
+  <div class="edge-line"><span class="edge-head"><a href="def.regular-value-manifold.html">流形映射的正则值</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>正则点的条件是该点处的<a class="pn-xlink" data-xlink="def.differential-map" href="def.differential-map.html" title="切映射">切映射</a>为满射。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.mf-tangent-diff">
+  <div class="edge-line"><span class="edge-head"><a href="def.tangent-space-manifold.html">切空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>切映射的定义域和值域是两点处的<a class="pn-xlink" data-xlink="def.tangent-space-manifold" href="def.tangent-space-manifold.html" title="切空间">切空间</a>。它把曲线的相切等价类送到像曲线的相切等价类。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.differential-map-tangent-bundle">
+  <div class="edge-line"><span class="edge-head"><a href="def.tangent-bundle.html">切丛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各点的切映射按底点合并，得到从源流形的<a class="pn-xlink" data-xlink="def.tangent-bundle" href="def.tangent-bundle.html" title="切丛">切丛</a>到目标流形的切丛的映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.mf-diff-smooth">
+  <div class="edge-line"><span class="edge-head"><a href="def.smooth-map.html">光滑映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>映射光滑保证代表曲线复合后可微，从而能由像曲线的速度定义微分。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>L. W. Tu, An Introduction to Manifolds, 2nd ed. (Universitext), §§8.2–8.3, 8.7</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">42 个</span></h2><ul class="sibs"><li><a href="def.lie-algebra.html">Lie 代数</a><span class="lay">layer 10</span></li><li><a href="prop.commutator-lie-algebra.html">交换子 Lie 代数</a><span class="lay">layer 11</span></li><li><a href="ex-sl2-commutator.html">sl₂ 的交换子</a><span class="lay">layer 12</span></li><li><a href="def.vector-field.html">向量场</a><span class="lay">layer 27</span></li><li><a href="def.integral-curve.html">积分曲线</a><span class="lay">layer 28</span></li><li><a href="def.lie-bracket.html">Lie 括号</a><span class="lay">layer 28</span></li><li><a href="def.related-vector-fields.html">相关向量场</a><span class="lay">layer 28</span></li><li><a href="def.tangent-distribution.html">切分布</a><span class="lay">layer 28</span></li><li><a href="def.flow.html">流</a><span class="lay">layer 29</span></li><li><a href="def.involutive-distribution.html">对合分布</a><span class="lay">layer 29</span></li><li><a href="def.tensor-field.html">张量场</a><span class="lay">layer 29</span></li><li><a href="def.integral-manifold.html">积分流形</a><span class="lay">layer 30</span></li><li><a href="def.interior-product.html">内乘</a><span class="lay">layer 30</span></li><li><a href="def.maximal-flow.html">极大流</a><span class="lay">layer 30</span></li><li><a href="def.tensor-contraction.html">缩并</a><span class="lay">layer 30</span></li><li><a href="def.tensor-pullback.html">张量场的拉回</a><span class="lay">layer 30</span></li><li><a href="thm.flow-local.html">局部流</a><span class="lay">layer 30</span></li><li><a href="def.lie-derivative.html">Lie 导数</a><span class="lay">layer 31</span></li><li><a href="prop.interior-product-laws.html">内乘的反导子律与坐标公式</a><span class="lay">layer 31</span></li><li><a href="thm.maximal-flow.html">极大流定理</a><span class="lay">layer 31</span></li><li><a href="thm.flow-complete.html">流完备性</a><span class="lay">layer 32</span></li><li><a href="lem.flat-distribution-leaves.html">从平坦坐标拼出极大积分叶</a><span class="lay">layer 33</span></li><li><a href="prop.differential-chain-rule.html">切映射的链式法则</a><span class="lay">layer 36</span></li><li><a href="prop.distribution-local-frame.html">切分布的局部标架判据</a><span class="lay">layer 38</span></li><li><a href="prop.tensor-bundle-smooth.html">张量丛的换卡公式</a><span class="lay">layer 38</span></li><li><a href="prop.vector-field-derivation.html">光滑向量场与导子</a><span class="lay">layer 38</span></li><li><a href="prop.distribution-one-form-kernel.html">余维一分布与一形式的核</a><span class="lay">layer 39</span></li><li><a href="prop.lie-bracket-coordinate.html">Lie 括号的坐标公式</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-contraction-laws.html">缩并的良定义性与运算律</a><span class="lay">layer 39</span></li><li><a href="prop.tensor-pullback-laws.html">张量拉回的运算律</a><span class="lay">layer 39</span></li><li><a href="prop.exterior-derivative-one-form.html">一形式外微分的括号公式</a><span class="lay">layer 40</span></li><li><a href="prop.flow-lie-derivative.html">沿流拉回的时间导数</a><span class="lay">layer 40</span></li><li><a href="prop.involutive-frame.html">对合性的局部标架判据</a><span class="lay">layer 40</span></li><li><a href="prop.related-vector-fields.html">相关向量场的括号</a><span class="lay">layer 40</span></li><li><a href="prop.vector-fields-lie-algebra.html">光滑向量场的 Lie 代数</a><span class="lay">layer 40</span></li><li><a href="lem.integral-manifold-involutive.html">积分流形上的括号</a><span class="lay">layer 41</span></li><li><a href="prop.codimension-one-involutive.html">余维一分布的对合判据</a><span class="lay">layer 41</span></li><li><a href="prop.lie-derivative-laws.html">Lie 导数的张量运算律与交换子公式</a><span class="lay">layer 41</span></li><li><a href="prop.commuting-flows.html">交换向量场与流</a><span class="lay">layer 42</span></li><li><a href="thm.cartan-formula.html">Cartan 公式</a><span class="lay">layer 42</span></li><li><a href="thm.frobenius.html">Frobenius 定理</a><span class="lay">layer 42</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.differential-map">在星图里打开「切映射」</a>　·　
+      <a href="../browse/diffgeom.vector.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.differential-map.md">Markdown 原文</a>　·　
+      <a href="def.differential-map.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.differential-map</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

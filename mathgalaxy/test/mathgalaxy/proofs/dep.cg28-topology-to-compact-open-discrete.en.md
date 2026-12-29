@@ -1,0 +1,7 @@
+# dep.cg28-topology-to-compact-open-discrete · definition · draft translation
+
+def.topology used by prop.compact-open-discrete
+
+In the discrete topology every subset is open.
+
+[Chinese original](./dep.cg28-topology-to-compact-open-discrete.md)

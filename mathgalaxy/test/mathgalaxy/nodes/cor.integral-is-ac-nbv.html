@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>f \in L^{1}(m) \implies F(x) = \int_{-\infty}^{x} f 绝对连续且规范有界变差；反之亦然（the integral of a function is absolutely continuous and of bounded variation） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 m 为实轴 Borel 族上的 Lebesgue 测度，以下取复值可积函数。 (1) 若 f ∈ L^1(m) ，则 F(x) := ∫-∞^x f(t) dt 属于 AC ∩ NBV ，且 F' = f 几乎处处。 (2) 反之，若 F ∈ NBV 且绝对连续，则 F' ∈ L^1(m) 且 F(x) =… · English: the integral of a function is absolutely continuous and of bounded variation">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.integral-is-ac-nbv.html">
+<link rel="alternate" type="text/markdown" href="cor.integral-is-ac-nbv.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="cor.integral-is-ac-nbv.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="cor.integral-is-ac-nbv.en.html">
+<link rel="alternate" hreflang="zh-CN" href="cor.integral-is-ac-nbv.html">
+<link rel="alternate" hreflang="x-default" href="cor.integral-is-ac-nbv.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="f \in L^{1}(m) \implies F(x) = \int_{-\infty}^{x} f 绝对连续且规范有界变差；反之亦然（the integral of a function is absolutely continuous and of bounded variation） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 m 为实轴 Borel 族上的 Lebesgue 测度，以下取复值可积函数。 (1) 若 f ∈ L^1(m) ，则 F(x) := ∫-∞^x f(t) dt 属于 AC ∩ NBV ，且 F' = f 几乎处处。 (2) 反之，若 F ∈ NBV 且绝对连续，则 F' ∈ L^1(m) 且 F(x) =… · English: the integral of a function is absolutely continuous and of bounded variation">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.integral-is-ac-nbv.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.integral-is-ac-nbv.html#concept","name":"积分得到的函数绝对连续且规范有界变差","alternateName":"the integral of a function is absolutely continuous and of bounded variation","description":"设 m 为实轴 Borel 族上的 Lebesgue 测度，以下取复值可积函数。 (1) 若 f ∈ L^1(m) ，则 F(x) := ∫-∞^x f(t) dt 属于 AC ∩ NBV ，且 F' = f 几乎处处。 (2) 反之，若 F ∈ NBV 且绝对连续，则 F' ∈ L^1(m) 且 F(x) =…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.integral-is-ac-nbv.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"推论, AC, NBV, 基本定理"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"有界变差与绝对连续","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.bv.html"},{"@type":"ListItem","position":4,"name":"积分得到的函数绝对连续且规范有界变差","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/cor.integral-is-ac-nbv.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.bv.html">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">积分得到的函数绝对连续且规范有界变差</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="cor.integral-is-ac-nbv.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>积分得到的函数绝对连续且规范有界变差<span class="en" lang="en">the integral of a function is absolutely continuous and of bounded variation</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=cor.integral-is-ac-nbv">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="cor.integral-is-ac-nbv.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full"><span class="mx">$f \in L^{1}(m) \implies F(x) = \int_{-\infty}^{x} f$</span> 绝对连续且规范有界变差；反之亦然</p>
+    <ul class="facts"><li>推论</li><li>依赖深度 layer 41</li><li>实变函数</li><li>数学分析</li><li>有界变差与绝对连续</li></ul>
+    <p class="idline"><code>cor.integral-is-ac-nbv</code> · 推论 · AC · NBV · 基本定理</p>
+    <p class="aka"><span class="aka-k">又称</span>积出来的函数是 AC</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$m$</span> 为实轴 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel 族</a>上的 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>，以下取<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">复值可积函数</a>。</p><p><strong>(1)</strong> 若 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f \in L^1(m)$</span></a>，则</p><div class="mx mx-d">$$F(x) := \int_{-\infty}^{x} f(t) dt$$</div><p>属于 <span class="mx" data-mg-linked-tex="\href{def.ac-function.html}{AC} \cap \href{def.nbv.html}{NBV}" data-mg-part-links="[{&quot;href&quot;:&quot;def.ac-function.html&quot;,&quot;target&quot;:&quot;def.ac-function&quot;},{&quot;href&quot;:&quot;def.nbv.html&quot;,&quot;target&quot;:&quot;def.nbv&quot;}]">$AC \cap NBV$</span>，且 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$F' = f$</span></a> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>。</p><p><strong>(2)</strong> 反之，若 <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数"><span class="mx">$F \in NBV$</span></a> 且<a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.html" title="绝对连续函数">绝对连续</a>，则 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$F' \in L^1(m)$</span></a> 且</p><div class="mx mx-d">$$F(x) = \int_{-\infty}^{x} F'(t) dt$$</div>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.nbv.html">规范有界变差函数</a></section>
+<section class="sec notes"><h2>说明</h2><p><strong><a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数">归一化有界变差函数</a></strong><a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.html" title="绝对连续函数">绝对连续</a>，当且仅当它是某个 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$L^{1}$</span></a> 函数从负无穷到变上限的积分。</p><p>这个 <span class="mx">$L^{1}$</span> 函数可取为原函数的<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a><a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>。积分记号中的 <span class="mx">$dt$</span> 是 <span class="mx">$dm(t)$</span> 的简写。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$m$</span> be <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.en.html" title="Lebesgue–Stieltjes">Lebesgue measure</a> on the <a class="pn-xlink" data-xlink="def.borel" href="def.borel.en.html" title="Borel">Borel sigma-algebra</a> of the real line. We consider <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable">complex-valued integrable functions</a>.</p><p><strong>(1)</strong> If <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable"><span class="mx">$f \in L^1(m)$</span></a>, then</p><div class="mx mx-d">$$F(x) := \int_{-\infty}^{x} f(t) dt$$</div><p>belongs to <span class="mx" data-mg-linked-tex="\href{def.ac-function.en.html}{AC} \cap \href{def.nbv.en.html}{NBV}" data-mg-part-links="[{&quot;href&quot;:&quot;def.ac-function.en.html&quot;,&quot;target&quot;:&quot;def.ac-function&quot;},{&quot;href&quot;:&quot;def.nbv.en.html&quot;,&quot;target&quot;:&quot;def.nbv&quot;}]">$AC \cap NBV$</span>, and <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.en.html" title="derivative"><span class="mx">$F' = f$</span></a> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.en.html" title="almost everywhere">almost everywhere</a>.</p><p><strong>(2)</strong> Conversely, if <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.en.html" title="normalised function of bounded variation"><span class="mx">$F \in NBV$</span></a> and the function is <a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.en.html" title="absolutely continuous function">absolutely continuous</a>, then <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable"><span class="mx">$F' \in L^1(m)$</span></a> and</p><div class="mx mx-d">$$F(x) = \int_{-\infty}^{x} F'(t) dt$$</div><h3>Notes <span class="abs-state">draft</span></h3><p>A <strong><a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.en.html" title="normalised function of bounded variation">normalized function of bounded variation</a></strong> is <a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.en.html" title="absolutely continuous function">absolutely continuous</a> if and only if it is the integral of some <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable"><span class="mx">$L^{1}$</span></a> function from negative infinity to a variable upper limit.</p><p>This <span class="mx">$L^{1}$</span> function can be taken to be the <a class="pn-xlink" data-xlink="def.ae" href="def.ae.en.html" title="almost everywhere">almost-everywhere</a> <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.en.html" title="derivative">derivative</a> of the original function. In the integral notation, <span class="mx">$dt$</span> is shorthand for <span class="mx">$dm(t)$</span>.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.integral-is-ac-nbv">
+  <div class="edge-line"><span class="edge-head"><a href="prop.integral-gives-ac.html">积分给出绝对连续测度</a>、<a href="thm.borel-measure-nbv.html">测度与规范有界变差函数的一一对应</a>、<a href="prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a>、<a href="prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.integral-is-ac-nbv.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">通过有限复测度的密度与 NBV 对应</div>
+<div data-conclusion="cor.integral-is-ac-nbv"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$m$</span> 为实轴 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel 族</a>上的 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>，以下取<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">复值可积函数</a>。</p><p><strong>(1)</strong> 若 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f \in L^1(m)$</span></a>，则</p><div class="mx mx-d">$$F(x) := \int_{-\infty}^{x} f(t) dt$$</div><p>属于 <span class="mx" data-mg-linked-tex="\href{def.ac-function.html}{AC} \cap \href{def.nbv.html}{NBV}" data-mg-part-links="[{&quot;href&quot;:&quot;def.ac-function.html&quot;,&quot;target&quot;:&quot;def.ac-function&quot;},{&quot;href&quot;:&quot;def.nbv.html&quot;,&quot;target&quot;:&quot;def.nbv&quot;}]">$AC \cap NBV$</span>，且 <a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$F' = f$</span></a> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>。</p><p><strong>(2)</strong> 反之，若 <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数"><span class="mx">$F \in NBV$</span></a> 且<a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.html" title="绝对连续函数">绝对连续</a>，则 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$F' \in L^1(m)$</span></a> 且</p><div class="mx mx-d">$$F(x) = \int_{-\infty}^{x} F'(t) dt$$</div></div></div>
+  <div class="proof"><p>设 <span class="mx">$m$</span> 为实轴 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel 族</a>上的 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>。</p><p><strong>(1)</strong> 对复值 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f\in L^1(m)$</span></a>，令 <span class="mx">$\nu(E)=\int_E f\,dm$</span>。由<a class="pn-xlink" data-xlink="prop.integral-gives-ac" href="prop.integral-gives-ac.html" title="积分给出绝对连续测度">积分给出绝对连续测度的命题</a>，<span class="mx">$\nu$</span> 是<a class="pn-xlink" data-xlink="def.complex-measure" href="def.complex-measure.html" title="复测度">有限复 Borel 测度</a>，且 <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续"><span class="mx">$\nu\ll m$</span></a>。在<a class="pn-xlink" data-xlink="thm.borel-measure-nbv" href="thm.borel-measure-nbv.html" title="测度与规范有界变差函数的一一对应">对应定理</a>中令 <span class="mx">$F(x)=\nu((-\infty,x])$</span>，正是所给积分函数，因此 <a class="pn-xlink" data-xlink="def.nbv" href="def.nbv.html" title="规范有界变差函数"><span class="mx">$F\in NBV$</span></a> 并且 <span class="mx">$\mu_F=\nu$</span>。由<a class="pn-xlink" data-xlink="prop.ac-iff-measure-ac" href="prop.ac-iff-measure-ac.html" title="函数绝对连续 ⟺ 测度绝对连续">函数与测度绝对连续性的等价</a>，<a class="pn-xlink" data-xlink="def.ac-function" href="def.ac-function.html" title="绝对连续函数"><span class="mx">$F\in AC$</span></a>。由<a class="pn-xlink" data-xlink="prop.nbv-derivative" href="prop.nbv-derivative.html" title="规范有界变差函数的导数与测度的关系">规范有界变差函数的导数命题</a>，<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数"><span class="mx">$F'=f$</span></a> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>。</p><p><strong>(2)</strong> 若 <span class="mx" data-mg-linked-tex="F\in \href{def.nbv.html}{NBV}\cap \href{def.ac-function.html}{AC}" data-mg-part-links="[{&quot;href&quot;:&quot;def.nbv.html&quot;,&quot;target&quot;:&quot;def.nbv&quot;},{&quot;href&quot;:&quot;def.ac-function.html&quot;,&quot;target&quot;:&quot;def.ac-function&quot;}]">$F\in NBV\cap AC$</span>，则由同一等价关系有 <a class="pn-xlink" data-xlink="def.absolute-continuity" href="def.absolute-continuity.html" title="绝对连续"><span class="mx">$\mu_F\ll m$</span></a>，再由<a class="pn-xlink" data-xlink="prop.nbv-derivative" href="prop.nbv-derivative.html" title="规范有界变差函数的导数与测度的关系">导数命题</a>得到 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$F'\in L^1(m)$</span></a> 以及逐点的积分表示 <span class="mx">$F(x)=\int_{-\infty}^x F'(t)\,dt$</span>。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.zh45-19">
+  <div class="edge-line"><span class="edge-head"><a href="def.derivative.html">导数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>原函数的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>与积分密度<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh45-cor-integral-borel">
+  <div class="edge-line"><span class="edge-head"><a href="def.borel.html">Borel σ-代数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分基准为实轴 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel 族</a>上的 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh45-cor-integral-lebesgue">
+  <div class="edge-line"><span class="edge-head"><a href="def.lebesgue-stieltjes.html">Lebesgue–Stieltjes 测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示函数增量的积分使用实轴 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Borel Lebesgue 测度</a> m。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.zh45-20">
+  <div class="edge-line"><span class="edge-head"><a href="def.ae.html">几乎处处</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>积分函数与给定密度的<a class="pn-xlink" data-xlink="def.derivative" href="def.derivative.html" title="导数">导数</a>等式是<a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>的。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ac-function-integral-is-ac-nbv">
+  <div class="edge-line"><span class="edge-head"><a href="def.ac-function.html">绝对连续函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在整条实轴上用统一的区间总长度阈值检验绝对连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.nbv-ftc">
+  <div class="edge-line"><span class="edge-head"><a href="def.nbv.html">规范有界变差函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>推论同时落在 NBV 与 AC 的交里。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.integrable-integral-is-ac-nbv">
+  <div class="edge-line"><span class="edge-head"><a href="def.integrable.html">可积 / L¹</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><strong>(1)</strong> 的前提 <span class="mx">$f \in L^1(m)$</span> 是<strong>可积</strong>。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Folland, Real Analysis, 2nd ed., Corollary 3.33, p. 105</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">20 个</span></h2><ul class="sibs"><li><a href="def.ac-function.html">绝对连续函数</a><span class="lay">layer 20</span></li><li><a href="def.bounded-variation.html">有界变差函数</a><span class="lay">layer 20</span></li><li><a href="def.nbv.html">规范有界变差函数</a><span class="lay">layer 21</span></li><li><a href="lem.ac-subset-bv.html">绝对连续蕴含有界变差</a><span class="lay">layer 21</span></li><li><a href="lem.variation-monotone.html">T_F ± F 递增</a><span class="lay">layer 21</span></li><li><a href="prop.bv-extension.html">有界变差函数的限制与常值延拓</a><span class="lay">layer 21</span></li><li><a href="prop.variation-additive.html">全变差的区间可加性</a><span class="lay">layer 21</span></li><li><a href="lem.nbv-variation.html">全变差的规范有界变差性质</a><span class="lay">layer 22</span></li><li><a href="thm.bv-jordan.html">有界变差函数的 Jordan 分解</a><span class="lay">layer 22</span></li><li><a href="prop.bv-oscillation.html">幂次振荡函数有界变差的临界指数</a><span class="lay">layer 36</span></li><li><a href="thm.borel-measure-nbv.html">测度与规范有界变差函数的一一对应</a><span class="lay">layer 36</span></li><li><a href="prop.bv-examples.html">有界变差函数的例子与基本性质</a><span class="lay">layer 37</span></li><li><a href="prop.nbv-atom.html">规范有界变差函数的跳跃与复测度的单点质量</a><span class="lay">layer 37</span></li><li><a href="prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a><span class="lay">layer 39</span></li><li><a href="prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a><span class="lay">layer 40</span></li><li><a href="thm.monotone-differentiable.html">单调函数几乎处处可导</a><span class="lay">layer 40</span></li><li><a href="prop.bv-regularity.html">有界变差函数的正则性</a><span class="lay">layer 41</span></li><li><a href="prop.monotone-integral-derivative.html">递增函数的导数积分不等式</a><span class="lay">layer 41</span></li><li><a href="thm.ftc-lebesgue.html">微积分基本定理（Lebesgue 版）</a><span class="lay">layer 41</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=cor.integral-is-ac-nbv">在星图里打开「积分得到的函数绝对连续且规范有界变差」</a>　·　
+      <a href="../browse/analysis.bv.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="cor.integral-is-ac-nbv.md">Markdown 原文</a>　·　
+      <a href="cor.integral-is-ac-nbv.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>cor.integral-is-ac-nbv</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

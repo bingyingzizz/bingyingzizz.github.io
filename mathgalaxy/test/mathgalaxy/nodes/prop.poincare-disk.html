@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock data-node="prop.poincare-disk">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单位圆盘上的 Poincaré 度量：曲率、测地线、等距与完备性（Poincaré disk and hyperbolic geometry） · 数学星图 MathGalaxy</title>
+<meta name="description" content="在 D 上赋Poincaré 度量 ds^2 = frac4 |dz|^2(1 - |z|^2)^2. (1) 高斯曲率恒为 -1 。圆盘在该度量诱导的距离下完备。 (2) 双全纯自映射恰为保定向的 Riemann 等距。反定向等距是双全纯自映射与复共轭的复合。任意全纯自映射都不增加双曲长度。 (3) 非恒定极大… · English: Poincaré disk and hyperbolic geometry">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poincare-disk.html">
+<link rel="alternate" type="text/markdown" href="prop.poincare-disk.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.poincare-disk.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.poincare-disk.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.poincare-disk.html">
+<link rel="alternate" hreflang="x-default" href="prop.poincare-disk.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="单位圆盘上的 Poincaré 度量：曲率、测地线、等距与完备性（Poincaré disk and hyperbolic geometry） · 数学星图 MathGalaxy">
+<meta property="og:description" content="在 D 上赋Poincaré 度量 ds^2 = frac4 |dz|^2(1 - |z|^2)^2. (1) 高斯曲率恒为 -1 。圆盘在该度量诱导的距离下完备。 (2) 双全纯自映射恰为保定向的 Riemann 等距。反定向等距是双全纯自映射与复共轭的复合。任意全纯自映射都不增加双曲长度。 (3) 非恒定极大… · English: Poincaré disk and hyperbolic geometry">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poincare-disk.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#3E7FB8">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poincare-disk.html#concept","name":"Poincaré 圆盘与双曲几何","alternateName":"Poincaré disk and hyperbolic geometry","description":"在 D 上赋Poincaré 度量 ds^2 = frac4 |dz|^2(1 - |z|^2)^2. (1) 高斯曲率恒为 -1 。圆盘在该度量诱导的距离下完备。 (2) 双全纯自映射恰为保定向的 Riemann 等距。反定向等距是双全纯自映射与复共轭的复合。任意全纯自映射都不增加双曲长度。 (3) 非恒定极大…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poincare-disk.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"复变函数, 双曲几何, Poincaré 度量, Schwarz-Pick"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"复变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex"},{"@type":"ListItem","position":3,"name":"共形映射与正规族","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.mapping.html"},{"@type":"ListItem","position":4,"name":"Poincaré 圆盘与双曲几何","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.poincare-disk.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<link rel="stylesheet" href="../../people/art.css"><link rel="stylesheet" href="../../people/panel.css"><script defer src="../../people/art.js"></script><script defer src="../../people/panel.js"></script></head>
+<body class="node-page" style="--rc:#3E7FB8">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#complex">复变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.mapping.html">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">Poincaré 圆盘与双曲几何</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.poincare-disk.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head hd">
+    <h1>Poincaré 圆盘与双曲几何<span class="en" lang="en">Poincaré disk and hyperbolic geometry</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.poincare-disk">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.poincare-disk.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">单位圆盘上的 Poincaré 度量：曲率、测地线、等距与完备性</p>
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 50</li><li>复变函数</li><li>共形映射与正规族</li></ul>
+    <p class="idline"><code>prop.poincare-disk</code> · 复变函数 · 双曲几何 · Poincaré 度量 · Schwarz-Pick</p>
+    <p class="aka"><span class="aka-k">又称</span>Poincaré 圆盘与双曲几何<span class="aka-s">·</span>庞加莱圆盘</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>在 <span class="mx">$\mathbb{D}$</span> 上赋<strong>Poincaré 度量</strong></p><div class="mx mx-d">$$\mathrm{d}s^{2} = \frac{4\,|\mathrm{d}z|^{2}}{\left(1 - |z|^{2}\right)^{2}}.$$</div><p>(1) <a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">高斯曲率</a>恒为 <span class="mx">$-1$</span>。圆盘在该度量诱导的距离下<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>。</p><p>(2) <a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.html" title="双全纯映射">双全纯</a>自映射恰为保定向的 Riemann <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>。反定向等距是双全纯自映射与<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复共轭</a>的复合。任意<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>自映射都不增加双曲长度。</p><p>(3) 非恒定极大<a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.html" title="测地线">测地线</a>的像是开直径或圆盘内与边界圆周正交的整段圆弧，参数是双曲弧长的仿射变换。反之，每条这样的直径或圆弧按双曲弧长参数化都是测地线。其余测地线是这些极大测地线的限制或常值曲线。任意两个不同点间的测地线段给出唯一的最短路径（按路径的像计）。</p><p>经 <a class="pn-xlink" data-xlink="thm.riemann-mapping" href="thm.riemann-mapping.html" title="Riemann 映射定理">Riemann 映射定理</a>，任何<a class="pn-xlink" data-xlink="def.simply-connected" href="def.simply-connected.html" title="单连通">单连通</a>真区域 <span class="mx">$\Omega \subset \mathbb{C}$</span> 都由此获得一个曲率 <span class="mx">$-1$</span> 的完备度量。</p>
+  </section>
+
+  
+<section class="sec notes"><h2>说明</h2><p>边界圆周不属于双曲平面。原点到 <span class="mx">$z$</span> 的双曲距离为 <span class="mx">$\log((1+|z|)/(1-|z|))$</span>，当 <span class="mx">$|z|\to1$</span> 时趋于无穷。</p><p>取单位圆盘的<a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.html" title="双全纯映射">双全纯</a>自映射把一端移到原点，就能将两点之间的最短路径化成一条径向线段。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Equip <span class="mx">$\mathbb{D}$</span> with the <strong>Poincaré metric</strong></p><div class="mx mx-d">$$\mathrm{d}s^{2} = \frac{4\,|\mathrm{d}z|^{2}}{\left(1 - |z|^{2}\right)^{2}}.$$</div><p>(1) Its <a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.en.html" title="Gaussian Curvature">Gaussian curvature</a> is constantly <span class="mx">$-1$</span>. The disk is complete in the distance induced by the metric.</p><p>(2) The <a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.en.html" title="Biholomorphic map">biholomorphic automorphisms</a> are precisely the orientation-preserving Riemannian <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.en.html" title="Isometry">isometries</a>. The orientation-reversing isometries are compositions of biholomorphic automorphisms and complex conjugation. Every holomorphic self-map is nonincreasing for hyperbolic length.</p><p>(3) The images of nonconstant maximal geodesics are open diameters or the entire circular arcs inside the disk orthogonal to the boundary circle; their parameters are affine transformations of hyperbolic arc length. Conversely, each such diameter or arc, parametrized by hyperbolic arc length, is a <a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.en.html" title="Geodesic">geodesic</a>. Other geodesics are restrictions of these maximal geodesics or constant curves. The geodesic segment between any two distinct points gives the unique shortest path, up to its image.</p><p>By <a class="pn-xlink" data-xlink="thm.riemann-mapping" href="thm.riemann-mapping.en.html" title="Riemann mapping theorem">Riemann mapping theorem</a>, every <a class="pn-xlink" data-xlink="def.simply-connected" href="def.simply-connected.en.html" title="simply connected space">simply connected</a> proper domain <span class="mx">$\Omega \subset \mathbb{C}$</span> thereby acquires a <a class="pn-xlink" data-xlink="def.complete" href="def.complete.en.html" title="complete">complete metric</a> of curvature <span class="mx">$-1$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The boundary circle is not part of the hyperbolic plane. The hyperbolic distance from the origin to <span class="mx">$z$</span> is <span class="mx">$\log((1+|z|)/(1-|z|))$</span>, which tends to infinity as <span class="mx">$|z|\to1$</span>.</p><p>A <a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.en.html" title="Biholomorphic map">biholomorphic automorphism</a> of the unit disk moves one endpoint to the origin, reducing the shortest path between two points to a radial segment.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-e16.implication">
+  <div class="edge-line"><span class="edge-head"><a href="thm.riemann-mapping.html">Riemann 映射定理</a>、<a href="thm.schwarz-pick.html">Schwarz–Pick 定理</a>、<a href="def.gauss-curvature.html">Gauss 曲率</a>、<a href="def.curvature-tensor.html">Riemann 曲率张量</a>、<a href="prop.levi-civita-christoffel-formula.html">Levi-Civita 联络的 Christoffel 公式</a>、<a href="def.isometry-surface.html">等距</a>、<a href="prop.geodesic-existence.html">测地线的局部存在唯一性</a>、<a href="def.geodesic.html">测地线</a>、<a href="prop.mobius-circle.html">保圆性</a>、<a href="prop.conformal-iff.html">保角性</a>、<a href="prop.disk-automorphisms.html">单位圆盘的全纯自同构</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">11 前提</span><a class="edge-perma" href="../proofs/e16.implication.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Poincaré 圆盘：曲率、等距、测地线与完备性</div>
+<div data-conclusion="prop.poincare-disk"><strong>结论</strong><div lang="zh-CN"><p>在 <span class="mx">$\mathbb{D}$</span> 上赋<strong>Poincaré 度量</strong></p><div class="mx mx-d">$$\mathrm{d}s^{2} = \frac{4\,|\mathrm{d}z|^{2}}{\left(1 - |z|^{2}\right)^{2}}.$$</div><p>(1) <a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率">高斯曲率</a>恒为 <span class="mx">$-1$</span>。圆盘在该度量诱导的距离下<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>。</p><p>(2) <a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.html" title="双全纯映射">双全纯</a>自映射恰为保定向的 Riemann <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>。反定向等距是双全纯自映射与<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复共轭</a>的复合。任意<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>自映射都不增加双曲长度。</p><p>(3) 非恒定极大<a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.html" title="测地线">测地线</a>的像是开直径或圆盘内与边界圆周正交的整段圆弧，参数是双曲弧长的仿射变换。反之，每条这样的直径或圆弧按双曲弧长参数化都是测地线。其余测地线是这些极大测地线的限制或常值曲线。任意两个不同点间的测地线段给出唯一的最短路径（按路径的像计）。</p><p>经 <a class="pn-xlink" data-xlink="thm.riemann-mapping" href="thm.riemann-mapping.html" title="Riemann 映射定理">Riemann 映射定理</a>，任何<a class="pn-xlink" data-xlink="def.simply-connected" href="def.simply-connected.html" title="单连通">单连通</a>真区域 <span class="mx">$\Omega \subset \mathbb{C}$</span> 都由此获得一个曲率 <span class="mx">$-1$</span> 的完备度量。</p></div></div>
+  <div class="proof"><p>记 <span class="mx">$\lambda(z)=2/(1-|z|^{2})$</span>。</p><p><strong>(1) 曲率。</strong> 记 <span class="mx">$u=\log\lambda$</span>，以 <span class="mx">$1,2$</span> 表示实坐标 <span class="mx">$x,y$</span>。由 <a class="pn-xlink" data-xlink="prop.levi-civita-christoffel-formula" href="prop.levi-civita-christoffel-formula.html" title="Levi-Civita 联络的 Christoffel 公式">Levi-Civita 联络的 Christoffel 公式</a>，<span class="mx">$g_{ij}=e^{2u}\delta_{ij}$</span> 给出 <a class="pn-xlink" data-xlink="def.christoffel-symbol" href="def.christoffel-symbol.html" title="Christoffel 符号"><span class="mx">$\Gamma^k_{ij}=\delta_{jk}u_i+\delta_{ik}u_j-\delta_{ij}u_k$</span></a>。按 <a class="pn-xlink" data-xlink="def.curvature-tensor" href="def.curvature-tensor.html" title="Riemann 曲率张量">Riemann 曲率张量</a>，<span class="mx">$R^1_{122}=\partial_1\Gamma^1_{22}-\partial_2\Gamma^1_{12}+\sum_p(\Gamma^1_{1p}\Gamma^p_{22}-\Gamma^1_{2p}\Gamma^p_{12})$</span>。括号内前后两项分别对 <span class="mx">$p$</span> 求和均为 <span class="mx">$-u_x^2+u_y^2$</span>，故 <span class="mx">$R^1_{122}=-u_{xx}-u_{yy}$</span>。于是 <a class="pn-xlink" data-xlink="def.gauss-curvature" href="def.gauss-curvature.html" title="Gauss 曲率"><span class="mx">$K=R_{1221}/\det g=-e^{-2u}\Delta u$</span></a>。直接求导得 <span class="mx">$\Delta u=4/(1-x^2-y^2)^2=\lambda^2$</span>，故 <span class="mx">$K=-1$</span>。</p><p><strong>(2) <a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>。</strong> 沿<a class="pn-xlink" data-xlink="def.holomorphic" href="def.holomorphic.html" title="全纯函数">全纯</a>自映射 <span class="mx">$\varphi$</span> 拉回的度量是 <span class="mx">$\lambda(\varphi(z))^2|\varphi'(z)|^2|\mathrm{d}z|^2$</span>，<a class="pn-xlink" data-xlink="thm.schwarz-pick" href="thm.schwarz-pick.html" title="Schwarz–Pick 定理">Schwarz–Pick</a> 说它 <span class="mx">$\le\lambda(z)^2|\mathrm{d}z|^2$</span>，且 <span class="mx">$\varphi$</span> 是自同构时处处取等号。故<a class="pn-xlink" data-xlink="def.biholomorphic" href="def.biholomorphic.html" title="双全纯映射">双全纯</a>自映射是保定向等距。<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ"><span class="mx">$z\mapsto\bar z$</span></a> 显然也是等距。沿分段光滑曲线积分即得长度不增。反之设 <span class="mx">$\varphi$</span> 是光滑微分同胚等距。度量与欧氏度量共形，所以 <span class="mx">$\mathrm{d}\varphi$</span> 在每点是<a class="pn-xlink" data-xlink="def.orthogonal-matrix" href="def.orthogonal-matrix.html" title="正交矩阵">正交矩阵</a>的正数倍；由<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通性</a>定向处处一致：保定向时满足 <a class="pn-xlink" data-xlink="thm.cauchy-riemann" href="thm.cauchy-riemann.html" title="Cauchy–Riemann 方程">Cauchy–Riemann 方程</a>，<span class="mx">$\varphi$</span> 双全纯；反定向时 <span class="mx">$\bar\varphi$</span> 双全纯。</p><p><strong>(3) 最短路径。</strong> 设 <span class="mx">$\gamma$</span> 是从 <span class="mx">$0$</span> 到 <span class="mx">$z\ne0$</span> 的分段 <span class="mx">$C^1$</span> 曲线。先旋转使终点为正<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a> <span class="mx">$|z|$</span>，写旋转后的曲线为 <span class="mx">$x(t)+iy(t)$</span>。因 <span class="mx">$|x'|\le|\gamma'|$</span> 且 <span class="mx">$x^2\le|\gamma|^2$</span>，有</p><div class="mx mx-d">$$L(\gamma)=\int\frac{2|\gamma'|}{1-|\gamma|^2}\,dt\ge\int\frac{2x'}{1-x^2}\,dt=\log\frac{1+|z|}{1-|z|}.$$</div><p>径向线段达到下界。若取等号，两个被积函数之差在各光滑段内部连续非负，故在每一段内部恒为零。于是 <span class="mx">$|\gamma'|=x'\ge0$</span>，从而 <span class="mx">$y'=0$</span>，由连续性知 <span class="mx">$y$</span> 始终为零，<span class="mx">$x$</span> 单调不减。因此最短路径的像唯一。</p><p>取 <span class="mx">$a\in\mathbb D$</span>，令 <span class="mx">$m_a(z)=(z-a)/(1-\bar a z)$</span>。由 <a class="pn-xlink" data-xlink="prop.disk-automorphisms" href="prop.disk-automorphisms.html" title="单位圆盘的全纯自同构">单位圆盘的全纯自同构</a>，这是把 <span class="mx">$a$</span> 送到 <span class="mx">$0$</span> 的自同构，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">逆映射</a>为 <span class="mx">$m_{-a}$</span>，它保持单位圆周，且在闭圆盘附近全纯、导数非零。因而它在那里<a class="pn-xlink" data-xlink="prop.conformal-iff" href="prop.conformal-iff.html" title="保角性">保角</a>，又由 <a class="pn-xlink" data-xlink="prop.mobius-circle" href="prop.mobius-circle.html" title="保圆性">保圆性</a> 把<a class="pn-xlink" data-xlink="def.generalized-circle" href="def.generalized-circle.html" title="广义圆">广义圆</a>映到广义圆。因此直径的像只能是直径或正交圆弧。反过来，对任一这样的弧取弧上的点 <span class="mx">$a$</span>，像若为圆 <span class="mx">$|w-c|=r$</span> 的一部分，则过原点要求 <span class="mx">$|c|=r$</span>，正交要求 <span class="mx">$|c|^2=1+r^2$</span>，矛盾。故像是直径。任意两个不同点间的最短路径由此化为径向线段，像正是连接二者的唯一上述弧段或直径的一段。</p><p><strong>仿射参数与<a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.html" title="测地线">测地线</a>方程。</strong> 实轴上 <span class="mx">$\Gamma^1_{11}=2x/(1-x^2)$</span>，<span class="mx">$\Gamma^2_{11}=0$</span>。取 <span class="mx">$\gamma(t)=(x(t),0)$</span>，其中 <span class="mx">$x(t)=\tanh(t/2)$</span>，<span class="mx">$t\in\mathbb R$</span>。由 <span class="mx">$\dot x=(1-x^2)/2$</span>、<span class="mx">$\ddot x=-x\dot x$</span> 得 <span class="mx">$\ddot x+\Gamma^1_{11}\dot x^2=0$</span>，第二个分量也满足方程，且 <span class="mx">$\lambda\dot x=1$</span>。故它是单位速测地线。等距搬运局部坐标后，度量系数及其 <a class="pn-xlink" data-xlink="def.christoffel-symbol" href="def.christoffel-symbol.html" title="Christoffel 符号">Christoffel 记号</a>相同，所以保持测地线方程。由旋转和 <span class="mx">$m_a$</span> 的逆变换，上述每条直径或圆弧都有这样的单位速参数。</p><p>对任意非零初速度，先将初点送到原点，再旋转使初速度沿正实轴。若双曲速率为 <span class="mx">$v$</span>，以初时刻为 <span class="mx">$0$</span>，则 <span class="mx">$\gamma(vt)$</span> 具有该初值。由 <a class="pn-xlink" data-xlink="prop.geodesic-existence" href="prop.geodesic-existence.html" title="测地线的局部存在唯一性">测地线的局部存在唯一性</a>，解在初点附近唯一；在公共定义区间内位置与速度相同的时刻集<a class="pn-xlink" data-xlink="prop.connected-clopen" href="prop.connected-clopen.html" title="连通性的闭开集判据">既开又闭</a>，故解处处相同。显式解定义于全实轴，因而给出全部非恒定极大测地线，零初速度则给出常值解。每个非恒定解的有限弧段都是前面求出的最短路径，特别地局部最短。</p><p><strong><a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备性</a>。</strong> 距离记为 <span class="mx">$\delta$</span>，则 <span class="mx">$\delta(0,z)=\log\frac{1+|z|}{1-|z|}$</span>。<span class="mx">$\delta$</span>-Cauchy 列到 <span class="mx">$0$</span> 的距离有界，故全体落在某个 <span class="mx">$|z|\le r&lt;1$</span> 中。因 <span class="mx">$\lambda\ge2$</span>，任何曲线的长度不小于两倍欧氏长度，故 <span class="mx">$\delta(z,w)\ge2|z-w|$</span>，序列在欧氏意义下收敛到某个 <span class="mx">$z_*$</span>（<span class="mx">$|z_*|\le r$</span>）；在 <span class="mx">$|z|\le r$</span> 上沿直线段积分得 <span class="mx">$\delta(z_n,z_*)\le\frac{2}{1-r^2}|z_n-z_*|\to0$</span>。</p><p><strong><a class="pn-xlink" data-xlink="def.simply-connected" href="def.simply-connected.html" title="单连通">单连通</a>真区域。</strong> 由 <a class="pn-xlink" data-xlink="thm.riemann-mapping" href="thm.riemann-mapping.html" title="Riemann 映射定理">Riemann 映射定理</a> 取双全纯 <span class="mx">$f : \Omega \to \mathbb{D}$</span>，在 <span class="mx">$\Omega$</span> 上用拉回度量；<span class="mx">$f$</span> 是等距，故曲率 <span class="mx">$-1$</span> 且<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>。两个这样的 <span class="mx">$f$</span> 相差 <span class="mx">$\mathbb{D}$</span> 的自同构，所以度量与 <span class="mx">$f$</span> 的选取无关。<span class="mx">$\blacksquare$</span></p></div>
+  <div class="edge-note"><p>圆盘模型中，从原点出发的单位速<a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.html" title="测地线">测地线</a>在双曲时间趋于无穷时才趋近边界。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">6</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.biholomorphic-for-poincare-disk">
+  <div class="edge-line"><span class="edge-head"><a href="def.biholomorphic.html">双全纯映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要辨认哪些圆盘<a class="pn-xlink" data-xlink="def.isometry-surface" href="def.isometry-surface.html" title="等距">等距</a>映射的正逆两个方向都全纯。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complete-to-poincare-disk">
+  <div class="edge-line"><span class="edge-head"><a href="def.complete.html">完备</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论断言圆盘按双曲距离成为<a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>的<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.isometry-to-poincare-disk">
+  <div class="edge-line"><span class="edge-head"><a href="def.isometry-surface.html">等距</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把圆盘的双全纯自映射与保持双曲度量的光滑映射相对照。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.riemannian-metric-to-poincare-disk">
+  <div class="edge-line"><span class="edge-head"><a href="def.riemannian-metric.html">Riemann 度量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在欧氏内积上乘以随位置变化的正因子，得到圆盘上的长度与距离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gauss-curvature-to-poincare-disk">
+  <div class="edge-line"><span class="edge-head"><a href="def.gauss-curvature.html">Gauss 曲率</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要从圆盘的共形度量算出每一点的曲率都等于负一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-prop.poincare-disk-geodesic">
+  <div class="edge-line"><span class="edge-head"><a href="def.geodesic.html">测地线</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Poincaré 圆盘的<a class="pn-xlink" data-xlink="def.geodesic" href="def.geodesic.html" title="测地线">测地线</a>是正交于边界的圆弧/直线 —— 命题陈述里直接出现「<strong>测地线</strong>」。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>王晓光《复变函数》，高等教育出版社，2025，§31.1–31.2</li><li>Beardon–Minda, The hyperbolic metric and geometric function theory, §§2–5</li><li>Stein–Shakarchi, Complex Analysis, Ch. 8 §2.1</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">37 个</span></h2><ul class="sibs"><li><a href="def.cross-ratio.html">交比</a><span class="lay">layer 21</span></li><li><a href="def.generalized-circle.html">广义圆</a><span class="lay">layer 21</span></li><li><a href="def.prime-end.html">素端</a><span class="lay">layer 21</span></li><li><a href="def.symmetric-point.html">关于圆的对称点</a><span class="lay">layer 22</span></li><li><a href="prop.generalized-circle-three-points.html">三点决定广义圆</a><span class="lay">layer 22</span></li><li><a href="prop.mobius-group.html">分式线性变换成群</a><span class="lay">layer 22</span></li><li><a href="prop.prime-end-neighborhoods.html">素端的邻域与印象</a><span class="lay">layer 22</span></li><li><a href="def.compact-uniform-convergence.html">紧子集上的一致收敛</a><span class="lay">layer 23</span></li><li><a href="prop.cross-ratio-invariant.html">交比的完全不变性</a><span class="lay">layer 23</span></li><li><a href="prop.real-mobius-half-plane.html">实分式线性变换与上半平面</a><span class="lay">layer 23</span></li><li><a href="prop.mobius-three-points.html">三点决定分式线性变换</a><span class="lay">layer 24</span></li><li><a href="def.normal-family.html">正规族</a><span class="lay">layer 25</span></li><li><a href="prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a><span class="lay">layer 25</span></li><li><a href="prop.mobius-classification.html">分式线性变换的分类</a><span class="lay">layer 25</span></li><li><a href="prop.mobius-circle.html">保圆性</a><span class="lay">layer 26</span></li><li><a href="prop.mobius-symmetry.html">分式线性变换保对称点</a><span class="lay">layer 27</span></li><li><a href="prop.mobius-biholomorphic.html">分式线性变换的球面全纯性</a><span class="lay">layer 30</span></li><li><a href="thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a><span class="lay">layer 30</span></li><li><a href="cor.disk-half-plane.html">圆盘与半平面的分式线性等价</a><span class="lay">layer 31</span></li><li><a href="prop.symmetric-orthogonality.html">对称点的正交判据</a><span class="lay">layer 31</span></li><li><a href="prop.jordan-small-arc-component.html">Jordan 区域中趋短弧切出的小域</a><span class="lay">layer 33</span></li><li><a href="prop.joukowski.html">Joukowski 映射</a><span class="lay">layer 37</span></li><li><a href="prop.holomorphic-mean-value.html">全纯函数的平均值公式</a><span class="lay">layer 41</span></li><li><a href="prop.conformal-short-image-arcs.html">共形映射下的短像弧</a><span class="lay">layer 42</span></li><li><a href="thm.max-modulus.html">最大模原理</a><span class="lay">layer 42</span></li><li><a href="lem.schwarz.html">Schwarz 引理</a><span class="lay">layer 43</span></li><li><a href="prop.disk-automorphisms.html">单位圆盘的全纯自同构</a><span class="lay">layer 44</span></li><li><a href="thm.boundary-correspondence.html">边界对应定理</a><span class="lay">layer 45</span></li><li><a href="thm.montel.html">Montel 定理</a><span class="lay">layer 45</span></li><li><a href="thm.schwarz-pick.html">Schwarz–Pick 定理</a><span class="lay">layer 45</span></li><li><a href="thm.open-mapping.html">开映射定理</a><span class="lay">layer 47</span></li><li><a href="thm.sphere-automorphisms.html">Riemann 球面的全纯自同构</a><span class="lay">layer 47</span></li><li><a href="thm.montel-omitted-values.html">Montel 漏值判据</a><span class="lay">layer 48</span></li><li><a href="prop.standard-maps.html">标准共形映射</a><span class="lay">layer 49</span></li><li><a href="thm.riemann-mapping.html">Riemann 映射定理</a><span class="lay">layer 49</span></li><li><a href="thm.schwarz-christoffel.html">Schwarz–Christoffel 公式</a><span class="lay">layer 50</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.poincare-disk">在星图里打开「Poincaré 圆盘与双曲几何」</a>　·　
+      <a href="../browse/analysis.mapping.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.poincare-disk.md">Markdown 原文</a>　·　
+      <a href="prop.poincare-disk.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.poincare-disk</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

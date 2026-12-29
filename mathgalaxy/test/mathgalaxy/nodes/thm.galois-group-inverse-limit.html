@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galois 群是有限 Galois 群的逆极限（A Galois group as an inverse limit of finite ones） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 E/F 是正规可分代数扩张， L 取遍 E/F 的有限 Galois 中间域（按包含有向）。限制映射给出群同构 AutF(E)≅varprojlimGal(L/F) 。赋予左端 Krull 拓扑、右端逆极限拓扑，此同构也是同胚，故 AutF(E) 成为投射有限群。 · English: A Galois group as an inverse limit of finite ones">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.galois-group-inverse-limit.html">
+<link rel="alternate" type="text/markdown" href="thm.galois-group-inverse-limit.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.galois-group-inverse-limit.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.galois-group-inverse-limit.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.galois-group-inverse-limit.html">
+<link rel="alternate" hreflang="x-default" href="thm.galois-group-inverse-limit.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="Galois 群是有限 Galois 群的逆极限（A Galois group as an inverse limit of finite ones） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 E/F 是正规可分代数扩张， L 取遍 E/F 的有限 Galois 中间域（按包含有向）。限制映射给出群同构 AutF(E)≅varprojlimGal(L/F) 。赋予左端 Krull 拓扑、右端逆极限拓扑，此同构也是同胚，故 AutF(E) 成为投射有限群。 · English: A Galois group as an inverse limit of finite ones">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.galois-group-inverse-limit.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.galois-group-inverse-limit.html#concept","name":"Galois 群是有限 Galois 群的逆极限","alternateName":"A Galois group as an inverse limit of finite ones","description":"设 E/F 是正规可分代数扩张， L 取遍 E/F 的有限 Galois 中间域（按包含有向）。限制映射给出群同构 AutF(E)≅varprojlimGal(L/F) 。赋予左端 Krull 拓扑、右端逆极限拓扑，此同构也是同胚，故 AutF(E) 成为投射有限群。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.galois-group-inverse-limit.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"Galois 理论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.galois.html"},{"@type":"ListItem","position":4,"name":"Galois 群是有限 Galois 群的逆极限","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.galois-group-inverse-limit.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.galois.html">Galois 理论</a><span class="sep">›</span><span aria-current="page">Galois 群是有限 Galois 群的逆极限</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.galois-group-inverse-limit.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>Galois 群是有限 Galois 群的逆极限<span class="en" lang="en">A Galois group as an inverse limit of finite ones</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.galois-group-inverse-limit">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.galois-group-inverse-limit.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 31</li><li>抽象代数</li><li>Galois 理论</li></ul>
+    <p class="idline"><code>thm.galois-group-inverse-limit</code> · 定理</p>
+    <p class="aka"><span class="aka-k">又称</span>A Galois group as an inverse limit of finite ones</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$E/F$</span></a> 是<a class="pn-xlink" data-xlink="def.normal-extension" href="def.normal-extension.html" title="正规扩张">正规</a><a class="pn-xlink" data-xlink="def.separable-extension" href="def.separable-extension.html" title="可分扩张">可分</a><a class="pn-xlink" data-xlink="def.algebraic-extension" href="def.algebraic-extension.html" title="代数扩张">代数扩张</a>，<span class="mx">$L$</span> 取遍 <span class="mx">$E/F$</span> 的<a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">有限 Galois 中间域</a>（按包含有向）。<a class="pn-xlink" data-xlink="cor.infinite-galois-restriction" href="cor.infinite-galois-restriction.html" title="限制同态的满性">限制映射</a>给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a> <span class="mx" data-mg-linked-tex="\href{def.galois-group.html}{\operatorname{Aut}_{F}(E)}\cong\href{def.profinite-group.html}{\varprojlim}\href{def.galois-group.html}{\operatorname{Gal}(L/F)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;},{&quot;href&quot;:&quot;def.profinite-group.html&quot;,&quot;target&quot;:&quot;def.profinite-group&quot;},{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$\operatorname{Aut}_{F}(E)\cong\varprojlim\operatorname{Gal}(L/F)$</span>。赋予左端 <a class="pn-xlink" data-xlink="def.krull-topology" href="def.krull-topology.html" title="Krull 拓扑">Krull 拓扑</a>、右端<a class="pn-xlink" data-xlink="def.profinite-group" href="def.profinite-group.html" title="投射有限群">逆极限拓扑</a>，此同构也是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，故 <a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群"><span class="mx">$\operatorname{Aut}_{F}(E)$</span></a> 成为<a class="pn-xlink" data-xlink="def.profinite-group" href="def.profinite-group.html" title="投射有限群">投射有限群</a>。</p>
+  </section>
+
+  
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.en.html" title="field extension"><span class="mx">$E/F$</span></a> be a <a class="pn-xlink" data-xlink="def.normal-extension" href="def.normal-extension.en.html" title="normal extension">normal</a> <a class="pn-xlink" data-xlink="def.separable-extension" href="def.separable-extension.en.html" title="separable extension">separable</a> <a class="pn-xlink" data-xlink="def.algebraic-extension" href="def.algebraic-extension.en.html" title="algebraic extension">algebraic extension</a>, and let <span class="mx">$L$</span> run over the <a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.en.html" title="Galois extension">finite Galois intermediate fields</a> of <span class="mx">$E/F$</span> (directed by inclusion). Restriction maps give a <a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.en.html" title="group homomorphism">group isomorphism</a> <span class="mx" data-mg-linked-tex="\href{def.galois-group.en.html}{\operatorname{Aut}_{F}(E)}\cong\href{def.profinite-group.en.html}{\varprojlim}\href{def.galois-group.en.html}{\operatorname{Gal}(L/F)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.galois-group.en.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;},{&quot;href&quot;:&quot;def.profinite-group.en.html&quot;,&quot;target&quot;:&quot;def.profinite-group&quot;},{&quot;href&quot;:&quot;def.galois-group.en.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$\operatorname{Aut}_{F}(E)\cong\varprojlim\operatorname{Gal}(L/F)$</span>. With the <a class="pn-xlink" data-xlink="def.krull-topology" href="def.krull-topology.en.html" title="Krull topology">Krull topology</a> on the left side and the inverse limit topology on the right side, this isomorphism is also a <a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.en.html" title="homeomorphism">homeomorphism</a>, so <a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.en.html" title="Galois group"><span class="mx">$\operatorname{Aut}_{F}(E)$</span></a> becomes a profinite group.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.krull-neighborhoods">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.profinite-kernel-basis.html">投射核构成单位元邻域基</a> <span class="plus">+</span> <a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a> <span class="plus">+</span> <a href="def.product-topology.html">积拓扑</a> <span class="arrow">⟹</span> <a href="prop.krull-neighborhoods.html">Krull 拓扑的邻域基</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.krull-neighborhoods.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把有限层上的一致写成投射核的陪集</div>
+<div data-conclusion="prop.krull-neighborhoods"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$E/F$</span></a> 为 <a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">Galois 扩张</a>，给 <a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">Galois 群</a> <a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群"><span class="mx">$G=\operatorname{Gal}(E/F)=\operatorname{Aut}_F(E)$</span></a> 赋予 <a class="pn-xlink" data-xlink="def.krull-topology" href="def.krull-topology.html" title="Krull 拓扑">Krull 拓扑</a>。给定 <span class="mx">$\sigma\in G$</span>，令</p><div class="mx mx-d" data-mg-linked-tex="U_K(\sigma)=\{\tau\in G:\href{def.krull-topology.html}{\tau|_K=\sigma|_K}\}," data-mg-part-links="[{&quot;href&quot;:&quot;def.krull-topology.html&quot;,&quot;target&quot;:&quot;def.krull-topology&quot;}]">$$U_K(\sigma)=\{\tau\in G:\tau|_K=\sigma|_K\},$$</div><p>其中 <span class="mx">$K$</span> 遍历<a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">有限 Galois 中间域</a>。这些集合构成 <span class="mx">$\sigma$</span> 的<a class="pn-xlink" data-xlink="def.clopen" href="def.clopen.html" title="闭开集">开闭</a><a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>。在单位元处，它们就是各<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">限制同态</a>的<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a>。特别地，<span class="mx">$\sigma$</span> 属于<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a> <span class="mx">$H$</span> 的<a class="pn-xlink" data-xlink="def.closure" href="def.closure.html" title="拓扑闭包">闭包</a>，当且仅当对每个这样的 <span class="mx">$K$</span>，都能找到一个 <span class="mx">$h\in H$</span> 与 <span class="mx">$\sigma$</span> 在 <span class="mx">$K$</span> 上一致。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.galois-group-inverse-limit" href="thm.galois-group-inverse-limit.html" title="Galois 群是有限 Galois 群的逆极限">Galois 群的逆极限表示</a>，每个限制映射就是相应的<a class="pn-xlink" data-xlink="def.profinite-group" href="def.profinite-group.html" title="投射有限群">坐标投射</a>。</p><p>由<a class="pn-xlink" data-xlink="lem.profinite-kernel-basis" href="lem.profinite-kernel-basis.html" title="投射核构成单位元邻域基">投射核邻域基引理</a>，限制到 <span class="mx">$K$</span> 的<a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核">核</a> <a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群"><span class="mx">$\operatorname{Gal}(E/K)$</span></a> 构成单位元处的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>。左乘 <span class="mx">$\sigma$</span> 把这个核送到 <span class="mx">$U_K(\sigma)$</span>，因为 <span class="mx">$\sigma^{-1}\tau$</span> 固定 <span class="mx">$K$</span> 当且仅当两者在 <span class="mx">$K$</span> 上一致。在<a class="pn-xlink" data-xlink="def.profinite-group" href="def.profinite-group.html" title="投射有限群">逆极限</a>中，左乘逐坐标作用，每个坐标上都是有限<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散</a>群的<a class="pn-xlink" data-xlink="def.permutation-group" href="def.permutation-group.html" title="置换群与对称群">置换</a>。它和逆置换都把<a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">只限制有限个坐标</a>的<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">基本开集</a>拉回为同类<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，故左乘与其逆都<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>，左乘是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。这就把单位元处的邻域基送到所需的<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">陪集</a>邻域基。每个集合也是有限离散群中一个单点的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>，因而<a class="pn-xlink" data-xlink="def.clopen" href="def.clopen.html" title="闭开集">既开又闭</a>。</p><p>由<a class="pn-xlink" data-xlink="prop.closed-closure-laws" href="prop.closed-closure-laws.html" title="闭集运算与闭包的邻域判据">闭包的邻域判据</a>，<span class="mx">$\sigma$</span> 属于 <span class="mx">$H$</span> 的闭包恰好当每个这样的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>都与 <span class="mx">$H$</span> 相交。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="lem.finite-galois-subextensions.html">Galois 扩张是有限 Galois 子扩张的有向并</a>、<a href="prop.galois-extension-criteria.html">有限 Galois 扩张的等价条件</a>、<a href="cor.infinite-galois-restriction.html">限制同态的满性</a>、<a href="def.krull-topology.html">Krull 拓扑</a>、<a href="def.profinite-group.html">投射有限群</a>、<a href="def.product-topology.html">积拓扑</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.galois-group-inverse-limit.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从有限正规闭包组成的有向族拼接自同构</div>
+<div data-conclusion="thm.galois-group-inverse-limit"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="def.field-extension.html" title="域扩张"><span class="mx">$E/F$</span></a> 是<a class="pn-xlink" data-xlink="def.normal-extension" href="def.normal-extension.html" title="正规扩张">正规</a><a class="pn-xlink" data-xlink="def.separable-extension" href="def.separable-extension.html" title="可分扩张">可分</a><a class="pn-xlink" data-xlink="def.algebraic-extension" href="def.algebraic-extension.html" title="代数扩张">代数扩张</a>，<span class="mx">$L$</span> 取遍 <span class="mx">$E/F$</span> 的<a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">有限 Galois 中间域</a>（按包含有向）。<a class="pn-xlink" data-xlink="cor.infinite-galois-restriction" href="cor.infinite-galois-restriction.html" title="限制同态的满性">限制映射</a>给出<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a> <span class="mx" data-mg-linked-tex="\href{def.galois-group.html}{\operatorname{Aut}_{F}(E)}\cong\href{def.profinite-group.html}{\varprojlim}\href{def.galois-group.html}{\operatorname{Gal}(L/F)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;},{&quot;href&quot;:&quot;def.profinite-group.html&quot;,&quot;target&quot;:&quot;def.profinite-group&quot;},{&quot;href&quot;:&quot;def.galois-group.html&quot;,&quot;target&quot;:&quot;def.galois-group&quot;}]">$\operatorname{Aut}_{F}(E)\cong\varprojlim\operatorname{Gal}(L/F)$</span>。赋予左端 <a class="pn-xlink" data-xlink="def.krull-topology" href="def.krull-topology.html" title="Krull 拓扑">Krull 拓扑</a>、右端<a class="pn-xlink" data-xlink="def.profinite-group" href="def.profinite-group.html" title="投射有限群">逆极限拓扑</a>，此同构也是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，故 <a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群"><span class="mx">$\operatorname{Aut}_{F}(E)$</span></a> 成为<a class="pn-xlink" data-xlink="def.profinite-group" href="def.profinite-group.html" title="投射有限群">投射有限群</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="lem.finite-galois-subextensions" href="lem.finite-galois-subextensions.html" title="Galois 扩张是有限 Galois 子扩张的有向并">有限 Galois 子扩张的有向并引理</a>，各<a class="pn-xlink" data-xlink="def.galois-extension" href="def.galois-extension.html" title="Galois 扩张">有限 Galois 中间域</a>覆盖 <span class="mx">$E$</span>，并且任意两个都有<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">共同上界</a>。</p><p>由<a class="pn-xlink" data-xlink="prop.galois-extension-criteria" href="prop.galois-extension-criteria.html" title="有限 Galois 扩张的等价条件">有限 Galois 扩张判据</a>，<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群"><span class="mx">$\operatorname{Gal}(L/F)$</span></a> 是有限<a class="pn-xlink" data-xlink="def.group" href="def.group.html" title="群">群</a>。由<a class="pn-xlink" data-xlink="cor.infinite-galois-restriction" href="cor.infinite-galois-restriction.html" title="限制同态的满性">限制同态定理</a>，若 <span class="mx">$L\subseteq M$</span>，就有从 <span class="mx">$M$</span> 的群到 <span class="mx">$L$</span> 的群的限制<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。限制两次等于直接限制，因此这些群组成<a class="pn-xlink" data-xlink="def.inverse-limit-sets" href="def.inverse-limit-sets.html" title="集合的有向逆向极限">逆系统</a>。每个 <a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群"><span class="mx">$\sigma\in G=\operatorname{Gal}(E/F)$</span></a> 给出<a class="pn-xlink" data-xlink="def.inverse-limit-sets" href="def.inverse-limit-sets.html" title="集合的有向逆向极限">相容族</a> <a class="pn-xlink" data-xlink="def.inverse-limit-sets" href="def.inverse-limit-sets.html" title="集合的有向逆向极限"><span class="mx">$(\sigma|_L)_L$</span></a>，这定义了<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。因为每个元素都在某个 <span class="mx">$L$</span> 中，此同态<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>。</p><p>给定相容族 <a class="pn-xlink" data-xlink="def.inverse-limit-sets" href="def.inverse-limit-sets.html" title="集合的有向逆向极限"><span class="mx">$(\sigma_L)_L$</span></a>，对 <span class="mx">$x\in E$</span> 选取包含 <span class="mx">$x$</span> 的 <span class="mx">$L$</span>，令 <span class="mx">$\sigma(x)=\sigma_L(x)$</span>。若另选 <span class="mx">$M$</span>，在共同上界中限制到两边，所得取值相同。将两个元素放在同一个有限 Galois 中间域中，就能验证加法和乘法。各层<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>都逐点固定 <span class="mx">$F$</span>，故所得映射也固定 <span class="mx">$F$</span>。因为群同态保持逆元，各层限制映射把 <span class="mx">$\sigma_M^{-1}$</span> 送到 <span class="mx">$\sigma_L^{-1}$</span>，所以逐项取逆仍得到相容族。相应映射在每个 <span class="mx">$L$</span> 上都与 <span class="mx">$\sigma$</span> 互逆，故在 <span class="mx">$E$</span> 上互逆。因此同态也是满射。在<a class="pn-xlink" data-xlink="def.profinite-group" href="def.profinite-group.html" title="投射有限群">逆极限</a>的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>中，<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>由<a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">有限个坐标的取值条件</a>生成。沿这个群同构拉回，每个坐标条件正是相应的限制映射的取值条件。按 <a class="pn-xlink" data-xlink="def.krull-topology" href="def.krull-topology.html" title="Krull 拓扑">Krull 拓扑</a>的定义，这些条件生成左端拓扑，故同构是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。各有限离散群的乘法与求逆<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>。乘积中这两种运算逐坐标进行，故也连续；限制到逆极限<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>仍连续。把它们沿同胚移回左端，就得到所需的<a class="pn-xlink" data-xlink="def.topological-group" href="def.topological-group.html" title="拓扑群">拓扑群</a>结构。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">8</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.g103-topological-group-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-group.html">拓扑群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.profinite-group" href="def.profinite-group.html" title="投射有限群">逆极限</a>的群运算和拓扑共同给出<a class="pn-xlink" data-xlink="def.topological-group" href="def.topological-group.html" title="拓扑群">拓扑群</a>结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-homeomorphism-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.homeomorphism.html">同胚</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求对应<a class="pn-xlink" data-xlink="def.inverse-limit-sets" href="def.inverse-limit-sets.html" title="集合的有向逆向极限">相容族</a>的<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>与其逆都<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g103-group-hom-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-hom.html">群同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="cor.infinite-galois-restriction" href="cor.infinite-galois-restriction.html" title="限制同态的满性">限制映射</a>保持<a class="pn-xlink" data-xlink="def.galois-group" href="def.galois-group.html" title="Galois 群">自同构</a>的复合，得到<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同构</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.inverse-limit-sets-to-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.inverse-limit-sets.html">集合的有向逆向极限</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限层自同构在较小中间域上的限制须与该层指定的自同构一致。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.krull-topology-for-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.krull-topology.html">Krull 拓扑</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限层限制映射定义的拓扑，正好对应逆极限从离散群乘积继承的拓扑。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.profinite-group-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.profinite-group.html">投射有限群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限层取<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>后，所得<a class="pn-xlink" data-xlink="def.profinite-group" href="def.profinite-group.html" title="投射有限群">逆极限</a>给出全群的投射有限结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-group-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.galois-group.html">Galois 群</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每层由该中间域上逐点固定基域的自同构组成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.galois-extension-galois-group-inverse-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.galois-extension.html">Galois 扩张</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只取有限正规可分中间扩张，以便通过限制把各层自同构联系起来。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Fields and Galois Theory, v5.10, Example 7.26, p. 102</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">21 个</span></h2><ul class="sibs"><li><a href="def.galois-group.html">Galois 群</a><span class="lay">layer 15</span></li><li><a href="def.fixed-field.html">不动域</a><span class="lay">layer 16</span></li><li><a href="prop.fixed-field-order.html">不动域与子群包含反向</a><span class="lay">layer 17</span></li><li><a href="def.galois-extension.html">Galois 扩张</a><span class="lay">layer 19</span></li><li><a href="def.krull-topology.html">Krull 拓扑</a><span class="lay">layer 20</span></li><li><a href="thm.artin-fixed-field-degree.html">Artin 不动域定理</a><span class="lay">layer 22</span></li><li><a href="prop.polynomial-galois-group-action.html">多项式 Galois 群对根的作用</a><span class="lay">layer 27</span></li><li><a href="prop.polynomial-galois-group-choice.html">多项式的 Galois 群与分裂域的选择</a><span class="lay">layer 27</span></li><li><a href="cor.infinite-galois-restriction.html">限制同态的满性</a><span class="lay">layer 28</span></li><li><a href="thm.infinite-galois-fixed-field.html">任意 Galois 扩张的不动域</a><span class="lay">layer 28</span></li><li><a href="cor.finite-galois-embedding-count.html">有限 Galois 扩张的嵌入即自同构</a><span class="lay">layer 29</span></li><li><a href="prop.infinite-galois-normal-intermediate.html">正规中间域与正规子群</a><span class="lay">layer 29</span></li><li><a href="lem.finite-galois-subextensions.html">Galois 扩张是有限 Galois 子扩张的有向并</a><span class="lay">layer 30</span></li><li><a href="prop.galois-extension-criteria.html">有限 Galois 扩张的等价条件</a><span class="lay">layer 30</span></li><li><a href="thm.galois-correspondence.html">Galois 基本定理</a><span class="lay">layer 31</span></li><li><a href="prop.galois-correspondence-lattice.html">Galois 对应下的合成与交</a><span class="lay">layer 32</span></li><li><a href="prop.galois-quotient-realization.html">有限 Galois 群的商与核的不动域</a><span class="lay">layer 32</span></li><li><a href="prop.krull-neighborhoods.html">Krull 拓扑的邻域基</a><span class="lay">layer 32</span></li><li><a href="prop.galois-open-subgroup.html">Krull 拓扑下的开子群与有限中间域</a><span class="lay">layer 33</span></li><li><a href="thm.krull-galois-correspondence.html">一般 Galois 扩张的闭子群对应</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.galois-group-inverse-limit">在星图里打开「Galois 群是有限 Galois 群的逆极限」</a>　·　
+      <a href="../browse/algebra.galois.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.galois-group-inverse-limit.md">Markdown 原文</a>　·　
+      <a href="thm.galois-group-inverse-limit.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.galois-group-inverse-limit</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

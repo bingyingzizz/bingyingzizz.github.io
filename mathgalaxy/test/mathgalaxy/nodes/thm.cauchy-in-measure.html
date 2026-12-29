@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>依测度 Cauchy 列必有依测度极限，且有一子列 a.e. 收敛（Cauchy in measure implies convergence） · 数学星图 MathGalaxy</title>
+<meta name="description" content="若实值或复值可测函数列 {fn} 依测度 Cauchy，则存在可测函数 f 使 fn → f 并且存在子列 {fnj} 使 fnj → f a.e. · English: Cauchy in measure implies convergence">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cauchy-in-measure.html">
+<link rel="alternate" type="text/markdown" href="thm.cauchy-in-measure.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="thm.cauchy-in-measure.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="thm.cauchy-in-measure.en.html">
+<link rel="alternate" hreflang="zh-CN" href="thm.cauchy-in-measure.html">
+<link rel="alternate" hreflang="x-default" href="thm.cauchy-in-measure.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="依测度 Cauchy 列必有依测度极限，且有一子列 a.e. 收敛（Cauchy in measure implies convergence） · 数学星图 MathGalaxy">
+<meta property="og:description" content="若实值或复值可测函数列 {fn} 依测度 Cauchy，则存在可测函数 f 使 fn → f 并且存在子列 {fnj} 使 fnj → f a.e. · English: Cauchy in measure implies convergence">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cauchy-in-measure.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cauchy-in-measure.html#concept","name":"依测度 Cauchy ⟹ 收敛","alternateName":"Cauchy in measure implies convergence","description":"若实值或复值可测函数列 {fn} 依测度 Cauchy，则存在可测函数 f 使 fn → f 并且存在子列 {fnj} 使 fnj → f a.e.","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cauchy-in-measure.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"定理, 依测度, 子列, Borel–Cantelli"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"可测函数与收敛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measurable.html"},{"@type":"ListItem","position":4,"name":"依测度 Cauchy ⟹ 收敛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/thm.cauchy-in-measure.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measurable.html">可测函数与收敛</a><span class="sep">›</span><span aria-current="page">依测度 Cauchy ⟹ 收敛</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="thm.cauchy-in-measure.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>依测度 Cauchy ⟹ 收敛<span class="en" lang="en">Cauchy in measure implies convergence</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=thm.cauchy-in-measure">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="thm.cauchy-in-measure.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">依测度 Cauchy 列必有依测度极限，且有一子列 a.e. 收敛</p>
+    <ul class="facts"><li>定理</li><li>依赖深度 layer 29</li><li>实变函数</li><li>数学分析</li><li>可测函数与收敛</li></ul>
+    <p class="idline"><code>thm.cauchy-in-measure</code> · 定理 · 依测度 · 子列 · Borel–Cantelli</p>
+    <p class="aka"><span class="aka-k">又称</span>依测度 Cauchy 收敛</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>若实值或复值<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>列 <span class="mx">$\{f_n\}$</span> <a class="pn-xlink" data-xlink="def.cauchy-in-measure" href="def.cauchy-in-measure.html" title="依测度 Cauchy">依测度 Cauchy</a>，则存在可测函数 <span class="mx">$f$</span> 使</p><a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛"><div class="mx mx-d">$$f_n \xrightarrow{\ \mu\ } f$$</div></a><p>并且存在<strong>子列</strong> <span class="mx">$\{f_{n_j}\}$</span> 使</p><a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛"><div class="mx mx-d">$$f_{n_j} \to f\quad  \text{a.e.}$$</div></a>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.cauchy-in-measure.html">依测度 Cauchy</a></section>
+<section class="sec notes"><h2>说明</h2><p>仅有一个<a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a>的子列不能推出全列<a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度收敛</a>。例如在单点概率空间上，交替取零和一的常函数列有两个收敛子列，却不<a class="pn-xlink" data-xlink="def.cauchy-in-measure" href="def.cauchy-in-measure.html" title="依测度 Cauchy">依测度 Cauchy</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed · notes reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>If a sequence <span class="mx">$\{f_n\}$</span> of real or complex measurable functions is Cauchy in measure, there is a measurable function <span class="mx">$f$</span> such that</p><a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.en.html" title="Convergence in measure"><div class="mx mx-d">$$f_n \xrightarrow{\ \mu\ } f$$</div></a><p>and a <strong>subsequence</strong> <span class="mx">$\{f_{n_j}\}$</span> such that</p><a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.en.html" title="Almost-everywhere convergence"><div class="mx mx-d">$$f_{n_j} \to f\quad  \text{a.e.}$$</div></a><h3>Notes <span class="abs-state">reviewed</span></h3><p>The existence of an almost everywhere convergent subsequence does not imply convergence in measure of the whole sequence. On a one-point probability space, the sequence of constant functions alternating between zero and one has two convergent subsequences but fails to be Cauchy in measure.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.measure-limit-unique">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.convergence-in-measure.html">依测度收敛</a> <span class="plus">+</span> <a href="def.cauchy-in-measure.html">依测度 Cauchy</a> <span class="plus">+</span> <a href="prop.measure-basic.html">测度的基本性质</a> <span class="arrow">⟹</span> <a href="prop.measure-limit-unique.html">依测度极限的唯一性与收敛子列</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.measure-limit-unique.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用三角不等式比较尾项和两个候选极限</div>
+<div data-conclusion="prop.measure-limit-unique"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f_n,f$</span> 为实值或复值可测函数。若 <span class="mx">$f_n$</span> <a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度收敛</a>于 <span class="mx">$f$</span>，则它<a class="pn-xlink" data-xlink="def.cauchy-in-measure" href="def.cauchy-in-measure.html" title="依测度 Cauchy">依测度 Cauchy</a>，任一<a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度极限</a>与 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>相等，且存在<a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a>于 <span class="mx">$f$</span> 的子列。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$|f_n-f_m|\ge t&gt;0$</span>，则 <span class="mx">$|f_n-f|$</span> 与 <span class="mx">$|f_m-f|$</span> 至少有一个大于 <span class="mx">$t/3$</span>。两坏集的测度都趋零，故为<a class="pn-xlink" data-xlink="def.cauchy-in-measure" href="def.cauchy-in-measure.html" title="依测度 Cauchy">依测度 Cauchy</a> 列。</p><p>若 <span class="mx">$g$</span> 也是<a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度极限</a>，则 <span class="mx">$\{|f-g|&gt;t\}$</span> 包含于 <span class="mx">$\{|f-f_n|&gt;t/2\}$</span> 和 <span class="mx">$\{|f_n-g|&gt;t/2\}$</span> 的并。令 <span class="mx">$n\to\infty$</span> 得左侧测度为零，再对 <span class="mx">$t=1/k$</span> 取<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">可数并</a>得唯一性。依测度 Cauchy 定理给出子列<a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a>到某个依测度极限，由唯一性即可改为 <span class="mx">$f$</span>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.cauchy-in-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.cauchy-in-measure.html">依测度 Cauchy</a>、<a href="def.convergence-in-measure.html">依测度收敛</a>、<a href="def.ae-convergence.html">几乎处处收敛</a>、<a href="prop.measurable-closure.html">可测函数的封闭性</a>、<a href="prop.measure-basic.html">测度的基本性质</a>、<a href="thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.cauchy-in-measure.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取快速 Cauchy 子列，坏集的尾并测度趋于零</div>
+<div data-conclusion="thm.cauchy-in-measure"><strong>结论</strong><div lang="zh-CN"><p>若实值或复值<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>列 <span class="mx">$\{f_n\}$</span> <a class="pn-xlink" data-xlink="def.cauchy-in-measure" href="def.cauchy-in-measure.html" title="依测度 Cauchy">依测度 Cauchy</a>，则存在可测函数 <span class="mx">$f$</span> 使</p><a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛"><div class="mx mx-d">$$f_n \xrightarrow{\ \mu\ } f$$</div></a><p>并且存在<strong>子列</strong> <span class="mx">$\{f_{n_j}\}$</span> 使</p><a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛"><div class="mx mx-d">$$f_{n_j} \to f\quad  \text{a.e.}$$</div></a></div></div>
+  <div class="proof"><p><strong>① 子列。</strong> 对每个 <span class="mx">$j$</span> 取 <span class="mx">$n_j$</span>（严格递增）使 <span class="mx">$\mu(\{|f_n-f_m|\ge2^{-j}\})\le2^{-j}$</span> 对一切 <span class="mx">$n,m\ge n_j$</span>。记 <span class="mx">$g_j=f_{n_j}$</span>，<span class="mx">$E_j=\{|g_{j+1}-g_j|\ge2^{-j}\}$</span>，则 <span class="mx">$\mu(E_j)\le2^{-j}$</span>。</p><p><strong>② 尾并。</strong> 令 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$F_k=\bigcup_{j\ge k}E_j$</span></a>，<span class="mx">$\mu(F_k)\le2^{1-k}$</span>。</p><p><strong>③ 一致 Cauchy。</strong> 若 <span class="mx">$x\notin F_k$</span>，则对 <span class="mx">$i&gt;j\ge k$</span>，</p><div class="mx mx-d">$$|g_i(x)-g_j(x)|\le\sum_{l=j}^{i-1}|g_{l+1}(x)-g_l(x)|&lt;\sum_{l\ge j}2^{-l}=2^{1-j}.$$</div><p><strong>④ 极限。</strong> <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$N:=\bigcap_kF_k$</span></a> 满足 <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集"><span class="mx">$\mu(N)\le\inf_k2^{1-k}=0$</span></a>。对 <span class="mx">$x\notin N$</span>，存在 <span class="mx">$k$</span> 使 <span class="mx">$x\notin F_k$</span>，由 ③，<span class="mx">$(g_j(x))_j$</span> 是 <a class="pn-xlink" data-xlink="def.cauchy-sequence" href="def.cauchy-sequence.html" title="Cauchy 列">Cauchy 列</a>。由<a class="pn-xlink" data-xlink="thm.cauchy-criterion" href="thm.cauchy-criterion.html" title="Cauchy 收敛准则">实数列的 Cauchy 准则</a>，它收敛，复值时分别考虑实部与虚部。令 <span class="mx">$f=\lim g_j$</span> 于 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$N^c=\bigcup_kF_k^c$</span></a>，<span class="mx">$f=0$</span> 于 <span class="mx">$N$</span>；<span class="mx">$f$</span> 可测（先把子列各项在<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <span class="mx">$N$</span> 上改成零，所得<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>列处处收敛，再用 <a class="pn-xlink" data-xlink="prop.measurable-closure" href="prop.measurable-closure.html" title="可测函数的封闭性">可测函数的封闭性</a>），且 <span class="mx">$g_j\to f$</span> a.e.</p><p><strong>⑤ <span class="mx">$g_j\to f$</span> 依测度。</strong> 若 <span class="mx">$x\notin F_k$</span>、<span class="mx">$j\ge k$</span>，令 <span class="mx">$i\to\infty$</span> 得 <span class="mx">$|g_j(x)-f(x)|\le2^{1-j}\le2^{1-k}$</span>。给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$k$</span> 使 <span class="mx">$2^{1-k}&lt;\varepsilon$</span>，则 <span class="mx">$j\ge k$</span> 时 <span class="mx">$\{|g_j-f|\ge\varepsilon\}\subseteq F_k$</span>，测度 <span class="mx">$\le2^{1-k}$</span>。再令 <span class="mx">$k\to\infty$</span> 得 <a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛"><span class="mx">$\mu(\{|g_j-f|\ge\varepsilon\})\to0$</span></a>。</p><p><strong>⑥ 整列。</strong> 对 <span class="mx">$\varepsilon&gt;0$</span>，</p><div class="mx mx-d">$$\{|f_n-f|\ge\varepsilon\}\subseteq\{|f_n-g_j|\ge\varepsilon/2\}\cup\{|g_j-f|\ge\varepsilon/2\}.$$</div><p>任给 <span class="mx">$\eta&gt;0$</span>，取 <span class="mx">$j$</span> 使第二项测度 <span class="mx">$&lt;\eta$</span> 且 <span class="mx">$n_j$</span> 大到使 Cauchy 性给出 <span class="mx">$n\ge n_j$</span> 时第一项测度 <span class="mx">$&lt;\eta$</span>（<span class="mx">$g_j=f_{n_j}$</span>）。于是 <span class="mx">$f_n\to f$</span> 依测度，子列 <span class="mx">$g_j$</span> <a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a>。<span class="mx">$\blacksquare$</span></p></div>
+  <div class="edge-note"><p>② 的关键是 <span class="mx">$\sum 2^{-k} &lt; \infty$</span>，它保证坏集尾并的测度趋于零，所以除去一个零集后，每个点至多落入有限多个坏集。</p></div>
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.measurable-function-cauchy-thm">
+  <div class="edge-line"><span class="edge-head"><a href="def.measurable-function.html">可测函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论给出的极限函数也可测。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.convergence-modes-cauchy-in-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.convergence-in-measure.html">依测度收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论给出一个<a class="pn-xlink" data-xlink="def.measurable-function" href="def.measurable-function.html" title="可测函数">可测函数</a>，作为全列的依测度极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.cauchy-thm">
+  <div class="edge-line"><span class="edge-head"><a href="def.cauchy-in-measure.html">依测度 Cauchy</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定理把「<a class="pn-xlink" data-xlink="def.cauchy-in-measure" href="def.cauchy-in-measure.html" title="依测度 Cauchy">依测度 Cauchy</a>」升级成「<a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度收敛</a> + a.e. 子列」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.ae-cauchy-in-measure">
+  <div class="edge-line"><span class="edge-head"><a href="def.ae-convergence.html">几乎处处收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论里抽出的子列是<strong>几乎处处</strong>收敛的。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Folland, Real Analysis, Theorem 2.30</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.measurable-function.html">可测函数</a><span class="lay">layer 4</span></li><li><a href="prop.measurable-criterion.html">可测性的两条判定准则</a><span class="lay">layer 5</span></li><li><a href="cor.continuous-measurable.html">连续 ⟹ Borel 可测</a><span class="lay">layer 6</span></li><li><a href="def.simple-function.html">简单函数</a><span class="lay">layer 20</span></li><li><a href="prop.measurable-product-and-realimag.html">积空间与实虚部</a><span class="lay">layer 20</span></li><li><a href="def.cauchy-in-measure.html">依测度 Cauchy</a><span class="lay">layer 21</span></li><li><a href="def.convergence-in-measure.html">依测度收敛</a><span class="lay">layer 21</span></li><li><a href="prop.measurable-level-sets.html">实值与扩充实值函数的水平集判据</a><span class="lay">layer 22</span></li><li><a href="def.ae-convergence.html">几乎处处收敛</a><span class="lay">layer 23</span></li><li><a href="def.almost-uniform-convergence.html">近一致收敛</a><span class="lay">layer 23</span></li><li><a href="prop.measurable-closure.html">可测函数的封闭性</a><span class="lay">layer 23</span></li><li><a href="def.lebesgue-measurable.html">Lebesgue 可测</a><span class="lay">layer 24</span></li><li><a href="prop.complete-measurable.html">完备性 ⟺ 不破坏可测性</a><span class="lay">layer 24</span></li><li><a href="thm.egorov.html">Егоров 定理</a><span class="lay">layer 24</span></li><li><a href="thm.simple-approximation.html">简单函数逼近</a><span class="lay">layer 24</span></li><li><a href="def.convergence-modes.html">五种收敛</a><span class="lay">layer 25</span></li><li><a href="prop.almost-uniform-convergence.html">近一致收敛与其他收敛方式</a><span class="lay">layer 25</span></li><li><a href="prop.completion-measurable-function.html">完备化后可改在零集上</a><span class="lay">layer 25</span></li><li><a href="prop.convergence-counterexamples.html">四个标准反例</a><span class="lay">layer 29</span></li><li><a href="prop.markov-integral.html">Markov 不等式</a><span class="lay">layer 29</span></li><li><a href="prop.L1-implies-measure.html">L¹ 收敛 ⟹ 依测度收敛</a><span class="lay">layer 30</span></li><li><a href="prop.measure-limit-unique.html">依测度极限的唯一性与收敛子列</a><span class="lay">layer 30</span></li><li><a href="ex.lebesgue-composition.html">连续内函数与 Lebesgue 可测外函数的复合反例</a><span class="lay">layer 31</span></li><li><a href="cor.dominated-L1-convergence.html">可积控制下的几乎处处收敛蕴含 L¹ 收敛</a><span class="lay">layer 34</span></li><li><a href="cor.lusin.html">Лузин 定理</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=thm.cauchy-in-measure">在星图里打开「依测度 Cauchy ⟹ 收敛」</a>　·　
+      <a href="../browse/analysis.measurable.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="thm.cauchy-in-measure.md">Markdown 原文</a>　·　
+      <a href="thm.cauchy-in-measure.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>thm.cauchy-in-measure</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

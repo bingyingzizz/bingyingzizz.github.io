@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在单点集上检验群公理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：群 ⟹ 平凡群。单点集上只有一种二元运算，因而 (ee)e=e=e(ee) 。唯一的元素 e 同时是左右单位元，也是自己的逆元。这验证了 def.group 的全部公理。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.trivial-group.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.structures.html#proofs">代数结构</a><span class="sep">›</span><span aria-current="page">imp.trivial-group</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.trivial-group</code></p>
+  <h1>在单点集上检验群公理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.group.html">群</a> <span class="op">⟹</span> <a href="../nodes/ex.trivial-group.html">平凡群</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group.html">群</a> <span class="an-en" lang="en">Group</span> <code>def.group</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是<strong>集合</strong>，<span class="mx">$\cdot$</span> 是 <span class="mx">$G$</span> 上的<strong><a class="pn-xlink" data-xlink="def.binary-operation" href="../nodes/def.binary-operation.html" title="二元运算">二元运算</a></strong>（即<a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a> <span class="mx" data-mg-linked-tex="\href{../nodes/def.cartesian-product.html}{G \times G} \to G" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.cartesian-product.html&quot;,&quot;target&quot;:&quot;def.cartesian-product&quot;}]">$G \times G \to G$</span>，<span class="mx">$(a, b) \mapsto a \cdot b$</span>）。称 <span class="mx">$(G, \cdot)$</span> 是一个<strong>群</strong>，当且仅当：</p><ul><li><strong>结合律</strong>：<span class="mx">$(a b) c = a (b c)$</span> 对一切 <span class="mx">$a, b, c \in G$</span> 成立；</li><li><strong>单位元</strong>：存在 <span class="mx">$e \in G$</span> 使 <span class="mx">$e a = a e = a$</span> 对一切 <span class="mx">$a$</span> 成立；</li><li><strong>逆元</strong>：对每个 <span class="mx">$a \in G$</span> 存在 <span class="mx">$a^{-1} \in G$</span> 使 <span class="mx">$a a^{-1} = a^{-1} a = e$</span>。</li></ul><p>群公理不要求交换律。满足交换律的群另称<a class="pn-xlink" data-xlink="def.abelian-group" href="../nodes/def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.trivial-group.html">平凡群</a> <span class="an-en" lang="en">Trivial group</span> <code>ex.trivial-group</code>
+  <div class="an-stm"><div data-conclusion="ex.trivial-group"><div lang="zh-CN"><p>集合 <span class="mx">$\{e\}$</span> 配上唯一的运算 <span class="mx">$e \cdot e := e$</span> 是一个<strong><a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a></strong>，叫<strong>平凡群</strong>，常记 <span class="mx">$1$</span> 或 <span class="mx">$\{e\}$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="ex.trivial-group"><strong>Conclusion</strong><div lang="en"><p>The set <span class="mx">$\{e\}$</span> with the unique operation <span class="mx">$e \cdot e := e$</span> is a <strong><a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.en.html" title="group">group</a></strong>, called the <strong>trivial group</strong> and often denoted by <span class="mx">$1$</span> or <span class="mx">$\{e\}$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Verify the group axioms on a singleton</h3><div class="proof" lang="en"><p>There is only one binary operation on a singleton, so <span class="mx">$(ee)e=e=e(ee)$</span>. The unique element <span class="mx">$e$</span> is both a left and a right identity and is its own inverse. This verifies all axioms in <a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.en.html" title="group">group</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>单点集上只有一种二元运算，因而 <span class="mx">$(ee)e=e=e(ee)$</span>。唯一的元素 <span class="mx">$e$</span> 同时是左右<a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">单位元</a>，也是自己的逆元。这验证了 <a class="pn-xlink" data-xlink="def.group" href="../nodes/def.group.html" title="群">群</a> 的全部公理。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.trivial-group">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/ex.trivial-group.html#e-imp.trivial-group">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.structures.html#proofs">代数结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.trivial-group.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

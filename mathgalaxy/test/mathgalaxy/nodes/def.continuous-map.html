@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>连续映射（continuous map） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 X 、 Y 是拓扑空间。映射 f : X → Y 连续，当且仅当每个开集的原像是开集： V ∈ TY ⟹ f^-1(V) ∈ TX 检验开集原像时可用 prop.continuity-subbasis。复合映射的连续性见 prop.continuous-composition，度量空间中的等价刻画见 prop… · English: continuous map">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous-map.html">
+<link rel="alternate" type="text/markdown" href="def.continuous-map.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.continuous-map.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.continuous-map.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.continuous-map.html">
+<link rel="alternate" hreflang="x-default" href="def.continuous-map.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="连续映射（continuous map） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 X 、 Y 是拓扑空间。映射 f : X → Y 连续，当且仅当每个开集的原像是开集： V ∈ TY ⟹ f^-1(V) ∈ TX 检验开集原像时可用 prop.continuity-subbasis。复合映射的连续性见 prop.continuous-composition，度量空间中的等价刻画见 prop… · English: continuous map">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous-map.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#D9649F">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous-map.html#concept","name":"连续映射","alternateName":"continuous map","description":"设 X 、 Y 是拓扑空间。映射 f : X → Y 连续，当且仅当每个开集的原像是开集： V ∈ TY ⟹ f^-1(V) ∈ TX 检验开集原像时可用 prop.continuity-subbasis。复合映射的连续性见 prop.continuous-composition，度量空间中的等价刻画见 prop…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous-map.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.continuous-map","keywords":"定义, 拓扑, 连续"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"拓扑学","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology"},{"@type":"ListItem","position":3,"name":"拓扑空间的基本语汇","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html"},{"@type":"ListItem","position":4,"name":"连续映射","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous-map.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#D9649F">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#topology">拓扑学</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/topology.general.html">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">连续映射</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.continuous-map.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>连续映射<span class="en" lang="en">continuous map</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.continuous-map">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.continuous-map.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 5</li><li>拓扑学</li><li>数学分析</li><li>拓扑空间的基本语汇</li></ul>
+    <p class="idline"><code>def.continuous-map</code> · 定义 · 拓扑 · 连续</p>
+    <p class="aka"><span class="aka-k">又称</span>连续映射<span class="aka-s">·</span>continuous map<span class="aka-s">·</span>连续性</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。映射 <span class="mx">$f : X \to Y$</span> <strong>连续</strong>，当且仅当<strong>每个开集的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>是开集</strong>：</p><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><div class="mx mx-d">$$V \in \mathcal{T}_Y \implies f^{-1}(V) \in \mathcal{T}_X$$</div></a>
+  </section>
+
+  <section class="sec"><h2>特例</h2><a href="def.metric-continuity.html">度量空间的连续</a> <a class="case-proof" href="../proofs/imp.metric-continuity-open-preimage.html">等价性证明</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> · <a href="prop.continuity-subbasis.html">连续性的基与子基判据</a> · <a href="prop.continuous-composition.html">连续映射的复合</a> · <a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a> · <a href="prop.net-continuity.html">连续性的网判据</a></section>
+<section class="sec notes"><h2>说明</h2><p>检验<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>时可用 <a class="pn-xlink" data-xlink="prop.continuity-subbasis" href="prop.continuity-subbasis.html" title="连续性的基与子基判据">连续性的基与子基判据</a>。复合映射的连续性见 <a class="pn-xlink" data-xlink="prop.continuous-composition" href="prop.continuous-composition.html" title="连续映射的复合">连续映射的复合</a>，<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>中的等价刻画见 <a class="pn-xlink" data-xlink="prop.metric-continuity-equiv" href="prop.metric-continuity-equiv.html" title="度量连续与拓扑连续">度量连续与拓扑连续</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$X$</span> and <span class="mx">$Y$</span> be topological spaces. A map <span class="mx">$f : X \to Y$</span> is <strong>continuous</strong> if and only if <strong>the <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.en.html" title="image and preimage">preimage</a> of every <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">open set</a> is open</strong>:</p><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.en.html" title="image and preimage"><div class="mx mx-d">$$V \in \mathcal{T}_Y \implies f^{-1}(V) \in \mathcal{T}_X$$</div></a><h3>Notes <span class="abs-state">draft</span></h3><p>To test preimages of open sets one can use <a class="pn-xlink" data-xlink="prop.continuity-subbasis" href="prop.continuity-subbasis.en.html" title="Basis and subbasis criteria for continuity">Basis and subbasis criteria for continuity</a>. For continuity of compositions, see <a class="pn-xlink" data-xlink="prop.continuous-composition" href="prop.continuous-composition.en.html" title="Composition of continuous maps">Composition of continuous maps</a>; for equivalent characterizations in metric spaces, see <a class="pn-xlink" data-xlink="prop.metric-continuity-equiv" href="prop.metric-continuity-equiv.en.html" title="Metric continuity and topological continuity">Metric continuity and topological continuity</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">25</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.metric-continuity-open-preimage">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.metric-continuity.html">度量空间的连续</a> <span class="plus">+</span> <a href="prop.metric-ball-basis.html">度量开球基与分离性</a> <span class="arrow">⟹</span> <a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.metric-continuity-open-preimage.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用开球相互转化两个连续性条件</div>
+<div data-conclusion="prop.metric-continuity-equiv"><strong>结论</strong><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间"><span class="mx">$(X,d)$</span></a> 与 <span class="mx">$(Y,\rho)$</span> 各取度量诱导的拓扑。映射 <span class="mx">$f:X\to Y$</span> 逐点满足 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 连续条件，当且仅当 <span class="mx">$Y$</span> 中每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>在 <span class="mx">$X$</span> 中开。</p></div></div>
+  <div class="proof"><p><strong>逐点条件推出<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>开。</strong> 设 <span class="mx">$f : (X,d) \to (Y,\rho)$</span> 在每点满足 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 条件，<span class="mx">$V \subseteq Y$</span> 开，<span class="mx">$x_0 \in f^{-1}(V)$</span>。由 <a class="pn-xlink" data-xlink="prop.metric-ball-basis" href="prop.metric-ball-basis.html" title="度量开球基与分离性">度量开球基与分离性</a>，有 <span class="mx">$\varepsilon &gt; 0$</span> 使 <span class="mx">$B_Y(f(x_0), \varepsilon) \subseteq V$</span>。逐点条件给出 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$f(B_X(x_0, \delta)) \subseteq B_Y(f(x_0), \varepsilon)$</span>，于是 <span class="mx">$B_X(x_0, \delta) \subseteq f^{-1}(V)$</span>。让 <span class="mx">$x_0$</span> 取遍原像中的点，便知 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$f^{-1}(V)$</span></a> 是开球之并，在 <span class="mx">$X$</span> 中开。这正是 <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> 的条件。</p><p><strong>开集原像开推出逐点条件。</strong> 给定 <span class="mx">$x_0$</span> 与 <span class="mx">$\varepsilon &gt; 0$</span>。开球 <span class="mx">$B_Y(f(x_0), \varepsilon)$</span> 是开集，故 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$f^{-1}(B_Y(f(x_0), \varepsilon))$</span></a> 开且含 <span class="mx">$x_0$</span>。再由 <a class="pn-xlink" data-xlink="prop.metric-ball-basis" href="prop.metric-ball-basis.html" title="度量开球基与分离性">度量开球基与分离性</a>，有 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$B_X(x_0, \delta)$</span> 包含于这个原像。因此 <span class="mx">$d(x,x_0)&lt;\delta$</span> 时 <span class="mx">$\rho(f(x),f(x_0))&lt;\varepsilon$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.continuous-borel">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.measurable-criterion.html">可测性的两条判定准则</a> <span class="plus">+</span> <a href="def.borel.html">Borel σ-代数</a> <span class="arrow">⟹</span> <a href="cor.continuous-measurable.html">连续 ⟹ Borel 可测</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.continuous-borel.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在开集组成的生成元上检验原像</div>
+<div data-conclusion="cor.continuous-measurable"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X, Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，各配 <strong><a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数">Borel</a> <span class="mx">$\sigma$</span>-代数</strong> <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数"><span class="mx">$\mathfrak{B}_X, \mathfrak{B}_Y$</span></a>。则<strong><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a></strong><a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>自动是 Borel 可测的：</p><p><span class="mx">$f : X \to Y$</span> <strong>连续</strong> <span class="mx">$\implies f$</span> 是 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数"><span class="mx">$(\mathfrak{B}_X, \mathfrak{B}_Y)$</span></a>-<strong>可测</strong>的</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$f : X \to Y$</span> 连续，即每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>是开集。</p><p>记 <span class="mx">$Y$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑</a>为 <a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集"><span class="mx">$\tau_Y$</span></a>。由定义 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数"><span class="mx">$\mathfrak B_Y=\mathcal M(\tau_Y)$</span></a>，用判定准则 (2)：只需对生成元（开集）验证原像可测。对开集 <span class="mx">$U$</span>，<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$f^{-1}(U)$</span></a> 是 <span class="mx">$X$</span> 中的开集，因而 <a class="pn-xlink" data-xlink="def.borel" href="def.borel.html" title="Borel σ-代数"><span class="mx">$\in \mathfrak{B}_X$</span></a>。故 <span class="mx">$f$</span> 可测。∎</p><p>若把目标空间的可测结构扩大到 Lebesgue 族，原像未必可测，见 <a class="pn-xlink" data-xlink="ex.lebesgue-composition" href="ex.lebesgue-composition.html" title="连续内函数与 Lebesgue 可测外函数的复合反例">连续内函数与 Lebesgue 可测外函数的复合反例</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-eq.real-continuity-epsilon-delta">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> <span class="plus">+</span> <a href="def.real-metric-space.html">实数的度量</a> <span class="plus">+</span> <a href="def.metric-continuity.html">度量空间的连续</a> <span class="arrow">⟹</span> <a href="def.continuous.html">连续（ε-δ 判据）</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/eq.real-continuity-epsilon-delta.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在定义域和值域中代入实数的通常距离</div>
+<div data-conclusion="def.continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:\mathbb R\to\mathbb R$</span>，两端均取<a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">通常拓扑</a>。以下两条等价。</p><ol><li value="1">对每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$V\subseteq\mathbb R$</span>，原像 <span class="mx">$f^{-1}(V)$</span> 都是开集。</li><li value="2">对每个 <span class="mx">$x_0\in\mathbb R$</span> 和每个 <span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$\delta&gt;0$</span>，使对所有 <span class="mx">$x\in\mathbb R$</span> 都有</li></ol><div class="mx mx-d">$$|x-x_0|&lt;\delta\ \Longrightarrow\ |f(x)-f(x_0)|&lt;\varepsilon.$$</div><p>第一条说 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。第二条中若只考察一个固定的 <span class="mx">$x_0$</span>，就得到 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">在该点连续</a>的判据。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">实数的度量</a>，两端的通常拓扑均由 <span class="mx">$d(x,y)=|x-y|$</span> 诱导。固定 <span class="mx">$x_0$</span>，在 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">度量空间的连续</a> 中分别代入</p><div class="mx mx-d">$$d(x,x_0)=|x-x_0|,\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$</div><p>便得到所列的 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 条件。此时只刻画了 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 处的连续性。</p><p>令 <span class="mx">$x_0$</span> 遍历 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a>。由 <a class="pn-xlink" data-xlink="prop.metric-continuity-equiv" href="prop.metric-continuity-equiv.html" title="度量连续与拓扑连续">度量连续与拓扑连续</a>，上述条件在每一点成立，当且仅当每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像都是开集。后者正是 <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> 中的连续性。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.open-or-closed-surjection-quotient">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quotient-topology.html">商拓扑</a> <span class="plus">+</span> <a href="def.open-map.html">开映射</a> <span class="plus">+</span> <a href="def.closed-map.html">闭映射</a> <span class="plus">+</span> <a href="prop.image-preimage-laws.html">像与原像的包含判据</a> <span class="arrow">⟹</span> <a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.open-or-closed-surjection-quotient.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由满射的像原像等式检验商拓扑</div>
+<div data-conclusion="prop.open-or-closed-surjection-quotient"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X,Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$f:X\to Y$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。若 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>或<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>，则 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>。</p></div></div>
+  <div class="proof"><p>由<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续性</a>，任意<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像开，任意<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>的原像闭。由 <a class="pn-xlink" data-xlink="prop.image-preimage-laws" href="prop.image-preimage-laws.html" title="像与原像的包含判据">像与原像的包含判据</a>，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>满足 <span class="mx">$f(f^{-1}(A))=A$</span>（<span class="mx">$A\subseteq Y$</span>）。若 <span class="mx">$f$</span> 开，取任意 <span class="mx">$V\subseteq Y$</span> 且 <span class="mx">$f^{-1}(V)$</span> 开，则 <span class="mx">$V=f(f^{-1}(V))$</span> 开。若 <span class="mx">$f$</span> 闭，取任意 <span class="mx">$F\subseteq Y$</span> 且 <span class="mx">$f^{-1}(F)$</span> 闭，则 <span class="mx">$F=f(f^{-1}(F))$</span> 闭；取补即得原像开则原集开。两种情形均由 <a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a> 得<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商映射</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.homeomorphism-criteria">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.homeomorphism.html">同胚</a> <span class="plus">+</span> <a href="def.open-map.html">开映射</a> <span class="plus">+</span> <a href="def.closed-map.html">闭映射</a> <span class="plus">+</span> <a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a> <span class="arrow">⟹</span> <a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.homeomorphism-criteria.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用逆映射的原像检验连续性</div>
+<div data-conclusion="prop.homeomorphism-criteria"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续双射</a> <span class="mx">$f:X\to Y$</span> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>当且仅当它是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>，也当且仅当它是<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>。若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>且 <span class="mx">$Y$</span> 为 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>，则 <span class="mx">$f$</span> 必为同胚。</p></div></div>
+  <div class="proof"><p>逆映射下 <span class="mx">$A\subseteq X$</span> 的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>就是 <span class="mx">$f(A)$</span>。故逆映射连续恰好要求<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的像开，即 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.open-map" href="def.open-map.html" title="开映射">开映射</a>。<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>满足 <span class="mx">$f(X\setminus A)=Y\setminus f(A)$</span>，故这又等价于<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>的像闭，即 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>。若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>且 <span class="mx">$Y$</span> 为 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>，则由 <a class="pn-xlink" data-xlink="prop.compact-hausdorff-closed-map" href="prop.compact-hausdorff-closed-map.html" title="紧空间到 Hausdorff 空间的闭映射">紧空间到 Hausdorff 空间的闭映射</a>，<span class="mx">$f$</span> 是闭映射，因而是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.subspace-continuity">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.subspace-topology.html">子空间拓扑</a> <span class="plus">+</span> <a href="prop.preimage-operations.html">原像保持并、交与补</a> <span class="arrow">⟹</span> <a href="prop.subspace-continuity.html">子空间拓扑的映射判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.subspace-continuity.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把相对开集看作含入映射的原像</div>
+<div data-conclusion="prop.subspace-continuity"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$Y\subseteq X$</span>，含入映射为 <span class="mx">$i$</span>。<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>是使 <span class="mx">$i$</span> 连续的最粗拓扑，且 <span class="mx">$f:Z\to Y$</span> 连续当且仅当 <span class="mx">$i\circ f$</span> 连续。</p></div></div>
+  <div class="proof"><p>各<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a> <span class="mx">$i^{-1}(U)=U\cap Y$</span> 包含<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>和全空间，且原像保持任意并及有限交，故构成拓扑。使 <span class="mx">$i$</span> 连续的拓扑必须含有这些集合。对每个开集 <span class="mx">$U\subseteq X$</span>，有 <span class="mx">$f^{-1}(U\cap Y)=(i\circ f)^{-1}(U)$</span>，两种<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续性</a>因而等价。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.quotient-continuity">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.quotient-topology.html">商拓扑</a> <span class="plus">+</span> <a href="prop.preimage-operations.html">原像保持并、交与补</a> <span class="arrow">⟹</span> <a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.quotient-continuity.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">将开集和复合映射的原像都拉回原空间</div>
+<div data-conclusion="prop.quotient-continuity"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>是使满射 <span class="mx">$\pi:X\to Y$</span> 连续的最细拓扑。<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>给出 <span class="mx">$Y$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>与 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">饱和开集</a>的一一对应，且 <span class="mx">$g:Y\to Z$</span> 连续当且仅当 <span class="mx">$g\circ\pi$</span> 连续。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>保持任意并与有限交，并把<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>和全空间拉回为空集和全空间，故<a class="pn-xlink" data-xlink="def.quotient-topology" href="def.quotient-topology.html" title="商拓扑">商拓扑</a>满足拓扑公理。使 <span class="mx">$\pi$</span> 连续的任何拓扑都包含于它。<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>给出 <span class="mx">$\pi(\pi^{-1}V)=V$</span>，饱和性给出 <span class="mx">$\pi^{-1}(\pi U)=U$</span>，故原像与取像在所述两族间互逆。对<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$W\subseteq Z$</span>，<span class="mx">$g^{-1}W$</span> 开恰好等价于 <span class="mx">$\pi^{-1}(g^{-1}W)=(g\circ\pi)^{-1}W$</span> 开。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.connected-clopen">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.connected.html">连通与连通分量</a> <span class="plus">+</span> <a href="def.clopen.html">闭开集</a> <span class="arrow">⟹</span> <a href="prop.connected-clopen.html">连通性的闭开集判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.connected-clopen.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由分离构造两点值映射</div>
+<div data-conclusion="prop.connected-clopen"><strong>结论</strong><div lang="zh-CN"><p>空间 <span class="mx">$X$</span> 连通当且仅当<a class="pn-xlink" data-xlink="def.clopen" href="def.clopen.html" title="闭开集">闭开子集</a>只有 <span class="mx">$\emptyset,X$</span>，也当且仅当从 <span class="mx">$X$</span> 到<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散两点空间</a>的每个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>的像至多有一点。</p></div></div>
+  <div class="proof"><p>非空真<a class="pn-xlink" data-xlink="def.clopen" href="def.clopen.html" title="闭开集">闭开集</a>与其补给出<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">分离</a>，反之分离的任一块均为非空真闭开集。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>到<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散两点空间</a>若取到两个值，两单点的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>便形成分离。反之，在分离的两块上分别取两个值即得连续满射，因为每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像都是这些块的并。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.continuity-subbasis">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.topology-base.html">基与子基</a> <span class="plus">+</span> <a href="prop.preimage-operations.html">原像保持并、交与补</a> <span class="arrow">⟹</span> <a href="prop.continuity-subbasis.html">连续性的基与子基判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.continuity-subbasis.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把开集写成有限交的并，再取原像</div>
+<div data-conclusion="prop.continuity-subbasis"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:X\to Y$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>之间的映射，<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基"><span class="mx">$\mathcal S$</span></a> 是 <span class="mx">$Y$</span> 的一组基或<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">子基</a>。则 <span class="mx">$f$</span> 连续当且仅当每个 <span class="mx">$S\in\mathcal S$</span> 的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a> <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$f^{-1}(S)$</span></a> 在 <span class="mx">$X$</span> 中开。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$f$</span> 连续，则基或<a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基">子基</a>中的元素都是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>，<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>自然开。反之，每个开集都是 <a class="pn-xlink" data-xlink="def.topology-base" href="def.topology-base.html" title="基与子基"><span class="mx">$\mathcal S$</span></a> 中元素的有限交的任意并（基的情形只用单项交即可）。由原像保持并与交，原像就是相应开原像的有限交的并，仍为开集。空交对应整个 <span class="mx">$X$</span>，空并对应<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.continuous-composition">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.preimage-composition.html">复合映射的像与原像</a> <span class="arrow">⟹</span> <a href="prop.continuous-composition.html">连续映射的复合</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.continuous-composition.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">沿两个映射依次取开集的原像</div>
+<div data-conclusion="prop.continuous-composition"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X,Y,Z$</span> 为<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>。若 <span class="mx">$f:X\to Y$</span> 和 <span class="mx">$g:Y\to Z$</span> 连续，则 <span class="mx">$g\circ f:X\to Z$</span> 连续。</p></div></div>
+  <div class="proof"><p>给定<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U\subseteq Z$</span>，由 <span class="mx">$g$</span> 连续知 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$g^{-1}(U)$</span></a> 在 <span class="mx">$Y$</span> 中开，再由 <span class="mx">$f$</span> 连续知 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$f^{-1}(g^{-1}(U))$</span></a> 在 <span class="mx">$X$</span> 中开。由 <a class="pn-xlink" data-xlink="prop.preimage-composition" href="prop.preimage-composition.html" title="复合映射的像与原像">复合映射的像与原像</a>，后者恰是所有满足 <span class="mx">$g(f(x))\in U$</span> 的点组成的集合，即 <span class="mx">$(g\circ f)^{-1}(U)$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.compact-basic-operations">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.compact.html">紧</a> <span class="arrow">⟹</span> <a href="prop.compact-basic-operations.html">紧性的基本操作</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.compact-basic-operations.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">补上闭集的补集，或沿连续映射拉回覆盖</div>
+<div data-conclusion="prop.compact-basic-operations"><strong>结论</strong><div lang="zh-CN"><ol><li value="1"><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧空间</a>的<strong><a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">闭子空间</a></strong>紧；</li><li value="2">紧空间的<strong><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续像</a></strong>紧。</li></ol></div></div>
+  <div class="proof"><p><strong><a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">闭子空间</a>。</strong> 设 <span class="mx">$F$</span> 在紧空间 <span class="mx">$X$</span> 中闭。将 <span class="mx">$F$</span> 的任一<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>写成 <span class="mx">$F\cap U_i$</span>，其中 <span class="mx">$U_i$</span> 在 <span class="mx">$X$</span> 中开。给这些 <span class="mx">$U_i$</span> 添上 <span class="mx">$X\setminus F$</span> 就覆盖了 <span class="mx">$X$</span>。由<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧性</a>选出<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>，去掉可能选中的 <span class="mx">$X\setminus F$</span>，再与 <span class="mx">$F$</span> 取交，便得到原覆盖的有限子覆盖。</p><p><strong>连续像。</strong> 设 <span class="mx">$f:X\to Y$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。把 <span class="mx">$f(X)$</span> 的开覆盖写成 <span class="mx">$f(X)\cap V_i$</span>，其中 <span class="mx">$V_i$</span> 在 <span class="mx">$Y$</span> 中开。<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a> <span class="mx">$f^{-1}(V_i)$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>并覆盖 <span class="mx">$X$</span>。取有限子覆盖，则每个 <span class="mx">$f(x)$</span> 都落在对应的某个 <span class="mx">$V_i$</span> 中，故对应的有限多个相对开集覆盖 <span class="mx">$f(X)$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.connected-image-closure">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.connected.html">连通与连通分量</a> <span class="plus">+</span> <a href="def.subspace-topology.html">子空间拓扑</a> <span class="plus">+</span> <a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a> <span class="arrow">⟹</span> <a href="prop.connected-image-closure.html">连通的像与闭包</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.connected-image-closure.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">拉回像的分离，限制闭包的分离</div>
+<div data-conclusion="prop.connected-image-closure"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>把<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>空间送到<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通子集</a>。若 <span class="mx">$A$</span> 连通且 <span class="mx">$A\subseteq B\subseteq\overline A$</span>，则 <span class="mx">$B$</span> 连通。特别地，<span class="mx">$\overline A$</span> 连通。</p></div></div>
+  <div class="proof"><p>若连续像有两个不交的非空<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">相对开集</a>组成的<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">分离</a>，把映射的陪域限制为像后，两块的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>给出定义域的分离，矛盾。又 <span class="mx">$B$</span> 的任一非空相对开集可写成 <span class="mx">$B\cap U$</span>，其中 <span class="mx">$U$</span> 在原空间中开。取其中一点，它在 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭包</a>中，由 <a class="pn-xlink" data-xlink="prop.closed-closure-laws" href="prop.closed-closure-laws.html" title="闭集运算与闭包的邻域判据">闭集运算与闭包的邻域判据</a> 知 <span class="mx">$U$</span> 与 <span class="mx">$A$</span> 相交，故 <span class="mx">$A$</span> 在 <span class="mx">$B$</span> 中<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>，因而若 <span class="mx">$B$</span> 有分离，两块与 <span class="mx">$A$</span> 的交都非空，且会给出 <span class="mx">$A$</span> 的分离，同样矛盾。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.constant-local-functions">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.sheaf.html">层</a> <span class="plus">+</span> <a href="def.constant-presheaf.html">常预层</a> <span class="plus">+</span> <a href="def.constant-sheaf.html">常层</a> <span class="plus">+</span> <a href="def.topology.html">拓扑空间与开集</a> <span class="plus">+</span> <a href="def.connected.html">连通与连通分量</a> <span class="arrow">⟹</span> <a href="prop.constant-sheaf-top.html">拓扑空间上的常层就是离散空间的层</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.constant-local-functions.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">开覆盖上的局部常值函数</div>
+<div data-conclusion="prop.constant-sheaf-top"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$E$</span> 是集合。则 <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.html" title="拓扑空间范畴 Top"><span class="mx">$\mathbf{Top}$</span></a> 上的<strong><a class="pn-xlink" data-xlink="def.constant-sheaf" href="def.constant-sheaf.html" title="常层">常层</a></strong>就是<strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散空间</a></strong> <span class="mx">$E$</span> 所给出的层：</p><div class="mx mx-d">$$\widetilde{E}_{\mathbf{Top}} \;\cong\; \underline{E^{\mathrm{disc}}},$$</div><p>若 <span class="mx">$E$</span> 至少有两个元素，则常值映射给出的 <span class="mx">$E\to\widetilde E_{\mathbf{Top}}(X)$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>当且仅当 <span class="mx">$X$</span> 非空且<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>。</p></div></div>
+  <div class="proof"><p>直接验证<a class="pn-xlink" data-xlink="def.constant-presheaf" href="def.constant-presheaf.html" title="常预层">常预层</a>到局部常值函数层的泛性质，无须假设整个大<a class="pn-xlink" data-xlink="def.grothendieck-topology" href="def.grothendieck-topology.html" title="Grothendieck 拓扑">景上</a>的<a class="pn-xlink" data-xlink="thm.sheafification" href="thm.sheafification.html" title="层化">层化</a><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>存在。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>到<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散空间</a>恰为局部常值函数，它们按<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a>唯一粘合。记此层为 <span class="mx">$L$</span>。给定从常预层 <span class="mx">$\Delta E$</span> 到任意层 <span class="mx">$F$</span> 的<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a> <span class="mx">$\alpha$</span>，把局部常值函数 <span class="mx">$u:X\to E$</span> 在开纤维 <span class="mx">$U_e=u^{-1}(e)$</span> 上送到 <span class="mx">$\alpha_{U_e}(e)$</span>。不同纤维交为空，而 <span class="mx">$F(\emptyset)$</span> 只有一个元素，所以这些截面唯一粘成 <span class="mx">$F(X)$</span> 的元素。取逆像保持开纤维，故粘合与任意连续映射的限制相容。常函数恢复原值，且每个延拓在各纤维上都必须如此，因而唯一。这验证了层化的泛性质。非<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">空空间</a>上的不同常值函数不同；<a class="pn-xlink" data-xlink="def.connected" href="def.connected.html" title="连通与连通分量">连通</a>时开闭纤维只能为空或全空间。反之若有非平凡开闭分解，在两块上分别取两个不同值，得到非常值截面。空空间上只有一个截面。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.cb-real-complete">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="plus">+</span> <a href="thm.triangle.html">三角不等式</a> <span class="plus">+</span> <a href="prop.abs-properties.html">绝对值的运算性质</a> <span class="plus">+</span> <a href="def.complete.html">完备</a> <span class="plus">+</span> <a href="prop.uniform-cauchy-criterion.html">实值函数列的一致 Cauchy 准则</a> <span class="plus">+</span> <a href="prop.uniform-sup-criterion.html">一致收敛与一致 Cauchy 的上确界判据</a> <span class="plus">+</span> <a href="thm.uniform-limit-continuous.html">一致收敛保连续</a> <span class="plus">+</span> <a href="def.compact.html">紧</a> <span class="plus">+</span> <a href="lem.archimedean.html">Archimedes 性质</a> <span class="arrow">⟹</span> <a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">10 前提</span><a class="edge-perma" href="../proofs/imp.cb-real-complete.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">从一致 Cauchy 列构造有界连续极限</div>
+<div data-conclusion="prop.cb-real-complete"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 为非空<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$C_b(X)$</span> 是其上所有有界<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续实值函数</a>组成的空间。<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">上确界</a><a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a></p><div class="mx mx-d" data-mg-linked-tex="\href{def.norm.html}{\|g\|_\infty}=\href{def.sup-inf.html}{\sup_{x\in X}}|g(x)|" data-mg-part-links="[{&quot;href&quot;:&quot;def.norm.html&quot;,&quot;target&quot;:&quot;def.norm&quot;},{&quot;href&quot;:&quot;def.sup-inf.html&quot;,&quot;target&quot;:&quot;def.sup-inf&quot;}]">$$\|g\|_\infty=\sup_{x\in X}|g(x)|$$</div><p>使 <span class="mx">$C_b(X)$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>。若 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>，则每个连续实值函数都有界，故 <span class="mx">$C(X)=C_b(X)$</span> 也完备。</p></div></div>
+  <div class="proof"><p>逐点相加和数乘保持有界性，也保持<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续性</a>。事实上在每个点附近，同时把两个函数的变化控制在 <span class="mx">$\varepsilon/2$</span> 以内即可使和的变化小于 <span class="mx">$\varepsilon$</span>；乘以常数 <span class="mx">$c$</span> 时用 <span class="mx">$\varepsilon/(1+|c|)$</span> 即可。逐点的<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a>运算律来自<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>。<a class="pn-xlink" data-xlink="def.sup-inf" href="def.sup-inf.html" title="确界">上确界</a>有限，等于零当且仅当各点函数值都为零。由<a class="pn-xlink" data-xlink="prop.abs-properties" href="prop.abs-properties.html" title="绝对值的运算性质">绝对值的乘法性</a>可把常数的绝对值提出上确界，逐点应用<a class="pn-xlink" data-xlink="thm.triangle" href="thm.triangle.html" title="三角不等式">三角不等式</a>再取上确界即得<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>的三角不等式。</p><p>设 <span class="mx">$(g_n)$</span> 是 <span class="mx">$C_b(X)$</span> 中关于 <span class="mx">$\|\cdot\|_\infty$</span> 的 <a class="pn-xlink" data-xlink="def.metric-cauchy-sequence" href="def.metric-cauchy-sequence.html" title="度量 Cauchy 列">Cauchy 列</a>。它是<a class="pn-xlink" data-xlink="def.uniform-cauchy" href="def.uniform-cauchy.html" title="一致 Cauchy 列">一致 Cauchy 列</a>，由 <a class="pn-xlink" data-xlink="prop.uniform-cauchy-criterion" href="prop.uniform-cauchy-criterion.html" title="实值函数列的一致 Cauchy 准则">实值函数列的一致 Cauchy 准则</a> 存在实值函数 <span class="mx">$g$</span> 使 <span class="mx">$g_n$</span> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到 <span class="mx">$g$</span>。取 <span class="mx">$N$</span> 使对所有 <span class="mx">$x$</span> 都有 <span class="mx">$|g_N(x)-g(x)|&lt;1$</span>。由 <a class="pn-xlink" data-xlink="thm.uniform-limit-continuous" href="thm.uniform-limit-continuous.html" title="一致收敛保连续">一致收敛保连续</a> 知 <span class="mx">$g$</span> 连续；又 <span class="mx">$|g|\le|g_N|+1$</span>，故 <span class="mx">$g$</span> 有界。由上述有界性与连续性可知 <span class="mx">$g\in C_b(X)$</span>，再由 <a class="pn-xlink" data-xlink="prop.uniform-sup-criterion" href="prop.uniform-sup-criterion.html" title="一致收敛与一致 Cauchy 的上确界判据">一致收敛与一致 Cauchy 的上确界判据</a> 得 <a class="pn-xlink" data-xlink="prop.uniform-sup-criterion" href="prop.uniform-sup-criterion.html" title="一致收敛与一致 Cauchy 的上确界判据"><span class="mx">$\|g_n-g\|_\infty\to0$</span></a>。若 <span class="mx">$X$</span> 非空且<a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>，由<a class="pn-xlink" data-xlink="lem.archimedean" href="lem.archimedean.html" title="Archimedes 性质">阿基米德性质</a>，对任一连续实函数 <span class="mx">$h$</span>，<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a> <span class="mx">$h^{-1}((-n,n))$</span>（正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span>）有<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>，取其中最大的 <span class="mx">$n$</span> 得 <span class="mx">$h$</span> 有界，故 <span class="mx">$C(X)=C_b(X)$</span>。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.uniform-limit-continuous">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.uniform-convergence.html">一致收敛</a> <span class="plus">+</span> <a href="thm.triangle.html">三角不等式</a> <span class="arrow">⟹</span> <a href="thm.uniform-limit-continuous.html">一致收敛保连续</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.uniform-limit-continuous.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">固定一项，用三角不等式分配误差</div>
+<div data-conclusion="thm.uniform-limit-continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>（例如<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>），<span class="mx">$f_n : X \to \mathbb{R}$</span> 都<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>，且 <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛"><span class="mx">$f_n \rightrightarrows f$</span></a>。则 <span class="mx">$f$</span> 连续。</p></div></div>
+  <div class="proof"><p><strong>极限<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>。</strong> 设 <span class="mx">$x_0 \in X$</span>，给定 <span class="mx">$\varepsilon &gt; 0$</span>。由<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>取 <span class="mx">$n$</span> 使对<strong>一切</strong> <span class="mx">$x$</span> 有 <span class="mx">$|f_n(x) - f(x)| &lt; \varepsilon / 3$</span>。由 <span class="mx">$f_n$</span> 在 <span class="mx">$x_0$</span> 连续，取以 <span class="mx">$f_n(x_0)$</span> 为中心、半径为 <span class="mx">$\varepsilon/3$</span> 的<a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间">开区间</a>的原像作为 <span class="mx">$x_0$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a> <span class="mx">$U$</span>， 使 <span class="mx">$x\in U$</span> 时 <span class="mx">$|f_n(x) - f_n(x_0)| &lt; \varepsilon / 3$</span>。于是对 <span class="mx">$x\in U$</span>，</p><div class="mx mx-d">$$|f(x) - f(x_0)| \le |f(x) - f_n(x)| + |f_n(x) - f_n(x_0)| + |f_n(x_0) - f(x_0)| &lt; \varepsilon .$$</div><p>故 <span class="mx">$f$</span> 在每点连续。</p></div>
+  <div class="edge-note"><p>第 1 步要先选定 <span class="mx">$n$</span>，再让 <span class="mx">$x$</span> 在 <span class="mx">$x_0$</span> 附近变化。<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>给出与位置无关的指标，<a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a>只能对每个固定点分别选取指标。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.partition-weighted-sum">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.partition-of-unity.html">单位分解</a> <span class="plus">+</span> <a href="def.locally-finite-family.html">局部有限族</a> <span class="arrow">⟹</span> <a href="prop.partition-weighted-sum.html">单位分解的加权和</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.partition-weighted-sum.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在支撑外补零并在邻域内作有限和</div>
+<div data-conclusion="prop.partition-weighted-sum"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$(\rho_i)$</span> 是从属于<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a> <span class="mx">$(U_i)$</span> 的<a class="pn-xlink" data-xlink="def.partition-of-unity" href="def.partition-of-unity.html" title="单位分解">单位分解</a>，<span class="mx" data-mg-linked-tex="\href{def.function.html}{f_i}:U_i\to\href{def.real.html}{\mathbb R}" data-mg-part-links="[{&quot;href&quot;:&quot;def.function.html&quot;,&quot;target&quot;:&quot;def.function&quot;},{&quot;href&quot;:&quot;def.real.html&quot;,&quot;target&quot;:&quot;def.real&quot;}]">$f_i:U_i\to\mathbb R$</span> <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>。将 <span class="mx">$\rho_i f_i$</span> 在 <span class="mx">$U_i$</span> 外补零得到 <span class="mx">$g_i$</span>。则 <span class="mx">$g=\sum_i g_i$</span> 连续。若各 <span class="mx">$f_i$</span> 在<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">交集</a>上一致，则 <span class="mx">$g|_{U_i}=f_i$</span>。</p></div></div>
+  <div class="proof"><p>在 <span class="mx">$U_i$</span> 内，<span class="mx">$g_i$</span> 是两个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续函数</a>之积。在 <span class="mx">$U_i$</span> 外的每一点，<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx" data-mg-linked-tex="X\href{def.diff-complement.html}{\setminus}\href{def.partition-of-unity.html}{\operatorname{supp}\rho_i}" data-mg-part-links="[{&quot;href&quot;:&quot;def.diff-complement.html&quot;,&quot;target&quot;:&quot;def.diff-complement&quot;},{&quot;href&quot;:&quot;def.partition-of-unity.html&quot;,&quot;target&quot;:&quot;def.partition-of-unity&quot;}]">$X\setminus\operatorname{supp}\rho_i$</span> 是该点的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，<span class="mx">$g_i$</span> 在其中恒为零。所以每项<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>。每一点都有仅遇有限个<a class="pn-xlink" data-xlink="def.partition-of-unity" href="def.partition-of-unity.html" title="单位分解">支撑</a>的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>，其上总和等于有限个连续函数之和，故处处连续。若 <span class="mx">$x\in U_j$</span> 且局部函数相容，每个<a class="pn-xlink" data-xlink="def.partition-of-unity" href="def.partition-of-unity.html" title="单位分解">权重</a>非零的项都满足 <span class="mx">$x\in U_i$</span> 且 <span class="mx">$f_i(x)=f_j(x)$</span>，故 <span class="mx" data-mg-linked-tex="g(x)=f_j(x)\href{def.partition-of-unity.html}{\sum_i\rho_i(x)}=f_j(x)" data-mg-part-links="[{&quot;href&quot;:&quot;def.partition-of-unity.html&quot;,&quot;target&quot;:&quot;def.partition-of-unity&quot;}]">$g(x)=f_j(x)\sum_i\rho_i(x)=f_j(x)$</span>。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.pasting-closed-cover">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="def.subspace-topology.html">子空间拓扑</a> <span class="plus">+</span> <a href="prop.preimage-operations.html">原像保持并、交与补</a> <span class="plus">+</span> <a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a> <span class="arrow">⟹</span> <a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.pasting-closed-cover.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把闭集的原像分到各闭片上</div>
+<div data-conclusion="prop.pasting-closed-cover"><strong>结论</strong><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 是有限个<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭子集</a> <span class="mx">$A_1,\ldots,A_n$</span> 的并，各 <span class="mx">$A_k$</span> 取<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>，<span class="mx">$Y$</span> 是拓扑空间。若映射 <span class="mx">$f_k:A_k\to Y$</span> 都<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>，且对任意 <span class="mx">$k,l$</span>，<span class="mx">$f_k$</span> 与 <span class="mx">$f_l$</span> 在 <a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集"><span class="mx">$A_k\cap A_l$</span></a> 上相等，则存在唯一映射 <span class="mx">$f:X\to Y$</span>，使每个 <span class="mx">$f|_{A_k}=f_k$</span>，并且 <span class="mx">$f$</span> 连续。</p></div></div>
+  <div class="proof"><p>对 <span class="mx">$x\in X$</span>，取含 <span class="mx">$x$</span> 的任一 <span class="mx">$A_k$</span>，令 <span class="mx">$f(x)=f_k(x)$</span>。相容条件说明这个值与 <span class="mx">$k$</span> 的选取无关，所以 <span class="mx">$f$</span> 良定义。限制条件 <span class="mx">$f|_{A_k}=f_k$</span> 又确定了每一点的值，故 <span class="mx">$f$</span> 唯一。</p><p>由 <a class="pn-xlink" data-xlink="prop.preimage-operations" href="prop.preimage-operations.html" title="原像保持并、交与补">原像保持并、交与补</a>，<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>与取补集交换，故映射<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>当且仅当每个<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>的原像闭。设 <span class="mx">$C\subseteq Y$</span> 闭。因为各 <span class="mx">$A_k$</span> 覆盖 <span class="mx">$X$</span>，且 <span class="mx">$f|_{A_k}=f_k$</span>，有</p><a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><div class="mx mx-d">$$f^{-1}(C)=\bigcup_{k=1}^n f_k^{-1}(C).$$</div></a><p>固定 <span class="mx">$k$</span>。由 <span class="mx">$f_k$</span> 连续，<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$A_k\setminus f_k^{-1}(C)=f_k^{-1}(Y\setminus C)$</span></a> 在 <span class="mx">$A_k$</span> 中开。按<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>，它等于 <span class="mx">$A_k\cap O_k$</span>，其中 <span class="mx">$O_k$</span> 在 <span class="mx">$X$</span> 中开。于是</p><div class="mx mx-d">$$f_k^{-1}(C)=A_k\cap(X\setminus O_k)$$</div><p>是 <span class="mx">$X$</span> 中两个闭集的交。由 <a class="pn-xlink" data-xlink="prop.closed-closure-laws" href="prop.closed-closure-laws.html" title="闭集运算与闭包的邻域判据">闭集运算与闭包的邻域判据</a>，这个交闭，有限个这样的集合之并也闭。所以 <span class="mx">$f^{-1}(C)$</span> 闭，<span class="mx">$f$</span> 连续。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.net-continuity">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.net.html">网</a> <span class="plus">+</span> <a href="def.topological-convergence.html">极限（滤子/网）</a> <span class="arrow">⟹</span> <a href="prop.net-continuity.html">连续性的网判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.net-continuity.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用邻域及其内的反例点构造网</div>
+<div data-conclusion="prop.net-continuity"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>之间的映射 <span class="mx">$f:X\to Y$</span> <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>，当且仅当对每个 <span class="mx">$x\in X$</span> 和 <span class="mx">$X$</span> 中每个<a class="pn-xlink" data-xlink="def.topological-convergence" href="def.topological-convergence.html" title="极限（滤子/网）">收敛</a>到 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a>，像网都收敛到 <span class="mx">$f(x)$</span>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>且<a class="pn-xlink" data-xlink="def.net" href="def.net.html" title="网">网</a><a class="pn-xlink" data-xlink="def.topological-convergence" href="def.topological-convergence.html" title="极限（滤子/网）">收敛</a>到 <span class="mx">$x$</span>，则 <span class="mx">$f(x)$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>都是 <span class="mx">$x$</span> 的开邻域，网最终落入这个原像，像网便最终落入给定的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。反之，若某<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$V$</span> 的原像不开，取其中一个非<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部">内点</a> <span class="mx">$x$</span>。以所有 <span class="mx">$(U,y)$</span> 为指标，其中 <span class="mx">$U$</span> 是 <span class="mx">$x$</span> 的开邻域，<span class="mx">$y\in U\setminus f^{-1}(V)$</span>，按第一分量的反包含排序。任两开邻域之交仍含这样的反例点，故有向。网 <span class="mx">$(U,y)\mapsto y$</span> 收敛到 <span class="mx">$x$</span>，其像却始终不在 <span class="mx">$V$</span> 中。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.separable-image">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.separable-space.html">可分空间</a> <span class="plus">+</span> <a href="def.subspace-topology.html">子空间拓扑</a> <span class="arrow">⟹</span> <a href="prop.separable-image.html">可分空间的连续像可分</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.separable-image.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">取稠密集的像</div>
+<div data-conclusion="prop.separable-image"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.separable-space" href="def.separable-space.html" title="可分空间">可分</a>，<span class="mx">$f:X\to Y$</span> <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>，则 <span class="mx">$f(X)$</span> 在<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>下可分。</p></div></div>
+  <div class="proof"><p>取<a class="pn-xlink" data-xlink="def.countable" href="def.countable.html" title="可数与不可数">至多可数</a><a class="pn-xlink" data-xlink="def.dense-subset" href="def.dense-subset.html" title="拓扑稠密性">稠密集</a> <span class="mx">$D\subseteq X$</span>。任一非空<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">相对开集</a>写作 <span class="mx">$U\cap f(X)$</span>，其中 <span class="mx">$U$</span> 在 <span class="mx">$Y$</span> 中开。于是 <span class="mx">$f^{-1}(U)$</span> 非空且开，必与 <span class="mx">$D$</span> 相交。因此 <span class="mx">$f(D)$</span> 与该相对开集相交，而 <span class="mx">$f(D)$</span> 仍至多可数。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.ck-uniform-metric">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ck-space.html">C(K,E)</a> <span class="plus">+</span> <a href="def.metric-space.html">距离空间</a> <span class="plus">+</span> <a href="def.compact.html">紧</a> <span class="plus">+</span> <a href="def.uniform-convergence.html">一致收敛</a> <span class="plus">+</span> <a href="def.norm.html">范数</a> <span class="arrow">⟹</span> <a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.ck-uniform-metric.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">连续映射空间的一致度量</div>
+<div data-conclusion="prop.ck-uniform-metric"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>，<span class="mx">$(E,d)$</span> 为<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，则 <span class="mx">$\Delta(f,g)=\sup_{x\in K}d(f(x),g(x))$</span> 在 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$C(K,E)$</span></a> 上是有限值度量，其中 <span class="mx">$f_n$</span> 收敛到 <span class="mx">$f$</span> 当且仅当<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">实值函数</a> <span class="mx">$x\mapsto d(f_n(x),f(x))$</span> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到零。若 <span class="mx">$E$</span> 是赋范空间且距离来自该<a class="pn-xlink" data-xlink="def.norm" href="def.norm.html" title="范数">范数</a>，则 <span class="mx">$\|f\|_\infty=\sup_{x\in K}\|f(x)\|$</span> 是诱导该度量的范数。</p></div></div>
+  <div class="proof"><p>空定义域时按约定<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">距离</a>为零，结论成立。否则由三角不等式，</p><div class="mx mx-d">$$|d(f(x),g(x))-d(f(y),g(y))|\le d(f(x),f(y))+d(g(x),g(y)),$$</div><p>故左边所比较的距离函数连续。其值小于正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$n$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>递增并覆盖 <span class="mx">$K$</span>，<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">有限子覆盖</a>给出统一上界。逐点三角不等式取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>即得度量三角不等式，对称性显然，距离为零等价于逐点相等。 若 <span class="mx">$\Delta(f_n,f)&lt;\varepsilon$</span>，则每一点的距离都小于 <span class="mx">$\varepsilon$</span>。反之，若各点距离均小于 <span class="mx">$\varepsilon/2$</span>，则上确界至多 <span class="mx">$\varepsilon/2&lt;\varepsilon$</span>，故两种收敛等价。<a class="pn-xlink" data-xlink="def.normed-space" href="def.normed-space.html" title="赋范空间">赋范</a>情形下 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$\|f\|_\infty=\Delta(f,0)$</span></a>，齐次性由逐点齐次性得到，三角不等式由逐点估计后取上确界得到。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fa-baire-pointwise">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="plus">+</span> <a href="def.baire-space.html">Baire 空间</a> <span class="plus">+</span> <a href="cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a> <span class="plus">+</span> <a href="prop.cauchy-subsequence-limit.html">Cauchy 列的子列极限</a> <span class="plus">+</span> <a href="def.pointwise-convergence.html">逐点收敛</a> <span class="plus">+</span> <a href="def.metric-space.html">距离空间</a> <span class="plus">+</span> <a href="def.g-delta.html">Gδ 集与 Fσ 集</a> <span class="plus">+</span> <a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a> <span class="plus">+</span> <a href="def.interior.html">内部</a> <span class="arrow">⟹</span> <a href="thm.pointwise-limit-continuity.html">连续点集是稠密 Gδ 集</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">10 前提</span><a class="edge-perma" href="../proofs/imp.fa-baire-pointwise.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">先在稠密集上控制尾项，再用像的直径刻画连续点</div>
+<div data-conclusion="thm.pointwise-limit-continuity"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是 <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.html" title="Baire 空间">Baire 空间</a>，<span class="mx">$E$</span> 是<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">度量空间</a>，<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>列 <span class="mx">$f_n:X\to E$</span> <a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a>到 <span class="mx">$f$</span>。则 <span class="mx">$f$</span> 的全体连续点组成的集合 <span class="mx" data-mg-linked-tex="\href{def.continuous-map.html}{\operatorname{cont}(f)}" data-mg-part-links="[{&quot;href&quot;:&quot;def.continuous-map.html&quot;,&quot;target&quot;:&quot;def.continuous-map&quot;}]">$\operatorname{cont}(f)$</span> 是 <span class="mx">$X$</span> 中的<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a> <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.html" title="Gδ 集与 Fσ 集"><span class="mx">$G_\delta$</span></a> 集。</p></div></div>
+  <div class="proof"><p>记靶空间的度量为 <span class="mx">$d$</span>。对正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a> <span class="mx">$k,n$</span> 令</p><div class="mx mx-d">$$F_{n,k}=\bigcap_{i,j\ge n}\{x:d(f_i(x),f_j(x))\le1/k\}.$$</div><p>由三角不等式，</p><div class="mx mx-d">$$|d(a,b)-d(a',b')|\le d(a,a')+d(b,b').$$</div><p>所以 <span class="mx">$f_i,f_j$</span> 连续时，<span class="mx">$x\mapsto d(f_i(x),f_j(x))$</span> 连续。于是 <span class="mx">$F_{n,k}$</span> 是<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>的交，仍闭。对每个 <span class="mx">$x$</span>，<a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a>给出 <span class="mx">$f_n(x)\to f(x)$</span>，而<a class="pn-xlink" data-xlink="prop.cauchy-subsequence-limit" href="prop.cauchy-subsequence-limit.html" title="Cauchy 列的子列极限">收敛列是 Cauchy 列</a>，故固定 <span class="mx">$k$</span> 时这些闭集覆盖 <span class="mx">$X$</span>。由<a class="pn-xlink" data-xlink="lem.countable-closed-cover" href="lem.countable-closed-cover.html" title="闭覆盖的内点">可数闭覆盖引理</a>，<a class="pn-xlink" data-xlink="def.interior" href="def.interior.html" title="内部"><span class="mx">$O_k=\bigcup_n\operatorname{int}F_{n,k}$</span></a> 开且<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">稠密</a>。因 <span class="mx">$X$</span> 是 <a class="pn-xlink" data-xlink="def.baire-space" href="def.baire-space.html" title="Baire 空间">Baire 空间</a>，<span class="mx">$O=\bigcap_k O_k$</span> 稠密。</p><p>取 <span class="mx">$x\in O$</span> 和 <span class="mx">$\varepsilon&gt;0$</span>，由<a class="pn-xlink" data-xlink="cor.archimedean-epsilon" href="cor.archimedean-epsilon.html" title="Archimedes 的 ε 形式与取整">阿基米德性质</a>选 <span class="mx">$3/k&lt;\varepsilon$</span>。再由 <span class="mx">$x\in O_k$</span> 取下标 <span class="mx">$n$</span> 及含 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$U\subseteq F_{n,k}$</span>。对每个 <span class="mx">$y\in U$</span> 固定 <span class="mx">$i=n$</span>，令 <span class="mx">$j\to\infty$</span>，由距离的连续性得 <span class="mx">$d(f(y),f_n(y))\le1/k$</span>。再缩小 <span class="mx">$U$</span> 使 <span class="mx">$d(f_n(y),f_n(x))&lt;1/k$</span>，由三角不等式得 <span class="mx">$d(f(y),f(x))&lt;\varepsilon$</span>。故连续点集包含 <span class="mx">$O$</span>。</p><p>为说明整个连续点集也是 <a class="pn-xlink" data-xlink="def.g-delta" href="def.g-delta.html" title="Gδ 集与 Fσ 集"><span class="mx">$G_\delta$</span></a>，令 <span class="mx">$A_k$</span> 是所有满足 <span class="mx">$\operatorname{diam}f(U)\le1/k$</span> 的非空开集 <span class="mx">$U$</span> 的并，即只取像中任意两点相距不超过 <span class="mx">$1/k$</span> 的开集。<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续点</a>有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>映入半径 <span class="mx">$1/(2k)$</span> 的球，故属于每个 <span class="mx">$A_k$</span>。反过来，属于所有 <span class="mx">$A_k$</span> 的点有像直径任意小的开邻域，故为连续点。于是 <span class="mx" data-mg-linked-tex="\href{def.continuous-map.html}{\operatorname{cont}(f)}=\bigcap_k A_k" data-mg-part-links="[{&quot;href&quot;:&quot;def.continuous-map.html&quot;,&quot;target&quot;:&quot;def.continuous-map&quot;}]">$\operatorname{cont}(f)=\bigcap_k A_k$</span>。</p></div>
+  <div class="edge-note"><p>两端误差均由 <span class="mx">$F_{n,k}$</span> 上的<a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点极限</a>估计控制，中间一项由 <span class="mx">$f_n$</span> 的连续性控制。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.fa-ck-banach">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ck-space.html">C(K,E)</a> <span class="plus">+</span> <a href="def.complete.html">完备</a> <span class="plus">+</span> <a href="prop.ck-uniform-metric.html">连续映射空间的一致度量</a> <span class="plus">+</span> <a href="def.banach-space.html">Banach 空间</a> <span class="arrow">⟹</span> <a href="thm.ck-complete.html">C(K,E) 完备</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.fa-ck-banach.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">一致度量的完备性来自 <span class="mx">$E$</span> 的完备性</div>
+<div data-conclusion="thm.ck-complete"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$K$</span> 是紧<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$(E,d)$</span> 是完备度量空间。则 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$(C(K,E),\Delta)$</span></a> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>。特别地，若 <span class="mx">$E$</span> 是 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>且 <span class="mx">$d$</span> 由范数诱导，则 <span class="mx">$C(K,E)$</span> 配<a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)">一致范数</a>是 Banach 空间。</p></div></div>
+  <div class="proof"><p>空定义域上只有一个函数，结论成立。设 <span class="mx">$K$</span> 非空，<span class="mx">$(f_n)$</span> 是 <a class="pn-xlink" data-xlink="def.ck-space" href="def.ck-space.html" title="C(K,E)"><span class="mx">$(C(K,E), \Delta)$</span></a> 中的 <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">Cauchy 列</a>。对每个 <span class="mx">$x\in K$</span>，有 <span class="mx">$d(f_n(x),f_m(x))\le\Delta(f_n,f_m)$</span>。因 <span class="mx">$E$</span> <a class="pn-xlink" data-xlink="def.complete" href="def.complete.html" title="完备">完备</a>，可定义 <span class="mx">$f(x)=\lim_n f_n(x)$</span>。</p><p>给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$N$</span> 使 <span class="mx">$m,n\ge N$</span> 时 <span class="mx">$\Delta(f_n,f_m)&lt;\varepsilon/2$</span>。固定 <span class="mx">$n\ge N$</span> 和 <span class="mx">$x$</span>，在 <span class="mx">$d(f_n(x),f_m(x))&lt;\varepsilon/2$</span> 中令 <span class="mx">$m\to\infty$</span>，得 <span class="mx">$d(f_n(x),f(x))\le\varepsilon/2$</span>。同一个 <span class="mx">$N$</span> 对所有 <span class="mx">$x$</span> 有效，因此距离函数 <span class="mx">$x\mapsto d(f_n(x),f(x))$</span> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到零。</p><p>固定 <span class="mx">$x\in K$</span>。先选 <span class="mx">$n$</span> 使每点的误差都小于 <span class="mx">$\varepsilon/3$</span>，再由 <span class="mx">$f_n$</span> 连续取 <span class="mx">$x$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>，使其中每个 <span class="mx">$y$</span> 都满足 <span class="mx">$d(f_n(x),f_n(y))&lt;\varepsilon/3$</span>。由<a class="pn-xlink" data-xlink="def.metric-space" href="def.metric-space.html" title="距离空间">三角不等式</a>，<span class="mx">$d(f(x),f(y))&lt;\varepsilon$</span>。于是 <span class="mx">$f\in C(K,E)$</span>，对前面的统一估计取<a class="pn-xlink" data-xlink="def.bound" href="def.bound.html" title="界与确界">上确界</a>，得到 <span class="mx">$\Delta(f_n,f)\to0$</span>。若 <span class="mx">$E$</span> 是 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a>，一致度量由一致范数诱导，故所得赋范空间也完备。</p></div>
+  <div class="edge-note"><p>先逐点取极限，再利用与点无关的误差界证明连续性。确认极限函数仍在<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>空间中后，就得到该空间内的收敛。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.closed-map-neighborhood-basis">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.closed-set.html">闭集与闭包</a> <span class="plus">+</span> <a href="def.closed-map.html">闭映射</a> <span class="plus">+</span> <a href="def.neighborhood-basis.html">邻域与邻域基</a> <span class="arrow">⟹</span> <a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.closed-map-neighborhood-basis.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用闭映射构造饱和邻域</div>
+<div data-conclusion="prop.closed-map-neighborhood-basis"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\pi:Y\to X$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>的<a class="pn-xlink" data-xlink="def.closed-map" href="def.closed-map.html" title="闭映射">闭映射</a>，<span class="mx">$A\subseteq X$</span>。则当 <span class="mx">$U$</span> 遍历 <span class="mx">$A$</span> 的所有<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>时，<span class="mx">$\pi^{-1}(U)$</span> 构成 <span class="mx">$\pi^{-1}(A)$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>。</p></div></div>
+  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>，<span class="mx">$A$</span> 的每个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>的<a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像">原像</a>都是 <a class="pn-xlink" data-xlink="def.preimage" href="def.preimage.html" title="像与原像"><span class="mx">$\pi^{-1}(A)$</span></a> 的开邻域，所以一般<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>的原像也仍是邻域。反过来，给定 <span class="mx">$\pi^{-1}(A)$</span> 的任一邻域，在其中取开邻域 <span class="mx">$V$</span>。令</p><div class="mx mx-d">$$U := X \setminus \pi(Y \setminus V).$$</div><p>由 <a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集与闭包</a> 知 <span class="mx">$Y\setminus V$</span> 闭。<span class="mx">$\pi$</span> <strong>闭</strong>说明 <span class="mx">$\pi(Y\setminus V)$</span> 闭，故 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>。逐条验：</p><ul><li><strong><span class="mx">$A \subseteq U$</span></strong>：若 <span class="mx">$a \in A$</span>，则 <span class="mx">$\pi^{-1}(a) \subseteq \pi^{-1}(A) \subseteq V$</span>，故 <span class="mx">$\pi^{-1}(a) \cap (Y\setminus V) = \emptyset$</span>，即 <span class="mx">$a \notin \pi(Y\setminus V)$</span>，于是 <span class="mx">$a \in U$</span>；</li></ul><ul><li><strong><span class="mx">$\pi^{-1}(U) \subseteq V$</span></strong>：若 <span class="mx">$y \in \pi^{-1}(U)$</span>，则 <span class="mx">$\pi(y) \notin \pi(Y\setminus V)$</span>，特别地 <span class="mx">$y \notin Y \setminus V$</span>，即 <span class="mx">$y \in V$</span>。</li></ul><p>于是每个 <span class="mx">$\pi^{-1}(A)$</span> 的开邻域 <span class="mx">$V$</span> 都含着一个形如 <span class="mx">$\pi^{-1}(U)$</span> 的邻域，即这一族构成<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域基</a>。∎</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.tietze-banach">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a> <span class="plus">+</span> <a href="thm.geometric-series.html">几何级数</a> <span class="plus">+</span> <a href="def.normal-space.html">正规空间</a> <span class="plus">+</span> <a href="def.compact.html">紧</a> <span class="plus">+</span> <a href="def.banach-space.html">Banach 空间</a> <span class="plus">+</span> <a href="prop.normal-partition-unity.html">正规性与单位分解</a> <span class="plus">+</span> <a href="def.dependent-choice.html">依赖选择原理</a> <span class="arrow">⟹</span> <a href="thm.tietze-banach.html">Tietze 延拓（Banach 值）</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.tietze-banach.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">有限单位分解给出近似延拓，级数收敛到精确延拓</div>
+<div data-conclusion="thm.tietze-banach"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<strong><a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规</a></strong><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>，<span class="mx">$K \subseteq X$</span> 是<strong><a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a></strong><a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，<span class="mx">$V$</span> 是<strong>实 <a class="pn-xlink" data-xlink="def.banach-space" href="def.banach-space.html" title="Banach 空间">Banach 空间</a></strong>。则限制映射</p><div class="mx mx-d">$$C(X,\ V) \twoheadrightarrow C(K,\ V)$$</div><p>是<strong>满</strong>的：每个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$K \to V$</span> 都能延拓到 <span class="mx">$X$</span> 上。 更精确地，可取延拓 <span class="mx">$G:X\to V$</span> 满足 <span class="mx">$\sup_{x\in X}\|G(x)\|\le\sup_{k\in K}\|g(k)\|$</span>，其中<a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅">空集</a>上确界约定为零。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$g : K \to V$</span> 连续。<span class="mx">$K = \emptyset$</span> 时取 <span class="mx">$G = 0$</span>，下设 <span class="mx">$K \ne \emptyset$</span>。令 <span class="mx">$\|g\| := \sup_{K}\|g\| = m$</span>（<span class="mx">$K$</span> <a class="pn-xlink" data-xlink="def.compact" href="def.compact.html" title="紧">紧</a>，上确界有限）。<a class="pn-xlink" data-xlink="def.normal-space" href="def.normal-space.html" title="正规空间">正规空间</a>含 <span class="mx">$T_{1}$</span>，因而是 Hausdorff 的（两个点是不交<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>，可被<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>分开），所以由 <a class="pn-xlink" data-xlink="prop.hausdorff-compact-closed" href="prop.hausdorff-compact-closed.html" title="Hausdorff 空间的紧子集闭">Hausdorff 空间的紧子集闭</a>，紧集 <span class="mx">$K$</span> 是闭的。</p><p><strong>近似延拓。</strong> 对任给 <span class="mx">$\varepsilon &gt; 0$</span>，存在连续 <span class="mx">$G : X \to V$</span> 使 <span class="mx">$\|G\| \le m$</span> 且 <span class="mx">$\sup_{K}\|g - G\| \le \varepsilon$</span>。</p><p>由 <span class="mx">$K$</span> 紧，取 <span class="mx">$K$</span> 的有限<a class="pn-xlink" data-xlink="def.open-cover" href="def.open-cover.html" title="覆盖与子覆盖">开覆盖</a> <span class="mx">$W_{1}, \ldots, W_{r}$</span> 与点 <span class="mx">$k_{i} \in W_{i}$</span>，使在 <span class="mx">$W_{i}$</span> 上 <span class="mx">$\|g - g(k_{i})\| &lt; \varepsilon$</span>。取 <span class="mx">$X$</span> 的开集 <span class="mx">$O_{i}$</span> 使 <span class="mx">$O_{i} \cap K = W_{i}$</span>，并令 <span class="mx">$O_{0} = X \setminus K$</span>。有限开覆盖 <span class="mx">$\{O_i\}_{0\le i\le r}$</span> 局部有限，由 <a class="pn-xlink" data-xlink="prop.normal-partition-unity" href="prop.normal-partition-unity.html" title="正规性与单位分解">正规性与单位分解</a> 在正规空间上取得从属单位分解 <span class="mx">$\varphi_i$</span>。</p><p>令 <span class="mx">$G = \sum_{i \ge 1} \varphi_{i}\, g(k_{i})$</span>。系数非负且和不超过 <span class="mx">$1$</span>，故 <span class="mx">$\|G\| \le m$</span>。在 <span class="mx">$K$</span> 上 <span class="mx">$\varphi_{0} = 0$</span>，从而 <span class="mx">$g - G = \sum_{i \ge 1}\varphi_{i}\,(g - g(k_{i}))$</span>，每个非零项来自 <span class="mx">$x \in W_{i}$</span> 的指标，故范数不超过 <span class="mx">$\varepsilon$</span>。</p><p><strong>逐次逼近。</strong> 令 <span class="mx">$g_{0} = g$</span>。对 <span class="mx">$g_{k}$</span>（<span class="mx">$\sup_{K}\|g_{k}\| \le 2^{-k} m$</span>）取近似延拓 <span class="mx">$G_{k}$</span>，使 <span class="mx">$\|G_{k}\| \le 2^{-k} m$</span> 且 <span class="mx">$\|g_{k} - G_{k}|_{K}\| \le 2^{-k-1} m$</span>，由 <a class="pn-xlink" data-xlink="def.dependent-choice" href="def.dependent-choice.html" title="依赖选择原理">依赖选择原理</a> 递归选择这些近似延拓，再令 <span class="mx">$g_{k+1} = g_{k} - G_{k}|_{K}$</span>。（<span class="mx">$m = 0$</span> 时无事可证。）级数 <span class="mx">$G = \sum_{k} G_{k}$</span> 的任一有限尾和 <span class="mx">$\sum_{k=N}^L G_k$</span> 的范数处处不超过 <span class="mx">$2^{1-N}m$</span>。由 <span class="mx">$V$</span> 完备，部分和逐点收敛，且此尾界给出一致收敛。给定 <span class="mx">$\varepsilon&gt;0$</span>，取误差小于 <span class="mx">$\varepsilon/3$</span> 的部分和，利用它在给定点附近的振幅小于 <span class="mx">$\varepsilon/3$</span>，再加两端的误差，可知 <span class="mx">$G$</span> 连续；在 <span class="mx">$K$</span> 上 <span class="mx">$g - \sum_{k &lt; N} G_{k} = g_{N} \to 0$</span>，即 <span class="mx">$G|_{K}=g$</span>。若 <span class="mx">$m&gt;0$</span>，再复合连续径向收缩 <span class="mx">$v\mapsto\min(1,m/\|v\|)v$</span>（<span class="mx">$v=0$</span> 时定义为零），在闭球内不动，球外缩至球面，就保留 <span class="mx">$g$</span> 且令延拓范数不超过 <span class="mx">$m$</span>。若 <span class="mx">$m=0$</span> 已取零延拓。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.discrete-hom-open-kernel">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.topological-group.html">拓扑群</a> <span class="plus">+</span> <a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a> <span class="plus">+</span> <a href="def.group-kernel.html">群同态的核</a> <span class="arrow">⟹</span> <a href="prop.discrete-hom-open-kernel.html">到离散群的连续同态判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.discrete-hom-open-kernel.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把每条非空纤维写成核的平移</div>
+<div data-conclusion="prop.discrete-hom-open-kernel"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$G$</span> 是<a class="pn-xlink" data-xlink="def.topological-group" href="def.topological-group.html" title="拓扑群">拓扑群</a>，<span class="mx">$D$</span> 是取离散拓扑的群，<span class="mx">$f:G\to D$</span> 是<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。则 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>当且仅当 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker f$</span></a> 是 <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.open-subgroup" href="def.open-subgroup.html" title="开子群">开子群</a>。</p></div></div>
+  <div class="proof"><p><span class="mx">$D$</span> 的单点集开，故 <span class="mx">$f$</span> 连续时，<span class="mx">$\ker f=f^{-1}(\{e\})$</span> 开。</p><p>反过来，设 <a class="pn-xlink" data-xlink="def.group-kernel" href="def.group-kernel.html" title="群同态的核"><span class="mx">$\ker f$</span></a> 开。对 <span class="mx">$d\in D$</span>，纤维 <span class="mx">$f^{-1}(\{d\})$</span> 或为空，或含某个 <span class="mx">$g$</span>，此时它等于<a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群">陪集</a> <a class="pn-xlink" data-xlink="def.normal-subgroup" href="def.normal-subgroup.html" title="正规子群"><span class="mx">$g\ker f$</span></a>，即 <span class="mx">$\ker f$</span> 在<a class="pn-xlink" data-xlink="prop.topological-group-translations" href="prop.topological-group-translations.html" title="拓扑群的平移是同胚">左平移</a> <a class="pn-xlink" data-xlink="prop.topological-group-translations" href="prop.topological-group-translations.html" title="拓扑群的平移是同胚"><span class="mx">$L_g$</span></a> 下的像。由 <a class="pn-xlink" data-xlink="prop.topological-group-translations" href="prop.topological-group-translations.html" title="拓扑群的平移是同胚">拓扑群的平移是同胚</a>，<span class="mx">$L_g$</span> 是<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>，所以每条纤维都开。<span class="mx">$D$</span> 的任意<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的原像是若干条纤维之并，因而也开，故 <span class="mx">$f$</span> 连续。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">81</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.metric-continuity-equiv-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>另一侧要求每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像都开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-map-lebesgue-composition">
+  <div class="edge-line"><span class="edge-head"><a href="ex.lebesgue-composition.html">连续内函数与 Lebesgue 可测外函数的复合反例</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>内层映射在实轴上连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.integral41-54">
+  <div class="edge-line"><span class="edge-head"><a href="thm.approximation-L1.html">L¹ 里的逼近</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逼近函数连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.cor.lusin-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="cor.lusin.html">Лузин 定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>限制到这个<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>后的函数连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.continuous-specialcase">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous.html">连续（ε-δ 判据）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一条用<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像刻画整个实轴上的连续性，第二条要求每一点都满足相应的误差条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-continuous-measurable">
+  <div class="edge-line"><span class="edge-head"><a href="cor.continuous-measurable.html">连续 ⟹ Borel 可测</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>把目标空间的每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>拉回为定义域中的开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.open-closed-quotient-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两种情形都假设连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.compact-hausdorff-closed-map-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设映射 <span class="mx">$f$</span> 连续，不要求单射或满射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.jordan-injection-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.jordan-injection.html">Jordan 曲线的连续单射刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据只要求参数化 <span class="mx">$\gamma$</span> 连续，不预先要求逆映射连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connected-clopen-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.connected-clopen.html">连通性的闭开集判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>最后一个判据考察到离散两点空间的全部<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.product-continuity-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.product-continuity.html">积拓扑的坐标判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>检验到积空间的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>能否逐坐标进行。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-continuity-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较商空间上的映射与它沿商映射的复合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.subspace-continuity-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.subspace-continuity.html">子空间拓扑的映射判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较映射本身与复合包含映射后的连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.homeomorphism-criteria-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据的对象是已知连续的双射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-composition-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.continuous-composition.html">连续映射的复合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个映射及其复合均按<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>原像判定连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuity-subbasis-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.continuity-subbasis.html">连续性的基与子基判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性本来要求所有<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像都开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-map-homeo">
+  <div class="edge-line"><span class="edge-head"><a href="def.homeomorphism.html">同胚</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>「<span class="mx">$f$</span> 与 <span class="mx">$f^{-1}$</span> 都连续」用的是<strong><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-map-to-category-of-topological-spaces">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-topological-spaces.html">拓扑空间范畴 Top</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>空间之间只有<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>才作为态射参与复合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.lex-continuous-topos-morphism.continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.lex-continuous-topos-morphism.html">保有限极限的连续函子与景态射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>特例中的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>由<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>取<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像得到。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topos-morphism-final-map.continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.topos-morphism-final-map.html">终映射给出的拓扑斯态射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>态射由到单点空间的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>给出，末式另取一个连续映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-continuous-map-to-cg-equivalent-conditions">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cg-equivalent-conditions.html">紧生成空间的等价刻画</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第5项直接刻画连续性。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-continuous-map-to-k-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.k-topology.html">k-开、k-闭与 k-拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>探测要求从紧 Hausdorff 空间出发的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-continuous-map-to-ktx-colimit">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ktx-colimit.html">kX 是紧空间的余极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>图对象和交换三角中的箭头均为<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-continuous-map-to-weak-hausdorff">
+  <div class="edge-line"><span class="edge-head"><a href="def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义对连续探测映射量化。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-continuous-map-to-cgwh-fiber-product">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cgwh-fiber-product.html">紧块的纤维积还是紧的</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>纤维积由两条<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cg28-continuous-map-to-weak-hausdorff-k-closed">
+  <div class="edge-line"><span class="edge-head"><a href="prop.weak-hausdorff-k-closed.html">弱 Hausdorff 的对角线与等值集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第二项直接量化<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cgwh-uses-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="def.cgwh.html">紧生成弱 Hausdorff 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>取对象之间的全部<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-map-in-condensation">
+  <div class="edge-line"><span class="edge-head"><a href="def.condensation.html">拓扑空间的凝聚态化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在 <span class="mx">$S$</span> 上的截面就是从 <span class="mx">$S$</span> 到 <span class="mx">$X$</span> 的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>，限制与诱导态射由复合给出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-map-in-kappa-compactly-generated">
+  <div class="edge-line"><span class="edge-head"><a href="def.kappa-compactly-generated.html">界内紧生成空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>沿全体界内连续测试映射的原像检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bd71-stone-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>增广 <a class="pn-xlink" data-xlink="def.cech-complex" href="def.cech-complex.html" title="Čech 复形">Čech 复形</a>以 <a class="pn-xlink" data-xlink="def.stone-space" href="def.stone-space.html" title="Stone 空间">Stone 空间</a>之间的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续</a>满射为基础。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond70-def-continuous-map-to-prop-continuous-functions-normed">
+  <div class="edge-line"><span class="edge-head"><a href="prop.continuous-functions-normed.html">连续函数空间的范数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数群取<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>，完备性证明检验一致极限连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cond69-continuous-map-to-topo-ab-group">
+  <div class="edge-line"><span class="edge-head"><a href="def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>加法、取负与<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>均须连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.closedmap-cont">
+  <div class="edge-line"><span class="edge-head"><a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>由 <span class="mx">$\pi$</span> 连续，<span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>的原像才是 <span class="mx">$\pi^{-1}(A)$</span> 的邻域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hausdorff-reflective-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.hausdorff-reflective.html">Hausdorff 空间是反射子范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>关系 <span class="mx">$\sim$</span> 由所有到 <a class="pn-xlink" data-xlink="def.hausdorff" href="def.hausdorff.html" title="Hausdorff 空间">Hausdorff 空间</a>的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>确定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.connected-image-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="prop.connected-image-closure.html">连通的像与闭包</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>由连续性把相对<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像拉回。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.u36-continuous-map-cb-real-complete">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cb-real-complete.html">有界连续实值函数空间的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>空间元素取实值，<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像必须是开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-map-to-uniform-limit-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="thm.uniform-limit-continuous.html">一致收敛保连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>已知各项在<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">拓扑空间</a>上连续，要验证极限函数也满足<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.locally-ringed-space-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.ringed-space.html">环空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底空间的映射须使<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像开。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pou-weighted-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="prop.partition-weighted-sum.html">单位分解的加权和</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部函数连续且加权和的结论也是连续函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pcp-pou-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.partition-of-unity.html">单位分解</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>组成单位分解的是<strong>连续</strong>函数（光滑情形另外要求光滑），所以「连续」这条定义是它的地基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q23-circle-area-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="prop.circle-to-area-mean.html">圆周均值推出面积均值</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数在闭圆盘上连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q22-primitive-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.holomorphic-primitive.html">复原函数</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>被积函数要求连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q22-log-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.continuous-log-holomorphic.html">连续对数的全纯性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只预设选取连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e35.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.path-homotopy.html">道路同伦</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>道路要求 <span class="mx">$\gamma$</span> 连续，道路同伦还要求对道路参数和同伦参数联合连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e41.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.covering-space.html">覆叠空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>覆叠映射 <span class="mx">$p : E \to B$</span> 首先是连续满射，再加「每点有均匀覆叠邻域」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e43.definition">
+  <div class="edge-line"><span class="edge-head"><a href="thm.no-retraction-disk.html">圆周不是闭圆盘的收缩子空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.retraction" href="def.retraction.html" title="收缩核">收缩</a> <span class="mx">$r : \overline{\mathbb{D}} \to S^{1}$</span> 要求连续且 <span class="mx">$r|_{S^{1}} = \mathrm{id}$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e49.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.singular-homology.html">奇异同调群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>奇异 <span class="mx">$n$</span>-单形是<strong><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a></strong> <span class="mx">$\sigma : \Delta^{n} \to X$</span>（对照：单纯单形是组合对象，不带拓扑）。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.fundamental-groupoid-functor-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.fundamental-groupoid-functor.html">基本群胚的函子性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>与道路的复合仍是道路。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pasting-closed-cover-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各段映射连续，结论是拼成的映射连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.retraction-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.retraction.html">收缩核</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐点固定 <span class="mx">$A$</span> 的映射 <span class="mx">$r$</span> 还须连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-e52.definition">
+  <div class="edge-line"><span class="edge-head"><a href="def.homotopy-maps.html">映射同伦</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同伦 <span class="mx">$F : X \times [0, 1] \to Y$</span> 本身要求<strong>联合连续</strong>（在乘<a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">积拓扑</a>下），不是「对每个 <span class="mx">$t$</span> 各自连续」。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.97-singular-cohom-5">
+  <div class="edge-line"><span class="edge-head"><a href="def.singular-cohomology.html">奇异上同调</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>诱导反变上同调映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topological-fiber-bundle-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-fiber-bundle.html">拓扑纤维丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>投影为<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.kolmogorov-quotient-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.kolmogorov-quotient.html">Kolmogorov 商的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>泛性质分解的是到 <span class="mx">$T_0$</span> 空间的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>，分解所得的映射也须连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.perfectly-normal-zero-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.perfectly-normal-zero.html">完美正规空间的零点集判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>用连续区间值函数的零点集表示<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.compact-ops-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="prop.compact-basic-operations.html">紧性的基本操作</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>把值域中的开覆盖拉回为定义域中的开覆盖。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.t35-cont">
+  <div class="edge-line"><span class="edge-head"><a href="def.t35-space.html">T3.5 空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>点与<a class="pn-xlink" data-xlink="def.closed-set" href="def.closed-set.html" title="闭集与闭包">闭集</a>由到 <span class="mx">$[0,1]$</span> 的连续函数分离。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.compactification-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.compactification.html">紧化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>支配关系要求存在与嵌入相容的连续满射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep-net-cont">
+  <div class="edge-line"><span class="edge-head"><a href="prop.net-continuity.html">连续性的网判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>映射 <span class="mx">$f$</span> 连续当且仅当对每个网和每个指定的极限，都有 <span class="mx">$x_\lambda\to x$</span> 蕴含 <span class="mx">$f(x_\lambda)\to f(x)$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.characteristic-class-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.characteristic-class.html">示性类</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>自然性对所取的每个<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>都成立。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.separable-image-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.separable-image.html">可分空间的连续像可分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求映射连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-topological-vector-space-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-vector-space.html">拓扑向量空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>加法与数乘都是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-ubp-baire-tvs-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.ubp-baire-tvs.html">Baire 拓扑向量空间的一致有界</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>映射族每个成员连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-open-mapping-f-space-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.open-mapping-f-space.html">F 空间开映射定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>映射还须连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.51-closed-graph-f-space-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="thm.closed-graph-f-space.html">F 空间闭图像定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>陈述断言图像闭与连续性等价。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-continuous-map-thm.pointwise-limit-continuity">
+  <div class="edge-line"><span class="edge-head"><a href="thm.pointwise-limit-continuity.html">连续点集是稠密 Gδ 集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数族中的映射均连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-continuous-map-def.uniformly-equicontinuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.uniformly-equicontinuous.html">一致等度连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>函数族中的映射均连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-ck-space">
+  <div class="edge-line"><span class="edge-head"><a href="def.ck-space.html">C(K,E)</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只收录把值域<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>拉回为 <span class="mx">$K$</span> 中开集的映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.fa-continuous-equi">
+  <div class="edge-line"><span class="edge-head"><a href="def.equicontinuous.html">等度连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个函数都连续，等度连续还要求在给定点能为所有函数选取共同的控制<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">邻域</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ubp-bilinear-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="thm.bilinear-jointly-continuous.html">分别连续双线性映射联合连续</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分别连续要求每个截面连续，联合连续要求映射在乘积空间上连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.continuous-map-for-krull-topology">
+  <div class="edge-line"><span class="edge-head"><a href="def.krull-topology.html">Krull 拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求有限层上的<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>沿限制映射的原像都是开集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-etale-space-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.etale-space.html">局部同胚空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>局部同胚 <span class="mx">$p : E \to X$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>，且每一点都有一个<a class="pn-xlink" data-xlink="def.neighborhood-basis" href="def.neighborhood-basis.html" title="邻域与邻域基">开邻域</a>被它<a class="pn-xlink" data-xlink="def.homeomorphism" href="def.homeomorphism.html" title="同胚">同胚</a>地映到<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>上。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.compactopen-continuous">
+  <div class="edge-line"><span class="edge-head"><a href="def.compact-open-topology.html">紧开拓扑</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>定义里要求 <span class="mx">$g$</span> 与 <span class="mx">$f$</span> 都<strong>连续</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.urysohn-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="lem.urysohn.html">Урысон 引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>引理的结论是一个<strong>连续函数</strong> <span class="mx">$f : X \to [0,1]$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.tietze-cont">
+  <div class="edge-line"><span class="edge-head"><a href="thm.tietze-banach.html">Tietze 延拓（Banach 值）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>说的是<strong><a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a></strong>的限制映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.bundle-morphism-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.vector-bundle-morphism.html">向量丛同态</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一般情形的同态是总空间之间的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.pullback-bundle-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.pullback-bundle.html">拉回丛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>拉回沿底空间之间的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> <span class="mx">$f$</span> 进行。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q26-r2-section-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.continuous-bundle-section.html">丛的连续截面</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>截面须连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topological-group-uses-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.topological-group.html">拓扑群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>乘法与取逆都须连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.prop.moderate-decrease-integrable-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="prop.moderate-decrease-integrable.html">二次下降函数的广义积分</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设函数在实轴上连续。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.continuous-map-compact-group-open-subgroup">
+  <div class="edge-line"><span class="edge-head"><a href="prop.discrete-hom-open-kernel.html">到离散群的连续同态判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>同态是否连续，可通过单位元的原像是否开来检测。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.preimage-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.preimage.html">像与原像</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续性由目标空间<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像刻画。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.topology-continuous-map">
+  <div class="edge-line"><span class="edge-head"><a href="def.topology.html">拓扑空间与开集</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>连续映射说的是「<span class="mx">$\mathcal{T}_Y$</span> 里每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像落在 <span class="mx">$\mathcal{T}_X$</span> 里」。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Engelking, General Topology, Ch. 1 §1.4</li><li>Munkres, Topology, Ch. 2</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">1 条</span></h2><ul class="hooks"><li><span class="q">连续映射怎么定义</span><span class="also">也看 <a href="def.topology.html">拓扑空间与开集</a>、<a href="def.closed-set.html">闭集与闭包</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">64 个</span></h2><ul class="sibs"><li><a href="def.topology.html">拓扑空间与开集</a><span class="lay">layer 2</span></li><li><a href="def.closed-set.html">闭集与闭包</a><span class="lay">layer 3</span></li><li><a href="def.neighborhood-basis.html">邻域与邻域基</a><span class="lay">layer 3</span></li><li><a href="def.subspace-topology.html">子空间拓扑</a><span class="lay">layer 3</span></li><li><a href="def.topology-base.html">基与子基</a><span class="lay">layer 3</span></li><li><a href="def.topology-subbase.html">子基</a><span class="lay">layer 3</span></li><li><a href="def.clopen.html">闭开集</a><span class="lay">layer 4</span></li><li><a href="def.closed-discrete-subgroup.html">闭离散子群</a><span class="lay">layer 4</span></li><li><a href="def.closure.html">拓扑闭包</a><span class="lay">layer 4</span></li><li><a href="def.connected.html">连通与连通分量</a><span class="lay">layer 4</span></li><li><a href="def.interior.html">内部</a><span class="lay">layer 4</span></li><li><a href="def.punctured-neighborhood.html">去心邻域</a><span class="lay">layer 4</span></li><li><a href="prop.closed-closure-laws.html">闭集运算与闭包的邻域判据</a><span class="lay">layer 4</span></li><li><a href="prop.topology-basis-criterion.html">拓扑基的生成判据</a><span class="lay">layer 4</span></li><li><a href="def.closed-map.html">闭映射</a><span class="lay">layer 5</span></li><li><a href="def.connected-component.html">连通分量</a><span class="lay">layer 5</span></li><li><a href="def.dense-subset.html">拓扑稠密性</a><span class="lay">layer 5</span></li><li><a href="def.open-map.html">开映射</a><span class="lay">layer 5</span></li><li><a href="def.quotient-topology.html">商拓扑</a><span class="lay">layer 5</span></li><li><a href="prop.connected-components.html">连通分量的极大性与划分</a><span class="lay">layer 5</span></li><li><a href="prop.interior-laws.html">内部与闭包的对偶</a><span class="lay">layer 5</span></li><li><a href="def.homeomorphism.html">同胚</a><span class="lay">layer 6</span></li><li><a href="def.order-topology.html">序拓扑</a><span class="lay">layer 6</span></li><li><a href="def.product-topology.html">积拓扑</a><span class="lay">layer 6</span></li><li><a href="prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a><span class="lay">layer 6</span></li><li><a href="prop.connected-clopen.html">连通性的闭开集判据</a><span class="lay">layer 6</span></li><li><a href="prop.connected-image-closure.html">连通的像与闭包</a><span class="lay">layer 6</span></li><li><a href="prop.continuity-subbasis.html">连续性的基与子基判据</a><span class="lay">layer 6</span></li><li><a href="prop.continuous-composition.html">连续映射的复合</a><span class="lay">layer 6</span></li><li><a href="prop.open-or-closed-surjection-quotient.html">开或闭的连续满射是商映射</a><span class="lay">layer 6</span></li><li><a href="prop.pasting-closed-cover.html">有限闭覆盖的粘贴引理</a><span class="lay">layer 6</span></li><li><a href="prop.quotient-continuity.html">商拓扑的开集与映射判据</a><span class="lay">layer 6</span></li><li><a href="prop.subspace-continuity.html">子空间拓扑的映射判据</a><span class="lay">layer 6</span></li><li><a href="def.open-cover.html">覆盖与子覆盖</a><span class="lay">layer 7</span></li><li><a href="def.topological-group.html">拓扑群</a><span class="lay">layer 7</span></li><li><a href="prop.order-topology-basis.html">序拓扑的标准基</a><span class="lay">layer 7</span></li><li><a href="def.closed-subgroup.html">闭子群</a><span class="lay">layer 8</span></li><li><a href="def.compact.html">紧</a><span class="lay">layer 8</span></li><li><a href="def.open-subgroup.html">开子群</a><span class="lay">layer 8</span></li><li><a href="def.sequential-space.html">序列空间</a><span class="lay">layer 8</span></li><li><a href="def.sequentially-compact.html">列紧</a><span class="lay">layer 8</span></li><li><a href="prop.hausdorff-net-unique.html">网的极限唯一性</a><span class="lay">layer 8</span></li><li><a href="prop.product-continuity.html">积拓扑的坐标判据</a><span class="lay">layer 8</span></li><li><a href="def.compact-open-subgroup.html">紧开子群</a><span class="lay">layer 9</span></li><li><a href="def.ordered-field-topology.html">有序域的序拓扑</a><span class="lay">layer 9</span></li><li><a href="prop.hausdorff-compact-closed.html">Hausdorff 空间的紧子集闭</a><span class="lay">layer 9</span></li><li><a href="prop.subspace-transitive.html">子空间拓扑的传递性</a><span class="lay">layer 9</span></li><li><a href="prop.topological-group-translations.html">拓扑群的平移是同胚</a><span class="lay">layer 9</span></li><li><a href="prop.compact-hausdorff-closed-map.html">紧空间到 Hausdorff 空间的闭映射</a><span class="lay">layer 10</span></li><li><a href="prop.discrete-hom-open-kernel.html">到离散群的连续同态判据</a><span class="lay">layer 10</span></li><li><a href="prop.ordered-field-neighborhood-basis.html">有序域的对称邻域基</a><span class="lay">layer 10</span></li><li><a href="prop.homeomorphism-criteria.html">连续双射的同胚判据</a><span class="lay">layer 11</span></li><li><a href="prop.total-separation.html">全分离与全不连通</a><span class="lay">layer 12</span></li><li><a href="def.locally-path-connected.html">局部道路连通</a><span class="lay">layer 17</span></li><li><a href="ex.sierpinski-space.html">Sierpiński 空间</a><span class="lay">layer 17</span></li><li><a href="prop.open-subgroup-closed.html">开子群必为闭子群</a><span class="lay">layer 19</span></li><li><a href="def.jordan-curve.html">Jordan 曲线</a><span class="lay">layer 20</span></li><li><a href="lem.polygon-diagonal.html">简单多边形的对角线</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-schoenflies.html">Jordan–Schönflies 定理</a><span class="lay">layer 21</span></li><li><a href="thm.jordan-polygon.html">多边形 Jordan 定理</a><span class="lay">layer 22</span></li><li><a href="prop.path-components-vs-connected.html">道路分支与连通分量</a><span class="lay">layer 25</span></li><li><a href="prop.jordan-injection.html">Jordan 曲线的连续单射刻画</a><span class="lay">layer 29</span></li><li><a href="thm.jordan-curve.html">Jordan 曲线定理</a><span class="lay">layer 32</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.continuous-map">在星图里打开「连续映射」</a>　·　
+      <a href="../browse/topology.general.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.continuous-map.md">Markdown 原文</a>　·　
+      <a href="def.continuous-map.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.continuous-map</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

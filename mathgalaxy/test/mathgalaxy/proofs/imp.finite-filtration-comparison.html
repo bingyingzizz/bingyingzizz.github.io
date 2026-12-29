@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从零层沿短正合列反向归纳 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：过滤 + 五引理 ⟹ 有限过滤比较。取共同上界 b 使 F^bA=F^bB=0 ，此处限制态射为同构。若 F^p+1f 已为同构，写出 A,B 各自的短正合列 0→ F^p+1A→ F^pA→Gr^p A→0 及由 f 诱导的竖箭头。两端及两侧零对象上的箭头都是同构，故由thm.f…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.finite-filtration-comparison.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.spectral.html#proofs">过滤与谱序列</a><span class="sep">›</span><span aria-current="page">imp.finite-filtration-comparison</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.finite-filtration-comparison</code></p>
+  <h1>从零层沿短正合列反向归纳</h1>
+  <p class="pf-rel big"><a href="../nodes/def.filtration.html">过滤</a> <span class="op">+</span> <a href="../nodes/thm.five-lemma.html">五引理</a> <span class="op">⟹</span> <a href="../nodes/prop.finite-filtration-comparison.html">有限过滤比较</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.filtration.html">过滤</a> <span class="an-en" lang="en">Filtration</span> <code>def.filtration</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是<a class="pn-xlink" data-xlink="def.abelian-category" href="../nodes/def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>。<span class="mx">$M \in \mathcal{A}$</span> 上的（<strong>递降</strong>）<strong>过滤</strong>是 <span class="mx">$M$</span> 的<a class="pn-xlink" data-xlink="def.subobject" href="../nodes/def.subobject.html" title="子对象">子对象</a>沿 <a class="pn-xlink" data-xlink="def.poset" href="../nodes/def.poset.html" title="偏序集"><span class="mx">$(\mathbb{Z}, \ge)$</span></a> 的图：</p><p class="more">…</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/thm.five-lemma.html">五引理</a> <span class="an-en" lang="en">Five lemma</span> <code>thm.five-lemma</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.abelian-category" href="../nodes/def.abelian-category.html" title="阿贝尔范畴"><span class="mx">$\mathcal{A}$</span></a> 是<a class="pn-xlink" data-xlink="def.abelian-category" href="../nodes/def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>，下面这张<a class="pn-xlink" data-xlink="def.path-commutative-diagram" href="../nodes/def.path-commutative-diagram.html" title="路径交换图">交换图</a>的两行都<a class="pn-xlink" data-xlink="def.exact-sequence" href="../nodes/def.exact-sequence.html" title="一般正合列">正合</a>：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.finite-filtration-comparison.html">有限过滤比较</a> <span class="an-en" lang="en">Isomorphisms of finitely filtered objects can be tested on their associated graded objects</span> <code>prop.finite-filtration-comparison</code>
+  <div class="an-stm"><div data-conclusion="prop.finite-filtration-comparison"><div lang="zh-CN"><p>设<a class="pn-xlink" data-xlink="def.abelian-category" href="../nodes/def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>中的态射 <span class="mx">$f:A\to B$</span> 保持递降<a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.html" title="过滤">过滤</a>，两过滤在足够小的指标等于全对象，在足够大的指标为零。若所有 <a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.html" title="过滤"><span class="mx">$\operatorname{Gr}^pf$</span></a> 均为<a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.html" title="同构">同构</a>，则 <span class="mx">$f$</span> 是同构，且逆也保持过滤。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.finite-filtration-comparison"><strong>Conclusion</strong><div lang="en"><p>Let a morphism <span class="mx">$f:A\to B$</span> in an <a class="pn-xlink" data-xlink="def.abelian-category" href="../nodes/def.abelian-category.en.html" title="abelian category">abelian category</a> preserve descending <a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.en.html" title="filtration">filtrations</a>, both equal to the whole object at sufficiently small indices and zero at sufficiently large indices. If all <a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.en.html" title="filtration"><span class="mx">$\operatorname{Gr}^pf$</span></a> are <a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.en.html" title="isomorphism">isomorphisms</a>, then <span class="mx">$f$</span> is an <a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.en.html" title="isomorphism">isomorphism</a> and its inverse also preserves the filtrations.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Induct downward from the zero layer along short exact sequences</h3><div class="proof" lang="en"><p>Choose a common upper bound <span class="mx">$b$</span> such that <span class="mx">$F^bA=F^bB=0$</span>; the restricted morphism there is an <a class="pn-xlink" data-xlink="def.isomorphism" href="../nodes/def.isomorphism.en.html" title="isomorphism">isomorphism</a>. If <a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.en.html" title="filtration"><span class="mx">$F^{p+1}f$</span></a> is already an isomorphism, write the respective <a class="pn-xlink" data-xlink="def.exact-sequence" href="../nodes/def.exact-sequence.en.html" title="exact sequence">short exact sequences</a> for <span class="mx">$A,B$</span>,</p><div class="mx mx-d">$$0\to F^{p+1}A\to F^pA\to\operatorname{Gr}^p A\to0$$</div><p>with vertical arrows induced by <span class="mx">$f$</span>. The arrows at both ends and on the <a class="pn-xlink" data-xlink="def.zero-object" href="../nodes/def.zero-object.en.html" title="zero object and biproduct">zero objects</a> on either side are isomorphisms, so by <a class="pn-xlink" data-xlink="thm.five-lemma" href="../nodes/thm.five-lemma.en.html" title="five lemma">five lemma</a>, <a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.en.html" title="filtration"><span class="mx">$F^pf$</span></a> is also an isomorphism. Inducting down to a common lower bound shows that <span class="mx">$f$</span> is invertible. The inverse at each level commutes with inclusion and hence is the restriction of <span class="mx">$f^{-1}$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取共同上界 <span class="mx">$b$</span> 使 <span class="mx">$F^bA=F^bB=0$</span>，此处限制态射为同构。若 <a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.html" title="过滤"><span class="mx">$F^{p+1}f$</span></a> 已为同构，写出 <span class="mx">$A,B$</span> 各自的<a class="pn-xlink" data-xlink="def.exact-sequence" href="../nodes/def.exact-sequence.html" title="一般正合列">短正合列</a></p><div class="mx mx-d">$$0\to F^{p+1}A\to F^pA\to\operatorname{Gr}^p A\to0$$</div><p>及由 <span class="mx">$f$</span> 诱导的竖箭头。两端及两侧<a class="pn-xlink" data-xlink="def.zero-object" href="../nodes/def.zero-object.html" title="零对象">零对象</a>上的箭头都是同构，故由<a class="pn-xlink" data-xlink="thm.five-lemma" href="../nodes/thm.five-lemma.html" title="五引理">五引理</a>知 <a class="pn-xlink" data-xlink="def.filtration" href="../nodes/def.filtration.html" title="过滤"><span class="mx">$F^pf$</span></a> 也是同构。归纳至共同下界即得 <span class="mx">$f$</span> 可逆。每层的逆与包含交换，故是 <span class="mx">$f^{-1}$</span> 的限制。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.finite-filtration-comparison">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.finite-filtration-comparison.html#e-imp.finite-filtration-comparison">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.spectral.html#proofs">过滤与谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.finite-filtration-comparison.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

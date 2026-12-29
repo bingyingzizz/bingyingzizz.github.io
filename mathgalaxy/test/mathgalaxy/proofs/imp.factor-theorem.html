@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐项分解幂差得到一次因式与余式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：交换环上的多项式环 ⟹ 因式定理与根。若 j≥1 ，在交换含幺环的多项式环中，展开并逐项抵消可得 x^j-a^j=(x-a)∑k=0^j-1x^j-1-ka^k. 对 f 的每个非常数项乘以其系数再相加，就有 f(x)-f(a)=(x-a)q(x) ；零多项式和常数多项式可取 q=…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.factor-theorem.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解</a><span class="sep">›</span><span aria-current="page">imp.factor-theorem</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.factor-theorem</code></p>
+  <h1>逐项分解幂差得到一次因式与余式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.polynomial-ring-over-ring.html">交换环上的多项式环</a> <span class="op">⟹</span> <a href="../nodes/thm.factor-theorem.html">因式定理与根</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.polynomial-ring-over-ring.html">交换环上的多项式环</a> <span class="an-en" lang="en">Polynomial ring over a commutative ring</span> <code>def.polynomial-ring-over-ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a>。多项式环 <span class="mx">$R[X]$</span> 由有限支撑的系数族 <span class="mx">$(a_i)_{i\ge0}$</span> 组成，记作 <span class="mx">$\sum_i a_iX^i$</span>，加法逐项，乘法为卷积 <span class="mx">$c_k=\sum_{i+j=k}a_ib_j$</span>。单位元是 <span class="mx">$(1,0,0,\ldots)$</span>，常值嵌入 <span class="mx">$R\to R[X]$</span> 把 <span class="mx">$r$</span> 送到 <span class="mx">$(r,0,0,\ldots)$</span>。非零多项式的次数是满足 <span class="mx">$a_i\ne0$</span> 的最大下标 <span class="mx">$i$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <span class="an-en" lang="en">Factor theorem and roots</span> <code>thm.factor-theorem</code>
+  <div class="an-stm"><div data-conclusion="thm.factor-theorem"><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 是非零<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">交换含幺环</a>，<span class="mx" data-mg-linked-tex="f\in \href{../nodes/def.polynomial-ring-over-ring.html}{R[x]}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.polynomial-ring-over-ring.html&quot;,&quot;target&quot;:&quot;def.polynomial-ring-over-ring&quot;}]">$f\in R[x]$</span>，<span class="mx">$a\in R$</span>。用<a class="pn-xlink" data-xlink="def.polynomial" href="../nodes/def.polynomial.html" title="一元多项式">首一多项式</a> <span class="mx">$x-a$</span> 除 <span class="mx">$f$</span> 的余式为常数 <span class="mx">$f(a)$</span>。因此</p><div class="mx mx-d">$$f(a)=0\quad\iff\quad (x-a)\mid f.$$</div><p>满足 <span class="mx">$f(a)=0$</span> 的 <span class="mx">$a$</span> 称为 <span class="mx">$f$</span> 的根。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.factor-theorem"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$R$</span> be a nonzero commutative ring with identity, let <span class="mx" data-mg-linked-tex="f\in \href{../nodes/def.polynomial-ring-over-ring.en.html}{R[x]}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.polynomial-ring-over-ring.en.html&quot;,&quot;target&quot;:&quot;def.polynomial-ring-over-ring&quot;}]">$f\in R[x]$</span>, and let <span class="mx">$a\in R$</span>. With the monic polynomial <span class="mx">$x-a$</span> as divisor, the remainder on dividing <span class="mx">$f$</span> is the constant <span class="mx">$f(a)$</span>. Hence</p><div class="mx mx-d">$$f(a)=0\quad\iff\quad (x-a)\mid f.$$</div><p>When <span class="mx">$f(a)=0$</span>, we call <span class="mx">$a$</span> a root of <span class="mx">$f$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Factoring differences of powers term by term to obtain the linear factor and remainder</h3><div class="proof" lang="en"><p>For <span class="mx">$j\ge1$</span>, expansion and termwise cancellation in the <a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="../nodes/def.polynomial-ring-over-ring.en.html" title="Polynomial ring over a commutative ring">polynomial ring over a commutative ring</a> with identity give</p><div class="mx mx-d">$$x^j-a^j=(x-a)\sum_{k=0}^{j-1}x^{j-1-k}a^k.$$</div><p>For each nonconstant term of <span class="mx">$f$</span>, multiply this identity by the corresponding coefficient and sum to obtain <span class="mx">$f(x)-f(a)=(x-a)q(x)$</span>. For the zero polynomial and constant polynomials we can take <span class="mx">$q=0$</span>. Conversely, in any decomposition <span class="mx">$f=(x-a)h+c$</span>, substitution of <span class="mx">$a$</span> forces the remainder to be <span class="mx">$c=f(a)$</span>. The quotient is also unique. If <span class="mx">$q-h$</span> is nonzero, then since <span class="mx">$x-a$</span> is monic, its product with <span class="mx">$q-h$</span> has the same leading coefficient as <span class="mx">$q-h$</span>, which does not vanish. Thus the product cannot be zero. Taking <span class="mx">$c=0$</span> gives the equivalence between being a root and divisibility by the corresponding linear factor.</p></div><div class="proof" lang="en"><p>We show that the remainder on division by a monic linear polynomial equals the value at the corresponding point. Thus vanishing there is equivalent to divisibility by the linear factor.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$j\ge1$</span>，在<a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="../nodes/def.polynomial-ring-over-ring.html" title="交换环上的多项式环">交换含幺环的多项式环</a>中，展开并逐项抵消可得</p><div class="mx mx-d">$$x^j-a^j=(x-a)\sum_{k=0}^{j-1}x^{j-1-k}a^k.$$</div><p>对 <span class="mx">$f$</span> 的每个非常数项乘以其系数再相加，就有 <span class="mx">$f(x)-f(a)=(x-a)q(x)$</span>；零多项式和常数多项式可取 <span class="mx">$q=0$</span>。反之，在任何分解 <span class="mx">$f=(x-a)h+c$</span> 中代入 <span class="mx">$a$</span>，余式只能是 <span class="mx">$c=f(a)$</span>。商也唯一：若 <span class="mx">$q-h$</span> 非零，因 <span class="mx">$x-a$</span> 首一，其与 <span class="mx">$q-h$</span> 的积的最高项系数就是 <span class="mx">$q-h$</span> 的<a class="pn-xlink" data-xlink="def.polynomial-ring-over-ring" href="../nodes/def.polynomial-ring-over-ring.html" title="交换环上的多项式环">首项系数</a>，不会消失。因此该积不可能是零。取 <span class="mx">$c=0$</span> 即得到根与整除的等价关系。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>要证的是：除以一次首一多项式的余式等于代入值，因而代入为零等价于被一次因式整除。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.factor-theorem">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.factor-theorem.html#e-imp.factor-theorem">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.factor-theorem.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

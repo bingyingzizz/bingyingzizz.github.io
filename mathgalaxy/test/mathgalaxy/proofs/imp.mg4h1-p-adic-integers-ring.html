@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>p 进整数构成子环 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：p 进整数环 + p 进完备化的域结构及绝对值延拓 ⟹ p 进整数构成子环。由 def.p-adic-integers 的定义， mathbb Zp 是整数在 mathbb Qp 中的闭包。任取 x,y∈mathbb Zp 。对每个 n≥1 ，按 0,1,-1,2,-2,… 的顺序…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mg4h1-p-adic-integers-ring.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-p-adic-integers-ring</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-p-adic-integers-ring</code></p>
+  <h1>p 进整数构成子环</h1>
+  <p class="pf-rel big"><a href="../nodes/def.p-adic-integers.html">p 进整数环</a> <span class="op">+</span> <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="op">⟹</span> <a href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.p-adic-integers.html">p 进整数环</a> <span class="an-en" lang="en">P-adic integers</span> <code>def.p-adic-integers</code>
+  <div class="an-stm"><p>定义 <span class="mx">$\mathbb Z_p$</span> 为 <a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ"><span class="mx">$\mathbb Z$</span></a> 在 <a class="pn-xlink" data-xlink="def.p-adic-field" href="../nodes/def.p-adic-field.html" title="p 进数域"><span class="mx">$\mathbb Q_p$</span></a> 中的<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭包</a>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="an-en" lang="en">Field structure and absolute value on the p-adic completion</span> <code>thm.p-adic-completion</code>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a>。<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ"><span class="mx">$\mathbb Q$</span></a> 关于 <a class="pn-xlink" data-xlink="def.p-adic-absolute-value" href="../nodes/def.p-adic-absolute-value.html" title="p 进绝对值"><span class="mx">$d_p(x,y)=|x-y|_p$</span></a> 的<a class="pn-xlink" data-xlink="def.metric-completion" href="../nodes/def.metric-completion.html" title="度量完备化">度量完备化</a>具有唯一延拓<a class="pn-xlink" data-xlink="def.rat" href="../nodes/def.rat.html" title="有理数 ℚ">有理数</a>域运算的拓扑域结构。到零的距离给出延拓原 <span class="mx">$p$</span> <a class="pn-xlink" data-xlink="def.p-adic-absolute-value" href="../nodes/def.p-adic-absolute-value.html" title="p 进绝对值">进绝对值</a>的乘法<a class="pn-xlink" data-xlink="def.nonarch-absolute-value" href="../nodes/def.nonarch-absolute-value.html" title="非 Archimedes 绝对值">非 Archimedes 绝对值</a>，且两点间的距离为其差的绝对值。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a> <span class="an-en" lang="en">The p-adic integers form a subring</span> <code>prop.p-adic-integers-ring</code>
+  <div class="an-stm"><div data-conclusion="prop.p-adic-integers-ring"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.p-adic-integers" href="../nodes/def.p-adic-integers.html" title="p 进整数环"><span class="mx">$\mathbb Z_p$</span></a> 是 <a class="pn-xlink" data-xlink="def.p-adic-field" href="../nodes/def.p-adic-field.html" title="p 进数域"><span class="mx">$\mathbb Q_p$</span></a> 的含幺子环，因而是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.p-adic-integers-ring"><strong>Conclusion</strong><div lang="en"><p><a class="pn-xlink" data-xlink="def.p-adic-integers" href="../nodes/def.p-adic-integers.en.html" title="p-adic integers"><span class="mx">$\mathbb Z_p$</span></a> is a unital subring of <a class="pn-xlink" data-xlink="def.p-adic-field" href="../nodes/def.p-adic-field.en.html" title="Field of p-adic numbers"><span class="mx">$\mathbb Q_p$</span></a>, and hence an integral domain.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>The p-adic integers form a subring</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="def.p-adic-integers" href="../nodes/def.p-adic-integers.en.html" title="p-adic integers">p-adic integers</a>, <span class="mx">$\mathbb Z_p$</span> is the closure of the integers in <span class="mx">$\mathbb Q_p$</span>. Take arbitrary <span class="mx">$x,y\in\mathbb Z_p$</span>. For each <span class="mx">$n\ge1$</span>, in the order <span class="mx">$0,1,-1,2,-2,\ldots$</span>, choose respectively the first integer satisfying <span class="mx">$|a_n-x|_p&lt;1/n$</span>, denoted <span class="mx">$a_n$</span>, and the first integer satisfying <span class="mx">$|b_n-y|_p&lt;1/n$</span>, denoted <span class="mx">$b_n$</span>. The definition of closure guarantees their existence.</p><p>By continuity of the field operations on the completion, <span class="mx">$a_n-b_n\to x-y$</span>, <span class="mx">$a_nb_n\to xy$</span>. All terms of both sequences are integers, so their limits remain in the closure. The closure also contains <span class="mx">$0,1$</span>; hence it is a subring, inheriting the absence of zero divisors from the field.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.p-adic-integers" href="../nodes/def.p-adic-integers.html" title="p 进整数环">p 进整数环</a> 的定义，<span class="mx">$\mathbb Z_p$</span> 是<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>在 <span class="mx">$\mathbb Q_p$</span> 中的<a class="pn-xlink" data-xlink="def.closed-set" href="../nodes/def.closed-set.html" title="闭集与闭包">闭包</a>。任取 <span class="mx">$x,y\in\mathbb Z_p$</span>。对每个 <span class="mx">$n\ge1$</span>，按 <span class="mx">$0,1,-1,2,-2,\ldots$</span> 的顺序，分别取首个满足 <span class="mx">$|a_n-x|_p&lt;1/n$</span> 的整数 <span class="mx">$a_n$</span> 和首个满足 <span class="mx">$|b_n-y|_p&lt;1/n$</span> 的整数 <span class="mx">$b_n$</span>。闭包的定义保证它们存在。</p><p>由完备化上的域运算连续性，<span class="mx">$a_n-b_n\to x-y$</span>，<span class="mx">$a_nb_n\to xy$</span>。两列各项都是整数，故极限仍在闭包中。闭包还包含 <span class="mx">$0,1$</span>，所以它是子环，并继承域的<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">无零因子</a>性质。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-p-adic-integers-ring">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.p-adic-integers-ring.html#e-imp.mg4h1-p-adic-integers-ring">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-p-adic-integers-ring.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

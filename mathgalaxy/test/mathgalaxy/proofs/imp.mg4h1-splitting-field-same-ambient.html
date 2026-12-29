@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两者都由同一个根集在基域上生成 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：分裂域 ⟹ 共同扩张内分裂域唯一。令 S 为 f 在 K 中的全部根。因 f 在 E 中分裂，把 K 中的一个根代入 E[X] 中的分解，可知它就是某个一次因子的根，故属于 E 。所以 S 恰是 f 在 E 中的根集，同理也是 f 在 E^′ 中的根集。按定义，分裂域由基域和这些根…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.mg4h1-splitting-field-same-ambient.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.separable-normal.html#proofs">可分性、正规扩张与代数闭包</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-splitting-field-same-ambient</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-splitting-field-same-ambient</code></p>
+  <h1>两者都由同一个根集在基域上生成</h1>
+  <p class="pf-rel big"><a href="../nodes/def.splitting-field.html">分裂域</a> <span class="op">⟹</span> <a href="../nodes/lem.splitting-field-same-ambient.html">共同扩张内分裂域唯一</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.splitting-field.html">分裂域</a> <span class="an-en" lang="en">Splitting field</span> <code>def.splitting-field</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是域，<a class="pn-xlink" data-xlink="def.polynomial-ring" href="../nodes/def.polynomial-ring.html" title="多项式环"><span class="mx">$f \in F[x]$</span></a> 是<strong>非零</strong>多项式。<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">扩域</a> <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 叫 <span class="mx">$f$</span> 的<strong>分裂域</strong>，如果</p><ul><li><span class="mx">$f$</span> 在 <a class="pn-xlink" data-xlink="def.polynomial-ring" href="../nodes/def.polynomial-ring.html" title="多项式环"><span class="mx">$K[x]$</span></a> 中分解成<strong>一次因子</strong>的乘积：<span class="mx">$f = c\,(x - \alpha_{1})\cdots(x - \alpha_{n})$</span>，<span class="mx">$c \in F^{\times}$</span>；</li><li>且 <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域"><span class="mx">$K = F(\alpha_{1}, \ldots, \alpha_{n})$</span></a> —— 由这些根<strong><a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域">生成</a></strong>，不多不少。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.splitting-field-same-ambient.html">共同扩张内分裂域唯一</a> <span class="an-en" lang="en">Uniqueness of splitting fields in a common extension</span> <code>lem.splitting-field-same-ambient</code>
+  <div class="an-stm"><div data-conclusion="lem.splitting-field-same-ambient"><div lang="zh-CN"><p>设 <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张"><span class="mx">$K/F$</span></a> 为<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">域扩张</a>，<a class="pn-xlink" data-xlink="def.polynomial-ring" href="../nodes/def.polynomial-ring.html" title="多项式环"><span class="mx">$f\in F[X]$</span></a> 非零。若<a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.html" title="域扩张">中间域</a> <span class="mx">$E,E^{\prime}$</span> 都是 <span class="mx">$f$</span> 在 <span class="mx">$F$</span> 上的<a class="pn-xlink" data-xlink="def.splitting-field" href="../nodes/def.splitting-field.html" title="分裂域">分裂域</a>，则 <span class="mx">$E=E^{\prime}$</span>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="lem.splitting-field-same-ambient"><strong>Conclusion</strong><div lang="en"><p>Let <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.en.html" title="field extension"><span class="mx">$K/F$</span></a> be a <a class="pn-xlink" data-xlink="def.field-extension" href="../nodes/def.field-extension.en.html" title="field extension">field extension</a> and let <a class="pn-xlink" data-xlink="def.polynomial-ring" href="../nodes/def.polynomial-ring.en.html" title="polynomial ring"><span class="mx">$f\in F[X]$</span></a> be nonzero. If the intermediate fields <span class="mx">$E,E^{\prime}$</span> are both <a class="pn-xlink" data-xlink="def.splitting-field" href="../nodes/def.splitting-field.en.html" title="splitting field">splitting fields</a> of <span class="mx">$f$</span> over <span class="mx">$F$</span>, then <span class="mx">$E=E^{\prime}$</span>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Both fields are generated over the base field by the same set of roots</h3><div class="proof" lang="en"><p>Let <span class="mx">$S$</span> be the set of all roots of <span class="mx">$f$</span> in <span class="mx">$K$</span>. Since <span class="mx">$f$</span> splits in <span class="mx">$E$</span>, substituting a root from <span class="mx">$K$</span> into the factorization in <span class="mx">$E[X]$</span> shows that it is the root of one of the linear factors, and hence belongs to <span class="mx">$E$</span>. Thus <span class="mx">$S$</span> is exactly the set of roots of <span class="mx">$f$</span> in <span class="mx">$E$</span>. In the same way, it is also the set of roots of <span class="mx">$f$</span> in <span class="mx">$E^{\prime}$</span>. By definition, a <a class="pn-xlink" data-xlink="def.splitting-field" href="../nodes/def.splitting-field.en.html" title="splitting field">splitting field</a> is generated by the base field and these roots, so <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.en.html" title="Field generated by elements"><span class="mx">$E=F(S)=E^{\prime}$</span></a>. If <span class="mx">$f$</span> is a nonzero constant, then <span class="mx">$S$</span> is the <a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.en.html" title="empty set">empty set</a> and both fields are equal to <span class="mx">$F$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>令 <span class="mx">$S$</span> 为 <span class="mx">$f$</span> 在 <span class="mx">$K$</span> 中的全部根。因 <span class="mx">$f$</span> 在 <span class="mx">$E$</span> 中分裂，把 <span class="mx">$K$</span> 中的一个根代入 <span class="mx">$E[X]$</span> 中的分解，可知它就是某个一次因子的根，故属于 <span class="mx">$E$</span>。所以 <span class="mx">$S$</span> 恰是 <span class="mx">$f$</span> 在 <span class="mx">$E$</span> 中的根集，同理也是 <span class="mx">$f$</span> 在 <span class="mx">$E^{\prime}$</span> 中的根集。按定义，<a class="pn-xlink" data-xlink="def.splitting-field" href="../nodes/def.splitting-field.html" title="分裂域">分裂域</a>由基域和这些根<a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域">生成</a>，故 <a class="pn-xlink" data-xlink="def.generated-field" href="../nodes/def.generated-field.html" title="生成的中间域"><span class="mx">$E=F(S)=E^{\prime}$</span></a>。若 <span class="mx">$f$</span> 为非零常数，则 <span class="mx">$S$</span> 为<a class="pn-xlink" data-xlink="def.empty" href="../nodes/def.empty.html" title="空集 ∅">空集</a>，两者都等于 <span class="mx">$F$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-splitting-field-same-ambient">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.splitting-field-same-ambient.html#e-imp.mg4h1-splitting-field-same-ambient">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.separable-normal.html#proofs">可分性、正规扩张与代数闭包 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-splitting-field-same-ambient.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

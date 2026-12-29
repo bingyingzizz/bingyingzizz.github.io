@@ -1,0 +1,14 @@
+# Finite limits of real sequences and tail-filter convergence　`prop.sequence-limit-metric-specialization`
+English entry · root `../`
+[in graph](../#n=prop.sequence-limit-metric-specialization)　·　[Chinese page (authoritative)](./prop.sequence-limit-metric-specialization.md)
+
+## Notes · **draft**
+Finite real limits are special cases for the usual metric; an infinite limit is not a point of $\mathbb R$ and requires the extended real numbers.
+
+## Incoming relations and proofs
+
+- [imp.sequence-limit-metric-specialization](../proofs/imp.sequence-limit-metric-specialization.en.md) · implication (draft)
+
+
+Cite: `prop.sequence-limit-metric-specialization` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

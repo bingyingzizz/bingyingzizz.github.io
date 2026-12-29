@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分式域子模的对偶（Dual of a submodule of the fraction field） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 为整环， K=Frac(R) ， M⊆ K 为非零 R -子模。乘法给出 R -模同构 {c∈ K:cM⊆ R}→HomR(M,R), c↦[m↦ cm]. 它对非零子模的包含是逆变自然的。 · English: Dual of a submodule of the fraction field">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fraction-field-submodule-dual.html">
+<link rel="alternate" type="text/markdown" href="prop.fraction-field-submodule-dual.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.fraction-field-submodule-dual.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.fraction-field-submodule-dual.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.fraction-field-submodule-dual.html">
+<link rel="alternate" hreflang="x-default" href="prop.fraction-field-submodule-dual.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="分式域子模的对偶（Dual of a submodule of the fraction field） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 为整环， K=Frac(R) ， M⊆ K 为非零 R -子模。乘法给出 R -模同构 {c∈ K:cM⊆ R}→HomR(M,R), c↦[m↦ cm]. 它对非零子模的包含是逆变自然的。 · English: Dual of a submodule of the fraction field">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fraction-field-submodule-dual.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fraction-field-submodule-dual.html#concept","name":"分式域子模的对偶","alternateName":"Dual of a submodule of the fraction field","description":"设 R 为整环， K=Frac(R) ， M⊆ K 为非零 R -子模。乘法给出 R -模同构 {c∈ K:cM⊆ R}→HomR(M,R), c↦[m↦ cm]. 它对非零子模的包含是逆变自然的。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fraction-field-submodule-dual.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"模的张量积与标量限制","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html"},{"@type":"ListItem","position":4,"name":"分式域子模的对偶","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.fraction-field-submodule-dual.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">分式域子模的对偶</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.fraction-field-submodule-dual.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>分式域子模的对偶<span class="en" lang="en">Dual of a submodule of the fraction field</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.fraction-field-submodule-dual">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.fraction-field-submodule-dual.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 18</li><li>同调代数</li><li>模的张量积与标量限制</li></ul>
+    <p class="idline"><code>prop.fraction-field-submodule-dual</code> · 命题</p>
+    <p class="aka"><span class="aka-k">又称</span>Dual of a submodule of the fraction field</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>，<span class="mx">$K=\operatorname{Frac}(R)$</span>，<span class="mx">$M\subseteq K$</span> 为非零 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。乘法给出 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">模同构</a></p><div class="mx mx-d">$$\{c\in K:cM\subseteq R\}\xrightarrow{\sim}\operatorname{Hom}_R(M,R),\quad c\mapsto[m\mapsto cm].$$</div><p>它对非零子模的包含是逆变自然的。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.field-of-fractions.html">分式域</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">reviewed</span></h2><p class="abs-note">Translation of the statement above · reviewed by a second Codex agent (statement reviewed) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">reviewed</span></h3><p>Let <span class="mx">$R$</span> be an integral domain, <span class="mx">$K=\operatorname{Frac}(R)$</span>, and <span class="mx">$M\subseteq K$</span> a nonzero <span class="mx">$R$</span>-submodule. Multiplication gives an <span class="mx">$R$</span>-module isomorphism</p><div class="mx mx-d">$$\{c\in K:cM\subseteq R\}\xrightarrow{\sim}\operatorname{Hom}_R(M,R),\quad c\mapsto[m\mapsto cm].$$</div><p>This isomorphism is contravariantly natural for inclusions of nonzero submodules.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.ideal-isomorphism-scalar">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.ideal.html">理想</a> <span class="plus">+</span> <a href="def.int-domain.html">整环</a> <span class="plus">+</span> <a href="def.module-hom.html">模同态</a> <span class="arrow">⟹</span> <a href="prop.ideal-isomorphism-scalar.html">非零理想的同构判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.ideal-isomorphism-scalar.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">经分式域乘数刻画同构</div>
+<div data-conclusion="prop.ideal-isomorphism-scalar"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$R$</span> 是<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>、<span class="mx" data-mg-linked-tex="K=\href{def.field-of-fractions.html}{\operatorname{Frac}}(R)" data-mg-part-links="[{&quot;href&quot;:&quot;def.field-of-fractions.html&quot;,&quot;target&quot;:&quot;def.field-of-fractions&quot;}]">$K=\operatorname{Frac}(R)$</span>，<span class="mx">$I,J$</span> 为<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">非零理想</a>，则 <span class="mx" data-mg-linked-tex="I\href{def.module-hom.html}{\cong_R} J" data-mg-part-links="[{&quot;href&quot;:&quot;def.module-hom.html&quot;,&quot;target&quot;:&quot;def.module-hom&quot;}]">$I\cong_R J$</span> 当且仅当存在 <span class="mx" data-mg-linked-tex="c\in \href{def.ring-unit.html}{K^\times}" data-mg-part-links="[{&quot;href&quot;:&quot;def.ring-unit.html&quot;,&quot;target&quot;:&quot;def.ring-unit&quot;}]">$c\in K^\times$</span> 使 <span class="mx">$I=cJ$</span>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$I=cJ$</span>，乘 <span class="mx">$c$</span> 给出 <span class="mx">$J\to I$</span> 的<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">同构</a>，逆为乘 <span class="mx">$c^{-1}$</span>。反之取同构 <span class="mx">$f:J\to I$</span>，复合 <span class="mx">$I\hookrightarrow R$</span> 后由<a class="pn-xlink" data-xlink="prop.fraction-field-submodule-dual" href="prop.fraction-field-submodule-dual.html" title="分式域子模的对偶">分式域子模对偶定理</a>，存在 <span class="mx">$c\in K$</span> 使 <span class="mx">$f(y)=cy$</span>。<span class="mx">$J\ne0$</span> 且 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，故 <span class="mx">$c\ne0$</span>；<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射性</a>给出 <span class="mx">$I=cJ$</span>。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.fraction-field-submodule-dual">
+  <div class="edge-line"><span class="edge-head"><a href="def.int-domain.html">整环</a>、<a href="prop.fraction-field-universal.html">分式域的构造与泛性质</a>、<a href="def.submodule.html">子模</a>、<a href="def.module-hom.html">模同态</a>、<a href="prop.hom-bimodule-target-action.html">目标双模在 Hom 上的作用</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.fraction-field-submodule-dual.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由一个非零元确定乘数</div>
+<div data-conclusion="prop.fraction-field-submodule-dual"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>，<span class="mx">$K=\operatorname{Frac}(R)$</span>，<span class="mx">$M\subseteq K$</span> 为非零 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>。乘法给出 <span class="mx">$R$</span>-<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">模同构</a></p><div class="mx mx-d">$$\{c\in K:cM\subseteq R\}\xrightarrow{\sim}\operatorname{Hom}_R(M,R),\quad c\mapsto[m\mapsto cm].$$</div><p>它对非零子模的包含是逆变自然的。</p></div></div>
+  <div class="proof"><p>左边对加法、负号和乘 <span class="mx">$R$</span> 闭合。乘法映射良定义且 <span class="mx">$R$</span>-线性。固定 <span class="mx">$0\ne x\in M$</span>；若 <span class="mx">$f_c=0$</span>，则 <span class="mx">$cx=0$</span>，故 <span class="mx">$c=0$</span>。给定 <span class="mx">$f:M\to R$</span>，置 <span class="mx">$c=f(x)/x$</span>。对任意 <span class="mx">$y\in M$</span>，写 <span class="mx">$y/x=a/b$</span>，<span class="mx">$a,b\in R,b\ne0$</span>（<span class="mx">$y=0$</span> 亦可）。于是 <span class="mx">$by=ax$</span>，二者均在 <span class="mx">$M$</span> 内，故 <span class="mx">$bf(y)=af(x)$</span>。在 <span class="mx">$K$</span> 中除以 <span class="mx">$b$</span> 得 <span class="mx">$f(y)=cy$</span>，因此 <span class="mx">$cM\subseteq R$</span> 且 <span class="mx">$f=f_c$</span>。对包含 <span class="mx">$M\subseteq N$</span>，<span class="mx">$\{c:cN\subseteq R\}\subseteq\{c:cM\subseteq R\}$</span>，对应于 Hom 限制，公式交换。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.m77-module-dual-fraction-field-submodule-dual">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-dual.html">模的代数对偶</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>求<a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域">分式域</a><a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>的代数对偶。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.int-domain-fraction-field-submodule-dual">
+  <div class="edge-line"><span class="edge-head"><a href="def.int-domain.html">整环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>非零元素可在<a class="pn-xlink" data-xlink="def.field-of-fractions" href="def.field-of-fractions.html" title="分式域">分式域</a>中约去，因而乘法表示的系数唯一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.field-of-fractions-fraction-field-submodule-dual">
+  <div class="edge-line"><span class="edge-head"><a href="def.field-of-fractions.html">分式域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>任选<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>中的非零元，用其像除以它本身，得到候选乘数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.submodule-fraction-field-submodule-dual">
+  <div class="edge-line"><span class="edge-head"><a href="def.submodule.html">子模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>清除分母时要在<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>内比较两个元素的环倍数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-hom-fraction-field-submodule-dual">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-hom.html">模同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要刻画的是从该<a class="pn-xlink" data-xlink="def.submodule" href="def.submodule.html" title="子模">子模</a>到原环的所有<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">线性映射</a>，乘数必须把整个子模送入原环。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>The Stacks Project, §10.9, Localization, Lemmas 10.9.5 and 10.9.7（映入分式域的线性映射唯一延拓为分式域线性映射）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">46 个</span></h2><ul class="sibs"><li><a href="def.annihilator-element.html">模元素的零化子</a><span class="lay">layer 9</span></li><li><a href="def.balanced-map.html">平衡双加性映射</a><span class="lay">layer 9</span></li><li><a href="def.finitely-generated-module.html">有限生成模</a><span class="lay">layer 9</span></li><li><a href="def.torsion-element.html">挠元</a><span class="lay">layer 9</span></li><li><a href="def.bimodule.html">双模</a><span class="lay">layer 10</span></li><li><a href="def.module-dual.html">模的代数对偶</a><span class="lay">layer 10</span></li><li><a href="def.scalar-restriction.html">标量限制</a><span class="lay">layer 10</span></li><li><a href="def.simple-module.html">单模</a><span class="lay">layer 10</span></li><li><a href="prop.annihilator-element-ideal.html">元素的零化子是左理想</a><span class="lay">layer 10</span></li><li><a href="def.module-internal-direct-sum.html">模的内直和</a><span class="lay">layer 11</span></li><li><a href="def.semisimple-module.html">半单模</a><span class="lay">layer 11</span></li><li><a href="prop.hom-bimodule-source-action.html">源双模在 Hom 上的作用</a><span class="lay">layer 11</span></li><li><a href="prop.hom-bimodule-target-action.html">目标双模在 Hom 上的作用</a><span class="lay">layer 11</span></li><li><a href="prop.scalar-restriction-fg.html">标量限制保持有限生成</a><span class="lay">layer 11</span></li><li><a href="prop.hom-fg-direct-sum.html">有限生成模的 Hom 与直和交换</a><span class="lay">layer 12</span></li><li><a href="thm.schur-lemma-simple-modules.html">单模的 Schur 引理</a><span class="lay">layer 12</span></li><li><a href="def.finitely-presented-module.html">有限可表示模</a><span class="lay">layer 13</span></li><li><a href="prop.scalar-restriction-exact.html">标量限制的正合性</a><span class="lay">layer 15</span></li><li><a href="def.tensor-module.html">张量积</a><span class="lay">layer 16</span></li><li><a href="def.scalar-extension.html">标量扩张</a><span class="lay">layer 17</span></li><li><a href="def.tensor-algebra-module.html">模的张量代数</a><span class="lay">layer 17</span></li><li><a href="ex.rational-tensor-torsion-zero.html">有理数与 Q/Z 的张量积为零</a><span class="lay">layer 17</span></li><li><a href="def.exterior-algebra-module.html">交换环上模的外代数</a><span class="lay">layer 18</span></li><li><a href="prop.fg-module-base-change.html">有限生成模的标量扩张仍有限生成</a><span class="lay">layer 18</span></li><li><a href="prop.semisimple-middle-exact-sequence-splits.html">中间项半单的短正合列分裂</a><span class="lay">layer 20</span></li><li><a href="prop.balanced-tensor-universal.html">平衡映射的万有性质</a><span class="lay">layer 21</span></li><li><a href="thm.semisimple-iff-direct-sum-of-simples.html">半单模等价于单子模的直和</a><span class="lay">layer 21</span></li><li><a href="cor.tensor-quotient.html">商环与模的张量积</a><span class="lay">layer 22</span></li><li><a href="prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-associativity.html">双模张量积的结合律</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-bifunctor.html">张量积的双函子性与逐变量加法性</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-symmetry.html">交换环上张量积的对称律</a><span class="lay">layer 22</span></li><li><a href="thm.hom-tensor-adjunction-ring-hom.html">沿环同态的 Hom–张量伴随</a><span class="lay">layer 22</span></li><li><a href="cor.tensor-two-quotient-rings.html">两个商环的张量积</a><span class="lay">layer 23</span></li><li><a href="prop.finitely-presented-module-criterion.html">有限可表示模的有限自由表示判据</a><span class="lay">layer 23</span></li><li><a href="prop.scalar-extension-coproduct.html">纤维余积与基变换</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-algebra-universal.html">张量代数的万有性质</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-preserves-direct-sums.html">张量积保持直和</a><span class="lay">layer 23</span></li><li><a href="thm.balanced-hom-tensor-adjunction.html">双模的张量与 Hom 伴随</a><span class="lay">layer 23</span></li><li><a href="thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-algebra-components.html">外代数的齐次分量与万有性质</a><span class="lay">layer 24</span></li><li><a href="prop.module-dual-tensor-hom.html">对偶张量到 Hom 的自然映射</a><span class="lay">layer 24</span></li><li><a href="prop.tensor-unit.html">张量积的左右单位同构</a><span class="lay">layer 24</span></li><li><a href="cor.finite-free-tensor-dual.html">有限投射模张量积的对偶</a><span class="lay">layer 25</span></li><li><a href="prop.tensor-functor-properties.html">张量积的函子性质</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.fraction-field-submodule-dual">在星图里打开「分式域子模的对偶」</a>　·　
+      <a href="../browse/hom.module.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.fraction-field-submodule-dual.md">Markdown 原文</a>　·　
+      <a href="prop.fraction-field-submodule-dual.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.fraction-field-submodule-dual</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

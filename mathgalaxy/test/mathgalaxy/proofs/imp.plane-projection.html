@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把向量分成平面分量与垂直分量 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正交投影 + 正交补 ⟹ 到坐标平面的投影。记 e1,e2,e3 为标准基，则 W=span(e1,e2) 。向量 v=(x,y,z) 属于 W^⊥ ，当且仅当 x=⟨ e1,v⟩=0 且 y=⟨ e2,v⟩=0 ，故 W^⊥={(0,0,z):z∈mathbb R}. 每个 b=…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.plane-projection.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.plane-projection</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.plane-projection</code></p>
+  <h1>把向量分成平面分量与垂直分量</h1>
+  <p class="pf-rel big"><a href="../nodes/def.orthogonal-projection.html">正交投影</a> <span class="op">+</span> <a href="../nodes/def.orthogonal-complement.html">正交补</a> <span class="op">⟹</span> <a href="../nodes/ex.plane-projection.html">到坐标平面的投影</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.orthogonal-projection.html">正交投影</a> <span class="an-en" lang="en">Orthogonal projection</span> <code>def.orthogonal-projection</code>
+  <div class="an-stm"><p>设 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.inner-product" href="../nodes/def.inner-product.html" title="内积">内积空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.html" title="子空间">子空间</a>，且 <span class="mx" data-mg-linked-tex="V=U\oplus \href{../nodes/def.orthogonal-complement.html}{U^\perp}" data-mg-part-links="[{&quot;href&quot;:&quot;../nodes/def.orthogonal-complement.html&quot;,&quot;target&quot;:&quot;def.orthogonal-complement&quot;}]">$V=U\oplus U^\perp$</span>。把 <span class="mx">$v\in V$</span> 唯一写成 <span class="mx">$v=u+w$</span>，其中 <span class="mx">$u\in U$</span>、<span class="mx">$w\in U^\perp$</span>。称 <span class="mx">$P_U:V\to V$</span>，<span class="mx">$P_Uv=u$</span> 为到 <span class="mx">$U$</span> 的<strong>正交投影</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.orthogonal-complement.html">正交补</a> <span class="an-en" lang="en">Orthogonal complement</span> <code>def.orthogonal-complement</code>
+  <div class="an-stm"><p>设 <span class="mx">$U$</span> 是<a class="pn-xlink" data-xlink="def.inner-product" href="../nodes/def.inner-product.html" title="内积">内积空间</a> <span class="mx">$V$</span> 的<a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.html" title="子空间">子空间</a>。它的<strong>正交补</strong>是</p><div class="mx mx-d">$$U^\perp=\{v\in V:\ \forall u\in U,\ \langle u,v\rangle=0\}.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.plane-projection.html">到坐标平面的投影</a> <span class="an-en" lang="en">Orthogonal projection onto a coordinate plane</span> <code>ex.plane-projection</code>
+  <div class="an-stm"><div data-conclusion="ex.plane-projection"><div lang="zh-CN"><p>在 <span class="mx">$\mathbb{R}^{3}$</span>（<a class="pn-xlink" data-xlink="def.inner-product" href="../nodes/def.inner-product.html" title="内积">标准内积</a>）里取<a class="pn-xlink" data-xlink="def.subspace" href="../nodes/def.subspace.html" title="子空间">子空间</a> <span class="mx">$W = \{\, (x, y, 0) \,\}$</span>。到 <span class="mx">$W$</span> 的<a class="pn-xlink" data-xlink="def.orthogonal-projection" href="../nodes/def.orthogonal-projection.html" title="正交投影">正交投影</a>是</p><div class="mx mx-d">$$P = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}.$$</div></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="ex.plane-projection"><strong>Conclusion</strong><div lang="en"><p>In <span class="mx">$\mathbb{R}^{3}$</span> (with the standard inner product) take the subspace <span class="mx">$W = \{\, (x, y, 0) \,\}$</span>. The orthogonal projection onto <span class="mx">$W$</span> is</p><div class="mx mx-d">$$P = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{pmatrix}.$$</div></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Splitting a vector into a component in the plane and a perpendicular component</h3><div class="proof" lang="en"><p>Write <span class="mx">$e_1,e_2,e_3$</span> for the standard basis. Then <span class="mx">$W=\operatorname{span}(e_1,e_2)$</span>. A vector <span class="mx">$v=(x,y,z)$</span> belongs to <a class="pn-xlink" data-xlink="def.orthogonal-complement" href="../nodes/def.orthogonal-complement.en.html" title="orthogonal complement"><span class="mx">$W^\perp$</span></a> if and only if <span class="mx">$x=\langle e_1,v\rangle=0$</span> and <span class="mx">$y=\langle e_2,v\rangle=0$</span>, so</p><div class="mx mx-d">$$W^\perp=\{(0,0,z):z\in\mathbb R\}.$$</div><p>Every <span class="mx">$b=(b_1,b_2,b_3)$</span> decomposes as</p><div class="mx mx-d">$$b=(b_1,b_2,0)+(0,0,b_3),$$</div><p>with the two terms in <span class="mx">$W$</span> and <span class="mx">$W^\perp$</span>, respectively. Since <span class="mx">$W\cap W^\perp=\{0\}$</span>, the decomposition is unique, so <span class="mx">$\mathbb R^3=W\oplus W^\perp$</span>. By <a class="pn-xlink" data-xlink="def.orthogonal-projection" href="../nodes/def.orthogonal-projection.en.html" title="orthogonal projection">orthogonal projection</a>, the projection of <span class="mx">$b$</span> is <span class="mx">$(b_1,b_2,0)$</span>. Taking <span class="mx">$b$</span> in turn to be the vectors <span class="mx">$e_1,e_2,e_3$</span> gives the three columns of the projection matrix as <span class="mx">$e_1,e_2,0$</span>, so <span class="mx">$P=\operatorname{diag}(1,1,0)$</span>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$e_1,e_2,e_3$</span> 为标准基，则 <span class="mx">$W=\operatorname{span}(e_1,e_2)$</span>。向量 <span class="mx">$v=(x,y,z)$</span> 属于 <a class="pn-xlink" data-xlink="def.orthogonal-complement" href="../nodes/def.orthogonal-complement.html" title="正交补"><span class="mx">$W^\perp$</span></a>，当且仅当 <span class="mx">$x=\langle e_1,v\rangle=0$</span> 且 <span class="mx">$y=\langle e_2,v\rangle=0$</span>，故</p><div class="mx mx-d">$$W^\perp=\{(0,0,z):z\in\mathbb R\}.$$</div><p>每个 <span class="mx">$b=(b_1,b_2,b_3)$</span> 都有分解</p><div class="mx mx-d">$$b=(b_1,b_2,0)+(0,0,b_3),$$</div><p>两项分别属于 <span class="mx">$W$</span> 和 <span class="mx">$W^\perp$</span>。因为 <span class="mx">$W\cap W^\perp=\{0\}$</span>，这样的分解唯一，所以 <span class="mx">$\mathbb R^3=W\oplus W^\perp$</span>。按 <a class="pn-xlink" data-xlink="def.orthogonal-projection" href="../nodes/def.orthogonal-projection.html" title="正交投影">正交投影</a> 的定义，<span class="mx">$b$</span> 的投影是 <span class="mx">$(b_1,b_2,0)$</span>。令 <span class="mx">$b$</span> 依次取 <span class="mx">$e_1,e_2,e_3$</span>，投影矩阵的三列为 <span class="mx">$e_1,e_2,0$</span>，即 <span class="mx">$P=\operatorname{diag}(1,1,0)$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.plane-projection">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/ex.plane-projection.html#e-imp.plane-projection">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.plane-projection.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

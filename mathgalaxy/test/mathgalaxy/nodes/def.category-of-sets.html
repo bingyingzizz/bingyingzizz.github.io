@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>集合范畴 \mathbf{Set}（category of sets） · 数学星图 MathGalaxy</title>
+<meta name="description" content="固定非空宇宙 U 。集合范畴 SetU 的对象是 U -小集合，态射是函数，复合是映射复合，单位是恒等映射。宇宙明确时简记为 Set 。 先看 prop.small-sets-category-size 和 prop.set-initial-final。 积的坐标投影见 prop.cartesian-produc… · English: category of sets">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-sets.html">
+<link rel="alternate" type="text/markdown" href="def.category-of-sets.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.category-of-sets.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.category-of-sets.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.category-of-sets.html">
+<link rel="alternate" hreflang="x-default" href="def.category-of-sets.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="集合范畴 \mathbf{Set}（category of sets） · 数学星图 MathGalaxy">
+<meta property="og:description" content="固定非空宇宙 U 。集合范畴 SetU 的对象是 U -小集合，态射是函数，复合是映射复合，单位是恒等映射。宇宙明确时简记为 Set 。 先看 prop.small-sets-category-size 和 prop.set-initial-final。 积的坐标投影见 prop.cartesian-produc… · English: category of sets">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-sets.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-sets.html#concept","name":"集合范畴 Set","alternateName":"category of sets","description":"固定非空宇宙 U 。集合范畴 SetU 的对象是 U -小集合，态射是函数，复合是映射复合，单位是恒等映射。宇宙明确时简记为 Set 。 先看 prop.small-sets-category-size 和 prop.set-initial-final。 积的坐标投影见 prop.cartesian-produc…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-sets.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.category-of-sets","keywords":"范畴论, 集合, Set"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"范畴与图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.basic.html"},{"@type":"ListItem","position":4,"name":"集合范畴 Set","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.category-of-sets.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.basic.html">范畴与图</a><span class="sep">›</span><span aria-current="page">集合范畴 Set</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.category-of-sets.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>集合范畴 Set<span class="en" lang="en">category of sets</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.category-of-sets">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.category-of-sets.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">集合范畴 <span class="mx">$\mathbf{Set}$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 6</li><li>范畴论</li><li>范畴与图</li></ul>
+    <p class="idline"><code>def.category-of-sets</code> · 范畴论 · 集合 · Set</p>
+    <p class="aka"><span class="aka-k">又称</span>集合范畴<span class="aka-s">·</span>Set 范畴<span class="aka-s">·</span>集合的范畴<span class="aka-s">·</span>Set</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>固定非空<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">宇宙</a> <span class="mx">$U$</span>。<strong>集合范畴</strong> <span class="mx">$\mathbf{Set}_U$</span> 的对象是 <span class="mx">$U$</span>-小集合，<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">态射</a>是<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">函数</a>，复合是<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>复合，单位是恒等映射。宇宙明确时简记为 <span class="mx">$\mathbf{Set}$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.category.html">范畴</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.small-sets-category-size.html">集合范畴的大小</a> · <a href="prop.set-initial-final.html">集合范畴的始对象与终对象</a> · <a href="prop.set-power-object.html">集合范畴的子对象分类子与幂对象</a></section>
+<section class="sec notes"><h2>说明</h2><p>先看 <a class="pn-xlink" data-xlink="prop.small-sets-category-size" href="prop.small-sets-category-size.html" title="集合范畴的大小">集合范畴的大小</a> 和 <a class="pn-xlink" data-xlink="prop.set-initial-final" href="prop.set-initial-final.html" title="集合范畴的始对象与终对象">集合范畴的始对象与终对象</a>。</p><p>积的坐标投影见 <a class="pn-xlink" data-xlink="prop.cartesian-product-is-set-product" href="prop.cartesian-product-is-set-product.html" title="笛卡尔积是集合范畴的积">笛卡尔积是集合范畴的积</a>，<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>、<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>、<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">余积</a>、<a class="pn-xlink" data-xlink="def.coequalizer" href="def.coequalizer.html" title="余等化子">余等化子</a>与<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">推出</a>的一般构造见 <a class="pn-xlink" data-xlink="prop.set-top-ab-complete" href="prop.set-top-ab-complete.html" title="Set、Top、Ab 的完备性">Set、Top、Ab 的完备性</a>。<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">函数</a>集的泛性质见 <a class="pn-xlink" data-xlink="prop.currying" href="prop.currying.html" title="函数的柯里化">函数的柯里化</a>。</p><p><a class="pn-xlink" data-xlink="def.subobject-classifier" href="def.subobject-classifier.html" title="子对象分类子">子对象分类子</a>与<a class="pn-xlink" data-xlink="def.subobject-power" href="def.subobject-power.html" title="幂对象">幂对象</a>见 <a class="pn-xlink" data-xlink="prop.set-power-object" href="prop.set-power-object.html" title="集合范畴的子对象分类子与幂对象">集合范畴的子对象分类子与幂对象</a>。从<a class="pn-xlink" data-xlink="ex.trivial-group" href="ex.trivial-group.html" title="平凡群">平凡群</a>作用理解集合范畴的 <a class="pn-xlink" data-xlink="def.topos" href="def.topos.html" title="拓扑斯">Grothendieck 拓扑斯</a>结构，见 <a class="pn-xlink" data-xlink="prop.g-sets-topos" href="prop.g-sets-topos.html" title="群作用与拓扑斯">群作用与拓扑斯</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Fix a nonempty universe <span class="mx">$U$</span>. The <strong>category of sets</strong> <span class="mx">$\mathbf{Set}_U$</span> has <span class="mx">$U$</span>-small sets as objects, functions as morphisms, ordinary composition and identity maps. When the universe is clear, abbreviate it <span class="mx">$\mathbf{Set}$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>First see <a class="pn-xlink" data-xlink="prop.small-sets-category-size" href="prop.small-sets-category-size.en.html" title="Size of the category of sets">Size of the category of sets</a> and <a class="pn-xlink" data-xlink="prop.set-initial-final" href="prop.set-initial-final.en.html" title="Initial and terminal objects in Set">Initial and terminal objects in Set</a>.</p><p>For coordinate projections of products see <a class="pn-xlink" data-xlink="prop.cartesian-product-is-set-product" href="prop.cartesian-product-is-set-product.en.html" title="Cartesian product is the product in Set">Cartesian product is the product in Set</a>, and for general constructions of equalizers, pullbacks, coproducts, coequalizers and pushouts see <a class="pn-xlink" data-xlink="prop.set-top-ab-complete" href="prop.set-top-ab-complete.en.html" title="Limits in Set, Top and Ab">Limits in Set, Top and Ab</a>. For the universal property of function sets see <a class="pn-xlink" data-xlink="prop.currying" href="prop.currying.en.html" title="Currying">Currying</a>.</p><p>For the subobject classifier and power objects see <a class="pn-xlink" data-xlink="prop.set-power-object" href="prop.set-power-object.en.html" title="Subobject classifier and power objects in the category of sets">Subobject classifier and power objects in the category of sets</a>. For understanding the Grothendieck topos of sets via the trivial <a class="pn-xlink" data-xlink="def.group-action" href="def.group-action.en.html" title="group action">group action</a> see <a class="pn-xlink" data-xlink="prop.g-sets-topos" href="prop.g-sets-topos.en.html" title="Topos of G-sets">Topos of G-sets</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.set-mono-epi">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.mono.html">单态射与满态射</a> <span class="plus">+</span> <a href="def.bijection.html">单射 / 满射 / 双射</a> <span class="arrow">⟹</span> <a href="prop.set-mono-epi.html">集合范畴中的单态射与满态射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.set-mono-epi.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用单点集与两点集检测可消性</div>
+<div data-conclusion="prop.set-mono-epi"><strong>结论</strong><div lang="zh-CN"><p>在<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>中，<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">单态射</a>恰为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>，<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a>恰为<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射</a>可逐点左消，<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">满射</a>可逐点右消。反之，若两个不同元素同像，从单点集分别取这两个值便否定<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">左消性</a>。若某个<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">陪域</a>元素未被取到，其单点集的<a class="pn-xlink" data-xlink="def.number-function" href="def.number-function.html" title="函数">示性函数</a>与常零函数不同，预合成后却相等，故<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">右消性</a>失败。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.filtered-exact">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.limit-construction.html">极限的构造</a> <span class="plus">+</span> <a href="thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a> <span class="plus">+</span> <a href="def.limit.html">极限/余极限</a> <span class="plus">+</span> <a href="def.commutative-diagram.html">图（指标函子）</a> <span class="plus">+</span> <a href="def.filtered-category.html">滤过范畴</a> <span class="arrow">⟹</span> <a href="prop.filtered-exact.html">滤过余极限正合</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">6 前提</span><a class="edge-perma" href="../proofs/imp.filtered-exact.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用余等化合并代表元</div>
+<div data-conclusion="prop.filtered-exact"><strong>结论</strong><div lang="zh-CN"><p>在 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中，<strong>滤过余极限正合</strong>：<span class="mx">$I$</span> 是小<a class="pn-xlink" data-xlink="def.filtered-category" href="def.filtered-category.html" title="滤过范畴">滤过范畴</a>时，<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">余极限</a><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a></p><div class="mx mx-d">$$\varinjlim : \mathbf{Set}^{I} \longrightarrow \mathbf{Set}$$</div><p>保持所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限极限</a>。</p></div></div>
+  <div class="proof"><p>设 <span class="mx">$I$</span> 是小<a class="pn-xlink" data-xlink="def.filtered-category" href="def.filtered-category.html" title="滤过范畴">滤过范畴</a>，<span class="mx">$X : I \to \mathbf{Set}$</span>。在 <span class="mx">$\coprod_{i} X_{i}$</span> 上定义：<span class="mx">$x \in X_{i}$</span> 与 <span class="mx">$x' \in X_{j}$</span> 等价，当且仅当有 <span class="mx">$\alpha : i \to k$</span>、<span class="mx">$\beta : j \to k$</span> 使 <span class="mx">$\alpha x = \beta x'$</span>。传递性需要滤过性的两条：两个见证阶段先取公共上界，再把中间对象到上界的两条平行态射余等化。自反性由恒等箭头给出，对称性由交换两条见证箭头给出。各阶段到<a class="pn-xlink" data-xlink="def.quotient-set" href="def.quotient-set.html" title="商集与等价类">商集</a>的映射组成<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">余锥</a>，而任一余锥在等价代表上取值相同，故唯一经商集分解。因此商集就是 <a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限"><span class="mx">$\varinjlim X_{i}$</span></a>。将 <span class="mx">$\mathbf{Set}^I$</span> 看作 <span class="mx">$I^{\mathrm{op}}$</span> 上的<a class="pn-xlink" data-xlink="def.presheaf-cat" href="def.presheaf-cat.html" title="预层范畴">预层范畴</a>，由 <a class="pn-xlink" data-xlink="thm.presheaf-limits-colimits" href="thm.presheaf-limits-colimits.html" title="预层范畴的极限与余极限">预层范畴的极限与余极限</a> 知其<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限极限</a>逐点计算。由 <a class="pn-xlink" data-xlink="prop.limit-construction" href="prop.limit-construction.html" title="极限的构造">极限的构造</a>，有限极限只需<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">有限积</a>和<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>，而有限积由<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">终对象</a>和<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">二元积</a>归纳构造。因此只需检验以下三项。</p><p><strong>终对象。</strong> 常值单点图的<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">余极限</a>是单点：<span class="mx">$I$</span> 非空，任两指标有公共上界。</p><p><strong>二元积。</strong> 比较映射 <span class="mx">$\varinjlim (X_{i} \times Y_{i}) \to \varinjlim X_{i} \times \varinjlim Y_{i}$</span> 满：两个代表元搬到公共上界。单：设 <span class="mx">$(x, y)$</span>（阶段 <span class="mx">$i$</span>）与 <span class="mx">$(x', y')$</span>（阶段 <span class="mx">$j$</span>）的两个分量分别相等，见证为 <span class="mx">$u_{1} : i \to k$</span>、<span class="mx">$v_{1} : j \to k$</span>（使 <span class="mx">$u_{1}x = v_{1}x'$</span>）与 <span class="mx">$u_{2} : i \to m$</span>、<span class="mx">$v_{2} : j \to m$</span>（使 <span class="mx">$u_{2}y = v_{2}y'$</span>）。取 <span class="mx">$k, m$</span> 的上界 <span class="mx">$n$</span>，先用 <span class="mx">$w : n \to p$</span> 余等化由 <span class="mx">$i$</span> 出发的两条路径，再用 <span class="mx">$w' : p \to q$</span> 余等化由 <span class="mx">$j$</span> 出发的两条路径。得到单一的 <span class="mx">$a : i \to q$</span>、<span class="mx">$b : j \to q$</span>，它们既经过 <span class="mx">$k$</span> 又经过 <span class="mx">$m$</span>，故 <span class="mx">$ax = bx'$</span> 且 <span class="mx">$ay = by'$</span>。</p><p><strong>等化子。</strong> 设 <span class="mx">$E_{i} = \{x \in X_{i} \mid f_{i}x = g_{i}x\}$</span>。<span class="mx">$\varinjlim E_{i} \to \varinjlim X_{i}$</span> 单：两个元素在某阶段相等时仍落在 <span class="mx">$E$</span> 中。若 <span class="mx">$[x]$</span> 满足 <span class="mx">$[f x] = [g x]$</span>，则有 <span class="mx">$\alpha, \beta : i \to k$</span> 使 <span class="mx">$\alpha f x = \beta g x$</span>；取 <span class="mx">$w : k \to l$</span> 使 <span class="mx">$w\alpha = w\beta =: \gamma$</span>，得 <span class="mx">$f(\gamma x) = \gamma f x = \gamma g x = g(\gamma x)$</span>，故 <span class="mx">$\gamma x \in E_{l}$</span> 且代表 <span class="mx">$[x]$</span>。</p><p>因此 <span class="mx">$\varinjlim : \mathbf{Set}^{I} \to \mathbf{Set}$</span> 保有限极限。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.representable-preserves-limits">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.representable.html">表示函子</a> <span class="plus">+</span> <a href="def.limit.html">极限/余极限</a> <span class="arrow">⟹</span> <a href="prop.representable-preserves-limits.html">可表函子保所有极限</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.representable-preserves-limits.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">由 Hom 与极限交换</div>
+<div data-conclusion="prop.representable-preserves-limits"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal C$</span> <a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小</a>。若 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> <strong><a class="pn-xlink" data-xlink="def.representable" href="def.representable.html" title="表示函子">可表</a></strong>，即 <span class="mx">$F \cong \operatorname{Hom}_{\mathcal{C}}(X, -)$</span>，则 <span class="mx">$F$</span> <strong><a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保所有极限</a></strong>：对任何图 <span class="mx">$D : I \to \mathcal{C}$</span>（只要 <span class="mx">$\varprojlim D$</span> 存在），</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}\bigl(X,\ \varprojlim D\bigr) \;\cong\; \varprojlim \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ D(-)\bigr).$$</div></div></div>
+  <div class="proof"><p>按 <a class="pn-xlink" data-xlink="def.representable" href="def.representable.html" title="表示函子">表示函子</a>，取<a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然同构</a> <span class="mx">$F\cong h^X$</span>。设 <span class="mx">$D : I \to \mathcal{C}$</span> 是图，<span class="mx">$\varprojlim D$</span> 存在，极限<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">锥</a> <span class="mx">$\pi_i : \varprojlim D \to D(i)$</span>。</p><p>对这个表示对象 <span class="mx">$X$</span>，<span class="mx">$\operatorname{Hom}_{\mathcal{C}}(X, \varprojlim D)$</span> 到锥的集合</p><div class="mx mx-d">$$\operatorname{Cone}(X, D) := \Bigl\{ (f_i)_{i \in I} \in \prod_{i} \operatorname{Hom}(X, D(i)) : D(u) \circ f_i = f_j \ (u : i \to j) \Bigr\}$$</div><p>的映射 <span class="mx">$g \mapsto (\pi_i \circ g)_i$</span> 是<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">双射</a>——这正是 <a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">极限/余极限</a> 中的泛性质（每个以 <span class="mx">$X$</span> 为顶点的锥唯一地通过 <span class="mx">$\varprojlim D$</span> 分解）。另一方面，在 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴 Set</a> 中，<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中图 <span class="mx">$h^{X} \circ D : I \to \mathbf{Set}$</span>（<span class="mx">$h^{X} = \operatorname{Hom}(X, -)$</span>）的极限就是相容元素族</p><div class="mx mx-d">$$\varprojlim(h^{X} \circ D) = \Bigl\{ (f_i)_i \in \prod_i \operatorname{Hom}(X, D(i)) : D(u) \circ f_i = f_j \Bigr\} = \operatorname{Cone}(X, D).$$</div><p>所以 <span class="mx">$\operatorname{Hom}(X, \varprojlim D) \cong \operatorname{Cone}(X, D) = \varprojlim(h^{X} \circ D)$</span>，这个<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">同构</a>是 <span class="mx">$g \mapsto (\pi_i \circ g)_i$</span>，也就是 <span class="mx">$h^{X}$</span> 作用在极限锥 <span class="mx">$(\pi_i)$</span> 上得到的锥到 <span class="mx">$\varprojlim(h^{X}\circ D)$</span> 的典范<a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">比较映射</a>。故 <span class="mx">$h^{X}$</span> <a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保极限</a>。上述自然同构把 <span class="mx">$F$</span> 作用后的锥逐项同构到此锥，故 <span class="mx">$F$</span> 也保极限。<span class="mx">$\blacksquare$</span></p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">47</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.small-sets-category-size.category-of-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.small-sets-category-size.html">集合范畴的大小</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对象限于属于所选宇宙的集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.set-initial-final.category-of-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-initial-final.html">集合范畴的始对象与终对象</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>的态射是函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.set-power-object.category-of-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-power-object.html">集合范畴的子对象分类子与幂对象</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>分类的对象是集合中的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.g-sets-topos.set">
+  <div class="edge-line"><span class="edge-head"><a href="prop.g-sets-topos.html">群作用与拓扑斯</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>平凡群的作用唯一，每个函数都等变。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-category-of-abelian-groups">
+  <div class="edge-line"><span class="edge-head"><a href="def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>的遗忘函子以<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 为靶<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.hom-functor-category-of-sets-hom-functor">
+  <div class="edge-line"><span class="edge-head"><a href="def.hom-functor.html">Hom 函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>态射集与复合诱导的映射取值于<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.forgetful-sets">
+  <div class="edge-line"><span class="edge-head"><a href="def.forgetful-functor.html">遗忘函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>标准靶<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a></p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.q10-concrete-set">
+  <div class="edge-line"><span class="edge-head"><a href="def.concrete-category.html">具体范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>底层对象与映射属于<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.simplicial-set-sets">
+  <div class="edge-line"><span class="edge-head"><a href="def.simplicial-set.html">单纯集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$X$</span> 的靶<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>，所以每个 <span class="mx">$X_n$</span> 是集合，其元素称为单形。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.balanced-examples-category-of-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.balanced-examples.html">集合、阿贝尔群与环范畴的平衡性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第一个平衡的例子。既单又满的函数是双射，有逆函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-mono">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-mono-epi.html">集合范畴中的单态射与满态射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中的态射是函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-intersection-subobject">
+  <div class="edge-line"><span class="edge-head"><a href="def.intersection-subobject.html">子对象的交</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中，子对象的交就是<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>的交。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-preimage-subobject">
+  <div class="edge-line"><span class="edge-head"><a href="def.preimage-subobject.html">子对象的原像</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中，子对象的原像就是<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>在映射下的原像。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-elements-category">
+  <div class="edge-line"><span class="edge-head"><a href="def.elements-category.html">元素范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>元素范畴的构造从取值于 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>出发。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-presheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.presheaf.html">预层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>预层给每个对象指派一个集合，沿原<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>箭头反向给出集合间的限制映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-presheaf-cat">
+  <div class="edge-line"><span class="edge-head"><a href="def.presheaf-cat.html">预层范畴</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>是取值于 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 的反变函子。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-representable">
+  <div class="edge-line"><span class="edge-head"><a href="def.representable.html">表示函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>表示对象出发的态射组成集合，万有元素使该集合与<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>在目标对象的取值自然双射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-lem-yoneda">
+  <div class="edge-line"><span class="edge-head"><a href="lem.yoneda.html">米田引理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.natural-transformation" href="def.natural-transformation.html" title="自然变换">自然变换</a>在指定对象处的分量是集合映射，把恒等态射代入便得到<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>值中的元素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-thm-represented-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.represented-criterion.html">表示的两个定义等价</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可表示性判据讨论取值于 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.finset-inclusion-no-left-adjoint.category-of-sets">
+  <div class="edge-line"><span class="edge-head"><a href="ex.finset-inclusion-no-left-adjoint.html">保极限却没有左伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限集间的态射仍是所有函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-thm-right-adjoint-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="thm.right-adjoint-criterion.html">右伴随存在的判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>右伴随判据检验一族取值于 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>是否可表示。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-filtered-exact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.filtered-exact.html">滤过余极限正合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>对集合组成的滤过图取余极限，结论是这个操作保持有限极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.set-projective-uses-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-projective-choice.html">集合的投射性与选择公理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>投射性在固定宇宙的<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>中检验。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.s59-category-of-sets-constant-presheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.constant-presheaf.html">常预层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>常预层固定一个集合为值。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.set-effective-quotient.category-of-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-effective-quotient.html">集合的有效商与正则满射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>的态射是函数。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="def.sheaf.html">层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里的层是取值于<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 的<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>，另满足粘合条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-effective-equivalence">
+  <div class="edge-line"><span class="edge-head"><a href="def.effective-equivalence.html">有效等价关系</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中检验每个测试对象所给的 Hom 集上的关系是否为<a class="pn-xlink" data-xlink="def.equivalence-relation" href="def.equivalence-relation.html" title="等价关系">等价关系</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-generator">
+  <div class="edge-line"><span class="edge-head"><a href="def.generator.html">生成元集</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据中的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>把对象送到一族 Hom 集，每个分量都取值于 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-topos-sheaf-limits">
+  <div class="edge-line"><span class="edge-head"><a href="prop.topos-sheaf-limits.html">拓扑斯上的层即保极限的预层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>取值于<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a>，小余极限经该预层变成的极限在这个<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中计算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-free-group-universal">
+  <div class="edge-line"><span class="edge-head"><a href="def.free-group-universal.html">自由群的泛性质</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>泛性质把<a class="pn-xlink" data-xlink="def.free-group" href="def.free-group.html" title="自由群">自由群</a>上的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>与<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中从生成集出发的映射对应起来。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-representable-preserves-limits">
+  <div class="edge-line"><span class="edge-head"><a href="prop.representable-preserves-limits.html">可表函子保所有极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.representable" href="def.representable.html" title="表示函子">可表示函子</a>的值是态射集，故极限比较映射在 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中计算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-ex-ab-of-categories">
+  <div class="edge-line"><span class="edge-head"><a href="ex.ab-of-categories.html">Ab(C) 的例子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在集合上给出满足<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>公理的运算，保运算的映射就是通常的<a class="pn-xlink" data-xlink="def.group-hom" href="def.group-hom.html" title="群同态">群同态</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-def-section-functor">
+  <div class="edge-line"><span class="edge-head"><a href="def.section-functor.html">截面函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>集合值层在每个对象上的截面构成 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中的对象。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.category-of-sets-to-strict-morphism-examples">
+  <div class="edge-line"><span class="edge-head"><a href="prop.strict-morphism-examples.html">集合、阿贝尔群与拓扑空间中的严格态射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>集合映射分解为到值域的满射与值域的含入，两个中间对象可取同一个集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-constant-sheaf-preserves-limits">
+  <div class="edge-line"><span class="edge-head"><a href="prop.constant-sheaf-preserves-limits.html">常层函子保有限极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.constant-presheaf" href="def.constant-presheaf.html" title="常预层">常预层</a>和<a class="pn-xlink" data-xlink="def.constant-sheaf" href="def.constant-sheaf.html" title="常层">常层</a>的构造都以 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中的集合为输入。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-stalk-separated">
+  <div class="edge-line"><span class="edge-head"><a href="prop.stalk-separated.html">茎与分离预层</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里是集合值<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>，取茎得到集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-thm-presheaf-limits-colimits">
+  <div class="edge-line"><span class="edge-head"><a href="thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在每个对象处，<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>的极限与余极限都在<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中计算。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.set-top-ab-sets">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-top-ab-complete.html">Set、Top、Ab 的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题讨论的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>之一是<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cartesian-set-cat">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cartesian-product-is-set-product.html">笛卡尔积是集合范畴的积</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>命题在<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中陈述。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-constant-sheaf-adjunction">
+  <div class="edge-line"><span class="edge-head"><a href="prop.constant-sheaf-adjunction.html">常层的伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>伴随双射右侧是从给定集合到全局截面集的全部函数，每个元素可独立指定一个截面。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-topos-morphism-from-object">
+  <div class="edge-line"><span class="edge-head"><a href="prop.topos-morphism-from-object.html">对象给出拓扑斯态射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 是该拓扑斯态射的源。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-free-objects-examples">
+  <div class="edge-line"><span class="edge-head"><a href="prop.free-objects-examples.html">自由对象的构造</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>取值于<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a>，自由对象<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>从这个<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>出发。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-forgetful-faithful-not-full">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-faithful-not-full.html">遗忘函子忠实但不满</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>两个<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">遗忘函子</a>都取值于<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-forgetful-representable">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-representable.html">有自由函子时的可表示性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>单点集到任意集合的映射由所选元素决定，因而可用单点集的自由对象表示底集<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-currying">
+  <div class="edge-line"><span class="edge-head"><a href="prop.currying.html">函数的柯里化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从一个固定集合到另一个固定集合的所有映射组成函数集。固定二元函数的第一变量，得到这个函数集的一个元素。让第一变量变化，就得到以这个函数集为陪域的映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-copowers-give-adjoint">
+  <div class="edge-line"><span class="edge-head"><a href="prop.copowers-give-adjoint.html">有余幂则可表示函子有伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>余幂<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>以<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 为定义域。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cat-sets-prop-forgetful-preserves-limits">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-preserves-limits.html">代数遗忘函子创建极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>先在<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a> <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中取底集图的极限。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.universe.set-category">
+  <div class="edge-line"><span class="edge-head"><a href="def.universe.html">Grothendieck 宇宙</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>指定宇宙以限定允许的集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.set-function-arrows">
+  <div class="edge-line"><span class="edge-head"><a href="def.function.html">映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>集合范畴的态射是<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.catset-category">
+  <div class="edge-line"><span class="edge-head"><a href="def.category.html">范畴</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>以小集合为对象、函数为态射，<a class="pn-xlink" data-xlink="def.function" href="def.function.html" title="映射">映射</a>复合与恒等映射满足<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>公理。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Bernard Le Stum, An introduction to condensed mathematics (2025), §1.1.1, Example 6; Exercises 1.35, 1.38, 1.57</li><li>S. Mac Lane and I. Moerdijk, Sheaves in Geometry and Logic (Springer, 1992), Ch. I §3, pp. 31–32 (characteristic functions and the subobject classifier)</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">47 个</span></h2><ul class="sibs"><li><a href="def.universe.html">Grothendieck 宇宙</a><span class="lay">layer 2</span></li><li><a href="ax.grothendieck-universe.html">Grothendieck 宇宙公理</a><span class="lay">layer 3</span></li><li><a href="def.graph.html">图</a><span class="lay">layer 4</span></li><li><a href="def.category.html">范畴</a><span class="lay">layer 5</span></li><li><a href="def.graph-morphism.html">图的态射</a><span class="lay">layer 5</span></li><li><a href="def.category-of-monoids.html">幺半群范畴</a><span class="lay">layer 6</span></li><li><a href="def.isomorphism.html">同构</a><span class="lay">layer 6</span></li><li><a href="def.open-set-category.html">开集范畴</a><span class="lay">layer 6</span></li><li><a href="def.opposite-category.html">反范畴</a><span class="lay">layer 6</span></li><li><a href="def.right-calculus-of-fractions.html">右分式演算</a><span class="lay">layer 6</span></li><li><a href="def.section-retraction.html">截面与收缩</a><span class="lay">layer 6</span></li><li><a href="def.subcategory.html">子范畴</a><span class="lay">layer 6</span></li><li><a href="def.category-of-groups.html">群范畴 Grp</a><span class="lay">layer 7</span></li><li><a href="def.category-of-topological-spaces.html">拓扑空间范畴 Top</a><span class="lay">layer 7</span></li><li><a href="def.groupoid.html">群胚</a><span class="lay">layer 7</span></li><li><a href="prop.iso-unique-section.html">同构的截面与收缩唯一</a><span class="lay">layer 7</span></li><li><a href="prop.universe-closure.html">小集合的封闭性</a><span class="lay">layer 7</span></li><li><a href="def.category-of-abelian-groups.html">阿贝尔群范畴 Ab</a><span class="lay">layer 8</span></li><li><a href="def.category-of-g-sets.html">G-集范畴</a><span class="lay">layer 8</span></li><li><a href="def.localization.html">范畴的局部化</a><span class="lay">layer 8</span></li><li><a href="prop.functor-preserves-sections.html">函子保截面与收缩</a><span class="lay">layer 8</span></li><li><a href="prop.small-sets-category-size.html">集合范畴的大小</a><span class="lay">layer 8</span></li><li><a href="def.category-of-fields.html">域范畴</a><span class="lay">layer 9</span></li><li><a href="prop.calculus-of-fractions.html">分式演算下的局部化</a><span class="lay">layer 9</span></li><li><a href="prop.localization-paths.html">小范畴的局部化存在</a><span class="lay">layer 9</span></li><li><a href="def.zero-morphism.html">零态射</a><span class="lay">layer 10</span></li><li><a href="def.category-of-algebras.html">R-代数范畴</a><span class="lay">layer 11</span></li><li><a href="def.arrow-category.html">箭头范畴</a><span class="lay">layer 12</span></li><li><a href="prop.localization-hom-colim.html">局部化的 Hom 是滤过余极限</a><span class="lay">layer 13</span></li><li><a href="prop.localization-functor-exact.html">右分式局部化保有限极限</a><span class="lay">layer 14</span></li><li><a href="prop.projective-universal-epi.html">投射对象与满态射的截面</a><span class="lay">layer 14</span></li><li><a href="def.category-of-rings.html">环范畴</a><span class="lay">layer 15</span></li><li><a href="prop.preorder-as-category.html">预序集就是「Hom 至多一元」的小范畴</a><span class="lay">layer 15</span></li><li><a href="prop.set-initial-final.html">集合范畴的始对象与终对象</a><span class="lay">layer 15</span></li><li><a href="def.category-of-vector-spaces.html">向量空间范畴 Vect</a><span class="lay">layer 16</span></li><li><a href="def.mor-domain-codomain.html">态射范畴上的域与余域函子</a><span class="lay">layer 16</span></li><li><a href="prop.cat-final-initial-products.html">Cat 的终始对象与有限积</a><span class="lay">layer 17</span></li><li><a href="ex.top-no-exponential.html">有理数空间上的指数对象反例</a><span class="lay">layer 18</span></li><li><a href="prop.grp-zero.html">平凡群是群范畴的零对象</a><span class="lay">layer 18</span></li><li><a href="prop.grp-obstructions.html">群范畴既非加法范畴也非笛卡尔闭范畴</a><span class="lay">layer 19</span></li><li><a href="prop.set-power-object.html">集合范畴的子对象分类子与幂对象</a><span class="lay">layer 19</span></li><li><a href="prop.grp-kernel-image.html">群范畴中的核与像</a><span class="lay">layer 20</span></li><li><a href="prop.field-category-limits.html">域范畴中的特征障碍与等化子</a><span class="lay">layer 21</span></li><li><a href="prop.matrix-category.html">矩阵范畴</a><span class="lay">layer 21</span></li><li><a href="prop.monoid-group-completion.html">幺半群的群化</a><span class="lay">layer 21</span></li><li><a href="prop.g-sets-topos.html">群作用与拓扑斯</a><span class="lay">layer 23</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.category-of-sets">在星图里打开「集合范畴 Set」</a>　·　
+      <a href="../browse/cat.basic.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.category-of-sets.md">Markdown 原文</a>　·　
+      <a href="def.category-of-sets.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.category-of-sets</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>收敛的类型：一致 / 近一致 / a.e. / 依测度 / L^{1}（modes of convergence） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 fn, f : X → ℂ 可测， X 带测度 μ 。常比较以下五种收敛。 一致收敛 fn rightarrows f ：任给误差界，都有对所有 x∈ X 同时适用的指标 几乎处处收敛 fn → f a.e.：在某个可测零集之外逐点收敛 近一致收敛：可去掉测度任意小的可测集，使余下部分上一致收敛 依测度收敛… · English: modes of convergence">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convergence-modes.html">
+<link rel="alternate" type="text/markdown" href="def.convergence-modes.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.convergence-modes.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.convergence-modes.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.convergence-modes.html">
+<link rel="alternate" hreflang="x-default" href="def.convergence-modes.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="收敛的类型：一致 / 近一致 / a.e. / 依测度 / L^{1}（modes of convergence） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 fn, f : X → ℂ 可测， X 带测度 μ 。常比较以下五种收敛。 一致收敛 fn rightarrows f ：任给误差界，都有对所有 x∈ X 同时适用的指标 几乎处处收敛 fn → f a.e.：在某个可测零集之外逐点收敛 近一致收敛：可去掉测度任意小的可测集，使余下部分上一致收敛 依测度收敛… · English: modes of convergence">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convergence-modes.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#1C86B0">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convergence-modes.html#concept","name":"五种收敛","alternateName":"modes of convergence","description":"设 fn, f : X → ℂ 可测， X 带测度 μ 。常比较以下五种收敛。 一致收敛 fn rightarrows f ：任给误差界，都有对所有 x∈ X 同时适用的指标 几乎处处收敛 fn → f a.e.：在某个可测零集之外逐点收敛 近一致收敛：可去掉测度任意小的可测集，使余下部分上一致收敛 依测度收敛…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convergence-modes.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.convergence-modes","keywords":"定义, 收敛, 依测度"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"实变函数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure"},{"@type":"ListItem","position":3,"name":"可测函数与收敛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measurable.html"},{"@type":"ListItem","position":4,"name":"五种收敛","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.convergence-modes.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#1C86B0">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#analysis-measure">实变函数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/analysis.measurable.html">可测函数与收敛</a><span class="sep">›</span><span aria-current="page">五种收敛</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.convergence-modes.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>五种收敛<span class="en" lang="en">modes of convergence</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.convergence-modes">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.convergence-modes.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">收敛的类型：一致 / 近一致 / a.e. / 依测度 / <span class="mx">$L^{1}$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 25</li><li>实变函数</li><li>数学分析</li><li>可测函数与收敛</li></ul>
+    <p class="idline"><code>def.convergence-modes</code> · 定义 · 收敛 · 依测度</p>
+    <p class="aka"><span class="aka-k">又称</span>收敛方式<span class="aka-s">·</span>五种收敛<span class="aka-s">·</span>modes of convergence</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$f_n, f : X \to \mathbb{C}$</span> 可测，<span class="mx">$X$</span> 带<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a> <span class="mx">$\mu$</span>。常比较以下五种收敛。</p><ul><li><strong><a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a></strong> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛"><span class="mx">$f_n \rightrightarrows  f$</span></a>：任给误差界，都有对所有 <span class="mx">$x\in X$</span> 同时适用的指标</li><li><strong><a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a></strong> <span class="mx">$f_n \to f$</span> a.e.：在某个<a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.html" title="零集">可测零集</a>之外<a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a></li><li><strong><a class="pn-xlink" data-xlink="def.almost-uniform-convergence" href="def.almost-uniform-convergence.html" title="近一致收敛">近一致收敛</a></strong>：可去掉测度任意小的<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a>，使余下部分上一致收敛</li><li><strong><a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度收敛</a></strong> <span class="mx">$f_n \xrightarrow{\ \mu\ } f$</span>：对每个固定的 <span class="mx">$\delta&gt;0$</span>，误差大于 <span class="mx">$\delta$</span> 的点集测度趋于零</li><li><strong><a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$L^{1}$</span></a> 收敛</strong>：<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$f_n,f\in L^1(\mu)$</span></a>，且 <span class="mx">$\int |f_n - f|\,d\mu \to 0$</span></li></ul>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.almost-uniform-convergence.html">近一致收敛与其他收敛方式</a> · <a href="cor.dominated-L1-convergence.html">可积控制下的几乎处处收敛蕴含 L¹ 收敛</a> · <a href="prop.convergence-counterexamples.html">四个标准反例</a> · <a href="prop.L1-implies-measure.html">L¹ 收敛 ⟹ 依测度收敛</a></section>
+<section class="sec notes"><h2>说明</h2><p><a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>、<a class="pn-xlink" data-xlink="def.almost-uniform-convergence" href="def.almost-uniform-convergence.html" title="近一致收敛">近一致收敛</a>与<a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处收敛</a>的关系见 <a class="pn-xlink" data-xlink="prop.almost-uniform-convergence" href="prop.almost-uniform-convergence.html" title="近一致收敛与其他收敛方式">近一致收敛与其他收敛方式</a>。积分估计见 <a class="pn-xlink" data-xlink="prop.L1-implies-measure" href="prop.L1-implies-measure.html" title="L¹ 收敛 ⟹ 依测度收敛">L¹ 收敛 ⟹ 依测度收敛</a> 和 <a class="pn-xlink" data-xlink="cor.dominated-L1-convergence" href="cor.dominated-L1-convergence.html" title="可积控制下的几乎处处收敛蕴含 L¹ 收敛">可积控制下的几乎处处收敛蕴含 L¹ 收敛</a>，逆命题的反例见 <a class="pn-xlink" data-xlink="prop.convergence-counterexamples" href="prop.convergence-counterexamples.html" title="四个标准反例">四个标准反例</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Suppose <span class="mx">$f_n, f : X \to \mathbb{C}$</span> are measurable and <span class="mx">$X$</span> carries the <a class="pn-xlink" data-xlink="def.measure" href="def.measure.en.html" title="measure">measure</a> <span class="mx">$\mu$</span>. The following five modes of convergence are commonly compared.</p><ul><li><strong>Uniform convergence</strong> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.en.html" title="uniform convergence"><span class="mx">$f_n \rightrightarrows  f$</span></a>: for every error tolerance there is an index working simultaneously for all <span class="mx">$x\in X$</span>.</li><li><strong><a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.en.html" title="Almost-everywhere convergence">Almost-everywhere convergence</a></strong> <span class="mx">$f_n \to f$</span> a.e.: <a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.en.html" title="pointwise convergence">pointwise convergence</a> outside a <a class="pn-xlink" data-xlink="def.null-set" href="def.null-set.en.html" title="null set">measurable null set</a>.</li><li><strong>Almost uniform convergence:</strong> a <a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.en.html" title="sigma-algebra">measurable set</a> of arbitrarily small measure can be removed so that convergence is uniform on the remainder.</li><li><strong><a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.en.html" title="Convergence in measure">Convergence in measure</a></strong> <span class="mx">$f_n \xrightarrow{\ \mu\ } f$</span>: for each fixed <span class="mx">$\delta&gt;0$</span>, the measure of the set where the error exceeds <span class="mx">$\delta$</span> tends to zero.</li><li><strong><a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable"><span class="mx">$L^{1}$</span></a> convergence:</strong> <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.en.html" title="integrable"><span class="mx">$f_n,f\in L^1(\mu)$</span></a>, and <span class="mx">$\int |f_n - f|\,d\mu \to 0$</span>.</li></ul><h3>Notes <span class="abs-state">draft</span></h3><p>See <a class="pn-xlink" data-xlink="prop.almost-uniform-convergence" href="prop.almost-uniform-convergence.en.html" title="Almost uniform convergence and other modes of convergence">Almost uniform convergence and other modes of convergence</a> for relations between uniform convergence, almost uniform convergence, and almost-everywhere convergence. Integral estimates are given in <a class="pn-xlink" data-xlink="prop.L1-implies-measure" href="prop.L1-implies-measure.en.html" title="L1 convergence implies convergence in measure">L1 convergence implies convergence in measure</a> and <a class="pn-xlink" data-xlink="cor.dominated-L1-convergence" href="cor.dominated-L1-convergence.en.html" title="Almost everywhere convergence under integrable domination implies L¹ convergence">Almost everywhere convergence under integrable domination implies L¹ convergence</a>; counterexamples to the converse implications are given in <a class="pn-xlink" data-xlink="prop.convergence-counterexamples" href="prop.convergence-counterexamples.en.html" title="four standard counterexamples">four standard counterexamples</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.convergence-moving-intervals">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.uniform-convergence.html">一致收敛</a> <span class="plus">+</span> <a href="def.ae-convergence.html">几乎处处收敛</a> <span class="plus">+</span> <a href="def.almost-uniform-convergence.html">近一致收敛</a> <span class="plus">+</span> <a href="def.convergence-in-measure.html">依测度收敛</a> <span class="plus">+</span> <a href="def.integral-simple.html">简单函数的积分</a> <span class="plus">+</span> <a href="prop.nonnegative-integral-order.html">非负积分的单调性与零集不变性</a> <span class="arrow">⟹</span> <a href="prop.convergence-counterexamples.html">四个标准反例</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">7 前提</span><a class="edge-perma" href="../proofs/imp.convergence-moving-intervals.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较区间长度、函数高度与每点被覆盖的次数</div>
+<div data-conclusion="prop.convergence-counterexamples"><strong>结论</strong><div lang="zh-CN"><p>在实线上取 <a class="pn-xlink" data-xlink="def.lebesgue-stieltjes" href="def.lebesgue-stieltjes.html" title="Lebesgue–Stieltjes 测度">Lebesgue 测度</a>。以下收敛均指向零。</p><p><strong>(i)</strong> <span class="mx">$f_n=n^{-1}\mathbf1_{(0,n)}$</span> <a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>，却不在 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$L^1$</span></a> 中收敛。</p><p><strong>(ii)</strong> <span class="mx">$f_n=\mathbf1_{(n,n+1)}$</span> <a class="pn-xlink" data-xlink="def.pointwise-convergence" href="def.pointwise-convergence.html" title="逐点收敛">逐点收敛</a>，却不<a class="pn-xlink" data-xlink="def.almost-uniform-convergence" href="def.almost-uniform-convergence.html" title="近一致收敛">近一致收敛</a>，因而也不一致收敛。它不<a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度收敛</a>，也不在 <span class="mx">$L^1$</span> 中收敛。</p><p><strong>(iii)</strong> <span class="mx">$f_n=n\mathbf1_{[0,1/n]}$</span> <a class="pn-xlink" data-xlink="def.ae-convergence" href="def.ae-convergence.html" title="几乎处处收敛">几乎处处</a>且依测度收敛，却不在 <span class="mx">$L^1$</span> 中收敛。不存在<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">可积函数</a> <span class="mx">$g$</span>，使每个 <span class="mx">$n$</span> 都有 <span class="mx">$f_n\le g$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处成立</a>。</p><p><strong>(iv)</strong> 对 <span class="mx">$n=2^k+j$</span>，其中 <span class="mx">$k\ge0$</span>、<span class="mx">$0\le j&lt;2^k$</span>，令 <span class="mx">$f_n=\mathbf1_{[j/2^k,(j+1)/2^k]}$</span>。则 <span class="mx">$f_n$</span> 既在 <span class="mx">$L^1$</span> 中收敛，也依测度收敛，但在 <span class="mx">$[0,1]$</span> 的每一点都不收敛。</p></div></div>
+  <div class="proof"><p>前三列均非负，高度与区间长度的乘积为一，故 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$L^1$</span></a> 范数不趋零。</p><p><strong>(i)</strong> 一致范数为 <span class="mx">$1/n$</span>。<strong>(ii)</strong> 固定 <span class="mx">$x$</span> 后，当 <span class="mx">$n&gt;x$</span> 时取值为零，但阈值 <span class="mx">$1/2$</span> 的超水平集长度恒为一，故不<a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度收敛</a>。若<a class="pn-xlink" data-xlink="def.sigma-algebra" href="def.sigma-algebra.html" title="σ-代数">可测集</a> <span class="mx">$E$</span> 的测度小于一，则每个 <span class="mx">$(n,n+1)$</span> 都含有 <span class="mx">$E$</span> 外的点，函数在该点取一，故在 <a class="pn-xlink" data-xlink="def.diff-complement" href="def.diff-complement.html" title="差集与补集"><span class="mx">$E^c$</span></a> 上不<a class="pn-xlink" data-xlink="def.uniform-convergence" href="def.uniform-convergence.html" title="一致收敛">一致收敛</a>到零。这说明它不<a class="pn-xlink" data-xlink="def.almost-uniform-convergence" href="def.almost-uniform-convergence.html" title="近一致收敛">近一致收敛</a>，取 <span class="mx">$E=\emptyset$</span> 知它也不一致收敛。</p><p><strong>(iii)</strong> 除原点外，各点最终取值为零。任给 <span class="mx">$\delta&gt;0$</span>，当 <span class="mx">$n&gt;\delta$</span> 时超水平集长度为 <span class="mx">$1/n$</span>。若<a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹">可积函数</a> <span class="mx">$g$</span> 满足每个 <span class="mx">$f_n\le g$</span> <a class="pn-xlink" data-xlink="def.ae" href="def.ae.html" title="几乎处处">几乎处处</a>成立，取 <span class="mx">$n=2^k$</span>，便知 <span class="mx">$g\ge2^k$</span> 在 <a class="pn-xlink" data-xlink="def.interval" href="def.interval.html" title="区间"><span class="mx">$(2^{-k-1},2^{-k}]$</span></a> 上几乎处处成立。这些区间两两不交，对前 <span class="mx">$K$</span> 段组成的<a class="pn-xlink" data-xlink="def.simple-function" href="def.simple-function.html" title="简单函数">简单函数</a>积分得 <span class="mx">$\int|g|\ge K/2$</span>。<span class="mx">$K$</span> 任意，矛盾。</p><p><strong>(iv)</strong> 固定阈值 <span class="mx">$\delta&gt;0$</span>，第 <span class="mx">$k$</span> 层每项的积分等于 <span class="mx">$2^{-k}$</span>，故在 <span class="mx">$L^1$</span> 中趋于零，且超水平集长度至多为 <span class="mx">$2^{-k}$</span>。但每个 <span class="mx">$x\in[0,1]$</span> 在每层至少被一个闭区间覆盖，至多被两个覆盖。故从 <span class="mx">$k=2$</span> 起每层都同时出现取值零和一，连二进有理端点也不例外。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.L1-measure">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.convergence-in-measure.html">依测度收敛</a> <span class="plus">+</span> <a href="prop.markov-integral.html">Markov 不等式</a> <span class="arrow">⟹</span> <a href="prop.L1-implies-measure.html">L¹ 收敛 ⟹ 依测度收敛</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.L1-measure.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">Markov 不等式 <span class="mx">$\implies L^{1}$</span> 收敛蕴含依测度收敛</div>
+<div data-conclusion="prop.L1-implies-measure"><strong>结论</strong><div lang="zh-CN"><p>若 <span class="mx">$f_n \to f$</span> 于 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$L^1$</span></a>，则 <span class="mx">$f_n \to f$</span> <a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度</a>：</p><div class="mx mx-d">$$\int |f_n - f| \to 0 \implies f_n \xrightarrow{\ \mu\ } f$$</div></div></div>
+  <div class="proof"><p>应用 <a class="pn-xlink" data-xlink="prop.markov-integral" href="prop.markov-integral.html" title="Markov 不等式">Markov 不等式</a>。 取 <span class="mx">$g = |f_n - f|$</span>。给定 <span class="mx">$\delta &gt; 0$</span>，</p><a class="pn-xlink" data-xlink="prop.markov-integral" href="prop.markov-integral.html" title="Markov 不等式"><div class="mx mx-d">$$\mu(\{|f_n - f| &gt; \delta\}) \le (1/\delta)\cdot\int |f_n - f| d\mu \to 0$$</div></a><p>（最后一步正是 <a class="pn-xlink" data-xlink="def.integrable" href="def.integrable.html" title="可积 / L¹"><span class="mx">$L^{1}$</span></a> 收敛的定义。）再对任意 <span class="mx">$\varepsilon &gt; 0$</span> 取 <span class="mx">$n$</span> 足够大即可。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">3</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.modes-dominated-L1">
+  <div class="edge-line"><span class="edge-head"><a href="cor.dominated-L1-convergence.html">可积控制下的几乎处处收敛蕴含 L¹ 收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论中误差绝对值的积分趋于零，就是 <span class="mx">$L^1$</span> 收敛。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.modes-counterexamples">
+  <div class="edge-line"><span class="edge-head"><a href="prop.convergence-counterexamples.html">四个标准反例</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>逐列比较<a class="pn-xlink" data-xlink="def.convergence-modes" href="def.convergence-modes.html" title="五种收敛">五种收敛</a>，其中 <span class="mx">$L^1$</span> 收敛要求绝对误差的积分趋于零，前三列都不满足。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.modes-L1">
+  <div class="edge-line"><span class="edge-head"><a href="prop.L1-implies-measure.html">L¹ 收敛 ⟹ 依测度收敛</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>假设是所列<a class="pn-xlink" data-xlink="def.convergence-modes" href="def.convergence-modes.html" title="五种收敛">五种收敛</a>中的 <span class="mx">$L^1$</span> 收敛。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.almost-uniform-convergence-modes">
+  <div class="edge-line"><span class="edge-head"><a href="def.almost-uniform-convergence.html">近一致收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所比较的五种收敛之一，允许去掉<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>任意小的集合。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.in-measure-convergence-modes">
+  <div class="edge-line"><span class="edge-head"><a href="def.convergence-in-measure.html">依测度收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所比较的五种收敛之一，只控制误差超过固定阈值的点集<a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ae-convergence-modes">
+  <div class="edge-line"><span class="edge-head"><a href="def.ae-convergence.html">几乎处处收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所比较的五种收敛之一，允许在一个可测零集上例外。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.uniform-convergence-convergence-modes">
+  <div class="edge-line"><span class="edge-head"><a href="def.uniform-convergence.html">一致收敛</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>所比较的五种收敛之一，误差控制在整个空间上与点无关。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measurable-fn-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.measurable-function.html">可测函数</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>五种收敛里的 <span class="mx">$f_n$</span> 与 <span class="mx">$f$</span> 都要求<strong>可测</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.measure-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.measure.html">测度</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>a.e. 收敛与<a class="pn-xlink" data-xlink="def.convergence-in-measure" href="def.convergence-in-measure.html" title="依测度收敛">依测度收敛</a>里的零集、<span class="mx">$\mu(\{\cdots\}) $</span> 都用<strong><a class="pn-xlink" data-xlink="def.measure" href="def.measure.html" title="测度">测度</a></strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.integrable-convergence">
+  <div class="edge-line"><span class="edge-head"><a href="def.integrable.html">可积 / L¹</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><span class="mx">$L^1$</span> 收敛是 <span class="mx">$\int |f_n - f| \to 0$</span>，用到<strong>可积</strong>这个概念。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Folland, Real Analysis, §2.4</li></ul></section>
+
+  <section class="rel-sec hook-sec"><h2>常见问法 <span class="n">4 条</span></h2><ul class="hooks"><li><span class="q">有哪几种收敛</span><span class="also">也看 <a href="prop.convergence-counterexamples.html">四个标准反例</a></span></li><li><span class="q">几乎处处收敛和依测度收敛有什么关系</span><span class="also">也看 <a href="prop.convergence-counterexamples.html">四个标准反例</a>、<a href="thm.egorov.html">Егоров 定理</a></span></li><li><span class="q">收敛和一致收敛差在哪</span><span class="also">也看 <a href="thm.egorov.html">Егоров 定理</a>、<a href="cor.lusin.html">Лузин 定理</a></span></li><li><span class="q">Egorov 定理说的是什么</span><span class="also">也看 <a href="thm.egorov.html">Егоров 定理</a></span></li></ul></section>
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.measurable-function.html">可测函数</a><span class="lay">layer 4</span></li><li><a href="prop.measurable-criterion.html">可测性的两条判定准则</a><span class="lay">layer 5</span></li><li><a href="cor.continuous-measurable.html">连续 ⟹ Borel 可测</a><span class="lay">layer 6</span></li><li><a href="def.simple-function.html">简单函数</a><span class="lay">layer 20</span></li><li><a href="prop.measurable-product-and-realimag.html">积空间与实虚部</a><span class="lay">layer 20</span></li><li><a href="def.cauchy-in-measure.html">依测度 Cauchy</a><span class="lay">layer 21</span></li><li><a href="def.convergence-in-measure.html">依测度收敛</a><span class="lay">layer 21</span></li><li><a href="prop.measurable-level-sets.html">实值与扩充实值函数的水平集判据</a><span class="lay">layer 22</span></li><li><a href="def.ae-convergence.html">几乎处处收敛</a><span class="lay">layer 23</span></li><li><a href="def.almost-uniform-convergence.html">近一致收敛</a><span class="lay">layer 23</span></li><li><a href="prop.measurable-closure.html">可测函数的封闭性</a><span class="lay">layer 23</span></li><li><a href="def.lebesgue-measurable.html">Lebesgue 可测</a><span class="lay">layer 24</span></li><li><a href="prop.complete-measurable.html">完备性 ⟺ 不破坏可测性</a><span class="lay">layer 24</span></li><li><a href="thm.egorov.html">Егоров 定理</a><span class="lay">layer 24</span></li><li><a href="thm.simple-approximation.html">简单函数逼近</a><span class="lay">layer 24</span></li><li><a href="prop.almost-uniform-convergence.html">近一致收敛与其他收敛方式</a><span class="lay">layer 25</span></li><li><a href="prop.completion-measurable-function.html">完备化后可改在零集上</a><span class="lay">layer 25</span></li><li><a href="prop.convergence-counterexamples.html">四个标准反例</a><span class="lay">layer 29</span></li><li><a href="prop.markov-integral.html">Markov 不等式</a><span class="lay">layer 29</span></li><li><a href="thm.cauchy-in-measure.html">依测度 Cauchy ⟹ 收敛</a><span class="lay">layer 29</span></li><li><a href="prop.L1-implies-measure.html">L¹ 收敛 ⟹ 依测度收敛</a><span class="lay">layer 30</span></li><li><a href="prop.measure-limit-unique.html">依测度极限的唯一性与收敛子列</a><span class="lay">layer 30</span></li><li><a href="ex.lebesgue-composition.html">连续内函数与 Lebesgue 可测外函数的复合反例</a><span class="lay">layer 31</span></li><li><a href="cor.dominated-L1-convergence.html">可积控制下的几乎处处收敛蕴含 L¹ 收敛</a><span class="lay">layer 34</span></li><li><a href="cor.lusin.html">Лузин 定理</a><span class="lay">layer 34</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.convergence-modes">在星图里打开「五种收敛」</a>　·　
+      <a href="../browse/analysis.measurable.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.convergence-modes.md">Markdown 原文</a>　·　
+      <a href="def.convergence-modes.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.convergence-modes</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

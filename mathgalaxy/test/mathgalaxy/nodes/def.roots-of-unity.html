@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>n 次单位根与本原单位根（roots of unity） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 F 是域， n≥1 。记 μn(F)={ζ∈ F^×:ζ^n=1} ，其元素称为 n 次单位根。它们是多项式 X^n-1 在 F 中的根。其中乘法阶恰为 n 的元素称为本原 n 次单位根。 在复数域中简记 μn=μn(mathbb C) 。 · English: roots of unity">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.roots-of-unity.html">
+<link rel="alternate" type="text/markdown" href="def.roots-of-unity.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.roots-of-unity.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.roots-of-unity.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.roots-of-unity.html">
+<link rel="alternate" hreflang="x-default" href="def.roots-of-unity.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="n 次单位根与本原单位根（roots of unity） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 F 是域， n≥1 。记 μn(F)={ζ∈ F^×:ζ^n=1} ，其元素称为 n 次单位根。它们是多项式 X^n-1 在 F 中的根。其中乘法阶恰为 n 的元素称为本原 n 次单位根。 在复数域中简记 μn=μn(mathbb C) 。 · English: roots of unity">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.roots-of-unity.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.roots-of-unity.html#concept","name":"单位根","alternateName":"roots of unity","description":"设 F 是域， n≥1 。记 μn(F)={ζ∈ F^×:ζ^n=1} ，其元素称为 n 次单位根。它们是多项式 X^n-1 在 F 中的根。其中乘法阶恰为 n 的元素称为本原 n 次单位根。 在复数域中简记 μn=μn(mathbb C) 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.roots-of-unity.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.roots-of-unity","keywords":"定义, 代数, 域论"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"分圆域、Kummer 与根式可解","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.radical-extensions.html"},{"@type":"ListItem","position":4,"name":"单位根","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.roots-of-unity.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.radical-extensions.html">分圆域、Kummer 与根式可解</a><span class="sep">›</span><span aria-current="page">单位根</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.roots-of-unity.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>单位根<span class="en" lang="en">roots of unity</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.roots-of-unity">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.roots-of-unity.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full"><span class="mx">$n$</span> 次单位根与本原单位根</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 20</li><li>抽象代数</li><li>复变函数</li><li>分圆域、Kummer 与根式可解</li></ul>
+    <p class="idline"><code>def.roots-of-unity</code> · 定义 · 代数 · 域论</p>
+    <p class="aka"><span class="aka-k">又称</span>单位根<span class="aka-s">·</span>分圆多项式<span class="aka-s">·</span>n 次单位根<span class="aka-s">·</span>roots of unity</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$F$</span> 是域，<span class="mx">$n\ge1$</span>。记 <span class="mx">$\mu_n(F)=\{\zeta\in F^\times:\zeta^n=1\}$</span>，其元素称为 <span class="mx">$n$</span> 次单位根。它们是多项式 <span class="mx">$X^n-1$</span> 在 <span class="mx">$F$</span> 中的根。其中<a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.html" title="群的阶与元素的阶">乘法阶</a>恰为 <span class="mx">$n$</span> 的元素称为本原 <span class="mx">$n$</span> 次单位根。</p><p>在<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数域</a>中简记 <span class="mx">$\mu_n=\mu_n(\mathbb C)$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.roots-of-unity-cyclic.html">单位根群的阶与本原根</a> · <a href="lem.unity-root-coprime-powers.html">互素次幂保持单位根的有理极小多项式</a></section>
+<section class="sec notes"><h2>说明</h2><p>单位根在不同域中的个数可能不同。例如<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数域</a>中的三次单位根只有 <span class="mx">$1$</span>。以<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数域</a>中全体本原 <span class="mx">$n$</span> 次单位根为根的首一多项式见 <a class="pn-xlink" data-xlink="def.cyclotomic-polynomial" href="def.cyclotomic-polynomial.html" title="分圆多项式">分圆多项式</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F$</span> be a <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a> and let <span class="mx">$n\ge1$</span>. Write <span class="mx">$\mu_n(F)=\{\zeta\in F^\times:\zeta^n=1\}$</span>. Its elements are called <span class="mx">$n$</span>th roots of unity. They are the roots of the polynomial <span class="mx">$X^n-1$</span> in <span class="mx">$F$</span>. Those elements whose <a class="pn-xlink" data-xlink="def.group-order" href="def.group-order.en.html" title="order of a group">multiplicative order</a> is exactly <span class="mx">$n$</span> are called primitive <span class="mx">$n$</span>th roots of unity.</p><p>In the <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers">field of complex numbers</a> we abbreviate this to <span class="mx">$\mu_n=\mu_n(\mathbb C)$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The number of roots of unity may differ from one <a class="pn-xlink" data-xlink="def.field" href="def.field.en.html" title="field">field</a> to another. For example, the only cube root of unity in the <a class="pn-xlink" data-xlink="def.real" href="def.real.en.html" title="real numbers">field of real numbers</a> is <span class="mx">$1$</span>. For the monic polynomial whose roots are all the primitive <span class="mx">$n$</span>th roots of unity in the <a class="pn-xlink" data-xlink="def.complex" href="def.complex.en.html" title="complex numbers">field of complex numbers</a>, see <a class="pn-xlink" data-xlink="def.cyclotomic-polynomial" href="def.cyclotomic-polynomial.en.html" title="Cyclotomic polynomial">Cyclotomic polynomial</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">14</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.q20-roots-of-unity-prufer-realizations-divisible">
+  <div class="edge-line"><span class="edge-head"><a href="prop.prufer-realizations-divisible.html">Prüfer 群的模型与可除性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>识别 p 幂次<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>群的并。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.roots-of-unity-for-cyclotomic-polynomial">
+  <div class="edge-line"><span class="edge-head"><a href="def.cyclotomic-polynomial.html">分圆多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>乘积只取乘法阶恰为 <span class="mx">$n$</span> 的复<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.roots-of-unity-for-cyclotomic-embedding">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclotomic-embedding.html">添入单位根的 Galois 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">本原根</a>的阶等于 <span class="mx">$n$</span>，自同构保持这个阶，故像的指数必须与 <span class="mx">$n$</span> 互素。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.roots-of-unity-for-roots-of-unity-cyclic">
+  <div class="edge-line"><span class="edge-head"><a href="prop.roots-of-unity-cyclic.html">单位根群的阶与本原根</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>方程 <span class="mx">$X^n=1$</span> 的解在乘法下构成有限<a class="pn-xlink" data-xlink="def.subgroup" href="def.subgroup.html" title="子群">子群</a>，待判定的是这个子群的结构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.gap-divisible-groups-roots-of-unity">
+  <div class="edge-line"><span class="edge-head"><a href="ex.divisible-groups.html">可除群的例子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>Prüfer <span class="mx">$p$</span>-群可实现为所有 <span class="mx">$p$</span> 幂次<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>组成的群。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.dirichlet-roots">
+  <div class="edge-line"><span class="edge-head"><a href="prop.dirichlet-multiplicative.html">Dirichlet 特征标的完全积性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>每个非零值的某个正<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>次幂等于 <span class="mx">$1$</span>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.roots-of-unity-to-cyclotomic-galois-group">
+  <div class="edge-line"><span class="edge-head"><a href="cor.cyclotomic-galois-group.html">分圆域的 Galois 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.cyclotomic-field" href="def.cyclotomic-field.html" title="分圆域">分圆域</a>由阶恰为 <span class="mx">$n$</span> 的<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>生成，自同构由这个根的像确定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.roots-of-unity-to-cyclotomic-reduction-roots">
+  <div class="edge-line"><span class="edge-head"><a href="prop.cyclotomic-reduction-roots.html">模素数约化后的分圆多项式与根的阶</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>约化后先在扩域中寻找给定次数的<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>，再区分哪些是<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">本原根</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.roots-of-unity-to-unity-root-coprime-powers">
+  <div class="edge-line"><span class="edge-head"><a href="lem.unity-root-coprime-powers.html">互素次幂保持单位根的有理极小多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>已知某次幂为一，所以底数及其<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>次幂都是<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.roots-of-unity-cyclotomic-factorization">
+  <div class="edge-line"><span class="edge-head"><a href="lem.cyclotomic-factorization.html">分圆分解与分圆多项式的整系数性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>按乘法阶 <span class="mx">$d$</span> 对 <span class="mx">$n$</span> 次<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>分组，每组的线性因子相乘得到 <a class="pn-xlink" data-xlink="def.cyclotomic-polynomial" href="def.cyclotomic-polynomial.html" title="分圆多项式"><span class="mx">$\Phi_d$</span></a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.roots-of-unity-cyclotomic-irreducible">
+  <div class="edge-line"><span class="edge-head"><a href="thm.cyclotomic-irreducible.html">分圆多项式在有理数域上不可约</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>选取的 <span class="mx">$\zeta$</span> 必须恰有阶 <span class="mx">$n$</span>，这样它才是定义 <a class="pn-xlink" data-xlink="def.cyclotomic-polynomial" href="def.cyclotomic-polynomial.html" title="分圆多项式"><span class="mx">$\Phi_n$</span></a> 时选用的<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">本原根</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.roots-of-unity-finite-abelian-galois-over-q">
+  <div class="edge-line"><span class="edge-head"><a href="cor.finite-abelian-galois-over-q.html">有限阿贝尔群都是有理数域上的 Galois 群</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.cyclotomic-field" href="def.cyclotomic-field.html" title="分圆域">分圆域</a>由一个<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">本原单位根</a>生成。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.roots-of-unity-kummer-cyclic-extension">
+  <div class="edge-line"><span class="edge-head"><a href="thm.kummer-cyclic-extension.html">Kummer 循环扩张定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要求基域中已有乘法阶恰为指定次数的<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.roots-of-unity-prime-radical-step">
+  <div class="edge-line"><span class="edge-head"><a href="lem.prime-radical-step.html">含单位根时的素数根式步</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>基域中的本原<a class="pn-xlink" data-xlink="def.roots-of-unity" href="def.roots-of-unity.html" title="单位根">单位根</a>使一个非零根的所有单位根倍数都落在同一扩域中。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.group-order-for-roots-of-unity">
+  <div class="edge-line"><span class="edge-head"><a href="def.group-order.html">群的阶与元素的阶</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>本原性由单位根作为乘法群元素的阶是否恰为 <span class="mx">$n$</span> 判定。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.field-for-roots-of-unity">
+  <div class="edge-line"><span class="edge-head"><a href="def.field.html">域</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>方程 <span class="mx">$x^n=1$</span> 的解都非零，因而可在域的乘法群中考察。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.complex-rootsofunity">
+  <div class="edge-line"><span class="edge-head"><a href="def.complex.html">复数 ℂ</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>不写基域的 <span class="mx">$\mu_n$</span> 表示<a class="pn-xlink" data-xlink="def.complex" href="def.complex.html" title="复数 ℂ">复数</a>域中的 <span class="mx">$n$</span> 次单位根全体。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.polyring-rootsofunity">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial-ring.html">多项式环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在<a class="pn-xlink" data-xlink="def.polynomial-ring" href="def.polynomial-ring.html" title="多项式环">多项式环</a> <span class="mx">$F[X]$</span> 中，<span class="mx">$X^n-1$</span> 的每个域内根都是一个 <span class="mx">$n$</span> 次单位根。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>J. S. Milne, Fields and Galois Theory (v5.10), Proposition 5.8, pp. 64–65</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">30 个</span></h2><ul class="sibs"><li><a href="def.radical-step.html">根式步</a><span class="lay">layer 14</span></li><li><a href="def.cyclotomic-extension.html">分圆扩张</a><span class="lay">layer 15</span></li><li><a href="def.radical-tower.html">根式塔</a><span class="lay">layer 15</span></li><li><a href="def.radical-expression.html">可用根式表示的代数元</a><span class="lay">layer 16</span></li><li><a href="def.radical-extension.html">根式扩张</a><span class="lay">layer 16</span></li><li><a href="def.solvable-by-radicals.html">多项式的根式可解性</a><span class="lay">layer 17</span></li><li><a href="def.abelian-extension.html">阿贝尔扩张</a><span class="lay">layer 20</span></li><li><a href="def.cyclic-extension.html">循环扩张</a><span class="lay">layer 20</span></li><li><a href="def.cyclotomic-field.html">分圆域</a><span class="lay">layer 20</span></li><li><a href="def.cyclotomic-polynomial.html">分圆多项式</a><span class="lay">layer 21</span></li><li><a href="lem.radical-common-tower.html">各根的根式塔可以合并</a><span class="lay">layer 27</span></li><li><a href="prop.radical-extension-finite.html">根式扩张的有限性</a><span class="lay">layer 28</span></li><li><a href="thm.kummer-cyclic-extension.html">Kummer 循环扩张定理</a><span class="lay">layer 32</span></li><li><a href="lem.prime-radical-step.html">含单位根时的素数根式步</a><span class="lay">layer 33</span></li><li><a href="prop.prime-degree-galois-symmetric.html">素数次多项式的两个非实根判据</a><span class="lay">layer 38</span></li><li><a href="prop.roots-of-unity-cyclic.html">单位根群的阶与本原根</a><span class="lay">layer 38</span></li><li><a href="lem.cyclotomic-factorization.html">分圆分解与分圆多项式的整系数性</a><span class="lay">layer 39</span></li><li><a href="prop.cyclotomic-embedding.html">添入单位根的 Galois 群</a><span class="lay">layer 39</span></li><li><a href="prop.cyclotomic-reduction-roots.html">模素数约化后的分圆多项式与根的阶</a><span class="lay">layer 40</span></li><li><a href="thm.radical-tower-solvability.html">根式塔中的 Galois 扩张与可解性</a><span class="lay">layer 40</span></li><li><a href="lem.primes-one-mod-n.html">模 n 余 1 的素数有无穷多个</a><span class="lay">layer 41</span></li><li><a href="lem.unity-root-coprime-powers.html">互素次幂保持单位根的有理极小多项式</a><span class="lay">layer 41</span></li><li><a href="prop.cyclotomic-mod-p-factorization.html">分圆多项式模素数的分解</a><span class="lay">layer 41</span></li><li><a href="thm.radical-solvable.html">根式可解与 Galois 群可解</a><span class="lay">layer 41</span></li><li><a href="prop.cyclotomic-five-irreducibility.html">第五分圆多项式在素域上的不可约性</a><span class="lay">layer 42</span></li><li><a href="thm.cyclotomic-irreducible.html">分圆多项式在有理数域上不可约</a><span class="lay">layer 42</span></li><li><a href="thm.quintic-unsolvable.html">五次方程无通用根式公式</a><span class="lay">layer 42</span></li><li><a href="cor.cyclotomic-galois-group.html">分圆域的 Galois 群</a><span class="lay">layer 43</span></li><li><a href="cor.finite-abelian-galois-over-q.html">有限阿贝尔群都是有理数域上的 Galois 群</a><span class="lay">layer 44</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.roots-of-unity">在星图里打开「单位根」</a>　·　
+      <a href="../browse/algebra.radical-extensions.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.roots-of-unity.md">Markdown 原文</a>　·　
+      <a href="def.roots-of-unity.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.roots-of-unity</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

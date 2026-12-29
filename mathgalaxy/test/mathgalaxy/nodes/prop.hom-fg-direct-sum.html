@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限生成模的 Hom 与直和交换（Hom from a finitely generated module commutes with direct sums） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 R 为含幺环， N 为有限生成左模， (Mi)i∈ I 为任意左模族，标量环均为 R （不要求含于同一个模）。这里 ⨁i∈ IMi 指有限支撑族 (mi)i∈ I （ mi∈ Mi ）全体，运算逐分量进行。自然映射 ⨁i∈ IHomR(N,Mi)⟶HomR(N,⨁i∈ IMi) 是阿贝尔群同构。若 R 交换… · English: Hom from a finitely generated module commutes with direct sums">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.hom-fg-direct-sum.html">
+<link rel="alternate" type="text/markdown" href="prop.hom-fg-direct-sum.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.hom-fg-direct-sum.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.hom-fg-direct-sum.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.hom-fg-direct-sum.html">
+<link rel="alternate" hreflang="x-default" href="prop.hom-fg-direct-sum.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="有限生成模的 Hom 与直和交换（Hom from a finitely generated module commutes with direct sums） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 R 为含幺环， N 为有限生成左模， (Mi)i∈ I 为任意左模族，标量环均为 R （不要求含于同一个模）。这里 ⨁i∈ IMi 指有限支撑族 (mi)i∈ I （ mi∈ Mi ）全体，运算逐分量进行。自然映射 ⨁i∈ IHomR(N,Mi)⟶HomR(N,⨁i∈ IMi) 是阿贝尔群同构。若 R 交换… · English: Hom from a finitely generated module commutes with direct sums">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.hom-fg-direct-sum.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#C89A2B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.hom-fg-direct-sum.html#concept","name":"有限生成模的 Hom 与直和交换","alternateName":"Hom from a finitely generated module commutes with direct sums","description":"设 R 为含幺环， N 为有限生成左模， (Mi)i∈ I 为任意左模族，标量环均为 R （不要求含于同一个模）。这里 ⨁i∈ IMi 指有限支撑族 (mi)i∈ I （ mi∈ Mi ）全体，运算逐分量进行。自然映射 ⨁i∈ IHomR(N,Mi)⟶HomR(N,⨁i∈ IMi) 是阿贝尔群同构。若 R 交换…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.hom-fg-direct-sum.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"命题"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"同调代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology"},{"@type":"ListItem","position":3,"name":"模的张量积与标量限制","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html"},{"@type":"ListItem","position":4,"name":"有限生成模的 Hom 与直和交换","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.hom-fg-direct-sum.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#C89A2B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#homology">同调代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/hom.module.html">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">有限生成模的 Hom 与直和交换</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.hom-fg-direct-sum.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>有限生成模的 Hom 与直和交换<span class="en" lang="en">Hom from a finitely generated module commutes with direct sums</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.hom-fg-direct-sum">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.hom-fg-direct-sum.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 12</li><li>同调代数</li><li>模的张量积与标量限制</li></ul>
+    <p class="idline"><code>prop.hom-fg-direct-sum</code> · 命题</p>
+    <p class="aka"><span class="aka-k">又称</span>Hom from a finitely generated module commutes with direct sums</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$N$</span> 为<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成</a><a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>，<span class="mx">$(M_i)_{i\in I}$</span> 为任意<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模族</a>，标量环均为 <span class="mx">$R$</span>（不要求含于同一个模）。这里 <span class="mx">$\bigoplus_{i\in I}M_i$</span> 指有限支撑族 <span class="mx">$(m_i)_{i\in I}$</span>（<span class="mx">$m_i\in M_i$</span>）全体，运算逐分量进行。自然映射</p><div class="mx mx-d">$$\bigoplus_{i\in I}\operatorname{Hom}_R(N,M_i)\longrightarrow\operatorname{Hom}_R(N,\bigoplus_{i\in I}M_i)$$</div><p>是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>同构。若 <span class="mx">$R$</span> 交换，则也是 <span class="mx">$R$</span>-模同构。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.finitely-generated-module.html">有限生成模</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$R$</span> be a <a class="pn-xlink" data-xlink="def.ring" href="def.ring.en.html" title="ring">unital ring</a>, <span class="mx">$N$</span> a <a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.en.html" title="Finitely generated module">finitely generated</a> <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">left module</a>, and <span class="mx">$(M_i)_{i\in I}$</span> an arbitrary family of <a class="pn-xlink" data-xlink="def.module" href="def.module.en.html" title="module">left modules</a>, all over <span class="mx">$R$</span> (they need not be contained in a common module). Here <span class="mx">$\bigoplus_{i\in I}M_i$</span> denotes the set of finitely supported families <span class="mx">$(m_i)_{i\in I}$</span> (<span class="mx">$m_i\in M_i$</span>), with componentwise operations. The natural map</p><div class="mx mx-d">$$\bigoplus_{i\in I}\operatorname{Hom}_R(N,M_i)\longrightarrow\operatorname{Hom}_R(N,\bigoplus_{i\in I}M_i)$$</div><p>is an isomorphism of <a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.en.html" title="abelian group">abelian groups</a>. If <span class="mx">$R$</span> is commutative, it is also an isomorphism of <span class="mx">$R$</span>-modules.</p></section>
+
+  
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.hom-fg-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-constructions.html">模的直积、直和与标量限制</a>、<a href="def.finitely-generated-module.html">有限生成模</a>、<a href="def.module-hom.html">模同态</a>、<a href="def.module.html">模</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.hom-fg-direct-sum.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">生成元支撑的有限性</div>
+<div data-conclusion="prop.hom-fg-direct-sum"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$R$</span> 为<a class="pn-xlink" data-xlink="def.ring" href="def.ring.html" title="环">含幺环</a>，<span class="mx">$N$</span> 为<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成</a><a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模</a>，<span class="mx">$(M_i)_{i\in I}$</span> 为任意<a class="pn-xlink" data-xlink="def.module" href="def.module.html" title="模">左模族</a>，标量环均为 <span class="mx">$R$</span>（不要求含于同一个模）。这里 <span class="mx">$\bigoplus_{i\in I}M_i$</span> 指有限支撑族 <span class="mx">$(m_i)_{i\in I}$</span>（<span class="mx">$m_i\in M_i$</span>）全体，运算逐分量进行。自然映射</p><div class="mx mx-d">$$\bigoplus_{i\in I}\operatorname{Hom}_R(N,M_i)\longrightarrow\operatorname{Hom}_R(N,\bigoplus_{i\in I}M_i)$$</div><p>是<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">阿贝尔群</a>同构。若 <span class="mx">$R$</span> 交换，则也是 <span class="mx">$R$</span>-模同构。</p></div></div>
+  <div class="proof"><p>该映射将有限支撑的同态族 <span class="mx">$(f_i)$</span> 送到 <span class="mx">$x\mapsto(f_i(x))_i$</span>。逐分量投影立即给出<a class="pn-xlink" data-xlink="def.bijection" href="def.bijection.html" title="单射 / 满射 / 双射">单射性</a>。</p><p>对任意 <span class="mx">$f:N\to\bigoplus_i M_i$</span>，取<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">生成元</a> <span class="mx">$x_1,\ldots,x_s$</span>，令 <span class="mx">$J$</span> 为所有 <span class="mx">$f(x_j)$</span> 支撑的<a class="pn-xlink" data-xlink="def.union-inter" href="def.union-inter.html" title="并集与交集">并集</a>。<span class="mx">$J$</span> 有限；每个 <span class="mx">$x$</span> 是生成元的有限线性组合，故 <span class="mx">$f(x)$</span> 的支撑包含于 <span class="mx">$J$</span>。所以分量同态族 <span class="mx">$(\pi_i f)_i$</span> 有限支撑，给出逆映射。</p><p>定义域同态的复合（<a class="pn-xlink" data-xlink="def.finitely-generated-module" href="def.finitely-generated-module.html" title="有限生成模">有限生成模</a>范围内）和目标族的逐分量同态均与这两个公式交换，故自然。<span class="mx">$R$</span> 交换时逐点标量乘法与公式相容。</p><p><a class="pn-xlink" data-xlink="def.simple-module" href="def.simple-module.html" title="单模">单模</a>为循环模：取非零 <span class="mx">$x$</span>，<span class="mx">$Rx$</span> 非零，故等于全模。因此本命题包含单模的特殊情形；对一般有限生成模的陈述是推广。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.module-constructions-to-hom-fg-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-constructions.html">模的直积、直和与标量限制</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>目标模的元素只有有限个非零分量，有限组生成元的像因而共用一个有限支撑集。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.finitely-generated-module-hom-fg-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.finitely-generated-module.html">有限生成模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>只需合并有限多个生成元的像的支撑，就能把整个像限制在有限个直和项中。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-hom-hom-fg-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-hom.html">模同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把到直和的<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>逐坐标投影，反向则将有限多个分量同态组装为一个同态。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.module-hom-fg-direct-sum">
+  <div class="edge-line"><span class="edge-head"><a href="def.module.html">模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>各直和项只需有同一环的左作用，直和中的加法和标量作用都逐分量进行。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Jan Žemlička, Large Small Modules over von Neumann Regular Rings (Cluj 2008), abstract and Introduction, pp. 211–212（有限生成模的小性，左模情形取反环）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">46 个</span></h2><ul class="sibs"><li><a href="def.annihilator-element.html">模元素的零化子</a><span class="lay">layer 9</span></li><li><a href="def.balanced-map.html">平衡双加性映射</a><span class="lay">layer 9</span></li><li><a href="def.finitely-generated-module.html">有限生成模</a><span class="lay">layer 9</span></li><li><a href="def.torsion-element.html">挠元</a><span class="lay">layer 9</span></li><li><a href="def.bimodule.html">双模</a><span class="lay">layer 10</span></li><li><a href="def.module-dual.html">模的代数对偶</a><span class="lay">layer 10</span></li><li><a href="def.scalar-restriction.html">标量限制</a><span class="lay">layer 10</span></li><li><a href="def.simple-module.html">单模</a><span class="lay">layer 10</span></li><li><a href="prop.annihilator-element-ideal.html">元素的零化子是左理想</a><span class="lay">layer 10</span></li><li><a href="def.module-internal-direct-sum.html">模的内直和</a><span class="lay">layer 11</span></li><li><a href="def.semisimple-module.html">半单模</a><span class="lay">layer 11</span></li><li><a href="prop.hom-bimodule-source-action.html">源双模在 Hom 上的作用</a><span class="lay">layer 11</span></li><li><a href="prop.hom-bimodule-target-action.html">目标双模在 Hom 上的作用</a><span class="lay">layer 11</span></li><li><a href="prop.scalar-restriction-fg.html">标量限制保持有限生成</a><span class="lay">layer 11</span></li><li><a href="thm.schur-lemma-simple-modules.html">单模的 Schur 引理</a><span class="lay">layer 12</span></li><li><a href="def.finitely-presented-module.html">有限可表示模</a><span class="lay">layer 13</span></li><li><a href="prop.scalar-restriction-exact.html">标量限制的正合性</a><span class="lay">layer 15</span></li><li><a href="def.tensor-module.html">张量积</a><span class="lay">layer 16</span></li><li><a href="def.scalar-extension.html">标量扩张</a><span class="lay">layer 17</span></li><li><a href="def.tensor-algebra-module.html">模的张量代数</a><span class="lay">layer 17</span></li><li><a href="ex.rational-tensor-torsion-zero.html">有理数与 Q/Z 的张量积为零</a><span class="lay">layer 17</span></li><li><a href="def.exterior-algebra-module.html">交换环上模的外代数</a><span class="lay">layer 18</span></li><li><a href="prop.fg-module-base-change.html">有限生成模的标量扩张仍有限生成</a><span class="lay">layer 18</span></li><li><a href="prop.fraction-field-submodule-dual.html">分式域子模的对偶</a><span class="lay">layer 18</span></li><li><a href="prop.semisimple-middle-exact-sequence-splits.html">中间项半单的短正合列分裂</a><span class="lay">layer 20</span></li><li><a href="prop.balanced-tensor-universal.html">平衡映射的万有性质</a><span class="lay">layer 21</span></li><li><a href="thm.semisimple-iff-direct-sum-of-simples.html">半单模等价于单子模的直和</a><span class="lay">layer 21</span></li><li><a href="cor.tensor-quotient.html">商环与模的张量积</a><span class="lay">layer 22</span></li><li><a href="prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-associativity.html">双模张量积的结合律</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-bifunctor.html">张量积的双函子性与逐变量加法性</a><span class="lay">layer 22</span></li><li><a href="prop.tensor-symmetry.html">交换环上张量积的对称律</a><span class="lay">layer 22</span></li><li><a href="thm.hom-tensor-adjunction-ring-hom.html">沿环同态的 Hom–张量伴随</a><span class="lay">layer 22</span></li><li><a href="cor.tensor-two-quotient-rings.html">两个商环的张量积</a><span class="lay">layer 23</span></li><li><a href="prop.finitely-presented-module-criterion.html">有限可表示模的有限自由表示判据</a><span class="lay">layer 23</span></li><li><a href="prop.scalar-extension-coproduct.html">纤维余积与基变换</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-algebra-universal.html">张量代数的万有性质</a><span class="lay">layer 23</span></li><li><a href="prop.tensor-preserves-direct-sums.html">张量积保持直和</a><span class="lay">layer 23</span></li><li><a href="thm.balanced-hom-tensor-adjunction.html">双模的张量与 Hom 伴随</a><span class="lay">layer 23</span></li><li><a href="thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a><span class="lay">layer 23</span></li><li><a href="prop.exterior-algebra-components.html">外代数的齐次分量与万有性质</a><span class="lay">layer 24</span></li><li><a href="prop.module-dual-tensor-hom.html">对偶张量到 Hom 的自然映射</a><span class="lay">layer 24</span></li><li><a href="prop.tensor-unit.html">张量积的左右单位同构</a><span class="lay">layer 24</span></li><li><a href="cor.finite-free-tensor-dual.html">有限投射模张量积的对偶</a><span class="lay">layer 25</span></li><li><a href="prop.tensor-functor-properties.html">张量积的函子性质</a><span class="lay">layer 25</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.hom-fg-direct-sum">在星图里打开「有限生成模的 Hom 与直和交换」</a>　·　
+      <a href="../browse/hom.module.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.hom-fg-direct-sum.md">Markdown 原文</a>　·　
+      <a href="prop.hom-fg-direct-sum.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.hom-fg-direct-sum</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可数基写成单项离散族之并 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：局部有限基度量化定理 + 第二可数空间 ⟹ Урысон 度量化定理。取可数拓扑基 mathcal B 。把每个基元单独放在一层，每一层只有一个成员，因而局部有限。于是 mathcal B 是 σ -局部有限基。…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.pcp-urysohn-from-ns.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metrizable.html#proofs">可度量化</a><span class="sep">›</span><span aria-current="page">imp.pcp-urysohn-from-ns</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.pcp-urysohn-from-ns</code></p>
+  <h1>可数基写成单项离散族之并</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a> <span class="op">+</span> <a href="../nodes/def.second-countable.html">第二可数空间</a> <span class="op">⟹</span> <a href="../nodes/thm.urysohn-metrization.html">Урысон 度量化定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a> <span class="an-en" lang="en">Nagata–Smirnov Metrization Theorem</span> <code>thm.nagata-smirnov</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<a class="pn-xlink" data-xlink="def.regular-space" href="../nodes/def.regular-space.html" title="正则空间">正则空间</a>，<a class="pn-xlink" data-xlink="def.regular-space" href="../nodes/def.regular-space.html" title="正则空间">正则性</a>包含 <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.html" title="T1 空间"><span class="mx">$T_1$</span></a> 条件。则 <span class="mx">$X$</span> <a class="pn-xlink" data-xlink="def.metrizable" href="../nodes/def.metrizable.html" title="可度量化空间">可度量化</a>当且仅当它有一个 <span class="mx">$\sigma$</span>-<a class="pn-xlink" data-xlink="def.sigma-locally-finite" href="../nodes/def.sigma-locally-finite.html" title="可数并的局部有限族">局部有限基</a>，即某个<a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.html" title="基与子基">拓扑基</a>可写成可数个<a class="pn-xlink" data-xlink="def.locally-finite-family" href="../nodes/def.locally-finite-family.html" title="局部有限族">局部有限族</a>的并。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.second-countable.html">第二可数空间</a> <span class="an-en" lang="en">Second countable space</span> <code>def.second-countable</code>
+  <div class="an-stm"><p><a class="pn-xlink" data-xlink="def.topology" href="../nodes/def.topology.html" title="拓扑空间与开集">拓扑空间</a> <span class="mx">$X$</span> 叫<strong>第二可数的</strong>，如果它的拓扑有一组<strong><a class="pn-xlink" data-xlink="def.countable" href="../nodes/def.countable.html" title="可数与不可数">至多可数</a><a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.html" title="基与子基">基</a></strong>，即存在至多可数的开集族 <a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.html" title="基与子基"><span class="mx">$\mathcal{B}$</span></a>，使每个开集都是 <span class="mx">$\mathcal{B}$</span> 中若干成员之并。至多可数基也简称<strong>可数基</strong>，有限的基包括在内。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.urysohn-metrization.html">Урысон 度量化定理</a> <span class="an-en" lang="en">Urysohn Metrization Theorem</span> <code>thm.urysohn-metrization</code>
+  <div class="an-stm"><div data-conclusion="thm.urysohn-metrization"><div lang="zh-CN"><p>设 <span class="mx">$X$</span> 是<strong><a class="pn-xlink" data-xlink="def.regular-space" href="../nodes/def.regular-space.html" title="正则空间">正则</a></strong>（含 <a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.html" title="T1 空间"><span class="mx">$T_{1}$</span></a>）的<strong><a class="pn-xlink" data-xlink="def.second-countable" href="../nodes/def.second-countable.html" title="第二可数空间">第二可数</a></strong>空间。则 <span class="mx">$X$</span> 是<strong><a class="pn-xlink" data-xlink="def.metrizable" href="../nodes/def.metrizable.html" title="可度量化空间">可度量化的</a></strong>：存在与 <span class="mx">$X$</span> 的拓扑<a class="pn-xlink" data-xlink="def.metrizable" href="../nodes/def.metrizable.html" title="可度量化空间">相容的距离</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="thm.urysohn-metrization"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$X$</span> be a <strong>regular</strong> (<a class="pn-xlink" data-xlink="def.t1-space" href="../nodes/def.t1-space.en.html" title="T1 Space"><span class="mx">$T_{1}$</span></a>) <strong>second countable</strong> space. Then <span class="mx">$X$</span> is <strong><a class="pn-xlink" data-xlink="def.metrizable" href="../nodes/def.metrizable.en.html" title="Metrizable Space">metrizable</a></strong>: there is a metric compatible with the topology of <span class="mx">$X$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Writing a countable base as a union of one-element discrete families</h3><div class="proof" lang="en"><p>Choose a countable basis <a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.en.html" title="base and subbase"><span class="mx">$\mathcal B$</span></a>. Place each basic set in a layer of its own. Each layer is a singleton family and hence locally finite. Thus <span class="mx">$\mathcal B$</span> is a <a class="pn-xlink" data-xlink="def.sigma-locally-finite" href="../nodes/def.sigma-locally-finite.en.html" title="Sigma-Locally Finite"><span class="mx">$\sigma$</span></a>-locally finite basis. Together with regularity, <a class="pn-xlink" data-xlink="thm.nagata-smirnov" href="../nodes/thm.nagata-smirnov.en.html" title="Nagata–Smirnov Theorem">Nagata–Smirnov Theorem</a> now gives metrizability.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取<a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.html" title="基与子基">可数拓扑基</a> <a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.html" title="基与子基"><span class="mx">$\mathcal B$</span></a>。把每个<a class="pn-xlink" data-xlink="def.topology-base" href="../nodes/def.topology-base.html" title="基与子基">基元</a>单独放在一层，每一层只有一个成员，因而<a class="pn-xlink" data-xlink="def.locally-finite-family" href="../nodes/def.locally-finite-family.html" title="局部有限族">局部有限</a>。于是 <span class="mx">$\mathcal B$</span> 是 <a class="pn-xlink" data-xlink="def.sigma-locally-finite" href="../nodes/def.sigma-locally-finite.html" title="可数并的局部有限族"><span class="mx">$\sigma$</span></a>-<a class="pn-xlink" data-xlink="def.sigma-locally-finite" href="../nodes/def.sigma-locally-finite.html" title="可数并的局部有限族">局部有限基</a>。结合<a class="pn-xlink" data-xlink="def.regular-space" href="../nodes/def.regular-space.html" title="正则空间">正则性</a>，由 <a class="pn-xlink" data-xlink="thm.nagata-smirnov" href="../nodes/thm.nagata-smirnov.html" title="局部有限基度量化定理">局部有限基度量化定理</a> 即得<a class="pn-xlink" data-xlink="def.metrizable" href="../nodes/def.metrizable.html" title="可度量化空间">可度量化</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pcp-urysohn-from-ns">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.urysohn-metrization.html#e-imp.pcp-urysohn-from-ns">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metrizable.html#proofs">可度量化 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pcp-urysohn-from-ns.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

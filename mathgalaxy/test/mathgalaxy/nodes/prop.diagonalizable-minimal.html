@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用极小多项式判定可对角化（Minimal polynomial criterion for diagonalizability） · 数学星图 MathGalaxy</title>
+<meta name="description" content="域 K 上有限维算子 T 可对角化，即有一组特征向量基，当且仅当极小多项式 μT 在 K[x] 中分解为互异首一一次因子的乘积。零维时取空积 1 。 · English: Minimal polynomial criterion for diagonalizability">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.diagonalizable-minimal.html">
+<link rel="alternate" type="text/markdown" href="prop.diagonalizable-minimal.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.diagonalizable-minimal.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.diagonalizable-minimal.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.diagonalizable-minimal.html">
+<link rel="alternate" hreflang="x-default" href="prop.diagonalizable-minimal.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="用极小多项式判定可对角化（Minimal polynomial criterion for diagonalizability） · 数学星图 MathGalaxy">
+<meta property="og:description" content="域 K 上有限维算子 T 可对角化，即有一组特征向量基，当且仅当极小多项式 μT 在 K[x] 中分解为互异首一一次因子的乘积。零维时取空积 1 。 · English: Minimal polynomial criterion for diagonalizability">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.diagonalizable-minimal.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.diagonalizable-minimal.html#concept","name":"用极小多项式判定可对角化","alternateName":"Minimal polynomial criterion for diagonalizability","description":"域 K 上有限维算子 T 可对角化，即有一组特征向量基，当且仅当极小多项式 μT 在 K[x] 中分解为互异首一一次因子的乘积。零维时取空积 1 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.diagonalizable-minimal.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"线性代数, 用极小多项式判定可对角化"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"用极小多项式判定可对角化","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.diagonalizable-minimal.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">用极小多项式判定可对角化</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.diagonalizable-minimal.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>用极小多项式判定可对角化<span class="en" lang="en">Minimal polynomial criterion for diagonalizability</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.diagonalizable-minimal">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.diagonalizable-minimal.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 30</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
+    <p class="idline"><code>prop.diagonalizable-minimal</code> · 线性代数 · 用极小多项式判定可对角化</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>域 <span class="mx">$K$</span> 上有限维算子 <span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.diagonalizable" href="def.diagonalizable.html" title="可对角化">可对角化</a>，即有一组<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>基，当且仅当<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a> <span class="mx">$\mu_T$</span> 在 <span class="mx">$K[x]$</span> 中分解为互异首一一次因子的乘积。零维时取空积 <span class="mx">$1$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>A finite-dimensional operator <span class="mx">$T$</span> over a field <span class="mx">$K$</span> is diagonalizable, i.e. has a basis of <a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.en.html" title="eigenvalue and eigenvector">eigenvectors</a>, if and only if its minimal polynomial <span class="mx">$\mu_T$</span> splits into distinct monic linear factors over <span class="mx">$K[x]$</span>. In dimension zero the empty product is <span class="mx">$1$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.diagonalizable-over-closure">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a> <span class="arrow">⟹</span> <a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.diagonalizable-over-closure.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把分裂条件交给代数闭包</div>
+<div data-conclusion="cor.diagonalizable-over-closure"><strong>结论</strong><div lang="zh-CN"><p>有限维算子在<a class="pn-xlink" data-xlink="def.algebraic-closure" href="def.algebraic-closure.html" title="代数闭包">代数闭包</a>上<a class="pn-xlink" data-xlink="def.diagonalizable" href="def.diagonalizable.html" title="可对角化">可对角化</a>，当且仅当它的<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>在代数闭包中没有重根。</p></div></div>
+  <div class="proof"><p>选基写出算子的矩阵。<a class="pn-xlink" data-xlink="prop.minimal-scalar-extension" href="prop.minimal-scalar-extension.html" title="扩域保持矩阵的极小多项式">扩域保持矩阵的极小多项式</a>，而在<a class="pn-xlink" data-xlink="def.algebraic-closure" href="def.algebraic-closure.html" title="代数闭包">代数闭包</a>中这个多项式必分裂。因此<a class="pn-xlink" data-xlink="prop.diagonalizable-minimal" href="prop.diagonalizable-minimal.html" title="用极小多项式判定可对角化">极小多项式的对角化判据</a>只需再检验各一次因子是否互异。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.diagonalizable">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a> <span class="plus">+</span> <a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a> <span class="arrow">⟹</span> <a href="thm.diagonalizable.html">可对角化判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.diagonalizable.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">特征子空间 + 极小多项式 <span class="mx">$\implies$</span> 可对角化判据</div>
+<div data-conclusion="thm.diagonalizable"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\dim V = n &lt; \infty$</span>，<span class="mx">$T : V \to V$</span> 线性，<span class="mx">$T$</span> 的<strong><a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>在 <span class="mx">$K$</span> 上完全分裂</strong>，<span class="mx">$\lambda_1, \ldots, \lambda_m$</span> 是它在 <span class="mx">$K$</span> 中的全部互异<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间"><span class="mx">$E_{\lambda_i}$</span></a> 是 <span class="mx">$\lambda_i$</span> 的<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">特征子空间</a>。则下列命题等价：</p><p><strong>(1)</strong> <span class="mx">$T$</span> <strong><a class="pn-xlink" data-xlink="def.diagonalizable" href="def.diagonalizable.html" title="可对角化">可对角化</a></strong>：存在基使 <span class="mx">$T$</span> 的矩阵是对角阵；</p><p><strong>(2)</strong> <a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和"><span class="mx">$V = E_{\lambda_1} \oplus \cdots \oplus E_{\lambda_m}$</span></a>，即<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>张成整个 <span class="mx">$V$</span>；</p><p><strong>(3)</strong> <span class="mx">$\sum_i \dim E_{\lambda_i} = n$</span>（<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">几何重数</a>之和达到 <span class="mx">$n$</span>）；</p><p><strong>(4)</strong> 每个特征值的几何重数等于<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">代数重数</a>；</p><p><strong>(5)</strong> 存在两两<strong>互异</strong>的 <span class="mx">$c_1,\ldots,c_q\in K$</span> 使 <span class="mx">$\prod_{j=1}^q (T - c_j I) = 0$</span>，即 <span class="mx">$T$</span> 有一个在 <span class="mx">$K$</span> 上分裂且无重根的<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">零化多项式</a>。允许 <span class="mx">$q=0$</span>，此时空积为 <span class="mx">$I$</span>。</p></div></div>
+  <div class="proof"><p>零维时采用空积与空和约定。一般情形，若 <span class="mx">$\sum_i v_i=0$</span> 且 <span class="mx">$v_i\in E_{\lambda_i}$</span>，施以 <span class="mx">$\prod_{j\ne i}(T-\lambda_j I)$</span> 就得到 <span class="mx">$\prod_{j\ne i}(\lambda_i-\lambda_j)v_i=0$</span>，故每个 <span class="mx">$v_i=0$</span>。于是特征空间之和为<a class="pn-xlink" data-xlink="def.module-internal-direct-sum" href="def.module-internal-direct-sum.html" title="模的内直和">直和</a>。它等于全空间当且仅当维数之和为 <span class="mx">$n$</span>，也当且仅当各空间的基拼成特征基。这证明了前三条等价。</p><p>由<a class="pn-xlink" data-xlink="prop.eigenspace-multiplicity" href="prop.eigenspace-multiplicity.html" title="几何重数不超过代数重数">几何重数上界</a>，各<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">特征子空间</a>维数不超过对应<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">代数重数</a>。<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">特征多项式</a>在底域分裂，代数重数之和为 <span class="mx">$n$</span>，故所有不等式同时取等当且仅当维数之和为 <span class="mx">$n$</span>。这证明 (3) 与 (4) 等价。</p><p>有<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>基时，在 (5) 中取 <span class="mx">$c_j$</span> 为全部互异<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>，所得乘积消去每个基向量，故为零。反之，若 (5) 成立，则 <span class="mx">$\prod_j(x-c_j)$</span> 零化 <span class="mx">$T$</span>。由<a class="pn-xlink" data-xlink="prop.operator-minimal-polynomial" href="prop.operator-minimal-polynomial.html" title="算子极小多项式的存在唯一性与整除判据">算子极小多项式的整除判据</a>，<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式"><span class="mx">$\mu_T$</span></a> 整除该乘积，因而在 <span class="mx">$K$</span> 上分裂且无重根。由<a class="pn-xlink" data-xlink="prop.diagonalizable-minimal" href="prop.diagonalizable-minimal.html" title="用极小多项式判定可对角化">极小多项式的对角化判据</a>得到 (1)。</p></div>
+  <div class="edge-note"><p>分裂假设保证<a class="pn-xlink" data-xlink="def.char-poly" href="def.char-poly.html" title="特征多项式">代数重数</a>之和等于空间维数。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.diagonalizable-minimal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a>、<a href="prop.root-bound.html">根的个数不超过次数</a>、<a href="thm.vsbasis.html">基扩充定理</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.diagonalizable-minimal.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用插值多项式把向量分配到各个特征子空间</div>
+<div data-conclusion="prop.diagonalizable-minimal"><strong>结论</strong><div lang="zh-CN"><p>域 <span class="mx">$K$</span> 上有限维算子 <span class="mx">$T$</span> <a class="pn-xlink" data-xlink="def.diagonalizable" href="def.diagonalizable.html" title="可对角化">可对角化</a>，即有一组<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>基，当且仅当<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a> <span class="mx">$\mu_T$</span> 在 <span class="mx">$K[x]$</span> 中分解为互异首一一次因子的乘积。零维时取空积 <span class="mx">$1$</span>。</p></div></div>
+  <div class="proof"><p>零维时空基满足要求。设维数为正。若存在<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>基，把所有不同<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>对应的因子 <span class="mx">$x-\lambda$</span> 各取一次相乘。所得多项式作用在每个基向量上都是零，故由<a class="pn-xlink" data-xlink="prop.operator-minimal-polynomial" href="prop.operator-minimal-polynomial.html" title="算子极小多项式的存在唯一性与整除判据">算子极小多项式的整除判据</a>，<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式"><span class="mx">$\mu_T$</span></a> 整除这一乘积，也只含互异一次因子。</p><p>反过来，设 <span class="mx">$\mu_T=\prod_{i=1}^d(x-\lambda_i)$</span>，各根在 <span class="mx">$K$</span> 中且互异。非零空间上常数 <span class="mx">$1$</span> 不能零化算子，故 <span class="mx">$d\ge1$</span>。令</p><div class="mx mx-d">$$L_i(x)=\prod_{j\ne i}\frac{x-\lambda_j}{\lambda_i-\lambda_j}.$$</div><p>在每个 <span class="mx">$\lambda_j$</span> 处恰有一项取值一，其他项为零。由<a class="pn-xlink" data-xlink="prop.root-bound" href="prop.root-bound.html" title="根的个数不超过次数">多项式根数上界</a>，次数小于 <span class="mx">$d$</span> 且在这 <span class="mx">$d$</span> 点为零的 <span class="mx">$\sum_iL_i-1$</span> 恒为零。于是 <span class="mx">$v=\sum_i L_i(T)v$</span>。因为 <span class="mx">$(x-\lambda_i)L_i$</span> 是 <span class="mx">$\mu_T$</span> 的常数倍，<span class="mx">$(T-\lambda_i I)L_i(T)v=0$</span>。故每个非零分量都是特征向量。让 <span class="mx">$v$</span> 遍历全空间，所得非零分量张成全空间，由<a class="pn-xlink" data-xlink="thm.vsbasis" href="thm.vsbasis.html" title="基扩充定理">基扩充定理</a>从这一生成集中选取一组基即可。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.diagonalizable-for-prop-diagonalizable-minimal">
+  <div class="edge-line"><span class="edge-head"><a href="def.diagonalizable.html">可对角化</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要判定的性质是存在<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征向量</a>基。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenspace-for-diagonalizable-minimal">
+  <div class="edge-line"><span class="edge-head"><a href="def.eigenspace.html">特征子空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>无重一次因子分解对应于<a class="pn-xlink" data-xlink="def.eigenspace" href="def.eigenspace.html" title="特征子空间">特征子空间</a>的直和。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.eigenvalue-for-diagonalizable-minimal">
+  <div class="edge-line"><span class="edge-head"><a href="def.eigenvalue.html">特征值与特征向量</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>一次因子的根给出可取作对角元的<a class="pn-xlink" data-xlink="def.eigenvalue" href="def.eigenvalue.html" title="特征值与特征向量">特征值</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-diagonalizable-minimal">
+  <div class="edge-line"><span class="edge-head"><a href="def.minimal-poly.html">极小多项式</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>检查<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>是否分裂成互异一次因子的乘积。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 5.62 (real and complex cases)</li><li>Hoffman and Kunze, Linear Algebra, 2nd ed., Ch. 6, §§6.2–6.4</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.trace.html">迹</a><span class="lay">layer 9</span></li><li><a href="def.companion-matrix.html">友矩阵</a><span class="lay">layer 10</span></li><li><a href="def.cyclic-subspace.html">循环子空间</a><span class="lay">layer 10</span></li><li><a href="def.eigenvalue.html">特征值与特征向量</a><span class="lay">layer 10</span></li><li><a href="def.jordan-block.html">Jordan 块</a><span class="lay">layer 10</span></li><li><a href="def.minimal-poly.html">极小多项式</a><span class="lay">layer 10</span></li><li><a href="def.nilpotent.html">幂零</a><span class="lay">layer 10</span></li><li><a href="def.char-poly.html">特征多项式</a><span class="lay">layer 11</span></li><li><a href="def.invariant-subspace.html">不变子空间</a><span class="lay">layer 11</span></li><li><a href="def.similarity.html">相似</a><span class="lay">layer 11</span></li><li><a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a><span class="lay">layer 11</span></li><li><a href="def.eigenspace.html">特征子空间</a><span class="lay">layer 12</span></li><li><a href="def.invariant-factor.html">Smith 标准形与不变因子</a><span class="lay">layer 12</span></li><li><a href="prop.eigenline.html">特征向量与不变直线</a><span class="lay">layer 12</span></li><li><a href="def.diagonalizable.html">可对角化</a><span class="lay">layer 13</span></li><li><a href="def.elementary-divisor.html">初等因子（矩阵）</a><span class="lay">layer 13</span></li><li><a href="def.generalized-eigenvector.html">广义特征向量</a><span class="lay">layer 13</span></li><li><a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a><span class="lay">layer 21</span></li><li><a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a><span class="lay">layer 21</span></li><li><a href="thm.cayley-hamilton.html">Cayley–Hamilton 定理</a><span class="lay">layer 22</span></li><li><a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a><span class="lay">layer 23</span></li><li><a href="cor.pid-elementary-divisor-form.html">PID 上有限生成模的初等因子形式</a><span class="lay">layer 24</span></li><li><a href="prop.char-poly-basic.html">特征多项式的系数与根</a><span class="lay">layer 28</span></li><li><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a><span class="lay">layer 29</span></li><li><a href="prop.operator-presentation.html">算子模的表示矩阵与不变因子</a><span class="lay">layer 29</span></li><li><a href="prop.cyclic-annihilator.html">循环子空间的基与向量零化理想</a><span class="lay">layer 30</span></li><li><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a><span class="lay">layer 30</span></li><li><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a><span class="lay">layer 30</span></li><li><a href="prop.similar-minimal.html">相似矩阵有相同的极小多项式</a><span class="lay">layer 30</span></li><li><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a><span class="lay">layer 30</span></li><li><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a><span class="lay">layer 31</span></li><li><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a><span class="lay">layer 31</span></li><li><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a><span class="lay">layer 31</span></li><li><a href="prop.trace-contraction.html">一上一下两个指标的缩并与迹</a><span class="lay">layer 31</span></li><li><a href="thm.diagonalizable.html">可对角化判据</a><span class="lay">layer 31</span></li><li><a href="thm.primary-decomposition.html">根子空间分解</a><span class="lay">layer 32</span></li><li><a href="thm.rational-canonical-form.html">有理标准形</a><span class="lay">layer 32</span></li><li><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a><span class="lay">layer 33</span></li><li><a href="thm.jordan-canonical-form.html">Jordan 标准形</a><span class="lay">layer 33</span></li><li><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a><span class="lay">layer 34</span></li><li><a href="cor.jordan-uniqueness.html">Jordan 型的唯一性</a><span class="lay">layer 34</span></li><li><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.diagonalizable-minimal">在星图里打开「用极小多项式判定可对角化」</a>　·　
+      <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.diagonalizable-minimal.md">Markdown 原文</a>　·　
+      <a href="prop.diagonalizable-minimal.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.diagonalizable-minimal</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

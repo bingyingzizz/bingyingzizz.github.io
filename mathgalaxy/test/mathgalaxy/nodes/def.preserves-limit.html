@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>函子何时保极限与余极限（preserves limits） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 F:mathcal C→mathcal D ， D:I→mathcal C 。假设 D 有极限。若 D 的每个极限锥 (L,pi) 都被送到 F∘ D 的极限锥 (F(L),F(pi)) ，就说 F 保该极限。特别地，像图的极限也随之存在。若两边的极限都已选定，等价条件是典范比较映射 F(varprojlim… · English: preserves limits">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.preserves-limit.html">
+<link rel="alternate" type="text/markdown" href="def.preserves-limit.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.preserves-limit.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.preserves-limit.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.preserves-limit.html">
+<link rel="alternate" hreflang="x-default" href="def.preserves-limit.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="函子何时保极限与余极限（preserves limits） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 F:mathcal C→mathcal D ， D:I→mathcal C 。假设 D 有极限。若 D 的每个极限锥 (L,pi) 都被送到 F∘ D 的极限锥 (F(L),F(pi)) ，就说 F 保该极限。特别地，像图的极限也随之存在。若两边的极限都已选定，等价条件是典范比较映射 F(varprojlim… · English: preserves limits">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.preserves-limit.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#B03A5B">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.preserves-limit.html#concept","name":"保极限的函子","alternateName":"preserves limits","description":"设 F:mathcal C→mathcal D ， D:I→mathcal C 。假设 D 有极限。若 D 的每个极限锥 (L,pi) 都被送到 F∘ D 的极限锥 (F(L),F(pi)) ，就说 F 保该极限。特别地，像图的极限也随之存在。若两边的极限都已选定，等价条件是典范比较映射 F(varprojlim…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.preserves-limit.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.preserves-limit","keywords":"范畴论, 保极限, 保余极限, 函子"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"范畴论","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category"},{"@type":"ListItem","position":3,"name":"函子与自然变换","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.functor.html"},{"@type":"ListItem","position":4,"name":"保极限的函子","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.preserves-limit.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#B03A5B">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#category">范畴论</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/cat.functor.html">函子与自然变换</a><span class="sep">›</span><span aria-current="page">保极限的函子</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.preserves-limit.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>保极限的函子<span class="en" lang="en">preserves limits</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.preserves-limit">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.preserves-limit.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">函子何时保极限与余极限</p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 13</li><li>范畴论</li><li>函子与自然变换</li></ul>
+    <p class="idline"><code>def.preserves-limit</code> · 范畴论 · 保极限 · 保余极限 · 函子</p>
+    <p class="aka"><span class="aka-k">又称</span>保极限<span class="aka-s">·</span>preserves limits<span class="aka-s">·</span>保余极限<span class="aka-s">·</span>连续函子<span class="aka-s">·</span>Definition 1.4.4<span class="aka-s">·</span>Def 1.4.4</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$F:\mathcal C\to\mathcal D$</span>，<span class="mx">$D:I\to\mathcal C$</span>。假设 <span class="mx">$D$</span> 有极限。若 <span class="mx">$D$</span> 的每个<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">极限锥</a> <span class="mx">$(L,p_i)$</span> 都被送到 <span class="mx">$F\circ D$</span> 的极限锥 <span class="mx">$(F(L),F(p_i))$</span>，就说 <span class="mx">$F$</span> <strong>保该极限</strong>。特别地，<a class="pn-xlink" data-xlink="def.commutative-diagram" href="def.commutative-diagram.html" title="图（指标函子）">像图</a>的极限也随之存在。若两边的极限都已选定，等价条件是典范比较映射</p><div class="mx mx-d">$$F(\varprojlim D)\longrightarrow\varprojlim(F\circ D)$$</div><p>为<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>。对偶地，假设 <span class="mx">$D$</span> 有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">余极限</a>，把极限锥换成余极限的<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">结构余锥</a>，就得到 <span class="mx">$F$</span> <strong>保余极限</strong>的定义，此时比较映射为 <span class="mx">$\varinjlim(F\circ D)\to F(\varinjlim D)$</span>。</p><p>说 <span class="mx">$F$</span> 保某一类极限，是指这类图中每个在 <span class="mx">$\mathcal C$</span> 中有极限的图，其极限都被 <span class="mx">$F$</span> 保持。余极限同理。</p>
+  </section>
+
+  <section class="sec"><h2>一般概念</h2><a href="def.functor.html">函子</a></section><section class="sec"><h2>相关性质与结果</h2><a href="prop.preserves-products-kernels.html">保有限积与等化子推出左正合</a></section>
+<section class="sec notes"><h2>说明</h2><p>比较映射由投影或余锥的结构映射唯一确定。若<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">像锥</a>为<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">极限锥</a>，则由 <a class="pn-xlink" data-xlink="prop.limit-cone-unique" href="prop.limit-cone-unique.html" title="极限锥之间的唯一同构">极限锥之间的唯一同构</a> 比较映射是<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>。反之若比较映射可逆，则经其逆搬运极限锥的<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">泛性质</a>即得像锥的泛性质。仅知道两端对象抽象同构还不够。保所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限极限</a>称为<a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">左正合</a>，保所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限余极限</a>称为<a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">右正合</a>，见 <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">正合函子</a>。</p><p><strong>保持与反映。</strong> 反映极限是相反方向的要求：若 <span class="mx">$D$</span> 上的一个<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">锥</a>被 <span class="mx">$F$</span> 送到 <span class="mx">$F\circ D$</span> 的极限锥，则原来的锥已是极限锥。保持极限的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>未必反映极限。例如<a class="pn-xlink" data-xlink="def.forgetful-functor" href="def.forgetful-functor.html" title="遗忘函子">底集函子</a> <span class="mx">$\mathbf{Top}\to\mathbf{Set}$</span> 保所有小极限（见 <a class="pn-xlink" data-xlink="prop.set-top-ab-complete" href="prop.set-top-ab-complete.html" title="Set、Top、Ab 的完备性">Set、Top、Ab 的完备性</a>）。取两个非离散空间 <span class="mx">$X,Y$</span>，把底集 <span class="mx">$X\times Y$</span> 配上<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">离散拓扑</a>，两个投影给出的锥在 <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set"><span class="mx">$\mathbf{Set}$</span></a> 中成为<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">积</a>的极限锥，在 <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.html" title="拓扑空间范畴 Top"><span class="mx">$\mathbf{Top}$</span></a> 中却不是，因为此时<a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.html" title="积拓扑">积拓扑</a>不是离散拓扑。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$F:\mathcal C\to\mathcal D$</span> and <span class="mx">$D:I\to\mathcal C$</span>, and suppose <span class="mx">$D$</span> has a limit. If every limit cone of <span class="mx">$D$</span>, say <span class="mx">$(L,p_i)$</span>, is sent to a limit cone of <span class="mx">$F\circ D$</span>, namely <span class="mx">$(F(L),F(p_i))$</span>, then <span class="mx">$F$</span> is said to <strong>preserve this limit</strong>. In particular, the <a class="pn-xlink" data-xlink="def.commutative-diagram" href="def.commutative-diagram.en.html" title="diagram and commutative diagram">image diagram</a> has a limit as well. If limits on both sides have been chosen, an equivalent condition is that the canonical comparison map</p><div class="mx mx-d">$$F(\varprojlim D)\longrightarrow\varprojlim(F\circ D)$$</div><p>be an isomorphism. Dually, if <span class="mx">$D$</span> has a colimit, replace limit cones by <a class="pn-xlink" data-xlink="def.cone" href="def.cone.en.html" title="cone and cocone">colimit structure cocones</a> to obtain the definition of <span class="mx">$F$</span> <strong>preserving a colimit</strong>, with comparison map <span class="mx">$\varinjlim(F\circ D)\to F(\varinjlim D)$</span>.</p><p>To say that <span class="mx">$F$</span> preserves a class of limits means that for every diagram in this class having a limit in <span class="mx">$\mathcal C$</span>, its limit is preserved by <span class="mx">$F$</span>. The same applies to colimits.</p><h3>Notes <span class="abs-state">draft</span></h3><p>The comparison map is uniquely determined by the projections or the structure maps of the cocone. If the image cone is limiting, the comparison map is an isomorphism by <a class="pn-xlink" data-xlink="prop.limit-cone-unique" href="prop.limit-cone-unique.en.html" title="Unique isomorphism of limit cones">Unique isomorphism of limit cones</a>. Conversely, if it is <a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.en.html" title="isomorphism">invertible</a>, transporting the universal property of the limit cone along its inverse gives the universal property of the image cone. An abstract isomorphism of the two objects alone does not suffice. Preserving all finite limits is called left exactness, and preserving all finite colimits right exactness; see <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.en.html" title="exact functor">exact functor</a>.</p><p><strong>Preservation and reflection.</strong> Reflecting limits imposes the converse requirement: if a cone over <span class="mx">$D$</span> is sent by <span class="mx">$F$</span> to a limit cone of <span class="mx">$F\circ D$</span>, the original cone must already be limiting. A limit-preserving <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> need not reflect limits. For example, the underlying-set functor <span class="mx">$\mathbf{Top}\to\mathbf{Set}$</span> preserves all small limits (see <a class="pn-xlink" data-xlink="prop.set-top-ab-complete" href="prop.set-top-ab-complete.en.html" title="Limits in Set, Top and Ab">Limits in Set, Top and Ab</a>). Take two non-discrete spaces <span class="mx">$X,Y$</span> and give the underlying set <span class="mx">$X\times Y$</span> the <a class="pn-xlink" data-xlink="def.topology" href="def.topology.en.html" title="topology">discrete topology</a>. The cone consisting of the two projections is a <a class="pn-xlink" data-xlink="def.product" href="def.product.en.html" title="product and coproduct">product</a> limit cone in <a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.en.html" title="category of sets"><span class="mx">$\mathbf{Set}$</span></a> but not in <a class="pn-xlink" data-xlink="def.category-of-topological-spaces" href="def.category-of-topological-spaces.en.html" title="category of topological spaces"><span class="mx">$\mathbf{Top}$</span></a>, since the <a class="pn-xlink" data-xlink="def.product-topology" href="def.product-topology.en.html" title="product topology">product topology</a> is not discrete.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">5</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.saft">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="ax.choice.html">选择公理</a> <span class="plus">+</span> <a href="thm.right-adjoint-preserves-limits.html">伴随保极限与余极限</a> <span class="plus">+</span> <a href="prop.adjunction-universal-arrows.html">泛箭头与伴随</a> <span class="plus">+</span> <a href="def.universal-arrow.html">泛箭头</a> <span class="plus">+</span> <a href="def.final-initial.html">终对象 / 始对象</a> <span class="plus">+</span> <a href="def.limit.html">极限/余极限</a> <span class="plus">+</span> <a href="def.comma-category.html">逗号范畴</a> <span class="arrow">⟹</span> <a href="thm.saft.html">伴随函子定理</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.saft.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">在逗号范畴上取极限，造出泛箭头</div>
+<div data-conclusion="thm.saft"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal{D}$</span> 是<strong>小</strong>且<strong><a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">完备</a></strong>的<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>，<span class="mx">$\mathcal{C}$</span> 是<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小范畴</a>。则<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 有<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a> <span class="mx">$\iff$</span> <span class="mx">$G$</span> 保持所有极限。</p><p>左伴随由一个极限的构造给出：</p><div class="mx mx-d">$$F(X) \;=\; \varprojlim_{(Y,\, f) \in (X \downarrow G)} Y$$</div></div></div>
+  <div class="proof"><p>设 <span class="mx">$\mathcal{D}$</span> 小且完备，<span class="mx">$\mathcal{C}$</span> <a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小</a>，<span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> <a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保极限</a>。要造 <a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子"><span class="mx">$F \dashv G$</span></a>。</p><p><strong>构造。</strong> 固定 <span class="mx">$X \in \mathcal{C}$</span>，考虑<a class="pn-xlink" data-xlink="def.comma-category" href="def.comma-category.html" title="逗号范畴">逗号范畴</a> <span class="mx">$X \downarrow G$</span>（对象是 <span class="mx">$(Y, f)$</span>，<span class="mx">$f : X \to G(Y)$</span>；态射 <span class="mx">$(Y,f)\to(Y',f')$</span> 是 <span class="mx">$v : Y\to Y'$</span> 使 <span class="mx">$G(v)f=f'$</span>）。它的对象集是 <span class="mx">$\coprod_{Y}\operatorname{Hom}_{\mathcal{C}}(X, G(Y))$</span>，是小集（<span class="mx">$\mathcal{D}$</span> 小、<span class="mx">$\mathcal{C}$</span> 局部小），任意两对象间的态射也是 <span class="mx">$\mathcal D$</span> 中相应态射集的<a class="pn-xlink" data-xlink="def.subset" href="def.subset.html" title="子集">子集</a>，所以 <span class="mx">$X \downarrow G$</span> 是<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">小范畴</a>。令 <span class="mx">$\Pi : X \downarrow G \to \mathcal{D}$</span>，<span class="mx">$(Y,f) \mapsto Y$</span>。<span class="mx">$\mathcal{D}$</span> 完备，故极限存在。在容纳源、目标<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的较大<a class="pn-xlink" data-xlink="def.universe" href="def.universe.html" title="Grothendieck 宇宙">宇宙</a>中由<a class="pn-xlink" data-xlink="ax.choice" href="ax.choice.html" title="选择公理">选择公理</a>为各 <span class="mx">$X$</span> 选取极限<a class="pn-xlink" data-xlink="def.cone" href="def.cone.html" title="锥">锥</a>，记</p><div class="mx mx-d">$$F(X):=\varprojlim_{(Y,f)\in(X\downarrow G)}Y,\qquad \pi_{(Y,f)}:F(X)\to Y.$$</div><p>投影满足：对 <span class="mx">$(X\downarrow G)$</span> 的态射 <span class="mx">$v : (Y,f)\to(Y',f')$</span> 有 <span class="mx">$v\circ\pi_{(Y,f)}=\pi_{(Y',f')}$</span>。</p><p><strong><a class="pn-xlink" data-xlink="def.adjunction-unit" href="def.adjunction-unit.html" title="单位与余单位">单位</a>。</strong> <span class="mx">$G$</span> 保极限，所以 <span class="mx">$\bigl(G(F(X)),\ G(\pi_{(Y,f)})\bigr)$</span> 是图 <span class="mx">$G\circ\Pi$</span> 的极限。而 <span class="mx">$\{f : X \to G(Y)\}_{(Y,f)}$</span> 是 <span class="mx">$G\circ\Pi$</span> 的锥（相容性正是逗号范畴态射的定义 <span class="mx">$G(v)f=f'$</span>），顶点为 <span class="mx">$X$</span>。泛性质给唯一的</p><div class="mx mx-d">$$\eta_X:X\longrightarrow G(F(X)),\qquad G(\pi_{(Y,f)})\circ\eta_X=f\quad(\forall (Y,f)\in X\downarrow G).$$</div><p><strong>断言：<span class="mx">$(F(X), \eta_{X})$</span> 是 <span class="mx">$X \downarrow G$</span> 的<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">始对象</a>。</strong> 存在性：对任意 <span class="mx">$(Y_{0}, f)$</span>，<span class="mx">$\pi := \pi_{(Y_{0},f)} : F(X)\to Y_{0}$</span> 满足 <span class="mx">$G(\pi)\eta_{X}=f$</span>，即是 <span class="mx">$(F(X),\eta_{X}) \to (Y_{0}, f)$</span> 的态射。</p><p>唯一性。令 <span class="mx">$A=(F(X),\eta_X)$</span>。每个投影 <span class="mx">$\pi_B:A\to B$</span> 都是逗号范畴中的态射。对该态射应用极限锥相容性，得 <span class="mx">$\pi_B\pi_A=\pi_B$</span>。由极限泛性质的唯一性，<span class="mx">$\pi_A=1_{F(X)}$</span>。对任意逗号范畴中的态射 <span class="mx">$u:A\to B$</span> 再用相容性，便有 <span class="mx">$u=u\pi_A=\pi_B$</span>。</p><p><strong>组成<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。</strong> 断言说明 <span class="mx">$(F(X),\eta_X)$</span> 对每个 <span class="mx">$X$</span> 都是从 <span class="mx">$X$</span> 到 <span class="mx">$G$</span> 的<a class="pn-xlink" data-xlink="def.universal-arrow" href="def.universal-arrow.html" title="泛箭头">泛箭头</a>。由 <a class="pn-xlink" data-xlink="prop.adjunction-universal-arrows" href="prop.adjunction-universal-arrows.html" title="泛箭头与伴随">泛箭头与伴随</a>，<span class="mx">$F$</span> 在态射上有唯一的作用，使它成为<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>且 <span class="mx">$\eta$</span> 自然，这时 <span class="mx">$F$</span> 是 <span class="mx">$G$</span> 的左伴随，单位为 <span class="mx">$\eta$</span>。</p><p><strong>反方向。</strong> 由 <a class="pn-xlink" data-xlink="thm.right-adjoint-preserves-limits" href="thm.right-adjoint-preserves-limits.html" title="伴随保极限与余极限">伴随保极限与余极限</a>，<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">右伴随</a>保持一切已有的极限。∎</p></div>
+  <div class="edge-note"><p>当 <span class="mx">$\mathcal D$</span> 小且完备、目标<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a><a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">局部小</a>时，可以从 <span class="mx">$G$</span> <a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保极限</a>构造<a class="pn-xlink" data-xlink="def.adjoint" href="def.adjoint.html" title="伴随函子">左伴随</a>。关键是使 <span class="mx">$F(X)$</span> 和 <span class="mx">$\eta_X$</span> 构成<a class="pn-xlink" data-xlink="def.comma-category" href="def.comma-category.html" title="逗号范畴">逗号范畴</a>的<a class="pn-xlink" data-xlink="def.final-initial" href="def.final-initial.html" title="终对象 / 始对象">始对象</a>。保极限给出所需的态射，投影对逗号范畴态射的相容性保证唯一性。</p></div>
+</li>
+<li class="edge" data-kind="implication" id="e-imp.preserves-fibered-products-mono">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.mono-pullback.html">单态射的自拉回判据</a> <span class="arrow">⟹</span> <a href="prop.preserves-fibered-products-mono.html">保纤维积 ⟹ 保单态射</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">2 前提</span><a class="edge-perma" href="../proofs/imp.preserves-fibered-products-mono.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用自身拉回和对偶方块检验消去律</div>
+<div data-conclusion="prop.preserves-fibered-products-mono"><strong>结论</strong><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$F$</span> 若保<strong><a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">纤维积</a></strong>（拉回），则 <span class="mx">$F$</span> 保<strong><a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">单态射</a></strong>；对偶地，若保<strong><a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">纤维余积</a></strong>（推出），则保<strong><a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a></strong>。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$f:Y\to X$</span> 单，则由<a class="pn-xlink" data-xlink="prop.mono-pullback" href="prop.mono-pullback.html" title="单态射的自拉回判据">自拉回判据</a>，两腿为 <span class="mx">$1_Y$</span> 的锥是 <span class="mx">$f$</span> 沿自身的<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">拉回</a>。<a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保拉回</a>的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>把它送到两腿为 <span class="mx">$1_{F(Y)}$</span> 的拉回，故再用同一判据得 <span class="mx">$F(f)$</span> 单。取<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">反范畴</a>即得<a class="pn-xlink" data-xlink="def.fibered-product" href="def.fibered-product.html" title="纤维积 / 纤维余积">推出</a>与<a class="pn-xlink" data-xlink="def.mono" href="def.mono.html" title="单态射与满态射">满态射</a>的结论。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.functor-preserves-monoid-objects">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.monoid-object.html">幺半群对象</a> <span class="plus">+</span> <a href="def.group-object.html">群对象</a> <span class="plus">+</span> <a href="def.abelian-group-object.html">阿贝尔群对象</a> <span class="arrow">⟹</span> <a href="prop.functor-preserves-monoid-objects.html">保有限积的函子作用于代数对象</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.functor-preserves-monoid-objects.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">借有限积的典范比较同构传递运算</div>
+<div data-conclusion="prop.functor-preserves-monoid-objects"><strong>结论</strong><div lang="zh-CN"><p>设两个<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>都有有限积。若 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> <strong><a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">保有限积</a></strong>（含终对象），则</p><p><span class="mx">$F$</span> 把<strong><a class="pn-xlink" data-xlink="def.monoid-object" href="def.monoid-object.html" title="幺半群对象">幺半群对象</a></strong>送到幺半群对象、<strong><a class="pn-xlink" data-xlink="def.group-object" href="def.group-object.html" title="群对象">群对象</a></strong>送到群对象、<strong><a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群对象</a></strong>送到阿贝尔群对象、<strong>环对象</strong>送到环对象。</p><p>同样，<span class="mx">$G$</span>-对象、<span class="mx">$A$</span>-模和 <span class="mx">$k$</span>-代数分别被送到 <span class="mx">$F(G)$</span>-对象、<span class="mx">$F(A)$</span>-模和 <span class="mx">$F(k)$</span>-代数。这些构造诱导 <span class="mx">$\mathrm{Mon}(\mathcal{C}) \to \mathrm{Mon}(\mathcal{D})$</span> 等一串<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。</p></div></div>
+  <div class="proof"><p>对每个<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">有限积</a> <span class="mx">$P=\prod_j X_j$</span>，投影给出同构 <span class="mx">$c_P:F(P)\to\prod_jF(X_j)$</span>，包括空积。把运算 <span class="mx">$m:P\to Y$</span> 送到 <span class="mx">$F(m)c_P^{-1}$</span>。因 <span class="mx">$c_P$</span> 按投影定义，任一由分量态射组成的元组经<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>及<a class="pn-xlink" data-xlink="def.preserves-limit" href="def.preserves-limit.html" title="保极限的函子">比较同构</a>搬运后，仍是搬运后的分量组成的元组。投影、重复变量和交换因子也如此；复合由函子保持。因此对项的构造归纳，任一复合运算被送到搬运后的复合运算，运算之间的等式仍成立。这适用于<a class="pn-xlink" data-xlink="def.monoid-object" href="def.monoid-object.html" title="幺半群对象">幺半群</a>的乘法和单位、<a class="pn-xlink" data-xlink="def.group-object" href="def.group-object.html" title="群对象">群</a>的逆、<a class="pn-xlink" data-xlink="def.abelian-group-object" href="def.abelian-group-object.html" title="阿贝尔群对象">阿贝尔群</a>的交换律以及环的两种运算，也适用于作用、模和代数的多种对象之间的运算。保持运算的态射同样被送为保持运算的态射，恒等与复合由 <span class="mx">$F$</span> 保持。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.left-exact-criterion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.exact-functor.html">正合函子</a> <span class="plus">+</span> <a href="def.additive-functor.html">加法函子</a> <span class="plus">+</span> <a href="def.abelian-category.html">阿贝尔范畴</a> <span class="plus">+</span> <a href="prop.pre-abelian-finite-limits.html">预阿贝尔范畴的有限极限判据</a> <span class="plus">+</span> <a href="def.kernel-cokernel.html">核与余核</a> <span class="plus">+</span> <a href="prop.additive-iff-preserves-biproduct.html">加法函子的刻画</a> <span class="plus">+</span> <a href="prop.preserves-products-kernels.html">保有限积与等化子推出左正合</a> <span class="arrow">⟹</span> <a href="prop.left-exact-criterion.html">左正合性的判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">8 前提</span><a class="edge-perma" href="../proofs/imp.left-exact-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">用差的核表示等化子</div>
+<div data-conclusion="prop.left-exact-criterion"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是<a class="pn-xlink" data-xlink="def.abelian-category" href="def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 是<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>。则</p><p><span class="mx">$F$</span> <strong><a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">左正合</a></strong> <span class="mx">$\iff$</span> <span class="mx">$F$</span> <strong><a class="pn-xlink" data-xlink="def.additive-functor" href="def.additive-functor.html" title="加法函子">加法</a>，且把<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">左正合列</a>送到左正合列</strong></p><p>对偶地：<span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">右正合</a> <span class="mx">$\iff$</span> <span class="mx">$F$</span> 加法，且把<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">右正合列</a>送到右正合列。</p></div></div>
+  <div class="proof"><p><strong>必要性。</strong> 设 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">左正合</a>，即保持有限极限。源<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>是<a class="pn-xlink" data-xlink="def.abelian-category" href="def.abelian-category.html" title="阿贝尔范畴">阿贝尔范畴</a>，因而是预阿贝尔范畴，<a class="pn-xlink" data-xlink="prop.pre-abelian-finite-limits" href="prop.pre-abelian-finite-limits.html" title="预阿贝尔范畴的有限极限判据">具有所有有限极限</a>。特别地，<span class="mx">$F$</span> 保持<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">有限积</a>，包括空积。由<a class="pn-xlink" data-xlink="prop.additive-iff-preserves-biproduct" href="prop.additive-iff-preserves-biproduct.html" title="加法函子的刻画">加法函子的刻画</a>，<span class="mx">$F$</span> 是<a class="pn-xlink" data-xlink="def.additive-functor" href="def.additive-functor.html" title="加法函子">加法函子</a>，因而保持零对象和<a class="pn-xlink" data-xlink="def.pre-additive-category" href="def.pre-additive-category.html" title="预加法范畴">零态射</a>。</p><p>给定<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">左正合列</a> <span class="mx">$0\to A\xrightarrow{i}B\xrightarrow{g}C$</span>，<span class="mx">$i$</span> 是 <span class="mx">$g$</span> 与 <span class="mx">$0_{B,C}$</span> 的<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>。这个等化子是有限极限，所以 <span class="mx">$F(i)$</span> 是 <span class="mx">$F(g)$</span> 与 <span class="mx">$0_{F(B),F(C)}$</span> 的等化子，即 <span class="mx">$F(g)$</span> 的<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核</a>。故像列左正合。</p><p><strong>充分性。</strong> 设 <span class="mx">$F$</span> 加法且保持左正合列。于是 <span class="mx">$F$</span> 保持有限积。对任意态射 <span class="mx">$g$</span>，把它的<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">核箭头</a>接在 <span class="mx">$g$</span> 之前就得到左正合列，故 <span class="mx">$F$</span> 保持核。</p><p>对平行态射 <span class="mx">$u,v:X\to Y$</span>，有 <span class="mx">$ut=vt$</span> 当且仅当 <span class="mx">$(u-v)t=0$</span>。因此 <span class="mx">$u,v$</span> 的等化子就是 <span class="mx">$u-v$</span> 的核。由加法性，<span class="mx">$F(u-v)=F(u)-F(v)$</span>，所以这个核的像正是 <span class="mx">$F(u),F(v)$</span> 的等化子。<a class="pn-xlink" data-xlink="prop.preserves-products-kernels" href="prop.preserves-products-kernels.html" title="保有限积与等化子推出左正合">保持有限积与等化子</a>即可保持所有有限极限，故 <span class="mx">$F$</span> 左正合。</p><p><strong><a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">右正合</a>。</strong> 反范畴仍是阿贝尔范畴。<span class="mx">$F^{\mathrm{op}}$</span> 与 <span class="mx">$F$</span> 在对应的态射集上给出同一个映射，故两者的加法性等价。<span class="mx">$F^{\mathrm{op}}$</span> 保持有限极限等价于 <span class="mx">$F$</span> 保持有限余极限，而左正合列反向后正是<a class="pn-xlink" data-xlink="def.kernel-cokernel" href="def.kernel-cokernel.html" title="核与余核">右正合列</a>。对 <span class="mx">$F^{\mathrm{op}}$</span> 应用上面的判据即可。</p></div>
+  
+</li>
+<li class="edge" data-kind="implication" id="e-imp.preserves-products-kernels">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.limit-construction.html">极限的构造</a> <span class="plus">+</span> <a href="def.exact-functor.html">正合函子</a> <span class="arrow">⟹</span> <a href="prop.preserves-products-kernels.html">保有限积与等化子推出左正合</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.preserves-products-kernels.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把对象积与箭头积的等化锥送到像图</div>
+<div data-conclusion="prop.preserves-products-kernels"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$\mathcal C$</span> 有所有<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">有限积</a>（包括空积）与<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>。若<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a> <span class="mx">$F:\mathcal C\to\mathcal D$</span> 保持有限积与等化子，则它保持所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限极限</a>，即 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">左正合</a>。</p><p>对偶地，若 <span class="mx">$\mathcal C$</span> 有所有<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">有限余积</a>与<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">余等化子</a>，而 <span class="mx">$F$</span> 保持它们，则 <span class="mx">$F$</span> <a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">右正合</a>。</p></div></div>
+  <div class="proof"><p>给定<a class="pn-xlink" data-xlink="def.commutative-diagram" href="def.commutative-diagram.html" title="图（指标函子）">有限图</a> <span class="mx">$D:I\to\mathcal C$</span>，在源<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>取</p><div class="mx mx-d">$$P=\prod_i D(i),\qquad Q=\prod_{u:i\to j}D(j).$$</div><p>令 <span class="mx">$p,q:P\rightrightarrows Q$</span> 在 <span class="mx">$u$</span> 处的分量分别为 <span class="mx">$\pi_j$</span> 和 <span class="mx">$D(u)\pi_i$</span>。取<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a> <span class="mx">$e:L\to P$</span>，则由 <a class="pn-xlink" data-xlink="prop.limit-construction" href="prop.limit-construction.html" title="极限的构造">极限的构造</a> 的积与等化子构造，<span class="mx">$(L,(\pi_i e)_i)$</span> 是<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">极限锥</a>。</p><p>由保持性，<span class="mx">$F(P)$</span> 和 <span class="mx">$F(Q)$</span> 连同原投影的像分别是像图的对象积与箭头积。因 <span class="mx">$F$</span> 保复合，<span class="mx">$F(p),F(q)$</span> 在 <span class="mx">$u$</span> 处的分量正是 <span class="mx">$F(\pi_j)$</span> 与 <span class="mx">$F(D(u))F(\pi_i)$</span>。又 <span class="mx">$F(e)$</span> 是这对态射的等化子。对像图再用同一构造，得到极限锥 <span class="mx">$(F(L),(F(\pi_i e))_i)$</span>。其他极限锥与此构造的锥唯一<a class="pn-xlink" data-xlink="def.isomorphism" href="def.isomorphism.html" title="同构">同构</a>，<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>保持该同构。因而 <span class="mx">$F$</span> 保所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限极限</a>，即<a class="pn-xlink" data-xlink="def.exact-functor" href="def.exact-functor.html" title="正合函子">左正合</a>。</p><p>对偶情形中，<span class="mx">$F^{\mathrm{op}}:\mathcal C^{\mathrm{op}}\to\mathcal D^{\mathrm{op}}$</span> 保持<a class="pn-xlink" data-xlink="def.product" href="def.product.html" title="积 / 余积">有限积</a>与等化子，由已证结论它保所有有限极限，即 <span class="mx">$F$</span> 保所有<a class="pn-xlink" data-xlink="def.limit" href="def.limit.html" title="极限/余极限">有限余极限</a>。∎</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">21</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-yoneda-embedding">
+  <div class="edge-line"><span class="edge-head"><a href="prop.yoneda-embedding.html">米田嵌入</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保持已有极限意味着把极限锥送到<a class="pn-xlink" data-xlink="def.presheaf-cat" href="def.presheaf-cat.html" title="预层范畴">预层范畴</a>后仍为极限锥。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.finset-inclusion-no-left-adjoint.preserves-limit">
+  <div class="edge-line"><span class="edge-head"><a href="ex.finset-inclusion-no-left-adjoint.html">保极限却没有左伴随</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论的前半部分说 <span class="mx">$J$</span> 把已有的极限锥送到极限锥。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.abelianization-equalizer.preserves-limit">
+  <div class="edge-line"><span class="edge-head"><a href="ex.abelianization-equalizer.html">交换化不保等化子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>例子说明反射函子未必保持<a class="pn-xlink" data-xlink="def.equalizer" href="def.equalizer.html" title="等化子">等化子</a>这种有限极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-filtered-exact">
+  <div class="edge-line"><span class="edge-head"><a href="prop.filtered-exact.html">滤过余极限正合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>这里的正合性具体指取余极限的<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>保持有限极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-saft">
+  <div class="edge-line"><span class="edge-head"><a href="thm.saft.html">伴随函子定理</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保持所有小极限是判定给定<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>能否作为右伴随的条件。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.adjoint-limit-preserve">
+  <div class="edge-line"><span class="edge-head"><a href="thm.right-adjoint-preserves-limits.html">伴随保极限与余极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>像锥仍为极限锥正是保极限的含义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-representable-preserves-limits">
+  <div class="edge-line"><span class="edge-head"><a href="prop.representable-preserves-limits.html">可表函子保所有极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>可表<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>作用于极限锥后，所得集合锥仍须满足极限的泛性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-section-functor-limits">
+  <div class="edge-line"><span class="edge-head"><a href="cor.section-functor-limits.html">截面函子保小极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>极限比较是由锥的各个投影诱导的映射。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-finitely-presented">
+  <div class="edge-line"><span class="edge-head"><a href="def.finitely-presented.html">有限可表示对象</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从固定对象出发的可表<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>须保持原<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>中已有的小滤过余极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-preserves-fibered-products-mono">
+  <div class="edge-line"><span class="edge-head"><a href="prop.preserves-fibered-products-mono.html">保纤维积 ⟹ 保单态射</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保拉回把单态射的自身拉回方块送到拉回方块，对偶论证使用保推出。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-ab-limits-forgetful">
+  <div class="edge-line"><span class="edge-head"><a href="prop.ab-limits-forgetful.html">Ab(C) 的极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要验证<a class="pn-xlink" data-xlink="def.abelian-group" href="def.abelian-group.html" title="阿贝尔群">交换群</a>对象的极限锥忘掉结构后仍是底<a class="pn-xlink" data-xlink="def.category" href="def.category.html" title="范畴">范畴</a>的极限锥。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-in-condensation-sheaf">
+  <div class="edge-line"><span class="edge-head"><a href="prop.condensation-sheaf.html">凝聚态化的层条件与极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>第 2 条断言凝聚态化保持小极限。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-link.lcrit-res">
+  <div class="edge-line"><span class="edge-head"><a href="prop.left-exact-criterion.html">左正合性的判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左正合 = 保有限极限，用的是保极限那条定义。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.presheaf-limits-colimits.preserves-limit">
+  <div class="edge-line"><span class="edge-head"><a href="thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>求值<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>把<a class="pn-xlink" data-xlink="def.presheaf" href="def.presheaf.html" title="预层">预层</a>的极限锥与余极限余锥送到<a class="pn-xlink" data-xlink="def.category-of-sets" href="def.category-of-sets.html" title="集合范畴 Set">集合范畴</a>中的极限锥与余极限余锥。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-functor-preserves-monoid-objects">
+  <div class="edge-line"><span class="edge-head"><a href="prop.functor-preserves-monoid-objects.html">保有限积的函子作用于代数对象</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>有限离散图的极限包括空积，因而<a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>也保持定义单位元所用的终对象。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.settopab-preserve">
+  <div class="edge-line"><span class="edge-head"><a href="prop.set-top-ab-complete.html">Set、Top、Ab 的完备性</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较底集上的极限锥和余极限余锥。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.preserves-limit-to-coreflective-monoids-full">
+  <div class="edge-line"><span class="edge-head"><a href="prop.coreflective-monoids-full.html">幺半群对象的满含入</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>含入保持二元积与终对象，使原来的乘法和单位箭头在大范畴中仍能定义<a class="pn-xlink" data-xlink="def.monoid-object" href="def.monoid-object.html" title="幺半群对象">幺半群对象</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.localization-functor-exact-preserves-limit">
+  <div class="edge-line"><span class="edge-head"><a href="prop.localization-functor-exact.html">右分式局部化保有限极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>将原极限锥送到局部化后的极限锥。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.create-preserves">
+  <div class="edge-line"><span class="edge-head"><a href="prop.forgetful-preserves-limits.html">代数遗忘函子创建极限</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在底集上构造出的锥给出保极限的典范比较。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.exact-preslim">
+  <div class="edge-line"><span class="edge-head"><a href="def.exact-functor.html">正合函子</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>左正合要求保<strong>有限极限</strong>，右正合要求保<strong>有限余极限</strong>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.ppk-preslim">
+  <div class="edge-line"><span class="edge-head"><a href="prop.preserves-products-kernels.html">保有限积与等化子推出左正合</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>结论是「保<strong>所有有限极限</strong>」。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">4</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.isomorphism-to-preserves-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.isomorphism.html">同构</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要检验的是由原极限的投影诱导的典范比较态射可逆。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cone-to-preserves-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.cone.html">锥</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a>作用于锥顶与各锥腿后，所得锥要对变换后的图仍有极限的泛性质。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.preslim-limit">
+  <div class="edge-line"><span class="edge-head"><a href="def.limit.html">极限/余极限</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>检验的是图 <span class="mx">$D$</span> 的<strong>极限</strong>锥经 <span class="mx">$F$</span> 作用后是否仍为极限锥。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-def-dep.preslim-functor">
+  <div class="edge-line"><span class="edge-head"><a href="def.functor.html">函子</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>保极限是<strong><a class="pn-xlink" data-xlink="def.functor" href="def.functor.html" title="函子">函子</a></strong> <span class="mx">$F$</span> 的性质，<span class="mx">$F$</span> 同时作用于图和锥。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>Bernard Le Stum, An introduction to condensed mathematics (2025), Definition 1.4.4, pp. 26–27</li><li>Tom Leinster, Basic Category Theory (Cambridge University Press, 2014), Definition 5.3.1 and Example 5.3.2, pp. 136–137（用极限锥定义保持与反映，并给出反例）</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">26 个</span></h2><ul class="sibs"><li><a href="def.functor.html">函子</a><span class="lay">layer 7</span></li><li><a href="def.essentially-surjective.html">本质满</a><span class="lay">layer 8</span></li><li><a href="def.ff-faithful.html">忠实 / 满 / 全忠实</a><span class="lay">layer 8</span></li><li><a href="def.hom-functor.html">Hom 函子</a><span class="lay">layer 8</span></li><li><a href="def.natural-transformation.html">自然变换</a><span class="lay">layer 8</span></li><li><a href="prop.functor-preserves-iso.html">函子保同构</a><span class="lay">layer 8</span></li><li><a href="def.cat-equivalence.html">范畴等价</a><span class="lay">layer 9</span></li><li><a href="def.concrete-category.html">具体范畴</a><span class="lay">layer 9</span></li><li><a href="def.forgetful-functor.html">遗忘函子</a><span class="lay">layer 9</span></li><li><a href="def.functor-category.html">函子范畴</a><span class="lay">layer 9</span></li><li><a href="prop.fully-faithful-injective.html">全忠实函子本质单射</a><span class="lay">layer 9</span></li><li><a href="prop.fully-faithful-reflects-iso.html">全忠实函子反映同构</a><span class="lay">layer 9</span></li><li><a href="prop.forgetful-faithful-not-full.html">遗忘函子忠实但不满</a><span class="lay">layer 10</span></li><li><a href="prop.nat-iso-invariants.html">自然同构不改变函子的性质</a><span class="lay">layer 10</span></li><li><a href="prop.natural-composition.html">自然变换的复合与大小</a><span class="lay">layer 10</span></li><li><a href="thm.equivalence-criterion.html">等价函子的判据</a><span class="lay">layer 10</span></li><li><a href="prop.natural-iso-pointwise.html">自然变换的逐点可逆判据</a><span class="lay">layer 11</span></li><li><a href="def.exact-functor.html">正合函子</a><span class="lay">layer 14</span></li><li><a href="prop.preserves-fibered-products-mono.html">保纤维积 ⟹ 保单态射</a><span class="lay">layer 15</span></li><li><a href="prop.preserves-products-kernels.html">保有限积与等化子推出左正合</a><span class="lay">layer 15</span></li><li><a href="def.dual-functor.html">对偶函子</a><span class="lay">layer 17</span></li><li><a href="def.linear-hom-functor.html">向量空间的 Hom 函子</a><span class="lay">layer 17</span></li><li><a href="prop.exact-functor-short-exact.html">正合函子的短正合列判据</a><span class="lay">layer 19</span></li><li><a href="ex.determinant-natural.html">行列式的自然性</a><span class="lay">layer 26</span></li><li><a href="prop.finite-dual-equivalence.html">有限维向量空间的对偶等价</a><span class="lay">layer 27</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.preserves-limit">在星图里打开「保极限的函子」</a>　·　
+      <a href="../browse/cat.functor.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.preserves-limit.md">Markdown 原文</a>　·　
+      <a href="def.preserves-limit.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.preserves-limit</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>将双射的有序对交换两坐标 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单射 / 满射 / 双射 + 关系 ⟹ 双射与双侧逆。若 f 双射，对每个 b∈ B ，满射性给出 a 使 f(a)=b ，单射性保证 a 唯一。故逆关系是映射 g ，且 g(f(a))=a 、 f(g(b))=b 。这两个等式也说明 g 满且单。若 h 也是逆，则 h=h∘(f∘…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.bijection-inverse.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.rel.html#proofs">关系与函数</a><span class="sep">›</span><span aria-current="page">imp.bijection-inverse</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.bijection-inverse</code></p>
+  <h1>将双射的有序对交换两坐标</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> <span class="op">+</span> <a href="../nodes/def.rel.html">关系</a> <span class="op">⟹</span> <a href="../nodes/prop.bijection-inverse.html">双射与双侧逆</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> <span class="an-en" lang="en">Injective, surjective, bijective</span> <code>def.bijection</code>
+  <div class="an-stm"><p>设 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$f:A\to B$</span></a>。若 <span class="mx">$f(a)=f(a')$</span> 总能推出 <span class="mx">$a=a'$</span>，称 <span class="mx">$f$</span> 是<strong>单射</strong>。若对每个 <span class="mx">$b\in B$</span> 都存在 <span class="mx">$a\in A$</span> 使 <span class="mx">$f(a)=b$</span>，称它是<strong>满射</strong>。同时满足两条称为<strong>双射</strong>。</p><p>若 <span class="mx">$g:B\to A$</span> 满足 <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射"><span class="mx">$g\circ f=\operatorname{id}_A$</span></a> 和 <span class="mx">$f\circ g=\operatorname{id}_B$</span>，称 <span class="mx">$g$</span> 是 <span class="mx">$f$</span> 的<strong>双侧逆</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.rel.html">关系</a> <span class="an-en" lang="en">Binary relation</span> <code>def.rel</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span>、<span class="mx">$B$</span> 是集合。</p><p><strong>关系</strong> <span class="mx">$R$</span> 由<a class="pn-xlink" data-xlink="def.pair" href="../nodes/def.pair.html" title="有序对">有序对</a>组成；<a class="pn-xlink" data-xlink="def.cartesian-product" href="../nodes/def.cartesian-product.html" title="笛卡尔积"><span class="mx">$R \subseteq A \times B$</span></a> 表示 <span class="mx">$R$</span> 是 <span class="mx">$A$</span> 到 <span class="mx">$B$</span> 的关系。</p><ul><li><strong>定义域</strong> <span class="mx">$\operatorname{dom} R = \{ a : \exists b (a, b) \in R \}$</span>；</li><li><strong>值域</strong> <span class="mx">$\operatorname{ran} R = \{ b : \exists a (a, b) \in R \}$</span>；</li><li><strong>逆</strong> <span class="mx">$R^{-1} = \{ (b, a) : (a, b) \in R \}$</span>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.bijection-inverse.html">双射与双侧逆</a> <span class="an-en" lang="en">Bijections and two-sided inverses</span> <code>prop.bijection-inverse</code>
+  <div class="an-stm"><div data-conclusion="prop.bijection-inverse"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.html" title="映射">映射</a> <span class="mx">$f:A\to B$</span> 为<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双射</a>当且仅当它有<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双侧逆</a>。这时逆映射唯一，等于<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">逆关系</a> <span class="mx">$f^{-1}$</span>，并且也是双射。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.bijection-inverse"><strong>Conclusion</strong><div lang="en"><p>A <a class="pn-xlink" data-xlink="def.function" href="../nodes/def.function.en.html" title="mapping">map</a> <span class="mx">$f:A\to B$</span> is <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">bijective</a> if and only if it has a <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">two-sided inverse</a>. That inverse is unique, equals the <a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.en.html" title="binary relation">inverse relation</a> <span class="mx">$f^{-1}$</span>, and is itself bijective.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Exchange the two coordinates of the ordered pairs of a bijection</h3><div class="proof" lang="en"><p>If <span class="mx">$f$</span> is <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">bijective</a>, for each <span class="mx">$b\in B$</span>, <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">surjectivity</a> provides <span class="mx">$a$</span> such that <span class="mx">$f(a)=b$</span>, and <a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.en.html" title="injective, surjective, bijective">injectivity</a> ensures that <span class="mx">$a$</span> is unique. Thus the <a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.en.html" title="binary relation">inverse relation</a> is a map <span class="mx">$g$</span>, and <span class="mx">$g(f(a))=a$</span>, <span class="mx">$f(g(b))=b$</span>. These two equations also show that <span class="mx">$g$</span> is surjective and injective. If <span class="mx">$h$</span> is another inverse, then <span class="mx">$h=h\circ(f\circ g)=(h\circ f)\circ g=g$</span>.</p><p>Conversely, if there is a two-sided inverse <span class="mx">$g$</span>, then the equality <span class="mx">$f(a)=f(a')$</span> yields, upon applying <span class="mx">$g$</span> to both sides, <span class="mx">$a=a'$</span>, and every <span class="mx">$b=f(g(b))$</span> has a preimage.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$f$</span> 双射，对每个 <span class="mx">$b\in B$</span>，<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">满射性</a>给出 <span class="mx">$a$</span> 使 <span class="mx">$f(a)=b$</span>，<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">单射性</a>保证 <span class="mx">$a$</span> 唯一。故<a class="pn-xlink" data-xlink="def.rel" href="../nodes/def.rel.html" title="关系">逆关系</a>是映射 <span class="mx">$g$</span>，且 <span class="mx">$g(f(a))=a$</span>、<span class="mx">$f(g(b))=b$</span>。这两个等式也说明 <span class="mx">$g$</span> 满且单。若 <span class="mx">$h$</span> 也是逆，则 <span class="mx">$h=h\circ(f\circ g)=(h\circ f)\circ g=g$</span>。</p><p>反之，若有<a class="pn-xlink" data-xlink="def.bijection" href="../nodes/def.bijection.html" title="单射 / 满射 / 双射">双侧逆</a> <span class="mx">$g$</span>，在 <span class="mx">$f(a)=f(a')$</span> 两边作用 <span class="mx">$g$</span> 得 <span class="mx">$a=a'$</span>，而每个 <span class="mx">$b=f(g(b))$</span> 都有原像。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bijection-inverse">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.bijection-inverse.html#e-imp.bijection-inverse">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.rel.html#proofs">关系与函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bijection-inverse.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

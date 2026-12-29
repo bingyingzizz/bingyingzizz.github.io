@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在分割中插点并拼接两侧的分割 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有界变差函数 ⟹ 全变差的区间可加性。若 a=b ，等式按零长度区间约定成立。以下设 a&lt;b 。任取以 b 为终点的分割，插入 a ；若 a 位于首点之前，就把它补在最前面。三角不等式保证变差和不减。所得两段之和至多为 TF(a)+Var[a,b](F) ，其中左段无增量时按零计算…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.variation-additive.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">imp.variation-additive</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.variation-additive</code></p>
+  <h1>在分割中插点并拼接两侧的分割</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bounded-variation.html">有界变差函数</a> <span class="op">⟹</span> <a href="../nodes/prop.variation-additive.html">全变差的区间可加性</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bounded-variation.html">有界变差函数</a> <span class="an-en" lang="en">Bounded variation</span> <code>def.bounded-variation</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathbb{R} \to \mathbb{C}$</span>。定义它的<strong>全变差函数</strong></p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.variation-additive.html">全变差的区间可加性</a> <span class="an-en" lang="en">Additivity of total variation over adjacent intervals</span> <code>prop.variation-additive</code>
+  <div class="an-stm"><div data-conclusion="prop.variation-additive"><div lang="zh-CN"><p>设 <span class="mx">$F:\mathbb R\to\mathbb C$</span>，<span class="mx">$a\le b$</span> 为有限<a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.html" title="实数系 ℝ">实数</a>。则 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(b)=T_F(a)+\operatorname{Var}_{[a,b]}(F)$</span></a>，特别地 <span class="mx">$T_F$</span> 非减。若 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(a)&lt;\infty$</span></a>，区间变差等于 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(b)-T_F(a)$</span></a>；若 <span class="mx">$T_F(a)=+\infty$</span>，则右侧成为无意义的无穷减无穷。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.variation-additive"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$F:\mathbb R\to\mathbb C$</span>, with <span class="mx">$a\le b$</span> finite <a class="pn-xlink" data-xlink="def.real" href="../nodes/def.real.en.html" title="real numbers">real numbers</a>. Then <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F(b)=T_F(a)+\operatorname{Var}_{[a,b]}(F)$</span></a>; in particular, <span class="mx">$T_F$</span> is nondecreasing. If <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F(a)&lt;\infty$</span></a>, the <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation">interval variation</a> equals <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F(b)-T_F(a)$</span></a>. If <span class="mx">$T_F(a)=+\infty$</span>, the difference on the right is the undefined quantity infinity minus infinity.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Insert a point and concatenate partitions on either side</h3><div class="proof" lang="en"><p>If <span class="mx">$a=b$</span>, the identity follows from the zero-length <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.en.html" title="interval">interval</a> convention. Now suppose <span class="mx">$a&lt;b$</span>. For any <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation">partition</a> ending at <span class="mx">$b$</span>, insert <span class="mx">$a$</span>; if <span class="mx">$a$</span> precedes the first point, prepend it. The triangle inequality ensures the variation sum does not decrease. The two resulting contributions sum to at most <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.en.html" title="bounded variation"><span class="mx">$T_F(a)+\operatorname{Var}_{[a,b]}(F)$</span></a>, where the left sum is deemed zero if there are no increments. Conversely, concatenating any partition ending at <span class="mx">$a$</span> with any partition of <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.en.html" title="interval"><span class="mx">$[a,b]$</span></a> gives a partition ending at <span class="mx">$b$</span>, and its variation sum is exactly the sum of the two contributions. Taking the <a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.en.html" title="least upper bound">suprema</a> separately gives the reverse inequality, even if either term is infinite.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$a=b$</span>，等式按零长度区间约定成立。以下设 <span class="mx">$a&lt;b$</span>。任取以 <span class="mx">$b$</span> 为终点的分割，插入 <span class="mx">$a$</span>；若 <span class="mx">$a$</span> 位于首点之前，就把它补在最前面。三角不等式保证变差和不减。所得两段之和至多为 <a class="pn-xlink" data-xlink="def.bounded-variation" href="../nodes/def.bounded-variation.html" title="有界变差函数"><span class="mx">$T_F(a)+\operatorname{Var}_{[a,b]}(F)$</span></a>，其中左段无增量时按零计算。反之，任一以 <span class="mx">$a$</span> 结尾的分割与任一 <a class="pn-xlink" data-xlink="def.interval" href="../nodes/def.interval.html" title="区间"><span class="mx">$[a,b]$</span></a> 的分割拼接，都给出以 <span class="mx">$b$</span> 结尾的分割，变差和恰为两段之和。分别取<a class="pn-xlink" data-xlink="def.bound" href="../nodes/def.bound.html" title="界与确界">上确界</a>即得反向不等式，即使其中一项无穷也成立。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.variation-additive">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.variation-additive.html#e-imp.variation-additive">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.variation-additive.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

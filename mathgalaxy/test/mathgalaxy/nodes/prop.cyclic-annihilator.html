@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>循环子空间的基与向量零化理想（Bases of cyclic subspaces and annihilator ideals of vectors） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 v 属于有限维线性算子 T 的定义空间。循环子空间 K[T]v 是包含 v 的最小不变子空间。理想 Iv={f:f(T)v=0} 有唯一首一生成元 μv 。令 m=degμv ，则 v,Tv,…,T^m-1v 是循环子空间的基，并有 K[x] 模同构 K[x]/(μv)≅ K[T]v, [f]↦ f(T)v.… · English: Bases of cyclic subspaces and annihilator ideals of vectors">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.cyclic-annihilator.html">
+<link rel="alternate" type="text/markdown" href="prop.cyclic-annihilator.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="prop.cyclic-annihilator.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="prop.cyclic-annihilator.en.html">
+<link rel="alternate" hreflang="zh-CN" href="prop.cyclic-annihilator.html">
+<link rel="alternate" hreflang="x-default" href="prop.cyclic-annihilator.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="循环子空间的基与向量零化理想（Bases of cyclic subspaces and annihilator ideals of vectors） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 v 属于有限维线性算子 T 的定义空间。循环子空间 K[T]v 是包含 v 的最小不变子空间。理想 Iv={f:f(T)v=0} 有唯一首一生成元 μv 。令 m=degμv ，则 v,Tv,…,T^m-1v 是循环子空间的基，并有 K[x] 模同构 K[x]/(μv)≅ K[T]v, [f]↦ f(T)v.… · English: Bases of cyclic subspaces and annihilator ideals of vectors">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.cyclic-annihilator.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.cyclic-annihilator.html#concept","name":"循环子空间的基与向量零化理想","alternateName":"Bases of cyclic subspaces and annihilator ideals of vectors","description":"设 v 属于有限维线性算子 T 的定义空间。循环子空间 K[T]v 是包含 v 的最小不变子空间。理想 Iv={f:f(T)v=0} 有唯一首一生成元 μv 。令 m=degμv ，则 v,Tv,…,T^m-1v 是循环子空间的基，并有 K[x] 模同构 K[x]/(μv)≅ K[T]v, [f]↦ f(T)v.…","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.cyclic-annihilator.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"keywords":"线性代数, 循环子空间的基与向量零化理想"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"循环子空间的基与向量零化理想","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/prop.cyclic-annihilator.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">循环子空间的基与向量零化理想</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="prop.cyclic-annihilator.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>循环子空间的基与向量零化理想<span class="en" lang="en">Bases of cyclic subspaces and annihilator ideals of vectors</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=prop.cyclic-annihilator">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="prop.cyclic-annihilator.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    
+    <ul class="facts"><li>命题</li><li>依赖深度 layer 30</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
+    <p class="idline"><code>prop.cyclic-annihilator</code> · 线性代数 · 循环子空间的基与向量零化理想</p>
+    
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$v$</span> 属于有限维线性算子 <span class="mx">$T$</span> 的定义空间。<a class="pn-xlink" data-xlink="def.cyclic-subspace" href="def.cyclic-subspace.html" title="循环子空间">循环子空间</a> <span class="mx">$K[T]v$</span> 是包含 <span class="mx">$v$</span> 的最小<a class="pn-xlink" data-xlink="def.invariant-subspace" href="def.invariant-subspace.html" title="不变子空间">不变子空间</a>。<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$I_v=\{f:f(T)v=0\}$</span> 有唯一首一生成元 <span class="mx">$\mu_v$</span>。令 <span class="mx">$m=\deg\mu_v$</span>，则 <span class="mx">$v,Tv,\ldots,T^{m-1}v$</span> 是循环子空间的基，并有 <span class="mx">$K[x]$</span> <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同构</a></p><div class="mx mx-d">$$K[x]/(\mu_v)\cong K[T]v,\qquad [f]\mapsto f(T)v.$$</div><p>这里 <span class="mx">$x$</span> 按 <span class="mx">$T$</span> 作用。</p>
+  </section>
+
+  <section class="sec"><h2>所属主题</h2><a href="def.cyclic-subspace.html">循环子空间</a></section>
+
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$v$</span> be a vector in the finite-dimensional space on which the linear operator <span class="mx">$T$</span> acts. The <a class="pn-xlink" data-xlink="def.cyclic-subspace" href="def.cyclic-subspace.en.html" title="Cyclic subspace">cyclic subspace</a> <span class="mx">$K[T]v$</span> is the smallest <a class="pn-xlink" data-xlink="def.invariant-subspace" href="def.invariant-subspace.en.html" title="invariant subspace">invariant subspace</a> containing <span class="mx">$v$</span>. The <a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.en.html" title="ideal">ideal</a> <span class="mx">$I_v=\{f:f(T)v=0\}$</span> has a unique monic generator <span class="mx">$\mu_v$</span>. Set <span class="mx">$m=\deg\mu_v$</span>. Then <span class="mx">$v,Tv,\ldots,T^{m-1}v$</span> form a basis of the cyclic subspace, and there is an <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.en.html" title="module hom">isomorphism</a> of <span class="mx">$K[x]$</span>-modules</p><div class="mx mx-d">$$K[x]/(\mu_v)\cong K[T]v,\qquad [f]\mapsto f(T)v.$$</div><p>Here <span class="mx">$x$</span> acts by <span class="mx">$T$</span>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.cyclic-criterion">
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="plus">+</span> <a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a> <span class="plus">+</span> <a href="thm.rational-canonical-form.html">有理标准形</a> <span class="plus">+</span> <a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a> <span class="arrow">⟹</span> <a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/imp.cyclic-criterion.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">比较循环子空间的维数与最大不变因子的次数</div>
+<div data-conclusion="cor.cyclic-criterion"><strong>结论</strong><div lang="zh-CN"><p>有限维算子 <span class="mx">$T$</span> 存在<a class="pn-xlink" data-xlink="def.cyclic-subspace" href="def.cyclic-subspace.html" title="循环子空间">循环向量</a>当且仅当 <span class="mx" data-mg-linked-tex="\href{def.minimal-poly.html}{\mu_T}=\href{def.char-poly.html}{\chi_T}" data-mg-part-links="[{&quot;href&quot;:&quot;def.minimal-poly.html&quot;,&quot;target&quot;:&quot;def.minimal-poly&quot;},{&quot;href&quot;:&quot;def.char-poly.html&quot;,&quot;target&quot;:&quot;def.char-poly&quot;}]">$\mu_T=\chi_T$</span>。</p></div></div>
+  <div class="proof"><p>零维取零向量，两多项式均为一。设维数为 <span class="mx">$n&gt;0$</span>。选基得 <span class="mx">$T$</span> 的矩阵 <span class="mx">$A$</span>，则 <span class="mx">$\chi_T=\chi_A$</span>。由于<a class="pn-xlink" data-xlink="thm.matrix-linear-map" href="thm.matrix-linear-map.html" title="线性映射 ⟷ 矩阵">复合对应矩阵乘法</a>，<span class="mx">$f(T)$</span> 对应 <span class="mx">$f(A)$</span>，故 <span class="mx">$\mu_T=\mu_A$</span>。若 <span class="mx">$v$</span> 是<a class="pn-xlink" data-xlink="def.cyclic-subspace" href="def.cyclic-subspace.html" title="循环子空间">循环向量</a>，由<a class="pn-xlink" data-xlink="prop.cyclic-annihilator" href="prop.cyclic-annihilator.html" title="循环子空间的基与向量零化理想">循环子空间的基定理</a>，<span class="mx">$\deg\mu_v=n$</span>。算子的<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>属于 <span class="mx">$I_v$</span>，故其次数至少为 <span class="mx">$n$</span>。由<a class="pn-xlink" data-xlink="prop.invariant-factor-polynomials" href="prop.invariant-factor-polynomials.html" title="从不变因子读出特征多项式和极小多项式">不变因子的多项式公式</a>，最后一个因子次数已达 <span class="mx">$n$</span>，而所有因子的次数之和为 <span class="mx">$n$</span>，所以只有这一个因子，两多项式相等。</p><p>反之若两者相等，由同一公式，整除链中只有一个非常数因子。<a class="pn-xlink" data-xlink="thm.rational-canonical-form" href="thm.rational-canonical-form.html" title="有理标准形">有理标准形</a>于是只有一个<a class="pn-xlink" data-xlink="def.companion-matrix" href="def.companion-matrix.html" title="友矩阵">友矩阵</a>块。记该块为 <span class="mx">$C$</span>，写 <span class="mx">$A=PCP^{-1}$</span>。由<a class="pn-xlink" data-xlink="prop.companion-cyclic" href="prop.companion-cyclic.html" title="友矩阵的循环向量与两个多项式">友矩阵的循环性</a>，<span class="mx">$e_1$</span> 的各次像张成整个坐标空间。因 <span class="mx">$A^jPe_1=PC^je_1$</span>，坐标为 <span class="mx">$Pe_1$</span> 的向量就是 <span class="mx">$T$</span> 的循环向量。</p></div>
+  
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">推出 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge" data-kind="implication" id="e-imp.cyclic-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="prop.monic-ideal-generator.html">多项式理想的唯一首一生成元</a>、<a href="thm.division-algorithm.html">带余除法</a>、<a href="thm.first-iso-module.html">模的第一同构定理</a>、<a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a> <span class="arrow">⟹</span> 本页</span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/imp.cyclic-annihilator.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-title">把多项式作用在固定向量上</div>
+<div data-conclusion="prop.cyclic-annihilator"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$v$</span> 属于有限维线性算子 <span class="mx">$T$</span> 的定义空间。<a class="pn-xlink" data-xlink="def.cyclic-subspace" href="def.cyclic-subspace.html" title="循环子空间">循环子空间</a> <span class="mx">$K[T]v$</span> 是包含 <span class="mx">$v$</span> 的最小<a class="pn-xlink" data-xlink="def.invariant-subspace" href="def.invariant-subspace.html" title="不变子空间">不变子空间</a>。<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a> <span class="mx">$I_v=\{f:f(T)v=0\}$</span> 有唯一首一生成元 <span class="mx">$\mu_v$</span>。令 <span class="mx">$m=\deg\mu_v$</span>，则 <span class="mx">$v,Tv,\ldots,T^{m-1}v$</span> 是循环子空间的基，并有 <span class="mx">$K[x]$</span> <a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同构</a></p><div class="mx mx-d">$$K[x]/(\mu_v)\cong K[T]v,\qquad [f]\mapsto f(T)v.$$</div><p>这里 <span class="mx">$x$</span> 按 <span class="mx">$T$</span> 作用。</p></div></div>
+  <div class="proof"><p><a class="pn-xlink" data-xlink="def.cyclic-subspace" href="def.cyclic-subspace.html" title="循环子空间">循环子空间</a>对 <span class="mx">$T$</span> 不变，而包含 <span class="mx">$v$</span> 的<a class="pn-xlink" data-xlink="def.invariant-subspace" href="def.invariant-subspace.html" title="不变子空间">不变子空间</a>必包含每个 <span class="mx">$T^jv$</span>，故它最小。由 <span class="mx">$(fg)(T)=f(T)g(T)$</span>，映射 <span class="mx">$f\mapsto f(T)v$</span> 是<a class="pn-xlink" data-xlink="def.module-hom" href="def.module-hom.html" title="模同态">模同态</a>，<a class="pn-xlink" data-xlink="def.module-image" href="def.module-image.html" title="模同态的像">像为</a>循环子空间，<a class="pn-xlink" data-xlink="def.module-kernel" href="def.module-kernel.html" title="模同态的核">核</a>为 <span class="mx">$I_v$</span>。算子的<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>也消去 <span class="mx">$v$</span>，所以此核非零。由<a class="pn-xlink" data-xlink="prop.monic-ideal-generator" href="prop.monic-ideal-generator.html" title="多项式理想的唯一首一生成元">首一生成元定理</a>和<a class="pn-xlink" data-xlink="thm.first-iso-module" href="thm.first-iso-module.html" title="模的第一同构定理">模的第一同构定理</a>得到所述同构。</p><p>用<a class="pn-xlink" data-xlink="thm.division-algorithm" href="thm.division-algorithm.html" title="带余除法">带余除法</a>，每个陪集都由唯一的次数低于 <span class="mx">$m$</span> 的余式代表，故 <span class="mx">$1,x,\ldots,x^{m-1}$</span> 的像是一组基。将其送过同构便得到所求基。若 <span class="mx">$v=0$</span>，则 <span class="mx">$\mu_v=1$</span>，<a class="pn-xlink" data-xlink="def.quotient-module" href="def.quotient-module.html" title="商模">商模</a>为零，所列的是空基。</p></div>
+  
+</li></ul>
+<h3 class="kind-h">定义引用 <span class="n">7</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.module-hom-for-prop-cyclic-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-hom.html">模同态</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>多项式商环到<a class="pn-xlink" data-xlink="def.cyclic-subspace" href="def.cyclic-subspace.html" title="循环子空间">循环子空间</a>的对应是多项式环上的模同构。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-kernel-for-prop-cyclic-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-kernel.html">模同态的核</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>多项式作用在给定向量上得到零向量的条件定义零化<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.module-image-for-prop-cyclic-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="def.module-image.html">模同态的像</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>多项式作用映射的像是给定向量生成的<a class="pn-xlink" data-xlink="def.cyclic-subspace" href="def.cyclic-subspace.html" title="循环子空间">循环子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.quotient-module-for-cyclic-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="def.quotient-module.html">商模</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>模去向量的零化<a class="pn-xlink" data-xlink="def.ideal" href="def.ideal.html" title="理想">理想</a>便得到<a class="pn-xlink" data-xlink="def.cyclic-subspace" href="def.cyclic-subspace.html" title="循环子空间">循环子空间</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.ideal-for-cyclic-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="def.ideal.html">理想</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>收集所有代入算子后杀死指定向量的多项式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.invariant-subspace-for-cyclic-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="def.invariant-subspace.html">不变子空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>在包含给定向量的<a class="pn-xlink" data-xlink="def.invariant-subspace" href="def.invariant-subspace.html" title="不变子空间">不变子空间</a>中取最小者。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.cyclic-subspace-for-cyclic-annihilator">
+  <div class="edge-line"><span class="edge-head"><a href="def.cyclic-subspace.html">循环子空间</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>由向量的逐次像构造基。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>MATH 6140, University of Colorado Boulder, Spring 2025, PID2, Rational canonical form</li><li>Hoffman and Kunze, Linear Algebra, 2nd ed., §§7.1–7.2</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.trace.html">迹</a><span class="lay">layer 9</span></li><li><a href="def.companion-matrix.html">友矩阵</a><span class="lay">layer 10</span></li><li><a href="def.cyclic-subspace.html">循环子空间</a><span class="lay">layer 10</span></li><li><a href="def.eigenvalue.html">特征值与特征向量</a><span class="lay">layer 10</span></li><li><a href="def.jordan-block.html">Jordan 块</a><span class="lay">layer 10</span></li><li><a href="def.minimal-poly.html">极小多项式</a><span class="lay">layer 10</span></li><li><a href="def.nilpotent.html">幂零</a><span class="lay">layer 10</span></li><li><a href="def.char-poly.html">特征多项式</a><span class="lay">layer 11</span></li><li><a href="def.invariant-subspace.html">不变子空间</a><span class="lay">layer 11</span></li><li><a href="def.similarity.html">相似</a><span class="lay">layer 11</span></li><li><a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a><span class="lay">layer 11</span></li><li><a href="def.eigenspace.html">特征子空间</a><span class="lay">layer 12</span></li><li><a href="def.invariant-factor.html">Smith 标准形与不变因子</a><span class="lay">layer 12</span></li><li><a href="prop.eigenline.html">特征向量与不变直线</a><span class="lay">layer 12</span></li><li><a href="def.diagonalizable.html">可对角化</a><span class="lay">layer 13</span></li><li><a href="def.elementary-divisor.html">初等因子（矩阵）</a><span class="lay">layer 13</span></li><li><a href="def.generalized-eigenvector.html">广义特征向量</a><span class="lay">layer 13</span></li><li><a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a><span class="lay">layer 21</span></li><li><a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a><span class="lay">layer 21</span></li><li><a href="thm.cayley-hamilton.html">Cayley–Hamilton 定理</a><span class="lay">layer 22</span></li><li><a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a><span class="lay">layer 23</span></li><li><a href="cor.pid-elementary-divisor-form.html">PID 上有限生成模的初等因子形式</a><span class="lay">layer 24</span></li><li><a href="prop.char-poly-basic.html">特征多项式的系数与根</a><span class="lay">layer 28</span></li><li><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a><span class="lay">layer 29</span></li><li><a href="prop.operator-presentation.html">算子模的表示矩阵与不变因子</a><span class="lay">layer 29</span></li><li><a href="prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a><span class="lay">layer 30</span></li><li><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a><span class="lay">layer 30</span></li><li><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a><span class="lay">layer 30</span></li><li><a href="prop.similar-minimal.html">相似矩阵有相同的极小多项式</a><span class="lay">layer 30</span></li><li><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a><span class="lay">layer 30</span></li><li><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a><span class="lay">layer 31</span></li><li><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a><span class="lay">layer 31</span></li><li><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a><span class="lay">layer 31</span></li><li><a href="prop.trace-contraction.html">一上一下两个指标的缩并与迹</a><span class="lay">layer 31</span></li><li><a href="thm.diagonalizable.html">可对角化判据</a><span class="lay">layer 31</span></li><li><a href="thm.primary-decomposition.html">根子空间分解</a><span class="lay">layer 32</span></li><li><a href="thm.rational-canonical-form.html">有理标准形</a><span class="lay">layer 32</span></li><li><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a><span class="lay">layer 33</span></li><li><a href="thm.jordan-canonical-form.html">Jordan 标准形</a><span class="lay">layer 33</span></li><li><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a><span class="lay">layer 34</span></li><li><a href="cor.jordan-uniqueness.html">Jordan 型的唯一性</a><span class="lay">layer 34</span></li><li><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=prop.cyclic-annihilator">在星图里打开「循环子空间的基与向量零化理想」</a>　·　
+      <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="prop.cyclic-annihilator.md">Markdown 原文</a>　·　
+      <a href="prop.cyclic-annihilator.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>prop.cyclic-annihilator</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

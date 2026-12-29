@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>应用商环判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：素理想与极大理想 + 域是整环 ⟹ 极大理想是素理想。若 M 是极大理想，它按定义是真理想。由极大理想的商环判据，商环 A/M 是域。每个域都是整环，故 A/M 是整环。再由商环判据， M 是素理想。">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.maximal-prime.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.structures.html#proofs">代数结构</a><span class="sep">›</span><span aria-current="page">imp.maximal-prime</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.maximal-prime</code></p>
+  <h1>应用商环判据</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.prime-ideal.html">素理想与极大理想</a> <span class="op">+</span> <a href="../nodes/prop.field-domain.html">域是整环</a> <span class="op">⟹</span> <a href="../nodes/prop.maximal-prime.html">极大理想是素理想</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.prime-ideal.html">素理想与极大理想</a> <span class="an-en" lang="en">Prime and Maximal Ideals</span> <code>prop.prime-ideal</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是<a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺交换环</a>，<span class="mx">$P,M$</span> 是 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">真理想</a>。</p><p>素理想与极大理想的定义分别见 <a class="pn-xlink" data-xlink="def.prime-ideal" href="../nodes/def.prime-ideal.html" title="素理想">素理想</a>、<a class="pn-xlink" data-xlink="def.maximal-ideal" href="../nodes/def.maximal-ideal.html" title="极大理想">极大理想</a>。</p><p><strong>(i)</strong> <span class="mx">$P$</span> 是<a class="pn-xlink" data-xlink="def.prime-ideal" href="../nodes/def.prime-ideal.html" title="素理想">素理想</a> <span class="mx">$\iff$</span> <a class="pn-xlink" data-xlink="def.quotient-ring" href="../nodes/def.quotient-ring.html" title="商环"><span class="mx">$A/P$</span></a> 是<strong><a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a></strong>。</p><p><strong>(ii)</strong> <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.maximal-ideal" href="../nodes/def.maximal-ideal.html" title="极大理想">极大理想</a> <span class="mx">$\iff$</span> <a class="pn-xlink" data-xlink="def.quotient-ring" href="../nodes/def.quotient-ring.html" title="商环"><span class="mx">$A/M$</span></a> 是<strong>域</strong>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.field-domain.html">域是整环</a> <span class="an-en" lang="en">Every field is an integral domain</span> <code>prop.field-domain</code>
+  <div class="an-stm"><p>每个<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>都是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>。特别地，域中非零元的乘积仍非零。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.maximal-prime.html">极大理想是素理想</a> <span class="an-en" lang="en">Maximal ideals are prime</span> <code>prop.maximal-prime</code>
+  <div class="an-stm"><div data-conclusion="prop.maximal-prime"><div lang="zh-CN"><p><a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.html" title="环">含幺交换环</a>的每个<a class="pn-xlink" data-xlink="def.maximal-ideal" href="../nodes/def.maximal-ideal.html" title="极大理想">极大理想</a>都是<a class="pn-xlink" data-xlink="def.prime-ideal" href="../nodes/def.prime-ideal.html" title="素理想">素理想</a>。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.maximal-prime"><strong>Conclusion</strong><div lang="en"><p>Every <a class="pn-xlink" data-xlink="def.maximal-ideal" href="../nodes/def.maximal-ideal.en.html" title="maximal ideal">maximal ideal</a> of a <a class="pn-xlink" data-xlink="def.ring" href="../nodes/def.ring.en.html" title="ring">unital commutative ring</a> is <a class="pn-xlink" data-xlink="def.prime-ideal" href="../nodes/def.prime-ideal.en.html" title="prime ideal">prime</a>.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>Apply the quotient-ring characterizations</h3><div class="proof" lang="en"><p>If <span class="mx">$M$</span> is a <a class="pn-xlink" data-xlink="def.maximal-ideal" href="../nodes/def.maximal-ideal.en.html" title="maximal ideal">maximal ideal</a>, it is proper by definition. By the quotient-ring characterization of maximal ideals, the <a class="pn-xlink" data-xlink="def.quotient-ring" href="../nodes/def.quotient-ring.en.html" title="quotient ring">quotient ring</a> <span class="mx">$A/M$</span> is a <a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.en.html" title="field">field</a>. <a class="pn-xlink" data-xlink="prop.field-domain" href="../nodes/prop.field-domain.en.html" title="Every field is an integral domain">Every field is an integral domain</a>, so <span class="mx">$A/M$</span> is an <a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.en.html" title="integral domain">integral domain</a>. The quotient-ring characterization then implies that <span class="mx">$M$</span> is a <a class="pn-xlink" data-xlink="def.prime-ideal" href="../nodes/def.prime-ideal.en.html" title="prime ideal">prime ideal</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.maximal-ideal" href="../nodes/def.maximal-ideal.html" title="极大理想">极大理想</a>，它按定义是<a class="pn-xlink" data-xlink="def.ideal" href="../nodes/def.ideal.html" title="理想">真理想</a>。由极大理想的<a class="pn-xlink" data-xlink="prop.prime-ideal" href="../nodes/prop.prime-ideal.html" title="素理想与极大理想">商环判据</a>，<a class="pn-xlink" data-xlink="def.quotient-ring" href="../nodes/def.quotient-ring.html" title="商环">商环</a> <span class="mx">$A/M$</span> 是<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>。<a class="pn-xlink" data-xlink="prop.field-domain" href="../nodes/prop.field-domain.html" title="域是整环">每个域都是整环</a>，故 <span class="mx">$A/M$</span> 是<a class="pn-xlink" data-xlink="def.int-domain" href="../nodes/def.int-domain.html" title="整环">整环</a>。再由商环判据，<span class="mx">$M$</span> 是<a class="pn-xlink" data-xlink="def.prime-ideal" href="../nodes/def.prime-ideal.html" title="素理想">素理想</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.maximal-prime">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.maximal-prime.html#e-imp.maximal-prime">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.structures.html#proofs">代数结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.maximal-prime.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

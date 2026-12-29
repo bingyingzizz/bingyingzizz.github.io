@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>非零平方的两个原像互为相反数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：剩余类环的域判据 ⟹ 模奇素数的二次剩余计数。由 prop.zmodn-field，模 p 的剩余类构成域。若两个非零元素 u,v 满足 u^2=v^2 ，则 (u-v)(u+v)=0 ，故 u=v 或 u=-v 。反之这两种情况都给出同一平方。 p 为奇素数且 u 非零，故 u≠…">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.quadratic-residue-count.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.quadratic.html#proofs">二次剩余与原根</a><span class="sep">›</span><span aria-current="page">imp.quadratic-residue-count</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.quadratic-residue-count</code></p>
+  <h1>非零平方的两个原像互为相反数</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.zmodn-field.html">剩余类环的域判据</a> <span class="op">⟹</span> <a href="../nodes/prop.quadratic-residue-count.html">模奇素数的二次剩余计数</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.zmodn-field.html">剩余类环的域判据</a> <span class="an-en" lang="en">A residue class ring is a field if and only if the modulus is prime</span> <code>prop.zmodn-field</code>
+  <div class="an-stm"><p>设 <span class="mx">$n$</span> 是正<a class="pn-xlink" data-xlink="def.int" href="../nodes/def.int.html" title="整数 ℤ">整数</a>。<a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.html" title="剩余类环">剩余类环</a> <a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.html" title="剩余类环"><span class="mx">$\mathbb Z/n\mathbb Z$</span></a> 是<a class="pn-xlink" data-xlink="def.field" href="../nodes/def.field.html" title="域">域</a>当且仅当 <span class="mx">$n$</span> 是<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">素数</a>。模素数 <span class="mx">$p$</span> 所得的域记为 <span class="mx">$\mathbb F_p$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.quadratic-residue-count.html">模奇素数的二次剩余计数</a> <span class="an-en" lang="en">Quadratic residues and nonresidues each form half of the nonzero residue classes modulo an odd prime</span> <code>prop.quadratic-residue-count</code>
+  <div class="an-stm"><div data-conclusion="prop.quadratic-residue-count"><div lang="zh-CN"><p>设 <span class="mx">$p$</span> 为<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">奇素数</a>。在模 <span class="mx">$p$</span> 的 <span class="mx">$p-1$</span> 个非零<a class="pn-xlink" data-xlink="def.zmodn" href="../nodes/def.zmodn.html" title="剩余类环">剩余类</a>中，<a class="pn-xlink" data-xlink="def.quadratic-residue" href="../nodes/def.quadratic-residue.html" title="二次剩余">二次剩余</a>和<a class="pn-xlink" data-xlink="def.quadratic-residue" href="../nodes/def.quadratic-residue.html" title="二次剩余">二次非剩余</a>各有 <span class="mx">$(p-1)/2$</span> 个。每个非零二次剩余恰有两个平方根，互为相反数。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="prop.quadratic-residue-count"><strong>Conclusion</strong><div lang="en"><p>Let <span class="mx">$p$</span> be an odd prime. Among the <span class="mx">$p-1$</span> nonzero residue classes modulo <span class="mx">$p$</span>, there are <span class="mx">$(p-1)/2$</span> quadratic residues and the same number of quadratic nonresidues. Each nonzero quadratic residue has exactly two square roots, which are negatives of each other.</p></div></div><p class="cov-note">Translation status · draft. The Chinese original is authoritative.</p><h3>The two preimages of every nonzero square are negatives of each other</h3><div class="proof" lang="en"><p>By <a class="pn-xlink" data-xlink="prop.zmodn-field" href="../nodes/prop.zmodn-field.en.html" title="Field criterion for residue class rings">Field criterion for residue class rings</a>, the residue classes modulo <span class="mx">$p$</span> form a field. If two nonzero elements <span class="mx">$u,v$</span> satisfy <span class="mx">$u^2=v^2$</span>, then <span class="mx">$(u-v)(u+v)=0$</span>, so <span class="mx">$u=v$</span> or <span class="mx">$u=-v$</span>. Conversely, either of these two cases gives the same square.</p><p>Since <span class="mx">$p$</span> is an <a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.en.html" title="prime number">odd prime</a> and <span class="mx">$u$</span> is nonzero, <span class="mx">$u\ne-u$</span>; otherwise <span class="mx">$2u=0$</span> would force <span class="mx">$u=0$</span>. Thus the preimage of each <a class="pn-xlink" data-xlink="def.quadratic-residue" href="../nodes/def.quadratic-residue.en.html" title="quadratic residue">nonzero square</a> consists exactly of two distinct nonzero elements <span class="mx">$u,-u$</span>. Partition the <span class="mx">$p-1$</span> nonzero classes into these pairs to obtain <span class="mx">$(p-1)/2$</span> <a class="pn-xlink" data-xlink="def.quadratic-residue" href="../nodes/def.quadratic-residue.en.html" title="quadratic residue">quadratic residues</a>. The remaining <span class="mx">$(p-1)-(p-1)/2=(p-1)/2$</span> classes are <a class="pn-xlink" data-xlink="def.quadratic-residue" href="../nodes/def.quadratic-residue.en.html" title="quadratic residue">quadratic nonresidues</a>.</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="prop.zmodn-field" href="../nodes/prop.zmodn-field.html" title="剩余类环的域判据">剩余类环的域判据</a>，模 <span class="mx">$p$</span> 的剩余类构成域。若两个非零元素 <span class="mx">$u,v$</span> 满足 <span class="mx">$u^2=v^2$</span>，则 <span class="mx">$(u-v)(u+v)=0$</span>，故 <span class="mx">$u=v$</span> 或 <span class="mx">$u=-v$</span>。反之这两种情况都给出同一平方。</p><p><span class="mx">$p$</span> 为<a class="pn-xlink" data-xlink="def.prime" href="../nodes/def.prime.html" title="素数">奇素数</a>且 <span class="mx">$u$</span> 非零，故 <span class="mx">$u\ne-u$</span>；否则 <span class="mx">$2u=0$</span> 会迫使 <span class="mx">$u=0$</span>。所以每个<a class="pn-xlink" data-xlink="def.quadratic-residue" href="../nodes/def.quadratic-residue.html" title="二次剩余">非零平方</a>的原像恰为两个互不相同的非零元素 <span class="mx">$u,-u$</span>。将 <span class="mx">$p-1$</span> 个非零类按这些二元集合分组，得到 <span class="mx">$(p-1)/2$</span> 个<a class="pn-xlink" data-xlink="def.quadratic-residue" href="../nodes/def.quadratic-residue.html" title="二次剩余">二次剩余</a>。其余 <span class="mx">$(p-1)-(p-1)/2=(p-1)/2$</span> 个类是<a class="pn-xlink" data-xlink="def.quadratic-residue" href="../nodes/def.quadratic-residue.html" title="二次剩余">二次非剩余</a>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.quadratic-residue-count">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.quadratic-residue-count.html#e-imp.quadratic-residue-count">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.quadratic.html#proofs">二次剩余与原根 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.quadratic-residue-count.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

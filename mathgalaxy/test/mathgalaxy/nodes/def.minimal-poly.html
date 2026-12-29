@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh" data-lang-lock>
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>极小多项式（算子的）\mu_T（minimal polynomial） · 数学星图 MathGalaxy</title>
+<meta name="description" content="设 T 是域 K 上有限维向量空间 V 的线性算子。对 f(x)=∑j ajx^j ，记 f(T)=∑j ajT^j ，其中 T^0=IV 。若 f(T)=0 ，称 f 为 T 的零化多项式。其中次数最低的首一多项式称为 T 的极小多项式，记作 μT 。 · English: minimal polynomial">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.minimal-poly.html">
+<link rel="alternate" type="text/markdown" href="def.minimal-poly.md" title="Markdown 原文（给 AI 的按需检索版）">
+<link rel="alternate" type="text/markdown" hreflang="en" href="def.minimal-poly.en.md" title="English entry (Markdown)">
+<link rel="alternate" hreflang="en" href="def.minimal-poly.en.html">
+<link rel="alternate" hreflang="zh-CN" href="def.minimal-poly.html">
+<link rel="alternate" hreflang="x-default" href="def.minimal-poly.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="极小多项式（算子的）\mu_T（minimal polynomial） · 数学星图 MathGalaxy">
+<meta property="og:description" content="设 T 是域 K 上有限维向量空间 V 的线性算子。对 f(x)=∑j ajx^j ，记 f(T)=∑j ajT^j ，其中 T^0=IV 。若 f(T)=0 ，称 f 为 T 的零化多项式。其中次数最低的首一多项式称为 T 的极小多项式，记作 μT 。 · English: minimal polynomial">
+<meta property="og:url" content="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.minimal-poly.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#E08A3C">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"DefinedTerm","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.minimal-poly.html#concept","name":"极小多项式","alternateName":"minimal polynomial","description":"设 T 是域 K 上有限维向量空间 V 的线性算子。对 f(x)=∑j ajx^j ，记 f(T)=∑j ajT^j ，其中 T^0=IV 。若 f(T)=0 ，称 f 为 T 的零化多项式。其中次数最低的首一多项式称为 T 的极小多项式，记作 μT 。","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.minimal-poly.html","inLanguage":["zh-CN","en"],"license":"https://creativecommons.org/licenses/by/4.0/","termsOfUse":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/LICENSE.txt","isPartOf":{"@type":"DefinedTermSet","@id":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html#graph","name":"数学星图 MathGalaxy","url":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/all.html"},"termCode":"def.minimal-poly","keywords":"定义, 线性代数, 谱, 多项式"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"数学星图","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/"},{"@type":"ListItem","position":2,"name":"抽象代数","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra"},{"@type":"ListItem","position":3,"name":"特征值与 Jordan 型","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html"},{"@type":"ListItem","position":4,"name":"极小多项式","item":"https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.minimal-poly.html"}]}]}</script>
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<script src="../../assets/lang.js" defer></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+</head>
+<body class="node-page" style="--rc:#E08A3C">
+
+<nav class="crumb crumb-top" aria-label="面包屑">
+  <span class="crumb-path"><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/">数学星图</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/#algebra">抽象代数</a><span class="sep">›</span><a href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/browse/algebra.spectral.html">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">极小多项式</span></span>
+  <div class="lang-switch" role="group" aria-label="语言 / Language"><span class="ls-item" aria-current="true" lang="zh-CN">中文</span><span class="ls-sep" aria-hidden="true">/</span><a class="ls-item" href="def.minimal-poly.en.html" hreflang="en" lang="en" data-lang-go="en">EN</a></div>
+</nav>
+
+<main class="wrap">
+
+  <header class="np-head">
+    <h1>极小多项式<span class="en" lang="en">minimal polynomial</span></h1>
+    <p class="np-cta">
+      <a class="np-open" href="../#n=def.minimal-poly">在星图中打开 <span aria-hidden="true">→</span></a>
+      <a class="np-alt" href="def.minimal-poly.en.html" hreflang="en" lang="en">English entry</a>
+      <a class="np-alt" href="../all.html">全部 3433 个概念</a>
+    </p>
+    <p class="full">极小多项式（算子的）<span class="mx">$\mu_T$</span></p>
+    <ul class="facts"><li>定义</li><li>依赖深度 layer 10</li><li>抽象代数</li><li>特征值与 Jordan 型</li></ul>
+    <p class="idline"><code>def.minimal-poly</code> · 定义 · 线性代数 · 谱 · 多项式</p>
+    <p class="aka"><span class="aka-k">又称</span>极小多项式</p>
+    
+    
+    
+  </header>
+
+  <section class="sec statement">
+    <h2>陈述</h2>
+    <p>设 <span class="mx">$T$</span> 是域 <span class="mx">$K$</span> 上有限维<a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.html" title="向量空间">向量空间</a> <span class="mx">$V$</span> 的线性算子。对 <span class="mx">$f(x)=\sum_j a_jx^j$</span>，记 <span class="mx">$f(T)=\sum_j a_jT^j$</span>，其中 <span class="mx">$T^0=I_V$</span>。若 <span class="mx">$f(T)=0$</span>，称 <span class="mx">$f$</span> 为 <span class="mx">$T$</span> 的<strong>零化多项式</strong>。其中次数最低的首一多项式称为 <span class="mx">$T$</span> 的<strong>极小多项式</strong>，记作 <span class="mx">$\mu_T$</span>。</p>
+  </section>
+
+  <section class="sec"><h2>相关性质与结果</h2><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a> · <a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a> · <a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a></section>
+<section class="sec notes"><h2>说明</h2><p>零维时恒等算子就是零算子，此时极小多项式为 <span class="mx">$1$</span>。若代入的是<a class="pn-xlink" data-xlink="def.algebraic-element" href="def.algebraic-element.html" title="代数元与超越元">代数元</a>，见 <a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.html" title="代数元的极小多项式">代数元的极小多项式</a>。</p><p>例如二阶幂零 <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.html" title="Jordan 块">Jordan 块</a>的直和 <span class="mx">$J_2(0)\oplus J_2(0)$</span> 与 <span class="mx">$J_2(0)\oplus 0_2$</span> 均非零且平方为零，极小多项式都是 <span class="mx">$x^2$</span>，特征多项式都是 <span class="mx">$x^4$</span>。两者的秩分别为二和一，故不<a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>。</p></section>
+
+  <section class="sec abstract-en" lang="en"><h2>English <span class="abs-state">draft</span></h2><p class="abs-note">Translation of the statement above · machine-drafted, pending author review (statement draft · notes draft) · the Chinese text is authoritative.</p><h3>Statement <span class="abs-state">draft</span></h3><p>Let <span class="mx">$T$</span> be a linear operator on a finite-dimensional <a class="pn-xlink" data-xlink="def.vector-space" href="def.vector-space.en.html" title="vector space">vector space</a> <span class="mx">$V$</span> over a field <span class="mx">$K$</span>. For <span class="mx">$f(x)=\sum_j a_jx^j$</span> write <span class="mx">$f(T)=\sum_j a_jT^j$</span>, where <span class="mx">$T^0=I_V$</span>. If <span class="mx">$f(T)=0$</span>, call <span class="mx">$f$</span> an <strong>annihilating polynomial</strong> of <span class="mx">$T$</span>. The monic one of least degree is the <strong>minimal polynomial</strong> of <span class="mx">$T$</span>, denoted <span class="mx">$\mu_T$</span>.</p><h3>Notes <span class="abs-state">draft</span></h3><p>In dimension zero the identity operator is the zero operator, so the minimal polynomial is <span class="mx">$1$</span>. For evaluation at an <a class="pn-xlink" data-xlink="def.algebraic-element" href="def.algebraic-element.en.html" title="algebraic element">algebraic element</a>, see <a class="pn-xlink" data-xlink="def.algebraic-element-minimal-polynomial" href="def.algebraic-element-minimal-polynomial.en.html" title="Minimal polynomial of an algebraic element">Minimal polynomial of an algebraic element</a>.</p><p>For example, consider the direct sums <span class="mx">$J_2(0)\oplus J_2(0)$</span> and <span class="mx">$J_2(0)\oplus 0_2$</span> involving nilpotent <a class="pn-xlink" data-xlink="def.jordan-block" href="def.jordan-block.en.html" title="Jordan block">Jordan blocks</a> of size two. Both are nonzero and square to zero. Both have minimal polynomial <span class="mx">$x^2$</span> and characteristic polynomial <span class="mx">$x^4$</span>. Their ranks are two and one, respectively, so they are not <a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.en.html" title="similarity of matrices">similar</a>.</p></section>
+
+  <section class="rel-sec"><h2>它指向谁（出边）</h2><h3 class="kind-h">定义引用 <span class="n">11</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-thm-diagonalizable">
+  <div class="edge-line"><span class="edge-head"><a href="thm.diagonalizable.html">可对角化判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>互异一次因子的乘积代入算子为零，表示它是一个零化多项式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-cyclic-criterion">
+  <div class="edge-line"><span class="edge-head"><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>的次数达到空间维数是判据的关键。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-similar-minimal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.similar-minimal.html">相似矩阵有相同的极小多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.similarity" href="def.similarity.html" title="相似">相似</a>变换保持全部零化多项式，因而保持首一次数最小者。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-diagonalizable-over-closure">
+  <div class="edge-line"><span class="edge-head"><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>判据要求<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>在<a class="pn-xlink" data-xlink="def.algebraic-closure" href="def.algebraic-closure.html" title="代数闭包">代数闭包</a>中没有重根。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-minimal-scalar-extension">
+  <div class="edge-line"><span class="edge-head"><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>比较扩域前后的首一最小次数零化多项式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-diagonalizable-minimal">
+  <div class="edge-line"><span class="edge-head"><a href="prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>检查<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>是否分裂成互异一次因子的乘积。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-minimal-poly-divisor">
+  <div class="edge-line"><span class="edge-head"><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>整除每个零化多项式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-operator-minimal-polynomial">
+  <div class="edge-line"><span class="edge-head"><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>要证明定义所要求的首一最小次数多项式存在且唯一。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.minimal-poly-for-idempotent-diagonal">
+  <div class="edge-line"><span class="edge-head"><a href="cor.idempotent-diagonal.html">幂等算子的对角形</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p><a class="pn-xlink" data-xlink="def.idempotent" href="def.idempotent.html" title="幂等">幂等</a>关系给出一个二次零化多项式，<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>必须整除它。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.rcf-minpoly">
+  <div class="edge-line"><span class="edge-head"><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>不变因子里最大的那个 <span class="mx">$d_{s}$</span> 就是<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.companion-matrix-uses-minimal-poly">
+  <div class="edge-line"><span class="edge-head"><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把<a class="pn-xlink" data-xlink="def.companion-matrix" href="def.companion-matrix.html" title="友矩阵">友矩阵</a>看作线性算子时，给定的首一多项式就是它的<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>。</p></div>
+</li></ul>
+<h3 class="kind-h">类比 <span class="n">1</span></h3>
+<ul class="edges"><li class="edge weak" data-kind="analogy" id="e-e184.analogy">
+  <div class="edge-line"><span class="edge-head"><a href="def.algebraic-element-minimal-polynomial.html">代数元的极小多项式</a></span><span class="kind">类比</span></div>
+  <div class="edge-title">两个「极小多项式」：零化一个算子 vs 零化一个元素</div>
+  
+  <div class="edge-note"><p>对域 <span class="mx">$K$</span> 上有限维空间的算子或扩域中的代数元素 <span class="mx">$a$</span>，零化理想 <span class="mx">$\{p\in K[x]:p(a)=0\}$</span> 在主理想整环 <span class="mx">$K[x]$</span> 中有唯一的首一生成元。</p><p>对算子 <span class="mx">$T$</span>（<a class="pn-xlink" data-xlink="def.minimal-poly" href="def.minimal-poly.html" title="极小多项式">极小多项式</a>），Cayley–Hamilton 定理保证零化理想非零。可对角化的判据是极小多项式在基域上分裂成互异的一次因子，单看次数不足以判定。</p><p>对代数元素 <span class="mx">$\alpha$</span>（<a class="pn-xlink" data-xlink="def.algebraic-element" href="def.algebraic-element.html" title="代数元与超越元">代数元与超越元</a>），零化理想非零来自代数性，极小多项式的次数为 <span class="mx">$[K(\alpha):K]$</span>。</p></div>
+</li></ul></section>
+  <section class="rel-sec"><h2>谁指向它（入边）</h2><h3 class="kind-h">定义引用 <span class="n">2</span></h3>
+<ul class="edges"><li class="edge" data-kind="definition" id="e-dep.polynomial-ring-for-minimal-poly">
+  <div class="edge-line"><span class="edge-head"><a href="def.polynomial-ring.html">多项式环</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>从基域上的首一多项式中寻找零化多项式。</p></div>
+</li>
+<li class="edge" data-kind="definition" id="e-dep.linear-map-for-minimal-poly">
+  <div class="edge-line"><span class="edge-head"><a href="def.linear-map.html">线性映射</a> <span class="arrow">→</span> 本页</span><span class="kind">定义引用</span></div>
+  
+  
+  <div class="edge-note"><p>把不定元代为线性自映射，乘方对应反复复合。</p></div>
+</li></ul></section>
+
+  <section class="sec"><h2>参考</h2><ul class="refs"><li>S. Axler, Linear Algebra Done Right, 4th ed., 5.22, 5.24 (real and complex cases)</li><li>Hoffman and Kunze, Linear Algebra, 2nd ed., §6.3</li></ul></section>
+
+  
+
+  <section class="rel-sec sib-sec"><h2>同一星团的其他概念 <span class="n">43 个</span></h2><ul class="sibs"><li><a href="def.trace.html">迹</a><span class="lay">layer 9</span></li><li><a href="def.companion-matrix.html">友矩阵</a><span class="lay">layer 10</span></li><li><a href="def.cyclic-subspace.html">循环子空间</a><span class="lay">layer 10</span></li><li><a href="def.eigenvalue.html">特征值与特征向量</a><span class="lay">layer 10</span></li><li><a href="def.jordan-block.html">Jordan 块</a><span class="lay">layer 10</span></li><li><a href="def.nilpotent.html">幂零</a><span class="lay">layer 10</span></li><li><a href="def.char-poly.html">特征多项式</a><span class="lay">layer 11</span></li><li><a href="def.invariant-subspace.html">不变子空间</a><span class="lay">layer 11</span></li><li><a href="def.similarity.html">相似</a><span class="lay">layer 11</span></li><li><a href="prop.trace-basic.html">迹的线性、循环性与相似不变性</a><span class="lay">layer 11</span></li><li><a href="def.eigenspace.html">特征子空间</a><span class="lay">layer 12</span></li><li><a href="def.invariant-factor.html">Smith 标准形与不变因子</a><span class="lay">layer 12</span></li><li><a href="prop.eigenline.html">特征向量与不变直线</a><span class="lay">layer 12</span></li><li><a href="def.diagonalizable.html">可对角化</a><span class="lay">layer 13</span></li><li><a href="def.elementary-divisor.html">初等因子（矩阵）</a><span class="lay">layer 13</span></li><li><a href="def.generalized-eigenvector.html">广义特征向量</a><span class="lay">layer 13</span></li><li><a href="prop.eigenspace-multiplicity.html">几何重数不超过代数重数</a><span class="lay">layer 21</span></li><li><a href="thm.pid-submodule-adapted-basis.html">主理想整环上子模的适配基</a><span class="lay">layer 21</span></li><li><a href="thm.cayley-hamilton.html">Cayley–Hamilton 定理</a><span class="lay">layer 22</span></li><li><a href="thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a><span class="lay">layer 23</span></li><li><a href="cor.pid-elementary-divisor-form.html">PID 上有限生成模的初等因子形式</a><span class="lay">layer 24</span></li><li><a href="prop.char-poly-basic.html">特征多项式的系数与根</a><span class="lay">layer 28</span></li><li><a href="prop.operator-minimal-polynomial.html">算子极小多项式的存在唯一性与整除判据</a><span class="lay">layer 29</span></li><li><a href="prop.operator-presentation.html">算子模的表示矩阵与不变因子</a><span class="lay">layer 29</span></li><li><a href="prop.cyclic-annihilator.html">循环子空间的基与向量零化理想</a><span class="lay">layer 30</span></li><li><a href="prop.diagonalizable-minimal.html">用极小多项式判定可对角化</a><span class="lay">layer 30</span></li><li><a href="prop.minimal-scalar-extension.html">扩域保持矩阵的极小多项式</a><span class="lay">layer 30</span></li><li><a href="prop.nilpotent-criteria.html">幂零算子的特征多项式判据</a><span class="lay">layer 30</span></li><li><a href="prop.similar-minimal.html">相似矩阵有相同的极小多项式</a><span class="lay">layer 30</span></li><li><a href="thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a><span class="lay">layer 30</span></li><li><a href="cor.diagonalizable-over-closure.html">代数闭包上的可对角化判据</a><span class="lay">layer 31</span></li><li><a href="prop.companion-cyclic.html">友矩阵的循环向量与两个多项式</a><span class="lay">layer 31</span></li><li><a href="prop.generalized-multiplicity.html">广义特征子空间的维数与核的稳定</a><span class="lay">layer 31</span></li><li><a href="prop.trace-contraction.html">一上一下两个指标的缩并与迹</a><span class="lay">layer 31</span></li><li><a href="thm.diagonalizable.html">可对角化判据</a><span class="lay">layer 31</span></li><li><a href="thm.primary-decomposition.html">根子空间分解</a><span class="lay">layer 32</span></li><li><a href="thm.rational-canonical-form.html">有理标准形</a><span class="lay">layer 32</span></li><li><a href="prop.invariant-factor-polynomials.html">从不变因子读出特征多项式和极小多项式</a><span class="lay">layer 33</span></li><li><a href="thm.jordan-canonical-form.html">Jordan 标准形</a><span class="lay">layer 33</span></li><li><a href="cor.cyclic-criterion.html">循环向量存在的多项式判据</a><span class="lay">layer 34</span></li><li><a href="cor.jordan-uniqueness.html">Jordan 型的唯一性</a><span class="lay">layer 34</span></li><li><a href="prop.char-poly-splits.html">复特征多项式的分解与根的和、积</a><span class="lay">layer 38</span></li></ul></section>
+
+  <section class="sec jump">
+    <h2>继续</h2>
+    <p>
+      <a href="../#n=def.minimal-poly">在星图里打开「极小多项式」</a>　·　
+      <a href="../browse/algebra.spectral.html">本星团目录</a>　·　
+      <a href="../browse/">分层目录</a>　·　
+      <a href="def.minimal-poly.md">Markdown 原文</a>　·　
+      <a href="def.minimal-poly.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>8bfc5a0699</code> · 内容以
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
+  <p>引用请写节点 id <code>def.minimal-poly</code> 与内容版本 ·
+    条款见 <a href="../LICENSE.txt">LICENSE</a> ·
+    由 <a href="https://github.com/bingyingzizz/MathGalaxy">MathGalaxy</a> 生成</p>
+</footer>
+
+</body>
+</html>

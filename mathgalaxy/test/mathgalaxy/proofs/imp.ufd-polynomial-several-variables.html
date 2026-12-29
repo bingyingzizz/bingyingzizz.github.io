@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive"><style>@view-transition{navigation:auto}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐个添加不定元，归纳应用一元情形 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：UFD 上的多项式环仍是 UFD ⟹ 多元多项式环的唯一分解性。对 n 归纳。 n=1 即一元定理。一般地 R[x1,…,xn] 是系数环 R[x1,…,xn-1] 上的一元多项式环，由归纳假设系数环是 UFD，再用一元定理。 ∎">
+<link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/proofs/imp.ufd-polynomial-several-variables.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/reading-site.css">
+<link rel="stylesheet" href="../../assets/reading-node.css">
+<link rel="stylesheet" href="../../assets/readfold.css"><script defer src="../../assets/readfold.js"></script>
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.ufd-polynomial-several-variables</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ufd-polynomial-several-variables</code></p>
+  <h1>逐个添加不定元，归纳应用一元情形</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.ufd-polynomial-ring.html">UFD 上的多项式环仍是 UFD</a> <span class="op">⟹</span> <a href="../nodes/cor.ufd-polynomial-several-variables.html">多元多项式环的唯一分解性</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ufd-polynomial-ring.html">UFD 上的多项式环仍是 UFD</a> <span class="an-en" lang="en">A polynomial ring over a UFD is a UFD</span> <code>thm.ufd-polynomial-ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为 <a class="pn-xlink" data-xlink="def.ufd" href="../nodes/def.ufd.html" title="唯一分解整环">UFD</a>，则 <span class="mx">$R[X]$</span> 也是 UFD。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.ufd-polynomial-several-variables.html">多元多项式环的唯一分解性</a> <span class="an-en" lang="en">Unique factorization in several variables</span> <code>cor.ufd-polynomial-several-variables</code>
+  <div class="an-stm"><div data-conclusion="cor.ufd-polynomial-several-variables"><div lang="zh-CN"><p>若 <span class="mx">$R$</span> 是 <a class="pn-xlink" data-xlink="def.ufd" href="../nodes/def.ufd.html" title="唯一分解整环">UFD</a>，则对每个 <span class="mx">$n\ge1$</span>，<span class="mx">$R[x_1,\ldots,x_n]$</span> 是 UFD。</p></div></div></div></li></ul></section>
+<section class="sec statement" lang="en" id="english"><h2>English</h2>
+<div data-conclusion="cor.ufd-polynomial-several-variables"><strong>Conclusion</strong><div lang="en"><p>If <span class="mx">$R$</span> is a <a class="pn-xlink" data-xlink="def.ufd" href="../nodes/def.ufd.en.html" title="unique factorisation domain">UFD</a>, then <span class="mx">$R[x_1,\ldots,x_n]$</span> is a UFD for every <span class="mx">$n\ge1$</span>.</p></div></div><p class="cov-note">Translation status · reviewed. The Chinese original is authoritative.</p><h3>Adjoin indeterminates one at a time and apply the univariate case inductively</h3><div class="proof" lang="en"><p>Induct on <span class="mx">$n$</span>. The case <span class="mx">$n=1$</span> is the one-variable theorem. In general <span class="mx">$R[x_1,\ldots,x_n]$</span> is a polynomial ring in one variable over <span class="mx">$R[x_1,\ldots,x_{n-1}]$</span>. The coefficient ring is a <a class="pn-xlink" data-xlink="def.ufd" href="../nodes/def.ufd.en.html" title="unique factorisation domain">UFD</a> by induction, so apply the one-variable theorem again. ∎</p></div></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对 <span class="mx">$n$</span> 归纳。<span class="mx">$n=1$</span> 即<a class="pn-xlink" data-xlink="thm.ufd-polynomial-ring" href="../nodes/thm.ufd-polynomial-ring.html" title="UFD 上的多项式环仍是 UFD">一元定理</a>。一般地 <span class="mx">$R[x_1,\ldots,x_n]$</span> 是系数环 <span class="mx">$R[x_1,\ldots,x_{n-1}]$</span> 上的一元多项式环，由归纳假设系数环是 <a class="pn-xlink" data-xlink="def.ufd" href="../nodes/def.ufd.html" title="唯一分解整环">UFD</a>，再用一元定理。 ∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ufd-polynomial-several-variables">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.ufd-polynomial-several-variables.html#e-imp.ufd-polynomial-several-variables">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ufd-polynomial-several-variables.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v1.0.0 · snapshot <code>8bfc5a0699</code> ·
+     3433 nodes / 14232 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>
