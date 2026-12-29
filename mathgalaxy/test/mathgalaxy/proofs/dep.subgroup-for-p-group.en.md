@@ -1,4 +1,4 @@
-# dep.subgroup-for-p-group · definition · draft translation
+# dep.subgroup-for-p-group · definition · reviewed translation
 
 def.subgroup used by def.p-group
 

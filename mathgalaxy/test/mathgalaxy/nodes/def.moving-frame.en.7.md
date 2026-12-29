@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.moving-orthogonality](../proofs/dep.moving-orthogonality.en.md) · definition (draft)
 
-- [dep.dg-surface-frame](../proofs/dep.dg-surface-frame.en.md) · definition (draft)
+- [dep.dg-surface-frame](../proofs/dep.dg-surface-frame.en.md) · definition (reviewed)
 
 - [dep.gap-frenet-frame-moving-frame](../proofs/dep.gap-frenet-frame-moving-frame.en.md) · analogy (draft)
 

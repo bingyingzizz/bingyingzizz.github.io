@@ -1,4 +1,4 @@
-# dep.mf-liegroup-leftinv · definition · draft translation
+# dep.mf-liegroup-leftinv · definition · reviewed translation
 
 def.lie-group used by prop.left-invariant-fields
 

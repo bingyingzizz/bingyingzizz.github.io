@@ -1,4 +1,4 @@
-# def-link.compact-subset-equiv · definition · draft translation
+# def-link.compact-subset-equiv · definition · reviewed translation
 
 def.compact used by prop.subset-compact-equiv
 

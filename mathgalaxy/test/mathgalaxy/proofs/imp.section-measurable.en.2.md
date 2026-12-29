@@ -1,4 +1,4 @@
-# imp.section-measurable · implication · draft translation
+# imp.section-measurable · implication · reviewed translation
 
 - **$\mathcal{R}$ is a $\sigma$-algebra.** Taking sections preserves unions, intersections, and complements; for example $(\bigcup_n E^{(n)})_x = \bigcup_n E^{(n)}_x$ and $(E^c)_x = (E_x)^c$ (the left-hand complement is taken in $X \times Y$, the right-hand one in $Y$).
 

@@ -1,4 +1,4 @@
-# dep.invertible-matrix-for-similarity · definition · draft translation
+# dep.invertible-matrix-for-similarity · definition · reviewed translation
 
 def.invertible-matrix used by def.similarity
 

@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.connected-category)　·　[Chinese page (authoritative)](./def.connected-category.md)
 
+or such a zigzag with arrows reversed ($A = X_{0} \leftarrow X_{1} \to X_{2} \leftarrow \cdots \to X_{n} = B$), joining $A$ and $B$.
+
 ## Notes · **draft**
 The arrows may be identities. Inserting an identity between consecutive arrows pointing in the same direction in a finite undirected path produces alternating directions.
 

@@ -1,4 +1,4 @@
-# dep.ln-posdef-hermite · definition · draft translation
+# dep.ln-posdef-hermite · definition · reviewed translation
 
 def.hermitian-matrix used by def.positive-definite-matrix
 

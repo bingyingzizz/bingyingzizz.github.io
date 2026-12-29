@@ -1,4 +1,4 @@
-# def-link.riemann-integrable-fourier-parseval-riemann · definition · draft translation
+# def-link.riemann-integrable-fourier-parseval-riemann · definition · reviewed translation
 
 def.riemann-integrable used by cor.fourier-parseval-riemann
 

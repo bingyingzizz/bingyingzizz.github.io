@@ -1,4 +1,4 @@
-# dep.genvec-nilp · definition · draft translation
+# dep.genvec-nilp · definition · reviewed translation
 
 def.nilpotent used by prop.generalized-multiplicity
 

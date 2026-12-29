@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.complex-partial)　·　[Chinese page (authoritative)](./def.complex-partial.md)
 
-- [dep.total-differential-to-complex-partial](../proofs/dep.total-differential-to-complex-partial.en.md) · definition (draft)
+- [dep.total-differential-to-complex-partial](../proofs/dep.total-differential-to-complex-partial.en.md) · definition (reviewed)
 
 - [def-link.complex-partial-complex](../proofs/def-link.complex-partial-complex.en.md) · definition (reviewed)
 

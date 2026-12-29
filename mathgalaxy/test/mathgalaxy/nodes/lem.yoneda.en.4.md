@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.yoneda)　·　[Chinese page (authoritative)](./lem.yoneda.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\mathcal C$ be locally small, $F : \mathcal{C} \to \mathbf{Set}$ a functor, and $X \in \mathcal{C}$. Write
 
 $$h^{X} = \operatorname{Hom}_{\mathcal{C}}(X, -) : \mathcal{C} \to \mathbf{Set}$$

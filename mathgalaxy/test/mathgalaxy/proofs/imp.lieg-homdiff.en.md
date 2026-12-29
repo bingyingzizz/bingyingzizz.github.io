@@ -1,4 +1,4 @@
-# imp.lieg-homdiff · implication · draft translation
+# imp.lieg-homdiff · implication · reviewed translation
 
 def.left-invariant-field + prop.left-invariant-fields + prop.differential-chain-rule + prop.related-vector-fields ⇒ prop.lie-group-hom-differential
 

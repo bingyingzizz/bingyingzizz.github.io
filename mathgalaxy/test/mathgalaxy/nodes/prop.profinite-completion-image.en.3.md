@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.profinite-completion-image)　·　[Chinese page (authoritative)](./prop.profinite-completion-image.md)
 
-- [dep.product-topology-to-profinite-completion-image](../proofs/dep.product-topology-to-profinite-completion-image.en.md) · definition (draft)
+- [dep.product-topology-to-profinite-completion-image](../proofs/dep.product-topology-to-profinite-completion-image.en.md) · definition (reviewed)
 
 - [imp.profinite-completion-image](../proofs/imp.profinite-completion-image.en.md) · implication (draft)
 

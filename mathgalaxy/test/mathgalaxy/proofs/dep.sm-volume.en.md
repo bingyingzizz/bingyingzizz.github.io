@@ -1,4 +1,4 @@
-# dep.sm-volume · definition · draft translation
+# dep.sm-volume · definition · reviewed translation
 
 def.volume-form used by prop.symplectic-volume
 

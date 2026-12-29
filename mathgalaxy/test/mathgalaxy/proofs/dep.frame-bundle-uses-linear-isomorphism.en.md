@@ -1,4 +1,4 @@
-# dep.frame-bundle-uses-linear-isomorphism · definition · draft translation
+# dep.frame-bundle-uses-linear-isomorphism · definition · reviewed translation
 
 def.linear-isomorphism used by def.frame-bundle
 

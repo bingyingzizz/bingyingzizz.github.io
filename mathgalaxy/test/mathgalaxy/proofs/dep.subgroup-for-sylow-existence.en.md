@@ -1,4 +1,4 @@
-# dep.subgroup-for-sylow-existence · definition · draft translation
+# dep.subgroup-for-sylow-existence · definition · reviewed translation
 
 def.subgroup used by prop.sylow-existence
 

@@ -1,4 +1,4 @@
-# dep.ff114-10 · definition · draft translation
+# dep.ff114-10 · definition · reviewed translation
 
 def.characteristic used by thm.finite-field-cardinality
 

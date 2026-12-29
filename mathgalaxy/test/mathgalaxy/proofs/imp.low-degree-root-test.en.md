@@ -1,4 +1,4 @@
-# imp.low-degree-root-test · implication · draft translation
+# imp.low-degree-root-test · implication · reviewed translation
 
 thm.factor-theorem + prop.polynomial-ring-domain ⇒ prop.low-degree-root-test
 

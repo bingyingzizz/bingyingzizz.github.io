@@ -9,7 +9,7 @@ A section is the set of possible remaining coordinates once one coordinate is fi
 
 - [def-link.pair-section](../proofs/def-link.pair-section.en.md) · definition (reviewed)
 
-- [def-link.function-section](../proofs/def-link.function-section.en.md) · definition (draft)
+- [def-link.function-section](../proofs/def-link.function-section.en.md) · definition (reviewed)
 
 - [dep.product-section](../proofs/dep.product-section.en.md) · definition (reviewed)
 

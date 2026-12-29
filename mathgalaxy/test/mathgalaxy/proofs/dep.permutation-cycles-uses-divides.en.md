@@ -1,4 +1,4 @@
-# dep.permutation-cycles-uses-divides · definition · draft translation
+# dep.permutation-cycles-uses-divides · definition · reviewed translation
 
 def.divides used by prop.permutation-cycles
 

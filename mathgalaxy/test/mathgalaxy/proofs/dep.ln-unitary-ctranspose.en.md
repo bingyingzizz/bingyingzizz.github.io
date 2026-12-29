@@ -1,4 +1,4 @@
-# dep.ln-unitary-ctranspose · definition · draft translation
+# dep.ln-unitary-ctranspose · definition · reviewed translation
 
 def.conjugate-transpose used by def.unitary-matrix
 

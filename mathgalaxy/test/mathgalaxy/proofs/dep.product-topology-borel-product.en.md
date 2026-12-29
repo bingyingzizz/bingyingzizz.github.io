@@ -1,4 +1,4 @@
-# dep.product-topology-borel-product · definition · draft translation
+# dep.product-topology-borel-product · definition · reviewed translation
 
 def.product-topology used by cor.borel-product
 

@@ -1,4 +1,4 @@
-# imp.dg-struct · implication · draft translation
+# imp.dg-struct · implication · reviewed translation
 
 **Second equation.** If the frame is of class $C^2$, then $\mathrm d^2 e_j=0$ and $\omega^i_{\ j}$ is of class $C^1$. Fix $j$ and differentiate the same expansion to obtain
 $$\begin{aligned}

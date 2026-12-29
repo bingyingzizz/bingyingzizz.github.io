@@ -1,4 +1,4 @@
-# dep.sm-pullback · definition · draft translation
+# dep.sm-pullback · definition · reviewed translation
 
 def.pullback-form-manifold used by def.lagrangian-submanifold
 

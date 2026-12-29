@@ -8,7 +8,7 @@ Metric completeness requires that Cauchy sequences converge within the original 
 
 - [dep.complete-uses-metric-convergence](../proofs/dep.complete-uses-metric-convergence.en.md) · definition (draft)
 
-- [def-dep.metric-complete](../proofs/def-dep.metric-complete.en.md) · definition (draft)
+- [def-dep.metric-complete](../proofs/def-dep.metric-complete.en.md) · definition (reviewed)
 
 
 Cite: `def.complete` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

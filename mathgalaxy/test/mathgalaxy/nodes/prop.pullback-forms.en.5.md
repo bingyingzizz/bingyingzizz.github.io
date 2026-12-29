@@ -8,8 +8,8 @@ For oriented manifolds of the same dimension, an orientation-preserving diffeomo
 
 - [dep.tu-form-pullback](../proofs/dep.tu-form-pullback.en.md) · definition (draft)
 
-- [dep.tu-d-pullback](../proofs/dep.tu-d-pullback.en.md) · definition (draft)
+- [dep.tu-d-pullback](../proofs/dep.tu-d-pullback.en.md) · definition (reviewed)
 
-- [imp.tu-pullback-wedge](../proofs/imp.tu-pullback-wedge.en.md) · implication (draft)
+- [imp.tu-pullback-wedge](../proofs/imp.tu-pullback-wedge.en.md) · implication (reviewed)
 
 > continued in nodes/prop.pullback-forms.en.6.md

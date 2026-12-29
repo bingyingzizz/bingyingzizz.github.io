@@ -8,6 +8,6 @@ Ado's theorem embeds Lie algebras. The corresponding integrating subgroup need n
 
 ## Incoming relations and proofs
 
-- [dep.mf2-liealgebra-liethird](../proofs/dep.mf2-liealgebra-liethird.en.md) · definition (draft)
+- [dep.mf2-liealgebra-liethird](../proofs/dep.mf2-liealgebra-liethird.en.md) · definition (reviewed)
 
 > continued in nodes/thm.lie-third.en.4.md

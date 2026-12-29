@@ -1,4 +1,4 @@
-# dep.cyclic-subspace-for-companion-cyclic · definition · draft translation
+# dep.cyclic-subspace-for-companion-cyclic · definition · reviewed translation
 
 def.cyclic-subspace used by prop.companion-cyclic
 

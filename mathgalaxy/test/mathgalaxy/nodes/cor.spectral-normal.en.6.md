@@ -4,11 +4,11 @@ English entry · root `../`
 
 - [dep.orthogonal-projection-for-spectral-normal](../proofs/dep.orthogonal-projection-for-spectral-normal.en.md) · definition (draft)
 
-- [dep.unitary-matrix-for-spectral-normal](../proofs/dep.unitary-matrix-for-spectral-normal.en.md) · definition (draft)
+- [dep.unitary-matrix-for-spectral-normal](../proofs/dep.unitary-matrix-for-spectral-normal.en.md) · definition (reviewed)
 
-- [dep.conjugate-transpose-for-spectral-normal](../proofs/dep.conjugate-transpose-for-spectral-normal.en.md) · definition (draft)
+- [dep.conjugate-transpose-for-spectral-normal](../proofs/dep.conjugate-transpose-for-spectral-normal.en.md) · definition (reviewed)
 
-- [dep.eigenvalue-for-spectral-normal](../proofs/dep.eigenvalue-for-spectral-normal.en.md) · definition (draft)
+- [dep.eigenvalue-for-spectral-normal](../proofs/dep.eigenvalue-for-spectral-normal.en.md) · definition (reviewed)
 
 - [imp.spectral-normal](../proofs/imp.spectral-normal.en.md) · implication (draft)
 

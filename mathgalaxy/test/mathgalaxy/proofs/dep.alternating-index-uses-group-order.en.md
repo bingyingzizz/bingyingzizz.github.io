@@ -1,4 +1,4 @@
-# dep.alternating-index-uses-group-order · definition · draft translation
+# dep.alternating-index-uses-group-order · definition · reviewed translation
 
 def.group-order used by prop.alternating-index
 

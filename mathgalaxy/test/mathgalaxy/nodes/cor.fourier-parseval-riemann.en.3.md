@@ -8,8 +8,8 @@ where the right side is the limit of the sums over $|k|\le N$ as $N\to\infty$.
 
 ## Incoming relations and proofs
 
-- [dep.integral-complex-to-fourier-parseval-riemann](../proofs/dep.integral-complex-to-fourier-parseval-riemann.en.md) · definition (draft)
+- [dep.integral-complex-to-fourier-parseval-riemann](../proofs/dep.integral-complex-to-fourier-parseval-riemann.en.md) · definition (reviewed)
 
-- [def-link.lp-norm-fourier-parseval-riemann](../proofs/def-link.lp-norm-fourier-parseval-riemann.en.md) · definition (draft)
+- [def-link.lp-norm-fourier-parseval-riemann](../proofs/def-link.lp-norm-fourier-parseval-riemann.en.md) · definition (reviewed)
 
 > continued in nodes/cor.fourier-parseval-riemann.en.4.md

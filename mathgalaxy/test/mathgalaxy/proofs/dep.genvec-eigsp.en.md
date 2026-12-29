@@ -1,4 +1,4 @@
-# dep.genvec-eigsp · definition · draft translation
+# dep.genvec-eigsp · definition · reviewed translation
 
 def.eigenspace used by def.generalized-eigenvector
 

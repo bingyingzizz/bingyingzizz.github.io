@@ -1,4 +1,4 @@
-# imp.a5-simple · implication · draft translation
+# imp.a5-simple · implication · reviewed translation
 
 thm.alternating-group-simple ⇒ prop.a5-simple
 

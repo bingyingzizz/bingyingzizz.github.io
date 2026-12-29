@@ -10,6 +10,6 @@ $B_n'(x)=nB_{n-1}(x),\qquad B_n(x+1)-B_n(x)=nx^{n-1}.$
 
 ## Incoming relations and proofs
 
-- [dep.bernoulli-number-to-bernoulli-identities](../proofs/dep.bernoulli-number-to-bernoulli-identities.en.md) · definition (draft)
+- [dep.bernoulli-number-to-bernoulli-identities](../proofs/dep.bernoulli-number-to-bernoulli-identities.en.md) · definition (reviewed)
 
 > continued in nodes/prop.bernoulli-identities.en.3.md

@@ -1,4 +1,4 @@
-# dep.g10-prop-abelian-rationalization-linear-isomorphism · definition · draft translation
+# dep.g10-prop-abelian-rationalization-linear-isomorphism · definition · reviewed translation
 
 def.linear-isomorphism used by prop.abelian-rationalization
 

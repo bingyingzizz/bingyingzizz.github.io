@@ -1,4 +1,4 @@
-# dep.trace-for-nilpotent-criteria · definition · draft translation
+# dep.trace-for-nilpotent-criteria · definition · reviewed translation
 
 def.trace used by prop.nilpotent-criteria
 

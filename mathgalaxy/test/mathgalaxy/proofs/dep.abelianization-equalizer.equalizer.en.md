@@ -1,4 +1,4 @@
-# dep.abelianization-equalizer.equalizer · definition · draft translation
+# dep.abelianization-equalizer.equalizer · definition · reviewed translation
 
 def.equalizer used by ex.abelianization-equalizer
 

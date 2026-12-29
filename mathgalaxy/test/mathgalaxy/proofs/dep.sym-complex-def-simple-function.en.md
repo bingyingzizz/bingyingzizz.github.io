@@ -1,4 +1,4 @@
-# dep.sym-complex-def-simple-function · definition · draft translation
+# dep.sym-complex-def-simple-function · definition · reviewed translation
 
 def.complex used by def.simple-function
 

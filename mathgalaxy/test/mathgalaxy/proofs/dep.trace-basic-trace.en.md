@@ -1,4 +1,4 @@
-# dep.trace-basic-trace · definition · draft translation
+# dep.trace-basic-trace · definition · reviewed translation
 
 def.trace used by prop.trace-basic
 

@@ -1,4 +1,4 @@
-# def-link.poset-inverse-limit-sets · definition · draft translation
+# def-link.poset-inverse-limit-sets · definition · reviewed translation
 
 def.poset used by def.inverse-limit-sets
 

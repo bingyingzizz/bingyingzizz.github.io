@@ -1,4 +1,4 @@
-# dep.determinant-for-sylvester-criterion · definition · draft translation
+# dep.determinant-for-sylvester-criterion · definition · reviewed translation
 
 def.principal-minor used by thm.sylvester-criterion
 

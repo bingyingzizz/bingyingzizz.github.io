@@ -1,4 +1,4 @@
-# dep.orthogonality-for-thm-gram-schmidt · definition · draft translation
+# dep.orthogonality-for-thm-gram-schmidt · definition · reviewed translation
 
 def.orthonormal-family used by thm.gram-schmidt
 

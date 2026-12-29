@@ -1,4 +1,4 @@
-# imp.rouche-fundamental-algebra · implication (derived) · draft translation
+# imp.rouche-fundamental-algebra · implication (derived) · reviewed translation
 
 thm.rouche + prop.complex-triangle + prop.complex-field + prop.zero-isolated + prop.root-bound + prop.algebraically-closed-criteria ⇒ thm.fundamental-algebra
 

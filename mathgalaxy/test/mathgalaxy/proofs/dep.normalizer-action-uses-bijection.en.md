@@ -1,4 +1,4 @@
-# dep.normalizer-action-uses-bijection · definition · draft translation
+# dep.normalizer-action-uses-bijection · definition · reviewed translation
 
 def.bijection used by prop.normalizer-action
 

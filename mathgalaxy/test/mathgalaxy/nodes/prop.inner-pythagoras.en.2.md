@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.inner-pythagoras)　·　[Chinese page (authoritative)](./prop.inner-pythagoras.md)
 
-- [dep.induced-norm-for-inner-pythagoras](../proofs/dep.induced-norm-for-inner-pythagoras.en.md) · definition (draft)
+- [dep.induced-norm-for-inner-pythagoras](../proofs/dep.induced-norm-for-inner-pythagoras.en.md) · definition (reviewed)
 
 - [imp.inner-pythagoras](../proofs/imp.inner-pythagoras.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.g10-prop-quotient-group-construction-bijection · definition · draft translation
+# dep.g10-prop-quotient-group-construction-bijection · definition · reviewed translation
 
 def.bijection used by prop.quotient-group-construction
 

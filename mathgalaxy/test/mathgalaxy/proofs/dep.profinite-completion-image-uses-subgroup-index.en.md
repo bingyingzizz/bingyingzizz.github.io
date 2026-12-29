@@ -1,4 +1,4 @@
-# dep.profinite-completion-image-uses-subgroup-index · definition · draft translation
+# dep.profinite-completion-image-uses-subgroup-index · definition · reviewed translation
 
 def.subgroup-index used by prop.profinite-completion-image
 

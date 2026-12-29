@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.hermitian-matrix-for-weyl-monotonicity](../proofs/dep.hermitian-matrix-for-weyl-monotonicity.en.md) · definition (draft)
 
-- [dep.positive-definite-matrix-for-weyl-monotonicity](../proofs/dep.positive-definite-matrix-for-weyl-monotonicity.en.md) · definition (draft)
+- [dep.positive-definite-matrix-for-weyl-monotonicity](../proofs/dep.positive-definite-matrix-for-weyl-monotonicity.en.md) · definition (reviewed)
 
-- [dep.eigenvalue-for-weyl-monotonicity](../proofs/dep.eigenvalue-for-weyl-monotonicity.en.md) · definition (draft)
+- [dep.eigenvalue-for-weyl-monotonicity](../proofs/dep.eigenvalue-for-weyl-monotonicity.en.md) · definition (reviewed)
 
 - [imp.weyl-monotonicity](../proofs/imp.weyl-monotonicity.en.md) · implication (draft)
 

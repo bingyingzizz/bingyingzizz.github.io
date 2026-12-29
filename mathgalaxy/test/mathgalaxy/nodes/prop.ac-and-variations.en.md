@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.ac-and-variations)　·　[Chinese page (authoritative)](./prop.ac-and-variations.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 37 · proposition · cluster Signed Measures and Decompositions (`analysis.signed`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\mu$ be a positive measure and $\nu$ a signed measure or complex measure on the same measurable space. Then
 
 $$\nu \ll  \mu \iff |\nu| \ll  \mu.$$

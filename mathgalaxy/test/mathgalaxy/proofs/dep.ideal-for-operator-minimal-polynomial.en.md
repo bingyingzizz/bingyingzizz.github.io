@@ -1,4 +1,4 @@
-# dep.ideal-for-operator-minimal-polynomial · definition · draft translation
+# dep.ideal-for-operator-minimal-polynomial · definition · reviewed translation
 
 def.ideal used by prop.operator-minimal-polynomial
 

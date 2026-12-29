@@ -1,4 +1,4 @@
-# dep.unitary-matrix-for-spectral-matrix-real · definition · draft translation
+# dep.unitary-matrix-for-spectral-matrix-real · definition · reviewed translation
 
 def.orthogonal-matrix used by thm.spectral-matrix-real
 

@@ -1,4 +1,4 @@
-# dep.quotient-group-construction-normal-subgroup · definition · draft translation
+# dep.quotient-group-construction-normal-subgroup · definition · reviewed translation
 
 def.normal-subgroup used by prop.quotient-group-construction
 

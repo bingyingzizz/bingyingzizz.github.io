@@ -1,4 +1,4 @@
-# def-link.settopab-product · definition · draft translation
+# def-link.settopab-product · definition · reviewed translation
 
 def.product used by prop.set-top-ab-complete
 

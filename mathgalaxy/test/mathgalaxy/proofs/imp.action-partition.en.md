@@ -1,4 +1,4 @@
-# imp.action-partition · implication · draft translation
+# imp.action-partition · implication · reviewed translation
 
 def.group-action + prop.quotient-partition + def.orbit ⇒ prop.action-partition
 

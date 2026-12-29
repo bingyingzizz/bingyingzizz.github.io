@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.rn-inverse)　·　[Chinese page (authoritative)](./cor.rn-inverse.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 39 · corollary · cluster Signed Measures and Decompositions (`analysis.signed`) · Functions of a Real Variable / Mathematical Analysis
 

@@ -1,4 +1,4 @@
-# dep.topological-group-uses-group · definition · draft translation
+# dep.topological-group-uses-group · definition · reviewed translation
 
 def.group used by def.topological-group
 

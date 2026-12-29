@@ -1,4 +1,4 @@
-# imp.dg-struct · implication · draft translation
+# imp.dg-struct · implication · reviewed translation
 
 def.moving-frame + def.connection-form + prop.exterior-derivative-laws + prop.exterior-graded-product ⇒ thm.structure-equations
 

@@ -1,4 +1,4 @@
-# dep.invariant-smith · definition · draft translation
+# dep.invariant-smith · definition · reviewed translation
 
 def.equivalent-matrices used by def.invariant-factor
 

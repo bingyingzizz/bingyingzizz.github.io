@@ -1,4 +1,4 @@
-# dep.algebraically-closed-for-fundamental-algebra · definition · draft translation
+# dep.algebraically-closed-for-fundamental-algebra · definition · reviewed translation
 
 def.algebraically-closed used by thm.fundamental-algebra
 

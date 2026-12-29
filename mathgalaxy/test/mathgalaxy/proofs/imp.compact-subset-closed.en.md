@@ -1,4 +1,4 @@
-# imp.compact-subset-closed · implication · draft translation
+# imp.compact-subset-closed · implication · reviewed translation
 
 prop.metric-ball-basis + prop.metric-subspace-topology + prop.hausdorff-compact-closed ⇒ prop.compact-subset-closed
 

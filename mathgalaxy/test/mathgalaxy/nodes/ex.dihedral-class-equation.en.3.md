@@ -11,6 +11,6 @@ The center is trivial when the number of sides is odd and has order two when it 
 
 - [def-link.dihedral-group-dihedral-class-equation](../proofs/def-link.dihedral-group-dihedral-class-equation.en.md) · definition (reviewed)
 
-- [imp.dihedral-class-equation](../proofs/imp.dihedral-class-equation.en.md) · implication (draft)
+- [imp.dihedral-class-equation](../proofs/imp.dihedral-class-equation.en.md) · implication (reviewed)
 
 > continued in nodes/ex.dihedral-class-equation.en.4.md

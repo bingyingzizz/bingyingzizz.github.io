@@ -1,4 +1,4 @@
-# dep.fa-ck-space-to-closed-subalgebra-lattice · definition · draft translation
+# dep.fa-ck-space-to-closed-subalgebra-lattice · definition · reviewed translation
 
 def.ck-space used by lem.closed-subalgebra-lattice
 

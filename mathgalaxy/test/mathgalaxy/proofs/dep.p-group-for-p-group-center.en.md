@@ -1,4 +1,4 @@
-# dep.p-group-for-p-group-center · definition · draft translation
+# dep.p-group-for-p-group-center · definition · reviewed translation
 
 def.p-group used by cor.p-group-center
 

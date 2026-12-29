@@ -2,7 +2,15 @@
 English entry · root `../`
 [in graph](../#n=prop.filtered-directed)　·　[Chinese page (authoritative)](./prop.filtered-directed.md)
 
-## Statement · **draft**
-For every small filtered category $I$, there is a directed set $J$ and a cofinal functor $u:J\to I$. Here a **directed set** means a nonempty poset in which every pair has a common upper bound, viewed as a category via its order. For every diagram $D:I\to\mathcal C$, $\varinjlim_J(D\circ u)$ exists if and only if $\varinjlim_I D$ exists, and in that case they are canonically isomorphic.
+## Notes · **reviewed**
+This reduces the computation of small filtered colimits to directed sets. In a directed set any two elements must have a common upper bound, but the set need not be a chain. When choosing objects at each stage one must also ensure compatibility of all transition morphisms.
+
+## Incoming relations and proofs
+
+- [dep.filtered-directed-poset](../proofs/dep.filtered-directed-poset.en.md) · definition (reviewed)
+
+- [imp.filtered-directed](../proofs/imp.filtered-directed.en.md) · implication (draft)
+
+- [def-dep.filtereddir-filtered](../proofs/def-dep.filtereddir-filtered.en.md) · definition (draft)
 
 > continued in nodes/prop.filtered-directed.en.3.md

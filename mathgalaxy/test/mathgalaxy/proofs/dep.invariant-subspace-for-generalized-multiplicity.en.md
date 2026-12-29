@@ -1,4 +1,4 @@
-# dep.invariant-subspace-for-generalized-multiplicity · definition · draft translation
+# dep.invariant-subspace-for-generalized-multiplicity · definition · reviewed translation
 
 def.invariant-subspace used by prop.generalized-multiplicity
 

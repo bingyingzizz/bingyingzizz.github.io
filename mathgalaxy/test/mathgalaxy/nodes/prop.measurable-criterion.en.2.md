@@ -6,7 +6,7 @@ English entry · root `../`
 
 $f : X \to Y$ **is measurable** $\iff f^{-1}(E) \in \mathcal{M}\quad  \forall E \in \mathcal{E}$
 
-## Notes · **draft**
+## Notes · **reviewed**
 For instance, when the codomain has its Borel structure, it suffices to check measurability of inverse images of open sets. If the measurable structures in the intermediate space do not agree, composition may fail; see `ex.lebesgue-composition`.
 
 ## Incoming relations and proofs

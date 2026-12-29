@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.ind-representable-iff-left-exact-limit](../proofs/dep.ind-representable-iff-left-exact-limit.en.md) · definition (draft)
 
-- [def-link.indrepr-exactfun](../proofs/def-link.indrepr-exactfun.en.md) · definition (draft)
+- [def-link.indrepr-exactfun](../proofs/def-link.indrepr-exactfun.en.md) · definition (reviewed)
 
 - [imp.ind-representable-iff-left-exact](../proofs/imp.ind-representable-iff-left-exact.en.md) · implication (draft)
 

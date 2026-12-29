@@ -1,4 +1,4 @@
-# dep.formula-satisfaction · definition · draft translation
+# dep.formula-satisfaction · definition · reviewed translation
 
 def.formula used by def.satisfaction
 

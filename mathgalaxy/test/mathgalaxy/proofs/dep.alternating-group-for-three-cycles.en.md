@@ -1,4 +1,4 @@
-# dep.alternating-group-for-three-cycles · definition · draft translation
+# dep.alternating-group-for-three-cycles · definition · reviewed translation
 
 def.alternating-group used by prop.three-cycles
 

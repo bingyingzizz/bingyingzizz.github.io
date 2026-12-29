@@ -1,4 +1,4 @@
-# dep.hermitian-matrix-for-hermitian-power-iteration · definition · draft translation
+# dep.hermitian-matrix-for-hermitian-power-iteration · definition · reviewed translation
 
 def.hermitian-matrix used by prop.hermitian-power-iteration
 

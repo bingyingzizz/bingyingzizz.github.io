@@ -8,7 +8,7 @@ In the integral proof the outer radius must satisfy $|z-a|<\rho<r$ so that the e
 
 - [dep.holomorphic-to-riemann-removable](../proofs/dep.holomorphic-to-riemann-removable.en.md) · definition (draft)
 
-- [dep.isolated-singularity-to-riemann-removable](../proofs/dep.isolated-singularity-to-riemann-removable.en.md) · definition (draft)
+- [dep.isolated-singularity-to-riemann-removable](../proofs/dep.isolated-singularity-to-riemann-removable.en.md) · definition (reviewed)
 
 - [imp.removable](../proofs/imp.removable.en.md) · implication (draft)
 

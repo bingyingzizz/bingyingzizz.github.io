@@ -1,4 +1,4 @@
-# dep.unitary-matrix-for-hermitian-spectral · definition · draft translation
+# dep.unitary-matrix-for-hermitian-spectral · definition · reviewed translation
 
 def.unitary-matrix used by cor.hermitian-spectral
 

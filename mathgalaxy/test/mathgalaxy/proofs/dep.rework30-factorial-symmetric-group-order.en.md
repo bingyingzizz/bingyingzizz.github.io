@@ -1,4 +1,4 @@
-# dep.rework30-factorial-symmetric-group-order · definition · draft translation
+# dep.rework30-factorial-symmetric-group-order · definition · reviewed translation
 
 def.factorial used by prop.symmetric-group-order
 

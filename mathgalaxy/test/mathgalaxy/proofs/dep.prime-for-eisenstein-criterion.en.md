@@ -1,4 +1,4 @@
-# dep.prime-for-eisenstein-criterion · definition · draft translation
+# dep.prime-for-eisenstein-criterion · definition · reviewed translation
 
 def.prime used by prop.eisenstein-criterion
 

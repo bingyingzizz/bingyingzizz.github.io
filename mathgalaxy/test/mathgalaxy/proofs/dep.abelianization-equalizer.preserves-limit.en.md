@@ -1,4 +1,4 @@
-# dep.abelianization-equalizer.preserves-limit · definition · draft translation
+# dep.abelianization-equalizer.preserves-limit · definition · reviewed translation
 
 def.preserves-limit used by ex.abelianization-equalizer
 

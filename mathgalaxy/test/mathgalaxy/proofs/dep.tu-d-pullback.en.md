@@ -1,4 +1,4 @@
-# dep.tu-d-pullback · definition · draft translation
+# dep.tu-d-pullback · definition · reviewed translation
 
 def.exterior-derivative used by prop.pullback-forms
 

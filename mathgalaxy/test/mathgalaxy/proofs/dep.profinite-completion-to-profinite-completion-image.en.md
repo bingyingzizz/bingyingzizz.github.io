@@ -1,4 +1,4 @@
-# dep.profinite-completion-to-profinite-completion-image · definition · draft translation
+# dep.profinite-completion-to-profinite-completion-image · definition · reviewed translation
 
 def.profinite-completion used by prop.profinite-completion-image
 

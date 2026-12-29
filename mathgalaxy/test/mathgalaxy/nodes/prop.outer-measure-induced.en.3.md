@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.outer-measure-induced-bound](../proofs/dep.outer-measure-induced-bound.en.md) · definition (draft)
 
-- [imp.premeasure-to-outer](../proofs/imp.premeasure-to-outer.en.md) · implication (draft)
+- [imp.premeasure-to-outer](../proofs/imp.premeasure-to-outer.en.md) · implication (reviewed)
 
 - [dep.outer-measure-outer-measure-induced](../proofs/dep.outer-measure-outer-measure-induced.en.md) · definition (reviewed)
 

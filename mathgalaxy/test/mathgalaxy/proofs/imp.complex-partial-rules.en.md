@@ -1,4 +1,4 @@
-# imp.complex-partial-rules · implication · draft translation
+# imp.complex-partial-rules · implication · reviewed translation
 
 def.complex-partial + prop.wirtinger-expansion ⇒ prop.complex-partial-rules
 

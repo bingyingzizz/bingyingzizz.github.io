@@ -1,4 +1,4 @@
-# dep.provability-completeness · definition · draft translation
+# dep.provability-completeness · definition · reviewed translation
 
 def.provability used by thm.completeness-first-order
 

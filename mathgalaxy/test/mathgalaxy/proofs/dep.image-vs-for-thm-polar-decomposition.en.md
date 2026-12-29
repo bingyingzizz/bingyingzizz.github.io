@@ -1,4 +1,4 @@
-# dep.image-vs-for-thm-polar-decomposition · definition · draft translation
+# dep.image-vs-for-thm-polar-decomposition · definition · reviewed translation
 
 def.image-vs used by thm.polar-decomposition
 

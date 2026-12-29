@@ -1,4 +1,4 @@
-# dep.complex-to-winding-components · definition · draft translation
+# dep.complex-to-winding-components · definition · reviewed translation
 
 def.complex used by prop.winding-components
 

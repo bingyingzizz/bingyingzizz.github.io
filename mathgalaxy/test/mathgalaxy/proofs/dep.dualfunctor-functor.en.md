@@ -1,4 +1,4 @@
-# dep.dualfunctor-functor · definition · draft translation
+# dep.dualfunctor-functor · definition · reviewed translation
 
 def.functor used by def.dual-functor
 

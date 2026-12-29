@@ -1,4 +1,4 @@
-# dep.ab-action · definition · draft translation
+# dep.ab-action · definition · reviewed translation
 
 def.group-action used by def.associated-bundle
 

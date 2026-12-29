@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [def-link.isolated-laurent](../proofs/def-link.isolated-laurent.en.md) · definition (reviewed)
 
-- [dep.sym-complex-def-isolated-singularity](../proofs/dep.sym-complex-def-isolated-singularity.en.md) · definition (draft)
+- [dep.sym-complex-def-isolated-singularity](../proofs/dep.sym-complex-def-isolated-singularity.en.md) · definition (reviewed)
 
 
 Cite: `def.isolated-singularity` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

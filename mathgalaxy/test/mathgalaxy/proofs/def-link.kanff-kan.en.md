@@ -1,4 +1,4 @@
-# def-link.kanff-kan · definition · draft translation
+# def-link.kanff-kan · definition · reviewed translation
 
 def.kan-extension used by prop.kan-extension-fully-faithful
 

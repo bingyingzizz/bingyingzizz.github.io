@@ -1,4 +1,4 @@
-# dep.vs-for-thm-cauchy-schwarz · definition · draft translation
+# dep.vs-for-thm-cauchy-schwarz · definition · reviewed translation
 
 def.linear-independence used by thm.cauchy-schwarz
 

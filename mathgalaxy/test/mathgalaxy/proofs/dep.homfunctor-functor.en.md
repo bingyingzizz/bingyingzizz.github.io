@@ -1,4 +1,4 @@
-# dep.homfunctor-functor · definition · draft translation
+# dep.homfunctor-functor · definition · reviewed translation
 
 def.functor used by def.hom-functor
 

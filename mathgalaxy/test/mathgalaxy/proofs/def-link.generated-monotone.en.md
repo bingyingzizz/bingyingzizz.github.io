@@ -1,4 +1,4 @@
-# def-link.generated-monotone · definition · draft translation
+# def-link.generated-monotone · definition · reviewed translation
 
 def.generated-sigma used by thm.monotone-class
 

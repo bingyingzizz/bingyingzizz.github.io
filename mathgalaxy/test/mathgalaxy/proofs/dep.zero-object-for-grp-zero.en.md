@@ -1,4 +1,4 @@
-# dep.zero-object-for-grp-zero · definition · draft translation
+# dep.zero-object-for-grp-zero · definition · reviewed translation
 
 def.zero-object used by prop.grp-zero
 

@@ -1,4 +1,4 @@
-# dep.uniform-convergence-to-ck-uniform-metric · definition · draft translation
+# dep.uniform-convergence-to-ck-uniform-metric · definition · reviewed translation
 
 def.uniform-convergence used by prop.ck-uniform-metric
 

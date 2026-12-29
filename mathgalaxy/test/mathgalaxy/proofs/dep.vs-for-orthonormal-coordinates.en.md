@@ -1,4 +1,4 @@
-# dep.vs-for-orthonormal-coordinates · definition · draft translation
+# dep.vs-for-orthonormal-coordinates · definition · reviewed translation
 
 def.vs used by prop.orthonormal-coordinates
 

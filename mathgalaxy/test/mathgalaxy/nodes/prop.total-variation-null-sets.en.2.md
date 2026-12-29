@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.total-variation-null-sets)　·　[Chinese page (authoritative)](./prop.total-variation-null-sets.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\nu$ be a signed measure or complex measure on the measurable space $(X,\mathcal M)$.
 
 **(a)** For $E\in\mathcal M$, $E$ is a null set for $\nu$ if and only if $|\nu|(E)=0$.

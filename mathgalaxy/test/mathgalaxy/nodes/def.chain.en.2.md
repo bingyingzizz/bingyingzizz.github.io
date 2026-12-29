@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.chain)　·　[Chinese page (authoritative)](./def.chain.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For a maximal chain containing a given chain, see `thm.hausdorff`. For obtaining a maximal element of a poset from upper bounds of chains, see `lem.zorn`.
 
 ## Incoming relations and proofs

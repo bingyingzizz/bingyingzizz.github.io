@@ -1,4 +1,4 @@
-# dep.torsor-uses-group-action · definition · draft translation
+# dep.torsor-uses-group-action · definition · reviewed translation
 
 def.group-action used by def.torsor
 

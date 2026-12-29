@@ -1,4 +1,4 @@
-# def-link.series-leibniz-alternating-series · definition · draft translation
+# def-link.series-leibniz-alternating-series · definition · reviewed translation
 
 def.series used by thm.leibniz-alternating-series
 

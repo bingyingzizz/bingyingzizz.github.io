@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.exterior-d-partial](../proofs/dep.exterior-d-partial.en.md) · definition (draft)
 
-- [dep.tu-form-exterior-d](../proofs/dep.tu-form-exterior-d.en.md) · definition (draft)
+- [dep.tu-form-exterior-d](../proofs/dep.tu-form-exterior-d.en.md) · definition (reviewed)
 
 
 Cite: `def.exterior-derivative` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

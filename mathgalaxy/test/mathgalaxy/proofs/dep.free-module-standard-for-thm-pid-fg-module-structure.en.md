@@ -1,4 +1,4 @@
-# dep.free-module-standard-for-thm-pid-fg-module-structure · definition · draft translation
+# dep.free-module-standard-for-thm-pid-fg-module-structure · definition · reviewed translation
 
 def.free-module-standard used by thm.pid-fg-module-structure
 

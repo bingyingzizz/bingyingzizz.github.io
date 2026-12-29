@@ -1,4 +1,4 @@
-# dep.linear-map-for-nilpotent · definition · draft translation
+# dep.linear-map-for-nilpotent · definition · reviewed translation
 
 def.linear-map used by def.nilpotent
 

@@ -6,7 +6,7 @@ The pointwise product of two homomorphisms need not preserve multiplication. For
 
 ## Incoming relations and proofs
 
-- [atlas.dep.category-mon](../proofs/atlas.dep.category-mon.en.md) · definition (draft)
+- [atlas.dep.category-mon](../proofs/atlas.dep.category-mon.en.md) · definition (reviewed)
 
 - [atlas.dep.monoid-mon](../proofs/atlas.dep.monoid-mon.en.md) · definition (reviewed)
 

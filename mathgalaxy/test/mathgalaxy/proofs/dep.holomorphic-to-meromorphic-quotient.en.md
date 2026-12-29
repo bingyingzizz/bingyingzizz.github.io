@@ -1,4 +1,4 @@
-# dep.holomorphic-to-meromorphic-quotient · definition · draft translation
+# dep.holomorphic-to-meromorphic-quotient · definition · reviewed translation
 
 def.holomorphic used by prop.meromorphic-quotient
 

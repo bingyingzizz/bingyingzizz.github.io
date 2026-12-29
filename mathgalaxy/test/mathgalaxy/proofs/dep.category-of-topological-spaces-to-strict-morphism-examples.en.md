@@ -1,4 +1,4 @@
-# dep.category-of-topological-spaces-to-strict-morphism-examples · definition · draft translation
+# dep.category-of-topological-spaces-to-strict-morphism-examples · definition · reviewed translation
 
 def.category-of-topological-spaces used by prop.strict-morphism-examples
 

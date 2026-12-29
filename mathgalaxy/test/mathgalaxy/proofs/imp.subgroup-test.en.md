@@ -1,4 +1,4 @@
-# imp.subgroup-test · implication · draft translation
+# imp.subgroup-test · implication · reviewed translation
 
 def.subgroup + prop.group-basic ⇒ prop.subgroup-test
 

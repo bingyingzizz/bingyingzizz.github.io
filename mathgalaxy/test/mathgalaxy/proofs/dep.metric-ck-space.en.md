@@ -1,4 +1,4 @@
-# dep.metric-ck-space · definition · draft translation
+# dep.metric-ck-space · definition · reviewed translation
 
 def.metric-space used by def.ck-space
 

@@ -1,4 +1,4 @@
-# def-link.group-abelian-groups · definition · draft translation
+# def-link.group-abelian-groups · definition · reviewed translation
 
 def.group used by def.category-of-abelian-groups
 

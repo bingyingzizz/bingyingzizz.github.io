@@ -1,4 +1,4 @@
-# dep.normalizer-action · definition · draft translation
+# dep.normalizer-action · definition · reviewed translation
 
 def.group-action used by def.normalizer
 

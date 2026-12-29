@@ -1,4 +1,4 @@
-# dep.complex-infinite-product-limit · definition · draft translation
+# dep.complex-infinite-product-limit · definition · reviewed translation
 
 def.metric-convergence used by def.infinite-product-complex
 

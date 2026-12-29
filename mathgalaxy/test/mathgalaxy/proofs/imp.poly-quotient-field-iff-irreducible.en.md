@@ -1,4 +1,4 @@
-# imp.poly-quotient-field-iff-irreducible · implication · draft translation
+# imp.poly-quotient-field-iff-irreducible · implication · reviewed translation
 
 prop.monic-ideal-generator + prop.prime-ideal + prop.polynomial-ring-domain ⇒ prop.poly-quotient-field-iff-irreducible
 

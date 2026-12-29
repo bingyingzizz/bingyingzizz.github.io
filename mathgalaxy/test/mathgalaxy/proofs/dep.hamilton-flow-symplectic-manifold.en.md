@@ -1,4 +1,4 @@
-# dep.hamilton-flow-symplectic-manifold · definition · draft translation
+# dep.hamilton-flow-symplectic-manifold · definition · reviewed translation
 
 def.symplectic-manifold used by prop.hamilton-flow
 

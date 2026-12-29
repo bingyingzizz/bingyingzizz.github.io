@@ -15,7 +15,7 @@ layer 39 · 定理 · 内积空间与正交性 · 抽象代数
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [第 5 页](./thm.spectral-theorem.5.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Astra/6b31ee37-f20c-83e9-9e94-a5b7b6dc11de (2026-12-28) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./thm.spectral-theorem.3.md)
 
 refs: S. Axler, Linear Algebra Done Right, 4th ed., 7.29；Horn–Johnson, Matrix Analysis, 2nd ed., Ch. 2；Hoffman–Kunze, Linear Algebra, Ch. 8；Roman, Advanced Linear Algebra, Ch. 11

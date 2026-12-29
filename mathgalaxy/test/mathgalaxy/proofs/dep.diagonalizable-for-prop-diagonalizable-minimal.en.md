@@ -1,4 +1,4 @@
-# dep.diagonalizable-for-prop-diagonalizable-minimal · definition · draft translation
+# dep.diagonalizable-for-prop-diagonalizable-minimal · definition · reviewed translation
 
 def.diagonalizable used by prop.diagonalizable-minimal
 

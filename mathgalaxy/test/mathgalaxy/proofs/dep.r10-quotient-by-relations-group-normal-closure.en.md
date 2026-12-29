@@ -1,4 +1,4 @@
-# dep.r10-quotient-by-relations-group-normal-closure · definition · draft translation
+# dep.r10-quotient-by-relations-group-normal-closure · definition · reviewed translation
 
 def.group-normal-closure used by prop.quotient-by-relations
 

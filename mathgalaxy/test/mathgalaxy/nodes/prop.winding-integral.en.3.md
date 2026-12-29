@@ -2,9 +2,16 @@
 English entry · root `../`
 [in graph](../#n=prop.winding-integral)　·　[Chinese page (authoritative)](./prop.winding-integral.md)
 
-## Notes · **draft**
-The integral definition of winding number gives the normalization constant, while the argument-increment formula explains its geometric meaning. Traversing the curve in reverse changes the sign; orientation-preserving reparametrizations leave the winding number unchanged. In the complement of the curve, the integral depends continuously on $a$; combined with integer-valuedness this shows constancy on each connected component, see `prop.winding-components`.
+- [dep.contour-integral-to-winding-integral](../proofs/dep.contour-integral-to-winding-integral.en.md) · definition (draft)
 
-## Incoming relations and proofs
+- [dep.winding-number-to-winding-integral](../proofs/dep.winding-number-to-winding-integral.en.md) · definition (reviewed)
 
-> continued in nodes/prop.winding-integral.en.4.md
+- [dep.exp-function-to-winding-integral](../proofs/dep.exp-function-to-winding-integral.en.md) · definition (draft)
+
+- [dep.pi-to-winding-integral](../proofs/dep.pi-to-winding-integral.en.md) · definition (reviewed)
+
+- [e6.implication](../proofs/e6.implication.en.md) · implication (draft)
+
+
+Cite: `prop.winding-integral` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

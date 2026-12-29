@@ -1,4 +1,4 @@
-# dep.field-as-coefficient-of-polyring · definition · draft translation
+# dep.field-as-coefficient-of-polyring · definition · reviewed translation
 
 def.field used by def.polynomial-ring
 

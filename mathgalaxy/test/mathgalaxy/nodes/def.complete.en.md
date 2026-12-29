@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.complete)　·　[Chinese page (authoritative)](./def.complete.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 21 · definition · cluster Metric Spaces (`topology.metric`) · Topology
 

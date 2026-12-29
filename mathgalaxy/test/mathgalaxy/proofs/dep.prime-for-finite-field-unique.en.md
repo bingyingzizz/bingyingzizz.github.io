@@ -1,4 +1,4 @@
-# dep.prime-for-finite-field-unique · definition · draft translation
+# dep.prime-for-finite-field-unique · definition · reviewed translation
 
 def.prime used by thm.finite-field-unique
 

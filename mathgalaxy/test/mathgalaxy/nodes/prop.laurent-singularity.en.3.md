@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.laurent-series-to-laurent-singularity](../proofs/dep.laurent-series-to-laurent-singularity.en.md) · definition (draft)
 
-- [dep.holomorphic-to-laurent-singularity](../proofs/dep.holomorphic-to-laurent-singularity.en.md) · definition (draft)
+- [dep.holomorphic-to-laurent-singularity](../proofs/dep.holomorphic-to-laurent-singularity.en.md) · definition (reviewed)
 
 
 Cite: `prop.laurent-singularity` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

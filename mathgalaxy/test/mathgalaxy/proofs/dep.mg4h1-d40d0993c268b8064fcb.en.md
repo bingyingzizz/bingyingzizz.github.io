@@ -1,4 +1,4 @@
-# dep.mg4h1-d40d0993c268b8064fcb · definition · draft translation
+# dep.mg4h1-d40d0993c268b8064fcb · definition · reviewed translation
 
 def.field-extension used by thm.finite-field-galois
 

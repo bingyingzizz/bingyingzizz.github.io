@@ -1,4 +1,4 @@
-# imp.circle-exponential-orthogonality · implication · draft translation
+# imp.circle-exponential-orthogonality · implication · reviewed translation
 
 prop.complex-exp-polar + prop.exp-properties + prop.integrable-examples + thm.ftc-riemann-part2 + prop.riemann-implies-lebesgue ⇒ prop.circle-exponential-orthogonality
 

@@ -1,4 +1,4 @@
-# dep.direct-sum-for-orthogonal-splitting · definition · draft translation
+# dep.direct-sum-for-orthogonal-splitting · definition · reviewed translation
 
 def.direct-sum used by prop.orthogonal-splitting
 

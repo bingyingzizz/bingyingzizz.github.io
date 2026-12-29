@@ -1,4 +1,4 @@
-# dep.lieg-field-third · definition · draft translation
+# dep.lieg-field-third · definition · reviewed translation
 
 def.left-invariant-field used by thm.lie-third
 

@@ -1,4 +1,4 @@
-# dep.group-action-uses-function · definition · draft translation
+# dep.group-action-uses-function · definition · reviewed translation
 
 def.function used by def.group-action
 

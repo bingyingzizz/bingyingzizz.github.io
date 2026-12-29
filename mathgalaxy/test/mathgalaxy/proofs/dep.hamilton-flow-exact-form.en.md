@@ -1,4 +1,4 @@
-# dep.hamilton-flow-exact-form · definition · draft translation
+# dep.hamilton-flow-exact-form · definition · reviewed translation
 
 def.exact-form used by prop.hamilton-flow
 

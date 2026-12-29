@@ -1,4 +1,4 @@
-# imp.prime-order-cyclic · implication · draft translation
+# imp.prime-order-cyclic · implication · reviewed translation
 
 thm.lagrange + prop.cyclic-model ⇒ cor.prime-order-cyclic
 

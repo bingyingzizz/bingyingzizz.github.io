@@ -1,4 +1,4 @@
-# dep.inner-product-for-self-adjoint-operator · definition · draft translation
+# dep.inner-product-for-self-adjoint-operator · definition · reviewed translation
 
 def.inner-product used by def.self-adjoint-operator
 

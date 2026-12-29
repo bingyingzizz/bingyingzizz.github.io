@@ -1,4 +1,4 @@
-# dep.cyclic-group-for-cyclic-subgroups · definition · draft translation
+# dep.cyclic-group-for-cyclic-subgroups · definition · reviewed translation
 
 def.cyclic-group used by prop.cyclic-subgroups
 

@@ -1,4 +1,4 @@
-# imp.action-permutations · implication · draft translation
+# imp.action-permutations · implication · reviewed translation
 
 def.group-action + def.permutation-group + def.group-hom + def.stabilizer + lem.group-hom-injective ⇒ prop.action-permutations
 

@@ -9,6 +9,6 @@ For example, grouping $\sum_{n=2}^\infty 1/(n\ln n)$ starting at $n=2$ gives the
 
 ## Incoming relations and proofs
 
-- [dep.series-to-cauchy-condensation](../proofs/dep.series-to-cauchy-condensation.en.md) · definition (draft)
+- [dep.series-to-cauchy-condensation](../proofs/dep.series-to-cauchy-condensation.en.md) · definition (reviewed)
 
 > continued in nodes/thm.cauchy-condensation.en.3.md

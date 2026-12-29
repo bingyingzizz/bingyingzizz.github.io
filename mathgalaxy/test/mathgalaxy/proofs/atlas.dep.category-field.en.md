@@ -1,4 +1,4 @@
-# atlas.dep.category-field · definition · draft translation
+# atlas.dep.category-field · definition · reviewed translation
 
 def.category used by def.category-of-fields
 

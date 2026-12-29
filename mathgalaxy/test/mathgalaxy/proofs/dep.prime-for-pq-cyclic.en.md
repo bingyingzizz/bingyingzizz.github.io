@@ -1,4 +1,4 @@
-# dep.prime-for-pq-cyclic · definition · draft translation
+# dep.prime-for-pq-cyclic · definition · reviewed translation
 
 def.prime used by cor.pq-cyclic
 

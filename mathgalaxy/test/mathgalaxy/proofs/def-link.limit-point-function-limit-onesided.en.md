@@ -1,4 +1,4 @@
-# def-link.limit-point-function-limit-onesided · definition · draft translation
+# def-link.limit-point-function-limit-onesided · definition · reviewed translation
 
 def.limit-point used by def.function-limit-onesided
 

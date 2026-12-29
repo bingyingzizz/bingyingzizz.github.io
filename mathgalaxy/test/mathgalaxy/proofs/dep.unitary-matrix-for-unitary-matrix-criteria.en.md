@@ -1,4 +1,4 @@
-# dep.unitary-matrix-for-unitary-matrix-criteria · definition · draft translation
+# dep.unitary-matrix-for-unitary-matrix-criteria · definition · reviewed translation
 
 def.unitary-matrix used by prop.unitary-matrix-criteria
 

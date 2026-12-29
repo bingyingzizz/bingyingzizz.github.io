@@ -8,9 +8,9 @@ English entry · root `../`
 
 - [dep.cone-to-preserves-limit](../proofs/dep.cone-to-preserves-limit.en.md) · definition (draft)
 
-- [def-dep.preslim-limit](../proofs/def-dep.preslim-limit.en.md) · definition (draft)
+- [def-dep.preslim-limit](../proofs/def-dep.preslim-limit.en.md) · definition (reviewed)
 
-- [def-dep.preslim-functor](../proofs/def-dep.preslim-functor.en.md) · definition (draft)
+- [def-dep.preslim-functor](../proofs/def-dep.preslim-functor.en.md) · definition (reviewed)
 
 
 Cite: `def.preserves-limit` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

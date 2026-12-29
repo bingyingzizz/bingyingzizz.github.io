@@ -1,4 +1,4 @@
-# dep.action-permutations-uses-group-kernel · definition · draft translation
+# dep.action-permutations-uses-group-kernel · definition · reviewed translation
 
 def.group-kernel used by prop.action-permutations
 

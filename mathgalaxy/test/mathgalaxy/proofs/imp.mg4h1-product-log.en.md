@@ -1,4 +1,4 @@
-# imp.mg4h1-product-log · implication · draft translation
+# imp.mg4h1-product-log · implication · reviewed translation
 
 prop.log-properties + prop.exp-real-range + def.log-function + prop.limit-arithmetic ⇒ thm.product-log
 

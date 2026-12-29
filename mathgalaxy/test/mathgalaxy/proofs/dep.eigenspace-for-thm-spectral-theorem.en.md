@@ -1,4 +1,4 @@
-# dep.eigenspace-for-thm-spectral-theorem · definition · draft translation
+# dep.eigenspace-for-thm-spectral-theorem · definition · reviewed translation
 
 def.eigenspace used by thm.spectral-theorem
 

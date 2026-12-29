@@ -1,4 +1,4 @@
-# imp.inner-induced-metric · implication · draft translation
+# imp.inner-induced-metric · implication · reviewed translation
 
 def.inner-product + def.induced-norm + thm.cauchy-schwarz + def.norm + def.metric-space ⇒ prop.inner-induced-metric
 

@@ -1,4 +1,4 @@
-# def-link.measure-egorov · definition · draft translation
+# def-link.measure-egorov · definition · reviewed translation
 
 def.measure used by thm.egorov
 

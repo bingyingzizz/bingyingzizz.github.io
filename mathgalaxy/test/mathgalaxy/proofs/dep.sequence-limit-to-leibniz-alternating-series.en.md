@@ -1,4 +1,4 @@
-# dep.sequence-limit-to-leibniz-alternating-series · definition · draft translation
+# dep.sequence-limit-to-leibniz-alternating-series · definition · reviewed translation
 
 def.sequence-limit used by thm.leibniz-alternating-series
 

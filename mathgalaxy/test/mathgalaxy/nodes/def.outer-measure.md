@@ -15,7 +15,7 @@ layer 20 · 定义 · 测度的构造 · 实变函数+数学分析
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 9 页](./def.outer-measure.9.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Astra/6b31ed1f-3670-83e9-aef1-a46e38fe11cb (2026-12-28) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./def.outer-measure.3.md)
 
 refs: Rudi Weikard, Real Analysis, MA 645/646 (2024), §2.2.1, p. 12；Halmos, Measure Theory, §11；Folland, Real Analysis, §1.4

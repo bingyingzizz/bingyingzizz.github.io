@@ -1,4 +1,4 @@
-# dep.char-poly-for-diagonalizable · definition · draft translation
+# dep.char-poly-for-diagonalizable · definition · reviewed translation
 
 def.char-poly used by thm.diagonalizable
 

@@ -1,4 +1,4 @@
-# dep.g10-prop-coset-partition-subgroup-index · definition · draft translation
+# dep.g10-prop-coset-partition-subgroup-index · definition · reviewed translation
 
 def.subgroup-index used by prop.coset-partition
 

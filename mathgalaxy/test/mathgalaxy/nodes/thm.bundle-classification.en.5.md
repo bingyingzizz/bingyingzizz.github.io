@@ -6,6 +6,6 @@ When changing the structure group, both transition functions and changes of fram
 
 ## Incoming relations and proofs
 
-- [dep.mf2-vectorbundle-bundleclass](../proofs/dep.mf2-vectorbundle-bundleclass.en.md) · definition (draft)
+- [dep.mf2-vectorbundle-bundleclass](../proofs/dep.mf2-vectorbundle-bundleclass.en.md) · definition (reviewed)
 
 > continued in nodes/thm.bundle-classification.en.6.md

@@ -1,4 +1,4 @@
-# dep.companion-matrix-for-rational-canonical-form · definition · draft translation
+# dep.companion-matrix-for-rational-canonical-form · definition · reviewed translation
 
 def.companion-matrix used by thm.rational-canonical-form
 

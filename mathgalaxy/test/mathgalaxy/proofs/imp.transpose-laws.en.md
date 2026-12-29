@@ -1,4 +1,4 @@
-# imp.transpose-laws · implication · draft translation
+# imp.transpose-laws · implication · reviewed translation
 
 def.ring + def.matrix-operations + def.transpose + def.invertible-matrix ⇒ prop.transpose-laws
 

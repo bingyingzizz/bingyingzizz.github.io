@@ -1,4 +1,4 @@
-# dep.hom-functor-to-localization-hom-colim · definition · draft translation
+# dep.hom-functor-to-localization-hom-colim · definition · reviewed translation
 
 def.hom-functor used by prop.localization-hom-colim
 

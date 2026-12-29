@@ -1,4 +1,4 @@
-# imp.ac-epsilon-delta · implication · draft translation
+# imp.ac-epsilon-delta · implication · reviewed translation
 
 **$(\implies )$ Proof by contradiction.** Suppose some $\varepsilon > 0$ exists such that for **every** $n$ one can find $E_n \in \mathcal{M}$ satisfying
 

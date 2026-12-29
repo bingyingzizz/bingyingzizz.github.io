@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.product-measure)　·　[Chinese page (authoritative)](./def.product-measure.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $(X, \mathcal{M}, \mu )$ and $(Y, \mathcal{N}, \nu )$ be measure spaces.
 
 **① Rectangles.** A set of the form $A \times B$ ($A \in \mathcal{M}$, $B \in \mathcal{N}$) is called a (measurable) rectangle.

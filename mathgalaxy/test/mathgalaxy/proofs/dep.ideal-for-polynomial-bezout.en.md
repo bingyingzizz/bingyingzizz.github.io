@@ -1,4 +1,4 @@
-# dep.ideal-for-polynomial-bezout · definition · draft translation
+# dep.ideal-for-polynomial-bezout · definition · reviewed translation
 
 def.ideal used by prop.polynomial-bezout
 

@@ -1,4 +1,4 @@
-# imp.ratio-test-eventual · implication · draft translation
+# imp.ratio-test-eventual · implication · reviewed translation
 
 def.series + def.limsup-liminf + thm.comparison-test + thm.geometric-series + thm.series-linearity + thm.series-term-zero ⇒ prop.ratio-test-eventual
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.slicemono-mono](../proofs/def-link.slicemono-mono.en.md) · definition (draft)
 
-- [def-link.slicemono-slice](../proofs/def-link.slicemono-slice.en.md) · definition (draft)
+- [def-link.slicemono-slice](../proofs/def-link.slicemono-slice.en.md) · definition (reviewed)
 
 - [imp.slice-fully-faithful-mono](../proofs/imp.slice-fully-faithful-mono.en.md) · implication (reviewed)
 

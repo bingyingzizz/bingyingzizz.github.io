@@ -1,4 +1,4 @@
-# dep.module-for-operator-presentation · definition · draft translation
+# dep.module-for-operator-presentation · definition · reviewed translation
 
 def.module used by prop.operator-presentation
 

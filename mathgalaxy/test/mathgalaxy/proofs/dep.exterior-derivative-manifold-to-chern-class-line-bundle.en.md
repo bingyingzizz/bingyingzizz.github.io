@@ -1,4 +1,4 @@
-# dep.exterior-derivative-manifold-to-chern-class-line-bundle · definition · draft translation
+# dep.exterior-derivative-manifold-to-chern-class-line-bundle · definition · reviewed translation
 
 def.exterior-derivative-manifold used by prop.chern-class-line-bundle
 

@@ -1,4 +1,4 @@
-# dep-clb-closed · definition · draft translation
+# dep-clb-closed · definition · reviewed translation
 
 def.closed-surface used by prop.chern-class-line-bundle
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.orthsim-similarity](../proofs/dep.orthsim-similarity.en.md) · definition (reviewed)
 
-- [dep.orthsim-congruent](../proofs/dep.orthsim-congruent.en.md) · definition (draft)
+- [dep.orthsim-congruent](../proofs/dep.orthsim-congruent.en.md) · definition (reviewed)
 
 - [dep.orthsim-unitary](../proofs/dep.orthsim-unitary.en.md) · definition (reviewed)
 

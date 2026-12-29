@@ -1,4 +1,4 @@
-# dep.lieg-group-mc · definition · draft translation
+# dep.lieg-group-mc · definition · reviewed translation
 
 def.lie-group used by thm.maurer-cartan
 

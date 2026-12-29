@@ -1,4 +1,4 @@
-# dep.orthogonality-for-finite-adjoint · definition · draft translation
+# dep.orthogonality-for-finite-adjoint · definition · reviewed translation
 
 def.orthonormal-basis-algebraic used by prop.finite-adjoint
 

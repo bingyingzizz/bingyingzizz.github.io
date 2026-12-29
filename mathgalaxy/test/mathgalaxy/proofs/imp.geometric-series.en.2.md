@@ -1,4 +1,4 @@
-# imp.geometric-series · implication · draft translation
+# imp.geometric-series · implication · reviewed translation
 
 Given $\varepsilon > 0$, by `cor.archimedean-epsilon` choose $N$ such that $1/(Nh) < \varepsilon$. Thus $s_N \to 1/(1-q)$.
 

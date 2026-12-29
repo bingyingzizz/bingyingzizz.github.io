@@ -1,4 +1,4 @@
-# dep.nilpotent-for-nilpotent-criteria · definition · draft translation
+# dep.nilpotent-for-nilpotent-criteria · definition · reviewed translation
 
 def.nilpotent used by prop.nilpotent-criteria
 

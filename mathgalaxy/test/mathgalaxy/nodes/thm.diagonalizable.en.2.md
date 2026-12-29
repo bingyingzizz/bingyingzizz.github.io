@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.diagonalizable)　·　[Chinese page (authoritative)](./thm.diagonalizable.md)
 
-**(1)** $T$ is **diagonalizable**: there is a basis in which the matrix of $T$ is diagonal;
-
 **(2)** $V = E_{\lambda_1} \oplus \cdots \oplus E_{\lambda_m}$, i.e. the eigenvectors span all of $V$;
 
 **(3)** $\sum_i \dim E_{\lambda_i} = n$ (the sum of the geometric multiplicities equals $n$);

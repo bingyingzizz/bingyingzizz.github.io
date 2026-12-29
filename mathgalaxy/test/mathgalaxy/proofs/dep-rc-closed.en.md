@@ -1,4 +1,4 @@
-# dep-rc-closed · definition · draft translation
+# dep-rc-closed · definition · reviewed translation
 
 def.closed-set used by def.relatively-compact
 

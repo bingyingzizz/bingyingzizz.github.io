@@ -9,6 +9,6 @@ The product of any small family of sets is its indexed Cartesian product. See `p
 
 ## Incoming relations and proofs
 
-- [imp.cartesian-set-product](../proofs/imp.cartesian-set-product.en.md) · implication (draft)
+- [imp.cartesian-set-product](../proofs/imp.cartesian-set-product.en.md) · implication (reviewed)
 
 > continued in nodes/prop.cartesian-product-is-set-product.en.4.md

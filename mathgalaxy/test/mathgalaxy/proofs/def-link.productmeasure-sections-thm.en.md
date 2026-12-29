@@ -1,4 +1,4 @@
-# def-link.productmeasure-sections-thm · definition · draft translation
+# def-link.productmeasure-sections-thm · definition · reviewed translation
 
 def.product-measure used by thm.product-measure-sections
 

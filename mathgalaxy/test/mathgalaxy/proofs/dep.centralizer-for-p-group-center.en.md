@@ -1,4 +1,4 @@
-# dep.centralizer-for-p-group-center · definition · draft translation
+# dep.centralizer-for-p-group-center · definition · reviewed translation
 
 def.centralizer used by cor.p-group-center
 

@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [imp.mono-pullback](../proofs/imp.mono-pullback.en.md) · implication (draft)
 
-- [def-dep.fibered-mono](../proofs/def-dep.fibered-mono.en.md) · definition (draft)
+- [def-dep.fibered-mono](../proofs/def-dep.fibered-mono.en.md) · definition (reviewed)
 
 
 Cite: `prop.mono-pullback` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

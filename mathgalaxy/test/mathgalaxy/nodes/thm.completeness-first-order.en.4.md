@@ -4,11 +4,11 @@ English entry · root `../`
 
 - [def-link.first-order-language-to-completeness](../proofs/def-link.first-order-language-to-completeness.en.md) · definition (draft)
 
-- [def-link.formula-to-completeness](../proofs/def-link.formula-to-completeness.en.md) · definition (draft)
+- [def-link.formula-to-completeness](../proofs/def-link.formula-to-completeness.en.md) · definition (reviewed)
 
 - [imp.henkin-completeness](../proofs/imp.henkin-completeness.en.md) · implication (draft)
 
-- [dep.provability-completeness](../proofs/dep.provability-completeness.en.md) · definition (draft)
+- [dep.provability-completeness](../proofs/dep.provability-completeness.en.md) · definition (reviewed)
 
 - [dep.satisfaction-completeness](../proofs/dep.satisfaction-completeness.en.md) · definition (reviewed)
 

@@ -1,4 +1,4 @@
-# imp.p-group-order-test · implication · draft translation
+# imp.p-group-order-test · implication · reviewed translation
 
 prop.cyclic-model + thm.lagrange + prop.cauchy-group-order + thm.fundamental-arithmetic ⇒ prop.p-group-order-test
 

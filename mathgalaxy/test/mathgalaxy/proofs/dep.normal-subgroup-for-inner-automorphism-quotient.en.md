@@ -1,4 +1,4 @@
-# dep.normal-subgroup-for-inner-automorphism-quotient · definition · draft translation
+# dep.normal-subgroup-for-inner-automorphism-quotient · definition · reviewed translation
 
 def.normal-subgroup used by prop.inner-automorphism-quotient
 

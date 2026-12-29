@@ -1,4 +1,4 @@
-# dep.poisson-conservation-poisson-bracket · definition · draft translation
+# dep.poisson-conservation-poisson-bracket · definition · reviewed translation
 
 def.poisson-bracket used by prop.poisson-conservation
 

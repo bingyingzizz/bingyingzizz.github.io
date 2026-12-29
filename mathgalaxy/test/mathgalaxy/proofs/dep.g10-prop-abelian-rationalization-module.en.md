@@ -1,4 +1,4 @@
-# dep.g10-prop-abelian-rationalization-module · definition · draft translation
+# dep.g10-prop-abelian-rationalization-module · definition · reviewed translation
 
 def.module used by prop.abelian-rationalization
 

@@ -1,4 +1,4 @@
-# imp.monic-ideal-generator · implication · draft translation
+# imp.monic-ideal-generator · implication · reviewed translation
 
 If another monic polynomial also generates $I$, it and $m$ divide each other. By the product degree formula in `prop.polynomial-ring-domain`, they have the same degree and the quotient is a nonzero constant. Comparing leading terms shows that the quotient is one. The same comparison shows that any monic element of the ideal of that degree equals $m$.
 

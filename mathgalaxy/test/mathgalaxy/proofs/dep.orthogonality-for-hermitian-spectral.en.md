@@ -1,4 +1,4 @@
-# dep.orthogonality-for-hermitian-spectral · definition · draft translation
+# dep.orthogonality-for-hermitian-spectral · definition · reviewed translation
 
 def.orthonormal-basis-algebraic used by cor.hermitian-spectral
 

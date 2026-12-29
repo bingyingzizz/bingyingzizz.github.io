@@ -1,4 +1,4 @@
-# dep.dihedral-class-equation-uses-orbit · definition · draft translation
+# dep.dihedral-class-equation-uses-orbit · definition · reviewed translation
 
 def.orbit used by ex.dihedral-class-equation
 

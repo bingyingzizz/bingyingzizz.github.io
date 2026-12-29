@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.functor-preserves-iso-isomorphism](../proofs/dep.functor-preserves-iso-isomorphism.en.md) · definition (draft)
 
-- [imp.functor-preserves-iso](../proofs/imp.functor-preserves-iso.en.md) · implication (draft)
+- [imp.functor-preserves-iso](../proofs/imp.functor-preserves-iso.en.md) · implication (reviewed)
 
 
 Cite: `prop.functor-preserves-iso` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

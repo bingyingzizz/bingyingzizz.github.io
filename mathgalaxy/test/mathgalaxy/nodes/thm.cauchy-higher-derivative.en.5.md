@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.cauchy-higher-derivative)　·　[Chinese page (authoritative)](./thm.cauchy-higher-derivative.md)
 
-- [dep.contour-integral-to-cauchy-higher-derivative](../proofs/dep.contour-integral-to-cauchy-higher-derivative.en.md) · definition (draft)
+- [dep.contour-integral-to-cauchy-higher-derivative](../proofs/dep.contour-integral-to-cauchy-higher-derivative.en.md) · definition (reviewed)
 
 - [imp.higher-derivative](../proofs/imp.higher-derivative.en.md) · implication (draft)
 

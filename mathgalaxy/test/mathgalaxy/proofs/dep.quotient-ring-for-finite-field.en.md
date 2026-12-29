@@ -1,4 +1,4 @@
-# dep.quotient-ring-for-finite-field · definition · draft translation
+# dep.quotient-ring-for-finite-field · definition · reviewed translation
 
 def.quotient-ring used by ex.finite-field
 

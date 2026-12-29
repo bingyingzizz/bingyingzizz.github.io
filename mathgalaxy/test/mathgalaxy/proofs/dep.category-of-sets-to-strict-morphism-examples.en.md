@@ -1,4 +1,4 @@
-# dep.category-of-sets-to-strict-morphism-examples · definition · draft translation
+# dep.category-of-sets-to-strict-morphism-examples · definition · reviewed translation
 
 def.category-of-sets used by prop.strict-morphism-examples
 

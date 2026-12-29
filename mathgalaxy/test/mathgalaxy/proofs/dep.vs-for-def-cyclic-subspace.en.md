@@ -1,4 +1,4 @@
-# dep.vs-for-def-cyclic-subspace · definition · draft translation
+# dep.vs-for-def-cyclic-subspace · definition · reviewed translation
 
 def.linear-span used by def.cyclic-subspace
 

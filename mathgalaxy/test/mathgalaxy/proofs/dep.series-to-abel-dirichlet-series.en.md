@@ -1,4 +1,4 @@
-# dep.series-to-abel-dirichlet-series · definition · draft translation
+# dep.series-to-abel-dirichlet-series · definition · reviewed translation
 
 def.series used by thm.abel-dirichlet-series
 

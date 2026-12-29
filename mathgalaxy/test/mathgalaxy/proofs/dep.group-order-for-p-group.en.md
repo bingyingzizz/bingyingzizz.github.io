@@ -1,4 +1,4 @@
-# dep.group-order-for-p-group · definition · draft translation
+# dep.group-order-for-p-group · definition · reviewed translation
 
 def.group-order used by def.p-group
 

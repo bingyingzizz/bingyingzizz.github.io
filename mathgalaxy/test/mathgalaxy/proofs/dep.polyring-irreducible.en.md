@@ -1,4 +1,4 @@
-# dep.polyring-irreducible · definition · draft translation
+# dep.polyring-irreducible · definition · reviewed translation
 
 def.polynomial-ring used by def.irreducible-poly
 

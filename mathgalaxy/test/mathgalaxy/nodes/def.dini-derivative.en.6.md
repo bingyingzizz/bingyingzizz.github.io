@@ -12,6 +12,6 @@ English entry · root `../`
 
 - [def-link.dini-limsup](../proofs/def-link.dini-limsup.en.md) · definition (draft)
 
-- [def-link.extended-real-dini-derivative](../proofs/def-link.extended-real-dini-derivative.en.md) · definition (draft)
+- [def-link.extended-real-dini-derivative](../proofs/def-link.extended-real-dini-derivative.en.md) · definition (reviewed)
 
 > continued in nodes/def.dini-derivative.en.7.md

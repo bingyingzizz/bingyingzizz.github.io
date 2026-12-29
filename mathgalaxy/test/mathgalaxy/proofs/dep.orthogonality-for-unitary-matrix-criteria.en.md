@@ -1,4 +1,4 @@
-# dep.orthogonality-for-unitary-matrix-criteria · definition · draft translation
+# dep.orthogonality-for-unitary-matrix-criteria · definition · reviewed translation
 
 def.orthonormal-family used by prop.unitary-matrix-criteria
 

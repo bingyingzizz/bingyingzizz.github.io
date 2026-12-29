@@ -8,6 +8,6 @@ The definition of holomorphicity assumes no continuity of the derivative. This r
 
 - [dep.rework30-factorial-cauchy-higher-derivative](../proofs/dep.rework30-factorial-cauchy-higher-derivative.en.md) · definition (draft)
 
-- [dep.holomorphic-to-cauchy-higher-derivative](../proofs/dep.holomorphic-to-cauchy-higher-derivative.en.md) · definition (draft)
+- [dep.holomorphic-to-cauchy-higher-derivative](../proofs/dep.holomorphic-to-cauchy-higher-derivative.en.md) · definition (reviewed)
 
 > continued in nodes/thm.cauchy-higher-derivative.en.5.md

@@ -1,4 +1,4 @@
-# dep.lieg-subalgebra-algebra · definition · draft translation
+# dep.lieg-subalgebra-algebra · definition · reviewed translation
 
 def.lie-algebra used by thm.lie-subgroup-subalgebra
 

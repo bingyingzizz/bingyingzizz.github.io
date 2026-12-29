@@ -1,4 +1,4 @@
-# dep.positive-definite-matrix-for-positive-spectrum · definition · draft translation
+# dep.positive-definite-matrix-for-positive-spectrum · definition · reviewed translation
 
 def.positive-definite-matrix used by prop.positive-spectrum
 

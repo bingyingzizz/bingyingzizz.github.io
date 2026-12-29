@@ -1,4 +1,4 @@
-# dep.cyclic-subgroups-uses-divides · definition · draft translation
+# dep.cyclic-subgroups-uses-divides · definition · reviewed translation
 
 def.divides used by prop.cyclic-subgroups
 

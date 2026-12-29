@@ -4,7 +4,7 @@ English entry · root `../`
 
 where $a_j \in \mathbb{C}$ and the $E_j = \varphi^{-1}(\{a_j\}) \in \mathcal{M}$ are pairwise disjoint and cover $X$. Here $\chi_E$ is the characteristic function of the set $E$, taking value one on $E$ and zero on its complement.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Use inverse images to partition the domain according to the distinct values of the function. For the integral of simple functions, see `def.integral-simple`; for pointwise approximation, see `thm.simple-approximation`.
 
 ## Incoming relations and proofs

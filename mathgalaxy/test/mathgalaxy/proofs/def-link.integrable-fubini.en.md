@@ -1,4 +1,4 @@
-# def-link.integrable-fubini · definition · draft translation
+# def-link.integrable-fubini · definition · reviewed translation
 
 def.integrable used by thm.fubini-tonelli
 

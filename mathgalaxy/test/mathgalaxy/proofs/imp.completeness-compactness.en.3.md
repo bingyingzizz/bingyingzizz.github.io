@@ -1,4 +1,4 @@
-# imp.completeness-compactness · implication · draft translation
+# imp.completeness-compactness · implication · reviewed translation
 
 If $\Gamma$ is unsatisfiable it semantically entails the always false sentence $\neg\forall x\,(x=x)$, so some finite subset also entails that sentence and is unsatisfiable. Taking the contrapositive gives the satisfiability version.
 

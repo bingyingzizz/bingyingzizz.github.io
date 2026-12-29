@@ -1,4 +1,4 @@
-# dep.profinite-completion-normal · definition · draft translation
+# dep.profinite-completion-normal · definition · reviewed translation
 
 def.normal-subgroup used by def.profinite-completion
 

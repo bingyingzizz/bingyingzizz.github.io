@@ -1,4 +1,4 @@
-# dep.polyring-division · definition · draft translation
+# dep.polyring-division · definition · reviewed translation
 
 def.polynomial-ring used by thm.division-algorithm
 

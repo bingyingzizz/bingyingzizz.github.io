@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.permutation-cycles)　·　[Chinese page (authoritative)](./prop.permutation-cycles.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 18 · proposition · cluster Group Actions and Permutations (`algebra.group-action`) · Abstract Algebra
 

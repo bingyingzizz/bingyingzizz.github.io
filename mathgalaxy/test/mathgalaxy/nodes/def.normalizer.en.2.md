@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.normalizer-action](../proofs/dep.normalizer-action.en.md) · definition (draft)
+- [dep.normalizer-action](../proofs/dep.normalizer-action.en.md) · definition (reviewed)
 
-- [dep.normalizer-subgroup](../proofs/dep.normalizer-subgroup.en.md) · definition (draft)
+- [dep.normalizer-subgroup](../proofs/dep.normalizer-subgroup.en.md) · definition (reviewed)
 
 
 Cite: `def.normalizer` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

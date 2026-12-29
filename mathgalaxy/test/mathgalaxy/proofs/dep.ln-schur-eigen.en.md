@@ -1,4 +1,4 @@
-# dep.ln-schur-eigen · definition · draft translation
+# dep.ln-schur-eigen · definition · reviewed translation
 
 def.eigenvalue used by thm.schur-triangularization
 

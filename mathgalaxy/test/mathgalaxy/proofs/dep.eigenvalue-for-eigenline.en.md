@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-eigenline · definition · draft translation
+# dep.eigenvalue-for-eigenline · definition · reviewed translation
 
 def.eigenvalue used by prop.eigenline
 

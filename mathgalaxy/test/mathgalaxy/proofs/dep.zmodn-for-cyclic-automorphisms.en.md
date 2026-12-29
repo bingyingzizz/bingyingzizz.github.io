@@ -1,4 +1,4 @@
-# dep.zmodn-for-cyclic-automorphisms · definition · draft translation
+# dep.zmodn-for-cyclic-automorphisms · definition · reviewed translation
 
 def.zmodn used by prop.cyclic-automorphisms
 

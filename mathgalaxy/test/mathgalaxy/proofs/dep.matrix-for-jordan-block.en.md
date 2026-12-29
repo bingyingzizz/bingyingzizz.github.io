@@ -1,4 +1,4 @@
-# dep.matrix-for-jordan-block · definition · draft translation
+# dep.matrix-for-jordan-block · definition · reviewed translation
 
 def.matrix used by def.jordan-block
 

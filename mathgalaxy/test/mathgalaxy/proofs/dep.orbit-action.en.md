@@ -1,4 +1,4 @@
-# dep.orbit-action · definition · draft translation
+# dep.orbit-action · definition · reviewed translation
 
 def.group-action used by def.orbit
 

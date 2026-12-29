@@ -1,4 +1,4 @@
-# dep.g10-def-group-presentation-group-normal-closure · definition · draft translation
+# dep.g10-def-group-presentation-group-normal-closure · definition · reviewed translation
 
 def.group-normal-closure used by def.group-presentation
 

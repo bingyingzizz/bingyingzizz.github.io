@@ -1,4 +1,4 @@
-# imp.gauss-test-ratio-limit · implication · draft translation
+# imp.gauss-test-ratio-limit · implication · reviewed translation
 
 prop.ratio-test-eventual + thm.gauss-test ⇒ cor.gauss-test-ratio-limit
 

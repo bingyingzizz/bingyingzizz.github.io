@@ -1,4 +1,4 @@
-# imp.complex-partial-rules · implication · draft translation
+# imp.complex-partial-rules · implication · reviewed translation
 
 Also $\Delta w = f_z \Delta z + f_{\bar z}\overline{\Delta z} + o(\Delta z)$; conjugation gives $\overline{\Delta w} = \overline{f_z}\,\overline{\Delta z} + \overline{f_{\bar z}}\,\Delta z + o(\Delta z)$.
 

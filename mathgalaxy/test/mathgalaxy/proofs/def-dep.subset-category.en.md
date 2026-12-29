@@ -1,4 +1,4 @@
-# def-dep.subset-category · definition · draft translation
+# def-dep.subset-category · definition · reviewed translation
 
 def.subset used by def.category
 

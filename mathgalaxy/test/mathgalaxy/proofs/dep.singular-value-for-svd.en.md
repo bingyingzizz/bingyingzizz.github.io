@@ -1,4 +1,4 @@
-# dep.singular-value-for-svd · definition · draft translation
+# dep.singular-value-for-svd · definition · reviewed translation
 
 def.singular-value used by thm.svd
 

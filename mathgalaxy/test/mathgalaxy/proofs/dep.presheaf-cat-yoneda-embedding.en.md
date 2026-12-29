@@ -1,4 +1,4 @@
-# dep.presheaf-cat-yoneda-embedding · definition · draft translation
+# dep.presheaf-cat-yoneda-embedding · definition · reviewed translation
 
 def.presheaf-cat used by prop.yoneda-embedding
 

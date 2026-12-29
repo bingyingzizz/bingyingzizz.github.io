@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.spectral-matrix-real)　·　[Chinese page (authoritative)](./thm.spectral-matrix-real.md)
 
-- [dep.hermitian-matrix-for-spectral-matrix-real](../proofs/dep.hermitian-matrix-for-spectral-matrix-real.en.md) · definition (draft)
+- [dep.hermitian-matrix-for-spectral-matrix-real](../proofs/dep.hermitian-matrix-for-spectral-matrix-real.en.md) · definition (reviewed)
 
-- [dep.unitary-matrix-for-spectral-matrix-real](../proofs/dep.unitary-matrix-for-spectral-matrix-real.en.md) · definition (draft)
+- [dep.unitary-matrix-for-spectral-matrix-real](../proofs/dep.unitary-matrix-for-spectral-matrix-real.en.md) · definition (reviewed)
 
 - [imp.real-matrix-schur](../proofs/imp.real-matrix-schur.en.md) · implication (draft)
 

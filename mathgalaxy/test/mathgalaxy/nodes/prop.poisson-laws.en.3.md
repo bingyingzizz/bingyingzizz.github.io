@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.poisson-laws)　·　[Chinese page (authoritative)](./prop.poisson-laws.md)
 
-- [dep.poisson-laws-lie-algebra](../proofs/dep.poisson-laws-lie-algebra.en.md) · definition (draft)
+- [dep.poisson-laws-lie-algebra](../proofs/dep.poisson-laws-lie-algebra.en.md) · definition (reviewed)
 
 - [imp.poisson-laws](../proofs/imp.poisson-laws.en.md) · implication (draft)
 

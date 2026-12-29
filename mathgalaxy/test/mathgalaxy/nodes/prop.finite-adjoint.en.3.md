@@ -6,6 +6,6 @@ A finite-dimensional inner product space is complete in orthonormal coordinates.
 
 ## Incoming relations and proofs
 
-- [dep.operator-adjoint-for-finite-adjoint](../proofs/dep.operator-adjoint-for-finite-adjoint.en.md) · definition (draft)
+- [dep.operator-adjoint-for-finite-adjoint](../proofs/dep.operator-adjoint-for-finite-adjoint.en.md) · definition (reviewed)
 
 > continued in nodes/prop.finite-adjoint.en.4.md

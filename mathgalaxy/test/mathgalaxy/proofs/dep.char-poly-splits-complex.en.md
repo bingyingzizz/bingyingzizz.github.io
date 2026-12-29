@@ -1,4 +1,4 @@
-# dep.char-poly-splits-complex · definition · draft translation
+# dep.char-poly-splits-complex · definition · reviewed translation
 
 def.complex used by prop.char-poly-splits
 

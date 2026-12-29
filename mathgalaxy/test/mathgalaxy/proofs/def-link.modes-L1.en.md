@@ -1,4 +1,4 @@
-# def-link.modes-L1 · definition · draft translation
+# def-link.modes-L1 · definition · reviewed translation
 
 def.convergence-modes used by prop.L1-implies-measure
 

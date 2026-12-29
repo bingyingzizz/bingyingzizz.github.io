@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-diagonalizable-minimal · definition · draft translation
+# dep.eigenvalue-for-diagonalizable-minimal · definition · reviewed translation
 
 def.eigenvalue used by prop.diagonalizable-minimal
 

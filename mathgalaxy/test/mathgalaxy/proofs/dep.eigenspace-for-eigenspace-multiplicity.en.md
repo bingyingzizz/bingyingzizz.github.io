@@ -1,4 +1,4 @@
-# dep.eigenspace-for-eigenspace-multiplicity · definition · draft translation
+# dep.eigenspace-for-eigenspace-multiplicity · definition · reviewed translation
 
 def.eigenspace used by prop.eigenspace-multiplicity
 

@@ -1,4 +1,4 @@
-# dep.field-extension-for-def-diagonalizable · definition · draft translation
+# dep.field-extension-for-def-diagonalizable · definition · reviewed translation
 
 def.field-extension used by def.diagonalizable
 

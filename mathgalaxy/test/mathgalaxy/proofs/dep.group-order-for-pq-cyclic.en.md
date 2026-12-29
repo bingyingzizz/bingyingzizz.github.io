@@ -1,4 +1,4 @@
-# dep.group-order-for-pq-cyclic · definition · draft translation
+# dep.group-order-for-pq-cyclic · definition · reviewed translation
 
 def.group-order used by cor.pq-cyclic
 

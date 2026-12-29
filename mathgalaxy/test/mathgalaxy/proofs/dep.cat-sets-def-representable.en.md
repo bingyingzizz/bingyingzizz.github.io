@@ -1,4 +1,4 @@
-# dep.cat-sets-def-representable · definition · draft translation
+# dep.cat-sets-def-representable · definition · reviewed translation
 
 def.category-of-sets used by def.representable
 

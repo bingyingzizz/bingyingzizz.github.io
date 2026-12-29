@@ -1,4 +1,4 @@
-# dep-sg-localt · definition · draft translation
+# dep-sg-localt · definition · reviewed translation
 
 def.local-trivialization used by def.structure-group
 

@@ -1,4 +1,4 @@
-# def-link.connected-component-clopen · definition · draft translation
+# def-link.connected-component-clopen · definition · reviewed translation
 
 def.connected used by prop.component-clopen
 

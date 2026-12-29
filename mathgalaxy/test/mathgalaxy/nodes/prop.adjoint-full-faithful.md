@@ -13,7 +13,7 @@ layer 12 · 命题 · 伴随与反射 · 范畴论
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 6 页](./prop.adjoint-full-faithful.6.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Astra/6b31ed1f-3670-83e9-aef1-a46e38fe11cb (2026-12-28) · Chinese is authoritative
 > English abstract 续见 [第 2 页](./prop.adjoint-full-faithful.2.md)
 
 refs: Le Stum, An introduction to condensed mathematics, §1.5

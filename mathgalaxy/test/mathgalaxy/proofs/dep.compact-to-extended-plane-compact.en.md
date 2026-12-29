@@ -1,4 +1,4 @@
-# dep.compact-to-extended-plane-compact · definition · draft translation
+# dep.compact-to-extended-plane-compact · definition · reviewed translation
 
 def.compact used by prop.extended-plane-compact
 

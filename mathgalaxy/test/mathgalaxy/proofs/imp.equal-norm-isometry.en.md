@@ -1,4 +1,4 @@
-# imp.equal-norm-isometry · implication · draft translation
+# imp.equal-norm-isometry · implication · reviewed translation
 
 def.form-isometry + def.bilinear-form ⇒ lem.equal-norm-isometry
 

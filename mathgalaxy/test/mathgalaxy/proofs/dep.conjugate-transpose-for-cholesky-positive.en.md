@@ -1,4 +1,4 @@
-# dep.conjugate-transpose-for-cholesky-positive · definition · draft translation
+# dep.conjugate-transpose-for-cholesky-positive · definition · reviewed translation
 
 def.conjugate-transpose used by prop.cholesky-positive
 

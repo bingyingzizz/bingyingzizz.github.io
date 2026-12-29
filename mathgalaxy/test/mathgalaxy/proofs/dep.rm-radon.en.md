@@ -1,4 +1,4 @@
-# dep.rm-radon · definition · draft translation
+# dep.rm-radon · definition · reviewed translation
 
 def.radon-measure used by thm.riesz-markov
 

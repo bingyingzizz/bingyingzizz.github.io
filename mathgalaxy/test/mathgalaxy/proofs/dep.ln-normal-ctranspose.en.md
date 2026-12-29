@@ -1,4 +1,4 @@
-# dep.ln-normal-ctranspose · definition · draft translation
+# dep.ln-normal-ctranspose · definition · reviewed translation
 
 def.conjugate-transpose used by def.normal-matrix
 

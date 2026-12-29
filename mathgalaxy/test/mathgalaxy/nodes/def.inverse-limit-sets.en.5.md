@@ -8,7 +8,7 @@ The inverse limit can be empty even when each $X_i$ is nonempty. For example, le
 
 - [def-link.indexed-product-inverse-limit-sets](../proofs/def-link.indexed-product-inverse-limit-sets.en.md) · definition (draft)
 
-- [def-link.poset-inverse-limit-sets](../proofs/def-link.poset-inverse-limit-sets.en.md) · definition (draft)
+- [def-link.poset-inverse-limit-sets](../proofs/def-link.poset-inverse-limit-sets.en.md) · definition (reviewed)
 
 
 Cite: `def.inverse-limit-sets` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

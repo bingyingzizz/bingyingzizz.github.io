@@ -1,4 +1,4 @@
-# dep.rank-for-svd · definition · draft translation
+# dep.rank-for-svd · definition · reviewed translation
 
 def.rank used by thm.svd
 

@@ -1,4 +1,4 @@
-# imp.cartesian-set-product · implication · draft translation
+# imp.cartesian-set-product · implication · reviewed translation
 
 def.product + thm.product + prop.ordered-pair-equality ⇒ prop.cartesian-product-is-set-product
 

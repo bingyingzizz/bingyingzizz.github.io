@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [imp.exterior-graded-product](../proofs/imp.exterior-graded-product.en.md) · implication (draft)
 
-- [dep.exterior-algebra-for-exterior-graded-product](../proofs/dep.exterior-algebra-for-exterior-graded-product.en.md) · definition (draft)
+- [dep.exterior-algebra-for-exterior-graded-product](../proofs/dep.exterior-algebra-for-exterior-graded-product.en.md) · definition (reviewed)
 
 
 Cite: `prop.exterior-graded-product` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

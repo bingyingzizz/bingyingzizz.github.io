@@ -1,4 +1,4 @@
-# dep.ring-hom-to-determinant-natural · definition · draft translation
+# dep.ring-hom-to-determinant-natural · definition · reviewed translation
 
 def.ring-hom used by ex.determinant-natural
 

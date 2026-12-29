@@ -1,4 +1,4 @@
-# dep.lieg-homdiff-smooth · definition · draft translation
+# dep.lieg-homdiff-smooth · definition · reviewed translation
 
 def.smooth-map used by prop.lie-group-hom-differential
 

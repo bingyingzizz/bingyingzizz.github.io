@@ -1,4 +1,4 @@
-# dep.vector-bundle-connection-to-chern-class-line-bundle · definition · draft translation
+# dep.vector-bundle-connection-to-chern-class-line-bundle · definition · reviewed translation
 
 def.vector-bundle-connection used by prop.chern-class-line-bundle
 

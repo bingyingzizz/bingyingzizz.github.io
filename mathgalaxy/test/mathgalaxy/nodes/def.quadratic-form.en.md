@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.quadratic-form)　·　[Chinese page (authoritative)](./def.quadratic-form.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 11 · definition · cluster Inner Product Spaces and Orthogonality (`algebra.inner`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $A \in M_n(\mathbb{R})$ be a real symmetric matrix. The function it defines,
 
 $$q(x) := x^{\mathsf{T}} A\, x = \sum_{i, j} a_{ij}\, x_i x_j \in \mathbb{R}, \qquad x \in \mathbb{R}^{n}$$

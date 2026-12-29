@@ -1,4 +1,4 @@
-# def-link.continuous-specialcase · definition · draft translation
+# def-link.continuous-specialcase · definition · reviewed translation
 
 def.continuous-map used by def.continuous
 

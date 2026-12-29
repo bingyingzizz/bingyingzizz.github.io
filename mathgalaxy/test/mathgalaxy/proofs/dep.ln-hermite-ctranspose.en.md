@@ -1,4 +1,4 @@
-# dep.ln-hermite-ctranspose · definition · draft translation
+# dep.ln-hermite-ctranspose · definition · reviewed translation
 
 def.conjugate-transpose used by def.hermitian-matrix
 

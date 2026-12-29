@@ -1,4 +1,4 @@
-# dep.polynomial-ring-domain-int-domain · definition · draft translation
+# dep.polynomial-ring-domain-int-domain · definition · reviewed translation
 
 def.int-domain used by prop.polynomial-ring-domain
 

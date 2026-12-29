@@ -1,4 +1,4 @@
-# imp.dihedral-normal-form · implication · draft translation
+# imp.dihedral-normal-form · implication · reviewed translation
 
 def.dihedral-group + prop.semidirect-construction + prop.group-presentation + prop.group-basic ⇒ prop.dihedral-normal-form
 

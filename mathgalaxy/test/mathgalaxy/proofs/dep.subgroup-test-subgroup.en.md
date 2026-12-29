@@ -1,4 +1,4 @@
-# dep.subgroup-test-subgroup · definition · draft translation
+# dep.subgroup-test-subgroup · definition · reviewed translation
 
 def.subgroup used by prop.subgroup-test
 

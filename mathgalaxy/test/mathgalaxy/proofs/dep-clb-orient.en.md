@@ -1,4 +1,4 @@
-# dep-clb-orient · definition · draft translation
+# dep-clb-orient · definition · reviewed translation
 
 def.orientable-manifold used by prop.chern-class-line-bundle
 

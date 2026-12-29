@@ -1,4 +1,4 @@
-# imp.class-equation · implication · draft translation
+# imp.class-equation · implication · reviewed translation
 
 Let $G$ be a finite group, $Z(G)$ its center, $x_1, \ldots, x_r$ a set of representatives of the **noncentral conjugacy classes**, and $C_G(x)$ the centralizer of $x$ (see `def.centralizer`). Then
 

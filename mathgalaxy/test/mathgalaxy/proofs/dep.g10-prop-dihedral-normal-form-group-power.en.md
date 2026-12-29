@@ -1,4 +1,4 @@
-# dep.g10-prop-dihedral-normal-form-group-power · definition · draft translation
+# dep.g10-prop-dihedral-normal-form-group-power · definition · reviewed translation
 
 def.group-power used by prop.dihedral-normal-form
 

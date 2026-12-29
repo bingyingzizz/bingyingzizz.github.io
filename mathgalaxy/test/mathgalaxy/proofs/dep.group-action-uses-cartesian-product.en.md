@@ -1,4 +1,4 @@
-# dep.group-action-uses-cartesian-product · definition · draft translation
+# dep.group-action-uses-cartesian-product · definition · reviewed translation
 
 def.cartesian-product used by def.group-action
 

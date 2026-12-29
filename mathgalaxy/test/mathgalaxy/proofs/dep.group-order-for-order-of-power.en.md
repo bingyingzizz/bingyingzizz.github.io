@@ -1,4 +1,4 @@
-# dep.group-order-for-order-of-power · definition · draft translation
+# dep.group-order-for-order-of-power · definition · reviewed translation
 
 def.group-order used by prop.order-of-power
 

@@ -1,4 +1,4 @@
-# dep.exp-function-to-exp-local-inverse · definition · draft translation
+# dep.exp-function-to-exp-local-inverse · definition · reviewed translation
 
 def.exp-function used by prop.exp-local-inverse
 

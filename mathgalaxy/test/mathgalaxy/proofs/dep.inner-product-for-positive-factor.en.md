@@ -1,4 +1,4 @@
-# dep.inner-product-for-positive-factor · definition · draft translation
+# dep.inner-product-for-positive-factor · definition · reviewed translation
 
 def.inner-product used by prop.positive-factor
 

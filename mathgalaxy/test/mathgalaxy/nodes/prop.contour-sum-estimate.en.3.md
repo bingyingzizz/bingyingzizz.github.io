@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [imp.contour-sum-estimate](../proofs/imp.contour-sum-estimate.en.md) · implication (draft)
 
-- [dep.contour-integral-to-contour-sum-estimate](../proofs/dep.contour-integral-to-contour-sum-estimate.en.md) · definition (draft)
+- [dep.contour-integral-to-contour-sum-estimate](../proofs/dep.contour-integral-to-contour-sum-estimate.en.md) · definition (reviewed)
 
-- [dep.riemann-sum-to-contour-sum-estimate](../proofs/dep.riemann-sum-to-contour-sum-estimate.en.md) · definition (draft)
+- [dep.riemann-sum-to-contour-sum-estimate](../proofs/dep.riemann-sum-to-contour-sum-estimate.en.md) · definition (reviewed)
 
 
 Cite: `prop.contour-sum-estimate` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -1,4 +1,4 @@
-# dep.quotient-group-universal-group-hom · definition · draft translation
+# dep.quotient-group-universal-group-hom · definition · reviewed translation
 
 def.group-hom used by prop.quotient-group-universal
 

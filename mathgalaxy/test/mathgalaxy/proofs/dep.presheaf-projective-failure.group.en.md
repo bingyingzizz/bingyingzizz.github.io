@@ -1,4 +1,4 @@
-# dep.presheaf-projective-failure.group · definition · draft translation
+# dep.presheaf-projective-failure.group · definition · reviewed translation
 
 def.group used by ex.presheaf-projective-failure
 

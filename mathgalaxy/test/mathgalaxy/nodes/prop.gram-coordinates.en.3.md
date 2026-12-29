@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.gram-coordinates)　·　[Chinese page (authoritative)](./prop.gram-coordinates.md)
 
-- [dep.ml14-orthogonality-to-gram-coordinates](../proofs/dep.ml14-orthogonality-to-gram-coordinates.en.md) · definition (draft)
+- [dep.ml14-orthogonality-to-gram-coordinates](../proofs/dep.ml14-orthogonality-to-gram-coordinates.en.md) · definition (reviewed)
 
 - [dep.gram-matrix-for-gram-coordinates](../proofs/dep.gram-matrix-for-gram-coordinates.en.md) · definition (draft)
 

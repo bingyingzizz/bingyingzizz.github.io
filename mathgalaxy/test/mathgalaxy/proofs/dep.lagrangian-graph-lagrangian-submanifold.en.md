@@ -1,4 +1,4 @@
-# dep.lagrangian-graph-lagrangian-submanifold · definition · draft translation
+# dep.lagrangian-graph-lagrangian-submanifold · definition · reviewed translation
 
 def.lagrangian-submanifold used by prop.lagrangian-graph
 

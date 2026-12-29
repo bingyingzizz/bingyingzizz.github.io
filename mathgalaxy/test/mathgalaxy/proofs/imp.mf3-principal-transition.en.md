@@ -1,4 +1,4 @@
-# imp.mf3-principal-transition · implication · draft translation
+# imp.mf3-principal-transition · implication · reviewed translation
 
 def.principal-bundle + def.lie-group ⇒ prop.principal-bundle-transitions
 

@@ -1,4 +1,4 @@
-# dep.tu-exterior-form · definition · draft translation
+# dep.tu-exterior-form · definition · reviewed translation
 
 def.exterior-algebra used by def.differential-form
 

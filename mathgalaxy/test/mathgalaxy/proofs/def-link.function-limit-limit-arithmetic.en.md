@@ -1,4 +1,4 @@
-# def-link.function-limit-limit-arithmetic · definition · draft translation
+# def-link.function-limit-limit-arithmetic · definition · reviewed translation
 
 def.function-limit used by prop.limit-arithmetic
 

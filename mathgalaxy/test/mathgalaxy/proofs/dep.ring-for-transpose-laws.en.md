@@ -1,4 +1,4 @@
-# dep.ring-for-transpose-laws · definition · draft translation
+# dep.ring-for-transpose-laws · definition · reviewed translation
 
 def.ring used by prop.transpose-laws
 

@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-companion-matrix · definition · draft translation
+# dep.polynomial-ring-for-companion-matrix · definition · reviewed translation
 
 def.polynomial-ring used by def.companion-matrix
 

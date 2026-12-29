@@ -1,4 +1,4 @@
-# dep.contour-integral-to-cauchy-green · definition · draft translation
+# dep.contour-integral-to-cauchy-green · definition · reviewed translation
 
 def.contour-integral used by lem.cauchy-green
 

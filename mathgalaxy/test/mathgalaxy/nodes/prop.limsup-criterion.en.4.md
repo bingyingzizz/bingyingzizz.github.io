@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.limsup-liminf-to-limsup-criterion](../proofs/dep.limsup-liminf-to-limsup-criterion.en.md) · definition (draft)
+- [dep.limsup-liminf-to-limsup-criterion](../proofs/dep.limsup-liminf-to-limsup-criterion.en.md) · definition (reviewed)
 
-- [dep.sequence-limit-to-limsup-criterion](../proofs/dep.sequence-limit-to-limsup-criterion.en.md) · definition (draft)
+- [dep.sequence-limit-to-limsup-criterion](../proofs/dep.sequence-limit-to-limsup-criterion.en.md) · definition (reviewed)
 
 - [dep.extended-real-to-limsup-criterion](../proofs/dep.extended-real-to-limsup-criterion.en.md) · definition (draft)
 

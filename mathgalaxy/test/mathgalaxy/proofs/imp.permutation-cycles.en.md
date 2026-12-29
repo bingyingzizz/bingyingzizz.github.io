@@ -1,4 +1,4 @@
-# imp.permutation-cycles · implication · draft translation
+# imp.permutation-cycles · implication · reviewed translation
 
 prop.action-partition + def.permutation-group + thm.int-division + def.divides + prop.nat-well-order ⇒ prop.permutation-cycles
 

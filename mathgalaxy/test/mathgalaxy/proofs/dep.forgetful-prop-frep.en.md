@@ -1,4 +1,4 @@
-# dep.forgetful-prop-frep · definition · draft translation
+# dep.forgetful-prop-frep · definition · reviewed translation
 
 def.forgetful-functor used by prop.forgetful-representable
 

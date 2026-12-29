@@ -1,4 +1,4 @@
-# dep.subcategory-to-category-of-vector-spaces · definition · draft translation
+# dep.subcategory-to-category-of-vector-spaces · definition · reviewed translation
 
 def.subcategory used by def.category-of-vector-spaces
 

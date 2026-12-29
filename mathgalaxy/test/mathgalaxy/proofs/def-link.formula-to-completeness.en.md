@@ -1,4 +1,4 @@
-# def-link.formula-to-completeness · definition · draft translation
+# def-link.formula-to-completeness · definition · reviewed translation
 
 def.formula used by thm.completeness-first-order
 

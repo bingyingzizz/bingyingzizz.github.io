@@ -9,8 +9,8 @@ If $T$ takes the empty set everywhere, $\mathcal C_T$ has no objects, so the rig
 
 ## Incoming relations and proofs
 
-- [dep.presheaf-cat-density](../proofs/dep.presheaf-cat-density.en.md) · definition (draft)
+- [dep.presheaf-cat-density](../proofs/dep.presheaf-cat-density.en.md) · definition (reviewed)
 
-- [dep.representable-density](../proofs/dep.representable-density.en.md) · definition (draft)
+- [dep.representable-density](../proofs/dep.representable-density.en.md) · definition (reviewed)
 
 > continued in nodes/thm.density.en.3.md

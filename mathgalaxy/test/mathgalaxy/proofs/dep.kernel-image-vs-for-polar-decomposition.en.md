@@ -1,4 +1,4 @@
-# dep.kernel-image-vs-for-polar-decomposition · definition · draft translation
+# dep.kernel-image-vs-for-polar-decomposition · definition · reviewed translation
 
 def.kernel-image-vs used by thm.polar-decomposition
 

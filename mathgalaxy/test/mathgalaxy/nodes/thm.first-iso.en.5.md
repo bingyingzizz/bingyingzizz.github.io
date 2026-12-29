@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.first-iso)　·　[Chinese page (authoritative)](./thm.first-iso.md)
 
-- [imp.first-iso](../proofs/imp.first-iso.en.md) · implication (draft)
+- [imp.first-iso](../proofs/imp.first-iso.en.md) · implication (reviewed)
 
 - [def-dep.firstiso-quotient-group](../proofs/def-dep.firstiso-quotient-group.en.md) · definition (reviewed)
 

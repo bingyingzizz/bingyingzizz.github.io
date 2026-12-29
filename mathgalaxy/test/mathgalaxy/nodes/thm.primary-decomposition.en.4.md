@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.primary-decomposition)　·　[Chinese page (authoritative)](./thm.primary-decomposition.md)
 
-- [dep.direct-sum-for-primary-decomposition](../proofs/dep.direct-sum-for-primary-decomposition.en.md) · definition (draft)
+- [dep.direct-sum-for-primary-decomposition](../proofs/dep.direct-sum-for-primary-decomposition.en.md) · definition (reviewed)
 
-- [dep.char-poly-for-primary-decomposition](../proofs/dep.char-poly-for-primary-decomposition.en.md) · definition (draft)
+- [dep.char-poly-for-primary-decomposition](../proofs/dep.char-poly-for-primary-decomposition.en.md) · definition (reviewed)
 
-- [dep.generalized-eigenvector-for-primary-decomposition](../proofs/dep.generalized-eigenvector-for-primary-decomposition.en.md) · definition (draft)
+- [dep.generalized-eigenvector-for-primary-decomposition](../proofs/dep.generalized-eigenvector-for-primary-decomposition.en.md) · definition (reviewed)
 
 - [imp.primary-decomposition](../proofs/imp.primary-decomposition.en.md) · implication (draft)
 

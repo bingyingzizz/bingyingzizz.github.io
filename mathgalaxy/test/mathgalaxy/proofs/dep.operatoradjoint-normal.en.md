@@ -1,4 +1,4 @@
-# dep.operatoradjoint-normal · definition · draft translation
+# dep.operatoradjoint-normal · definition · reviewed translation
 
 def.operator-adjoint used by def.normal-operator
 

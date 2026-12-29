@@ -1,4 +1,4 @@
-# dep.product-topology-to-profinite-completion-image · definition · draft translation
+# dep.product-topology-to-profinite-completion-image · definition · reviewed translation
 
 def.product-topology used by prop.profinite-completion-image
 

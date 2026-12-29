@@ -1,4 +1,4 @@
-# dep.linear-map-for-eigenvalue · definition · draft translation
+# dep.linear-map-for-eigenvalue · definition · reviewed translation
 
 def.linear-map used by def.eigenvalue
 

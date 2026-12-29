@@ -1,4 +1,4 @@
-# dep.frame-bundle-uses-vs · definition · draft translation
+# dep.frame-bundle-uses-vs · definition · reviewed translation
 
 def.vs used by def.frame-bundle
 

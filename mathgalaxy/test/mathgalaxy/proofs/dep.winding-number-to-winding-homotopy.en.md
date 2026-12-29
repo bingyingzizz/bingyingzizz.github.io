@@ -1,4 +1,4 @@
-# dep.winding-number-to-winding-homotopy · definition · draft translation
+# dep.winding-number-to-winding-homotopy · definition · reviewed translation
 
 def.winding-number used by thm.winding-homotopy
 

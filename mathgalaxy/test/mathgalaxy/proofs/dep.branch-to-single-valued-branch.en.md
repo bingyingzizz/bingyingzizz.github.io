@@ -1,4 +1,4 @@
-# dep.branch-to-single-valued-branch · definition · draft translation
+# dep.branch-to-single-valued-branch · definition · reviewed translation
 
 def.branch used by prop.single-valued-branch
 

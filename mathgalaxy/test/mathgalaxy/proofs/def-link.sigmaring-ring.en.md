@@ -1,4 +1,4 @@
-# def-link.sigmaring-ring · definition · draft translation
+# def-link.sigmaring-ring · definition · reviewed translation
 
 def.set-ring used by def.sigma-ring
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.trace-basic)　·　[Chinese page (authoritative)](./prop.trace-basic.md)
 
-- [dep.trace-basic-invertible-matrix](../proofs/dep.trace-basic-invertible-matrix.en.md) · definition (draft)
+- [dep.trace-basic-invertible-matrix](../proofs/dep.trace-basic-invertible-matrix.en.md) · definition (reviewed)
 
 - [imp.trace-basic](../proofs/imp.trace-basic.en.md) · implication (draft)
 

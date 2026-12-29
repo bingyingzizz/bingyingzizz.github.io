@@ -1,4 +1,4 @@
-# dep.subcategory-to-category-of-abelian-groups · definition · draft translation
+# dep.subcategory-to-category-of-abelian-groups · definition · reviewed translation
 
 def.subcategory used by def.category-of-abelian-groups
 

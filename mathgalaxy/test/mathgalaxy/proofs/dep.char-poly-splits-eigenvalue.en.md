@@ -1,4 +1,4 @@
-# dep.char-poly-splits-eigenvalue · definition · draft translation
+# dep.char-poly-splits-eigenvalue · definition · reviewed translation
 
 def.eigenvalue used by prop.char-poly-splits
 

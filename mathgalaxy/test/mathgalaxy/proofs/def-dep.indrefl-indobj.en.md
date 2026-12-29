@@ -1,4 +1,4 @@
-# def-dep.indrefl-indobj · definition · draft translation
+# def-dep.indrefl-indobj · definition · reviewed translation
 
 def.ind-object used by prop.ind-reflective
 

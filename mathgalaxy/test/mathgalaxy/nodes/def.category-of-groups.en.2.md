@@ -9,6 +9,6 @@ For small limits see `prop.forgetful-preserves-limits` and for colimits using ge
 
 - [dep.grp-hom-arrows](../proofs/dep.grp-hom-arrows.en.md) · definition (reviewed)
 
-- [def-link.category-groups](../proofs/def-link.category-groups.en.md) · definition (draft)
+- [def-link.category-groups](../proofs/def-link.category-groups.en.md) · definition (reviewed)
 
 > continued in nodes/def.category-of-groups.en.3.md

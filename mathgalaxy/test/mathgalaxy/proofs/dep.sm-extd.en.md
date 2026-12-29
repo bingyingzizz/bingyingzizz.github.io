@@ -1,4 +1,4 @@
-# dep.sm-extd · definition · draft translation
+# dep.sm-extd · definition · reviewed translation
 
 def.closed-form used by def.symplectic-manifold
 

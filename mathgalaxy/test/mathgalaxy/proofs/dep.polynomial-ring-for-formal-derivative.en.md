@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-formal-derivative · definition · draft translation
+# dep.polynomial-ring-for-formal-derivative · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by def.formal-derivative
 

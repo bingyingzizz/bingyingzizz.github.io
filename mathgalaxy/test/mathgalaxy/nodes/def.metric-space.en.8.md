@@ -10,6 +10,6 @@ For separation and countability properties, see `prop.metrizable-normal`. Compac
 
 - [dep.topology-metric](../proofs/dep.topology-metric.en.md) · definition (reviewed)
 
-- [dep.base-metric](../proofs/dep.base-metric.en.md) · definition (draft)
+- [dep.base-metric](../proofs/dep.base-metric.en.md) · definition (reviewed)
 
 > continued in nodes/def.metric-space.en.9.md

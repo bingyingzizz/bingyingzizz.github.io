@@ -1,4 +1,4 @@
-# dep.sphere-to-stereographic-homeomorphism · definition · draft translation
+# dep.sphere-to-stereographic-homeomorphism · definition · reviewed translation
 
 def.riemann-sphere used by prop.stereographic-homeomorphism
 

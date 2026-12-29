@@ -1,4 +1,4 @@
-# imp.connected-image-closure · implication · draft translation
+# imp.connected-image-closure · implication · reviewed translation
 
 def.connected + def.continuous-map + def.subspace-topology + prop.closed-closure-laws ⇒ prop.connected-image-closure
 

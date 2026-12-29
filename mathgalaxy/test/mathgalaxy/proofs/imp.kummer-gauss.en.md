@@ -1,4 +1,4 @@
-# imp.kummer-gauss · implication · draft translation
+# imp.kummer-gauss · implication · reviewed translation
 
 thm.raabe-test + thm.p-series + thm.comparison-test + thm.absolute-implies-convergent + prop.log-properties + prop.exp-real-range + def.log-function ⇒ thm.gauss-test
 

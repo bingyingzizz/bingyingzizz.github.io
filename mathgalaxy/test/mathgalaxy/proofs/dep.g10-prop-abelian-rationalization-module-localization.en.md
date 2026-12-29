@@ -1,4 +1,4 @@
-# dep.g10-prop-abelian-rationalization-module-localization · definition · draft translation
+# dep.g10-prop-abelian-rationalization-module-localization · definition · reviewed translation
 
 def.module-localization used by prop.abelian-rationalization
 

@@ -6,9 +6,9 @@ In the formula for a multiply connected region, the inner contours must bound di
 
 ## Incoming relations and proofs
 
-- [dep.holomorphic-to-cauchy-goursat](../proofs/dep.holomorphic-to-cauchy-goursat.en.md) · definition (draft)
+- [dep.holomorphic-to-cauchy-goursat](../proofs/dep.holomorphic-to-cauchy-goursat.en.md) · definition (reviewed)
 
-- [dep.simply-connected-to-cauchy-goursat](../proofs/dep.simply-connected-to-cauchy-goursat.en.md) · definition (draft)
+- [dep.simply-connected-to-cauchy-goursat](../proofs/dep.simply-connected-to-cauchy-goursat.en.md) · definition (reviewed)
 
 - [imp.goursat](../proofs/imp.goursat.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.g10-def-automorphism-group-subgroup · definition · draft translation
+# dep.g10-def-automorphism-group-subgroup · definition · reviewed translation
 
 def.subgroup used by def.automorphism-group
 

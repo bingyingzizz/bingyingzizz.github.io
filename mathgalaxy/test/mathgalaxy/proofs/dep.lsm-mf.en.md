@@ -1,4 +1,4 @@
-# dep.lsm-mf · definition · draft translation
+# dep.lsm-mf · definition · reviewed translation
 
 def.smooth-manifold used by def.lagrangian-submanifold
 

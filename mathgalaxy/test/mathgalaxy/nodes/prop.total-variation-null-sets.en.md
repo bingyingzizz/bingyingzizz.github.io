@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=prop.total-variation-null-sets)　·　[Chinese page (authoritative)](./prop.total-variation-null-sets.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 36 · proposition · cluster Signed Measures and Decompositions (`analysis.signed`) · Functions of a Real Variable / Mathematical Analysis
 names: `Total variation criteria for null sets and mutual singularity` (short) · `$E$ is a $\nu$-null set $\iff |\nu|(E)=0$; $\nu\perp\mu\iff|\nu|\perp\mu$` (full)

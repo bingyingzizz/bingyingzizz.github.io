@@ -1,4 +1,4 @@
-# dep.monoid-group-completion-reflective · definition · draft translation
+# dep.monoid-group-completion-reflective · definition · reviewed translation
 
 def.reflective-subcategory used by prop.monoid-group-completion
 

@@ -1,4 +1,4 @@
-# imp.polynomial-ring-domain · implication · draft translation
+# imp.polynomial-ring-domain · implication · reviewed translation
 
 prop.polynomial-over-domain + prop.field-domain ⇒ prop.polynomial-ring-domain
 

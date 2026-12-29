@@ -1,4 +1,4 @@
-# imp.four-element-field · implication · draft translation
+# imp.four-element-field · implication · reviewed translation
 
 By the remainder basis for a polynomial quotient ring, each element has a unique expression $a+b\omega$ with $a,b\in\mathbb F_2$, giving exactly four elements. In the quotient ring $\omega^2+\omega+1=0$, and the characteristic is two, so $\omega^2=1+\omega$. Multiplication by $\omega$ gives $\omega^3=\omega+\omega^2=1$. The first three powers $1,\omega,\omega^2$ list exactly the nonzero elements.
 

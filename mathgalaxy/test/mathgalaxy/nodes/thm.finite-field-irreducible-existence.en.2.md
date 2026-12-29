@@ -7,6 +7,6 @@ Let $q$ be a prime power and $n\ge1$. There is a monic irreducible polynomial of
 
 ## Incoming relations and proofs
 
-- [dep.ff114-11](../proofs/dep.ff114-11.en.md) · definition (draft)
+- [dep.ff114-11](../proofs/dep.ff114-11.en.md) · definition (reviewed)
 
 > continued in nodes/thm.finite-field-irreducible-existence.en.3.md

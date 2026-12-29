@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.forgetful-prop-ffnf](../proofs/dep.forgetful-prop-ffnf.en.md) · definition (reviewed)
 
-- [imp.forgetful-faithful-not-full](../proofs/imp.forgetful-faithful-not-full.en.md) · implication (draft)
+- [imp.forgetful-faithful-not-full](../proofs/imp.forgetful-faithful-not-full.en.md) · implication (reviewed)
 
 - [def-link.ffnotfull-ff](../proofs/def-link.ffnotfull-ff.en.md) · definition (reviewed)
 

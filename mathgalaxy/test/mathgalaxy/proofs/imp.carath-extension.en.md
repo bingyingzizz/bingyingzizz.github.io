@@ -1,4 +1,4 @@
-# imp.carath-extension · implication · draft translation
+# imp.carath-extension · implication · reviewed translation
 
 thm.caratheodory + prop.outer-measure-induced + def.premeasure + prop.generated-classes-minimal ⇒ prop.caratheodory-extension
 

@@ -1,4 +1,4 @@
-# imp.cyclic-model · implication · draft translation
+# imp.cyclic-model · implication · reviewed translation
 
 prop.group-basic + thm.int-division + prop.subgroup-test + def.group-order ⇒ prop.cyclic-model
 

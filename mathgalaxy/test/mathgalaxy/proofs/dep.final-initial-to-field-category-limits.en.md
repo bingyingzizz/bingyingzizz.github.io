@@ -1,4 +1,4 @@
-# dep.final-initial-to-field-category-limits · definition · draft translation
+# dep.final-initial-to-field-category-limits · definition · reviewed translation
 
 def.final-initial used by prop.field-category-limits
 

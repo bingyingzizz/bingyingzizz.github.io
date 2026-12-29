@@ -1,4 +1,4 @@
-# dep.lieg-homdiff-functor · definition · draft translation
+# dep.lieg-homdiff-functor · definition · reviewed translation
 
 def.functor used by prop.lie-group-hom-differential
 

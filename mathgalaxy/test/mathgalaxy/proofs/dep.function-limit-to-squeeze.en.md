@@ -1,4 +1,4 @@
-# dep.function-limit-to-squeeze · definition · draft translation
+# dep.function-limit-to-squeeze · definition · reviewed translation
 
 def.function-limit used by thm.squeeze
 

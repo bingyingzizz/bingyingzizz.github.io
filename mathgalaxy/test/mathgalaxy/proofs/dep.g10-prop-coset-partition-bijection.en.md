@@ -1,4 +1,4 @@
-# dep.g10-prop-coset-partition-bijection · definition · draft translation
+# dep.g10-prop-coset-partition-bijection · definition · reviewed translation
 
 def.bijection used by prop.coset-partition
 

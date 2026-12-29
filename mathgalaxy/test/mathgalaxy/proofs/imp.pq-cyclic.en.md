@@ -1,4 +1,4 @@
-# imp.pq-cyclic · implication · draft translation
+# imp.pq-cyclic · implication · reviewed translation
 
 prop.group-order-pq-normal-sylow + thm.sylow + cor.prime-order-cyclic + thm.lagrange + prop.cyclic-model + prop.sylow-existence + lem.euclid-prime-divisor ⇒ cor.pq-cyclic
 

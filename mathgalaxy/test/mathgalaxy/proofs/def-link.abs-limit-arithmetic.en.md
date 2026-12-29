@@ -1,4 +1,4 @@
-# def-link.abs-limit-arithmetic · definition · draft translation
+# def-link.abs-limit-arithmetic · definition · reviewed translation
 
 def.abs used by prop.limit-arithmetic
 

@@ -1,4 +1,4 @@
-# dep.holomorphic-to-cauchy-inequality · definition · draft translation
+# dep.holomorphic-to-cauchy-inequality · definition · reviewed translation
 
 def.holomorphic used by thm.cauchy-inequality
 

@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.compactness)　·　[Chinese page (authoritative)](./thm.compactness.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 17 · theorem · cluster First-Order Languages and Formulas (`logic.fol`) · Mathematical Logic
 

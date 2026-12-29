@@ -1,4 +1,4 @@
-# dep.limsup-measurable-closure · definition · draft translation
+# dep.limsup-measurable-closure · definition · reviewed translation
 
 def.limsup-liminf used by prop.measurable-closure
 

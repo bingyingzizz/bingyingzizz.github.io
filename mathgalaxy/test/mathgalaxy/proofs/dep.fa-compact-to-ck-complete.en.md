@@ -1,4 +1,4 @@
-# dep.fa-compact-to-ck-complete · definition · draft translation
+# dep.fa-compact-to-ck-complete · definition · reviewed translation
 
 def.compact used by thm.ck-complete
 

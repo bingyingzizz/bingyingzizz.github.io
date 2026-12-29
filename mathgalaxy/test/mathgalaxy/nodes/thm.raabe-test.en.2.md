@@ -9,9 +9,9 @@ Taking $c_n=n$ in `thm.kummer` gives the two noncritical cases. At the critical 
 
 - [dep.series-to-raabe-test](../proofs/dep.series-to-raabe-test.en.md) · definition (draft)
 
-- [dep.sequence-limit-to-raabe-test](../proofs/dep.sequence-limit-to-raabe-test.en.md) · definition (draft)
+- [dep.sequence-limit-to-raabe-test](../proofs/dep.sequence-limit-to-raabe-test.en.md) · definition (reviewed)
 
-- [imp.kummer-raabe](../proofs/imp.kummer-raabe.en.md) · implication (draft)
+- [imp.kummer-raabe](../proofs/imp.kummer-raabe.en.md) · implication (reviewed)
 
 
 Cite: `thm.raabe-test` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

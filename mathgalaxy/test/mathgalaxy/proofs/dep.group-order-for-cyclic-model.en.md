@@ -1,4 +1,4 @@
-# dep.group-order-for-cyclic-model · definition · draft translation
+# dep.group-order-for-cyclic-model · definition · reviewed translation
 
 def.group-order used by prop.cyclic-model
 

@@ -1,4 +1,4 @@
-# dep.conjugate-transpose-for-singular-value · definition · draft translation
+# dep.conjugate-transpose-for-singular-value · definition · reviewed translation
 
 def.conjugate-transpose used by def.singular-value
 

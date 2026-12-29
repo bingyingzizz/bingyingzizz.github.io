@@ -7,8 +7,8 @@ The condition of being free for substitution cannot be omitted. In the usual ord
 
 ## Incoming relations and proofs
 
-- [def-link.formula-to-semantic-substitution](../proofs/def-link.formula-to-semantic-substitution.en.md) · definition (draft)
+- [def-link.formula-to-semantic-substitution](../proofs/def-link.formula-to-semantic-substitution.en.md) · definition (reviewed)
 
-- [def-link.satisfaction-to-semantic-substitution](../proofs/def-link.satisfaction-to-semantic-substitution.en.md) · definition (draft)
+- [def-link.satisfaction-to-semantic-substitution](../proofs/def-link.satisfaction-to-semantic-substitution.en.md) · definition (reviewed)
 
 > continued in nodes/lem.semantic-substitution.en.4.md

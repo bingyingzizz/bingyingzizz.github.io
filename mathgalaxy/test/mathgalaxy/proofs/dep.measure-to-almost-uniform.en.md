@@ -1,4 +1,4 @@
-# dep.measure-to-almost-uniform · definition · draft translation
+# dep.measure-to-almost-uniform · definition · reviewed translation
 
 def.measure used by def.almost-uniform-convergence
 

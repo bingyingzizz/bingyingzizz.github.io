@@ -1,4 +1,4 @@
-# imp.limit-construction · implication · draft translation
+# imp.limit-construction · implication · reviewed translation
 
 def.product + def.equalizer + def.limit ⇒ prop.limit-construction
 

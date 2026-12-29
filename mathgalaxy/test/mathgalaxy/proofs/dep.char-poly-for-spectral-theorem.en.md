@@ -1,4 +1,4 @@
-# dep.char-poly-for-spectral-theorem · definition · draft translation
+# dep.char-poly-for-spectral-theorem · definition · reviewed translation
 
 def.char-poly used by thm.spectral-theorem
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.invariant-factor-polynomials)　·　[Chinese page (authoritative)](./prop.invariant-factor-polynomials.md)
 
-- [dep.invariant-factor-for-invariant-factor-polynomials](../proofs/dep.invariant-factor-for-invariant-factor-polynomials.en.md) · definition (draft)
+- [dep.invariant-factor-for-invariant-factor-polynomials](../proofs/dep.invariant-factor-for-invariant-factor-polynomials.en.md) · definition (reviewed)
 
 - [dep.rcf-minpoly](../proofs/dep.rcf-minpoly.en.md) · definition (reviewed)
 

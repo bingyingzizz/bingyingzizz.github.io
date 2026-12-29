@@ -1,4 +1,4 @@
-# dep.complex-for-thm-svd · definition · draft translation
+# dep.complex-for-thm-svd · definition · reviewed translation
 
 def.complex used by thm.svd
 

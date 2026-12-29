@@ -1,4 +1,4 @@
-# imp.finite-field-extension-simple · implication · draft translation
+# imp.finite-field-extension-simple · implication · reviewed translation
 
 prop.coordinate-isomorphism + thm.finite-multiplicative-subgroup-cyclic ⇒ cor.finite-field-extension-simple
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.coproduct-chaus)　·　[Chinese page (authoritative)](./prop.coproduct-chaus.md)
 
-## Notes · **draft**
-The topological disjoint union of countably infinitely many singletons is the discrete space $\mathbb N$, while their coproduct in $\mathbf{CHaus}$ is $\beta\mathbb N$. Thus the inclusion functor $\mathbf{CHaus}\hookrightarrow\mathbf{Top}$ preserves finite coproducts but not all small coproducts.
+their union is dense but not all of $\beta X$.
+4. If every $S_a$ is free compact Hausdorff with basis the discrete space $I_a$, then the coproduct is free compact Hausdorff on the discrete space $I=\bigsqcup_{a\in A}I_a$. The map from the basis to the coproduct restricts on $I_a$ to $I_a\to S_a\to\beta X$.
 
 > continued in nodes/prop.coproduct-chaus.en.5.md

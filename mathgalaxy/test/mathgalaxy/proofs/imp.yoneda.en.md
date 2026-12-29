@@ -1,4 +1,4 @@
-# imp.yoneda · implication · draft translation
+# imp.yoneda · implication · reviewed translation
 
 def.functor + def.natural-transformation + def.hom-functor ⇒ lem.yoneda
 

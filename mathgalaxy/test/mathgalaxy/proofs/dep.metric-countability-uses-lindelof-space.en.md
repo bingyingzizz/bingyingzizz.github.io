@@ -1,4 +1,4 @@
-# dep.metric-countability-uses-lindelof-space · definition · draft translation
+# dep.metric-countability-uses-lindelof-space · definition · reviewed translation
 
 def.lindelof-space used by prop.metric-countability
 

@@ -8,11 +8,11 @@ the present notion is the tool for testing convergence once $\mathbb{R}$ is avai
 
 ## Incoming relations and proofs
 
-- [def-link.real-cauchy-sequence](../proofs/def-link.real-cauchy-sequence.en.md) · definition (draft)
+- [def-link.real-cauchy-sequence](../proofs/def-link.real-cauchy-sequence.en.md) · definition (reviewed)
 
 - [dep.seqlimit-cauchyseq](../proofs/dep.seqlimit-cauchyseq.en.md) · analogy (reviewed)
 
-- [def-link.abs-cauchy-seq](../proofs/def-link.abs-cauchy-seq.en.md) · definition (draft)
+- [def-link.abs-cauchy-seq](../proofs/def-link.abs-cauchy-seq.en.md) · definition (reviewed)
 
 
 Cite: `def.cauchy-sequence` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -1,4 +1,4 @@
-# imp.root-bound · implication · draft translation
+# imp.root-bound · implication · reviewed translation
 
 thm.factor-theorem + prop.polynomial-over-domain ⇒ prop.root-bound
 

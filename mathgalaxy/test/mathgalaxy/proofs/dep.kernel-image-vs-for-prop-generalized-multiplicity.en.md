@@ -1,4 +1,4 @@
-# dep.kernel-image-vs-for-prop-generalized-multiplicity · definition · draft translation
+# dep.kernel-image-vs-for-prop-generalized-multiplicity · definition · reviewed translation
 
 def.kernel-image-vs used by prop.generalized-multiplicity
 

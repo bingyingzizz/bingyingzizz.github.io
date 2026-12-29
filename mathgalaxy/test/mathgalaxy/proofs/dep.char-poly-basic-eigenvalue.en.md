@@ -1,4 +1,4 @@
-# dep.char-poly-basic-eigenvalue · definition · draft translation
+# dep.char-poly-basic-eigenvalue · definition · reviewed translation
 
 def.eigenvalue used by prop.char-poly-basic
 

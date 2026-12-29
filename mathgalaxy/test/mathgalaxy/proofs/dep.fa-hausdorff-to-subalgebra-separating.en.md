@@ -1,4 +1,4 @@
-# dep.fa-hausdorff-to-subalgebra-separating · definition · draft translation
+# dep.fa-hausdorff-to-subalgebra-separating · definition · reviewed translation
 
 def.hausdorff used by def.subalgebra-separating
 

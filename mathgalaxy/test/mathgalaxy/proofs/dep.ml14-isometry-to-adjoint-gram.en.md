@@ -1,4 +1,4 @@
-# dep.ml14-isometry-to-adjoint-gram · definition · draft translation
+# dep.ml14-isometry-to-adjoint-gram · definition · reviewed translation
 
 def.isometry used by prop.adjoint-gram
 

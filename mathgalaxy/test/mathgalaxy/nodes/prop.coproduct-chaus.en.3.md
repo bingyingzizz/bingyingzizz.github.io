@@ -2,7 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.coproduct-chaus)　·　[Chinese page (authoritative)](./prop.coproduct-chaus.md)
 
-their union is dense but not all of $\beta X$.
-4. If every $S_a$ is free compact Hausdorff with basis the discrete space $I_a$, then the coproduct is free compact Hausdorff on the discrete space $I=\bigsqcup_{a\in A}I_a$. The map from the basis to the coproduct restricts on $I_a$ to $I_a\to S_a\to\beta X$.
+1. The coproduct of the family in $\mathbf{CHaus}$ is $\beta X$, with structure maps $S_a\hookrightarrow X\xrightarrow{e_X}\beta X$ the composites of the summand inclusions and $e_X$.
+2. If only finitely many $S_a$ are nonempty, then $X$ is itself compact Hausdorff and is the coproduct. In particular, the empty coproduct is the empty space, and the binary coproduct is $S\sqcup T$.
+3. If infinitely many $S_a$ are nonempty, $X$ is not compact and so is not the coproduct. In this case $e_X$ maps each $S_a$ homeomorphically onto a clopen subspace of $\beta X$. The subspaces are pairwise disjoint and 
 
 > continued in nodes/prop.coproduct-chaus.en.4.md

@@ -10,6 +10,6 @@ English entry · root `../`
 
 - [dep.kanff-limit](../proofs/dep.kanff-limit.en.md) · definition (draft)
 
-- [def-link.kanff-kan](../proofs/def-link.kanff-kan.en.md) · definition (draft)
+- [def-link.kanff-kan](../proofs/def-link.kanff-kan.en.md) · definition (reviewed)
 
 > continued in nodes/prop.kan-extension-fully-faithful.en.6.md

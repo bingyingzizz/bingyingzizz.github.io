@@ -1,4 +1,4 @@
-# dep.bernoulli-number-to-bernoulli-identities · definition · draft translation
+# dep.bernoulli-number-to-bernoulli-identities · definition · reviewed translation
 
 def.bernoulli-number used by prop.bernoulli-identities
 

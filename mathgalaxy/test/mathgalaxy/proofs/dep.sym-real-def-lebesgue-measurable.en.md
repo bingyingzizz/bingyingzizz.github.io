@@ -1,4 +1,4 @@
-# dep.sym-real-def-lebesgue-measurable · definition · draft translation
+# dep.sym-real-def-lebesgue-measurable · definition · reviewed translation
 
 def.real used by def.lebesgue-measurable
 

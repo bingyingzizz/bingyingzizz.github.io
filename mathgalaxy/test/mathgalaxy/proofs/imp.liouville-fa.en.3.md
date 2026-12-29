@@ -1,4 +1,4 @@
-# imp.liouville-fa · implication (derived) · draft translation
+# imp.liouville-fa · implication (derived) · reviewed translation
 
 By the Heine–Borel theorem, the closed disk is compact. On $\overline{B(0, R_0)}$ the real-valued function $|g|$ is continuous because complex differentiability implies continuity and the modulus is continuous. A continuous real-valued function on a compact set is bounded. Let $M_0$ be an upper bound.
 

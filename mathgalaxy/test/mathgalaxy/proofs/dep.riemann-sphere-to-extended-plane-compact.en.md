@@ -1,4 +1,4 @@
-# dep.riemann-sphere-to-extended-plane-compact · definition · draft translation
+# dep.riemann-sphere-to-extended-plane-compact · definition · reviewed translation
 
 def.riemann-sphere used by prop.extended-plane-compact
 

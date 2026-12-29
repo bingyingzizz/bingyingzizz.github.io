@@ -1,4 +1,4 @@
-# imp.inner-automorphism-quotient · implication · draft translation
+# imp.inner-automorphism-quotient · implication · reviewed translation
 
 Take any automorphism $\alpha$. Since group homomorphisms preserve inverses, for each $x\in G$ we have
 $$(\alpha c_g\alpha^{-1})(x)=\alpha(g)\,x\,\alpha(g)^{-1}=c_{\alpha(g)}(x).$$

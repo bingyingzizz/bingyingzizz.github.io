@@ -1,4 +1,4 @@
-# dep.lieg-homdiff-algebra · definition · draft translation
+# dep.lieg-homdiff-algebra · definition · reviewed translation
 
 def.lie-algebra used by prop.lie-group-hom-differential
 

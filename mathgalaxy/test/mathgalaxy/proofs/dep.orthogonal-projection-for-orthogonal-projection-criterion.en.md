@@ -1,4 +1,4 @@
-# dep.orthogonal-projection-for-orthogonal-projection-criterion · definition · draft translation
+# dep.orthogonal-projection-for-orthogonal-projection-criterion · definition · reviewed translation
 
 def.orthogonal-projection used by prop.orthogonal-projection-criterion
 

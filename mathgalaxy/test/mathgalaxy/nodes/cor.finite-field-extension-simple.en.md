@@ -11,6 +11,6 @@ Let $F$ be a finite field and $E/F$ a finite extension. Then there is $\gamma\in
 
 ## Incoming relations and proofs
 
-- [dep.finite-field-for-cor-finite-field-extension-simple](../proofs/dep.finite-field-for-cor-finite-field-extension-simple.en.md) · definition (draft)
+- [dep.finite-field-for-cor-finite-field-extension-simple](../proofs/dep.finite-field-for-cor-finite-field-extension-simple.en.md) · definition (reviewed)
 
 > continued in nodes/cor.finite-field-extension-simple.en.2.md

@@ -1,4 +1,4 @@
-# dep.irreducible-poly-for-eisenstein-criterion · definition · draft translation
+# dep.irreducible-poly-for-eisenstein-criterion · definition · reviewed translation
 
 def.irreducible-poly used by prop.eisenstein-criterion
 

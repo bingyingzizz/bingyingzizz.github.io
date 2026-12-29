@@ -1,4 +1,4 @@
-# dep.operator-adjoint-for-finite-isometry · definition · draft translation
+# dep.operator-adjoint-for-finite-isometry · definition · reviewed translation
 
 def.operator-adjoint used by prop.finite-isometry
 

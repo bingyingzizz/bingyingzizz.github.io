@@ -1,4 +1,4 @@
-# dep.simply-connected-to-cauchy-goursat · definition · draft translation
+# dep.simply-connected-to-cauchy-goursat · definition · reviewed translation
 
 def.simply-connected used by thm.cauchy-goursat
 

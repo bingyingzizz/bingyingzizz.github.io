@@ -6,11 +6,11 @@ The cases $r=0$ and $R=+\infty$ are allowed, still with $r<|z-a|<R$. For example
 
 ## Incoming relations and proofs
 
-- [dep.holomorphic-to-laurent](../proofs/dep.holomorphic-to-laurent.en.md) · definition (draft)
+- [dep.holomorphic-to-laurent](../proofs/dep.holomorphic-to-laurent.en.md) · definition (reviewed)
 
 - [dep.laurent-series-to-laurent](../proofs/dep.laurent-series-to-laurent.en.md) · definition (draft)
 
-- [dep.contour-integral-to-laurent](../proofs/dep.contour-integral-to-laurent.en.md) · definition (draft)
+- [dep.contour-integral-to-laurent](../proofs/dep.contour-integral-to-laurent.en.md) · definition (reviewed)
 
 - [imp.laurent](../proofs/imp.laurent.en.md) · implication (reviewed)
 

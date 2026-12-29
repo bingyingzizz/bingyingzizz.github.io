@@ -1,4 +1,4 @@
-# dep.quotient-module-for-operator-presentation · definition · draft translation
+# dep.quotient-module-for-operator-presentation · definition · reviewed translation
 
 def.quotient-module used by prop.operator-presentation
 

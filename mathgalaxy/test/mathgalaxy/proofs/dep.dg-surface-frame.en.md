@@ -1,4 +1,4 @@
-# dep.dg-surface-frame · definition · draft translation
+# dep.dg-surface-frame · definition · reviewed translation
 
 def.regular-surface used by def.moving-frame
 

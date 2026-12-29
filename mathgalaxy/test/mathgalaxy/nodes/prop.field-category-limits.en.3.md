@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [imp.field-category-limits](../proofs/imp.field-category-limits.en.md) · implication (draft)
 
-- [dep.category-of-fields-to-field-category-limits](../proofs/dep.category-of-fields-to-field-category-limits.en.md) · definition (draft)
+- [dep.category-of-fields-to-field-category-limits](../proofs/dep.category-of-fields-to-field-category-limits.en.md) · definition (reviewed)
 
-- [dep.characteristic-to-field-category-limits](../proofs/dep.characteristic-to-field-category-limits.en.md) · definition (draft)
+- [dep.characteristic-to-field-category-limits](../proofs/dep.characteristic-to-field-category-limits.en.md) · definition (reviewed)
 
 - [dep.product-to-field-category-limits](../proofs/dep.product-to-field-category-limits.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# imp.ck-uniform-metric · implication · draft translation
+# imp.ck-uniform-metric · implication · reviewed translation
 
 def.ck-space + def.metric-space + def.compact + def.continuous-map + def.uniform-convergence + def.norm ⇒ prop.ck-uniform-metric
 

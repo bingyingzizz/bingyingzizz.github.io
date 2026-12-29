@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.projective-object)　·　[Chinese page (authoritative)](./def.projective-object.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 9 · definition · cluster Compact Hausdorff Spaces (`topo.chaus`) · Topology
 names: `Projective and Injective` (short) · `Projective and Injective Objects` (full)

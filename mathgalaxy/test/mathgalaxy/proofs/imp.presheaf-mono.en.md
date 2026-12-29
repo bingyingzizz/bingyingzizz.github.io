@@ -1,4 +1,4 @@
-# imp.presheaf-mono · implication · draft translation
+# imp.presheaf-mono · implication · reviewed translation
 
 lem.yoneda + thm.presheaf-limits-colimits ⇒ lem.presheaf-mono-pointwise
 

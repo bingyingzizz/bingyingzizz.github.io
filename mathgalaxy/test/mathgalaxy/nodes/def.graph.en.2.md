@@ -9,7 +9,7 @@ Quadruples can be encoded by nested ordered pairs. Two such encodings are equal 
 
 ## Incoming relations and proofs
 
-- [def-dep.pair-graph](../proofs/def-dep.pair-graph.en.md) · definition (draft)
+- [def-dep.pair-graph](../proofs/def-dep.pair-graph.en.md) · definition (reviewed)
 
 - [def-dep.function-graph](../proofs/def-dep.function-graph.en.md) · definition (reviewed)
 

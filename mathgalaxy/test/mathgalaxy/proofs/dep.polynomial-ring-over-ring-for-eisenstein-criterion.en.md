@@ -1,4 +1,4 @@
-# dep.polynomial-ring-over-ring-for-eisenstein-criterion · definition · draft translation
+# dep.polynomial-ring-over-ring-for-eisenstein-criterion · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by prop.eisenstein-criterion
 

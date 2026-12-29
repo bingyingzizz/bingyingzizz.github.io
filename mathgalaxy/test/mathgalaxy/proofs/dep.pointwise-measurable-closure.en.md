@@ -1,4 +1,4 @@
-# dep.pointwise-measurable-closure · definition · draft translation
+# dep.pointwise-measurable-closure · definition · reviewed translation
 
 def.pointwise-convergence used by prop.measurable-closure
 

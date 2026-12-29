@@ -1,5 +1,5 @@
-# imp.permutation-sign · implication · draft translation
+# imp.permutation-sign · implication · reviewed translation
 
-ons, so their signs multiply.
+itions, so their signs multiply.
 
 > continued in proofs/imp.permutation-sign.en.5.md

@@ -1,4 +1,4 @@
-# dep.char-poly-uses-eigenvalue · definition · draft translation
+# dep.char-poly-uses-eigenvalue · definition · reviewed translation
 
 def.eigenvalue used by def.char-poly
 

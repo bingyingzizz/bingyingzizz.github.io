@@ -1,4 +1,4 @@
-# dep.quotient-group-universal-normal-subgroup · definition · draft translation
+# dep.quotient-group-universal-normal-subgroup · definition · reviewed translation
 
 def.normal-subgroup used by prop.quotient-group-universal
 

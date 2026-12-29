@@ -1,4 +1,4 @@
-# dep.lsm-subspace-topology · definition · draft translation
+# dep.lsm-subspace-topology · definition · reviewed translation
 
 def.subspace-topology used by def.lagrangian-submanifold
 

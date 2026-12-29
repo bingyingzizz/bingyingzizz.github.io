@@ -1,4 +1,4 @@
-# def-link.sigmaalgebra-product · definition · draft translation
+# def-link.sigmaalgebra-product · definition · reviewed translation
 
 def.sigma-algebra used by def.product-sigma
 

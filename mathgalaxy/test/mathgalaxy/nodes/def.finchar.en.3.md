@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.finchar)　·　[Chinese page (authoritative)](./def.finchar.md)
 
+- [def-link.finchar-subset](../proofs/def-link.finchar-subset.en.md) · definition (reviewed)
+
 - [def-link.finchar-poset](../proofs/def-link.finchar-poset.en.md) · definition (reviewed)
 
 - [def-link.finchar-chain](../proofs/def-link.finchar-chain.en.md) · definition (reviewed)

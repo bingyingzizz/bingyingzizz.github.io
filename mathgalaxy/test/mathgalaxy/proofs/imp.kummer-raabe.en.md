@@ -1,4 +1,4 @@
-# imp.kummer-raabe · implication · draft translation
+# imp.kummer-raabe · implication · reviewed translation
 
 thm.kummer + thm.p-series + thm.integral-test + thm.ftc-riemann-part2 + prop.log-properties + thm.mvt ⇒ thm.raabe-test
 

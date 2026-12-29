@@ -1,4 +1,4 @@
-# dep.almost-uniform-counterexamples · definition · draft translation
+# dep.almost-uniform-counterexamples · definition · reviewed translation
 
 def.almost-uniform-convergence used by prop.convergence-counterexamples
 

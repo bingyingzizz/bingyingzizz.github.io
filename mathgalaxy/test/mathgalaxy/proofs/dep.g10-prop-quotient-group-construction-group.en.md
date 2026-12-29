@@ -1,4 +1,4 @@
-# dep.g10-prop-quotient-group-construction-group · definition · draft translation
+# dep.g10-prop-quotient-group-construction-group · definition · reviewed translation
 
 def.group used by prop.quotient-group-construction
 

@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.left-invariant-form)　·　[Chinese page (authoritative)](./def.left-invariant-form.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 31 · definition · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
 

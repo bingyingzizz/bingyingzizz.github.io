@@ -1,4 +1,4 @@
-# dep.diagonalizable-for-thm-diagonalizable · definition · draft translation
+# dep.diagonalizable-for-thm-diagonalizable · definition · reviewed translation
 
 def.diagonalizable used by thm.diagonalizable
 

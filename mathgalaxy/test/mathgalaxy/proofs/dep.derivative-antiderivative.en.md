@@ -1,4 +1,4 @@
-# dep.derivative-antiderivative · definition · draft translation
+# dep.derivative-antiderivative · definition · reviewed translation
 
 def.derivative used by def.antiderivative
 

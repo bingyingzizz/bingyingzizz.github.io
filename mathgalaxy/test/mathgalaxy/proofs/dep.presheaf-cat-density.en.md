@@ -1,4 +1,4 @@
-# dep.presheaf-cat-density · definition · draft translation
+# dep.presheaf-cat-density · definition · reviewed translation
 
 def.presheaf-cat used by thm.density
 

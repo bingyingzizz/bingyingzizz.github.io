@@ -1,4 +1,4 @@
-# dep.g10-def-generated-subgroup-union-inter · definition · draft translation
+# dep.g10-def-generated-subgroup-union-inter · definition · reviewed translation
 
 def.union-inter used by def.generated-subgroup
 

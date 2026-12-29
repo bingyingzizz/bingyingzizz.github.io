@@ -1,4 +1,4 @@
-# dep.prime-for-prime-transposition · definition · draft translation
+# dep.prime-for-prime-transposition · definition · reviewed translation
 
 def.prime used by lem.prime-transposition
 

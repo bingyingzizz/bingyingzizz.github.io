@@ -1,4 +1,4 @@
-# dep.invariant-eigenvalue · definition · draft translation
+# dep.invariant-eigenvalue · definition · reviewed translation
 
 def.invariant-subspace used by prop.eigenline
 

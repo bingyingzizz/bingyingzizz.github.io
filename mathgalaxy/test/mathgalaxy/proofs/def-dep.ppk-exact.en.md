@@ -1,4 +1,4 @@
-# def-dep.ppk-exact · definition · draft translation
+# def-dep.ppk-exact · definition · reviewed translation
 
 def.exact-functor used by prop.preserves-products-kernels
 

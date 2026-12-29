@@ -1,4 +1,4 @@
-# dep.monoid-group-completion-natural · definition · draft translation
+# dep.monoid-group-completion-natural · definition · reviewed translation
 
 def.natural-transformation used by prop.monoid-group-completion
 

@@ -11,8 +11,8 @@ If $B=P^{-1}AP$, then $f(B)=P^{-1}f(A)P$ for every polynomial $f$. In particular
 
 ## Incoming relations and proofs
 
-- [imp.similar-minimal](../proofs/imp.similar-minimal.en.md) · implication (draft)
+- [imp.similar-minimal](../proofs/imp.similar-minimal.en.md) · implication (reviewed)
 
-- [dep.minimal-poly-for-similar-minimal](../proofs/dep.minimal-poly-for-similar-minimal.en.md) · definition (draft)
+- [dep.minimal-poly-for-similar-minimal](../proofs/dep.minimal-poly-for-similar-minimal.en.md) · definition (reviewed)
 
 > continued in nodes/prop.similar-minimal.en.2.md

@@ -1,4 +1,4 @@
-# atlas.dep.modulehom-alg · definition · draft translation
+# atlas.dep.modulehom-alg · definition · reviewed translation
 
 def.module-hom used by def.category-of-algebras
 

@@ -1,4 +1,4 @@
-# def-link.fa-equi-ascoli · definition · draft translation
+# def-link.fa-equi-ascoli · definition · reviewed translation
 
 def.equicontinuous used by thm.arzela-ascoli-general
 

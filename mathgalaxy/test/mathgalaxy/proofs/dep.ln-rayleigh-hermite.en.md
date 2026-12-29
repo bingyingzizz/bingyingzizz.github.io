@@ -1,4 +1,4 @@
-# dep.ln-rayleigh-hermite · definition · draft translation
+# dep.ln-rayleigh-hermite · definition · reviewed translation
 
 def.hermitian-matrix used by def.rayleigh-quotient
 

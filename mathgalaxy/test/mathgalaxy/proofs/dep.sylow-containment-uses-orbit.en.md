@@ -1,4 +1,4 @@
-# dep.sylow-containment-uses-orbit · definition · draft translation
+# dep.sylow-containment-uses-orbit · definition · reviewed translation
 
 def.orbit used by prop.sylow-containment
 

@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-prop-generalized-multiplicity · definition · draft translation
+# dep.eigenvalue-for-prop-generalized-multiplicity · definition · reviewed translation
 
 def.eigenvalue used by prop.generalized-multiplicity
 

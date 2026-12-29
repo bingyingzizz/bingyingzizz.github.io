@@ -1,4 +1,4 @@
-# dep.complex-infinite-product-abs · definition · draft translation
+# dep.complex-infinite-product-abs · definition · reviewed translation
 
 def.absolute-convergence used by def.infinite-product-complex
 

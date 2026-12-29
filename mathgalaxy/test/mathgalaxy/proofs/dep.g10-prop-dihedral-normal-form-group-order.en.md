@@ -1,4 +1,4 @@
-# dep.g10-prop-dihedral-normal-form-group-order · definition · draft translation
+# dep.g10-prop-dihedral-normal-form-group-order · definition · reviewed translation
 
 def.group-order used by prop.dihedral-normal-form
 

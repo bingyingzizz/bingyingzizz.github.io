@@ -1,4 +1,4 @@
-# dep.prop-structure-group-associated-associated-bundle · definition · draft translation
+# dep.prop-structure-group-associated-associated-bundle · definition · reviewed translation
 
 def.associated-bundle used by prop.structure-group-associated
 

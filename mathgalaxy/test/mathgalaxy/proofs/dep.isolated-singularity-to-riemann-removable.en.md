@@ -1,4 +1,4 @@
-# dep.isolated-singularity-to-riemann-removable · definition · draft translation
+# dep.isolated-singularity-to-riemann-removable · definition · reviewed translation
 
 def.isolated-singularity used by thm.riemann-removable
 

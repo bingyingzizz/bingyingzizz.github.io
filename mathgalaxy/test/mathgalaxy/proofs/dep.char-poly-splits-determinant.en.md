@@ -1,4 +1,4 @@
-# dep.char-poly-splits-determinant · definition · draft translation
+# dep.char-poly-splits-determinant · definition · reviewed translation
 
 def.determinant used by prop.char-poly-splits
 

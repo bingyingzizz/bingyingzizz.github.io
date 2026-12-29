@@ -1,4 +1,4 @@
-# dep.g10-def-group-hom-bijection · definition · draft translation
+# dep.g10-def-group-hom-bijection · definition · reviewed translation
 
 def.bijection used by def.group-hom
 

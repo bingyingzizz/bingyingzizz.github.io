@@ -1,4 +1,4 @@
-# def-link.category-groups · definition · draft translation
+# def-link.category-groups · definition · reviewed translation
 
 def.category used by def.category-of-groups
 

@@ -1,4 +1,4 @@
-# dep.n12-provability-compactness · definition · draft translation
+# dep.n12-provability-compactness · definition · reviewed translation
 
 def.satisfaction used by thm.compactness
 

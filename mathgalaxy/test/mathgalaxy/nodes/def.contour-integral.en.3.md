@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.contour-integral)　·　[Chinese page (authoritative)](./def.contour-integral.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Real and imaginary parts are integrated separately in the Riemann sense. For path dependence see `thm.cauchy-goursat` and `prop.residue-primitive`. For example $1/z$ integrated along the positively oriented unit circle gives $2\pi i$. For deriving area integrals from real line integrals see `lem.cauchy-green`.
 
 ## Incoming relations and proofs

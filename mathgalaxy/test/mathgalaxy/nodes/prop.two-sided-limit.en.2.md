@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.two-sided-limit)　·　[Chinese page (authoritative)](./prop.two-sided-limit.md)
 
-- [dep.function-limit-onesided-to-two-sided-limit](../proofs/dep.function-limit-onesided-to-two-sided-limit.en.md) · definition (draft)
+- [dep.function-limit-onesided-to-two-sided-limit](../proofs/dep.function-limit-onesided-to-two-sided-limit.en.md) · definition (reviewed)
 
 - [imp.two-sided-limit](../proofs/imp.two-sided-limit.en.md) · implication (draft)
 

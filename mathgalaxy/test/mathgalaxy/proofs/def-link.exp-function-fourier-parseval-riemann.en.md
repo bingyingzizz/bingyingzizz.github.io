@@ -1,4 +1,4 @@
-# def-link.exp-function-fourier-parseval-riemann · definition · draft translation
+# def-link.exp-function-fourier-parseval-riemann · definition · reviewed translation
 
 def.exp-function used by cor.fourier-parseval-riemann
 

@@ -1,5 +1,5 @@
-# imp.permutation-cycles · implication · draft translation
+# imp.permutation-cycles · implication · reviewed translation
 
-ual length and put their elements in bijection in cyclic order to define the desired conjugating permutation $\tau$.
+ equal length and put their elements in bijection in cyclic order to define the desired conjugating permutation $\tau$.
 
 > continued in proofs/imp.permutation-cycles.en.5.md

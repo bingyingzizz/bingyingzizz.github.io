@@ -1,4 +1,4 @@
-# dep.g10-prop-abelian-rationalization-rat · definition · draft translation
+# dep.g10-prop-abelian-rationalization-rat · definition · reviewed translation
 
 def.rat used by prop.abelian-rationalization
 

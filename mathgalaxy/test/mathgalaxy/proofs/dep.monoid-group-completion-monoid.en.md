@@ -1,4 +1,4 @@
-# dep.monoid-group-completion-monoid · definition · draft translation
+# dep.monoid-group-completion-monoid · definition · reviewed translation
 
 def.monoid used by prop.monoid-group-completion
 

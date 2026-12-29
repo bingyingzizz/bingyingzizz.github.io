@@ -1,4 +1,4 @@
-# dep.hamilton-flow-hamiltonian-vector-field · definition · draft translation
+# dep.hamilton-flow-hamiltonian-vector-field · definition · reviewed translation
 
 def.hamiltonian-vector-field used by prop.hamilton-flow
 

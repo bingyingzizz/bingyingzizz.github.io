@@ -1,4 +1,4 @@
-# dep.fa-compact-to-stone-weierstrass-complex · definition · draft translation
+# dep.fa-compact-to-stone-weierstrass-complex · definition · reviewed translation
 
 def.compact used by thm.stone-weierstrass-complex
 

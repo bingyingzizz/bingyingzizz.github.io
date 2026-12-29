@@ -1,4 +1,4 @@
-# dep.g10-def-free-group-function · definition · draft translation
+# dep.g10-def-free-group-function · definition · reviewed translation
 
 def.function used by def.free-group
 

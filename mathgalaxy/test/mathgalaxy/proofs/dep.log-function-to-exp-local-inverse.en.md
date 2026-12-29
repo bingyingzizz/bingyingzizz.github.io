@@ -1,4 +1,4 @@
-# dep.log-function-to-exp-local-inverse · definition · draft translation
+# dep.log-function-to-exp-local-inverse · definition · reviewed translation
 
 def.log-function used by prop.exp-local-inverse
 

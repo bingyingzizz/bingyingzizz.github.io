@@ -1,4 +1,4 @@
-# dep.group-image-for-ex-abelianization-equalizer · definition · draft translation
+# dep.group-image-for-ex-abelianization-equalizer · definition · reviewed translation
 
 def.group-image used by ex.abelianization-equalizer
 

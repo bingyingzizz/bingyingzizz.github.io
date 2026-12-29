@@ -1,4 +1,4 @@
-# dep.poisson-laws-lie-algebra · definition · draft translation
+# dep.poisson-laws-lie-algebra · definition · reviewed translation
 
 def.lie-algebra used by prop.poisson-laws
 

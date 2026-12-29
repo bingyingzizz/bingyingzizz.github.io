@@ -1,4 +1,4 @@
-# dep.measure-space-egorov · definition · draft translation
+# dep.measure-space-egorov · definition · reviewed translation
 
 def.finite-measure used by thm.egorov
 

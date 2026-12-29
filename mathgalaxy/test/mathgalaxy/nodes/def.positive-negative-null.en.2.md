@@ -4,7 +4,7 @@ English entry · root `../`
 
 For a complex measure the third condition still defines a null set. Positive and negative sets are used only for real signed measures.
 
-## Notes · **draft**
+## Notes · **reviewed**
 A positive set requires every measurable subset to have nonnegative measure. Similarly, $\nu(E)=0$ alone may not identify a null set. For instance, two points of masses $1$ and $-1$ have combined mass zero but each singleton has nonzero mass.
 
 ## Incoming relations and proofs

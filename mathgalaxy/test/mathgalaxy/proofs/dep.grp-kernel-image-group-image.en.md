@@ -1,4 +1,4 @@
-# dep.grp-kernel-image-group-image · definition · draft translation
+# dep.grp-kernel-image-group-image · definition · reviewed translation
 
 def.group-image used by prop.grp-kernel-image
 

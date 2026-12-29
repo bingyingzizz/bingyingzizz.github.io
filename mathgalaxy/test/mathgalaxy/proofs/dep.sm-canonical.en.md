@@ -1,4 +1,4 @@
-# dep.sm-canonical · definition · draft translation
+# dep.sm-canonical · definition · reviewed translation
 
 def.symplectic-manifold used by prop.cotangent-symplectic
 

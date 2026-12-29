@@ -1,4 +1,4 @@
-# dep.invariant-subspace-for-cyclic-annihilator · definition · draft translation
+# dep.invariant-subspace-for-cyclic-annihilator · definition · reviewed translation
 
 def.invariant-subspace used by prop.cyclic-annihilator
 

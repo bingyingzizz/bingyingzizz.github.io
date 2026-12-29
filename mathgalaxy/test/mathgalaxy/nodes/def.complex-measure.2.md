@@ -1,7 +1,7 @@
 # 复测度　`def.complex-measure`　·　续页（第 2 页）
 [在星图里打开](../#n=def.complex-measure)　·　第 1 页 [nodes/def.complex-measure.md](./def.complex-measure.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative（续）
+## English abstract · reviewed by Astra/6b31ed1f-3670-83e9-aef1-a46e38fe11cb (2026-12-28) · Chinese is authoritative（续）
 A **complex measure** on a measurable space $(X, \mathcal{M})$ is a map
 
 $$\nu : \mathcal{M} \to \mathbb{C}$$

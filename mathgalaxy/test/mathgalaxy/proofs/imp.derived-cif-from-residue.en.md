@@ -1,4 +1,4 @@
-# imp.derived-cif-from-residue · implication (derived) · draft translation
+# imp.derived-cif-from-residue · implication (derived) · reviewed translation
 
 thm.residue + thm.riemann-removable + thm.cauchy-goursat + prop.winding-integral ⇒ thm.cauchy-integral-formula
 

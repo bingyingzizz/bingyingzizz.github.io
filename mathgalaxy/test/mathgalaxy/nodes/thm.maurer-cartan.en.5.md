@@ -8,6 +8,6 @@ Applying the exterior derivative again to the coframe structure equations gives 
 
 - [dep.mf2-liform-maurercartan](../proofs/dep.mf2-liform-maurercartan.en.md) · definition (draft)
 
-- [dep.mf2-liealgebra-maurercartan](../proofs/dep.mf2-liealgebra-maurercartan.en.md) · definition (draft)
+- [dep.mf2-liealgebra-maurercartan](../proofs/dep.mf2-liealgebra-maurercartan.en.md) · definition (reviewed)
 
 > continued in nodes/thm.maurer-cartan.en.6.md

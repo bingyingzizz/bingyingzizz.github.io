@@ -1,4 +1,4 @@
-# imp.sylow-existence · implication · draft translation
+# imp.sylow-existence · implication · reviewed translation
 
 prop.group-basic + lem.binomial-prime-power-valuation + prop.action-partition + thm.orbit-stabilizer + prop.binomial-coefficient-laws ⇒ prop.sylow-existence
 

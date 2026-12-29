@@ -1,4 +1,4 @@
-# imp.central-series-test · implication · draft translation
+# imp.central-series-test · implication · reviewed translation
 
 For any $H\le G$, we have
 $$H\le Z_{j+1}\iff [G,H]\le Z_j.$$

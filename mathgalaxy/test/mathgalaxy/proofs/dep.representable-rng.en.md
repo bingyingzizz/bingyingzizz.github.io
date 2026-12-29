@@ -1,4 +1,4 @@
-# dep.representable-rng · definition · draft translation
+# dep.representable-rng · definition · reviewed translation
 
 def.category-of-rings used by prop.forgetful-representable
 

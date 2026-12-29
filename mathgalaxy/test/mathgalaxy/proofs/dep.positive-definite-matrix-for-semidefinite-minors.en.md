@@ -1,4 +1,4 @@
-# dep.positive-definite-matrix-for-semidefinite-minors · definition · draft translation
+# dep.positive-definite-matrix-for-semidefinite-minors · definition · reviewed translation
 
 def.positive-definite-matrix used by prop.semidefinite-minors
 

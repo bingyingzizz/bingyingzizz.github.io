@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.generalized-eigenvector)　·　[Chinese page (authoritative)](./def.generalized-eigenvector.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 13 · definition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 

@@ -1,4 +1,4 @@
-# dep.nilpotent-group · definition · draft translation
+# dep.nilpotent-group · definition · reviewed translation
 
 def.group used by def.nilpotent-group
 

@@ -1,4 +1,4 @@
-# dep.cat-top-def-free-compact-hausdorff · definition · draft translation
+# dep.cat-top-def-free-compact-hausdorff · definition · reviewed translation
 
 def.category-of-topological-spaces used by def.free-compact-hausdorff
 

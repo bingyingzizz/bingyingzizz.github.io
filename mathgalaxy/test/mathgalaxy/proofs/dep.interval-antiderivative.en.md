@@ -1,4 +1,4 @@
-# dep.interval-antiderivative · definition · draft translation
+# dep.interval-antiderivative · definition · reviewed translation
 
 def.interval used by def.antiderivative
 

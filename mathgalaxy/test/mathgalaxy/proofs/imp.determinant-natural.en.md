@@ -1,4 +1,4 @@
-# imp.determinant-natural · implication · draft translation
+# imp.determinant-natural · implication · reviewed translation
 
 prop.determinant-finite-free-top-exterior ⇒ ex.determinant-natural
 

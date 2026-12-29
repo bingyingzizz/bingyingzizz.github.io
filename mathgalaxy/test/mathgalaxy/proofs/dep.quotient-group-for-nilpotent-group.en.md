@@ -1,4 +1,4 @@
-# dep.quotient-group-for-nilpotent-group · definition · draft translation
+# dep.quotient-group-for-nilpotent-group · definition · reviewed translation
 
 def.quotient-group used by def.nilpotent-group
 

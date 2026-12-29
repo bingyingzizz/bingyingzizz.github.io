@@ -10,7 +10,7 @@ For the category of open sets of a topological space, see `def.open-set-category
 
 - [dep.category-size](../proofs/dep.category-size.en.md) · definition (reviewed)
 
-- [def-dep.graph-category](../proofs/def-dep.graph-category.en.md) · definition (draft)
+- [def-dep.graph-category](../proofs/def-dep.graph-category.en.md) · definition (reviewed)
 
 - [def-dep.product-category](../proofs/def-dep.product-category.en.md) · definition (draft)
 

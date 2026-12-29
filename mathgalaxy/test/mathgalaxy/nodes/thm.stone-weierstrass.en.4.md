@@ -4,11 +4,11 @@ English entry · root `../`
 
 - [dep.fa-compact-to-stone-weierstrass](../proofs/dep.fa-compact-to-stone-weierstrass.en.md) · definition (draft)
 
-- [dep.fa-hausdorff-to-stone-weierstrass](../proofs/dep.fa-hausdorff-to-stone-weierstrass.en.md) · definition (draft)
+- [dep.fa-hausdorff-to-stone-weierstrass](../proofs/dep.fa-hausdorff-to-stone-weierstrass.en.md) · definition (reviewed)
 
-- [dep.fa-ck-space-to-stone-weierstrass](../proofs/dep.fa-ck-space-to-stone-weierstrass.en.md) · definition (draft)
+- [dep.fa-ck-space-to-stone-weierstrass](../proofs/dep.fa-ck-space-to-stone-weierstrass.en.md) · definition (reviewed)
 
-- [dep.fa-closed-set-to-stone-weierstrass](../proofs/dep.fa-closed-set-to-stone-weierstrass.en.md) · definition (draft)
+- [dep.fa-closed-set-to-stone-weierstrass](../proofs/dep.fa-closed-set-to-stone-weierstrass.en.md) · definition (reviewed)
 
 - [imp.fa-closedsubalg-sw](../proofs/imp.fa-closedsubalg-sw.en.md) · implication (draft)
 

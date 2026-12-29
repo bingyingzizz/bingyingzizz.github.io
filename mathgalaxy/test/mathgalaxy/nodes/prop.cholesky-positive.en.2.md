@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.cholesky-positive)　·　[Chinese page (authoritative)](./prop.cholesky-positive.md)
 
-- [dep.positive-definite-matrix-for-cholesky-positive](../proofs/dep.positive-definite-matrix-for-cholesky-positive.en.md) · definition (draft)
+- [dep.positive-definite-matrix-for-cholesky-positive](../proofs/dep.positive-definite-matrix-for-cholesky-positive.en.md) · definition (reviewed)
 
-- [dep.conjugate-transpose-for-cholesky-positive](../proofs/dep.conjugate-transpose-for-cholesky-positive.en.md) · definition (draft)
+- [dep.conjugate-transpose-for-cholesky-positive](../proofs/dep.conjugate-transpose-for-cholesky-positive.en.md) · definition (reviewed)
 
 - [imp.cholesky-positive](../proofs/imp.cholesky-positive.en.md) · implication (draft)
 

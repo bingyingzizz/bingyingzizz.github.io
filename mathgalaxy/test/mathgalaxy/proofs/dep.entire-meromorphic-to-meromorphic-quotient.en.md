@@ -1,4 +1,4 @@
-# dep.entire-meromorphic-to-meromorphic-quotient · definition · draft translation
+# dep.entire-meromorphic-to-meromorphic-quotient · definition · reviewed translation
 
 def.entire-meromorphic used by prop.meromorphic-quotient
 

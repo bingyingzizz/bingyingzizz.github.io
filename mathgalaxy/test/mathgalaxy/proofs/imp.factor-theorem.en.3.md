@@ -1,5 +1,5 @@
-# imp.factor-theorem · implication · draft translation
+# imp.factor-theorem · implication · reviewed translation
 
-orresponding linear factor.
+e corresponding linear factor.
 
 > continued in proofs/imp.factor-theorem.en.4.md

@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.subset-compact-equiv)　·　[Chinese page (authoritative)](./prop.subset-compact-equiv.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 24 · proposition · cluster Metric Spaces (`topology.metric`) · Topology
 

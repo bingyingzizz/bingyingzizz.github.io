@@ -1,4 +1,4 @@
-# imp.mg4h1-finite-field-separable · implication · draft translation
+# imp.mg4h1-finite-field-separable · implication · reviewed translation
 
 cor.finite-field-perfect + thm.irreducible-frobenius-form + prop.algebraic-minimal-polynomial ⇒ cor.finite-field-separable
 

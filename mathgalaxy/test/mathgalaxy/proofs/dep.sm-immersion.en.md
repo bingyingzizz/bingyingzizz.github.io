@@ -1,4 +1,4 @@
-# dep.sm-immersion · definition · draft translation
+# dep.sm-immersion · definition · reviewed translation
 
 def.smooth-map used by def.lagrangian-submanifold
 

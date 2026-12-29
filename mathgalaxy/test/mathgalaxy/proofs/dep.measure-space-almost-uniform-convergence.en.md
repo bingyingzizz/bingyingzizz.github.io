@@ -1,4 +1,4 @@
-# dep.measure-space-almost-uniform-convergence · definition · draft translation
+# dep.measure-space-almost-uniform-convergence · definition · reviewed translation
 
 def.finite-measure used by prop.almost-uniform-convergence
 

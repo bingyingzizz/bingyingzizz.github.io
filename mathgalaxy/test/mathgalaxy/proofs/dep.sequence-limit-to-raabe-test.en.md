@@ -1,4 +1,4 @@
-# dep.sequence-limit-to-raabe-test · definition · draft translation
+# dep.sequence-limit-to-raabe-test · definition · reviewed translation
 
 def.sequence-limit used by thm.raabe-test
 

@@ -1,4 +1,4 @@
-# def-link.singular-jordan · definition · draft translation
+# def-link.singular-jordan · definition · reviewed translation
 
 def.mutually-singular used by thm.jordan-decomposition
 

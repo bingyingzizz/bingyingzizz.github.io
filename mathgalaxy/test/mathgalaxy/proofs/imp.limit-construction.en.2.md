@@ -1,4 +1,4 @@
-# imp.limit-construction · implication · draft translation
+# imp.limit-construction · implication · reviewed translation
 
 Dually, a family of maps $D(i)\to Y$ uniquely determines $\coprod_iD(i)\to Y$. Its composites with the given parallel pair agree exactly when the original family is a cocone, so it factors uniquely through the coequalizer.
 

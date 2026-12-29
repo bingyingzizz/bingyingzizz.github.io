@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.mf3-prin-act](../proofs/dep.mf3-prin-act.en.md) · definition (reviewed)
 
-- [dep.mf3-prin-fb](../proofs/dep.mf3-prin-fb.en.md) · definition (draft)
+- [dep.mf3-prin-fb](../proofs/dep.mf3-prin-fb.en.md) · definition (reviewed)
 
 - [dep.mf3-triv-prin](../proofs/dep.mf3-triv-prin.en.md) · definition (reviewed)
 

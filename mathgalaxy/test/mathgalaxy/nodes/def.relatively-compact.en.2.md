@@ -6,9 +6,9 @@ In a Hausdorff space, a subset is compact if and only if it is closed and relati
 
 ## Incoming relations and proofs
 
-- [dep-rc-compact](../proofs/dep-rc-compact.en.md) · definition (draft)
+- [dep-rc-compact](../proofs/dep-rc-compact.en.md) · definition (reviewed)
 
-- [dep-rc-closed](../proofs/dep-rc-closed.en.md) · definition (draft)
+- [dep-rc-closed](../proofs/dep-rc-closed.en.md) · definition (reviewed)
 
 
 Cite: `def.relatively-compact` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

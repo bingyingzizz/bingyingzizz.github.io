@@ -1,4 +1,4 @@
-# dep.group-kernel-for-ex-abelianization-equalizer · definition · draft translation
+# dep.group-kernel-for-ex-abelianization-equalizer · definition · reviewed translation
 
 def.group-kernel used by ex.abelianization-equalizer
 

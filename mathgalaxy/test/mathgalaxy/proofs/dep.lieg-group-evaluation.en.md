@@ -1,4 +1,4 @@
-# dep.lieg-group-evaluation · definition · draft translation
+# dep.lieg-group-evaluation · definition · reviewed translation
 
 def.lie-group used by prop.left-invariant-form-evaluation
 

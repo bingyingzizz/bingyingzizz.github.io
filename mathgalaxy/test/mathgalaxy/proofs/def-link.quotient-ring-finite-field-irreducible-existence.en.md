@@ -1,4 +1,4 @@
-# def-link.quotient-ring-finite-field-irreducible-existence · definition · draft translation
+# def-link.quotient-ring-finite-field-irreducible-existence · definition · reviewed translation
 
 def.quotient-ring used by thm.finite-field-irreducible-existence
 

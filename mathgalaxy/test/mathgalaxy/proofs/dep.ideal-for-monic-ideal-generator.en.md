@@ -1,4 +1,4 @@
-# dep.ideal-for-monic-ideal-generator · definition · draft translation
+# dep.ideal-for-monic-ideal-generator · definition · reviewed translation
 
 def.ideal used by prop.monic-ideal-generator
 

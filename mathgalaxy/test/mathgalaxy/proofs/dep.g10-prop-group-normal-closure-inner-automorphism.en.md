@@ -1,4 +1,4 @@
-# dep.g10-prop-group-normal-closure-inner-automorphism · definition · draft translation
+# dep.g10-prop-group-normal-closure-inner-automorphism · definition · reviewed translation
 
 def.inner-automorphism used by prop.group-normal-closure
 

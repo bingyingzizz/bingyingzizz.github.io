@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.adjoint-laws)　·　[Chinese page (authoritative)](./prop.adjoint-laws.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 27 · proposition · cluster Inner Product Spaces and Orthogonality (`algebra.inner`) · Abstract Algebra
 

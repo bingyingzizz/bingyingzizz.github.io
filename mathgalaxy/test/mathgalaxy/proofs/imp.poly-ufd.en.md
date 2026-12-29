@@ -1,4 +1,4 @@
-# imp.poly-ufd · implication · draft translation
+# imp.poly-ufd · implication · reviewed translation
 
 thm.division-algorithm + prop.euclidean-pid + thm.pid-is-ufd + prop.polynomial-ring-domain ⇒ thm.poly-ufd
 

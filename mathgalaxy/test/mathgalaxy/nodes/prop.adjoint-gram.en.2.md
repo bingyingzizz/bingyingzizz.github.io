@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.adjoint-gram)　·　[Chinese page (authoritative)](./prop.adjoint-gram.md)
 
-- [dep.ml14-isometry-to-adjoint-gram](../proofs/dep.ml14-isometry-to-adjoint-gram.en.md) · definition (draft)
+- [dep.ml14-isometry-to-adjoint-gram](../proofs/dep.ml14-isometry-to-adjoint-gram.en.md) · definition (reviewed)
 
 - [dep.gram-matrix-for-adjoint-gram](../proofs/dep.gram-matrix-for-adjoint-gram.en.md) · definition (draft)
 

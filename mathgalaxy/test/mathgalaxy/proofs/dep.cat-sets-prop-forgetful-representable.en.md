@@ -1,4 +1,4 @@
-# dep.cat-sets-prop-forgetful-representable · definition · draft translation
+# dep.cat-sets-prop-forgetful-representable · definition · reviewed translation
 
 def.category-of-sets used by prop.forgetful-representable
 

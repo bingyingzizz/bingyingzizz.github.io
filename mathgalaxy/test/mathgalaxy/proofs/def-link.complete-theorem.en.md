@@ -1,4 +1,4 @@
-# def-link.complete-theorem · definition · draft translation
+# def-link.complete-theorem · definition · reviewed translation
 
 def.complete used by thm.metric-compact-equiv
 

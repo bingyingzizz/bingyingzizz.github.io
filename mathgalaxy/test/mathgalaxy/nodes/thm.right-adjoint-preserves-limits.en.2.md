@@ -6,7 +6,7 @@ Dually, the left adjoint $F$ **preserves all colimits that exist in $\mathcal{C}
 
 $$\varinjlim\,(F \circ E) \;\cong\; F\bigl(\varinjlim E\bigr)$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 Preservation of limits is necessary for being a right adjoint. For a counterexample to the converse, see `ex.finset-inclusion-no-left-adjoint`, and for a sufficient condition, see `thm.saft`.
 
 ## Incoming relations and proofs

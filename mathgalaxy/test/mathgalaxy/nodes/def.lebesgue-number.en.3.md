@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep-ln-metric](../proofs/dep-ln-metric.en.md) · definition (reviewed)
 
-- [dep-ln-cover](../proofs/dep-ln-cover.en.md) · definition (draft)
+- [dep-ln-cover](../proofs/dep-ln-cover.en.md) · definition (reviewed)
 
 
 Cite: `def.lebesgue-number` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

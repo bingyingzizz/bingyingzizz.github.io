@@ -1,4 +1,4 @@
-# dep.homotopy-maps-to-winding-homotopy · definition · draft translation
+# dep.homotopy-maps-to-winding-homotopy · definition · reviewed translation
 
 def.homotopy-maps used by thm.winding-homotopy
 

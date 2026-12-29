@@ -6,9 +6,9 @@ On $[-1,1]$ the sign function only jumps at zero and is piecewise constant, henc
 
 ## Incoming relations and proofs
 
-- [dep.derivative-antiderivative](../proofs/dep.derivative-antiderivative.en.md) · definition (draft)
+- [dep.derivative-antiderivative](../proofs/dep.derivative-antiderivative.en.md) · definition (reviewed)
 
-- [dep.interval-antiderivative](../proofs/dep.interval-antiderivative.en.md) · definition (draft)
+- [dep.interval-antiderivative](../proofs/dep.interval-antiderivative.en.md) · definition (reviewed)
 
 
 Cite: `def.antiderivative` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

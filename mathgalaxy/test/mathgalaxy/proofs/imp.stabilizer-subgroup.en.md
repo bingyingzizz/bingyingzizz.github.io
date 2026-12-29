@@ -1,4 +1,4 @@
-# imp.stabilizer-subgroup · implication · draft translation
+# imp.stabilizer-subgroup · implication · reviewed translation
 
 def.group-action + prop.subgroup-test + def.stabilizer ⇒ prop.stabilizer-subgroup
 

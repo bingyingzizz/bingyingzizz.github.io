@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.cauchy-formula-winding](../proofs/dep.cauchy-formula-winding.en.md) · definition (reviewed)
 
-- [imp.derived-cif-from-residue](../proofs/imp.derived-cif-from-residue.en.md) · implication (draft)
+- [imp.derived-cif-from-residue](../proofs/imp.derived-cif-from-residue.en.md) · implication (reviewed)
 
 
 Cite: `thm.cauchy-integral-formula` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

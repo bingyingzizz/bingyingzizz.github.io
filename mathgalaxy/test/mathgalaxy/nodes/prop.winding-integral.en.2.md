@@ -2,8 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.winding-integral)　·　[Chinese page (authoritative)](./prop.winding-integral.md)
 
-## Statement · **reviewed**
-Let $\gamma:[0,1]\to\mathbb C$ be a piecewise $C^1$ closed curve and let $a$ lie off the curve. There exists a continuous real-valued function $\theta$ such that $\gamma(t)-a=|\gamma(t)-a|e^{i\theta(t)}$. For any such $\theta$, the winding number defined by the integral satisfies
-$$n(\gamma,a)=\frac{\theta(1)-\theta(0)}{2\pi}\in\mathbb Z.$$
+## Notes · **reviewed**
+The integral definition of winding number gives the normalization constant, while the argument-increment formula explains its geometric meaning. Traversing the curve in reverse changes the sign; orientation-preserving reparametrizations leave the winding number unchanged. In the complement of the curve, the integral depends continuously on $a$; combined with integer-valuedness this shows constancy on each connected component, see `prop.winding-components`.
+
+## Incoming relations and proofs
 
 > continued in nodes/prop.winding-integral.en.3.md

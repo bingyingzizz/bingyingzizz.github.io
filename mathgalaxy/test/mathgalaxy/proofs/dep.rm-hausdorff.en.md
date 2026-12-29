@@ -1,4 +1,4 @@
-# dep.rm-hausdorff · definition · draft translation
+# dep.rm-hausdorff · definition · reviewed translation
 
 def.hausdorff used by thm.riesz-markov
 

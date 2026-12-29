@@ -1,4 +1,4 @@
-# dep.ideal-for-cyclic-annihilator · definition · draft translation
+# dep.ideal-for-cyclic-annihilator · definition · reviewed translation
 
 def.ideal used by prop.cyclic-annihilator
 

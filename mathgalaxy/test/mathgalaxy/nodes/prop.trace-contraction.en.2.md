@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.trace-contraction)　·　[Chinese page (authoritative)](./prop.trace-contraction.md)
 
-- [dep.tensor-field-for-prop-trace-contraction](../proofs/dep.tensor-field-for-prop-trace-contraction.en.md) · definition (draft)
+- [dep.tensor-field-for-prop-trace-contraction](../proofs/dep.tensor-field-for-prop-trace-contraction.en.md) · definition (reviewed)
 
-- [dep.trace-contraction-trace](../proofs/dep.trace-contraction-trace.en.md) · definition (draft)
+- [dep.trace-contraction-trace](../proofs/dep.trace-contraction-trace.en.md) · definition (reviewed)
 
-- [dep.trace-contraction-tensor-contraction](../proofs/dep.trace-contraction-tensor-contraction.en.md) · definition (draft)
+- [dep.trace-contraction-tensor-contraction](../proofs/dep.trace-contraction-tensor-contraction.en.md) · definition (reviewed)
 
 - [imp.derived-trace-from-contraction](../proofs/imp.derived-trace-from-contraction.en.md) · implication (draft)
 

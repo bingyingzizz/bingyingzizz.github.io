@@ -1,4 +1,4 @@
-# dep.extended-real-measurable-closure · definition · draft translation
+# dep.extended-real-measurable-closure · definition · reviewed translation
 
 def.extended-real used by prop.measurable-closure
 

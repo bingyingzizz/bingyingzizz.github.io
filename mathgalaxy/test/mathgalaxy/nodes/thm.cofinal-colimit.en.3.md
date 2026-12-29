@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [imp.cofinal-colimit](../proofs/imp.cofinal-colimit.en.md) · implication (draft)
 
-- [def-dep.cofinalcolim-colimit](../proofs/def-dep.cofinalcolim-colimit.en.md) · definition (draft)
+- [def-dep.cofinalcolim-colimit](../proofs/def-dep.cofinalcolim-colimit.en.md) · definition (reviewed)
 
 - [def-dep.cofinalcolim-cofinal](../proofs/def-dep.cofinalcolim-cofinal.en.md) · definition (draft)
 

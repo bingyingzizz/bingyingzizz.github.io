@@ -3,7 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.natural-transformation)　·　[Chinese page (authoritative)](./def.natural-transformation.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: abstract draft · statement reviewed · notes draft · name derived
+> fields: abstract draft · statement reviewed · notes reviewed · name derived
 
 layer 8 · definition · cluster Functors and Natural Transformations (`cat.functor`) · Category Theory
 

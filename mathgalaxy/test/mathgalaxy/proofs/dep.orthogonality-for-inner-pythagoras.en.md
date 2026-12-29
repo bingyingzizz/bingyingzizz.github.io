@@ -1,4 +1,4 @@
-# dep.orthogonality-for-inner-pythagoras · definition · draft translation
+# dep.orthogonality-for-inner-pythagoras · definition · reviewed translation
 
 def.orthogonality used by prop.inner-pythagoras
 

@@ -1,4 +1,4 @@
-# atlas.dep.category-alg · definition · draft translation
+# atlas.dep.category-alg · definition · reviewed translation
 
 def.category used by def.category-of-algebras
 

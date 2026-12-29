@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.section-measurable)　·　[Chinese page (authoritative)](./prop.section-measurable.md)
 
-- [imp.section-measurable](../proofs/imp.section-measurable.en.md) · implication (draft)
+- [imp.section-measurable](../proofs/imp.section-measurable.en.md) · implication (reviewed)
 
-- [def-link.section-props](../proofs/def-link.section-props.en.md) · definition (draft)
+- [def-link.section-props](../proofs/def-link.section-props.en.md) · definition (reviewed)
 
 - [def-link.measurable-function-section-measurable](../proofs/def-link.measurable-function-section-measurable.en.md) · definition (reviewed)
 

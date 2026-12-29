@@ -1,4 +1,4 @@
-# dep.class-equation-uses-orbit · definition · draft translation
+# dep.class-equation-uses-orbit · definition · reviewed translation
 
 def.orbit used by thm.class-equation
 

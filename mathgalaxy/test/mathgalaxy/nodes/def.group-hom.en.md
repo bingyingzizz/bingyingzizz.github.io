@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.group-hom)　·　[Chinese page (authoritative)](./def.group-hom.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 6 · definition · cluster Algebraic Structures (`algebra.structures`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $(G, \cdot)$ and $(G', \ast)$ be groups. A map $\varphi : G \to G'$ is called a **group homomorphism** if
 
 $$\varphi(a b) = \varphi(a) \ast \varphi(b) \qquad (a, b \in G).$$

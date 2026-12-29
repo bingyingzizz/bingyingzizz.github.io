@@ -1,4 +1,4 @@
-# dep.g10-prop-generated-subgroup-subgroup · definition · draft translation
+# dep.g10-prop-generated-subgroup-subgroup · definition · reviewed translation
 
 def.subgroup used by prop.generated-subgroup
 

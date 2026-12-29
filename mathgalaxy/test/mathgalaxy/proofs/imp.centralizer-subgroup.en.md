@@ -1,4 +1,4 @@
-# imp.centralizer-subgroup · implication · draft translation
+# imp.centralizer-subgroup · implication · reviewed translation
 
 def.centralizer + prop.subgroup-test ⇒ prop.centralizer-subgroup
 

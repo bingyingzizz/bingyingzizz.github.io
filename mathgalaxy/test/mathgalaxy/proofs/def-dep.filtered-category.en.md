@@ -1,4 +1,4 @@
-# def-dep.filtered-category · definition · draft translation
+# def-dep.filtered-category · definition · reviewed translation
 
 def.category used by def.filtered-category
 

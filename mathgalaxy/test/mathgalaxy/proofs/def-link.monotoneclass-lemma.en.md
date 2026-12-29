@@ -1,4 +1,4 @@
-# def-link.monotoneclass-lemma · definition · draft translation
+# def-link.monotoneclass-lemma · definition · reviewed translation
 
 def.product-sigma used by thm.product-measure-sections
 

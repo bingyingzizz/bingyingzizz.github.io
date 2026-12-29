@@ -1,4 +1,4 @@
-# dep.g10-prop-quotient-group-universal-equalizer · definition · draft translation
+# dep.g10-prop-quotient-group-universal-equalizer · definition · reviewed translation
 
 def.coequalizer used by prop.quotient-group-universal
 

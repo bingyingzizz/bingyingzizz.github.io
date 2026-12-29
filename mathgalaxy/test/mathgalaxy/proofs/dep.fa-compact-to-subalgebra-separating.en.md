@@ -1,4 +1,4 @@
-# dep.fa-compact-to-subalgebra-separating · definition · draft translation
+# dep.fa-compact-to-subalgebra-separating · definition · reviewed translation
 
 def.compact used by def.subalgebra-separating
 

@@ -1,4 +1,4 @@
-# dep.stabilizer-action · definition · draft translation
+# dep.stabilizer-action · definition · reviewed translation
 
 def.group-action used by def.stabilizer
 

@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-hermitian-spectral · definition · draft translation
+# dep.eigenvalue-for-hermitian-spectral · definition · reviewed translation
 
 def.eigenvalue used by cor.hermitian-spectral
 

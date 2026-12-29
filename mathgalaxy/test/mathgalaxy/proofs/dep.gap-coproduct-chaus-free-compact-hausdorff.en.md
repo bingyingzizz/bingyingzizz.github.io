@@ -1,4 +1,4 @@
-# dep.gap-coproduct-chaus-free-compact-hausdorff · definition · draft translation
+# dep.gap-coproduct-chaus-free-compact-hausdorff · definition · reviewed translation
 
 def.free-compact-hausdorff used by prop.coproduct-chaus
 

@@ -12,6 +12,6 @@ This entry uses the sign convention of Tu, Exercise 2.9. Do Carmo defines $B'=\t
 
 - [dep.frenet-inner](../proofs/dep.frenet-inner.en.md) · definition (draft)
 
-- [dep.tu-curve-frenet](../proofs/dep.tu-curve-frenet.en.md) · definition (draft)
+- [dep.tu-curve-frenet](../proofs/dep.tu-curve-frenet.en.md) · definition (reviewed)
 
 > continued in nodes/def.frenet-frame.en.6.md

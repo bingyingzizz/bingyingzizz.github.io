@@ -1,4 +1,4 @@
-# def-link.monotone-class-thm · definition · draft translation
+# def-link.monotone-class-thm · definition · reviewed translation
 
 def.monotone-class used by thm.monotone-class
 

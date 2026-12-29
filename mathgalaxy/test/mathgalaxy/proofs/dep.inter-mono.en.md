@@ -1,4 +1,4 @@
-# dep.inter-mono · definition · draft translation
+# dep.inter-mono · definition · reviewed translation
 
 def.mono used by def.intersection-subobject
 

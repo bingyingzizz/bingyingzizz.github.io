@@ -1,4 +1,4 @@
-# def-link.complex-to-complex-triangle · definition · draft translation
+# def-link.complex-to-complex-triangle · definition · reviewed translation
 
 def.complex used by prop.complex-triangle
 

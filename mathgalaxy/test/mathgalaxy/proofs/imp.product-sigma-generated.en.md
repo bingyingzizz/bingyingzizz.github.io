@@ -1,4 +1,4 @@
-# imp.product-sigma-generated · implication · draft translation
+# imp.product-sigma-generated · implication · reviewed translation
 
 def.product-sigma + prop.set-class-properties + prop.generated-classes-minimal ⇒ prop.product-sigma-generated
 

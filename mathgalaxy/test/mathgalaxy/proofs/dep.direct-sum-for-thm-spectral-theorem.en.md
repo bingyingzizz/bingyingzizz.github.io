@@ -1,4 +1,4 @@
-# dep.direct-sum-for-thm-spectral-theorem · definition · draft translation
+# dep.direct-sum-for-thm-spectral-theorem · definition · reviewed translation
 
 def.direct-sum used by thm.spectral-theorem
 

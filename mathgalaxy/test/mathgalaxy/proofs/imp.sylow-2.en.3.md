@@ -1,4 +1,4 @@
-# imp.sylow-2 · implication (derived) · draft translation
+# imp.sylow-2 · implication (derived) · reviewed translation
 
 If $p\nmid |Z(G)|$, the left side of the class equation is divisible by $p$ but the central term is not divisible by $p$. Hence some noncentral element $x$ satisfies $p\nmid [G:C_G(x)]$. By Lagrange’s theorem, $|G|=[G:C_G(x)]\,|C_G(x)|$, so in $|C_G(x)|$ the exponent of $p$ is still $a$. Since $x$ is not central, $C_G(x)$ is a proper subgroup. Applying induction to it gives the result.
 

@@ -1,4 +1,4 @@
-# dep.operator-adjoint-for-self-adjoint-operator · definition · draft translation
+# dep.operator-adjoint-for-self-adjoint-operator · definition · reviewed translation
 
 def.operator-adjoint used by def.self-adjoint-operator
 

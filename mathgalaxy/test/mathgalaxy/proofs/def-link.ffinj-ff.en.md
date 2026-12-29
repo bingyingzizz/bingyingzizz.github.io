@@ -1,4 +1,4 @@
-# def-link.ffinj-ff · definition · draft translation
+# def-link.ffinj-ff · definition · reviewed translation
 
 def.ff-faithful used by prop.fully-faithful-injective
 

@@ -1,4 +1,4 @@
-# dep.subspace-for-courant-fischer · definition · draft translation
+# dep.subspace-for-courant-fischer · definition · reviewed translation
 
 def.subspace used by thm.courant-fischer
 

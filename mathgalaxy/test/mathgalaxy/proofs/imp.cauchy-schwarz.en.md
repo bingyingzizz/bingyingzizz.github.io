@@ -1,4 +1,4 @@
-# imp.cauchy-schwarz · implication · draft translation
+# imp.cauchy-schwarz · implication · reviewed translation
 
 def.inner-product + def.induced-norm ⇒ thm.cauchy-schwarz
 

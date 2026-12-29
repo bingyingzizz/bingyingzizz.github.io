@@ -1,4 +1,4 @@
-# imp.preserves-products-kernels · implication · draft translation
+# imp.preserves-products-kernels · implication · reviewed translation
 
 prop.limit-construction + def.preserves-limit + def.exact-functor ⇒ prop.preserves-products-kernels
 

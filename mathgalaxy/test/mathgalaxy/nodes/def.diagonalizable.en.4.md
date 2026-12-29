@@ -6,7 +6,7 @@ Diagonalizability depends on the base field. The real plane rotation $90^\circ$ 
 
 ## Incoming relations and proofs
 
-- [dep.eigenvalue-for-def-diagonalizable](../proofs/dep.eigenvalue-for-def-diagonalizable.en.md) · definition (draft)
+- [dep.eigenvalue-for-def-diagonalizable](../proofs/dep.eigenvalue-for-def-diagonalizable.en.md) · definition (reviewed)
 
 - [dep.vs-for-def-diagonalizable](../proofs/dep.vs-for-def-diagonalizable.en.md) · definition (draft)
 

@@ -7,6 +7,6 @@ An adapted basis describes the submodule's position inside the ambient module. I
 
 ## Incoming relations and proofs
 
-- [dep.module-internal-direct-sum-to-pid-submodule-adapted-basis](../proofs/dep.module-internal-direct-sum-to-pid-submodule-adapted-basis.en.md) · definition (draft)
+- [dep.module-internal-direct-sum-to-pid-submodule-adapted-basis](../proofs/dep.module-internal-direct-sum-to-pid-submodule-adapted-basis.en.md) · definition (reviewed)
 
 > continued in nodes/thm.pid-submodule-adapted-basis.en.4.md

@@ -1,4 +1,4 @@
-# def-link.fa-totbdd-ascoli · definition · draft translation
+# def-link.fa-totbdd-ascoli · definition · reviewed translation
 
 def.totally-bounded used by thm.arzela-ascoli-general
 

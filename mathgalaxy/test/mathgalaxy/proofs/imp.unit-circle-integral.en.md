@@ -1,4 +1,4 @@
-# imp.unit-circle-integral · implication · draft translation
+# imp.unit-circle-integral · implication · reviewed translation
 
 def.contour-integral + prop.exp-properties ⇒ ex.contour-1-over-z
 

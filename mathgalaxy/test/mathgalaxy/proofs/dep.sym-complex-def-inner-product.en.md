@@ -1,4 +1,4 @@
-# dep.sym-complex-def-inner-product · definition · draft translation
+# dep.sym-complex-def-inner-product · definition · reviewed translation
 
 def.complex used by def.inner-product
 

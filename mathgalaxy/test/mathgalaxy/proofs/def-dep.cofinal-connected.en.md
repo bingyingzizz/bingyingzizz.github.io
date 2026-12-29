@@ -1,4 +1,4 @@
-# def-dep.cofinal-connected · definition · draft translation
+# def-dep.cofinal-connected · definition · reviewed translation
 
 def.connected-category used by def.cofinal-functor
 

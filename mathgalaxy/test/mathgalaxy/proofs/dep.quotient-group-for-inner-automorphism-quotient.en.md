@@ -1,4 +1,4 @@
-# dep.quotient-group-for-inner-automorphism-quotient · definition · draft translation
+# dep.quotient-group-for-inner-automorphism-quotient · definition · reviewed translation
 
 def.quotient-group used by prop.inner-automorphism-quotient
 

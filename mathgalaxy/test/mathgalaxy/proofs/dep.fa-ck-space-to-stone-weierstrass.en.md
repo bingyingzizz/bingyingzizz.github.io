@@ -1,4 +1,4 @@
-# dep.fa-ck-space-to-stone-weierstrass · definition · draft translation
+# dep.fa-ck-space-to-stone-weierstrass · definition · reviewed translation
 
 def.ck-space used by thm.stone-weierstrass
 

@@ -1,4 +1,4 @@
-# imp.mg4h1-finite-field-existence · implication · draft translation
+# imp.mg4h1-finite-field-existence · implication · reviewed translation
 
 prop.zmodn-field + thm.splitting-field-exists + def.formal-derivative + thm.multiple-root-gcd + prop.frobenius-endomorphism ⇒ thm.finite-field-existence
 

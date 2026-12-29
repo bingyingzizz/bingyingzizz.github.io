@@ -1,4 +1,4 @@
-# dep.ln-polar-posdef · definition · draft translation
+# dep.ln-polar-posdef · definition · reviewed translation
 
 def.positive-definite-matrix used by thm.polar-decomposition
 

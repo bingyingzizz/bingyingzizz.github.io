@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [dep.quotient-topology-to-category-of-topological-spaces](../proofs/dep.quotient-topology-to-category-of-topological-spaces.en.md) · definition (draft)
 
-- [dep.cattop-category](../proofs/dep.cattop-category.en.md) · definition (draft)
+- [dep.cattop-category](../proofs/dep.cattop-category.en.md) · definition (reviewed)
 
 > continued in nodes/def.category-of-topological-spaces.en.5.md

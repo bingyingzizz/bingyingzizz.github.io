@@ -1,4 +1,4 @@
-# dep.groupaction-class-equation · definition · draft translation
+# dep.groupaction-class-equation · definition · reviewed translation
 
 def.group-action used by thm.class-equation
 

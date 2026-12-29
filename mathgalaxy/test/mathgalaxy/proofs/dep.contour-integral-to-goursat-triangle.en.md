@@ -1,4 +1,4 @@
-# dep.contour-integral-to-goursat-triangle · definition · draft translation
+# dep.contour-integral-to-goursat-triangle · definition · reviewed translation
 
 def.contour-integral used by lem.goursat-triangle
 

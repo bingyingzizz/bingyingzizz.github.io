@@ -7,10 +7,10 @@ It is the contravariant Hom functor $\operatorname{Hom}_K(-,K)$. For functoriali
 
 ## Incoming relations and proofs
 
-- [dep.dual-space-for-dual-functor](../proofs/dep.dual-space-for-dual-functor.en.md) · definition (draft)
+- [dep.dual-space-for-dual-functor](../proofs/dep.dual-space-for-dual-functor.en.md) · definition (reviewed)
 
-- [dep.dualfunctor-functor](../proofs/dep.dualfunctor-functor.en.md) · definition (draft)
+- [dep.dualfunctor-functor](../proofs/dep.dualfunctor-functor.en.md) · definition (reviewed)
 
-- [dep.dualfunctor-cvect](../proofs/dep.dualfunctor-cvect.en.md) · definition (draft)
+- [dep.dualfunctor-cvect](../proofs/dep.dualfunctor-cvect.en.md) · definition (reviewed)
 
 > continued in nodes/def.dual-functor.en.3.md

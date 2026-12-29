@@ -1,4 +1,4 @@
-# imp.sylow-containment · implication · draft translation
+# imp.sylow-containment · implication · reviewed translation
 
 prop.sylow-existence + thm.lagrange + lem.left-coset-action + lem.p-group-fixed-count ⇒ prop.sylow-containment
 

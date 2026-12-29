@@ -1,4 +1,4 @@
-# def-link.compact-compact-group-open-subgroup · definition · draft translation
+# def-link.compact-compact-group-open-subgroup · definition · reviewed translation
 
 def.compact used by prop.compact-group-open-subgroup
 

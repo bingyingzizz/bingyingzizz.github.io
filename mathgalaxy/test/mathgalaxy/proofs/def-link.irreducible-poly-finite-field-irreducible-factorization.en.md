@@ -1,4 +1,4 @@
-# def-link.irreducible-poly-finite-field-irreducible-factorization · definition · draft translation
+# def-link.irreducible-poly-finite-field-irreducible-factorization · definition · reviewed translation
 
 def.irreducible-poly used by cor.finite-field-irreducible-factorization
 

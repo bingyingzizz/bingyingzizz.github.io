@@ -8,8 +8,8 @@ Both conditions in the third characterization depend on the chosen metric and ne
 
 - [dep.metric-compact-equiv-uses-metric-space](../proofs/dep.metric-compact-equiv-uses-metric-space.en.md) · definition (draft)
 
-- [def-link.compact-theorem](../proofs/def-link.compact-theorem.en.md) · definition (draft)
+- [def-link.compact-theorem](../proofs/def-link.compact-theorem.en.md) · definition (reviewed)
 
-- [def-link.seqcompact-theorem](../proofs/def-link.seqcompact-theorem.en.md) · definition (draft)
+- [def-link.seqcompact-theorem](../proofs/def-link.seqcompact-theorem.en.md) · definition (reviewed)
 
 > continued in nodes/thm.metric-compact-equiv.en.7.md

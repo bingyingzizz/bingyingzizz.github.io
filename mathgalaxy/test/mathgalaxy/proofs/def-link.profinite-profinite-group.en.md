@@ -1,4 +1,4 @@
-# def-link.profinite-profinite-group · definition · draft translation
+# def-link.profinite-profinite-group · definition · reviewed translation
 
 def.profinite used by def.profinite-group
 

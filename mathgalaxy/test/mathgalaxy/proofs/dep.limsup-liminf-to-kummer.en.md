@@ -1,4 +1,4 @@
-# dep.limsup-liminf-to-kummer · definition · draft translation
+# dep.limsup-liminf-to-kummer · definition · reviewed translation
 
 def.limsup-liminf used by thm.kummer
 

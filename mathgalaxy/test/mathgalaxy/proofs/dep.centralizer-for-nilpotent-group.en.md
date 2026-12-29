@@ -1,4 +1,4 @@
-# dep.centralizer-for-nilpotent-group · definition · draft translation
+# dep.centralizer-for-nilpotent-group · definition · reviewed translation
 
 def.centralizer used by def.nilpotent-group
 

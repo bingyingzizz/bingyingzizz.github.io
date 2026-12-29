@@ -1,4 +1,4 @@
-# dep.pi-to-winding-integral · definition · draft translation
+# dep.pi-to-winding-integral · definition · reviewed translation
 
 def.pi used by prop.winding-integral
 

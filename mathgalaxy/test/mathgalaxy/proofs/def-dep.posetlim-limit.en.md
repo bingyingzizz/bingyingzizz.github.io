@@ -1,4 +1,4 @@
-# def-dep.posetlim-limit · definition · draft translation
+# def-dep.posetlim-limit · definition · reviewed translation
 
 def.limit used by prop.poset-limit-join
 

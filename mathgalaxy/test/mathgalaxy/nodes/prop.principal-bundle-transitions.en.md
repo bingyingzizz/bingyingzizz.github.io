@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.principal-bundle-transitions)　·　[Chinese page (authoritative)](./prop.principal-bundle-transitions.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 28 · proposition · cluster Characteristic Classes (`diffgeom.characteristic`) · Differential Geometry
 

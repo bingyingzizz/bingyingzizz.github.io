@@ -4,7 +4,7 @@ English entry · root `../`
 
 Every countable discrete group is a zero-dimensional Lie group. An uncountable discrete group is not second countable and therefore does not satisfy the definition of a smooth manifold.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Smoothness of inversion also follows from smoothness of multiplication; see `prop.lie-inverse-smooth`.
 
 > continued in nodes/def.lie-group.en.8.md

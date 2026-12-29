@@ -1,4 +1,4 @@
-# dep.r10-quotient-group-universal-function · definition · draft translation
+# dep.r10-quotient-group-universal-function · definition · reviewed translation
 
 def.function used by prop.quotient-group-universal
 

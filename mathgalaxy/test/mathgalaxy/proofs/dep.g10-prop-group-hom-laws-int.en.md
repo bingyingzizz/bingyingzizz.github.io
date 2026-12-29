@@ -1,4 +1,4 @@
-# dep.g10-prop-group-hom-laws-int · definition · draft translation
+# dep.g10-prop-group-hom-laws-int · definition · reviewed translation
 
 def.int used by prop.group-hom-laws
 

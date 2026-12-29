@@ -1,4 +1,4 @@
-# dep.jordan-block-for-jordan-canonical-form · definition · draft translation
+# dep.jordan-block-for-jordan-canonical-form · definition · reviewed translation
 
 def.jordan-block used by thm.jordan-canonical-form
 

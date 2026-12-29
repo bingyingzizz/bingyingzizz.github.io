@@ -1,4 +1,4 @@
-# dep.tu-derivative-curve · definition · draft translation
+# dep.tu-derivative-curve · definition · reviewed translation
 
 def.derivative used by def.regular-curve
 

@@ -1,4 +1,4 @@
-# dep.mg4h1-3bf2d04930ebedd9c531 · definition · draft translation
+# dep.mg4h1-3bf2d04930ebedd9c531 · definition · reviewed translation
 
 def.field-extension used by thm.finite-field-subfield
 

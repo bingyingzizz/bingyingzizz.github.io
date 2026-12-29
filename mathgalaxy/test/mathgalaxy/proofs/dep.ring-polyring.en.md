@@ -1,4 +1,4 @@
-# dep.ring-polyring · definition · draft translation
+# dep.ring-polyring · definition · reviewed translation
 
 def.ring used by def.polynomial-ring
 

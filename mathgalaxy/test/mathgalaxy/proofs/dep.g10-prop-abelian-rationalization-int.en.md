@@ -1,4 +1,4 @@
-# dep.g10-prop-abelian-rationalization-int · definition · draft translation
+# dep.g10-prop-abelian-rationalization-int · definition · reviewed translation
 
 def.int used by prop.abelian-rationalization
 

@@ -1,4 +1,4 @@
-# def-dep.hausdorff-stonecech · definition · draft translation
+# def-dep.hausdorff-stonecech · definition · reviewed translation
 
 def.hausdorff used by prop.chaus-reflective
 

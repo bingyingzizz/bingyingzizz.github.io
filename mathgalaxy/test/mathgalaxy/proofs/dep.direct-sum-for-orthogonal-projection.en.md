@@ -1,4 +1,4 @@
-# dep.direct-sum-for-orthogonal-projection · definition · draft translation
+# dep.direct-sum-for-orthogonal-projection · definition · reviewed translation
 
 def.direct-sum used by def.orthogonal-projection
 

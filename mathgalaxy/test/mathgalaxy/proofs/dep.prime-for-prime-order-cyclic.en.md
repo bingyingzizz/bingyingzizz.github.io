@@ -1,4 +1,4 @@
-# dep.prime-for-prime-order-cyclic · definition · draft translation
+# dep.prime-for-prime-order-cyclic · definition · reviewed translation
 
 def.prime used by cor.prime-order-cyclic
 

@@ -1,4 +1,4 @@
-# dep.fa-hausdorff-to-closed-subalgebra-lattice · definition · draft translation
+# dep.fa-hausdorff-to-closed-subalgebra-lattice · definition · reviewed translation
 
 def.hausdorff used by lem.closed-subalgebra-lattice
 

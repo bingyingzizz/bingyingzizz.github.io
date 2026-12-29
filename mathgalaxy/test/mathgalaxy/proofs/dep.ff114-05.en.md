@@ -1,4 +1,4 @@
-# dep.ff114-05 · definition · draft translation
+# dep.ff114-05 · definition · reviewed translation
 
 def.finite-field used by cor.finite-field-separable
 

@@ -1,4 +1,4 @@
-# dep.g10-prop-inner-automorphism-quotient-group-hom · definition · draft translation
+# dep.g10-prop-inner-automorphism-quotient-group-hom · definition · reviewed translation
 
 def.group-hom used by prop.inner-automorphism-quotient
 

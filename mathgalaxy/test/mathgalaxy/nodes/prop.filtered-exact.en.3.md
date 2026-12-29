@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.preserves-limit-to-filtered-exact](../proofs/dep.preserves-limit-to-filtered-exact.en.md) · definition (draft)
 
-- [dep.cat-sets-prop-filtered-exact](../proofs/dep.cat-sets-prop-filtered-exact.en.md) · definition (draft)
+- [dep.cat-sets-prop-filtered-exact](../proofs/dep.cat-sets-prop-filtered-exact.en.md) · definition (reviewed)
 
 - [imp.filtered-exact](../proofs/imp.filtered-exact.en.md) · implication (draft)
 

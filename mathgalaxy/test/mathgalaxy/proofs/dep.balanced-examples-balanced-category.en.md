@@ -1,4 +1,4 @@
-# dep.balanced-examples-balanced-category · definition · draft translation
+# dep.balanced-examples-balanced-category · definition · reviewed translation
 
 def.balanced-category used by prop.balanced-examples
 

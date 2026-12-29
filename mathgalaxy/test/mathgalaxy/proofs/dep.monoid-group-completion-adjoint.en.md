@@ -1,4 +1,4 @@
-# dep.monoid-group-completion-adjoint · definition · draft translation
+# dep.monoid-group-completion-adjoint · definition · reviewed translation
 
 def.adjoint used by prop.monoid-group-completion
 

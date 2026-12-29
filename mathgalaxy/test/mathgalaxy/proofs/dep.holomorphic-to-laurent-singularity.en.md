@@ -1,4 +1,4 @@
-# dep.holomorphic-to-laurent-singularity · definition · draft translation
+# dep.holomorphic-to-laurent-singularity · definition · reviewed translation
 
 def.holomorphic used by prop.laurent-singularity
 

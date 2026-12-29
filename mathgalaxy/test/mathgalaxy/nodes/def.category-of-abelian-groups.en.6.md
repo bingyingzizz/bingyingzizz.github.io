@@ -8,12 +8,8 @@ English entry · root `../`
 
 - [dep.ab-hom-arrows](../proofs/dep.ab-hom-arrows.en.md) · definition (reviewed)
 
-- [def-link.category-abelian-groups](../proofs/def-link.category-abelian-groups.en.md) · definition (draft)
+- [def-link.category-abelian-groups](../proofs/def-link.category-abelian-groups.en.md) · definition (reviewed)
 
-- [def-link.group-abelian-groups](../proofs/def-link.group-abelian-groups.en.md) · definition (draft)
+- [def-link.group-abelian-groups](../proofs/def-link.group-abelian-groups.en.md) · definition (reviewed)
 
-- [dep.cat-sets-def-category-of-abelian-groups](../proofs/dep.cat-sets-def-category-of-abelian-groups.en.md) · definition (reviewed)
-
-
-Cite: `def.category-of-abelian-groups` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.category-of-abelian-groups.en.7.md

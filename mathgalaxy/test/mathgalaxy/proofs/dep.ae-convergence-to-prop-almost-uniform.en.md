@@ -1,4 +1,4 @@
-# dep.ae-convergence-to-prop-almost-uniform · definition · draft translation
+# dep.ae-convergence-to-prop-almost-uniform · definition · reviewed translation
 
 def.ae-convergence used by prop.almost-uniform-convergence
 

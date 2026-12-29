@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.set-mono-epi](../proofs/imp.set-mono-epi.en.md) · implication (draft)
 
-- [dep.cat-sets-def-mono](../proofs/dep.cat-sets-def-mono.en.md) · definition (draft)
+- [dep.cat-sets-def-mono](../proofs/dep.cat-sets-def-mono.en.md) · definition (reviewed)
 
 
 Cite: `prop.set-mono-epi` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

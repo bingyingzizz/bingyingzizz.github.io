@@ -6,9 +6,9 @@ English entry · root `../`
 
 - [dep.presheaf-to-yoneda](../proofs/dep.presheaf-to-yoneda.en.md) · definition (draft)
 
-- [dep.cat-sets-lem-yoneda](../proofs/dep.cat-sets-lem-yoneda.en.md) · definition (draft)
+- [dep.cat-sets-lem-yoneda](../proofs/dep.cat-sets-lem-yoneda.en.md) · definition (reviewed)
 
-- [imp.yoneda](../proofs/imp.yoneda.en.md) · implication (draft)
+- [imp.yoneda](../proofs/imp.yoneda.en.md) · implication (reviewed)
 
 - [def-link.representable-yoneda](../proofs/def-link.representable-yoneda.en.md) · definition (reviewed)
 

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.category-to-localization](../proofs/dep.category-to-localization.en.md) · definition (draft)
 
-- [def-dep.localization-functor](../proofs/def-dep.localization-functor.en.md) · definition (draft)
+- [def-dep.localization-functor](../proofs/def-dep.localization-functor.en.md) · definition (reviewed)
 
 - [def-dep.localization-iso](../proofs/def-dep.localization-iso.en.md) · definition (reviewed)
 

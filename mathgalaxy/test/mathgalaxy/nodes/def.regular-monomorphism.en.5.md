@@ -4,13 +4,13 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.regular-preadditive](../proofs/dep.regular-preadditive.en.md) · definition (draft)
+- [dep.regular-preadditive](../proofs/dep.regular-preadditive.en.md) · definition (reviewed)
 
 - [dep.regmono-zero-object](../proofs/dep.regmono-zero-object.en.md) · definition (draft)
 
 - [dep.regmono-kernel-cokernel](../proofs/dep.regmono-kernel-cokernel.en.md) · definition (draft)
 
-- [dep.regmono-equalizer](../proofs/dep.regmono-equalizer.en.md) · definition (draft)
+- [dep.regmono-equalizer](../proofs/dep.regmono-equalizer.en.md) · definition (reviewed)
 
 - [dep.regmono-mono](../proofs/dep.regmono-mono.en.md) · definition (reviewed)
 

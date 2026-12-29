@@ -6,7 +6,7 @@ A left-invariant vector field need not be invariant under right translation. On 
 
 ## Incoming relations and proofs
 
-- [dep.lieg-field-group](../proofs/dep.lieg-field-group.en.md) · definition (draft)
+- [dep.lieg-field-group](../proofs/dep.lieg-field-group.en.md) · definition (reviewed)
 
 - [dep.lieg-field-vector](../proofs/dep.lieg-field-vector.en.md) · definition (draft)
 

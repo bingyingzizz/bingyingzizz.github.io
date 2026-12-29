@@ -1,4 +1,4 @@
-# imp.dg-antisym · implication · draft translation
+# imp.dg-antisym · implication · reviewed translation
 
 def.moving-frame + def.connection-form ⇒ prop.connection-antisymmetric
 

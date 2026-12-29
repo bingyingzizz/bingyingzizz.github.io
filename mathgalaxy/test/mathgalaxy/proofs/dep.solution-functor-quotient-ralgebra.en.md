@@ -1,4 +1,4 @@
-# dep.solution-functor-quotient-ralgebra · definition · draft translation
+# dep.solution-functor-quotient-ralgebra · definition · reviewed translation
 
 def.quotient-ralgebra used by prop.solution-functor-representable
 

@@ -1,4 +1,4 @@
-# dep.g10-def-quotient-group-group · definition · draft translation
+# dep.g10-def-quotient-group-group · definition · reviewed translation
 
 def.group used by def.quotient-group
 

@@ -1,4 +1,4 @@
-# dep.diagonalizable-for-thm-jordan-canonical-form · definition · draft translation
+# dep.diagonalizable-for-thm-jordan-canonical-form · definition · reviewed translation
 
 def.diagonalizable used by thm.jordan-canonical-form
 

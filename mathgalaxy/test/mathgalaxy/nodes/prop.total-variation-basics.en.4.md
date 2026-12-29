@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.integral-over-set-total-variation-basics](../proofs/dep.integral-over-set-total-variation-basics.en.md) · definition (draft)
 
-- [dep.tv-partition](../proofs/dep.tv-partition.en.md) · definition (draft)
+- [dep.tv-partition](../proofs/dep.tv-partition.en.md) · definition (reviewed)
 
 - [def-link.measure-totalvariation](../proofs/def-link.measure-totalvariation.en.md) · definition (reviewed)
 

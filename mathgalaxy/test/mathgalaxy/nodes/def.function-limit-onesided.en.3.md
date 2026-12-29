@@ -11,6 +11,6 @@ See `prop.two-sided-limit` for existence of two-sided limits and `prop.monotone-
 
 ## Incoming relations and proofs
 
-- [dep.fnlimit-onesided](../proofs/dep.fnlimit-onesided.en.md) · definition (draft)
+- [dep.fnlimit-onesided](../proofs/dep.fnlimit-onesided.en.md) · definition (reviewed)
 
 > continued in nodes/def.function-limit-onesided.en.4.md

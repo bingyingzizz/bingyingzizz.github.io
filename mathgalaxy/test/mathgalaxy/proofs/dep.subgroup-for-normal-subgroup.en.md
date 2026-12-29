@@ -1,4 +1,4 @@
-# dep.subgroup-for-normal-subgroup · definition · draft translation
+# dep.subgroup-for-normal-subgroup · definition · reviewed translation
 
 def.subgroup used by def.normal-subgroup
 

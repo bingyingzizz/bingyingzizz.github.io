@@ -1,4 +1,4 @@
-# dep.connected-to-identity · definition · draft translation
+# dep.connected-to-identity · definition · reviewed translation
 
 def.connected used by thm.identity
 

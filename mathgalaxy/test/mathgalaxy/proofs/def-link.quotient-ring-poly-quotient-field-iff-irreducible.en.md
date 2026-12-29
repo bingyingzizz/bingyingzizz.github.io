@@ -1,4 +1,4 @@
-# def-link.quotient-ring-poly-quotient-field-iff-irreducible · definition · draft translation
+# def-link.quotient-ring-poly-quotient-field-iff-irreducible · definition · reviewed translation
 
 def.quotient-ring used by prop.poly-quotient-field-iff-irreducible
 

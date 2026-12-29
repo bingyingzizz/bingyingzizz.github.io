@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.chaus)　·　[Chinese page (authoritative)](./def.chaus.md)
 
-- [dep.cat-top-def-chaus](../proofs/dep.cat-top-def-chaus.en.md) · definition (draft)
+- [dep.cat-top-def-chaus](../proofs/dep.cat-top-def-chaus.en.md) · definition (reviewed)
 
 - [dep.def-chaus-uses-subcategory](../proofs/dep.def-chaus-uses-subcategory.en.md) · definition (draft)
 

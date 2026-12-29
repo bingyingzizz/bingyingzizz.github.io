@@ -7,11 +7,11 @@ The two noncritical cases follow from the Kummer test by taking $c_n=n\log n$ ($
 
 ## Incoming relations and proofs
 
-- [dep.series-to-bertrand-test](../proofs/dep.series-to-bertrand-test.en.md) · definition (draft)
+- [dep.series-to-bertrand-test](../proofs/dep.series-to-bertrand-test.en.md) · definition (reviewed)
 
-- [dep.log-function-to-bertrand-test](../proofs/dep.log-function-to-bertrand-test.en.md) · definition (draft)
+- [dep.log-function-to-bertrand-test](../proofs/dep.log-function-to-bertrand-test.en.md) · definition (reviewed)
 
-- [imp.kummer-bertrand](../proofs/imp.kummer-bertrand.en.md) · implication (draft)
+- [imp.kummer-bertrand](../proofs/imp.kummer-bertrand.en.md) · implication (reviewed)
 
 
 Cite: `thm.bertrand-test` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

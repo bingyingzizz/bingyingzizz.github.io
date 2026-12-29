@@ -1,4 +1,4 @@
-# dep.nilp-eig · definition · draft translation
+# dep.nilp-eig · definition · reviewed translation
 
 def.eigenvalue used by prop.nilpotent-criteria
 

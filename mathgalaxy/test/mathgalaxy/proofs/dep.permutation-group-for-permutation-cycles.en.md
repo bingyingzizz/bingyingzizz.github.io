@@ -1,4 +1,4 @@
-# dep.permutation-group-for-permutation-cycles · definition · draft translation
+# dep.permutation-group-for-permutation-cycles · definition · reviewed translation
 
 def.permutation-group used by prop.permutation-cycles
 

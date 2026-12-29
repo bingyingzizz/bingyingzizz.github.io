@@ -1,4 +1,4 @@
-# dep.lieg-integration-algebra · definition · draft translation
+# dep.lieg-integration-algebra · definition · reviewed translation
 
 def.lie-algebra used by thm.lie-hom-integration
 

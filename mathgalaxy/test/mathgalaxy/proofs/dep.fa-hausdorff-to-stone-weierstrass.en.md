@@ -1,4 +1,4 @@
-# dep.fa-hausdorff-to-stone-weierstrass · definition · draft translation
+# dep.fa-hausdorff-to-stone-weierstrass · definition · reviewed translation
 
 def.hausdorff used by thm.stone-weierstrass
 

@@ -1,4 +1,4 @@
-# dep.alternating-group-for-permutation-sign · definition · draft translation
+# dep.alternating-group-for-permutation-sign · definition · reviewed translation
 
 def.alternating-group used by prop.permutation-sign
 

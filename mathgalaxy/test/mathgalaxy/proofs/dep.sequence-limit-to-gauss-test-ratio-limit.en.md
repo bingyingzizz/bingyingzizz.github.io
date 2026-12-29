@@ -1,4 +1,4 @@
-# dep.sequence-limit-to-gauss-test-ratio-limit · definition · draft translation
+# dep.sequence-limit-to-gauss-test-ratio-limit · definition · reviewed translation
 
 def.sequence-limit used by cor.gauss-test-ratio-limit
 

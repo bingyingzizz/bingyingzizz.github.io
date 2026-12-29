@@ -1,4 +1,4 @@
-# dep.cross-laws-orthogonal-matrix · definition · draft translation
+# dep.cross-laws-orthogonal-matrix · definition · reviewed translation
 
 def.orthogonal-matrix used by prop.cross-product-laws
 

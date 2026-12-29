@@ -1,4 +1,4 @@
-# dep.hermitian-matrix-for-spectral-matrix-real · definition · draft translation
+# dep.hermitian-matrix-for-spectral-matrix-real · definition · reviewed translation
 
 def.hermitian-matrix used by thm.spectral-matrix-real
 

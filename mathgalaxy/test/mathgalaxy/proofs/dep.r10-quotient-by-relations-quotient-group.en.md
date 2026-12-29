@@ -1,4 +1,4 @@
-# dep.r10-quotient-by-relations-quotient-group · definition · draft translation
+# dep.r10-quotient-by-relations-quotient-group · definition · reviewed translation
 
 def.quotient-group used by prop.quotient-by-relations
 

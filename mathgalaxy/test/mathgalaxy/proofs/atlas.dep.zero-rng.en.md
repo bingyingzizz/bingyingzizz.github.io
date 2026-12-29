@@ -1,4 +1,4 @@
-# atlas.dep.zero-rng · definition · draft translation
+# atlas.dep.zero-rng · definition · reviewed translation
 
 def.zero-object used by def.category-of-rings
 

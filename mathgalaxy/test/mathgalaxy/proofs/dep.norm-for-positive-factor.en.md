@@ -1,4 +1,4 @@
-# dep.norm-for-positive-factor · definition · draft translation
+# dep.norm-for-positive-factor · definition · reviewed translation
 
 def.norm used by prop.positive-factor
 

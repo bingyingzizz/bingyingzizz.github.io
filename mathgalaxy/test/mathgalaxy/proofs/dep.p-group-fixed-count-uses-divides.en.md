@@ -1,4 +1,4 @@
-# dep.p-group-fixed-count-uses-divides · definition · draft translation
+# dep.p-group-fixed-count-uses-divides · definition · reviewed translation
 
 def.divides used by lem.p-group-fixed-count
 

@@ -1,4 +1,4 @@
-# imp.adjoint-laws-inner-product · implication (derived) · draft translation
+# imp.adjoint-laws-inner-product · implication (derived) · reviewed translation
 
 prop.finite-adjoint + def.operator-adjoint + def.inner-product ⇒ prop.adjoint-laws
 

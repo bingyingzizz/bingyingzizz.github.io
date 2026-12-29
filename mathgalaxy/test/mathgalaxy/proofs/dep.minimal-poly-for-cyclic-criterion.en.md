@@ -1,4 +1,4 @@
-# dep.minimal-poly-for-cyclic-criterion · definition · draft translation
+# dep.minimal-poly-for-cyclic-criterion · definition · reviewed translation
 
 def.minimal-poly used by cor.cyclic-criterion
 

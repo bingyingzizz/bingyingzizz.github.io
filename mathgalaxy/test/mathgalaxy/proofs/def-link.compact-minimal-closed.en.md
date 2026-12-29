@@ -1,4 +1,4 @@
-# def-link.compact-minimal-closed · definition · draft translation
+# def-link.compact-minimal-closed · definition · reviewed translation
 
 def.compact used by lem.minimal-closed-surjection
 

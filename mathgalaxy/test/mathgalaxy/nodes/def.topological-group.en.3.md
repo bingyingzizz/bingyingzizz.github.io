@@ -6,11 +6,11 @@ Every group equipped with the discrete topology is a topological group. Topologi
 
 ## Incoming relations and proofs
 
-- [dep.topological-group-uses-group](../proofs/dep.topological-group-uses-group.en.md) · definition (draft)
+- [dep.topological-group-uses-group](../proofs/dep.topological-group-uses-group.en.md) · definition (reviewed)
 
-- [dep.topological-group-uses-continuous-map](../proofs/dep.topological-group-uses-continuous-map.en.md) · definition (draft)
+- [dep.topological-group-uses-continuous-map](../proofs/dep.topological-group-uses-continuous-map.en.md) · definition (reviewed)
 
-- [dep.topological-group-uses-product-topology](../proofs/dep.topological-group-uses-product-topology.en.md) · definition (draft)
+- [dep.topological-group-uses-product-topology](../proofs/dep.topological-group-uses-product-topology.en.md) · definition (reviewed)
 
 
 Cite: `def.topological-group` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

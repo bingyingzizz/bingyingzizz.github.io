@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.caratheodory-extension-null-set](../proofs/dep.caratheodory-extension-null-set.en.md) · definition (draft)
 
-- [imp.carath-extension](../proofs/imp.carath-extension.en.md) · implication (draft)
+- [imp.carath-extension](../proofs/imp.carath-extension.en.md) · implication (reviewed)
 
 - [dep.set-ring-caratheodory-extension](../proofs/dep.set-ring-caratheodory-extension.en.md) · definition (reviewed)
 

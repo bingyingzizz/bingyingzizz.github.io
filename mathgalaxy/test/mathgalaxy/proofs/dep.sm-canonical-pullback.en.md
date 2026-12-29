@@ -1,4 +1,4 @@
-# dep.sm-canonical-pullback · definition · draft translation
+# dep.sm-canonical-pullback · definition · reviewed translation
 
 def.pullback-form-manifold used by prop.cotangent-symplectic
 

@@ -1,4 +1,4 @@
-# dep.contour-integral-to-winding-homotopy · definition · draft translation
+# dep.contour-integral-to-winding-homotopy · definition · reviewed translation
 
 def.contour-integral used by thm.winding-homotopy
 

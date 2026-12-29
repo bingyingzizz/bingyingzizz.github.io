@@ -1,4 +1,4 @@
-# dep.holomorphic-to-zero-isolated · definition · draft translation
+# dep.holomorphic-to-zero-isolated · definition · reviewed translation
 
 def.holomorphic used by prop.zero-isolated
 

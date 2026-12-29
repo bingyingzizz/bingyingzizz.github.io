@@ -1,4 +1,4 @@
-# dep.positive-definite-matrix-for-cholesky-positive · definition · draft translation
+# dep.positive-definite-matrix-for-cholesky-positive · definition · reviewed translation
 
 def.positive-definite-matrix used by prop.cholesky-positive
 

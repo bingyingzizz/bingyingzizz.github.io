@@ -1,4 +1,4 @@
-# dep.balanced-examples-category-of-sets · definition · draft translation
+# dep.balanced-examples-category-of-sets · definition · reviewed translation
 
 def.category-of-sets used by prop.balanced-examples
 

@@ -1,4 +1,4 @@
-# dep.generalized-eigenvector-for-generalized-multiplicity · definition · draft translation
+# dep.generalized-eigenvector-for-generalized-multiplicity · definition · reviewed translation
 
 def.generalized-eigenvector used by prop.generalized-multiplicity
 

@@ -1,4 +1,4 @@
-# dep.hamilton-flow-interior-product · definition · draft translation
+# dep.hamilton-flow-interior-product · definition · reviewed translation
 
 def.interior-product used by prop.hamilton-flow
 

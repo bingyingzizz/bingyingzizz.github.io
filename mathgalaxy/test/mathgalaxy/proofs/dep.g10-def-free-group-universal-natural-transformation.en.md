@@ -1,4 +1,4 @@
-# dep.g10-def-free-group-universal-natural-transformation · definition · draft translation
+# dep.g10-def-free-group-universal-natural-transformation · definition · reviewed translation
 
 def.natural-transformation used by def.free-group-universal
 

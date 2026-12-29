@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.winding-components)　·　[Chinese page (authoritative)](./prop.winding-components.md)
 
-- [dep.complex-to-winding-components](../proofs/dep.complex-to-winding-components.en.md) · definition (draft)
+- [dep.complex-to-winding-components](../proofs/dep.complex-to-winding-components.en.md) · definition (reviewed)
 
 - [imp.winding-components](../proofs/imp.winding-components.en.md) · implication (draft)
 

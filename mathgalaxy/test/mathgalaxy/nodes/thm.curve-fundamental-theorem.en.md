@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.curve-fundamental-theorem)　·　[Chinese page (authoritative)](./thm.curve-fundamental-theorem.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 34 · theorem · cluster Moving Frames and Structure Equations (`diffgeom.frame`) · Differential Geometry
 

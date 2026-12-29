@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.represented-criterion)　·　[Chinese page (authoritative)](./thm.represented-criterion.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 17 · theorem · cluster Presheaves and Yoneda (`cat.yoneda`) · Category Theory
 

@@ -1,4 +1,4 @@
-# dep.characteristic-for-witt-decomposition · definition · draft translation
+# dep.characteristic-for-witt-decomposition · definition · reviewed translation
 
 def.characteristic used by thm.witt-decomposition
 

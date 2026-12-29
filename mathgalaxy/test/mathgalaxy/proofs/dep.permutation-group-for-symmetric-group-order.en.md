@@ -1,4 +1,4 @@
-# dep.permutation-group-for-symmetric-group-order · definition · draft translation
+# dep.permutation-group-for-symmetric-group-order · definition · reviewed translation
 
 def.permutation-group used by prop.symmetric-group-order
 

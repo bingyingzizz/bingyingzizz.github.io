@@ -11,6 +11,6 @@ Suppose on both sides of $x_0$ there are points of $D\subseteq\mathbb R$ arbitra
 
 ## Incoming relations and proofs
 
-- [dep.function-limit-to-two-sided-limit](../proofs/dep.function-limit-to-two-sided-limit.en.md) · definition (draft)
+- [dep.function-limit-to-two-sided-limit](../proofs/dep.function-limit-to-two-sided-limit.en.md) · definition (reviewed)
 
 > continued in nodes/prop.two-sided-limit.en.2.md

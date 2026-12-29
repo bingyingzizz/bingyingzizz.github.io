@@ -1,4 +1,4 @@
-# imp.boolean-ring-algebra · implication · draft translation
+# imp.boolean-ring-algebra · implication · reviewed translation
 
 By $(ab)a=ab=(ab)b$, $ab$ is a lower bound of $a,b$. If $c\le a$ and $c\le b$, then $c(ab)=cb=c$, so $ab$ is the infimum. Set $s=a+b+ab$; then $as=a+ab+ab=a$, similarly $bs=b$, hence $s$ is an upper bound. If $ac=a$ and $bc=b$, then $sc=s$, so $s$ is the supremum. Also $0\cdot a=0$ and $a\cdot1=a$, so $0$ and $1$ are least and greatest elements.
 

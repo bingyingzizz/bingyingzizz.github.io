@@ -1,4 +1,4 @@
-# dep.simple-group-for-a5-simple · definition · draft translation
+# dep.simple-group-for-a5-simple · definition · reviewed translation
 
 def.simple-group used by prop.a5-simple
 

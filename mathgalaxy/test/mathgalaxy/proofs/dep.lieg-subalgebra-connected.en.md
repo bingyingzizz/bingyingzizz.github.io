@@ -1,4 +1,4 @@
-# dep.lieg-subalgebra-connected · definition · draft translation
+# dep.lieg-subalgebra-connected · definition · reviewed translation
 
 def.connected used by thm.lie-subgroup-subalgebra
 

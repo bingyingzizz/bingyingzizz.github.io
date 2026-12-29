@@ -1,4 +1,4 @@
-# dep.category-isomorphism · definition · draft translation
+# dep.category-isomorphism · definition · reviewed translation
 
 def.category used by def.isomorphism
 

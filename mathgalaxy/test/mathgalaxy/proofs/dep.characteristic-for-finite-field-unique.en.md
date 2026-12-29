@@ -1,4 +1,4 @@
-# dep.characteristic-for-finite-field-unique · definition · draft translation
+# dep.characteristic-for-finite-field-unique · definition · reviewed translation
 
 def.characteristic used by thm.finite-field-unique
 

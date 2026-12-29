@@ -1,4 +1,4 @@
-# dep.exterior-derivative-structure-equations · definition · draft translation
+# dep.exterior-derivative-structure-equations · definition · reviewed translation
 
 def.exterior-derivative used by thm.structure-equations
 

@@ -1,4 +1,4 @@
-# imp.pq-cyclic · implication · draft translation
+# imp.pq-cyclic · implication · reviewed translation
 
 By Lagrange’s theorem, the order of their intersection divides both primes $p,q$, so $P\cap Q=\{e\}$. By the criterion for groups of prime order, choose generators $a,b$ of $P,Q$, respectively. The commutator $aba^{-1}b^{-1}$ can be written as $a(ba^{-1}b^{-1})$ or as $(aba^{-1})b^{-1}$. By normality it belongs to both subgroups, so $ab=ba$.
 

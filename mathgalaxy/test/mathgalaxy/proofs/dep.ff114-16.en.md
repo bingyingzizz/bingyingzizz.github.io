@@ -1,4 +1,4 @@
-# dep.ff114-16 · definition · draft translation
+# dep.ff114-16 · definition · reviewed translation
 
 def.characteristic used by ex.finite-field
 

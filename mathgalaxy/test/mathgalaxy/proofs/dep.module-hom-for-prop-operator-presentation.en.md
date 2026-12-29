@@ -1,4 +1,4 @@
-# dep.module-hom-for-prop-operator-presentation · definition · draft translation
+# dep.module-hom-for-prop-operator-presentation · definition · reviewed translation
 
 def.module-hom used by prop.operator-presentation
 

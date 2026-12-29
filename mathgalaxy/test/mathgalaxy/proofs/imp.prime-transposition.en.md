@@ -1,4 +1,4 @@
-# imp.prime-transposition · implication · draft translation
+# imp.prime-transposition · implication · reviewed translation
 
 prop.permutation-cycles ⇒ lem.prime-transposition
 

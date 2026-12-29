@@ -1,4 +1,4 @@
-# imp.exterior-complementary-perfect-pairing · implication · draft translation
+# imp.exterior-complementary-perfect-pairing · implication · reviewed translation
 
 The second adjoint of the same pairing $B$ sends $e_J$ to the map $e_I\mapsto B(e_I,e_J)$. Its matrix is the transpose of the first adjoint matrix, with exactly one unit coefficient $\pm1$ in each row and column and zeros elsewhere, so it is also an isomorphism. The empty wedge product allows the argument to cover $d=0$ and $d=n$.
 

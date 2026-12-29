@@ -7,7 +7,7 @@ The residue classes of the variables in the representing object give a universal
 
 ## Incoming relations and proofs
 
-- [dep.polynomial-ring-over-ring-to-solution-functor-representable](../proofs/dep.polynomial-ring-over-ring-to-solution-functor-representable.en.md) · definition (draft)
+- [dep.polynomial-ring-over-ring-to-solution-functor-representable](../proofs/dep.polynomial-ring-over-ring-to-solution-functor-representable.en.md) · definition (reviewed)
 
 - [imp.solution-functor-representable](../proofs/imp.solution-functor-representable.en.md) · implication (draft)
 

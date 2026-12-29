@@ -1,4 +1,4 @@
-# dep.inner-product-to-circle-exponential-orthogonality · definition · draft translation
+# dep.inner-product-to-circle-exponential-orthogonality · definition · reviewed translation
 
 def.inner-product used by prop.circle-exponential-orthogonality
 

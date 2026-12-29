@@ -1,4 +1,4 @@
-# dep.quadraticform-sylvester · definition · draft translation
+# dep.quadraticform-sylvester · definition · reviewed translation
 
 def.quadratic-form used by thm.sylvester-criterion
 

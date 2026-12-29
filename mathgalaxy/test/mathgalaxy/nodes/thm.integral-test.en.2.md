@@ -9,6 +9,6 @@ For example, for $s>0$ compare $\sum n^{-s}$ and $\int_1^\infty x^{-s}\,dx$. Bot
 
 ## Incoming relations and proofs
 
-- [dep.series-to-integral-test](../proofs/dep.series-to-integral-test.en.md) · definition (draft)
+- [dep.series-to-integral-test](../proofs/dep.series-to-integral-test.en.md) · definition (reviewed)
 
 > continued in nodes/thm.integral-test.en.3.md

@@ -1,4 +1,4 @@
-# dep.g10-prop-abelian-rationalization-natural-transformation · definition · draft translation
+# dep.g10-prop-abelian-rationalization-natural-transformation · definition · reviewed translation
 
 def.natural-transformation used by prop.abelian-rationalization
 

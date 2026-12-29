@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.positive-factor)　·　[Chinese page (authoritative)](./prop.positive-factor.md)
 
-- [dep.conjugate-transpose-for-positive-factor](../proofs/dep.conjugate-transpose-for-positive-factor.en.md) · definition (draft)
+- [dep.conjugate-transpose-for-positive-factor](../proofs/dep.conjugate-transpose-for-positive-factor.en.md) · definition (reviewed)
 
 - [imp.positive-factor](../proofs/imp.positive-factor.en.md) · implication (draft)
 

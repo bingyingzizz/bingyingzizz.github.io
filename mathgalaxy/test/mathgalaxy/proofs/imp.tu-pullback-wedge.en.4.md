@@ -1,4 +1,4 @@
-# imp.tu-pullback-wedge · implication · draft translation
+# imp.tu-pullback-wedge · implication · reviewed translation
 
 $$\begin{aligned}
 \mathrm d F^*(a\,\mathrm dy^I)&=\mathrm d(a\circ F)\wedge\mathrm dF^I\\

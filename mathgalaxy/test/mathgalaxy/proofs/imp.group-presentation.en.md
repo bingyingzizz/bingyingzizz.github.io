@@ -1,4 +1,4 @@
-# imp.group-presentation · implication · draft translation
+# imp.group-presentation · implication · reviewed translation
 
 def.group-presentation + def.free-group-universal + prop.quotient-by-relations + prop.group-hom-laws ⇒ prop.group-presentation
 

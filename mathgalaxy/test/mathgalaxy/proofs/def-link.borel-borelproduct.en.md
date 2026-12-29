@@ -1,4 +1,4 @@
-# def-link.borel-borelproduct · definition · draft translation
+# def-link.borel-borelproduct · definition · reviewed translation
 
 def.borel used by cor.borel-product
 

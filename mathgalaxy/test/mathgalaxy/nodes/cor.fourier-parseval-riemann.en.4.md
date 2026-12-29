@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=cor.fourier-parseval-riemann)　·　[Chinese page (authoritative)](./cor.fourier-parseval-riemann.md)
 
-- [def-link.riemann-integrable-fourier-parseval-riemann](../proofs/def-link.riemann-integrable-fourier-parseval-riemann.en.md) · definition (draft)
+- [def-link.riemann-integrable-fourier-parseval-riemann](../proofs/def-link.riemann-integrable-fourier-parseval-riemann.en.md) · definition (reviewed)
 
-- [def-link.inner-product-fourier-parseval-riemann](../proofs/def-link.inner-product-fourier-parseval-riemann.en.md) · definition (draft)
+- [def-link.inner-product-fourier-parseval-riemann](../proofs/def-link.inner-product-fourier-parseval-riemann.en.md) · definition (reviewed)
 
-- [def-link.exp-function-fourier-parseval-riemann](../proofs/def-link.exp-function-fourier-parseval-riemann.en.md) · definition (draft)
+- [def-link.exp-function-fourier-parseval-riemann](../proofs/def-link.exp-function-fourier-parseval-riemann.en.md) · definition (reviewed)
 
 - [imp.fourier-parseval-riemann](../proofs/imp.fourier-parseval-riemann.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.wirtinger-rules · definition · draft translation
+# dep.wirtinger-rules · definition · reviewed translation
 
 def.complex-partial used by prop.complex-partial-rules
 

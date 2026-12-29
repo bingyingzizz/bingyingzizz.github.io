@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.liouville)　·　[Chinese page (authoritative)](./thm.liouville.md)
 
-- [dep.complex-to-liouville](../proofs/dep.complex-to-liouville.en.md) · definition (draft)
+- [dep.complex-to-liouville](../proofs/dep.complex-to-liouville.en.md) · definition (reviewed)
 
 - [imp.complex-liouville](../proofs/imp.complex-liouville.en.md) · implication (reviewed)
 

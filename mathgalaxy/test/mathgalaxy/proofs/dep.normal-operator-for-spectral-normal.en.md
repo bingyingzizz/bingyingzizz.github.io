@@ -1,4 +1,4 @@
-# dep.normal-operator-for-spectral-normal · definition · draft translation
+# dep.normal-operator-for-spectral-normal · definition · reviewed translation
 
 def.normal-operator used by cor.spectral-normal
 

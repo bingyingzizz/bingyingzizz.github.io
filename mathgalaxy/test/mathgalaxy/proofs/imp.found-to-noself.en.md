@@ -1,4 +1,4 @@
-# imp.found-to-noself · implication · draft translation
+# imp.found-to-noself · implication · reviewed translation
 
 ax.found + ax.pair ⇒ thm.noself
 

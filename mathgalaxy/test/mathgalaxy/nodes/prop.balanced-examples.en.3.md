@@ -6,8 +6,8 @@ In the category of Hausdorff spaces and continuous maps, the inclusion $\mathbb 
 
 ## Incoming relations and proofs
 
-- [dep.balanced-examples-balanced-category](../proofs/dep.balanced-examples-balanced-category.en.md) · definition (draft)
+- [dep.balanced-examples-balanced-category](../proofs/dep.balanced-examples-balanced-category.en.md) · definition (reviewed)
 
-- [dep.balanced-examples-category-of-sets](../proofs/dep.balanced-examples-category-of-sets.en.md) · definition (draft)
+- [dep.balanced-examples-category-of-sets](../proofs/dep.balanced-examples-category-of-sets.en.md) · definition (reviewed)
 
 > continued in nodes/prop.balanced-examples.en.4.md

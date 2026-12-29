@@ -1,4 +1,4 @@
-# dep.subgroup-stabilizer · definition · draft translation
+# dep.subgroup-stabilizer · definition · reviewed translation
 
 def.subgroup used by prop.stabilizer-subgroup
 

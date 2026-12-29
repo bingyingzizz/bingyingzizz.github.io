@@ -1,4 +1,4 @@
-# dep.lie-inverse-smooth · definition · draft translation
+# dep.lie-inverse-smooth · definition · reviewed translation
 
 def.smooth-map used by prop.lie-inverse-smooth
 

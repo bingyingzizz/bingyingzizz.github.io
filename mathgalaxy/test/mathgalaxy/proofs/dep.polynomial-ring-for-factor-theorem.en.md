@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-factor-theorem · definition · draft translation
+# dep.polynomial-ring-for-factor-theorem · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by thm.factor-theorem
 

@@ -1,4 +1,4 @@
-# imp.inner-automorphism-quotient · implication · draft translation
+# imp.inner-automorphism-quotient · implication · reviewed translation
 
 prop.normalizer-action + prop.automorphism-group + prop.group-hom-laws + def.normal-subgroup ⇒ prop.inner-automorphism-quotient
 

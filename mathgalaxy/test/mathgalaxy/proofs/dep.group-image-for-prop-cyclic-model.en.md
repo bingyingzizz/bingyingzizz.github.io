@@ -1,4 +1,4 @@
-# dep.group-image-for-prop-cyclic-model · definition · draft translation
+# dep.group-image-for-prop-cyclic-model · definition · reviewed translation
 
 def.group-image used by prop.cyclic-model
 

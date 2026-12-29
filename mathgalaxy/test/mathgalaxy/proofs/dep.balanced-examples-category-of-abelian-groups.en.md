@@ -1,4 +1,4 @@
-# dep.balanced-examples-category-of-abelian-groups · definition · draft translation
+# dep.balanced-examples-category-of-abelian-groups · definition · reviewed translation
 
 def.category-of-abelian-groups used by prop.balanced-examples
 

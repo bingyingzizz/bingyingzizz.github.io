@@ -1,4 +1,4 @@
-# imp.p-group-fixed-count · implication · draft translation
+# imp.p-group-fixed-count · implication · reviewed translation
 
 prop.action-partition + thm.orbit-stabilizer ⇒ lem.p-group-fixed-count
 

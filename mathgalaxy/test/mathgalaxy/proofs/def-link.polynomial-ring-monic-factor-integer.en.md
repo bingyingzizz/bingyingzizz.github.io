@@ -1,4 +1,4 @@
-# def-link.polynomial-ring-monic-factor-integer · definition · draft translation
+# def-link.polynomial-ring-monic-factor-integer · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by lem.monic-factor-integer
 

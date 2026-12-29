@@ -1,4 +1,4 @@
-# imp.tu-pullback-wedge · implication · draft translation
+# imp.tu-pullback-wedge · implication · reviewed translation
 
 Substituting the same linear map $L=\mathrm dF_p$ into each slot preserves alternation and real-linearity. A zero-form has no vector arguments, so $F^*f=f\circ F$. Expand the wedge product of two forms using signed shuffle permutations: each term is the product of evaluations on the two groups of vectors. Applying $L$ to all vectors before permuting them gives the same result as permuting them and then applying $L$ individually. Thus
 $$F^*(\omega\wedge\eta)=F^*\omega\wedge F^*\eta.$$

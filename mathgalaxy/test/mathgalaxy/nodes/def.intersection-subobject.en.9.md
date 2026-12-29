@@ -6,7 +6,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.inter-mono](../proofs/dep.inter-mono.en.md) · definition (draft)
+- [dep.inter-mono](../proofs/dep.inter-mono.en.md) · definition (reviewed)
 
 - [dep.inter-subobject](../proofs/dep.inter-subobject.en.md) · definition (reviewed)
 

@@ -1,4 +1,4 @@
-# def-link.abs-cauchy-seq · definition · draft translation
+# def-link.abs-cauchy-seq · definition · reviewed translation
 
 def.abs used by def.cauchy-sequence
 

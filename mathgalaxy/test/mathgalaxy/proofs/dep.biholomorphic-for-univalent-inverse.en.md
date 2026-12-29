@@ -1,4 +1,4 @@
-# dep.biholomorphic-for-univalent-inverse · definition · draft translation
+# dep.biholomorphic-for-univalent-inverse · definition · reviewed translation
 
 def.biholomorphic used by prop.univalent-inverse
 

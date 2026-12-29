@@ -6,9 +6,9 @@ $$f(z_0 + \Delta z) - f(z_0) = \frac{\partial f}{\partial z}(z_0)\,\Delta z + \f
 
 ## Incoming relations and proofs
 
-- [dep.total-differential-to-wirtinger-expansion](../proofs/dep.total-differential-to-wirtinger-expansion.en.md) · definition (draft)
+- [dep.total-differential-to-wirtinger-expansion](../proofs/dep.total-differential-to-wirtinger-expansion.en.md) · definition (reviewed)
 
-- [dep.complex-partial-to-wirtinger-expansion](../proofs/dep.complex-partial-to-wirtinger-expansion.en.md) · definition (draft)
+- [dep.complex-partial-to-wirtinger-expansion](../proofs/dep.complex-partial-to-wirtinger-expansion.en.md) · definition (reviewed)
 
 - [imp.wirtinger-expansion](../proofs/imp.wirtinger-expansion.en.md) · implication (draft)
 

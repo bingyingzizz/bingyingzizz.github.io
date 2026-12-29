@@ -1,4 +1,4 @@
-# dep.metric-continuity-to-morera · definition · draft translation
+# dep.metric-continuity-to-morera · definition · reviewed translation
 
 def.metric-continuity used by thm.morera
 

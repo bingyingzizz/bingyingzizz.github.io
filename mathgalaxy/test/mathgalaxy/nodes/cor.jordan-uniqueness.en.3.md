@@ -4,13 +4,13 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.eigenvalue-for-cor-jordan-uniqueness](../proofs/dep.eigenvalue-for-cor-jordan-uniqueness.en.md) · definition (draft)
+- [dep.eigenvalue-for-cor-jordan-uniqueness](../proofs/dep.eigenvalue-for-cor-jordan-uniqueness.en.md) · definition (reviewed)
 
-- [dep.kernel-image-vs-for-jordan-uniqueness](../proofs/dep.kernel-image-vs-for-jordan-uniqueness.en.md) · definition (draft)
+- [dep.kernel-image-vs-for-jordan-uniqueness](../proofs/dep.kernel-image-vs-for-jordan-uniqueness.en.md) · definition (reviewed)
 
-- [dep.similarity-for-jordan-uniqueness](../proofs/dep.similarity-for-jordan-uniqueness.en.md) · definition (draft)
+- [dep.similarity-for-jordan-uniqueness](../proofs/dep.similarity-for-jordan-uniqueness.en.md) · definition (reviewed)
 
-- [dep.jordan-block-for-jordan-uniqueness](../proofs/dep.jordan-block-for-jordan-uniqueness.en.md) · definition (draft)
+- [dep.jordan-block-for-jordan-uniqueness](../proofs/dep.jordan-block-for-jordan-uniqueness.en.md) · definition (reviewed)
 
 - [imp.jordan-uniqueness](../proofs/imp.jordan-uniqueness.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# def-link.totbdd-subset-equiv · definition · draft translation
+# def-link.totbdd-subset-equiv · definition · reviewed translation
 
 def.totally-bounded used by prop.subset-compact-equiv
 

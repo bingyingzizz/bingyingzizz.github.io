@@ -1,4 +1,4 @@
-# imp.alternating-index · implication · draft translation
+# imp.alternating-index · implication · reviewed translation
 
 prop.permutation-sign + lem.group-hom-kernel-normal + thm.first-iso + prop.symmetric-group-order + thm.lagrange ⇒ prop.alternating-index
 

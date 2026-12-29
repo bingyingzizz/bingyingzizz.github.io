@@ -8,6 +8,6 @@ It is real bilinear and antisymmetric and satisfies the Jacobi identity, thus ma
 
 ## Incoming relations and proofs
 
-- [dep.poisson-laws-poisson-bracket](../proofs/dep.poisson-laws-poisson-bracket.en.md) · definition (draft)
+- [dep.poisson-laws-poisson-bracket](../proofs/dep.poisson-laws-poisson-bracket.en.md) · definition (reviewed)
 
 > continued in nodes/prop.poisson-laws.en.3.md

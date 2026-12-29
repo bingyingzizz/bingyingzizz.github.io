@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.subcategory-to-category-of-vector-spaces](../proofs/dep.subcategory-to-category-of-vector-spaces.en.md) · definition (draft)
+- [dep.subcategory-to-category-of-vector-spaces](../proofs/dep.subcategory-to-category-of-vector-spaces.en.md) · definition (reviewed)
 
 - [dep.cvect-category](../proofs/dep.cvect-category.en.md) · definition (reviewed)
 

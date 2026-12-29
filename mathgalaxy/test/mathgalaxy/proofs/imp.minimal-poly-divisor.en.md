@@ -1,4 +1,4 @@
-# imp.minimal-poly-divisor · implication · draft translation
+# imp.minimal-poly-divisor · implication · reviewed translation
 
 thm.cayley-hamilton + prop.operator-minimal-polynomial + prop.char-poly-basic ⇒ thm.minimal-poly-divisor
 

@@ -1,4 +1,4 @@
-# dep.r10-inner-automorphism-group · definition · draft translation
+# dep.r10-inner-automorphism-group · definition · reviewed translation
 
 def.group used by def.inner-automorphism
 

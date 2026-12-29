@@ -1,4 +1,4 @@
-# dep.generated-ideal-for-polynomial-bezout · definition · draft translation
+# dep.generated-ideal-for-polynomial-bezout · definition · reviewed translation
 
 def.finitely-generated-ideal used by prop.polynomial-bezout
 

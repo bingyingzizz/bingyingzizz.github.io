@@ -6,7 +6,7 @@ If the highest nonzero coefficient is $a_n \ne 0$, the **degree** of $f$ is $n$,
 
 Omitted higher coefficients are understood to be zero. Two polynomials are **equal** if and only if their coefficients agree in every degree.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Distinct polynomials can define the same function. Over $\mathbb F_2$, the polynomial $x^2+x$ and the zero polynomial have different coefficients, yet both vanish at zero and one.
 
 > continued in nodes/def.polynomial.en.3.md

@@ -1,4 +1,4 @@
-# def-link.completion-fubini · definition · draft translation
+# def-link.completion-fubini · definition · reviewed translation
 
 def.complete-measure used by thm.fubini-complete
 

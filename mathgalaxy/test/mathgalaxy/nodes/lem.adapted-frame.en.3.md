@@ -9,7 +9,7 @@ The form $\omega^3$ records the normal component of the differential of the posi
 
 - [imp.adapted-frame](../proofs/imp.adapted-frame.en.md) · implication (reviewed)
 
-- [dep.dg-frame-adapt](../proofs/dep.dg-frame-adapt.en.md) · definition (draft)
+- [dep.dg-frame-adapt](../proofs/dep.dg-frame-adapt.en.md) · definition (reviewed)
 
 - [dep.adapted-connection](../proofs/dep.adapted-connection.en.md) · definition (reviewed)
 

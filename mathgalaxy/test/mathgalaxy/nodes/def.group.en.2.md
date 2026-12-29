@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.group)　·　[Chinese page (authoritative)](./def.group.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $G$ be a **set** and $\cdot$ a **binary operation** on $G$, that is, a map $G \times G \to G$ given by $(a, b) \mapsto a \cdot b$. Then $(G, \cdot)$ is a **group** if and only if the following conditions hold.
 
 - **Associativity.** $(a b) c = a (b c)$ for all $a, b, c \in G$.

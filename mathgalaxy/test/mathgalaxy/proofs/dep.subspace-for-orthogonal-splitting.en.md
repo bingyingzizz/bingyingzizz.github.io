@@ -1,4 +1,4 @@
-# dep.subspace-for-orthogonal-splitting · definition · draft translation
+# dep.subspace-for-orthogonal-splitting · definition · reviewed translation
 
 def.subspace used by prop.orthogonal-splitting
 

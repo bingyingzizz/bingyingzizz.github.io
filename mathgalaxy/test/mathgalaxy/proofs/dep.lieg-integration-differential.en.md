@@ -1,4 +1,4 @@
-# dep.lieg-integration-differential · definition · draft translation
+# dep.lieg-integration-differential · definition · reviewed translation
 
 def.differential-map used by thm.lie-hom-integration
 

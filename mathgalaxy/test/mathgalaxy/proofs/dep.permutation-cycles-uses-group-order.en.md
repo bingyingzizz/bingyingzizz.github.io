@@ -1,4 +1,4 @@
-# dep.permutation-cycles-uses-group-order · definition · draft translation
+# dep.permutation-cycles-uses-group-order · definition · reviewed translation
 
 def.group-order used by prop.permutation-cycles
 

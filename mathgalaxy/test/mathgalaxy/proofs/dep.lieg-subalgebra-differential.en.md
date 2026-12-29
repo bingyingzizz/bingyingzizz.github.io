@@ -1,4 +1,4 @@
-# dep.lieg-subalgebra-differential · definition · draft translation
+# dep.lieg-subalgebra-differential · definition · reviewed translation
 
 def.differential-map used by thm.lie-subgroup-subalgebra
 

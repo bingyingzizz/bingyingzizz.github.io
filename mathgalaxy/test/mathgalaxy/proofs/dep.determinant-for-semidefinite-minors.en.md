@@ -1,4 +1,4 @@
-# dep.determinant-for-semidefinite-minors · definition · draft translation
+# dep.determinant-for-semidefinite-minors · definition · reviewed translation
 
 def.principal-minor used by prop.semidefinite-minors
 

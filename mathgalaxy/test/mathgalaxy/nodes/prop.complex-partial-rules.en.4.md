@@ -4,7 +4,7 @@ English entry · root `../`
 
 $$\frac{\partial (g \circ f)}{\partial z} = \left( \frac{\partial g}{\partial w} \circ f \right)\frac{\partial f}{\partial z} + \left( \frac{\partial g}{\partial \bar w} \circ f \right)\overline{\left( \frac{\partial f}{\partial \bar z} \right)}.$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 If $f,g$ are both holomorphic, the composition formula reduces to $(g\circ f)'=(g'\circ f)f'$. If only the outer function is holomorphic, take conjugation as the inner map and identity as the outer map; the composite is not holomorphic.
 
 ## Incoming relations and proofs

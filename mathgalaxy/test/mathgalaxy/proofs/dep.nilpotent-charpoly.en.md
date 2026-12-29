@@ -1,4 +1,4 @@
-# dep.nilpotent-charpoly · definition · draft translation
+# dep.nilpotent-charpoly · definition · reviewed translation
 
 def.char-poly used by prop.nilpotent-criteria
 

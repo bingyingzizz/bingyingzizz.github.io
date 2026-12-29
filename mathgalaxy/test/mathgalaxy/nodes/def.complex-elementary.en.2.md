@@ -4,7 +4,7 @@ English entry · root `../`
 
 For $\alpha \in \mathbb{C}$ and a chosen logarithm branch $L(z)$ (see `def.logarithm-branch`), additionally define the power $z^{\alpha} := e^{\alpha L(z)}$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 For holomorphicity and differentiation formulas of exponential, sine and cosine see `prop.exp-properties` and `prop.trig-derivatives`. For the modulus and imaginary period see `prop.complex-exp-polar`.
 
 ## Incoming relations and proofs

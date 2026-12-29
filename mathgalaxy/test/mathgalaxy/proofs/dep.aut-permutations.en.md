@@ -1,4 +1,4 @@
-# dep.aut-permutations · definition · draft translation
+# dep.aut-permutations · definition · reviewed translation
 
 def.permutation-group used by def.automorphism-group
 

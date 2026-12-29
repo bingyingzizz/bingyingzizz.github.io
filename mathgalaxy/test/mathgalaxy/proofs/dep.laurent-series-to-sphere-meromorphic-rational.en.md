@@ -1,4 +1,4 @@
-# dep.laurent-series-to-sphere-meromorphic-rational · definition · draft translation
+# dep.laurent-series-to-sphere-meromorphic-rational · definition · reviewed translation
 
 def.laurent-series used by prop.sphere-meromorphic-rational
 

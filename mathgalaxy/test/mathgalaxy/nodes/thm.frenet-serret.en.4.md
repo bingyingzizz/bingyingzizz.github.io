@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.frenet-serret)　·　[Chinese page (authoritative)](./thm.frenet-serret.md)
 
-- [imp.tu-frenet](../proofs/imp.tu-frenet.en.md) · implication (draft)
+- [imp.tu-frenet](../proofs/imp.tu-frenet.en.md) · implication (reviewed)
 
 - [dep.tu-frame-serret](../proofs/dep.tu-frame-serret.en.md) · definition (reviewed)
 

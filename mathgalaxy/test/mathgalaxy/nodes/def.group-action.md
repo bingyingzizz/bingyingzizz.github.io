@@ -16,7 +16,7 @@ layer 6 · 定义 · 群作用与置换 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 7 页](./def.group-action.7.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Astra/6b31ed22-9b74-83e9-848f-ae169d1c11f3 (2026-12-28) · Chinese is authoritative
 > English abstract 续见 [第 3 页](./def.group-action.3.md)
 
 refs: J. S. Milne, Group Theory, v4.01, Ch. 4, Example 4.2(c)–(d), p. 57；Lang, Algebra, Ch. I §5；Dummit–Foote, Abstract Algebra, §4.1

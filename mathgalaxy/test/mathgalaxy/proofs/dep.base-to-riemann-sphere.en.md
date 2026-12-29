@@ -1,4 +1,4 @@
-# dep.base-to-riemann-sphere · definition · draft translation
+# dep.base-to-riemann-sphere · definition · reviewed translation
 
 def.neighborhood-basis used by def.riemann-sphere
 

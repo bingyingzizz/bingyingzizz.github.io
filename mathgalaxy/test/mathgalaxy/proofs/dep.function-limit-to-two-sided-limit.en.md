@@ -1,4 +1,4 @@
-# dep.function-limit-to-two-sided-limit · definition · draft translation
+# dep.function-limit-to-two-sided-limit · definition · reviewed translation
 
 def.function-limit used by prop.two-sided-limit
 

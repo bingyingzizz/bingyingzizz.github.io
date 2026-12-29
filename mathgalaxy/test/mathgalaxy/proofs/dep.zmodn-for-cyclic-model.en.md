@@ -1,4 +1,4 @@
-# dep.zmodn-for-cyclic-model · definition · draft translation
+# dep.zmodn-for-cyclic-model · definition · reviewed translation
 
 def.zmodn used by prop.cyclic-model
 

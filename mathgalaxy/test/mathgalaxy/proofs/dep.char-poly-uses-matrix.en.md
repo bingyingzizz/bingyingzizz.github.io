@@ -1,4 +1,4 @@
-# dep.char-poly-uses-matrix · definition · draft translation
+# dep.char-poly-uses-matrix · definition · reviewed translation
 
 def.matrix used by def.char-poly
 

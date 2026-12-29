@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-positive-spectrum · definition · draft translation
+# dep.eigenvalue-for-positive-spectrum · definition · reviewed translation
 
 def.eigenvalue used by prop.positive-spectrum
 

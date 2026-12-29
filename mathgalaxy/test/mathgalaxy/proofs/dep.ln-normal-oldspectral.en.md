@@ -1,4 +1,4 @@
-# dep.ln-normal-oldspectral · equivalence · draft translation
+# dep.ln-normal-oldspectral · equivalence · reviewed translation
 
 thm.spectral-matrix ⇔ cor.spectral-normal
 

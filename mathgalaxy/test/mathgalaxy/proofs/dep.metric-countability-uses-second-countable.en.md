@@ -1,4 +1,4 @@
-# dep.metric-countability-uses-second-countable · definition · draft translation
+# dep.metric-countability-uses-second-countable · definition · reviewed translation
 
 def.second-countable used by prop.metric-countability
 

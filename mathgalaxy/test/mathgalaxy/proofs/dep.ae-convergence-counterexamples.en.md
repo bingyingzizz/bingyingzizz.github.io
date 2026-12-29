@@ -1,4 +1,4 @@
-# dep.ae-convergence-counterexamples · definition · draft translation
+# dep.ae-convergence-counterexamples · definition · reviewed translation
 
 def.ae-convergence used by prop.convergence-counterexamples
 

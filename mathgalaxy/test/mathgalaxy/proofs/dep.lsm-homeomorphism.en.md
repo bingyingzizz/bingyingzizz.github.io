@@ -1,4 +1,4 @@
-# dep.lsm-homeomorphism · definition · draft translation
+# dep.lsm-homeomorphism · definition · reviewed translation
 
 def.homeomorphism used by def.lagrangian-submanifold
 

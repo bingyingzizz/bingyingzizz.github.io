@@ -1,4 +1,4 @@
-# dep.prop-lie-group-orientable-left-invariant-form · definition · draft translation
+# dep.prop-lie-group-orientable-left-invariant-form · definition · reviewed translation
 
 def.left-invariant-form used by prop.lie-group-orientable
 

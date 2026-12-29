@@ -1,4 +1,4 @@
-# def-link.sequence-limit-log-quadratic-series-criterion · definition · draft translation
+# def-link.sequence-limit-log-quadratic-series-criterion · definition · reviewed translation
 
 def.sequence-limit used by prop.log-quadratic-series-criterion
 

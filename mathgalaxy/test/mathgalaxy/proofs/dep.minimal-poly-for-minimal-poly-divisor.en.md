@@ -1,4 +1,4 @@
-# dep.minimal-poly-for-minimal-poly-divisor · definition · draft translation
+# dep.minimal-poly-for-minimal-poly-divisor · definition · reviewed translation
 
 def.minimal-poly used by thm.minimal-poly-divisor
 

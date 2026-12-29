@@ -1,4 +1,4 @@
-# dep.invertible-matrix-to-determinant-natural · definition · draft translation
+# dep.invertible-matrix-to-determinant-natural · definition · reviewed translation
 
 def.invertible-matrix used by ex.determinant-natural
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.complex-triangle)　·　[Chinese page (authoritative)](./prop.complex-triangle.md)
 
-- [def-link.complex-to-complex-triangle](../proofs/def-link.complex-to-complex-triangle.en.md) · definition (draft)
+- [def-link.complex-to-complex-triangle](../proofs/def-link.complex-to-complex-triangle.en.md) · definition (reviewed)
 
 - [imp.complex-triangle](../proofs/imp.complex-triangle.en.md) · implication (draft)
 

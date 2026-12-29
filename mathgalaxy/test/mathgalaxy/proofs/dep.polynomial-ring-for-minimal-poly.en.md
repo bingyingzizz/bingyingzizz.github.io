@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-minimal-poly · definition · draft translation
+# dep.polynomial-ring-for-minimal-poly · definition · reviewed translation
 
 def.polynomial-ring used by def.minimal-poly
 

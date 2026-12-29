@@ -6,6 +6,6 @@ A connection can also carry holonomy information. For example, on the trivial li
 
 ## Incoming relations and proofs
 
-- [dep.vector-bundle-connection-to-chern-class-line-bundle](../proofs/dep.vector-bundle-connection-to-chern-class-line-bundle.en.md) · definition (draft)
+- [dep.vector-bundle-connection-to-chern-class-line-bundle](../proofs/dep.vector-bundle-connection-to-chern-class-line-bundle.en.md) · definition (reviewed)
 
 > continued in nodes/prop.chern-class-line-bundle.en.6.md

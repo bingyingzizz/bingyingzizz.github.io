@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.riemann-integrable-to-fourier-series-divergence-at-point](../proofs/dep.riemann-integrable-to-fourier-series-divergence-at-point.en.md) · definition (draft)
 
-- [def-link.series-fourier-series-divergence-at-point](../proofs/def-link.series-fourier-series-divergence-at-point.en.md) · definition (draft)
+- [def-link.series-fourier-series-divergence-at-point](../proofs/def-link.series-fourier-series-divergence-at-point.en.md) · definition (reviewed)
 
 - [def-link.uniform-convergence-fourier-series-divergence-at-point](../proofs/def-link.uniform-convergence-fourier-series-divergence-at-point.en.md) · definition (reviewed)
 

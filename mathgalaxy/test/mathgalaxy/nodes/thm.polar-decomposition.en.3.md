@@ -6,8 +6,8 @@ For example, $A=\operatorname{diag}(2,0)$. Setting the map to zero on the kernel
 
 ## Incoming relations and proofs
 
-- [dep.kernel-image-vs-for-polar-decomposition](../proofs/dep.kernel-image-vs-for-polar-decomposition.en.md) · definition (draft)
+- [dep.kernel-image-vs-for-polar-decomposition](../proofs/dep.kernel-image-vs-for-polar-decomposition.en.md) · definition (reviewed)
 
-- [dep.image-vs-for-thm-polar-decomposition](../proofs/dep.image-vs-for-thm-polar-decomposition.en.md) · definition (draft)
+- [dep.image-vs-for-thm-polar-decomposition](../proofs/dep.image-vs-for-thm-polar-decomposition.en.md) · definition (reviewed)
 
 > continued in nodes/thm.polar-decomposition.en.4.md

@@ -1,4 +1,4 @@
-# dep.regular-preadditive · definition · draft translation
+# dep.regular-preadditive · definition · reviewed translation
 
 def.pre-additive-category used by def.regular-monomorphism
 

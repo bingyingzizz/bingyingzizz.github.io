@@ -1,4 +1,4 @@
-# def-link.function-section · definition · draft translation
+# def-link.function-section · definition · reviewed translation
 
 def.function used by def.section
 

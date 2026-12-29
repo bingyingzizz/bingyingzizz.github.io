@@ -1,4 +1,4 @@
-# dep.sequence-limit-to-limit-basic · definition · draft translation
+# dep.sequence-limit-to-limit-basic · definition · reviewed translation
 
 def.sequence-limit used by prop.limit-basic
 

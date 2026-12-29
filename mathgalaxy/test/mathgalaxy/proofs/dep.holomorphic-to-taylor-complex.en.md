@@ -1,4 +1,4 @@
-# dep.holomorphic-to-taylor-complex · definition · draft translation
+# dep.holomorphic-to-taylor-complex · definition · reviewed translation
 
 def.holomorphic used by thm.taylor-complex
 

@@ -4,14 +4,14 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.cyclic-model-uses-subgroup](../proofs/dep.cyclic-model-uses-subgroup.en.md) · definition (draft)
+- [dep.cyclic-model-uses-subgroup](../proofs/dep.cyclic-model-uses-subgroup.en.md) · definition (reviewed)
 
-- [dep.cyclic-model-uses-divides](../proofs/dep.cyclic-model-uses-divides.en.md) · definition (draft)
+- [dep.cyclic-model-uses-divides](../proofs/dep.cyclic-model-uses-divides.en.md) · definition (reviewed)
 
-- [dep.group-image-for-prop-cyclic-model](../proofs/dep.group-image-for-prop-cyclic-model.en.md) · definition (draft)
+- [dep.group-image-for-prop-cyclic-model](../proofs/dep.group-image-for-prop-cyclic-model.en.md) · definition (reviewed)
 
-- [imp.cyclic-model](../proofs/imp.cyclic-model.en.md) · implication (draft)
+- [imp.cyclic-model](../proofs/imp.cyclic-model.en.md) · implication (reviewed)
 
-- [dep.zmodn-for-cyclic-model](../proofs/dep.zmodn-for-cyclic-model.en.md) · definition (draft)
+- [dep.zmodn-for-cyclic-model](../proofs/dep.zmodn-for-cyclic-model.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cyclic-model.en.3.md

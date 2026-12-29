@@ -6,7 +6,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.series-to-cauchy-criterion-series](../proofs/dep.series-to-cauchy-criterion-series.en.md) · definition (draft)
+- [dep.series-to-cauchy-criterion-series](../proofs/dep.series-to-cauchy-criterion-series.en.md) · definition (reviewed)
 
 - [imp.series-cauchy](../proofs/imp.series-cauchy.en.md) · implication (reviewed)
 

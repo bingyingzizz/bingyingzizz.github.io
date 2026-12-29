@@ -1,4 +1,4 @@
-# dep.series-to-kummer · definition · draft translation
+# dep.series-to-kummer · definition · reviewed translation
 
 def.series used by thm.kummer
 

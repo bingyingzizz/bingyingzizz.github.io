@@ -1,4 +1,4 @@
-# imp.poly-ufd · implication · draft translation
+# imp.poly-ufd · implication · reviewed translation
 
 By the product degree formula, two polynomials whose product is $1$ must both be constant. Conversely, every nonzero constant in the field is invertible. Thus the nonzero nonunits here are precisely the polynomials of positive degree, and two polynomials are associates when they differ by a nonzero constant factor.
 

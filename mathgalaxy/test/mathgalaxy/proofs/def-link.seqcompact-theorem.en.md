@@ -1,4 +1,4 @@
-# def-link.seqcompact-theorem · definition · draft translation
+# def-link.seqcompact-theorem · definition · reviewed translation
 
 def.sequentially-compact used by thm.metric-compact-equiv
 

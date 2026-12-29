@@ -1,4 +1,4 @@
-# dep.ck-space-to-ck-uniform-metric · definition · draft translation
+# dep.ck-space-to-ck-uniform-metric · definition · reviewed translation
 
 def.ck-space used by prop.ck-uniform-metric
 

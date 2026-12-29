@@ -1,4 +1,4 @@
-# dep.mf2-liegroup-liethird · definition · draft translation
+# dep.mf2-liegroup-liethird · definition · reviewed translation
 
 def.lie-group used by thm.lie-third
 

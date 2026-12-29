@@ -7,8 +7,8 @@ On a connected domain an analytic continuation, if it exists, is uniquely determ
 
 ## Incoming relations and proofs
 
-- [dep.holomorphic-to-identity](../proofs/dep.holomorphic-to-identity.en.md) · definition (draft)
+- [dep.holomorphic-to-identity](../proofs/dep.holomorphic-to-identity.en.md) · definition (reviewed)
 
-- [dep.connected-to-identity](../proofs/dep.connected-to-identity.en.md) · definition (draft)
+- [dep.connected-to-identity](../proofs/dep.connected-to-identity.en.md) · definition (reviewed)
 
 > continued in nodes/thm.identity.en.3.md

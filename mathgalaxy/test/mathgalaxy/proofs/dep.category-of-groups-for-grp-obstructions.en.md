@@ -1,4 +1,4 @@
-# dep.category-of-groups-for-grp-obstructions · definition · draft translation
+# dep.category-of-groups-for-grp-obstructions · definition · reviewed translation
 
 def.category-of-groups used by prop.grp-obstructions
 

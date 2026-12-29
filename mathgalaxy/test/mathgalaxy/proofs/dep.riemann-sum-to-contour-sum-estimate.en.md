@@ -1,4 +1,4 @@
-# dep.riemann-sum-to-contour-sum-estimate · definition · draft translation
+# dep.riemann-sum-to-contour-sum-estimate · definition · reviewed translation
 
 def.riemann-sum used by prop.contour-sum-estimate
 

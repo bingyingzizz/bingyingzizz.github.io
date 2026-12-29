@@ -1,4 +1,4 @@
-# def-link.coprodchaus-chaus · definition · draft translation
+# def-link.coprodchaus-chaus · definition · reviewed translation
 
 def.chaus used by prop.coproduct-chaus
 

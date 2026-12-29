@@ -1,4 +1,4 @@
-# dep.linear-map-for-def-diagonalizable · definition · draft translation
+# dep.linear-map-for-def-diagonalizable · definition · reviewed translation
 
 def.linear-map used by def.diagonalizable
 

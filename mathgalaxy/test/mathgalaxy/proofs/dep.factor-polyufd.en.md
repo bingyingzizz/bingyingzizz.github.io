@@ -1,4 +1,4 @@
-# dep.factor-polyufd · definition · draft translation
+# dep.factor-polyufd · definition · reviewed translation
 
 def.irreducible-poly used by thm.poly-ufd
 

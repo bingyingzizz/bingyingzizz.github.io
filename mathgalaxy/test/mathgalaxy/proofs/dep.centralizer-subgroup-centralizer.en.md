@@ -1,4 +1,4 @@
-# dep.centralizer-subgroup-centralizer · definition · draft translation
+# dep.centralizer-subgroup-centralizer · definition · reviewed translation
 
 def.centralizer used by prop.centralizer-subgroup
 

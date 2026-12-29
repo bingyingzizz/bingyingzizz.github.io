@@ -1,4 +1,4 @@
-# dep.catset-category · definition · draft translation
+# dep.catset-category · definition · reviewed translation
 
 def.category used by def.category-of-sets
 

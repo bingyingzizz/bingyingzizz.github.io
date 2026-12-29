@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.group-function-hermitian-inner-product)　·　[Chinese page (authoritative)](./prop.group-function-hermitian-inner-product.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $G$ be a finite group. Consider the pairing defined in `def.group-function-hermitian-inner-product`. Then the pairing $(f,h)_{\mathbb C}$ is an inner product on $\mathbb C^G$, and its restriction to the subspace of complex-valued class functions is still an inner product.
 
 ## Incoming relations and proofs

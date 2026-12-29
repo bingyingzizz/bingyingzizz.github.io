@@ -1,4 +1,4 @@
-# imp.rearrangement · implication · draft translation
+# imp.rearrangement · implication · reviewed translation
 
 By `thm.absolute-implies-convergent`, the original series has sum $S$. Given $\varepsilon>0$, choose $M$ such that $\sum_{n>M}|a_n|<\varepsilon/2$. Write $S_M=\sum_{n=1}^M a_n$; applying the same theorem to the tail series gives $|S-S_M|<\varepsilon/2$.
 

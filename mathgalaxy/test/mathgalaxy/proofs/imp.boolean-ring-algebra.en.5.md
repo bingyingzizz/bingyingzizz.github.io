@@ -1,4 +1,4 @@
-# imp.boolean-ring-algebra · implication · draft translation
+# imp.boolean-ring-algebra · implication · reviewed translation
 
 **Constructions are inverse.** Starting from a ring write $x=a(1+b)$, $y=(1+a)b$. By $a(1+a)=0$ we get $xy=0$, so
 $$x\vee y=x+y=a+ab+b+ab=a+b,$$

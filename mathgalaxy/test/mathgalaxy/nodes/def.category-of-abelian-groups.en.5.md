@@ -8,6 +8,6 @@ For injectivity see `prop.character-cogenerator`; the index $\chi$ ranges over a
 
 ## Incoming relations and proofs
 
-- [dep.subcategory-to-category-of-abelian-groups](../proofs/dep.subcategory-to-category-of-abelian-groups.en.md) · definition (draft)
+- [dep.subcategory-to-category-of-abelian-groups](../proofs/dep.subcategory-to-category-of-abelian-groups.en.md) · definition (reviewed)
 
 > continued in nodes/def.category-of-abelian-groups.en.6.md

@@ -1,4 +1,4 @@
-# dep.vs-for-thm-gram-schmidt · definition · draft translation
+# dep.vs-for-thm-gram-schmidt · definition · reviewed translation
 
 def.linear-independence used by thm.gram-schmidt
 

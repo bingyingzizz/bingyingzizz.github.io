@@ -1,4 +1,4 @@
-# dep.field-polynomial · definition · draft translation
+# dep.field-polynomial · definition · reviewed translation
 
 def.ring used by def.polynomial
 

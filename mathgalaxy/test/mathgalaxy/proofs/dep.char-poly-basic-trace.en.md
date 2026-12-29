@@ -1,4 +1,4 @@
-# dep.char-poly-basic-trace · definition · draft translation
+# dep.char-poly-basic-trace · definition · reviewed translation
 
 def.trace used by prop.char-poly-basic
 

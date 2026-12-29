@@ -1,4 +1,4 @@
-# dep.holomorphic-to-laurent · definition · draft translation
+# dep.holomorphic-to-laurent · definition · reviewed translation
 
 def.holomorphic used by thm.laurent
 

@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.unitary-matrix-for-unitary-matrix-criteria](../proofs/dep.unitary-matrix-for-unitary-matrix-criteria.en.md) · definition (draft)
+- [dep.unitary-matrix-for-unitary-matrix-criteria](../proofs/dep.unitary-matrix-for-unitary-matrix-criteria.en.md) · definition (reviewed)
 
-- [dep.isometry-for-unitary-matrix-criteria](../proofs/dep.isometry-for-unitary-matrix-criteria.en.md) · definition (draft)
+- [dep.isometry-for-unitary-matrix-criteria](../proofs/dep.isometry-for-unitary-matrix-criteria.en.md) · definition (reviewed)
 
-- [dep.orthogonality-for-unitary-matrix-criteria](../proofs/dep.orthogonality-for-unitary-matrix-criteria.en.md) · definition (draft)
+- [dep.orthogonality-for-unitary-matrix-criteria](../proofs/dep.orthogonality-for-unitary-matrix-criteria.en.md) · definition (reviewed)
 
 - [dep.invertible-matrix-for-unitary-matrix-criteria](../proofs/dep.invertible-matrix-for-unitary-matrix-criteria.en.md) · definition (draft)
 

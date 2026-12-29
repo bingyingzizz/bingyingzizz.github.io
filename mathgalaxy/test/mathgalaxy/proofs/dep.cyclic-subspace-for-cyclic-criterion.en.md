@@ -1,4 +1,4 @@
-# dep.cyclic-subspace-for-cyclic-criterion · definition · draft translation
+# dep.cyclic-subspace-for-cyclic-criterion · definition · reviewed translation
 
 def.cyclic-subspace used by cor.cyclic-criterion
 

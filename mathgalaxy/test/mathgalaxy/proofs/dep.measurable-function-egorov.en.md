@@ -1,4 +1,4 @@
-# dep.measurable-function-egorov · definition · draft translation
+# dep.measurable-function-egorov · definition · reviewed translation
 
 def.measurable-function used by thm.egorov
 

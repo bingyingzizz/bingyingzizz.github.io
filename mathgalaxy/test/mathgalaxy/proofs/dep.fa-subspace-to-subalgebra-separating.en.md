@@ -1,4 +1,4 @@
-# dep.fa-subspace-to-subalgebra-separating · definition · draft translation
+# dep.fa-subspace-to-subalgebra-separating · definition · reviewed translation
 
 def.subspace used by def.subalgebra-separating
 

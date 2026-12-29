@@ -1,4 +1,4 @@
-# dep.quotient-ring-for-companion-cyclic · definition · draft translation
+# dep.quotient-ring-for-companion-cyclic · definition · reviewed translation
 
 def.quotient-ring used by prop.companion-cyclic
 

@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.positive-definite-matrix-for-semidefinite-minors](../proofs/dep.positive-definite-matrix-for-semidefinite-minors.en.md) · definition (draft)
+- [dep.positive-definite-matrix-for-semidefinite-minors](../proofs/dep.positive-definite-matrix-for-semidefinite-minors.en.md) · definition (reviewed)
 
-- [dep.determinant-for-semidefinite-minors](../proofs/dep.determinant-for-semidefinite-minors.en.md) · definition (draft)
+- [dep.determinant-for-semidefinite-minors](../proofs/dep.determinant-for-semidefinite-minors.en.md) · definition (reviewed)
 
 - [imp.semidefinite-minors](../proofs/imp.semidefinite-minors.en.md) · implication (draft)
 

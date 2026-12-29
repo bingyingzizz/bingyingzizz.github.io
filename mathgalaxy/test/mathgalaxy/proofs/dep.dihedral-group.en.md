@@ -1,4 +1,4 @@
-# dep.dihedral-group · definition · draft translation
+# dep.dihedral-group · definition · reviewed translation
 
 def.group used by def.dihedral-group
 

@@ -1,4 +1,4 @@
-# dep.module-image-for-prop-cyclic-annihilator · definition · draft translation
+# dep.module-image-for-prop-cyclic-annihilator · definition · reviewed translation
 
 def.module-image used by prop.cyclic-annihilator
 

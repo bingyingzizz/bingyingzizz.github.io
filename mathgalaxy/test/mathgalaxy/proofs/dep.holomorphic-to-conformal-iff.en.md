@@ -1,4 +1,4 @@
-# dep.holomorphic-to-conformal-iff · definition · draft translation
+# dep.holomorphic-to-conformal-iff · definition · reviewed translation
 
 def.holomorphic used by prop.conformal-iff
 

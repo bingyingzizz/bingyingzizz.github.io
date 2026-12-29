@@ -1,4 +1,4 @@
-# atlas.dep.category-mon · definition · draft translation
+# atlas.dep.category-mon · definition · reviewed translation
 
 def.category used by def.category-of-monoids
 

@@ -1,4 +1,4 @@
-# dep.dihedral-semidirect · definition · draft translation
+# dep.dihedral-semidirect · definition · reviewed translation
 
 def.semidirect-product used by prop.dihedral-normal-form
 

@@ -1,4 +1,4 @@
-# def-dep.pfpm-mono · definition · draft translation
+# def-dep.pfpm-mono · definition · reviewed translation
 
 def.mono used by prop.preserves-fibered-products-mono
 

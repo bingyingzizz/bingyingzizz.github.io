@@ -1,4 +1,4 @@
-# dep.g10-prop-group-hom-laws-bijection · definition · draft translation
+# dep.g10-prop-group-hom-laws-bijection · definition · reviewed translation
 
 def.bijection used by prop.group-hom-laws
 

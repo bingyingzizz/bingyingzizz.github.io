@@ -1,4 +1,4 @@
-# imp.normalizer-action · implication · draft translation
+# imp.normalizer-action · implication · reviewed translation
 
 prop.normalizer-maximal + lem.group-hom-kernel-normal + thm.first-iso + prop.automorphism-group ⇒ prop.normalizer-action
 

@@ -1,4 +1,4 @@
-# dep.centralizer-for-normalizer-action · definition · draft translation
+# dep.centralizer-for-normalizer-action · definition · reviewed translation
 
 def.centralizer used by prop.normalizer-action
 

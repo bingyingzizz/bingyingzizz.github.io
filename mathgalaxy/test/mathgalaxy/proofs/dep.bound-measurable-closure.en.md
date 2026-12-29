@@ -1,4 +1,4 @@
-# dep.bound-measurable-closure · definition · draft translation
+# dep.bound-measurable-closure · definition · reviewed translation
 
 def.bound used by prop.measurable-closure
 

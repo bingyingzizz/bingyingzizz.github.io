@@ -1,4 +1,4 @@
-# dep.g10-def-group-normal-closure-subset · definition · draft translation
+# dep.g10-def-group-normal-closure-subset · definition · reviewed translation
 
 def.subset used by def.group-normal-closure
 

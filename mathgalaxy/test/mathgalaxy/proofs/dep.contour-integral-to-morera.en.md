@@ -1,4 +1,4 @@
-# dep.contour-integral-to-morera · definition · draft translation
+# dep.contour-integral-to-morera · definition · reviewed translation
 
 def.contour-integral used by thm.morera
 

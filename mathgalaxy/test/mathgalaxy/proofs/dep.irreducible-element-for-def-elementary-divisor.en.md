@@ -1,4 +1,4 @@
-# dep.irreducible-element-for-def-elementary-divisor · definition · draft translation
+# dep.irreducible-element-for-def-elementary-divisor · definition · reviewed translation
 
 def.prime-element used by def.elementary-divisor
 

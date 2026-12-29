@@ -1,4 +1,4 @@
-# dep.orthogonal-projection-for-hermitian-power-iteration · definition · draft translation
+# dep.orthogonal-projection-for-hermitian-power-iteration · definition · reviewed translation
 
 def.orthogonal-projection used by prop.hermitian-power-iteration
 

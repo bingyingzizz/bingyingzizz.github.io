@@ -1,4 +1,4 @@
-# imp.three-cycles · implication · draft translation
+# imp.three-cycles · implication · reviewed translation
 
 Any two three-cycles have the same cycle type, so they are conjugate in $S_n$. Write $\tau=g\sigma g^{-1}$. If $g$ is odd and $n\ge5$, interchange two of the points fixed by $\sigma$. The resulting transposition $t$ commutes with $\sigma$. Thus $gt$ is even and $(gt)\sigma(gt)^{-1}=\tau$.
 

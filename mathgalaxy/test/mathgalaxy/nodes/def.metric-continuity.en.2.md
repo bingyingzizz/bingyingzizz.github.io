@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.metric-continuity)　·　[Chinese page (authoritative)](./def.metric-continuity.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For equivalence to the open-set inverse-image criterion, see `prop.metric-continuity-equiv`. With the usual metric on the real numbers this gives `def.continuous`.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# imp.diagonalizable · implication · draft translation
+# imp.diagonalizable · implication · reviewed translation
 
 prop.eigenspace-multiplicity + prop.diagonalizable-minimal + prop.operator-minimal-polynomial ⇒ thm.diagonalizable
 

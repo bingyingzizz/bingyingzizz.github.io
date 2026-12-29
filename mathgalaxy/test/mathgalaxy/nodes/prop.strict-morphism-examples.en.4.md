@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.strict-morphism-examples)　·　[Chinese page (authoritative)](./prop.strict-morphism-examples.md)
 
-- [dep.image-to-strict-morphism-examples](../proofs/dep.image-to-strict-morphism-examples.en.md) · definition (draft)
+- [dep.image-to-strict-morphism-examples](../proofs/dep.image-to-strict-morphism-examples.en.md) · definition (reviewed)
 
 - [dep.quotient-group-to-strict-morphism-examples](../proofs/dep.quotient-group-to-strict-morphism-examples.en.md) · definition (draft)
 

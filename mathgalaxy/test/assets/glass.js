@@ -488,7 +488,9 @@ void main() {
       tilt[0] += (aim[0] - tilt[0]) * e; tilt[1] += (aim[1] - tilt[1]) * e; band += (goal - band) * e;
       heat *= Math.pow(.965, dt / 16.7); fire += (Math.min(1, heat) - fire) * e; flash = Math.max(0, flash - dt / 1700);
       if (slow && !o.still) {                                // 每次画够一小份时间就收手，下一次接着画后面的字母
-        for (var used = 0, n = 0; n < parts.length && (!n || used + cost * parts[next][1] / parts.n < share); n++) { used += cost * parts[next][1] / parts.n; paint(next); next = (next + 1) % parts.length; }
+        /* 触屏软件渲染保留原分辨率的上一帧。开屏初段全被裁掉，仍推进光照时钟。 */
+        var covered = o.touch && flash > .81 && ttl.classList.contains('crystallizing');
+        if (!covered) for (var used = 0, n = 0; n < parts.length && (!n || used + cost * parts[next][1] / parts.n < share); n++) { used += cost * parts[next][1] / parts.n; paint(next); next = (next + 1) % parts.length; }
       } else paint();
       if (every < 1e9 && !o.still) raf = requestAnimationFrame(step);
     }
@@ -521,5 +523,208 @@ void main() {
       stop: function () { dead = true; cancelAnimationFrame(raf); fail(); }
     };
   }
-  win.MGGlass = { mount: mount, vector: vector, size: [WIDE, HIGH] };
+  /* 一次开屏的晶核与星丝。裁剪的是原来的字标，折射、光源和矢量回退照旧。
+     坐标与 strokes 一致。晶核放在笔画的交点、弯折与长棱上，错时向两端生长。 */
+  function gather(ttl, lite, finish) {
+    var motion = win.matchMedia('(prefers-reduced-motion: reduce)');
+    if (motion.matches || !win.CSS || !CSS.supports('clip-path', 'path("M0 0L1 0L1 1Z")')) return;
+    var rect = ttl.getBoundingClientRect(), scale = rect.width / WIDE;
+    if (!scale) return;
+    var mobile = lite && win.matchMedia('(hover: none)').matches;
+    var seeds = [ // x, y, 起始毫秒, 斜度
+      [154, 88, 411, .27], [383, 730, 505, -.32], [695, 292, 469, .12],
+      [875, 497, 521, -.16], [1246, 410, 560, .29], [1518, 295, 601, .08], [1823, 396, 625, -.21],
+      [102, 1350, 550, -.29], [605, 1390, 652, .19], [811, 1447, 646, -.28],
+      [1449, 1410, 590, .14], [2033, 1530, 707, -.18], [2382, 1448, 751, .2], [2878, 1570, 804, -.16]
+    ];
+    var duration = 1580, speed = 1.06;
+    /* 斜六边形的各边按恒速外移。同向绕行，交叠处取并集。到达时间也用这六条边算。 */
+    function arrival(x, y) {
+      var t = duration;
+      for (var i = 0; i < seeds.length; i++) {
+        var s = seeds[i], v = y - s[1], u = x - s[0] - v * s[3];
+        t = Math.min(t, s[2] + Math.max(Math.abs(u) + .46 * Math.abs(v), .8 * Math.abs(v)) / speed);
+      }
+      return t;
+    }
+    var hex = [[1, 0], [.425, 1.25], [-.425, 1.25], [-1, 0], [-.425, -1.25], [.425, -1.25]];
+    var keys = [0].concat(seeds.map(function (s) { return s[2]; }), duration).sort(function (a, b) { return a - b; }).map(function (t) {
+      var d = seeds.map(function (s) {
+        var r = speed * Math.max(0, t - s[2]);
+        return 'M' + hex.map(function (p) {
+          return ((s[0] + (p[0] + s[3] * p[1]) * r) * scale).toFixed(2) + ' ' + ((s[1] + p[1] * r) * scale).toFixed(2);
+        }).join('L') + 'Z';
+      }).join('');
+      return { offset: t / duration, clipPath: 'path("' + d + '")' };
+    });
+
+    /* 只在开场准备一次。沿实际轮廓取落点，晶面从边缘连到笔画中脊。 */
+    var seed = 812, rays = [], faces = [], groups = [], colors = ['#9ccaff', '#dcc3ff', '#b7f6ff', '#ffdbb6'];
+    function rand() { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; }
+    function ray(x, y, t, core) {
+      var a = rand() * 6.283, len = (core ? 595 : 285) + rand() * 475, bend = (rand() - .5) * 1.72;
+      rays.push({ x: x, y: y, dx: Math.cos(a) * len, dy: Math.sin(a) * len, bend: bend, t: t, span: 360 + rand() * 205, core: core,
+        tint: rand() < .12 ? 3 : Math.floor(rand() * 3), size: core ? 1 : .27 + rand() * .42 });
+    }
+    seeds.forEach(function (s) { ray(s[0], s[1], s[2], true); });
+    strokes().forEach(function (line) {
+      for (var i = 1; i < line.length; i++) {
+        var a = line[i - 1], b = line[i];
+        for (var side = 0; side <= 2; side += 2) {
+          var dx = b[side] - a[side], dy = b[side + 1] - a[side + 1], len = Math.hypot(dx, dy);
+          var n = Math.ceil(len / 90);
+          for (var j = 0; j < n; j++) {
+            var x = a[side] + dx * j / n, y = a[side + 1] + dy * j / n, f = (j + .18 + rand() * .64) / n;
+            var u = x + dx * (f - j / n), v = y + dy * (f - j / n), t = arrival(u, v);
+            var bucket = Math.round((t + rand() * 65 - 31) / 24), tint = Math.floor(rand() * 3), key = bucket * 3 + tint;
+            if (!groups[key]) {
+              groups[key] = new Path2D();
+              faces.push({ path: groups[key], t: bucket * 24, color: colors[tint] });
+            }
+            var facet = groups[key];
+            facet.moveTo(x, y); facet.lineTo(x + dx / n, y + dy / n);
+            facet.lineTo((u + a[2 - side] + (b[2 - side] - a[2 - side]) * f) * .5,
+              (v + a[3 - side] + (b[3 - side] - a[3 - side]) * f) * .5);
+            facet.closePath();
+            if (rand() < len / n / (lite ? 525 : 264)) ray(u, v, t - 45 + rand() * 155, false);
+          }
+        }
+      }
+    });
+    var cv = doc.createElement('canvas'), g = cv.getContext('2d'), dpr = Math.min(win.devicePixelRatio || 1, lite ? 1.4 : 2, 1320 / (1.36 * WIDE * scale));
+    if (!g) return;
+    cv.className = 'crystal-light'; cv.setAttribute('aria-hidden', 'true');
+    /* 手机只分配能看见的装饰层。保留玻璃画布、标题坐标、星芒尺寸和采样密度。 */
+    var width = 1.36 * rect.width, inset = .18 * rect.width;
+    if (mobile && rect.left >= 0 && rect.right <= win.innerWidth) {
+      inset = Math.min(inset, rect.left);
+      width = inset + Math.min(1.18 * rect.width, win.innerWidth - rect.left);
+      cv.style.left = -inset + 'px'; cv.style.width = width + 'px';
+    }
+    cv.width = Math.ceil(width * dpr); cv.height = Math.ceil(1.6 * HIGH * scale * dpr);
+    var stars = colors.map(function (color) {
+      var c = doc.createElement('canvas'); c.width = c.height = 64;
+      var h = c.getContext('2d'), glow = h.createRadialGradient(32, 32, 0, 32, 32, 32);
+      glow.addColorStop(0, '#fff'); glow.addColorStop(.076, '#fff'); glow.addColorStop(.15, color);
+      glow.addColorStop(.34, color + '55'); glow.addColorStop(1, color + '00');
+      h.fillStyle = glow; h.fillRect(0, 0, 64, 64);
+      h.fillStyle = '#f2faff'; h.fill(new Path2D('M32 0L33 31L57 32L33 33L32 64L31 33L7 32L31 31Z'));
+      return c;
+    });
+    /* 星核先泛出彩晕，再抽出银白长芒。一次画好，多个落点共用。 */
+    var flares = colors.map(function (color, i) {
+      var c = doc.createElement('canvas'); c.width = c.height = 160;
+      var h = c.getContext('2d'); h.translate(80, 80);
+      var bloom = h.createRadialGradient(0, 0, 0, 0, 0, 78);
+      bloom.addColorStop(0, '#ffffff'); bloom.addColorStop(.06, '#ffffffee');
+      bloom.addColorStop(.15, color + 'ad'); bloom.addColorStop(.36, ['#447aff', '#a057ff', '#23caff', '#ff914b'][i] + '54');
+      bloom.addColorStop(1, color + '00');
+      h.fillStyle = bloom; h.fillRect(-80, -80, 160, 160);
+      h.rotate([-.16, .26, -.33, .08][i]);
+      var beam = h.createLinearGradient(0, 0, 80, 0);
+      beam.addColorStop(0, '#fff'); beam.addColorStop(.28, '#f5fcff'); beam.addColorStop(.66, color + 'bc'); beam.addColorStop(1, color + '00');
+      var blade = new Path2D('M0 -9Q4 -2 23 -1.6L80 0L23 1.6Q4 2 0 9Z');
+      h.fillStyle = beam;
+      for (var j = 0; j < 8; j++) {
+        h.save();
+        if (j % 2) h.scale(.41, .54);
+        else if (j % 4) h.scale(.76, .84);
+        h.fill(blade); h.restore(); h.rotate(Math.PI / 4);
+      }
+      return c;
+    });
+    var sparse = lite, interval = lite ? 32 : 15;
+    var tails = colors.map(function (color) {
+      var c = doc.createElement('canvas'); c.width = 128; c.height = 8;
+      var h = c.getContext('2d'), r = h.createLinearGradient(0, 0, 128, 0);
+      r.addColorStop(0, '#ffffffed'); r.addColorStop(.22, color + 'ab'); r.addColorStop(1, color + '00');
+      h.fillStyle = r; h.fill(new Path2D('M0 1L128 4L0 7Z'));
+      return c;
+    });
+    var sx = cv.width * scale / width, sy = cv.height / (1.6 * HIGH), ox = cv.width * inset / width, oy = cv.height * .3 / 1.6;
+    g.globalCompositeOperation = 'lighter';
+    /* 快亮慢收，亮度和星芒长度分开变化。 */
+    function sparkle(x, y, age, tint, diameter) {
+      if (age < -68 || age > 189) return;
+      var u = 1 - Math.abs(age) / (age < 0 ? 68 : 189), light = u * u;
+      var w = diameter * (.26 + .74 * u) / scale;
+      g.globalAlpha = light;
+      g.drawImage(flares[tint], x - w / 2, y - w / 2, w, w);
+    }
+    function draw(t) {
+      g.setTransform(sx, 0, 0, sy, ox, oy);
+      g.clearRect(-WIDE * .19, -HIGH * .31, WIDE * 1.38, HIGH * 1.62);
+      for (var i = 0; i < faces.length; i++) {
+        var b = faces[i], f = t - b.t;
+        if (f < -105 || f >= 195) continue;
+        g.globalAlpha = Math.min(1 + f / 105, 1 - f / 195) * .54;
+        g.fillStyle = g.strokeStyle = b.color; g.lineWidth = .65 / scale;
+        g.fill(b.path); g.stroke(b.path);
+      }
+      for (var j = 0; j < rays.length; j++) {
+        var r = rays[j], dt = r.t - t;
+        if (dt >= r.span) continue;
+        if (dt <= -245) {
+          /* 结晶后沿已落定的棱角错开回闪，最后一簇靠近坐标轴。 */
+          if (r.core || (!sparse && j % 5 === 0)) {
+            var echo = Math.min(1380, r.t + 328 + (j * 173 % 251));
+            sparkle(r.x, r.y, t - echo, (r.tint + 1) % 4, r.core ? 56 : 26);
+          }
+          continue;
+        }
+        var p = Math.max(0, dt / r.span), q = p * p * (1.55 - .55 * p), k = q * (1 - q) * r.bend;
+        var x = r.x + q * r.dx - k * r.dy, y = r.y + q * r.dy + k * r.dx;
+        var alpha = Math.min(1, 1 + dt / 245, (r.span - dt) / 108, (duration - t) / 160);
+        /* 光丝沿曲线切线收短，四芒星不跟着旋转。 */
+        if (dt > -93 && (!sparse || r.core || j % 2)) {
+          var slope = (1 - 2 * q) * r.bend, dx = r.dx - slope * r.dy, dy = r.dy + slope * r.dx;
+          var length = Math.sqrt(dx * dx + dy * dy), w = (r.core ? 2.45 : 1.85) / (scale * length);
+          g.setTransform(sx * dx, sy * dy, -sx * dy, sy * dx, ox + x * sx, oy + y * sy);
+          g.globalAlpha = alpha * .82 * Math.min(1, 1 + dt / 93);
+          g.drawImage(tails[r.tint], 0, -w * .5, (r.core ? .39 : .27) * (.42 + p), w);
+        }
+        g.setTransform(sx, 0, 0, sy, ox, oy);
+        var twinkle = Math.max(0, 1 - Math.abs(dt - 145 - (j * 47 % 160)) / 98);
+        var size = (16 + 19 * twinkle + 21 * Math.max(0, 1 - Math.abs(dt) / 112)) * r.size / scale;
+        g.globalAlpha = alpha * (.55 + .45 * Math.max(twinkle, 1 - p));
+        g.drawImage(stars[r.tint], x - size / 2, y - size / 2, size, size);
+        if (r.core || j % 3 === 0) sparkle(x, y, 8 - dt, r.tint, r.core ? (lite ? 69 : 94) : 37);
+        if (r.core) sparkle(x, y, 237 - dt, (r.tint + 2) % 4, lite ? 31 : 46);
+      }
+    }
+    var anim, raf, last = -100, events = ['resize', 'pagehide', 'scroll'];
+    function stop() {
+      cancelAnimationFrame(raf);
+      if (anim) anim.cancel();
+      cv.remove(); ttl.classList.remove('crystallizing');
+      events.forEach(function (e) { win.removeEventListener(e, finish); });
+      doc.removeEventListener('visibilitychange', finish);
+      if (motion.removeEventListener) motion.removeEventListener('change', finish);
+    }
+    function step() {
+      var t = anim.currentTime || 0;
+      if (t >= duration || anim.playState === 'finished' || anim.playState === 'idle') { finish(); return; }
+      try {
+        if (t - last >= interval) {
+          var before = performance.now();
+          if (!mobile || t > 135) draw(t);
+          last = t;
+          var ms = performance.now() - before;
+          if (ms > 32) { finish(); return; }
+          if (ms > 4) { sparse = true; interval = 32; }
+        }
+        raf = requestAnimationFrame(step);
+      } catch (e) { finish(); }
+    }
+    try {
+      anim = ttl.animate(keys, { duration: duration, fill: 'both' });
+      ttl.classList.add('crystallizing'); ttl.parentNode.appendChild(cv);
+      events.forEach(function (e) { win.addEventListener(e, finish, { passive: true }); });
+      doc.addEventListener('visibilitychange', finish);
+      if (motion.addEventListener) motion.addEventListener('change', finish);
+      raf = requestAnimationFrame(step);
+      return stop;
+    } catch (e) { stop(); }
+  }
+  win.MGGlass = { mount: mount, vector: vector, size: [WIDE, HIGH], gather: gather };
 })(window);

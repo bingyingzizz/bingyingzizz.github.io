@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.group-action)　·　[Chinese page (authoritative)](./def.group-action.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 A **left action** of a group $G$ on a set $X$ is a map $G\times X\to X$, written $(g,x)\mapsto g\cdot x$, such that for each $x\in X$ and all $g,h\in G$ we have
 $$e\cdot x=x,\qquad (gh)\cdot x=g\cdot(h\cdot x).$$
 

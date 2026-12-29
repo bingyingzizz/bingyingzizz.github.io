@@ -1,4 +1,4 @@
-# imp.mg4h1-finite-field-subfield · implication · draft translation
+# imp.mg4h1-finite-field-subfield · implication · reviewed translation
 
 thm.finite-field-cardinality + thm.finite-field-unique + thm.finite-field-existence + thm.poly-ufd ⇒ thm.finite-field-subfield
 

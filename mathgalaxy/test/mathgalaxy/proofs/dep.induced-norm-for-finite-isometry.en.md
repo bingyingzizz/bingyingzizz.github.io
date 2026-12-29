@@ -1,4 +1,4 @@
-# dep.induced-norm-for-finite-isometry · definition · draft translation
+# dep.induced-norm-for-finite-isometry · definition · reviewed translation
 
 def.induced-norm used by prop.finite-isometry
 

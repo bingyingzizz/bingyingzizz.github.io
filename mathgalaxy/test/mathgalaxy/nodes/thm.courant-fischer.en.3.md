@@ -7,7 +7,7 @@ Taking $k=1$ gives the maximum Rayleigh quotient; taking $k=n$ gives the minimum
 
 ## Incoming relations and proofs
 
-- [dep.subspace-for-courant-fischer](../proofs/dep.subspace-for-courant-fischer.en.md) · definition (draft)
+- [dep.subspace-for-courant-fischer](../proofs/dep.subspace-for-courant-fischer.en.md) · definition (reviewed)
 
 - [dep.eigenvalue-for-courant-fischer](../proofs/dep.eigenvalue-for-courant-fischer.en.md) · definition (draft)
 

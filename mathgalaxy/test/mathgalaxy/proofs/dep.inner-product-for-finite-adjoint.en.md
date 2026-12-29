@@ -1,4 +1,4 @@
-# dep.inner-product-for-finite-adjoint · definition · draft translation
+# dep.inner-product-for-finite-adjoint · definition · reviewed translation
 
 def.inner-product used by prop.finite-adjoint
 

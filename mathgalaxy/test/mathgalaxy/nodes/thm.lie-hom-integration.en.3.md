@@ -2,13 +2,13 @@
 English entry · root `../`
 [in graph](../#n=thm.lie-hom-integration)　·　[Chinese page (authoritative)](./thm.lie-hom-integration.md)
 
-- [dep.lieg-integration-smooth](../proofs/dep.lieg-integration-smooth.en.md) · definition (draft)
+- [dep.lieg-integration-smooth](../proofs/dep.lieg-integration-smooth.en.md) · definition (reviewed)
 
-- [dep.lieg-integration-algebra](../proofs/dep.lieg-integration-algebra.en.md) · definition (draft)
+- [dep.lieg-integration-algebra](../proofs/dep.lieg-integration-algebra.en.md) · definition (reviewed)
 
-- [dep.lieg-integration-simply](../proofs/dep.lieg-integration-simply.en.md) · definition (draft)
+- [dep.lieg-integration-simply](../proofs/dep.lieg-integration-simply.en.md) · definition (reviewed)
 
-- [dep.lieg-integration-differential](../proofs/dep.lieg-integration-differential.en.md) · definition (draft)
+- [dep.lieg-integration-differential](../proofs/dep.lieg-integration-differential.en.md) · definition (reviewed)
 
 - [imp.lieg-integration](../proofs/imp.lieg-integration.en.md) · implication (draft)
 

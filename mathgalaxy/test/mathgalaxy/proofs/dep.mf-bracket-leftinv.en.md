@@ -1,4 +1,4 @@
-# dep.mf-bracket-leftinv · definition · draft translation
+# dep.mf-bracket-leftinv · definition · reviewed translation
 
 def.lie-bracket used by prop.left-invariant-fields
 

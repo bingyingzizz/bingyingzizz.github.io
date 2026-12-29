@@ -1,4 +1,4 @@
-# imp.poly-quotient-crt · implication · draft translation
+# imp.poly-quotient-crt · implication · reviewed translation
 
 thm.crt-rings + thm.poly-ufd + prop.polynomial-bezout ⇒ cor.poly-quotient-crt
 

@@ -1,4 +1,4 @@
-# dep.nilpotent-group-for-central-series-test · definition · draft translation
+# dep.nilpotent-group-for-central-series-test · definition · reviewed translation
 
 def.nilpotent-group used by prop.central-series-test
 

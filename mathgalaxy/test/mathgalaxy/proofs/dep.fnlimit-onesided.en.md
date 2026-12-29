@@ -1,4 +1,4 @@
-# dep.fnlimit-onesided · definition · draft translation
+# dep.fnlimit-onesided · definition · reviewed translation
 
 def.function-limit used by def.function-limit-onesided
 

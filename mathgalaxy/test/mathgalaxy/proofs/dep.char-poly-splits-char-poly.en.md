@@ -1,4 +1,4 @@
-# dep.char-poly-splits-char-poly · definition · draft translation
+# dep.char-poly-splits-char-poly · definition · reviewed translation
 
 def.char-poly used by prop.char-poly-splits
 

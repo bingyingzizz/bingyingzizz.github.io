@@ -1,4 +1,4 @@
-# dep.cross-laws-cross · definition · draft translation
+# dep.cross-laws-cross · definition · reviewed translation
 
 def.cross-product used by prop.cross-product-laws
 

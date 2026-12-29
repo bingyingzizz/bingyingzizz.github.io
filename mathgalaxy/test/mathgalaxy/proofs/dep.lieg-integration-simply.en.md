@@ -1,4 +1,4 @@
-# dep.lieg-integration-simply · definition · draft translation
+# dep.lieg-integration-simply · definition · reviewed translation
 
 def.simply-connected used by thm.lie-hom-integration
 

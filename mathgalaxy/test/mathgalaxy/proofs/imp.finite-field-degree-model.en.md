@@ -1,4 +1,4 @@
-# imp.finite-field-degree-model · implication · draft translation
+# imp.finite-field-degree-model · implication · reviewed translation
 
 thm.finite-field-existence + thm.finite-field-subfield + thm.finite-field-cardinality + thm.finite-field-unique + thm.splitting-field-unique ⇒ prop.finite-field-degree-model
 

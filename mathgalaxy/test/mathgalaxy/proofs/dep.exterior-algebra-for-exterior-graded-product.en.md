@@ -1,4 +1,4 @@
-# dep.exterior-algebra-for-exterior-graded-product · definition · draft translation
+# dep.exterior-algebra-for-exterior-graded-product · definition · reviewed translation
 
 def.exterior-algebra used by prop.exterior-graded-product
 

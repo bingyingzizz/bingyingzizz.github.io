@@ -1,4 +1,4 @@
-# dep.lieg-subgroup-homeo · definition · draft translation
+# dep.lieg-subgroup-homeo · definition · reviewed translation
 
 def.homeomorphism used by def.lie-subgroup
 

@@ -1,4 +1,4 @@
-# imp.pid-elementary-divisor-form · implication · draft translation
+# imp.pid-elementary-divisor-form · implication · reviewed translation
 
 thm.pid-fg-module-structure + thm.pid-is-ufd + prop.comaximal-product-equals-intersection + thm.crt-rings ⇒ cor.pid-elementary-divisor-form
 

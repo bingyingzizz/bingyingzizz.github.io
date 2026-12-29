@@ -4,12 +4,12 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.polynomial-ring-domain-polynomial-ring](../proofs/dep.polynomial-ring-domain-polynomial-ring.en.md) · definition (draft)
+- [dep.polynomial-ring-domain-polynomial-ring](../proofs/dep.polynomial-ring-domain-polynomial-ring.en.md) · definition (reviewed)
 
-- [dep.polynomial-ring-domain-polynomial](../proofs/dep.polynomial-ring-domain-polynomial.en.md) · definition (draft)
+- [dep.polynomial-ring-domain-polynomial](../proofs/dep.polynomial-ring-domain-polynomial.en.md) · definition (reviewed)
 
-- [dep.polynomial-ring-domain-int-domain](../proofs/dep.polynomial-ring-domain-int-domain.en.md) · definition (draft)
+- [dep.polynomial-ring-domain-int-domain](../proofs/dep.polynomial-ring-domain-int-domain.en.md) · definition (reviewed)
 
-- [dep.polynomial-ring-domain-field](../proofs/dep.polynomial-ring-domain-field.en.md) · definition (draft)
+- [dep.polynomial-ring-domain-field](../proofs/dep.polynomial-ring-domain-field.en.md) · definition (reviewed)
 
 > continued in nodes/prop.polynomial-ring-domain.en.3.md

@@ -2,12 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.ck-complete)　·　[Chinese page (authoritative)](./thm.ck-complete.md)
 
-## Notes · **reviewed**
-When $K$ is a singleton, evaluation maps $C(K,E)$ isometrically onto $E$. Thus the Banach space hypothesis cannot be weakened to an arbitrary normed space.
-
 ## Incoming relations and proofs
 
-- [dep.fa-compact-to-ck-complete](../proofs/dep.fa-compact-to-ck-complete.en.md) · definition (draft)
+- [dep.fa-compact-to-ck-complete](../proofs/dep.fa-compact-to-ck-complete.en.md) · definition (reviewed)
 
 - [imp.fa-ck-banach](../proofs/imp.fa-ck-banach.en.md) · implication (draft)
 
@@ -15,4 +12,8 @@ When $K$ is a singleton, evaluation maps $C(K,E)$ isometrically onto $E$. Thus t
 
 - [def-link.fa-totbdd-ck](../proofs/def-link.fa-totbdd-ck.en.md) · definition (reviewed)
 
-> continued in nodes/thm.ck-complete.en.3.md
+- [dep.banach-ckcomplete](../proofs/dep.banach-ckcomplete.en.md) · definition (reviewed)
+
+
+Cite: `thm.ck-complete` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

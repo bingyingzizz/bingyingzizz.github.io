@@ -1,4 +1,4 @@
-# dep.finitely-generated-module-for-thm-pid-fg-module-structure · definition · draft translation
+# dep.finitely-generated-module-for-thm-pid-fg-module-structure · definition · reviewed translation
 
 def.finitely-generated-module used by thm.pid-fg-module-structure
 

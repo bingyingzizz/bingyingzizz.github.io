@@ -1,4 +1,4 @@
-# imp.orbit-stabilizer · implication · draft translation
+# imp.orbit-stabilizer · implication · reviewed translation
 
 prop.stabilizer-subgroup + prop.orbit-coset-bijection + thm.lagrange ⇒ thm.orbit-stabilizer
 

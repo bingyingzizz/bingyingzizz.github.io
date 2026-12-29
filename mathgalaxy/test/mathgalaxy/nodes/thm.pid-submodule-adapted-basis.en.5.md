@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.pid-submodule-adapted-basis)　·　[Chinese page (authoritative)](./thm.pid-submodule-adapted-basis.md)
 
-- [def-link.principal-ideal-pid-submodule-adapted-basis](../proofs/def-link.principal-ideal-pid-submodule-adapted-basis.en.md) · definition (draft)
+- [def-link.principal-ideal-pid-submodule-adapted-basis](../proofs/def-link.principal-ideal-pid-submodule-adapted-basis.en.md) · definition (reviewed)
 
-- [def-link.int-domain-pid-submodule-adapted-basis](../proofs/def-link.int-domain-pid-submodule-adapted-basis.en.md) · definition (draft)
+- [def-link.int-domain-pid-submodule-adapted-basis](../proofs/def-link.int-domain-pid-submodule-adapted-basis.en.md) · definition (reviewed)
 
 - [imp.pid-submodule-adapted-basis](../proofs/imp.pid-submodule-adapted-basis.en.md) · implication (draft)
 

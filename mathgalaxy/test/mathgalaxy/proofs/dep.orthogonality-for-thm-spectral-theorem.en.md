@@ -1,4 +1,4 @@
-# dep.orthogonality-for-thm-spectral-theorem · definition · draft translation
+# dep.orthogonality-for-thm-spectral-theorem · definition · reviewed translation
 
 def.orthonormal-basis-algebraic used by thm.spectral-theorem
 

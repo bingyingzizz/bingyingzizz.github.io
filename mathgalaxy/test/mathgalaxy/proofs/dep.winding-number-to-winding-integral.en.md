@@ -1,4 +1,4 @@
-# dep.winding-number-to-winding-integral · definition · draft translation
+# dep.winding-number-to-winding-integral · definition · reviewed translation
 
 def.winding-number used by prop.winding-integral
 

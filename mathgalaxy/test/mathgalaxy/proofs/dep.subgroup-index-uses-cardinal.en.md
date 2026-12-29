@@ -1,4 +1,4 @@
-# dep.subgroup-index-uses-cardinal · definition · draft translation
+# dep.subgroup-index-uses-cardinal · definition · reviewed translation
 
 def.cardinal used by def.subgroup-index
 

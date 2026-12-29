@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.section-measurable)　·　[Chinese page (authoritative)](./prop.section-measurable.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $(X,\mathcal M)$, $(Y,\mathcal N)$ and $(S,\mathcal S)$ be measurable spaces.
 
 **(a)** If $E\in\mathcal M\otimes\mathcal N$, then for every $x\in X$, $E_x\in\mathcal N$, and for every $y\in Y$, $E^y\in\mathcal M$.

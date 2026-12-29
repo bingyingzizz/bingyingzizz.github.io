@@ -1,4 +1,4 @@
-# dep.tu-altform-form · definition · draft translation
+# dep.tu-altform-form · definition · reviewed translation
 
 def.alternating-form used by def.differential-form
 

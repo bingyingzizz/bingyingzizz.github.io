@@ -9,7 +9,7 @@ For characteristic constraints, construction of equalizers and examples of nonex
 
 - [dep.fields-hom](../proofs/dep.fields-hom.en.md) · definition (reviewed)
 
-- [atlas.dep.category-field](../proofs/atlas.dep.category-field.en.md) · definition (draft)
+- [atlas.dep.category-field](../proofs/atlas.dep.category-field.en.md) · definition (reviewed)
 
 - [atlas.dep.field-fieldcat](../proofs/atlas.dep.field-fieldcat.en.md) · definition (reviewed)
 

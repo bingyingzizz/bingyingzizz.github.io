@@ -1,4 +1,4 @@
-# dep.tu-curve-arclength · definition · draft translation
+# dep.tu-curve-arclength · definition · reviewed translation
 
 def.regular-curve used by def.arc-length
 

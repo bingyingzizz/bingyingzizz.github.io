@@ -1,4 +1,4 @@
-# def-link.thm.egorov-ae · definition · draft translation
+# def-link.thm.egorov-ae · definition · reviewed translation
 
 def.ae-convergence used by thm.egorov
 

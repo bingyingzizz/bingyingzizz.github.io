@@ -1,4 +1,4 @@
-# dep.holomorphic-to-single-valued-branch · definition · draft translation
+# dep.holomorphic-to-single-valued-branch · definition · reviewed translation
 
 def.holomorphic used by prop.single-valued-branch
 

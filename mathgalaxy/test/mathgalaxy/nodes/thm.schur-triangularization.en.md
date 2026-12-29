@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.schur-triangularization)　·　[Chinese page (authoritative)](./thm.schur-triangularization.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 38 · theorem · cluster Inner Product Spaces and Orthogonality (`algebra.inner`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $A \in M_{n}(\mathbb{C})$. Then there exists a **unitary matrix** $U$ such that
 
 $$U^{\dagger}AU = T ,$$

@@ -1,4 +1,4 @@
-# dep.mf-smooth-map-liegroup · definition · draft translation
+# dep.mf-smooth-map-liegroup · definition · reviewed translation
 
 def.smooth-map used by def.lie-group
 

@@ -9,6 +9,6 @@ In $\mathbf{Set}$ and $\mathbf{Ab}$ every morphism is strict. In $\mathbf{Top}$,
 
 - [imp.strict-morphism-examples](../proofs/imp.strict-morphism-examples.en.md) · implication (draft)
 
-- [dep.strict-morphism-to-strict-morphism-examples](../proofs/dep.strict-morphism-to-strict-morphism-examples.en.md) · definition (draft)
+- [dep.strict-morphism-to-strict-morphism-examples](../proofs/dep.strict-morphism-to-strict-morphism-examples.en.md) · definition (reviewed)
 
 > continued in nodes/prop.strict-morphism-examples.en.3.md

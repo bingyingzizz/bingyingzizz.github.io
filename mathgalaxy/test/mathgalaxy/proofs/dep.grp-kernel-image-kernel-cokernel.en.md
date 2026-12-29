@@ -1,4 +1,4 @@
-# dep.grp-kernel-image-kernel-cokernel · definition · draft translation
+# dep.grp-kernel-image-kernel-cokernel · definition · reviewed translation
 
 def.kernel-cokernel used by prop.grp-kernel-image
 

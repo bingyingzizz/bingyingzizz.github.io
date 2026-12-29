@@ -1,4 +1,4 @@
-# dep.orthogonality-for-cor-spectral-normal · definition · draft translation
+# dep.orthogonality-for-cor-spectral-normal · definition · reviewed translation
 
 def.orthonormal-basis-algebraic used by cor.spectral-normal
 

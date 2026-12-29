@@ -1,4 +1,4 @@
-# dep.de-rham-complex-to-chern-class-line-bundle · definition · draft translation
+# dep.de-rham-complex-to-chern-class-line-bundle · definition · reviewed translation
 
 def.de-rham-complex used by prop.chern-class-line-bundle
 

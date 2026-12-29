@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.maurer-cartan)　·　[Chinese page (authoritative)](./thm.maurer-cartan.md)
 
-- [dep.mf2-bracket-maurercartan](../proofs/dep.mf2-bracket-maurercartan.en.md) · definition (draft)
+- [dep.mf2-bracket-maurercartan](../proofs/dep.mf2-bracket-maurercartan.en.md) · definition (reviewed)
 
-- [dep.lieg-group-mc](../proofs/dep.lieg-group-mc.en.md) · definition (draft)
+- [dep.lieg-group-mc](../proofs/dep.lieg-group-mc.en.md) · definition (reviewed)
 
 - [dep.lieg-field-mc](../proofs/dep.lieg-field-mc.en.md) · definition (draft)
 

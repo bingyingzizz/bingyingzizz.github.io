@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.representable)　·　[Chinese page (authoritative)](./def.representable.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\mathcal C$ be locally small and $F : \mathcal{C} \to \mathbf{Set}$ a functor.
 
 **(1) Universal element.** An object $X \in \mathcal{C}$ together with an element $s \in F(X)$ is called **universal** for $F$ if

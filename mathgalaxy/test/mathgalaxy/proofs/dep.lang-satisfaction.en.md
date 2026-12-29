@@ -1,4 +1,4 @@
-# dep.lang-satisfaction · definition · draft translation
+# dep.lang-satisfaction · definition · reviewed translation
 
 def.first-order-language used by def.satisfaction
 

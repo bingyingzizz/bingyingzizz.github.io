@@ -7,6 +7,6 @@ The symmetric algebra is a commutative algebra; see `prop.symmetric-algebra-comp
 
 ## Incoming relations and proofs
 
-- [dep.ml14-module-to-symmetric-algebra-module](../proofs/dep.ml14-module-to-symmetric-algebra-module.en.md) · definition (draft)
+- [dep.ml14-module-to-symmetric-algebra-module](../proofs/dep.ml14-module-to-symmetric-algebra-module.en.md) · definition (reviewed)
 
 > continued in nodes/def.symmetric-algebra-module.en.4.md

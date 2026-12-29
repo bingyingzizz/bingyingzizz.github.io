@@ -1,4 +1,4 @@
-# imp.orbit-stabilizer · implication · draft translation
+# imp.orbit-stabilizer · implication · reviewed translation
 
 $$\bigl| \operatorname{Orb}(x) \bigr| = [G : \operatorname{Stab}(x)] = \frac{|G|}{|\operatorname{Stab}(x)|}$$
 

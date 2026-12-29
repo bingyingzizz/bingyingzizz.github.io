@@ -1,4 +1,4 @@
-# imp.three-cycles · implication · draft translation
+# imp.three-cycles · implication · reviewed translation
 
 prop.permutation-sign + prop.permutation-cycles ⇒ prop.three-cycles
 

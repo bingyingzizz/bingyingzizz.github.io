@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.finite-field-existence)　·　[Chinese page (authoritative)](./thm.finite-field-existence.md)
 
-- [dep.prime-for-finite-field-existence](../proofs/dep.prime-for-finite-field-existence.en.md) · definition (draft)
+- [dep.prime-for-finite-field-existence](../proofs/dep.prime-for-finite-field-existence.en.md) · definition (reviewed)
 
-- [imp.mg4h1-finite-field-existence](../proofs/imp.mg4h1-finite-field-existence.en.md) · implication (draft)
+- [imp.mg4h1-finite-field-existence](../proofs/imp.mg4h1-finite-field-existence.en.md) · implication (reviewed)
 
 - [dep.finite-field-construction](../proofs/dep.finite-field-construction.en.md) · definition (reviewed)
 

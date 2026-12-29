@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.filtered-finite-colimits)　·　[Chinese page (authoritative)](./prop.filtered-finite-colimits.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Assuming only finite coproducts and small filtered colimits gives all small coproducts. General colimits additionally require coequalizers of parallel morphisms between two coproducts, so the finite-colimit hypothesis cannot be weakened to finite coproducts alone.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# imp.symmetric-group-order · implication · draft translation
+# imp.symmetric-group-order · implication · reviewed translation
 
 def.permutation-group + def.factorial ⇒ prop.symmetric-group-order
 

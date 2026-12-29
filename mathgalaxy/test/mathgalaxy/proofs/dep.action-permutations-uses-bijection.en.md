@@ -1,4 +1,4 @@
-# dep.action-permutations-uses-bijection · definition · draft translation
+# dep.action-permutations-uses-bijection · definition · reviewed translation
 
 def.bijection used by prop.action-permutations
 

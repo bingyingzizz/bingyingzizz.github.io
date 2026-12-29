@@ -1,4 +1,4 @@
-# dep.mf3-prin-fb · definition · draft translation
+# dep.mf3-prin-fb · definition · reviewed translation
 
 def.fiber-bundle used by def.principal-bundle
 

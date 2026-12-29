@@ -4,13 +4,13 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.sylow-containment-uses-orbit](../proofs/dep.sylow-containment-uses-orbit.en.md) · definition (draft)
+- [dep.sylow-containment-uses-orbit](../proofs/dep.sylow-containment-uses-orbit.en.md) · definition (reviewed)
 
-- [imp.sylow-containment](../proofs/imp.sylow-containment.en.md) · implication (draft)
+- [imp.sylow-containment](../proofs/imp.sylow-containment.en.md) · implication (reviewed)
 
-- [dep.p-group-for-sylow-containment](../proofs/dep.p-group-for-sylow-containment.en.md) · definition (draft)
+- [dep.p-group-for-sylow-containment](../proofs/dep.p-group-for-sylow-containment.en.md) · definition (reviewed)
 
-- [dep.sylow-subgroup-for-sylow-containment](../proofs/dep.sylow-subgroup-for-sylow-containment.en.md) · definition (draft)
+- [dep.sylow-subgroup-for-sylow-containment](../proofs/dep.sylow-subgroup-for-sylow-containment.en.md) · definition (reviewed)
 
 
 Cite: `prop.sylow-containment` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

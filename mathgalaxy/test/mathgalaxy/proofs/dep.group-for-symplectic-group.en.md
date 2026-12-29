@@ -1,4 +1,4 @@
-# dep.group-for-symplectic-group · definition · draft translation
+# dep.group-for-symplectic-group · definition · reviewed translation
 
 def.group used by prop.symplectic-group
 

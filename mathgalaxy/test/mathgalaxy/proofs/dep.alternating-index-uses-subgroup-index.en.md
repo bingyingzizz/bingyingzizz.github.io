@@ -1,4 +1,4 @@
-# dep.alternating-index-uses-subgroup-index · definition · draft translation
+# dep.alternating-index-uses-subgroup-index · definition · reviewed translation
 
 def.subgroup-index used by prop.alternating-index
 

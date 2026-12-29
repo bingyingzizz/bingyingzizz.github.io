@@ -1,4 +1,4 @@
-# dep.maximal-ideal-for-poly-quotient-field-iff-irreducible · definition · draft translation
+# dep.maximal-ideal-for-poly-quotient-field-iff-irreducible · definition · reviewed translation
 
 def.maximal-ideal used by prop.poly-quotient-field-iff-irreducible
 

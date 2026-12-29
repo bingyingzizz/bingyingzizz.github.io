@@ -2,13 +2,13 @@
 English entry · root `../`
 [in graph](../#n=prop.lie-inverse-smooth)　·　[Chinese page (authoritative)](./prop.lie-inverse-smooth.md)
 
-- [dep.lie-inverse-group](../proofs/dep.lie-inverse-group.en.md) · definition (draft)
+- [dep.lie-inverse-group](../proofs/dep.lie-inverse-group.en.md) · definition (reviewed)
 
-- [dep.lie-inverse-smooth](../proofs/dep.lie-inverse-smooth.en.md) · definition (draft)
+- [dep.lie-inverse-smooth](../proofs/dep.lie-inverse-smooth.en.md) · definition (reviewed)
 
-- [dep.lie-inverse-lie](../proofs/dep.lie-inverse-lie.en.md) · definition (draft)
+- [dep.lie-inverse-lie](../proofs/dep.lie-inverse-lie.en.md) · definition (reviewed)
 
-- [dep.lie-inverse-manifold](../proofs/dep.lie-inverse-manifold.en.md) · definition (draft)
+- [dep.lie-inverse-manifold](../proofs/dep.lie-inverse-manifold.en.md) · definition (reviewed)
 
 - [imp.lie-inverse-smooth](../proofs/imp.lie-inverse-smooth.en.md) · implication (draft)
 

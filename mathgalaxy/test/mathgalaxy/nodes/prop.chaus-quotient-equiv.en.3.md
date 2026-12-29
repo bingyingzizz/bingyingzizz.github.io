@@ -10,6 +10,6 @@ A continuous surjection need not have a continuous section, for example the doub
 
 - [dep.chaus-quotient-equiv-uses-epi](../proofs/dep.chaus-quotient-equiv-uses-epi.en.md) · definition (draft)
 
-- [def-link.chausquot-chaus](../proofs/def-link.chausquot-chaus.en.md) · definition (draft)
+- [def-link.chausquot-chaus](../proofs/def-link.chausquot-chaus.en.md) · definition (reviewed)
 
 > continued in nodes/prop.chaus-quotient-equiv.en.4.md

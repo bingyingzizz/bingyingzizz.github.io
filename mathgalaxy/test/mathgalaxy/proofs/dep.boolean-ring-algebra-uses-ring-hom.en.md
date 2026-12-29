@@ -1,4 +1,4 @@
-# dep.boolean-ring-algebra-uses-ring-hom · definition · draft translation
+# dep.boolean-ring-algebra-uses-ring-hom · definition · reviewed translation
 
 def.ring-hom used by prop.boolean-ring-algebra
 

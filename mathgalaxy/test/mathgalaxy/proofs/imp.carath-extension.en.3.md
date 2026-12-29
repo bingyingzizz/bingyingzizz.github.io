@@ -1,4 +1,4 @@
-# imp.carath-extension · implication · draft translation
+# imp.carath-extension · implication · reviewed translation
 
 $$\mu^*(T\cap A)+\mu^*(T\setminus A)\le\sum_j(\mu_0(E_j\cap A)+\mu_0(E_j\setminus A))=\sum_j\mu_0(E_j).$$
 

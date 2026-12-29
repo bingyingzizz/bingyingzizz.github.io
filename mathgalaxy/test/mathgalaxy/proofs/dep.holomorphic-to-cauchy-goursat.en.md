@@ -1,4 +1,4 @@
-# dep.holomorphic-to-cauchy-goursat · definition · draft translation
+# dep.holomorphic-to-cauchy-goursat · definition · reviewed translation
 
 def.holomorphic used by thm.cauchy-goursat
 

@@ -1,4 +1,4 @@
-# dep.similarity-for-def-diagonalizable · definition · draft translation
+# dep.similarity-for-def-diagonalizable · definition · reviewed translation
 
 def.similarity used by def.diagonalizable
 

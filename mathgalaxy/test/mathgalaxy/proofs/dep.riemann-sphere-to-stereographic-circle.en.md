@@ -1,4 +1,4 @@
-# dep.riemann-sphere-to-stereographic-circle · definition · draft translation
+# dep.riemann-sphere-to-stereographic-circle · definition · reviewed translation
 
 def.riemann-sphere used by prop.stereographic-circle
 

@@ -1,4 +1,4 @@
-# dep.invariant-factor-for-operator-presentation · definition · draft translation
+# dep.invariant-factor-for-operator-presentation · definition · reviewed translation
 
 def.invariant-factor used by prop.operator-presentation
 

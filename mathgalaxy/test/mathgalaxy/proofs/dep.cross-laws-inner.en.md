@@ -1,4 +1,4 @@
-# dep.cross-laws-inner · definition · draft translation
+# dep.cross-laws-inner · definition · reviewed translation
 
 def.inner-product used by prop.cross-product-laws
 

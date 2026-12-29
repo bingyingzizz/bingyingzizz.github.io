@@ -1,4 +1,4 @@
-# dep.orthogonality-for-orthonormal-coordinates · definition · draft translation
+# dep.orthogonality-for-orthonormal-coordinates · definition · reviewed translation
 
 def.orthonormal-family used by prop.orthonormal-coordinates
 

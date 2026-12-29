@@ -1,4 +1,4 @@
-# imp.monic-ideal-generator · implication · draft translation
+# imp.monic-ideal-generator · implication · reviewed translation
 
 thm.division-algorithm + prop.polynomial-ring-domain + def.ideal ⇒ prop.monic-ideal-generator
 

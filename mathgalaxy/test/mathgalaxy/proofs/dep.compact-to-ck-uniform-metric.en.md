@@ -1,4 +1,4 @@
-# dep.compact-to-ck-uniform-metric · definition · draft translation
+# dep.compact-to-ck-uniform-metric · definition · reviewed translation
 
 def.compact used by prop.ck-uniform-metric
 

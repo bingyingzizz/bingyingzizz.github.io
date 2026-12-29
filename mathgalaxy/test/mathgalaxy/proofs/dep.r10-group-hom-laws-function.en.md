@@ -1,4 +1,4 @@
-# dep.r10-group-hom-laws-function · definition · draft translation
+# dep.r10-group-hom-laws-function · definition · reviewed translation
 
 def.function used by prop.group-hom-laws
 

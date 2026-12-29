@@ -6,8 +6,8 @@ The singular values of a square matrix are not generally the absolute values of 
 
 ## Incoming relations and proofs
 
-- [dep.conjugate-transpose-for-singular-value](../proofs/dep.conjugate-transpose-for-singular-value.en.md) · definition (draft)
+- [dep.conjugate-transpose-for-singular-value](../proofs/dep.conjugate-transpose-for-singular-value.en.md) · definition (reviewed)
 
-- [dep.positive-definite-matrix-for-singular-value](../proofs/dep.positive-definite-matrix-for-singular-value.en.md) · definition (draft)
+- [dep.positive-definite-matrix-for-singular-value](../proofs/dep.positive-definite-matrix-for-singular-value.en.md) · definition (reviewed)
 
 > continued in nodes/def.singular-value.en.5.md

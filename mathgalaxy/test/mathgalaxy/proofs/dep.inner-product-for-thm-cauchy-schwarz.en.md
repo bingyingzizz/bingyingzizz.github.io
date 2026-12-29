@@ -1,4 +1,4 @@
-# dep.inner-product-for-thm-cauchy-schwarz · definition · draft translation
+# dep.inner-product-for-thm-cauchy-schwarz · definition · reviewed translation
 
 def.inner-product used by thm.cauchy-schwarz
 

@@ -1,4 +1,4 @@
-# dep.ff114-14 · definition · draft translation
+# dep.ff114-14 · definition · reviewed translation
 
 def.field-extension used by thm.finite-field-irreducible-existence
 

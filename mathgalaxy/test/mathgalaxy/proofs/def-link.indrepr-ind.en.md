@@ -1,4 +1,4 @@
-# def-link.indrepr-ind · definition · draft translation
+# def-link.indrepr-ind · definition · reviewed translation
 
 def.ind-object used by prop.ind-representable-iff-left-exact
 

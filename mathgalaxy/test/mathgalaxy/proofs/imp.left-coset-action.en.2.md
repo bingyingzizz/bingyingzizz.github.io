@@ -1,4 +1,4 @@
-# imp.left-coset-action · implication · draft translation
+# imp.left-coset-action · implication · reviewed translation
 
 By the definition of the stabilizer, $g$ fixes $H$ if and only if $gH=H$. This is equivalent to $g\in H$, since $g=ge\in gH$ and left multiplication by an element of $H$ maps $H$ bijectively onto itself. By the conjugacy formula for stabilizers on the same orbit, the stabilizer of $a\cdot H$ is $aHa^{-1}$. Requiring every element of $K$ to lie in this stabilizer gives precisely the stated inclusion.
 

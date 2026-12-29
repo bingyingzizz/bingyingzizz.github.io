@@ -1,4 +1,4 @@
-# dep.ae-convergence-modes · definition · draft translation
+# dep.ae-convergence-modes · definition · reviewed translation
 
 def.ae-convergence used by def.convergence-modes
 

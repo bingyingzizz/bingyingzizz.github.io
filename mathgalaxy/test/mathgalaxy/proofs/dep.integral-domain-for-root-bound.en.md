@@ -1,4 +1,4 @@
-# dep.integral-domain-for-root-bound · definition · draft translation
+# dep.integral-domain-for-root-bound · definition · reviewed translation
 
 def.int-domain used by prop.root-bound
 

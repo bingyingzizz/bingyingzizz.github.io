@@ -1,4 +1,4 @@
-# dep.exp-function-to-circle-exponential-orthogonality · definition · draft translation
+# dep.exp-function-to-circle-exponential-orthogonality · definition · reviewed translation
 
 def.exp-function used by prop.circle-exponential-orthogonality
 

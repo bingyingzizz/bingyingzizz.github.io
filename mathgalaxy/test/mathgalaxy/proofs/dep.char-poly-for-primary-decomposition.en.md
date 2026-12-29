@@ -1,4 +1,4 @@
-# dep.char-poly-for-primary-decomposition · definition · draft translation
+# dep.char-poly-for-primary-decomposition · definition · reviewed translation
 
 def.char-poly used by thm.primary-decomposition
 

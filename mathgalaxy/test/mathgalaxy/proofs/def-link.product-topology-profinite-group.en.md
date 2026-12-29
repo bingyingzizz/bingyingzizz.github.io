@@ -1,4 +1,4 @@
-# def-link.product-topology-profinite-group · definition · draft translation
+# def-link.product-topology-profinite-group · definition · reviewed translation
 
 def.product-topology used by def.profinite-group
 

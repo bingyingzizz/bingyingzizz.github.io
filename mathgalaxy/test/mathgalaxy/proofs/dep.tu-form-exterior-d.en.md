@@ -1,4 +1,4 @@
-# dep.tu-form-exterior-d · definition · draft translation
+# dep.tu-form-exterior-d · definition · reviewed translation
 
 def.differential-form used by def.exterior-derivative
 

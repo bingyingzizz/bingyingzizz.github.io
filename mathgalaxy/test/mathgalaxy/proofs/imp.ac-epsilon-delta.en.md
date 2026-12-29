@@ -1,4 +1,4 @@
-# imp.ac-epsilon-delta · implication · draft translation
+# imp.ac-epsilon-delta · implication · reviewed translation
 
 def.absolute-continuity + prop.ac-and-variations + prop.signed-finiteness + prop.total-variation-basics + prop.measure-basic ⇒ thm.ac-epsilon-delta
 

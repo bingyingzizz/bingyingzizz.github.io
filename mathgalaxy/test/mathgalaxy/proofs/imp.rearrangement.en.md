@@ -1,4 +1,4 @@
-# imp.rearrangement · implication · draft translation
+# imp.rearrangement · implication · reviewed translation
 
 def.series + def.absolute-convergence + thm.absolute-implies-convergent + prop.complex-triangle ⇒ thm.rearrangement
 

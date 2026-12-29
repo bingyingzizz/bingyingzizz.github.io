@@ -1,4 +1,4 @@
-# dep.euler-phi-for-order-of-power · definition · draft translation
+# dep.euler-phi-for-order-of-power · definition · reviewed translation
 
 def.euler-phi used by prop.order-of-power
 

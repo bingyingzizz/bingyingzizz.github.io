@@ -1,4 +1,4 @@
-# dep.left-coset-action-uses-subgroup · definition · draft translation
+# dep.left-coset-action-uses-subgroup · definition · reviewed translation
 
 def.subgroup used by lem.left-coset-action
 

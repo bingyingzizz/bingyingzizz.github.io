@@ -1,4 +1,4 @@
-# dep.p-group-for-sylow-containment · definition · draft translation
+# dep.p-group-for-sylow-containment · definition · reviewed translation
 
 def.p-group used by prop.sylow-containment
 

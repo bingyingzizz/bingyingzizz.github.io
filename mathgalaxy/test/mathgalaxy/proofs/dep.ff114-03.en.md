@@ -1,4 +1,4 @@
-# dep.ff114-03 · definition · draft translation
+# dep.ff114-03 · definition · reviewed translation
 
 def.galois-extension used by thm.finite-field-galois
 

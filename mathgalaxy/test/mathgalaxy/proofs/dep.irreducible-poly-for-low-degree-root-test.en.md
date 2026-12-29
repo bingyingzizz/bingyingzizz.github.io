@@ -1,4 +1,4 @@
-# dep.irreducible-poly-for-low-degree-root-test · definition · draft translation
+# dep.irreducible-poly-for-low-degree-root-test · definition · reviewed translation
 
 def.irreducible-poly used by prop.low-degree-root-test
 

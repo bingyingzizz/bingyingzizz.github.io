@@ -1,4 +1,4 @@
-# dep.lieg-field-group · definition · draft translation
+# dep.lieg-field-group · definition · reviewed translation
 
 def.lie-group used by def.left-invariant-field
 

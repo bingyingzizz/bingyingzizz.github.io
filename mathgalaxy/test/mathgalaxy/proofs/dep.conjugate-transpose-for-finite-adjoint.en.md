@@ -1,4 +1,4 @@
-# dep.conjugate-transpose-for-finite-adjoint · definition · draft translation
+# dep.conjugate-transpose-for-finite-adjoint · definition · reviewed translation
 
 def.conjugate-transpose used by prop.finite-adjoint
 

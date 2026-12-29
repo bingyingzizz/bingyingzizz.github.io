@@ -1,4 +1,4 @@
-# imp.central-series-test · implication · draft translation
+# imp.central-series-test · implication · reviewed translation
 
 thm.subgroup-correspondence + prop.centralizer-subgroup + prop.generated-subgroup + def.nilpotent-group + prop.quotient-group-construction ⇒ prop.central-series-test
 

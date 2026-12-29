@@ -3,7 +3,7 @@ English entry · root `../`
 [in graph](../#n=thm.monotone-class)　·　[Chinese page (authoritative)](./thm.monotone-class.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: abstract draft · statement reviewed · notes draft · name derived
+> fields: abstract draft · statement reviewed · notes reviewed · name derived
 
 layer 5 · theorem · cluster Families of Sets and Sigma-Algebras (`analysis.setclass`) · Functions of a Real Variable / Mathematical Analysis
 

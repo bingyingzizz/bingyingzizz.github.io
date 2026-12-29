@@ -2,14 +2,13 @@
 English entry · root `../`
 [in graph](../#n=prop.hamilton-flow)　·　[Chinese page (authoritative)](./prop.hamilton-flow.md)
 
-- [dep.hamilton-flow-hamiltonian-vector-field](../proofs/dep.hamilton-flow-hamiltonian-vector-field.en.md) · definition (draft)
+## Notes · **draft**
+For example, on $\mathbb R^2/\mathbb Z^2$ take $\omega=\mathrm dx\wedge\mathrm dy$. Then $\iota_{\partial_y}\omega=-\mathrm dx$ is closed, but its integral along the positively oriented horizontal coordinate loop equals $-1$, so it is not exact.
 
-- [dep.hamilton-flow-symplectic-manifold](../proofs/dep.hamilton-flow-symplectic-manifold.en.md) · definition (draft)
+## Incoming relations and proofs
 
-- [dep.hamilton-flow-flow](../proofs/dep.hamilton-flow-flow.en.md) · definition (draft)
+- [dep.rework30-factorial-hamilton-flow](../proofs/dep.rework30-factorial-hamilton-flow.en.md) · definition (draft)
 
-- [dep.hamilton-flow-exact-form](../proofs/dep.hamilton-flow-exact-form.en.md) · definition (draft)
-
-- [dep.hamilton-flow-interior-product](../proofs/dep.hamilton-flow-interior-product.en.md) · definition (draft)
+- [dep.pullback-form-manifold-to-hamilton-flow](../proofs/dep.pullback-form-manifold-to-hamilton-flow.en.md) · definition (reviewed)
 
 > continued in nodes/prop.hamilton-flow.en.5.md

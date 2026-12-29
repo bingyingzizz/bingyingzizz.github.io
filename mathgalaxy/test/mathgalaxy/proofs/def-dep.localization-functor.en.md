@@ -1,4 +1,4 @@
-# def-dep.localization-functor · definition · draft translation
+# def-dep.localization-functor · definition · reviewed translation
 
 def.functor used by def.localization
 

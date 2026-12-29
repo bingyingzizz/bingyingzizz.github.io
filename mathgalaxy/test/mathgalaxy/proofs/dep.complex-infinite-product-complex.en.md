@@ -1,4 +1,4 @@
-# dep.complex-infinite-product-complex · definition · draft translation
+# dep.complex-infinite-product-complex · definition · reviewed translation
 
 def.complex used by def.infinite-product-complex
 

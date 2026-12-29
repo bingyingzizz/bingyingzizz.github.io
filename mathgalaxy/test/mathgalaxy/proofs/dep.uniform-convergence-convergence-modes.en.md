@@ -1,4 +1,4 @@
-# dep.uniform-convergence-convergence-modes · definition · draft translation
+# dep.uniform-convergence-convergence-modes · definition · reviewed translation
 
 def.uniform-convergence used by def.convergence-modes
 

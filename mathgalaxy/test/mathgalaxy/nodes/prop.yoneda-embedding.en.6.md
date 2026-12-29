@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.preserves-limit-to-yoneda-embedding](../proofs/dep.preserves-limit-to-yoneda-embedding.en.md) · definition (draft)
 
-- [dep.presheaf-cat-yoneda-embedding](../proofs/dep.presheaf-cat-yoneda-embedding.en.md) · definition (draft)
+- [dep.presheaf-cat-yoneda-embedding](../proofs/dep.presheaf-cat-yoneda-embedding.en.md) · definition (reviewed)
 
-- [dep.representable-yoneda-embedding](../proofs/dep.representable-yoneda-embedding.en.md) · definition (draft)
+- [dep.representable-yoneda-embedding](../proofs/dep.representable-yoneda-embedding.en.md) · definition (reviewed)
 
 - [imp.yoneda-embedding](../proofs/imp.yoneda-embedding.en.md) · implication (draft)
 

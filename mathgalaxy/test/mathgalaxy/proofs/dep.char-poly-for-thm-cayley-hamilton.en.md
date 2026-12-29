@@ -1,4 +1,4 @@
-# dep.char-poly-for-thm-cayley-hamilton · definition · draft translation
+# dep.char-poly-for-thm-cayley-hamilton · definition · reviewed translation
 
 def.char-poly used by thm.cayley-hamilton
 

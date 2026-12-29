@@ -1,4 +1,4 @@
-# imp.projection-formula · implication · draft translation
+# imp.projection-formula · implication · reviewed translation
 
 prop.orthogonal-splitting + prop.orthonormal-coordinates + prop.inner-pythagoras ⇒ thm.projection-formula
 

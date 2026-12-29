@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.hamiltonian-vector-field)　·　[Chinese page (authoritative)](./def.hamiltonian-vector-field.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 34 · definition · cluster Symplectic Manifolds and Hamiltonian Mechanics (`diffgeom.symplectic`) · Differential Geometry
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $(M, \omega)$ be a symplectic manifold and let $H \in C^{\infty}(M)$. If a vector field $X_H$ satisfies
 
 $$\iota_{X_{H}}\omega = +dH ,$$

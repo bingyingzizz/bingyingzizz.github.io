@@ -11,6 +11,6 @@ Let $L/K$ be a field extension. When $A\in M_n(K)$ is viewed as a matrix over $L
 
 ## Incoming relations and proofs
 
-- [imp.minimal-scalar-extension](../proofs/imp.minimal-scalar-extension.en.md) · implication (draft)
+- [imp.minimal-scalar-extension](../proofs/imp.minimal-scalar-extension.en.md) · implication (reviewed)
 
 > continued in nodes/prop.minimal-scalar-extension.en.2.md

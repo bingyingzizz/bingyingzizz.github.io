@@ -1,4 +1,4 @@
-# dep.ff114-17 · definition · draft translation
+# dep.ff114-17 · definition · reviewed translation
 
 def.cyclic-group used by ex.finite-field
 

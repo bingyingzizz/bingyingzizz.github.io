@@ -1,4 +1,4 @@
-# imp.liouville-fa · implication (derived) · draft translation
+# imp.liouville-fa · implication (derived) · reviewed translation
 
 prop.complex-differentiable-continuous + thm.liouville + cor.heine-borel + prop.continuous-bounded-on-compact + prop.algebraically-closed-criteria + prop.complex-triangle + prop.complex-field ⇒ thm.fundamental-algebra
 

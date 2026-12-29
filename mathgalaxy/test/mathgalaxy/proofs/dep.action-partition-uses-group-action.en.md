@@ -1,4 +1,4 @@
-# dep.action-partition-uses-group-action · definition · draft translation
+# dep.action-partition-uses-group-action · definition · reviewed translation
 
 def.group-action used by prop.action-partition
 

@@ -1,4 +1,4 @@
-# dep.eigenspace-for-diagonalizable · definition · draft translation
+# dep.eigenspace-for-diagonalizable · definition · reviewed translation
 
 def.eigenspace used by thm.diagonalizable
 

@@ -1,4 +1,4 @@
-# dep.inner-product-for-adjoint-laws · definition · draft translation
+# dep.inner-product-for-adjoint-laws · definition · reviewed translation
 
 def.inner-product used by prop.adjoint-laws
 

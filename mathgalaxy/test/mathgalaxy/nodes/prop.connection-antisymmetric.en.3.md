@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.antisym-moving](../proofs/dep.antisym-moving.en.md) · definition (draft)
 
-- [imp.dg-antisym](../proofs/imp.dg-antisym.en.md) · implication (draft)
+- [imp.dg-antisym](../proofs/imp.dg-antisym.en.md) · implication (reviewed)
 
 
 Cite: `prop.connection-antisymmetric` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

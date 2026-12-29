@@ -1,4 +1,4 @@
-# dep.lieg-homdiff-group · definition · draft translation
+# dep.lieg-homdiff-group · definition · reviewed translation
 
 def.lie-group used by prop.lie-group-hom-differential
 

@@ -1,4 +1,4 @@
-# dep.contour-integral-to-cauchy-higher-derivative · definition · draft translation
+# dep.contour-integral-to-cauchy-higher-derivative · definition · reviewed translation
 
 def.contour-integral used by thm.cauchy-higher-derivative
 

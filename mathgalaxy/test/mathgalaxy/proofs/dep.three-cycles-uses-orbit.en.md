@@ -1,4 +1,4 @@
-# dep.three-cycles-uses-orbit · definition · draft translation
+# dep.three-cycles-uses-orbit · definition · reviewed translation
 
 def.orbit used by prop.three-cycles
 

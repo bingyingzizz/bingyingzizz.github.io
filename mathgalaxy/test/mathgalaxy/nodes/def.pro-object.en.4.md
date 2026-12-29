@@ -10,6 +10,4 @@ Distinguish this from the existence of limits: $\operatorname{Pro}(\mathcal{C})$
 
 - [dep.limit-to-pro-object](../proofs/dep.limit-to-pro-object.en.md) · definition (draft)
 
-- [dep.commutative-diagram-to-pro-object](../proofs/dep.commutative-diagram-to-pro-object.en.md) · definition (draft)
-
 > continued in nodes/def.pro-object.en.5.md

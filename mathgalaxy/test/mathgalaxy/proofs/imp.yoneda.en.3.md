@@ -1,4 +1,4 @@
-# imp.yoneda · implication · draft translation
+# imp.yoneda · implication · reviewed translation
 
 For $\beta:F\implies G$, we have $\Phi_{X,G}(\beta\alpha)=\beta_X(\Phi_{X,F}(\alpha))$. For $k:X'\to X$, precomposition gives $h^k:h^X\implies h^{X'}$. Take $\gamma:h^{X'}\implies F$; then
 $$\Phi_{X,F}(\gamma h^k)=\gamma_X(k)=F(k)(\gamma_{X'}(1_{X'}))=F(k)\Phi_{X',F}(\gamma).$$

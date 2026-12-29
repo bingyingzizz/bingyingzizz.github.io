@@ -1,4 +1,4 @@
-# dep.g10-prop-coset-partition-normal-subgroup · definition · draft translation
+# dep.g10-prop-coset-partition-normal-subgroup · definition · reviewed translation
 
 def.normal-subgroup used by prop.coset-partition
 

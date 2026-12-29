@@ -1,4 +1,4 @@
-# dep.uniform-to-prop-almost-uniform · definition · draft translation
+# dep.uniform-to-prop-almost-uniform · definition · reviewed translation
 
 def.uniform-convergence used by prop.almost-uniform-convergence
 

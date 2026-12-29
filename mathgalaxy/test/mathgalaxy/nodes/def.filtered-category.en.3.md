@@ -8,7 +8,7 @@ For replacing a small filtered category by a cofinal directed set, see `prop.fil
 
 - [dep.cone-to-filtered-category](../proofs/dep.cone-to-filtered-category.en.md) · definition (draft)
 
-- [def-dep.filtered-category](../proofs/def-dep.filtered-category.en.md) · definition (draft)
+- [def-dep.filtered-category](../proofs/def-dep.filtered-category.en.md) · definition (reviewed)
 
 - [def-dep.filtered-diagram](../proofs/def-dep.filtered-diagram.en.md) · definition (reviewed)
 

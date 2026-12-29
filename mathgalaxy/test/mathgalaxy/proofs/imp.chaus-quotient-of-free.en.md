@@ -1,4 +1,4 @@
-# imp.chaus-quotient-of-free · implication · draft translation
+# imp.chaus-quotient-of-free · implication · reviewed translation
 
 prop.free-chaus-universal + prop.chaus-quotient-equiv ⇒ prop.chaus-quotient-of-free
 

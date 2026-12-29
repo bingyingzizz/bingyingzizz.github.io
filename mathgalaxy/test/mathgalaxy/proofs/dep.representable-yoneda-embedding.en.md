@@ -1,4 +1,4 @@
-# dep.representable-yoneda-embedding · definition · draft translation
+# dep.representable-yoneda-embedding · definition · reviewed translation
 
 def.representable used by prop.yoneda-embedding
 

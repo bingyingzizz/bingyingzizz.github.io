@@ -1,4 +1,4 @@
-# def-link.modes-counterexamples · definition · draft translation
+# def-link.modes-counterexamples · definition · reviewed translation
 
 def.convergence-modes used by prop.convergence-counterexamples
 

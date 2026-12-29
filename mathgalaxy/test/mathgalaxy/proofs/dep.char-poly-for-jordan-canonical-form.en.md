@@ -1,4 +1,4 @@
-# dep.char-poly-for-jordan-canonical-form · definition · draft translation
+# dep.char-poly-for-jordan-canonical-form · definition · reviewed translation
 
 def.char-poly used by thm.jordan-canonical-form
 

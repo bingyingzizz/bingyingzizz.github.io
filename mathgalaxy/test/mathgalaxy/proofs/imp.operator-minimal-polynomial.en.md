@@ -1,4 +1,4 @@
-# imp.operator-minimal-polynomial · implication · draft translation
+# imp.operator-minimal-polynomial · implication · reviewed translation
 
 thm.cayley-hamilton + prop.char-poly-basic + prop.monic-ideal-generator ⇒ prop.operator-minimal-polynomial
 

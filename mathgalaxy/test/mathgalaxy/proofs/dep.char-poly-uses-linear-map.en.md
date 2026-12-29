@@ -1,4 +1,4 @@
-# dep.char-poly-uses-linear-map · definition · draft translation
+# dep.char-poly-uses-linear-map · definition · reviewed translation
 
 def.linear-map used by def.char-poly
 

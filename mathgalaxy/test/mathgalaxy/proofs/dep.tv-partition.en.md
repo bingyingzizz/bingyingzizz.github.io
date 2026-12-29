@@ -1,4 +1,4 @@
-# dep.tv-partition · definition · draft translation
+# dep.tv-partition · definition · reviewed translation
 
 def.measure-total-variation used by prop.total-variation-basics
 

@@ -1,4 +1,4 @@
-# dep.abs-to-absolute-convergence · definition · draft translation
+# dep.abs-to-absolute-convergence · definition · reviewed translation
 
 def.abs used by def.absolute-convergence
 

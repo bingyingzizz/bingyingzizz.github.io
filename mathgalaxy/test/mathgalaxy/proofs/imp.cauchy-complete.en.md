@@ -1,4 +1,4 @@
-# imp.cauchy-complete · implication · draft translation
+# imp.cauchy-complete · implication · reviewed translation
 
 thm.cauchy-criterion ⇒ thm.real-complete-metric
 

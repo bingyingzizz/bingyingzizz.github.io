@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.cauchy-green)　·　[Chinese page (authoritative)](./lem.cauchy-green.md)
 
-- [dep.complex-partial-to-cauchy-green](../proofs/dep.complex-partial-to-cauchy-green.en.md) · definition (draft)
+- [dep.complex-partial-to-cauchy-green](../proofs/dep.complex-partial-to-cauchy-green.en.md) · definition (reviewed)
 
 - [imp.complex-cauchy-green](../proofs/imp.complex-cauchy-green.en.md) · implication (draft)
 

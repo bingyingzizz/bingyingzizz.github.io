@@ -1,4 +1,4 @@
-# dep.image-vs-for-def-invariant-subspace · definition · draft translation
+# dep.image-vs-for-def-invariant-subspace · definition · reviewed translation
 
 def.image-vs used by def.invariant-subspace
 

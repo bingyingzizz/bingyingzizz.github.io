@@ -1,4 +1,4 @@
-# def-dep.product-set · definition · draft translation
+# def-dep.product-set · definition · reviewed translation
 
 def.indexed-product used by def.product
 

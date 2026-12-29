@@ -1,4 +1,4 @@
-# def-link.real-cauchy-sequence · definition · draft translation
+# def-link.real-cauchy-sequence · definition · reviewed translation
 
 def.real used by def.cauchy-sequence
 

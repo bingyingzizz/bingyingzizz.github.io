@@ -2,14 +2,14 @@
 English entry · root `../`
 [in graph](../#n=thm.noself)　·　[Chinese page (authoritative)](./thm.noself.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 3 · theorem · cluster The ZFC Axioms (`set.zfc`) · Set Theory
 
-## Statement · **draft**
+## Statement · **reviewed**
 For every set $A$, we have $A\notin A$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Forming the singleton $\{A\}$ is different from taking the element $A$. We always have $A\in\{A\}$, but $A\in A$ is impossible.
 
 This theorem depends on foundation. The nonexistence of a set containing all sets, as demonstrated by Russell's paradox, does not require it; see `prop.no-universal-set`.

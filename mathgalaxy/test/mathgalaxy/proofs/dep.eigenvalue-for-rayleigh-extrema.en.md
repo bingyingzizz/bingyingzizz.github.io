@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-rayleigh-extrema · definition · draft translation
+# dep.eigenvalue-for-rayleigh-extrema · definition · reviewed translation
 
 def.eigenvalue used by prop.rayleigh-extrema
 

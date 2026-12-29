@@ -1,4 +1,4 @@
-# dep.category-of-fields-to-field-category-limits · definition · draft translation
+# dep.category-of-fields-to-field-category-limits · definition · reviewed translation
 
 def.category-of-fields used by prop.field-category-limits
 

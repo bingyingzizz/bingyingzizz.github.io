@@ -1,4 +1,4 @@
-# dep.linearmap-invariant · definition · draft translation
+# dep.linearmap-invariant · definition · reviewed translation
 
 def.linear-map used by def.invariant-subspace
 

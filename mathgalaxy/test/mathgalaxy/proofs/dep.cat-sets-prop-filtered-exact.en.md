@@ -1,4 +1,4 @@
-# dep.cat-sets-prop-filtered-exact · definition · draft translation
+# dep.cat-sets-prop-filtered-exact · definition · reviewed translation
 
 def.category-of-sets used by prop.filtered-exact
 

@@ -1,4 +1,4 @@
-# dep.tu-curve-frenet · definition · draft translation
+# dep.tu-curve-frenet · definition · reviewed translation
 
 def.regular-curve used by def.frenet-frame
 

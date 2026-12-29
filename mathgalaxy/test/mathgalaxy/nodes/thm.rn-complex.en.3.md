@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [dep.measure-space-rn-complex](../proofs/dep.measure-space-rn-complex.en.md) · definition (draft)
 
-- [def-link.complex-rn](../proofs/def-link.complex-rn.en.md) · definition (draft)
+- [def-link.complex-rn](../proofs/def-link.complex-rn.en.md) · definition (reviewed)
 
 - [def-link.integrable-complex-rn](../proofs/def-link.integrable-complex-rn.en.md) · definition (reviewed)
 

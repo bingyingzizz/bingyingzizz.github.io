@@ -6,12 +6,12 @@ For the distinction between pointwise limits and almost-everywhere limits, see `
 
 ## Incoming relations and proofs
 
-- [dep.bound-measurable-closure](../proofs/dep.bound-measurable-closure.en.md) · definition (draft)
+- [dep.bound-measurable-closure](../proofs/dep.bound-measurable-closure.en.md) · definition (reviewed)
 
-- [dep.limsup-measurable-closure](../proofs/dep.limsup-measurable-closure.en.md) · definition (draft)
+- [dep.limsup-measurable-closure](../proofs/dep.limsup-measurable-closure.en.md) · definition (reviewed)
 
-- [dep.pointwise-measurable-closure](../proofs/dep.pointwise-measurable-closure.en.md) · definition (draft)
+- [dep.pointwise-measurable-closure](../proofs/dep.pointwise-measurable-closure.en.md) · definition (reviewed)
 
-- [dep.extended-real-measurable-closure](../proofs/dep.extended-real-measurable-closure.en.md) · definition (draft)
+- [dep.extended-real-measurable-closure](../proofs/dep.extended-real-measurable-closure.en.md) · definition (reviewed)
 
 > continued in nodes/prop.measurable-closure.en.6.md

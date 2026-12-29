@@ -1,4 +1,4 @@
-# dep.hom-functor-hom-functor-linear-hom-functor · definition · draft translation
+# dep.hom-functor-hom-functor-linear-hom-functor · definition · reviewed translation
 
 def.hom-functor used by def.linear-hom-functor
 

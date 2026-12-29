@@ -1,4 +1,4 @@
-# dep.module-kernel-for-prop-cyclic-annihilator · definition · draft translation
+# dep.module-kernel-for-prop-cyclic-annihilator · definition · reviewed translation
 
 def.module-kernel used by prop.cyclic-annihilator
 

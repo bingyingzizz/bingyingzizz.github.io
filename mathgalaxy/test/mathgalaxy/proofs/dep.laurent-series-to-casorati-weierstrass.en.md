@@ -1,4 +1,4 @@
-# dep.laurent-series-to-casorati-weierstrass · definition · draft translation
+# dep.laurent-series-to-casorati-weierstrass · definition · reviewed translation
 
 def.laurent-series used by thm.casorati-weierstrass
 

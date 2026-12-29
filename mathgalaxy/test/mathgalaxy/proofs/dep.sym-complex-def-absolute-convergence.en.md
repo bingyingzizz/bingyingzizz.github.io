@@ -1,4 +1,4 @@
-# dep.sym-complex-def-absolute-convergence · definition · draft translation
+# dep.sym-complex-def-absolute-convergence · definition · reviewed translation
 
 def.complex used by def.absolute-convergence
 

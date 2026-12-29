@@ -1,4 +1,4 @@
-# dep.dihedral-class-equation-uses-group-order · definition · draft translation
+# dep.dihedral-class-equation-uses-group-order · definition · reviewed translation
 
 def.group-order used by ex.dihedral-class-equation
 

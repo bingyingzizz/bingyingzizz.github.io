@@ -1,4 +1,4 @@
-# dep.sylow-existence-uses-group-order · definition · draft translation
+# dep.sylow-existence-uses-group-order · definition · reviewed translation
 
 def.group-order used by prop.sylow-existence
 

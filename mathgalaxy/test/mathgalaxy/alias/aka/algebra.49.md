@@ -21,7 +21,7 @@
 
 - 代数完美配对 | 代数完美双线性配对 → def.algebraic-perfect-pairing
 
-- 线性组合 | 线性张成 | 张成空间 | 生成集 | span | linear span → def.linear-span
+- 线性组合 | 线性张成 | 张成空间 | span | linear span → def.linear-span
 
 - 线性无关 | 线性相关 | 线性无关集 | linearly independent | linear independence → def.linear-independence
 

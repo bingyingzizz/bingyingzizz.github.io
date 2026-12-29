@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.innerproduct-inducednorm](../proofs/dep.innerproduct-inducednorm.en.md) · definition (reviewed)
 
-- [dep.metric-inducednorm](../proofs/dep.metric-inducednorm.en.md) · definition (draft)
+- [dep.metric-inducednorm](../proofs/dep.metric-inducednorm.en.md) · definition (reviewed)
 
 - [def-link.nthroot-induced-norm](../proofs/def-link.nthroot-induced-norm.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-spectral-normal · definition · draft translation
+# dep.eigenvalue-for-spectral-normal · definition · reviewed translation
 
 def.eigenvalue used by cor.spectral-normal
 

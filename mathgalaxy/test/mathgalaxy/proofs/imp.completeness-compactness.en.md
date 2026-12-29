@@ -1,4 +1,4 @@
-# imp.completeness-compactness · implication · draft translation
+# imp.completeness-compactness · implication · reviewed translation
 
 thm.completeness-first-order + thm.soundness-first-order + def.provability ⇒ thm.compactness
 

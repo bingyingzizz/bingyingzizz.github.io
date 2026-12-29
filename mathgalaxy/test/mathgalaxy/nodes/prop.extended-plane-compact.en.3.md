@@ -6,8 +6,8 @@ Stereographic projection supplies a compatible spherical metric, so compactness 
 
 ## Incoming relations and proofs
 
-- [dep.riemann-sphere-to-extended-plane-compact](../proofs/dep.riemann-sphere-to-extended-plane-compact.en.md) · definition (draft)
+- [dep.riemann-sphere-to-extended-plane-compact](../proofs/dep.riemann-sphere-to-extended-plane-compact.en.md) · definition (reviewed)
 
-- [dep.compact-to-extended-plane-compact](../proofs/dep.compact-to-extended-plane-compact.en.md) · definition (draft)
+- [dep.compact-to-extended-plane-compact](../proofs/dep.compact-to-extended-plane-compact.en.md) · definition (reviewed)
 
 > continued in nodes/prop.extended-plane-compact.en.4.md

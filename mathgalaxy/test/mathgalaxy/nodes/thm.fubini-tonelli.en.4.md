@@ -6,11 +6,11 @@ English entry · root `../`
 
 - [imp.fubini-integrable](../proofs/imp.fubini-integrable.en.md) · implication (draft)
 
-- [def-link.section-fubini](../proofs/def-link.section-fubini.en.md) · definition (draft)
+- [def-link.section-fubini](../proofs/def-link.section-fubini.en.md) · definition (reviewed)
 
 - [def-link.productmeasure-fubini](../proofs/def-link.productmeasure-fubini.en.md) · definition (reviewed)
 
-- [def-link.integrable-fubini](../proofs/def-link.integrable-fubini.en.md) · definition (draft)
+- [def-link.integrable-fubini](../proofs/def-link.integrable-fubini.en.md) · definition (reviewed)
 
 - [dep.product-sigma-fubini-tonelli](../proofs/dep.product-sigma-fubini-tonelli.en.md) · definition (draft)
 

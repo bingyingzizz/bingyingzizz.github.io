@@ -1,4 +1,4 @@
-# dep.minimal-poly-for-operator-minimal-polynomial · definition · draft translation
+# dep.minimal-poly-for-operator-minimal-polynomial · definition · reviewed translation
 
 def.minimal-poly used by prop.operator-minimal-polynomial
 

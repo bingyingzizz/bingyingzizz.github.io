@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.dual-functor-for-finite-dual-equivalence](../proofs/dep.dual-functor-for-finite-dual-equivalence.en.md) · definition (draft)
 
-- [dep.natural-transformation-for-finite-dual-equivalence](../proofs/dep.natural-transformation-for-finite-dual-equivalence.en.md) · definition (draft)
+- [dep.natural-transformation-for-finite-dual-equivalence](../proofs/dep.natural-transformation-for-finite-dual-equivalence.en.md) · definition (reviewed)
 
 - [dep.cat-equivalence-for-finite-dual-equivalence](../proofs/dep.cat-equivalence-for-finite-dual-equivalence.en.md) · definition (draft)
 

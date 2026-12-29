@@ -1,4 +1,4 @@
-# def-link.irreducible-poly-poly-quotient-crt · definition · draft translation
+# def-link.irreducible-poly-poly-quotient-crt · definition · reviewed translation
 
 def.irreducible-poly used by cor.poly-quotient-crt
 

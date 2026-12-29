@@ -1,4 +1,4 @@
-# imp.tu-pullback-wedge · implication · draft translation
+# imp.tu-pullback-wedge · implication · reviewed translation
 
 def.differential-form + thm.chain-rule-multi + def.exterior-derivative + prop.exterior-derivative-laws ⇒ prop.pullback-forms
 

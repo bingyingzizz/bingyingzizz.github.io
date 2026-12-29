@@ -1,4 +1,4 @@
-# dep.abelianization-equalizer.alternating-group · definition · draft translation
+# dep.abelianization-equalizer.alternating-group · definition · reviewed translation
 
 def.alternating-group used by ex.abelianization-equalizer
 

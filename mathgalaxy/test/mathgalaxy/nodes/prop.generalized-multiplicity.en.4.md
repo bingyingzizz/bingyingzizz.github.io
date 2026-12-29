@@ -4,10 +4,10 @@ English entry · root `../`
 
 - [dep.image-vs-for-prop-generalized-multiplicity](../proofs/dep.image-vs-for-prop-generalized-multiplicity.en.md) · definition (draft)
 
-- [dep.eigenvalue-for-prop-generalized-multiplicity](../proofs/dep.eigenvalue-for-prop-generalized-multiplicity.en.md) · definition (draft)
+- [dep.eigenvalue-for-prop-generalized-multiplicity](../proofs/dep.eigenvalue-for-prop-generalized-multiplicity.en.md) · definition (reviewed)
 
 - [imp.generalized-multiplicity](../proofs/imp.generalized-multiplicity.en.md) · implication (draft)
 
-- [dep.invariant-subspace-for-generalized-multiplicity](../proofs/dep.invariant-subspace-for-generalized-multiplicity.en.md) · definition (draft)
+- [dep.invariant-subspace-for-generalized-multiplicity](../proofs/dep.invariant-subspace-for-generalized-multiplicity.en.md) · definition (reviewed)
 
 > continued in nodes/prop.generalized-multiplicity.en.5.md

@@ -1,4 +1,4 @@
-# dep.g10-def-group-presentation-free-group · definition · draft translation
+# dep.g10-def-group-presentation-free-group · definition · reviewed translation
 
 def.free-group used by def.group-presentation
 

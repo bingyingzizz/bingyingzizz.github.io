@@ -1,4 +1,4 @@
-# dep.holomorphic-to-complex-differentiable-continuous · definition · draft translation
+# dep.holomorphic-to-complex-differentiable-continuous · definition · reviewed translation
 
 def.holomorphic used by prop.complex-differentiable-continuous
 

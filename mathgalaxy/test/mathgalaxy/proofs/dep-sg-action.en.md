@@ -1,4 +1,4 @@
-# dep-sg-action · definition · draft translation
+# dep-sg-action · definition · reviewed translation
 
 def.group-action used by def.structure-group
 

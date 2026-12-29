@@ -1,4 +1,4 @@
-# dep.quotient-module-for-pid-elementary-divisor-form · definition · draft translation
+# dep.quotient-module-for-pid-elementary-divisor-form · definition · reviewed translation
 
 def.quotient-module used by cor.pid-elementary-divisor-form
 

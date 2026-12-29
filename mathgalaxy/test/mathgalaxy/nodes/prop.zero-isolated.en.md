@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=prop.zero-isolated)　·　[Chinese page (authoritative)](./prop.zero-isolated.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 43 · proposition · cluster Cauchy Theory (`analysis.cauchy`) · Complex Analysis
 

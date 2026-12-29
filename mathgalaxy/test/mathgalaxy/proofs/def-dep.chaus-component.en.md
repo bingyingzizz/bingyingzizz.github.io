@@ -1,4 +1,4 @@
-# def-dep.chaus-component · definition · draft translation
+# def-dep.chaus-component · definition · reviewed translation
 
 def.chaus used by prop.component-clopen
 

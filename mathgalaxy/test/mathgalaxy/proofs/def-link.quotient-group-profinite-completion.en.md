@@ -1,4 +1,4 @@
-# def-link.quotient-group-profinite-completion · definition · draft translation
+# def-link.quotient-group-profinite-completion · definition · reviewed translation
 
 def.quotient-group used by def.profinite-completion
 

@@ -1,4 +1,4 @@
-# dep.finitely-generated-module-for-pid-elementary-divisor-form · definition · draft translation
+# dep.finitely-generated-module-for-pid-elementary-divisor-form · definition · reviewed translation
 
 def.finitely-generated-module used by cor.pid-elementary-divisor-form
 

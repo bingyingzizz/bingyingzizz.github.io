@@ -1,4 +1,4 @@
-# dep.homeomorphism-to-extended-plane-compact · definition · draft translation
+# dep.homeomorphism-to-extended-plane-compact · definition · reviewed translation
 
 def.homeomorphism used by prop.extended-plane-compact
 

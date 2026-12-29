@@ -1,4 +1,4 @@
-# atlas.dep.algebra-ring-alg · definition · draft translation
+# atlas.dep.algebra-ring-alg · definition · reviewed translation
 
 def.algebra-over-ring used by def.category-of-algebras
 

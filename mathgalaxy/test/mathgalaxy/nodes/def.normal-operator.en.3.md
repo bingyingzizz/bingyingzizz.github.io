@@ -6,7 +6,7 @@ A normal operator on a finite-dimensional complex inner product space has an ort
 
 ## Incoming relations and proofs
 
-- [dep.operatoradjoint-normal](../proofs/dep.operatoradjoint-normal.en.md) · definition (draft)
+- [dep.operatoradjoint-normal](../proofs/dep.operatoradjoint-normal.en.md) · definition (reviewed)
 
 
 Cite: `def.normal-operator` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

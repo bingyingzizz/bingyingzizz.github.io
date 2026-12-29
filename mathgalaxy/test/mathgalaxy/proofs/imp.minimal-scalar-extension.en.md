@@ -1,4 +1,4 @@
-# imp.minimal-scalar-extension · implication · draft translation
+# imp.minimal-scalar-extension · implication · reviewed translation
 
 prop.operator-minimal-polynomial + thm.rref-unique ⇒ prop.minimal-scalar-extension
 

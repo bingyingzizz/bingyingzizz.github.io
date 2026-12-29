@@ -1,4 +1,4 @@
-# def-link.productmeasure-premeasure · definition · draft translation
+# def-link.productmeasure-premeasure · definition · reviewed translation
 
 def.premeasure used by def.product-measure
 

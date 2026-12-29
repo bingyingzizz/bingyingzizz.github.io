@@ -1,4 +1,4 @@
-# dep.gcd-domain-for-polynomial-bezout · definition · draft translation
+# dep.gcd-domain-for-polynomial-bezout · definition · reviewed translation
 
 def.domain-gcd used by prop.polynomial-bezout
 

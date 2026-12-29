@@ -1,4 +1,4 @@
-# def-dep.limcon-equalizer · definition · draft translation
+# def-dep.limcon-equalizer · definition · reviewed translation
 
 def.equalizer used by prop.limit-construction
 

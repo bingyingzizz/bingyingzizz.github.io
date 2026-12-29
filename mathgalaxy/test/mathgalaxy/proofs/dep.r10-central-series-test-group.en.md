@@ -1,4 +1,4 @@
-# dep.r10-central-series-test-group · definition · draft translation
+# dep.r10-central-series-test-group · definition · reviewed translation
 
 def.group used by prop.central-series-test
 

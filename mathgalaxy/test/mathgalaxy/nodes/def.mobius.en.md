@@ -3,10 +3,11 @@ English entry · root `../`
 [in graph](../#n=def.mobius)　·　[Chinese page (authoritative)](./def.mobius.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 21 · definition · cluster Foundations of Complex Analysis (`analysis.complex`) · Complex Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 A map of the form
 
 $$f(z) = \frac{az + b}{cz + d}, \qquad a, b, c, d \in \mathbb{C},\ ad - bc \ne 0$$

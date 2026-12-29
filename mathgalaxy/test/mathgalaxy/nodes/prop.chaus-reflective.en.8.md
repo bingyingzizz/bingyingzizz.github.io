@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-dep.adjoint-chaus-reflective](../proofs/def-dep.adjoint-chaus-reflective.en.md) · definition (reviewed)
 
-- [def-dep.hausdorff-stonecech](../proofs/def-dep.hausdorff-stonecech.en.md) · definition (draft)
+- [def-dep.hausdorff-stonecech](../proofs/def-dep.hausdorff-stonecech.en.md) · definition (reviewed)
 
 - [ana.embed-better-world](../proofs/ana.embed-better-world.en.md) · analogy (reviewed)
 

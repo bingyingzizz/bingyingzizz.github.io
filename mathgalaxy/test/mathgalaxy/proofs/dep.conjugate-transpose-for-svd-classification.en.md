@@ -1,4 +1,4 @@
-# dep.conjugate-transpose-for-svd-classification · definition · draft translation
+# dep.conjugate-transpose-for-svd-classification · definition · reviewed translation
 
 def.conjugate-transpose used by prop.svd-classification
 

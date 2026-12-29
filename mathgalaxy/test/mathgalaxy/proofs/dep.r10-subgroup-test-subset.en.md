@@ -1,4 +1,4 @@
-# dep.r10-subgroup-test-subset · definition · draft translation
+# dep.r10-subgroup-test-subset · definition · reviewed translation
 
 def.subset used by prop.subgroup-test
 

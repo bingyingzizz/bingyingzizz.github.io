@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.hom-functor)　·　[Chinese page (authoritative)](./def.hom-functor.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 8 · definition · cluster Functors and Natural Transformations (`cat.functor`) · Category Theory
 

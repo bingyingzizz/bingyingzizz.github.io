@@ -1,4 +1,4 @@
-# dep.inner-product-for-conjugate-transpose-laws · definition · draft translation
+# dep.inner-product-for-conjugate-transpose-laws · definition · reviewed translation
 
 def.inner-product used by prop.conjugate-transpose-laws
 

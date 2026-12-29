@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.positive-spectrum)　·　[Chinese page (authoritative)](./prop.positive-spectrum.md)
 
-- [dep.positive-definite-matrix-for-positive-spectrum](../proofs/dep.positive-definite-matrix-for-positive-spectrum.en.md) · definition (draft)
+- [dep.positive-definite-matrix-for-positive-spectrum](../proofs/dep.positive-definite-matrix-for-positive-spectrum.en.md) · definition (reviewed)
 
-- [dep.eigenvalue-for-positive-spectrum](../proofs/dep.eigenvalue-for-positive-spectrum.en.md) · definition (draft)
+- [dep.eigenvalue-for-positive-spectrum](../proofs/dep.eigenvalue-for-positive-spectrum.en.md) · definition (reviewed)
 
 - [imp.positive-spectrum](../proofs/imp.positive-spectrum.en.md) · implication (draft)
 

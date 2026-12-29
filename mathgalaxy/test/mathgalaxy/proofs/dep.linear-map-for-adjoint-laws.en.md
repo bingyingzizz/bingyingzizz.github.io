@@ -1,4 +1,4 @@
-# dep.linear-map-for-adjoint-laws · definition · draft translation
+# dep.linear-map-for-adjoint-laws · definition · reviewed translation
 
 def.linear-map used by prop.adjoint-laws
 

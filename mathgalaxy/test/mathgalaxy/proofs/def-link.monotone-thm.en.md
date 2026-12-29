@@ -1,4 +1,4 @@
-# def-link.monotone-thm · definition · draft translation
+# def-link.monotone-thm · definition · reviewed translation
 
 def.monotone-class used by thm.ring-monotone-sigma
 

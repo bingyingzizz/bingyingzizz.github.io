@@ -1,4 +1,4 @@
-# dep.series-to-integral-test · definition · draft translation
+# dep.series-to-integral-test · definition · reviewed translation
 
 def.series used by thm.integral-test
 

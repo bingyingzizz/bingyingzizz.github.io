@@ -7,11 +7,11 @@ Such a form always exists, and its entries are unique up to associates. See `thm
 
 ## Incoming relations and proofs
 
-- [dep.irreducible-element-for-invariant-factor](../proofs/dep.irreducible-element-for-invariant-factor.en.md) · definition (draft)
+- [dep.irreducible-element-for-invariant-factor](../proofs/dep.irreducible-element-for-invariant-factor.en.md) · definition (reviewed)
 
-- [dep.pid-for-invariant-factor](../proofs/dep.pid-for-invariant-factor.en.md) · definition (draft)
+- [dep.pid-for-invariant-factor](../proofs/dep.pid-for-invariant-factor.en.md) · definition (reviewed)
 
-- [dep.invariant-smith](../proofs/dep.invariant-smith.en.md) · definition (draft)
+- [dep.invariant-smith](../proofs/dep.invariant-smith.en.md) · definition (reviewed)
 
 
 Cite: `def.invariant-factor` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

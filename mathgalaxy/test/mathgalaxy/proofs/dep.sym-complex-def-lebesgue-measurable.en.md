@@ -1,4 +1,4 @@
-# dep.sym-complex-def-lebesgue-measurable · definition · draft translation
+# dep.sym-complex-def-lebesgue-measurable · definition · reviewed translation
 
 def.complex used by def.lebesgue-measurable
 

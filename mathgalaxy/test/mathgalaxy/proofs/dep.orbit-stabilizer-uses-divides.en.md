@@ -1,4 +1,4 @@
-# dep.orbit-stabilizer-uses-divides · definition · draft translation
+# dep.orbit-stabilizer-uses-divides · definition · reviewed translation
 
 def.divides used by thm.orbit-stabilizer
 

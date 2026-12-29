@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.hamiltonian-vector-field)　·　[Chinese page (authoritative)](./def.hamiltonian-vector-field.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For existence and uniqueness, the coordinate equations, and preservation of volume, see `prop.hamilton-flow`.
 
 ## Incoming relations and proofs

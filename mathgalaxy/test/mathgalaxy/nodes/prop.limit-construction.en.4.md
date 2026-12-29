@@ -9,8 +9,8 @@ The first product records a choice at each object. The second records the compat
 
 - [dep.cone-to-limit-construction](../proofs/dep.cone-to-limit-construction.en.md) · definition (draft)
 
-- [imp.limit-construction](../proofs/imp.limit-construction.en.md) · implication (draft)
+- [imp.limit-construction](../proofs/imp.limit-construction.en.md) · implication (reviewed)
 
-- [def-dep.limcon-limit](../proofs/def-dep.limcon-limit.en.md) · definition (draft)
+- [def-dep.limcon-limit](../proofs/def-dep.limcon-limit.en.md) · definition (reviewed)
 
 > continued in nodes/prop.limit-construction.en.5.md

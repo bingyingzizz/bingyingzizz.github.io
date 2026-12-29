@@ -1,4 +1,4 @@
-# dep.module-hom-for-prop-cyclic-annihilator · definition · draft translation
+# dep.module-hom-for-prop-cyclic-annihilator · definition · reviewed translation
 
 def.module-hom used by prop.cyclic-annihilator
 

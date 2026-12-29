@@ -1,4 +1,4 @@
-# dep.sym-complex-def-conjugate-transpose · definition · draft translation
+# dep.sym-complex-def-conjugate-transpose · definition · reviewed translation
 
 def.complex used by def.conjugate-transpose
 

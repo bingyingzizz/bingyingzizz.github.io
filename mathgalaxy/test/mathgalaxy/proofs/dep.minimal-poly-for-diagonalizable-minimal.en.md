@@ -1,4 +1,4 @@
-# dep.minimal-poly-for-diagonalizable-minimal · definition · draft translation
+# dep.minimal-poly-for-diagonalizable-minimal · definition · reviewed translation
 
 def.minimal-poly used by prop.diagonalizable-minimal
 

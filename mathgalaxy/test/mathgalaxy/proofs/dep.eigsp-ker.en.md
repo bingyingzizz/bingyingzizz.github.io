@@ -1,4 +1,4 @@
-# dep.eigsp-ker · definition · draft translation
+# dep.eigsp-ker · definition · reviewed translation
 
 def.kernel-image-vs used by def.eigenspace
 

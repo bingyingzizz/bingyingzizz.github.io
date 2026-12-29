@@ -1,4 +1,4 @@
-# dep.ff114-13 · definition · draft translation
+# dep.ff114-13 · definition · reviewed translation
 
 def.divides used by cor.finite-field-irreducible-factorization
 

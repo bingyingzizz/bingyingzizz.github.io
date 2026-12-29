@@ -8,7 +8,7 @@ Examples: $[a, b] \subseteq \mathbb{R}$ is compact (Heine–Borel, `cor.heine-bo
 
 - [dep.open-cover-compact](../proofs/dep.open-cover-compact.en.md) · definition (draft)
 
-- [e178.analogy](../proofs/e178.analogy.en.md) · analogy (draft)
+- [e178.analogy](../proofs/e178.analogy.en.md) · analogy (reviewed)
 
 - [def-dep.topology-compact](../proofs/def-dep.topology-compact.en.md) · definition (reviewed)
 

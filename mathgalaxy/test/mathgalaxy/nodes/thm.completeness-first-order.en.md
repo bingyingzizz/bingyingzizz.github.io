@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.completeness-first-order)　·　[Chinese page (authoritative)](./thm.completeness-first-order.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 16 · theorem · cluster First-Order Languages and Formulas (`logic.fol`) · Mathematical Logic
 

@@ -1,4 +1,4 @@
-# dep.invertible-matrix-for-transpose-laws · definition · draft translation
+# dep.invertible-matrix-for-transpose-laws · definition · reviewed translation
 
 def.invertible-matrix used by prop.transpose-laws
 

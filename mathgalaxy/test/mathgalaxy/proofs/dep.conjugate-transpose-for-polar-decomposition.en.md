@@ -1,4 +1,4 @@
-# dep.conjugate-transpose-for-polar-decomposition · definition · draft translation
+# dep.conjugate-transpose-for-polar-decomposition · definition · reviewed translation
 
 def.conjugate-transpose used by thm.polar-decomposition
 

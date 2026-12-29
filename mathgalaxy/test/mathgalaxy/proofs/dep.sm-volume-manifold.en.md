@@ -1,4 +1,4 @@
-# dep.sm-volume-manifold · definition · draft translation
+# dep.sm-volume-manifold · definition · reviewed translation
 
 def.symplectic-manifold used by prop.symplectic-volume
 

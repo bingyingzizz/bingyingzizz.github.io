@@ -1,4 +1,4 @@
-# def-dep.indobj-filtered · definition · draft translation
+# def-dep.indobj-filtered · definition · reviewed translation
 
 def.filtered-category used by def.ind-object
 

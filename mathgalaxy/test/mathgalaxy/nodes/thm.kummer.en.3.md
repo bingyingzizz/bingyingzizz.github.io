@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.kummer)　·　[Chinese page (authoritative)](./thm.kummer.md)
 
-- [dep.series-to-kummer](../proofs/dep.series-to-kummer.en.md) · definition (draft)
+- [dep.series-to-kummer](../proofs/dep.series-to-kummer.en.md) · definition (reviewed)
 
-- [dep.limsup-liminf-to-kummer](../proofs/dep.limsup-liminf-to-kummer.en.md) · definition (draft)
+- [dep.limsup-liminf-to-kummer](../proofs/dep.limsup-liminf-to-kummer.en.md) · definition (reviewed)
 
 - [imp.kummer](../proofs/imp.kummer.en.md) · implication (reviewed)
 

@@ -1,4 +1,4 @@
-# dep.normalizer-action-uses-group-hom · definition · draft translation
+# dep.normalizer-action-uses-group-hom · definition · reviewed translation
 
 def.group-hom used by prop.normalizer-action
 

@@ -1,4 +1,4 @@
-# dep.permutation-cycles-uses-orbit · definition · draft translation
+# dep.permutation-cycles-uses-orbit · definition · reviewed translation
 
 def.orbit used by prop.permutation-cycles
 

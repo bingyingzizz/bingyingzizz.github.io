@@ -1,4 +1,4 @@
-# dep.polynomial-ring-domain-polynomial · definition · draft translation
+# dep.polynomial-ring-domain-polynomial · definition · reviewed translation
 
 def.polynomial used by prop.polynomial-ring-domain
 

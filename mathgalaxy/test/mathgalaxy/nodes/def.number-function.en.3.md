@@ -8,7 +8,7 @@ For example, for any set $X$ and subset $A\subseteq X$, define $f(x)$ as follows
 
 - [def-link.numberfn-function](../proofs/def-link.numberfn-function.en.md) · definition (reviewed)
 
-- [def-link.numberfn-real](../proofs/def-link.numberfn-real.en.md) · definition (draft)
+- [def-link.numberfn-real](../proofs/def-link.numberfn-real.en.md) · definition (reviewed)
 
 - [def-link.numberfn-complex](../proofs/def-link.numberfn-complex.en.md) · definition (draft)
 

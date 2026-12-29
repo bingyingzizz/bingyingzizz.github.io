@@ -1,4 +1,4 @@
-# imp.rearrangement-2 · implication (derived) · draft translation
+# imp.rearrangement-2 · implication (derived) · reviewed translation
 
 def.series + def.absolute-convergence + thm.comparison-test + thm.series-linearity + def.complex ⇒ thm.rearrangement
 

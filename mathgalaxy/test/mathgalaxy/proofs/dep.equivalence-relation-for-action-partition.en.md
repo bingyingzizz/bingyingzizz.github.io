@@ -1,4 +1,4 @@
-# dep.equivalence-relation-for-action-partition · definition · draft translation
+# dep.equivalence-relation-for-action-partition · definition · reviewed translation
 
 def.equivalence-relation used by prop.action-partition
 

@@ -1,4 +1,4 @@
-# def-link.ideal-pid-submodule-adapted-basis · definition · draft translation
+# def-link.ideal-pid-submodule-adapted-basis · definition · reviewed translation
 
 def.ideal used by thm.pid-submodule-adapted-basis
 

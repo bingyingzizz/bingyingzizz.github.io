@@ -1,4 +1,4 @@
-# dep.group-kernel-to-first-iso · definition · draft translation
+# dep.group-kernel-to-first-iso · definition · reviewed translation
 
 def.group-kernel used by thm.first-iso
 

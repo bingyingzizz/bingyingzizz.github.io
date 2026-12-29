@@ -1,4 +1,4 @@
-# dep.sym-complex-prop-measurable-closure · definition · draft translation
+# dep.sym-complex-prop-measurable-closure · definition · reviewed translation
 
 def.complex used by prop.measurable-closure
 

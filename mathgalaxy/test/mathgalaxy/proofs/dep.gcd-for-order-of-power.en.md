@@ -1,4 +1,4 @@
-# dep.gcd-for-order-of-power · definition · draft translation
+# dep.gcd-for-order-of-power · definition · reviewed translation
 
 def.gcd used by prop.order-of-power
 

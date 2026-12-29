@@ -1,4 +1,4 @@
-# dep.ml14-symmetric-algebra-module-to-symmetric-algebra-components-universal · definition · draft translation
+# dep.ml14-symmetric-algebra-module-to-symmetric-algebra-components-universal · definition · reviewed translation
 
 def.symmetric-algebra-module used by prop.symmetric-algebra-components-universal
 

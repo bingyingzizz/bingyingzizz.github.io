@@ -1,4 +1,4 @@
-# dep.cat-sets-lem-yoneda · definition · draft translation
+# dep.cat-sets-lem-yoneda · definition · reviewed translation
 
 def.category-of-sets used by lem.yoneda
 

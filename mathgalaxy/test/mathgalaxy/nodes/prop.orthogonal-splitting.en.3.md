@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.orthogonal-splitting)　·　[Chinese page (authoritative)](./prop.orthogonal-splitting.md)
 
-- [dep.direct-sum-for-orthogonal-splitting](../proofs/dep.direct-sum-for-orthogonal-splitting.en.md) · definition (draft)
+- [dep.direct-sum-for-orthogonal-splitting](../proofs/dep.direct-sum-for-orthogonal-splitting.en.md) · definition (reviewed)
 
-- [dep.subspace-for-orthogonal-splitting](../proofs/dep.subspace-for-orthogonal-splitting.en.md) · definition (draft)
+- [dep.subspace-for-orthogonal-splitting](../proofs/dep.subspace-for-orthogonal-splitting.en.md) · definition (reviewed)
 
 - [imp.orthogonal-splitting](../proofs/imp.orthogonal-splitting.en.md) · implication (draft)
 

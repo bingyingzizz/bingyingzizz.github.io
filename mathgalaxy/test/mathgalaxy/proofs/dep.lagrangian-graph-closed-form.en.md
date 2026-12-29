@@ -1,4 +1,4 @@
-# dep.lagrangian-graph-closed-form · definition · draft translation
+# dep.lagrangian-graph-closed-form · definition · reviewed translation
 
 def.closed-form used by prop.lagrangian-graph
 

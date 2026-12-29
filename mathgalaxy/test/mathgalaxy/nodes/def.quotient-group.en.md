@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.quotient-group)　·　[Chinese page (authoritative)](./def.quotient-group.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 15 · definition · cluster Algebraic Structures (`algebra.structures`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $N \trianglelefteq G$. Denote the set of all left cosets $\{\, gN : g \in G \,\}$ by $G/N$ and define multiplication on it by
 
 $$(g N) \cdot (g' N) := (g g') N.$$

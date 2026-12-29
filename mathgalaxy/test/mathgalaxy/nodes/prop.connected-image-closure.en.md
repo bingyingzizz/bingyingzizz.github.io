@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.connected-image-closure)　·　[Chinese page (authoritative)](./prop.connected-image-closure.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 6 · proposition · cluster Topological Spaces and Basic Constructions (`topology.general`) · Topology
 

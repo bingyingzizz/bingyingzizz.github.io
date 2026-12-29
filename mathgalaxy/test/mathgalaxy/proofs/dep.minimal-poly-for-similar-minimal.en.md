@@ -1,4 +1,4 @@
-# dep.minimal-poly-for-similar-minimal · definition · draft translation
+# dep.minimal-poly-for-similar-minimal · definition · reviewed translation
 
 def.minimal-poly used by prop.similar-minimal
 

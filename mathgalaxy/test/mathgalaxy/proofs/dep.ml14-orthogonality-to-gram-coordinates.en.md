@@ -1,4 +1,4 @@
-# dep.ml14-orthogonality-to-gram-coordinates · definition · draft translation
+# dep.ml14-orthogonality-to-gram-coordinates · definition · reviewed translation
 
 def.orthonormal-basis-algebraic used by prop.gram-coordinates
 

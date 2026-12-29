@@ -7,8 +7,8 @@ Uniqueness only uses connectedness of $G$; existence additionally requires simpl
 
 ## Incoming relations and proofs
 
-- [dep.lieg-integration-group](../proofs/dep.lieg-integration-group.en.md) · definition (draft)
+- [dep.lieg-integration-group](../proofs/dep.lieg-integration-group.en.md) · definition (reviewed)
 
-- [dep.lieg-integration-hom](../proofs/dep.lieg-integration-hom.en.md) · definition (draft)
+- [dep.lieg-integration-hom](../proofs/dep.lieg-integration-hom.en.md) · definition (reviewed)
 
 > continued in nodes/thm.lie-hom-integration.en.3.md

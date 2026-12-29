@@ -1,4 +1,4 @@
-# imp.orthogonal-projection-criterion · implication · draft translation
+# imp.orthogonal-projection-criterion · implication · reviewed translation
 
 def.orthogonal-projection + def.orthogonal-complement + prop.idempotent-splitting ⇒ prop.orthogonal-projection-criterion
 

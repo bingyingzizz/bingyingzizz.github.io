@@ -1,4 +1,4 @@
-# imp.poly-quotient-crt · implication · draft translation
+# imp.poly-quotient-crt · implication · reviewed translation
 
 **Computing the intersection of ideals.** The zero polynomial $g=0$ belongs to every ideal and in particular to $(f)$. For $g\ne0$, we have $g\in\bigcap_iI_i$ if and only if each $p_i^{m_i}$ divides $g$. By unique factorization this holds if and only if $\prod_ip_i^{m_i}$ divides $g$. Since $a$ is a unit, $\bigcap_iI_i=(f)$.
 

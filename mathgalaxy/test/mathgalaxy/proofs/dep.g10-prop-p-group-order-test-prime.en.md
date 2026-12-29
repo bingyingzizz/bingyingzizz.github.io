@@ -1,4 +1,4 @@
-# dep.g10-prop-p-group-order-test-prime · definition · draft translation
+# dep.g10-prop-p-group-order-test-prime · definition · reviewed translation
 
 def.prime used by prop.p-group-order-test
 

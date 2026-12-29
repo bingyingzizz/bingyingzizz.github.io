@@ -1,4 +1,4 @@
-# dep.g-sets-topos.gset · definition · draft translation
+# dep.g-sets-topos.gset · definition · reviewed translation
 
 def.category-of-g-sets used by prop.g-sets-topos
 

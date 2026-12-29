@@ -1,4 +1,4 @@
-# dep.normalizer-action-uses-normal-subgroup · definition · draft translation
+# dep.normalizer-action-uses-normal-subgroup · definition · reviewed translation
 
 def.normal-subgroup used by prop.normalizer-action
 

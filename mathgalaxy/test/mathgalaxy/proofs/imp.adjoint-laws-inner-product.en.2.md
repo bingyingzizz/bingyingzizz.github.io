@@ -1,4 +1,4 @@
-# imp.adjoint-laws-inner-product · implication (derived) · draft translation
+# imp.adjoint-laws-inner-product · implication (derived) · reviewed translation
 
 **Sum and scalar multiple.** The inner product is linear in the first argument and conjugate linear in the second, so
 $$\begin{aligned}

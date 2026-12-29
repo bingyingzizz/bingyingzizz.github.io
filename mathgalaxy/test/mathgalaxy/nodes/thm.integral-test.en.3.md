@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.integral-test)　·　[Chinese page (authoritative)](./thm.integral-test.md)
 
-- [dep.improper-integral-to-integral-test](../proofs/dep.improper-integral-to-integral-test.en.md) · definition (draft)
+- [dep.improper-integral-to-integral-test](../proofs/dep.improper-integral-to-integral-test.en.md) · definition (reviewed)
 
 - [imp.integral-test](../proofs/imp.integral-test.en.md) · implication (draft)
 

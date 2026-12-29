@@ -1,4 +1,4 @@
-# dep.integral-complex-to-fourier-parseval-riemann · definition · draft translation
+# dep.integral-complex-to-fourier-parseval-riemann · definition · reviewed translation
 
 def.integral-complex used by cor.fourier-parseval-riemann
 

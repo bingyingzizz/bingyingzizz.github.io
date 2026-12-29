@@ -1,4 +1,4 @@
-# dep.ln-rayleigh-inner · definition · draft translation
+# dep.ln-rayleigh-inner · definition · reviewed translation
 
 def.inner-product used by def.rayleigh-quotient
 

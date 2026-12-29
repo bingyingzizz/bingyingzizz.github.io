@@ -1,4 +1,4 @@
-# dep.r10-group-presentation-subset · definition · draft translation
+# dep.r10-group-presentation-subset · definition · reviewed translation
 
 def.subset used by def.group-presentation
 

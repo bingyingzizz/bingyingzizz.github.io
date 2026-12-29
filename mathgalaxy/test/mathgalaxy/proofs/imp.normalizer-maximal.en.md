@@ -1,4 +1,4 @@
-# imp.normalizer-maximal · implication · draft translation
+# imp.normalizer-maximal · implication · reviewed translation
 
 prop.stabilizer-subgroup ⇒ prop.normalizer-maximal
 

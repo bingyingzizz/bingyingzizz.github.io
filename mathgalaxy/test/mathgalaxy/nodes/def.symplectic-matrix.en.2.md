@@ -2,15 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.symplectic-matrix)　·　[Chinese page (authoritative)](./def.symplectic-matrix.md)
 
-## Notes · **draft**
-Here $A^{\mathsf T}$ denotes the transpose; the dimension parameter in the notation for the symplectic group is the dimension over the base field. For preservation of pairing and invertibility see `prop.symplectic-group`, and for the determinant see `prop.symplectic-determinant`.
+## Statement · **draft**
+Let $J_0$ be the pairing matrix in the standard symplectic basis. On $K^{2n}$ take the standard symplectic form $\omega(x,y)=x^{\mathsf T}J_0y$. If a matrix satisfies
+$$A^{\mathsf T}J_0A=J_0$$
+and is a square matrix with $2n$ rows, it is called a **symplectic matrix**. The set of all such matrices is denoted $\mathrm{Sp}(2n,K)$ and called the **symplectic group**.
 
-## Incoming relations and proofs
-
-- [dep.spm-sympl](../proofs/dep.spm-sympl.en.md) · definition (reviewed)
-
-- [dep.spm-sb](../proofs/dep.spm-sb.en.md) · definition (draft)
-
-
-Cite: `def.symplectic-matrix` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.symplectic-matrix.en.3.md

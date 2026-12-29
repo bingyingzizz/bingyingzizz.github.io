@@ -2,13 +2,12 @@
 English entry · root `../`
 [in graph](../#n=thm.simple-approximation)　·　[Chinese page (authoritative)](./thm.simple-approximation.md)
 
-## Notes · **draft**
-Nonnegative functions can be approximated monotonically from below. For complex-valued functions, monotonicity means that the moduli of the approximating functions increase pointwise; complex numbers cannot be directly ordered in this way.
+- [dep.extended-real-simple-approximation](../proofs/dep.extended-real-simple-approximation.en.md) · definition (reviewed)
 
-## Incoming relations and proofs
+- [def-link.thm.simple-approximation-measurable-function](../proofs/def-link.thm.simple-approximation-measurable-function.en.md) · definition (reviewed)
 
-- [dep.extended-real-simple-approximation](../proofs/dep.extended-real-simple-approximation.en.md) · definition (draft)
+- [def-link.lplus-simple-approx](../proofs/def-link.lplus-simple-approx.en.md) · definition (reviewed)
 
-- [def-link.thm.simple-approximation-measurable-function](../proofs/def-link.thm.simple-approximation-measurable-function.en.md) · definition (draft)
+- [dep.sym-complex-thm-simple-approximation](../proofs/dep.sym-complex-thm-simple-approximation.en.md) · definition (reviewed)
 
 > continued in nodes/thm.simple-approximation.en.4.md

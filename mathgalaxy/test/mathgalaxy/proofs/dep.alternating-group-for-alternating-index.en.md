@@ -1,4 +1,4 @@
-# dep.alternating-group-for-alternating-index · definition · draft translation
+# dep.alternating-group-for-alternating-index · definition · reviewed translation
 
 def.alternating-group used by prop.alternating-index
 

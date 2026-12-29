@@ -1,4 +1,4 @@
-# imp.sylvester · implication · draft translation
+# imp.sylvester · implication · reviewed translation
 
 Conversely suppose all $D_k>0$. The sole entry of the leading block of order one is $D_1>0$. Suppose the leading block of order $k-1$, $B$, is positive definite. Then $\det B=D_{k-1}>0$, and the determinant criterion for invertibility shows that $B$ is invertible. Set $u=B^{-1}b$, where
 $$A_k=\begin{pmatrix}B&b\\b^{\dagger}&a\end{pmatrix}.$$

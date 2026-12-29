@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-monic-ideal-generator · definition · draft translation
+# dep.polynomial-ring-for-monic-ideal-generator · definition · reviewed translation
 
 def.polynomial-ring used by prop.monic-ideal-generator
 

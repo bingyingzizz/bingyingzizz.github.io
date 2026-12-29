@@ -1,4 +1,4 @@
-# dep.extended-real-simple-approximation · definition · draft translation
+# dep.extended-real-simple-approximation · definition · reviewed translation
 
 def.extended-real used by thm.simple-approximation
 

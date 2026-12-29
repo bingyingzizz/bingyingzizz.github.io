@@ -1,4 +1,4 @@
-# def-link.chausquot-chaus · definition · draft translation
+# def-link.chausquot-chaus · definition · reviewed translation
 
 def.chaus used by prop.chaus-quotient-equiv
 

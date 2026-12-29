@@ -1,4 +1,4 @@
-# imp.functor-preserves-iso · implication · draft translation
+# imp.functor-preserves-iso · implication · reviewed translation
 
 def.functor + def.isomorphism ⇒ prop.functor-preserves-iso
 

@@ -1,4 +1,4 @@
-# dep.lie-inverse-manifold · definition · draft translation
+# dep.lie-inverse-manifold · definition · reviewed translation
 
 def.smooth-manifold used by prop.lie-inverse-smooth
 

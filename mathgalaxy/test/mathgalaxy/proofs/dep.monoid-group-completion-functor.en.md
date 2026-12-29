@@ -1,4 +1,4 @@
-# dep.monoid-group-completion-functor · definition · draft translation
+# dep.monoid-group-completion-functor · definition · reviewed translation
 
 def.functor used by prop.monoid-group-completion
 

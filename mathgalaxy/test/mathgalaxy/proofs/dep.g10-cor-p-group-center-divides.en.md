@@ -1,4 +1,4 @@
-# dep.g10-cor-p-group-center-divides · definition · draft translation
+# dep.g10-cor-p-group-center-divides · definition · reviewed translation
 
 def.divides used by cor.p-group-center
 

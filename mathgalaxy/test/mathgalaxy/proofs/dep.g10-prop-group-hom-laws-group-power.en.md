@@ -1,4 +1,4 @@
-# dep.g10-prop-group-hom-laws-group-power · definition · draft translation
+# dep.g10-prop-group-hom-laws-group-power · definition · reviewed translation
 
 def.group-power used by prop.group-hom-laws
 

@@ -1,4 +1,4 @@
-# dep.commutative-diagram-to-pro-object · definition · draft translation
+# dep.commutative-diagram-to-pro-object · definition · reviewed translation
 
 def.commutative-diagram used by def.pro-object
 

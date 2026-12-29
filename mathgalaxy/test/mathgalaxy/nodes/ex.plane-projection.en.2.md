@@ -7,7 +7,7 @@ The diagonal entries of this diagonal matrix take only the values $0,1$, so $P^2
 
 ## Incoming relations and proofs
 
-- [dep.plane-proj](../proofs/dep.plane-proj.en.md) · definition (draft)
+- [dep.plane-proj](../proofs/dep.plane-proj.en.md) · definition (reviewed)
 
 - [imp.plane-projection](../proofs/imp.plane-projection.en.md) · implication (draft)
 

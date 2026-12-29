@@ -1,4 +1,4 @@
-# imp.preserves-fibered-products-mono · implication · draft translation
+# imp.preserves-fibered-products-mono · implication · reviewed translation
 
 prop.mono-pullback + def.preserves-limit ⇒ prop.preserves-fibered-products-mono
 

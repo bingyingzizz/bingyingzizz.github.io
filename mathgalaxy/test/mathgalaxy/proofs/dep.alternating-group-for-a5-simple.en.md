@@ -1,4 +1,4 @@
-# dep.alternating-group-for-a5-simple · definition · draft translation
+# dep.alternating-group-for-a5-simple · definition · reviewed translation
 
 def.alternating-group used by prop.a5-simple
 

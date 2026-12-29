@@ -1,4 +1,4 @@
-# def-link.compact-theorem · definition · draft translation
+# def-link.compact-theorem · definition · reviewed translation
 
 def.compact used by thm.metric-compact-equiv
 

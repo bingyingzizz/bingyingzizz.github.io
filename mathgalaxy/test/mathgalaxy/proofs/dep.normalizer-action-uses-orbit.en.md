@@ -1,4 +1,4 @@
-# dep.normalizer-action-uses-orbit · definition · draft translation
+# dep.normalizer-action-uses-orbit · definition · reviewed translation
 
 def.orbit used by prop.normalizer-action
 

@@ -1,4 +1,4 @@
-# dep.exterior-derivative-manifold-to-lagrangian-graph · definition · draft translation
+# dep.exterior-derivative-manifold-to-lagrangian-graph · definition · reviewed translation
 
 def.exterior-derivative-manifold used by prop.lagrangian-graph
 

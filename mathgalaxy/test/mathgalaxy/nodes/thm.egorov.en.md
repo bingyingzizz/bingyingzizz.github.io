@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.egorov)　·　[Chinese page (authoritative)](./thm.egorov.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 24 · theorem · cluster Measurable Functions and Convergence (`analysis.measurable`) · Functions of a Real Variable / Mathematical Analysis
 

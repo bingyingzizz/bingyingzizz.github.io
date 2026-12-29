@@ -1,4 +1,4 @@
-# imp.premeasure-to-outer · implication · draft translation
+# imp.premeasure-to-outer · implication · reviewed translation
 
 def.outer-measure + def.bound + prop.countable-union ⇒ prop.outer-measure-induced
 

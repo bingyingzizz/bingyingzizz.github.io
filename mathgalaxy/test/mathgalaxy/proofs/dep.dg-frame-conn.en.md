@@ -1,4 +1,4 @@
-# dep.dg-frame-conn · definition · draft translation
+# dep.dg-frame-conn · definition · reviewed translation
 
 def.moving-frame used by def.connection-form
 

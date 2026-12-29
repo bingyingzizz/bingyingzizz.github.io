@@ -1,4 +1,4 @@
-# dep.abs-to-limit-basic · definition · draft translation
+# dep.abs-to-limit-basic · definition · reviewed translation
 
 def.abs used by prop.limit-basic
 

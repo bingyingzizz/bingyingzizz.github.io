@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.eigsp-eig](../proofs/dep.eigsp-eig.en.md) · definition (reviewed)
 
-- [dep.eigsp-ker](../proofs/dep.eigsp-ker.en.md) · definition (draft)
+- [dep.eigsp-ker](../proofs/dep.eigsp-ker.en.md) · definition (reviewed)
 
 
 Cite: `def.eigenspace` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

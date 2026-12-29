@@ -1,4 +1,4 @@
-# dep.normalizer-for-normalizer-maximal · definition · draft translation
+# dep.normalizer-for-normalizer-maximal · definition · reviewed translation
 
 def.normalizer used by prop.normalizer-maximal
 

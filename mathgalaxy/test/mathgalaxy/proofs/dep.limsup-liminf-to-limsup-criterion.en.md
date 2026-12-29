@@ -1,4 +1,4 @@
-# dep.limsup-liminf-to-limsup-criterion · definition · draft translation
+# dep.limsup-liminf-to-limsup-criterion · definition · reviewed translation
 
 def.limsup-liminf used by prop.limsup-criterion
 

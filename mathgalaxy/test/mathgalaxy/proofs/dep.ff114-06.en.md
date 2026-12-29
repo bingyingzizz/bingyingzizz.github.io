@@ -1,4 +1,4 @@
-# dep.ff114-06 · definition · draft translation
+# dep.ff114-06 · definition · reviewed translation
 
 def.algebraic-extension used by cor.finite-field-separable
 

@@ -1,4 +1,4 @@
-# imp.forgetful-representable · implication · draft translation
+# imp.forgetful-representable · implication · reviewed translation
 
 def.adjoint + def.representable ⇒ prop.forgetful-representable
 

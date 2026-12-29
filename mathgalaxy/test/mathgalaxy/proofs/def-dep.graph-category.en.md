@@ -1,4 +1,4 @@
-# def-dep.graph-category · definition · draft translation
+# def-dep.graph-category · definition · reviewed translation
 
 def.graph used by def.category
 

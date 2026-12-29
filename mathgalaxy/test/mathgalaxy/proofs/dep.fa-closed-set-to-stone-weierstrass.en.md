@@ -1,4 +1,4 @@
-# dep.fa-closed-set-to-stone-weierstrass · definition · draft translation
+# dep.fa-closed-set-to-stone-weierstrass · definition · reviewed translation
 
 def.closed-set used by thm.stone-weierstrass
 

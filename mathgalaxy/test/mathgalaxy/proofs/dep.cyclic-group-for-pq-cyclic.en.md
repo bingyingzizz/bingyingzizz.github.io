@@ -1,4 +1,4 @@
-# dep.cyclic-group-for-pq-cyclic · definition · draft translation
+# dep.cyclic-group-for-pq-cyclic · definition · reviewed translation
 
 def.cyclic-group used by cor.pq-cyclic
 

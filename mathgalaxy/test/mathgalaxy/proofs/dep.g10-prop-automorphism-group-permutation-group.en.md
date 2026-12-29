@@ -1,4 +1,4 @@
-# dep.g10-prop-automorphism-group-permutation-group · definition · draft translation
+# dep.g10-prop-automorphism-group-permutation-group · definition · reviewed translation
 
 def.permutation-group used by prop.automorphism-group
 

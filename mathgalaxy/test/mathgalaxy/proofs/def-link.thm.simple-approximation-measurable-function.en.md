@@ -1,4 +1,4 @@
-# def-link.thm.simple-approximation-measurable-function · definition · draft translation
+# def-link.thm.simple-approximation-measurable-function · definition · reviewed translation
 
 def.measurable-function used by thm.simple-approximation
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.forgetadj-adjoint](../proofs/def-link.forgetadj-adjoint.en.md) · definition (reviewed)
 
-- [dep.cat-top-prop-forgetful-adjoints-examples](../proofs/dep.cat-top-prop-forgetful-adjoints-examples.en.md) · definition (draft)
+- [dep.cat-top-prop-forgetful-adjoints-examples](../proofs/dep.cat-top-prop-forgetful-adjoints-examples.en.md) · definition (reviewed)
 
 
 Cite: `prop.forgetful-adjoints-examples` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

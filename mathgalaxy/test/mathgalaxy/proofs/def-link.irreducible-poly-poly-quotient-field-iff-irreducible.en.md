@@ -1,4 +1,4 @@
-# def-link.irreducible-poly-poly-quotient-field-iff-irreducible · definition · draft translation
+# def-link.irreducible-poly-poly-quotient-field-iff-irreducible · definition · reviewed translation
 
 def.irreducible-poly used by prop.poly-quotient-field-iff-irreducible
 

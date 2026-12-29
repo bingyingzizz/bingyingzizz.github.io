@@ -1,4 +1,4 @@
-# def-dep.limcon-limit · definition · draft translation
+# def-dep.limcon-limit · definition · reviewed translation
 
 def.limit used by prop.limit-construction
 

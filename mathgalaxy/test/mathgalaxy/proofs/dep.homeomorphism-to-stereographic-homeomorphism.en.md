@@ -1,4 +1,4 @@
-# dep.homeomorphism-to-stereographic-homeomorphism · definition · draft translation
+# dep.homeomorphism-to-stereographic-homeomorphism · definition · reviewed translation
 
 def.homeomorphism used by prop.stereographic-homeomorphism
 

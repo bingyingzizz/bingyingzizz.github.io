@@ -1,4 +1,4 @@
-# imp.monic-factor-integer · implication · draft translation
+# imp.monic-factor-integer · implication · reviewed translation
 
 prop.polynomial-ring-domain + thm.fundamental-arithmetic + prop.zmodn-field ⇒ lem.monic-factor-integer
 

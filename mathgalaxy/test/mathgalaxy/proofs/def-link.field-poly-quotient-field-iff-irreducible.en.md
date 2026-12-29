@@ -1,4 +1,4 @@
-# def-link.field-poly-quotient-field-iff-irreducible · definition · draft translation
+# def-link.field-poly-quotient-field-iff-irreducible · definition · reviewed translation
 
 def.field used by prop.poly-quotient-field-iff-irreducible
 

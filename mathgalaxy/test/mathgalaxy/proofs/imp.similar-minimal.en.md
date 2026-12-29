@@ -1,4 +1,4 @@
-# imp.similar-minimal · implication · draft translation
+# imp.similar-minimal · implication · reviewed translation
 
 def.similarity + prop.operator-minimal-polynomial ⇒ prop.similar-minimal
 

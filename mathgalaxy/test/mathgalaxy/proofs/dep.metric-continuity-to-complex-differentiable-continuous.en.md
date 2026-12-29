@@ -1,4 +1,4 @@
-# dep.metric-continuity-to-complex-differentiable-continuous · definition · draft translation
+# dep.metric-continuity-to-complex-differentiable-continuous · definition · reviewed translation
 
 def.metric-continuity used by prop.complex-differentiable-continuous
 

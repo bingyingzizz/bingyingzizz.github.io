@@ -1,4 +1,4 @@
-# def-link.polynomial-ring-finite-field-irreducible-factorization · definition · draft translation
+# def-link.polynomial-ring-finite-field-irreducible-factorization · definition · reviewed translation
 
 def.polynomial-ring used by cor.finite-field-irreducible-factorization
 

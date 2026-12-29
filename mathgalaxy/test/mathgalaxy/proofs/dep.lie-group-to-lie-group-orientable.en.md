@@ -1,4 +1,4 @@
-# dep.lie-group-to-lie-group-orientable · definition · draft translation
+# dep.lie-group-to-lie-group-orientable · definition · reviewed translation
 
 def.lie-group used by prop.lie-group-orientable
 

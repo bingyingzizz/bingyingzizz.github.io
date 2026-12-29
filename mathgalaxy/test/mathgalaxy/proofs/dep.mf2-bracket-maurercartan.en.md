@@ -1,4 +1,4 @@
-# dep.mf2-bracket-maurercartan · definition · draft translation
+# dep.mf2-bracket-maurercartan · definition · reviewed translation
 
 def.lie-bracket used by thm.maurer-cartan
 

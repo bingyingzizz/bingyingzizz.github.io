@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.complex-infinite-product-complex](../proofs/dep.complex-infinite-product-complex.en.md) · definition (draft)
+- [dep.complex-infinite-product-complex](../proofs/dep.complex-infinite-product-complex.en.md) · definition (reviewed)
 
-- [dep.complex-infinite-product-limit](../proofs/dep.complex-infinite-product-limit.en.md) · definition (draft)
+- [dep.complex-infinite-product-limit](../proofs/dep.complex-infinite-product-limit.en.md) · definition (reviewed)
 
-- [dep.complex-infinite-product-abs](../proofs/dep.complex-infinite-product-abs.en.md) · definition (draft)
+- [dep.complex-infinite-product-abs](../proofs/dep.complex-infinite-product-abs.en.md) · definition (reviewed)
 
 
 Cite: `def.infinite-product-complex` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

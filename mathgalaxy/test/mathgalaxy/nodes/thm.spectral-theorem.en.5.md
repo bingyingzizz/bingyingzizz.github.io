@@ -2,13 +2,14 @@
 English entry · root `../`
 [in graph](../#n=thm.spectral-theorem)　·　[Chinese page (authoritative)](./thm.spectral-theorem.md)
 
-## Notes · **reviewed**
-The real spectral theorem gives diagonalization by orthogonal similarity. On a nonzero space one can maximize $\langle Tv,v\rangle$ on the unit sphere. Extremizing $\|Tv\|$ alone guarantees only an eigenvector of $T^2$. For example, $T=\operatorname{diag}(1,-1)$ preserves length on the entire unit circle.
+- [dep.normal-operator-for-thm-spectral-theorem](../proofs/dep.normal-operator-for-thm-spectral-theorem.en.md) · definition (reviewed)
 
-## Incoming relations and proofs
+- [dep.orthogonality-for-thm-spectral-theorem](../proofs/dep.orthogonality-for-thm-spectral-theorem.en.md) · definition (reviewed)
 
-- [dep.char-poly-for-spectral-theorem](../proofs/dep.char-poly-for-spectral-theorem.en.md) · definition (draft)
+- [dep.eigenspace-for-thm-spectral-theorem](../proofs/dep.eigenspace-for-thm-spectral-theorem.en.md) · definition (reviewed)
 
-- [dep.normal-operator-for-thm-spectral-theorem](../proofs/dep.normal-operator-for-thm-spectral-theorem.en.md) · definition (draft)
+- [dep.direct-sum-for-thm-spectral-theorem](../proofs/dep.direct-sum-for-thm-spectral-theorem.en.md) · definition (reviewed)
+
+- [imp.spectral-theorem](../proofs/imp.spectral-theorem.en.md) · implication (reviewed)
 
 > continued in nodes/thm.spectral-theorem.en.6.md

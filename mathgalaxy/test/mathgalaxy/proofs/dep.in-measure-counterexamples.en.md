@@ -1,4 +1,4 @@
-# dep.in-measure-counterexamples · definition · draft translation
+# dep.in-measure-counterexamples · definition · reviewed translation
 
 def.convergence-in-measure used by prop.convergence-counterexamples
 

@@ -1,4 +1,4 @@
-# dep.sequence-limit-to-squeeze · definition · draft translation
+# dep.sequence-limit-to-squeeze · definition · reviewed translation
 
 def.sequence-limit used by thm.squeeze
 

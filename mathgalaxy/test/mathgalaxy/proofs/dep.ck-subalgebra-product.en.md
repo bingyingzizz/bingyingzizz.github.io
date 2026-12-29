@@ -1,4 +1,4 @@
-# dep.ck-subalgebra-product · definition · draft translation
+# dep.ck-subalgebra-product · definition · reviewed translation
 
 def.algebra-over-ring used by def.subalgebra-separating
 

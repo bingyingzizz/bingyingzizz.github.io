@@ -1,4 +1,4 @@
-# def-link.series-fourier-series-divergence-at-point · definition · draft translation
+# def-link.series-fourier-series-divergence-at-point · definition · reviewed translation
 
 def.series used by thm.fourier-series-divergence-at-point
 

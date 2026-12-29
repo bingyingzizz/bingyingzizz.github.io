@@ -1,4 +1,4 @@
-# def-link.indrepr-exactfun · definition · draft translation
+# def-link.indrepr-exactfun · definition · reviewed translation
 
 def.exact-functor used by prop.ind-representable-iff-left-exact
 

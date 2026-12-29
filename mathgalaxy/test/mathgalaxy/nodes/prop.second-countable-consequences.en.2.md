@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.second-countable-consequences)　·　[Chinese page (authoritative)](./prop.second-countable-consequences.md)
 
-- [dep.second-countable-consequences-uses-separable-space](../proofs/dep.second-countable-consequences-uses-separable-space.en.md) · definition (draft)
+- [dep.second-countable-consequences-uses-separable-space](../proofs/dep.second-countable-consequences-uses-separable-space.en.md) · definition (reviewed)
 
-- [dep.second-countable-consequences-uses-second-countable](../proofs/dep.second-countable-consequences-uses-second-countable.en.md) · definition (draft)
+- [dep.second-countable-consequences-uses-second-countable](../proofs/dep.second-countable-consequences-uses-second-countable.en.md) · definition (reviewed)
 
 - [imp.second-countable-consequences](../proofs/imp.second-countable-consequences.en.md) · implication (draft)
 

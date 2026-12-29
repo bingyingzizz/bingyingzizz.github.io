@@ -1,4 +1,4 @@
-# dep.gap-invariant-subspace-kernel-image-vs · definition · draft translation
+# dep.gap-invariant-subspace-kernel-image-vs · definition · reviewed translation
 
 def.kernel-image-vs used by def.invariant-subspace
 

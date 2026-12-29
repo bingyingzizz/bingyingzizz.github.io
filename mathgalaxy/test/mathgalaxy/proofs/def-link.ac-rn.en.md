@@ -1,4 +1,4 @@
-# def-link.ac-rn · definition · draft translation
+# def-link.ac-rn · definition · reviewed translation
 
 def.absolute-continuity used by thm.lebesgue-radon-nikodym
 

@@ -1,4 +1,4 @@
-# dep.complex-to-exp-local-inverse · definition · draft translation
+# dep.complex-to-exp-local-inverse · definition · reviewed translation
 
 def.complex used by prop.exp-local-inverse
 

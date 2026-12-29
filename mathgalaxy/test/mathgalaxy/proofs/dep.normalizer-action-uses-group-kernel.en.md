@@ -1,4 +1,4 @@
-# dep.normalizer-action-uses-group-kernel · definition · draft translation
+# dep.normalizer-action-uses-group-kernel · definition · reviewed translation
 
 def.group-kernel used by prop.normalizer-action
 

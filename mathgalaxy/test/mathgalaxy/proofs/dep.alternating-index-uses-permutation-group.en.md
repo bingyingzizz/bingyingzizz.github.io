@@ -1,4 +1,4 @@
-# dep.alternating-index-uses-permutation-group · definition · draft translation
+# dep.alternating-index-uses-permutation-group · definition · reviewed translation
 
 def.permutation-group used by prop.alternating-index
 

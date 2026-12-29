@@ -1,4 +1,4 @@
-# dep.lieg-field-evaluation · definition · draft translation
+# dep.lieg-field-evaluation · definition · reviewed translation
 
 def.left-invariant-field used by prop.left-invariant-fields
 

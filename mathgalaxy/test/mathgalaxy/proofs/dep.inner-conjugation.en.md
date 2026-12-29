@@ -1,4 +1,4 @@
-# dep.inner-conjugation · definition · draft translation
+# dep.inner-conjugation · definition · reviewed translation
 
 def.group-action used by def.inner-automorphism
 

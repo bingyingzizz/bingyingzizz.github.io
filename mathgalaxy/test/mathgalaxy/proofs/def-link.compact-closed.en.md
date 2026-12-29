@@ -1,4 +1,4 @@
-# def-link.compact-closed · definition · draft translation
+# def-link.compact-closed · definition · reviewed translation
 
 def.compact used by prop.compact-subset-closed
 

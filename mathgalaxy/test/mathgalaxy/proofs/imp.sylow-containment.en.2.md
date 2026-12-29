@@ -1,4 +1,4 @@
-# imp.sylow-containment · implication · draft translation
+# imp.sylow-containment · implication · reviewed translation
 
 Restrict the action to $Q$. By the fixed-point congruence, the number of fixed cosets is congruent to $m$ modulo $p$. Thus at least one coset $gP$ is preserved by every element of $Q$, meaning that for all $q\in Q$ we have $qgP=gP$. Hence $Q$ is contained in the stabilizer of this coset in $G$, that is, $Q\le gPg^{-1}$.
 

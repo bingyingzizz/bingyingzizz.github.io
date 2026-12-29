@@ -1,4 +1,4 @@
-# dep.g10-prop-abelian-rationalization-ring-localization · definition · draft translation
+# dep.g10-prop-abelian-rationalization-ring-localization · definition · reviewed translation
 
 def.ring-localization used by prop.abelian-rationalization
 

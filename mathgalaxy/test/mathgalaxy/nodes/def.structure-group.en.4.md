@@ -8,9 +8,9 @@ English entry · root `../`
 
 - [dep-sg-lie](../proofs/dep-sg-lie.en.md) · definition (draft)
 
-- [dep-sg-action](../proofs/dep-sg-action.en.md) · definition (draft)
+- [dep-sg-action](../proofs/dep-sg-action.en.md) · definition (reviewed)
 
-- [dep-sg-localt](../proofs/dep-sg-localt.en.md) · definition (draft)
+- [dep-sg-localt](../proofs/dep-sg-localt.en.md) · definition (reviewed)
 
 
 Cite: `def.structure-group` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

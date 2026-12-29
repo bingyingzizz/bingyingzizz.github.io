@@ -1,4 +1,4 @@
-# dep.subspace-for-singular-minmax · definition · draft translation
+# dep.subspace-for-singular-minmax · definition · reviewed translation
 
 def.subspace used by cor.singular-minmax
 

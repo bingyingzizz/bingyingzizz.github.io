@@ -1,4 +1,4 @@
-# dep.quotient-group-for-alternating-index · definition · draft translation
+# dep.quotient-group-for-alternating-index · definition · reviewed translation
 
 def.quotient-group used by prop.alternating-index
 

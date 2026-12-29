@@ -1,4 +1,4 @@
-# dep.free-group-for-free-word-reduction · definition · draft translation
+# dep.free-group-for-free-word-reduction · definition · reviewed translation
 
 def.free-group used by prop.free-word-reduction
 

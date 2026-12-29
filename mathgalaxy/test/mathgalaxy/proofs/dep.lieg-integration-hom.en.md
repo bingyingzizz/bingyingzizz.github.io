@@ -1,4 +1,4 @@
-# dep.lieg-integration-hom · definition · draft translation
+# dep.lieg-integration-hom · definition · reviewed translation
 
 def.group-hom used by thm.lie-hom-integration
 

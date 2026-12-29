@@ -1,4 +1,4 @@
-# imp.nilpotent-criteria · implication · draft translation
+# imp.nilpotent-criteria · implication · reviewed translation
 
 def.nilpotent + thm.algebraic-closure-exists + def.determinant + prop.char-poly-basic + thm.cayley-hamilton ⇒ prop.nilpotent-criteria
 

@@ -1,4 +1,4 @@
-# imp.exterior-power-direct-sum · implication · draft translation
+# imp.exterior-power-direct-sum · implication · reviewed translation
 
 For completeness, when $n=0$ both sides are $R$. The defining expression for $\alpha$ in summand $k$ is linear in each exterior power, hence factors through their tensor product. The proof of alternation of $\beta$ uses only that paired terms are negatives of one another, and works in characteristic $2$ too.
 

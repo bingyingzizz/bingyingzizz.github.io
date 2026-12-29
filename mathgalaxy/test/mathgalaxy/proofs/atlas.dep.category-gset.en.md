@@ -1,4 +1,4 @@
-# atlas.dep.category-gset · definition · draft translation
+# atlas.dep.category-gset · definition · reviewed translation
 
 def.category used by def.category-of-g-sets
 

@@ -1,4 +1,4 @@
-# dep.compact-ck-space · definition · draft translation
+# dep.compact-ck-space · definition · reviewed translation
 
 def.compact used by def.ck-space
 

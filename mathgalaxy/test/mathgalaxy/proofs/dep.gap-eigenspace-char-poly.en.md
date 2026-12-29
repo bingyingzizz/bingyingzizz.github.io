@@ -1,4 +1,4 @@
-# dep.gap-eigenspace-char-poly · definition · draft translation
+# dep.gap-eigenspace-char-poly · definition · reviewed translation
 
 def.char-poly used by prop.eigenspace-multiplicity
 

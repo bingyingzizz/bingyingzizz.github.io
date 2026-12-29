@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.polynomial-quotient-basis)　·　[Chinese page (authoritative)](./prop.polynomial-quotient-basis.md)
 
-- [dep.vs-for-polynomial-quotient-basis](../proofs/dep.vs-for-polynomial-quotient-basis.en.md) · definition (draft)
+- [dep.vs-for-polynomial-quotient-basis](../proofs/dep.vs-for-polynomial-quotient-basis.en.md) · definition (reviewed)
 
-- [dep.quotient-ring-for-polynomial-quotient-basis](../proofs/dep.quotient-ring-for-polynomial-quotient-basis.en.md) · definition (draft)
+- [dep.quotient-ring-for-polynomial-quotient-basis](../proofs/dep.quotient-ring-for-polynomial-quotient-basis.en.md) · definition (reviewed)
 
 - [dep.polynomial-ring-for-polynomial-quotient-basis](../proofs/dep.polynomial-ring-for-polynomial-quotient-basis.en.md) · definition (draft)
 

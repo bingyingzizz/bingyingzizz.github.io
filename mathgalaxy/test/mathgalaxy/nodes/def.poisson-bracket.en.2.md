@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.poisson-bracket)　·　[Chinese page (authoritative)](./def.poisson-bracket.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For existence and uniqueness of $X_f$ and $X_g$, see `prop.hamilton-flow`. For the coordinate formula and the Jacobi identity, see `prop.poisson-laws`; for the conservation criterion, see `prop.poisson-conservation`.
 
 ## Incoming relations and proofs

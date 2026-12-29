@@ -1,4 +1,4 @@
-# dep.conjugate-transpose-for-spectral-normal · definition · draft translation
+# dep.conjugate-transpose-for-spectral-normal · definition · reviewed translation
 
 def.conjugate-transpose used by cor.spectral-normal
 

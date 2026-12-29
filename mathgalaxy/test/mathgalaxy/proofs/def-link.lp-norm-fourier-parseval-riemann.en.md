@@ -1,4 +1,4 @@
-# def-link.lp-norm-fourier-parseval-riemann · definition · draft translation
+# def-link.lp-norm-fourier-parseval-riemann · definition · reviewed translation
 
 def.lp-norm used by cor.fourier-parseval-riemann
 

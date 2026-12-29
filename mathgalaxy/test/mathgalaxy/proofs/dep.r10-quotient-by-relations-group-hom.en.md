@@ -1,4 +1,4 @@
-# dep.r10-quotient-by-relations-group-hom · definition · draft translation
+# dep.r10-quotient-by-relations-group-hom · definition · reviewed translation
 
 def.group-hom used by prop.quotient-by-relations
 

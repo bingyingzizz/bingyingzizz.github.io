@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep-rc-test-complete](../proofs/dep-rc-test-complete.en.md) · definition (draft)
 
-- [dep-rc-totbdd](../proofs/dep-rc-totbdd.en.md) · definition (draft)
+- [dep-rc-totbdd](../proofs/dep-rc-totbdd.en.md) · definition (reviewed)
 
 - [dep.relative-compactness-metric-uses-metric-convergence](../proofs/dep.relative-compactness-metric-uses-metric-convergence.en.md) · definition (draft)
 

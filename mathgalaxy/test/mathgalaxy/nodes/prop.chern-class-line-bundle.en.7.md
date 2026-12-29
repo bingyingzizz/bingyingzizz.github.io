@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.chern-class-line-bundle)　·　[Chinese page (authoritative)](./prop.chern-class-line-bundle.md)
 
-- [dep-clb-closed](../proofs/dep-clb-closed.en.md) · definition (draft)
+- [dep-clb-closed](../proofs/dep-clb-closed.en.md) · definition (reviewed)
 
-- [dep-clb-orient](../proofs/dep-clb-orient.en.md) · definition (draft)
+- [dep-clb-orient](../proofs/dep-clb-orient.en.md) · definition (reviewed)
 
 - [ana.sp-clb](../proofs/ana.sp-clb.en.md) · analogy (reviewed)
 

@@ -1,4 +1,4 @@
-# dep.sym-complex-thm-stone-weierstrass-complex · definition · draft translation
+# dep.sym-complex-thm-stone-weierstrass-complex · definition · reviewed translation
 
 def.complex used by thm.stone-weierstrass-complex
 

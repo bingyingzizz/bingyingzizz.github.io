@@ -1,4 +1,4 @@
-# dep.prime-for-finite-field-existence · definition · draft translation
+# dep.prime-for-finite-field-existence · definition · reviewed translation
 
 def.prime used by thm.finite-field-existence
 

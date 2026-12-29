@@ -1,4 +1,4 @@
-# dep.forgetful-functor · definition · draft translation
+# dep.forgetful-functor · definition · reviewed translation
 
 def.functor used by def.forgetful-functor
 

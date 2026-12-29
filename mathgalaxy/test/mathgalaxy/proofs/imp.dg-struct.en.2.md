@@ -1,4 +1,4 @@
-# imp.dg-struct · implication · draft translation
+# imp.dg-struct · implication · reviewed translation
 
 **First equation.** The map $r$ is of class $C^2$, so $\mathrm d^2r=0$. The frame is of class $C^1$, hence $\omega^i=\langle\mathrm dr,e_i\rangle$ is also of class $C^1$. Apply the graded product rule to $\mathrm dr=\sum_j\omega^j e_j$. Since $\omega^j$ has degree one, the second term has a minus sign:
 $$\begin{aligned}

@@ -1,4 +1,4 @@
-# dep.complex-for-fundamental-algebra · definition · draft translation
+# dep.complex-for-fundamental-algebra · definition · reviewed translation
 
 def.complex used by thm.fundamental-algebra
 

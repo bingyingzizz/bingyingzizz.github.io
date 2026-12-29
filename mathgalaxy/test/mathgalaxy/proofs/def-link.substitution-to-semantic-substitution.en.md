@@ -1,4 +1,4 @@
-# def-link.substitution-to-semantic-substitution · definition · draft translation
+# def-link.substitution-to-semantic-substitution · definition · reviewed translation
 
 def.substitution used by lem.semantic-substitution
 

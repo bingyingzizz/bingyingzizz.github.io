@@ -1,4 +1,4 @@
-# imp.tu-frenet · implication · draft translation
+# imp.tu-frenet · implication · reviewed translation
 
 def.frenet-frame + prop.cross-product-laws + thm.derivative-rules + prop.orthonormal-coordinates ⇒ thm.frenet-serret
 

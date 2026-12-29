@@ -6,7 +6,7 @@ See `def.orthogonal-matrix` for the analogous condition on real square matrices.
 
 ## Incoming relations and proofs
 
-- [dep.ln-unitary-ctranspose](../proofs/dep.ln-unitary-ctranspose.en.md) · definition (draft)
+- [dep.ln-unitary-ctranspose](../proofs/dep.ln-unitary-ctranspose.en.md) · definition (reviewed)
 
 - [dep.ln-unitary-matrix](../proofs/dep.ln-unitary-matrix.en.md) · definition (draft)
 

@@ -23,14 +23,13 @@ $$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j)$$
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 4 页](./def.complex-measure.4.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Astra/6b31ed1f-3670-83e9-aef1-a46e38fe11cb (2026-12-28) · Chinese is authoritative
 > English abstract 续见 [第 2 页](./def.complex-measure.2.md)
 
 refs: Rudi Weikard, Real Analysis, MA 645/646 (2024), §2.5.1, p. 16；G. B. Folland, Real Analysis, 2nd ed., §3.3, p. 93
 
 外部：Wikipedia https://en.wikipedia.org/wiki/Complex_measure
 
-## 说明
-实部与虚部分别给出有限符号测度。全变差的有限性见 `prop.total-variation-basics`。
+> 说明见 `notes/def.complex-measure.md`
 
 引用：`def.complex-measure`（内容 v1.0.0）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

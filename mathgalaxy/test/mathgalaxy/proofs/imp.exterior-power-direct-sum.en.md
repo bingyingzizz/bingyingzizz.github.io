@@ -1,4 +1,4 @@
-# imp.exterior-power-direct-sum · implication · draft translation
+# imp.exterior-power-direct-sum · implication · reviewed translation
 
 prop.exterior-module-universal-and-operations + def.exterior-power-module + def.tensor-module + prop.module-tensor-universal + prop.permutation-sign ⇒ thm.exterior-power-direct-sum
 

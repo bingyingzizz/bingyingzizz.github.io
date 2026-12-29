@@ -1,4 +1,4 @@
-# dep.regmono-equalizer · definition · draft translation
+# dep.regmono-equalizer · definition · reviewed translation
 
 def.equalizer used by def.regular-monomorphism
 

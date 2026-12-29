@@ -1,4 +1,4 @@
-# dep.centralizer-stabilizer-centralizer · definition · draft translation
+# dep.centralizer-stabilizer-centralizer · definition · reviewed translation
 
 def.centralizer used by prop.centralizer-stabilizer
 

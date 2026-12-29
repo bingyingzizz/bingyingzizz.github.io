@@ -1,4 +1,4 @@
-# dep.left-coset-action-uses-group-action · definition · draft translation
+# dep.left-coset-action-uses-group-action · definition · reviewed translation
 
 def.group-action used by lem.left-coset-action
 

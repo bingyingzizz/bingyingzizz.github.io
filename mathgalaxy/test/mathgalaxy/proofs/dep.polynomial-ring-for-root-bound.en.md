@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-root-bound · definition · draft translation
+# dep.polynomial-ring-for-root-bound · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by prop.root-bound
 

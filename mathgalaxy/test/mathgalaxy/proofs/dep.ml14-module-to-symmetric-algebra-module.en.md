@@ -1,4 +1,4 @@
-# dep.ml14-module-to-symmetric-algebra-module · definition · draft translation
+# dep.ml14-module-to-symmetric-algebra-module · definition · reviewed translation
 
 def.module used by def.symmetric-algebra-module
 

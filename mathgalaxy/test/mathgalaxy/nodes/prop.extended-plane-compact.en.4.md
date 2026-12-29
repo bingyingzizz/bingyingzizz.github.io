@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.extended-plane-compact)　·　[Chinese page (authoritative)](./prop.extended-plane-compact.md)
 
-- [dep.homeomorphism-to-extended-plane-compact](../proofs/dep.homeomorphism-to-extended-plane-compact.en.md) · definition (draft)
+- [dep.homeomorphism-to-extended-plane-compact](../proofs/dep.homeomorphism-to-extended-plane-compact.en.md) · definition (reviewed)
 
 - [e107.implication](../proofs/e107.implication.en.md) · implication (draft)
 

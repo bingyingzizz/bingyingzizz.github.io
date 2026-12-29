@@ -1,4 +1,4 @@
-# imp.sylow-2 · implication (derived) · draft translation
+# imp.sylow-2 · implication (derived) · reviewed translation
 
 thm.class-equation + prop.centralizer-subgroup + prop.cauchy-group-order + prop.cyclic-model + def.normal-subgroup + prop.quotient-group-construction + thm.subgroup-correspondence + thm.lagrange ⇒ prop.sylow-existence
 

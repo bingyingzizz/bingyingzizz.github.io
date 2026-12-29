@@ -1,4 +1,4 @@
-# dep.cross-vector-space · definition · draft translation
+# dep.cross-vector-space · definition · reviewed translation
 
 def.vector-space used by def.cross-product
 

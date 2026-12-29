@@ -1,4 +1,4 @@
-# dep.trace-contraction-trace · definition · draft translation
+# dep.trace-contraction-trace · definition · reviewed translation
 
 def.trace used by prop.trace-contraction
 

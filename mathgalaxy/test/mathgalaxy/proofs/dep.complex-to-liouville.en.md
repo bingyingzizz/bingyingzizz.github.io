@@ -1,4 +1,4 @@
-# dep.complex-to-liouville · definition · draft translation
+# dep.complex-to-liouville · definition · reviewed translation
 
 def.complex used by thm.liouville
 

@@ -1,4 +1,4 @@
-# imp.cyclic-subgroups · implication · draft translation
+# imp.cyclic-subgroups · implication · reviewed translation
 
 prop.cyclic-model + thm.int-division + prop.nat-well-order ⇒ prop.cyclic-subgroups
 

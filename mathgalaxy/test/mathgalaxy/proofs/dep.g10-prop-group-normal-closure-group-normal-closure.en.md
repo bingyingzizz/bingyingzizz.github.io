@@ -1,4 +1,4 @@
-# dep.g10-prop-group-normal-closure-group-normal-closure · definition · draft translation
+# dep.g10-prop-group-normal-closure-group-normal-closure · definition · reviewed translation
 
 def.group-normal-closure used by prop.group-normal-closure
 

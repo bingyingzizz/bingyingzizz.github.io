@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.left-invariant-form-evaluation)　·　[Chinese page (authoritative)](./prop.left-invariant-form-evaluation.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $G$ be an $n$-dimensional Lie group and $0\le k\le n$. Evaluation at the identity gives a linear isomorphism from the space of left-invariant $k$-forms to $\bigwedge^k T_e^*G$, of dimension $\binom nk$. The inverse sends $\alpha$ to $\omega_g=(\mathrm d(L_{g^{-1}})_g)^*\alpha$.
 
 ## Incoming relations and proofs

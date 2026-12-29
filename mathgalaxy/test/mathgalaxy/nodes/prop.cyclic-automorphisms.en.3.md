@@ -2,14 +2,12 @@
 English entry · root `../`
 [in graph](../#n=prop.cyclic-automorphisms)　·　[Chinese page (authoritative)](./prop.cyclic-automorphisms.md)
 
-- [imp.cyclic-automorphisms](../proofs/imp.cyclic-automorphisms.en.md) · implication (draft)
+- [dep.g10-prop-cyclic-automorphisms-group-hom](../proofs/dep.g10-prop-cyclic-automorphisms-group-hom.en.md) · definition (reviewed)
 
-- [dep.zmodn-for-cyclic-automorphisms](../proofs/dep.zmodn-for-cyclic-automorphisms.en.md) · definition (draft)
+- [imp.cyclic-automorphisms](../proofs/imp.cyclic-automorphisms.en.md) · implication (reviewed)
 
-- [dep.cyclic-group-for-cyclic-automorphisms](../proofs/dep.cyclic-group-for-cyclic-automorphisms.en.md) · definition (draft)
+- [dep.zmodn-for-cyclic-automorphisms](../proofs/dep.zmodn-for-cyclic-automorphisms.en.md) · definition (reviewed)
 
-- [dep.automorphism-group-for-cyclic-automorphisms](../proofs/dep.automorphism-group-for-cyclic-automorphisms.en.md) · definition (draft)
+- [dep.cyclic-group-for-cyclic-automorphisms](../proofs/dep.cyclic-group-for-cyclic-automorphisms.en.md) · definition (reviewed)
 
-
-Cite: `prop.cyclic-automorphisms` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.cyclic-automorphisms.en.4.md

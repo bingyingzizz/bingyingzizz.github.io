@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.gram-schmidt)　·　[Chinese page (authoritative)](./thm.gram-schmidt.md)
 
-- [dep.orthogonality-for-thm-gram-schmidt](../proofs/dep.orthogonality-for-thm-gram-schmidt.en.md) · definition (draft)
+- [dep.orthogonality-for-thm-gram-schmidt](../proofs/dep.orthogonality-for-thm-gram-schmidt.en.md) · definition (reviewed)
 
 - [imp.gram-schmidt](../proofs/imp.gram-schmidt.en.md) · implication (draft)
 

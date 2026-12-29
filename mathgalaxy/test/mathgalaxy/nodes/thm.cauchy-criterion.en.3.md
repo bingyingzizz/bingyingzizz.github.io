@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.cauchy-criterion)　·　[Chinese page (authoritative)](./thm.cauchy-criterion.md)
 
-- [dep.sequence-limit-to-cauchy-criterion](../proofs/dep.sequence-limit-to-cauchy-criterion.en.md) · definition (draft)
+- [dep.sequence-limit-to-cauchy-criterion](../proofs/dep.sequence-limit-to-cauchy-criterion.en.md) · definition (reviewed)
 
 - [dep.cauchyseq-criterion](../proofs/dep.cauchyseq-criterion.en.md) · definition (reviewed)
 

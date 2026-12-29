@@ -1,4 +1,4 @@
-# dep.complex-to-winding-number · definition · draft translation
+# dep.complex-to-winding-number · definition · reviewed translation
 
 def.complex used by def.winding-number
 

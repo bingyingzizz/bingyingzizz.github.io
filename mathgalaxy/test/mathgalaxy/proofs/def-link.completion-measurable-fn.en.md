@@ -1,4 +1,4 @@
-# def-link.completion-measurable-fn · definition · draft translation
+# def-link.completion-measurable-fn · definition · reviewed translation
 
 def.null-set used by prop.completion-measurable-function
 

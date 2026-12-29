@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-weyl-monotonicity · definition · draft translation
+# dep.eigenvalue-for-weyl-monotonicity · definition · reviewed translation
 
 def.eigenvalue used by cor.weyl-monotonicity
 

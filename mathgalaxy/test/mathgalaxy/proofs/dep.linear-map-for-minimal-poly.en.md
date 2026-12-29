@@ -1,4 +1,4 @@
-# dep.linear-map-for-minimal-poly · definition · draft translation
+# dep.linear-map-for-minimal-poly · definition · reviewed translation
 
 def.linear-map used by def.minimal-poly
 

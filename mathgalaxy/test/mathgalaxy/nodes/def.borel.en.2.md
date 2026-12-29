@@ -11,6 +11,6 @@ On the real line one may also use half-open intervals to generate the Borel sigm
 
 ## Incoming relations and proofs
 
-- [def-link.generated-borel](../proofs/def-link.generated-borel.en.md) · definition (draft)
+- [def-link.generated-borel](../proofs/def-link.generated-borel.en.md) · definition (reviewed)
 
 > continued in nodes/def.borel.en.3.md

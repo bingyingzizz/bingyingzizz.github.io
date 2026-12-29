@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.group-normal-closure)　·　[Chinese page (authoritative)](./prop.group-normal-closure.md)
 
-- [dep.g10-prop-group-normal-closure-inner-automorphism](../proofs/dep.g10-prop-group-normal-closure-inner-automorphism.en.md) · definition (draft)
+- [dep.g10-prop-group-normal-closure-inner-automorphism](../proofs/dep.g10-prop-group-normal-closure-inner-automorphism.en.md) · definition (reviewed)
 
 
 Cite: `prop.group-normal-closure` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

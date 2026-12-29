@@ -1,4 +1,4 @@
-# dep.comaximal-to-poly-quotient-crt · definition · draft translation
+# dep.comaximal-to-poly-quotient-crt · definition · reviewed translation
 
 def.comaximal used by cor.poly-quotient-crt
 

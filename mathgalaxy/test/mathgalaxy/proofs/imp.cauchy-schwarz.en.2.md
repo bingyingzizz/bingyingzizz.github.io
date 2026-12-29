@@ -1,4 +1,4 @@
-# imp.cauchy-schwarz · implication · draft translation
+# imp.cauchy-schwarz · implication · reviewed translation
 
 If $v = 0$, both sides are $0$, and $u, v$ are linearly dependent. Suppose $v \ne 0$. The inner product is linear in its first argument and conjugate linear in its second, so for $t \in K$,
 $$0 \le \|u - t v\|^{2} = \|u\|^{2} - \bar{t}\,\langle u, v\rangle - t\,\overline{\langle u, v\rangle} + |t|^{2}\|v\|^{2}.$$

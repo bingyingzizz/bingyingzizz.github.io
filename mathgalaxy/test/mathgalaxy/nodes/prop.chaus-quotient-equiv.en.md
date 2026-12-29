@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.chaus-quotient-equiv)　·　[Chinese page (authoritative)](./prop.chaus-quotient-equiv.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 16 · proposition · cluster Compact Hausdorff Spaces (`topo.chaus`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\pi : S \to T$ be a continuous map between compact Hausdorff spaces. The following four conditions are equivalent:
 
 1. $\pi$ is a **quotient map**;

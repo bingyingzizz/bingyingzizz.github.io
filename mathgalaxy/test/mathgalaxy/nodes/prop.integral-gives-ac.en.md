@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.integral-gives-ac)　·　[Chinese page (authoritative)](./prop.integral-gives-ac.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement draft · notes reviewed · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 34 · proposition · cluster Signed Measures and Decompositions (`analysis.signed`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\mu$ be a positive measure and $f$ an extended real-valued measurable function with at least one of $\int f^+\,d\mu$ and $\int f^-\,d\mu$ finite. Define
 
 $$\nu(E) := \int_E f d\mu$$

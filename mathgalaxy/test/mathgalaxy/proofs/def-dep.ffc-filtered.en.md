@@ -1,4 +1,4 @@
-# def-dep.ffc-filtered · definition · draft translation
+# def-dep.ffc-filtered · definition · reviewed translation
 
 def.filtered-category used by prop.filtered-finite-colimits
 

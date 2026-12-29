@@ -1,4 +1,4 @@
-# dep.centralizer-stab · implication · draft translation
+# dep.centralizer-stab · implication · reviewed translation
 
 def.stabilizer + def.group-action + def.centralizer + def.orbit ⇒ prop.centralizer-stabilizer
 

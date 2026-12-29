@@ -1,4 +1,4 @@
-# dep.subgroup-index-uses-subgroup · definition · draft translation
+# dep.subgroup-index-uses-subgroup · definition · reviewed translation
 
 def.subgroup used by def.subgroup-index
 

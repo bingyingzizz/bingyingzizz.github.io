@@ -1,4 +1,4 @@
-# dep.algebraic-closure-for-diagonalizable-over-closure · definition · draft translation
+# dep.algebraic-closure-for-diagonalizable-over-closure · definition · reviewed translation
 
 def.algebraic-closure used by cor.diagonalizable-over-closure
 

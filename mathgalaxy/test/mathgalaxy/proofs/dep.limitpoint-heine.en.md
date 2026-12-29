@@ -1,4 +1,4 @@
-# dep.limitpoint-heine · definition · draft translation
+# dep.limitpoint-heine · definition · reviewed translation
 
 def.limit-point used by thm.heine-function-limit
 

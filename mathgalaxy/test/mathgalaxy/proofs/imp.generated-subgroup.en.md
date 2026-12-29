@@ -1,4 +1,4 @@
-# imp.generated-subgroup · implication · draft translation
+# imp.generated-subgroup · implication · reviewed translation
 
 def.generated-subgroup + def.subgroup + prop.group-basic ⇒ prop.generated-subgroup
 

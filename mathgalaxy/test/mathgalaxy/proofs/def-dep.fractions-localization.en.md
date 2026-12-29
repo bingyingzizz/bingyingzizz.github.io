@@ -1,4 +1,4 @@
-# def-dep.fractions-localization · definition · draft translation
+# def-dep.fractions-localization · definition · reviewed translation
 
 def.localization used by prop.calculus-of-fractions
 

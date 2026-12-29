@@ -1,4 +1,4 @@
-# imp.forgetful-representable · implication · draft translation
+# imp.forgetful-representable · implication · reviewed translation
 
 By `def.adjoint`, adjunction gives a bijection natural in $A$:
 $$\operatorname{Hom}_{\mathcal C}(F(1),A)\cong\operatorname{Hom}_{\mathbf{Set}}(1,U(A)).$$

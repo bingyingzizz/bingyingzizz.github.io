@@ -1,4 +1,4 @@
-# def-link.limsup-liminf-ratio-test-eventual · definition · draft translation
+# def-link.limsup-liminf-ratio-test-eventual · definition · reviewed translation
 
 def.limsup-liminf used by prop.ratio-test-eventual
 

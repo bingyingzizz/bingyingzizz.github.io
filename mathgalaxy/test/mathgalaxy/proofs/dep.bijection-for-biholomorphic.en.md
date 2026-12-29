@@ -1,4 +1,4 @@
-# dep.bijection-for-biholomorphic · definition · draft translation
+# dep.bijection-for-biholomorphic · definition · reviewed translation
 
 def.bijection used by def.biholomorphic
 

@@ -1,4 +1,4 @@
-# dep.action-partition-uses-quotient-set · definition · draft translation
+# dep.action-partition-uses-quotient-set · definition · reviewed translation
 
 def.quotient-set used by prop.action-partition
 

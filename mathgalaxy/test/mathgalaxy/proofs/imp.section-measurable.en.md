@@ -1,4 +1,4 @@
-# imp.section-measurable · implication · draft translation
+# imp.section-measurable · implication · reviewed translation
 
 def.section + prop.product-sigma-generated + def.measurable-function ⇒ prop.section-measurable
 

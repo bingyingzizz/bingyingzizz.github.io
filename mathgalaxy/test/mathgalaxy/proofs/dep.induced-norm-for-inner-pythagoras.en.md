@@ -1,4 +1,4 @@
-# dep.induced-norm-for-inner-pythagoras · definition · draft translation
+# dep.induced-norm-for-inner-pythagoras · definition · reviewed translation
 
 def.induced-norm used by prop.inner-pythagoras
 

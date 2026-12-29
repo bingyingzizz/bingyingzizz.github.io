@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.finite-dual-equivalence)　·　[Chinese page (authoritative)](./prop.finite-dual-equivalence.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 27 · proposition · cluster Functors and Natural Transformations (`cat.functor`) · Category Theory / Abstract Algebra
 

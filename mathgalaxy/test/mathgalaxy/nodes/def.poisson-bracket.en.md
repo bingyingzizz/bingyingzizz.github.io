@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.poisson-bracket)　·　[Chinese page (authoritative)](./def.poisson-bracket.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 35 · definition · cluster Symplectic Manifolds and Hamiltonian Mechanics (`diffgeom.symplectic`) · Differential Geometry
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $(M, \omega)$ be a symplectic manifold and let $f, g \in C^{\infty}(M)$. The **Poisson bracket** is defined by
 
 $$\{f, g\} := \omega(X_{f}, X_{g}) = -\iota_{X_{f}}\iota_{X_{g}}\omega = X_{g}(f) ,$$

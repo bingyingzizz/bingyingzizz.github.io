@@ -1,4 +1,4 @@
-# dep.strict-morphism-to-strict-morphism-examples · definition · draft translation
+# dep.strict-morphism-to-strict-morphism-examples · definition · reviewed translation
 
 def.strict-morphism used by prop.strict-morphism-examples
 

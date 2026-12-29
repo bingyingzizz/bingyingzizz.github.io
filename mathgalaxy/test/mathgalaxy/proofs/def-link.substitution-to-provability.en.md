@@ -1,4 +1,4 @@
-# def-link.substitution-to-provability · definition · draft translation
+# def-link.substitution-to-provability · definition · reviewed translation
 
 def.substitution used by def.provability
 

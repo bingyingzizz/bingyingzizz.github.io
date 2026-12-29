@@ -1,4 +1,4 @@
-# dep.sequence-limit-to-abel-dirichlet-series · definition · draft translation
+# dep.sequence-limit-to-abel-dirichlet-series · definition · reviewed translation
 
 def.sequence-limit used by thm.abel-dirichlet-series
 

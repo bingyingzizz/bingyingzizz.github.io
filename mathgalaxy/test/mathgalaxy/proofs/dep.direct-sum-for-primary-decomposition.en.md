@@ -1,4 +1,4 @@
-# dep.direct-sum-for-primary-decomposition · definition · draft translation
+# dep.direct-sum-for-primary-decomposition · definition · reviewed translation
 
 def.module-internal-direct-sum used by thm.primary-decomposition
 

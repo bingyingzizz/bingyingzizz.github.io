@@ -1,4 +1,4 @@
-# dep.hamilton-flow-flow · definition · draft translation
+# dep.hamilton-flow-flow · definition · reviewed translation
 
 def.flow used by prop.hamilton-flow
 

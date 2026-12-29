@@ -1,4 +1,4 @@
-# dep.conjugate-transpose-for-positive-factor · definition · draft translation
+# dep.conjugate-transpose-for-positive-factor · definition · reviewed translation
 
 def.conjugate-transpose used by prop.positive-factor
 

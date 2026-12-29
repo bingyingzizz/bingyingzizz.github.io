@@ -1,4 +1,4 @@
-# dep.ff114-09 · definition · draft translation
+# dep.ff114-09 · definition · reviewed translation
 
 def.divides used by thm.finite-field-subfield
 

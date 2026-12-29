@@ -1,4 +1,4 @@
-# dep.normal-subgroup-to-profinite-completion-image · definition · draft translation
+# dep.normal-subgroup-to-profinite-completion-image · definition · reviewed translation
 
 def.normal-subgroup used by prop.profinite-completion-image
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.cauchy-in-measure)　·　[Chinese page (authoritative)](./def.cauchy-in-measure.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The definition is unchanged if the inequality at the threshold is strict or non-strict: compare by halving the positive threshold. For existence of a limit see `thm.cauchy-in-measure`; for uniqueness see `prop.measure-limit-unique`.
 
 ## Incoming relations and proofs

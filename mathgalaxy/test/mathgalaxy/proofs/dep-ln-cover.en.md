@@ -1,4 +1,4 @@
-# dep-ln-cover · definition · draft translation
+# dep-ln-cover · definition · reviewed translation
 
 def.topology used by def.lebesgue-number
 

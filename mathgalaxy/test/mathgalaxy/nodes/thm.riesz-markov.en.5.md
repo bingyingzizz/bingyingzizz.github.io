@@ -6,11 +6,11 @@ English entry · root `../`
 
 - [dep.rm-lc](../proofs/dep.rm-lc.en.md) · definition (reviewed)
 
-- [dep.rm-hausdorff](../proofs/dep.rm-hausdorff.en.md) · definition (draft)
+- [dep.rm-hausdorff](../proofs/dep.rm-hausdorff.en.md) · definition (reviewed)
 
 - [ana.rm-cond-measure](../proofs/ana.rm-cond-measure.en.md) · analogy (draft)
 
-- [dep.rm-radon](../proofs/dep.rm-radon.en.md) · definition (draft)
+- [dep.rm-radon](../proofs/dep.rm-radon.en.md) · definition (reviewed)
 
 - [dep.rm-integral](../proofs/dep.rm-integral.en.md) · definition (draft)
 

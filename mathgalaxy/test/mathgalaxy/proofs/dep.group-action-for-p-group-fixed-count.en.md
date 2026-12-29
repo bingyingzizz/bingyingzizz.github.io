@@ -1,4 +1,4 @@
-# dep.group-action-for-p-group-fixed-count · definition · draft translation
+# dep.group-action-for-p-group-fixed-count · definition · reviewed translation
 
 def.group-action used by lem.p-group-fixed-count
 

@@ -1,4 +1,4 @@
-# imp.fa-sw-complex · implication · draft translation
+# imp.fa-sw-complex · implication · reviewed translation
 
 **$B$ separates points.** When $x\ne y$, choose $f\in A$ with $f(x)\ne f(y)$. At least one of $\operatorname{Re}f$ and $\operatorname{Im}f$ takes different values at $x,y$, and it belongs to $B$.
 

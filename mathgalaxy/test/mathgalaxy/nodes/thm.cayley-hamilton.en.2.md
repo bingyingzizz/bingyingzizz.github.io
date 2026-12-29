@@ -7,6 +7,6 @@ First compute $\chi_T(x)=\sum_k c_kx^k$ in $K[x]$ and then evaluate according to
 
 ## Incoming relations and proofs
 
-- [dep.char-poly-for-thm-cayley-hamilton](../proofs/dep.char-poly-for-thm-cayley-hamilton.en.md) · definition (draft)
+- [dep.char-poly-for-thm-cayley-hamilton](../proofs/dep.char-poly-for-thm-cayley-hamilton.en.md) · definition (reviewed)
 
 > continued in nodes/thm.cayley-hamilton.en.3.md

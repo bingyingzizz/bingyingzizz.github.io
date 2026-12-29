@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.totally-bounded)　·　[Chinese page (authoritative)](./def.totally-bounded.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 20 · definition · cluster Metric Spaces (`topology.metric`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 A metric space $(X,d)$ is **totally bounded** (precompact) if for every $\varepsilon>0$ there is a finite set $F\subseteq X$ such that
 
 $$X=\bigcup_{x\in F}B(x,\varepsilon).$$

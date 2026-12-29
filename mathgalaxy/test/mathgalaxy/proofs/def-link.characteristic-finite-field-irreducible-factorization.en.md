@@ -1,4 +1,4 @@
-# def-link.characteristic-finite-field-irreducible-factorization · definition · draft translation
+# def-link.characteristic-finite-field-irreducible-factorization · definition · reviewed translation
 
 def.characteristic used by cor.finite-field-irreducible-factorization
 

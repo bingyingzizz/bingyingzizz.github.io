@@ -1,4 +1,4 @@
-# dep.balanced-examples-category-of-rings · definition · draft translation
+# dep.balanced-examples-category-of-rings · definition · reviewed translation
 
 def.category-of-rings used by prop.balanced-examples
 

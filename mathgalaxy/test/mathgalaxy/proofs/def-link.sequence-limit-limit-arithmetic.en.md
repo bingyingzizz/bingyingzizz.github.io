@@ -1,4 +1,4 @@
-# def-link.sequence-limit-limit-arithmetic · definition · draft translation
+# def-link.sequence-limit-limit-arithmetic · definition · reviewed translation
 
 def.sequence-limit used by prop.limit-arithmetic
 

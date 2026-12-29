@@ -1,4 +1,4 @@
-# dep.series-to-gauss-test · definition · draft translation
+# dep.series-to-gauss-test · definition · reviewed translation
 
 def.series used by thm.gauss-test
 

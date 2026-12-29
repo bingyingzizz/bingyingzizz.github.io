@@ -1,4 +1,4 @@
-# dep.sym-complex-def-isolated-singularity · definition · draft translation
+# dep.sym-complex-def-isolated-singularity · definition · reviewed translation
 
 def.complex used by def.isolated-singularity
 

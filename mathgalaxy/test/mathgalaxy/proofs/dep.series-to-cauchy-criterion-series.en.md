@@ -1,4 +1,4 @@
-# dep.series-to-cauchy-criterion-series · definition · draft translation
+# dep.series-to-cauchy-criterion-series · definition · reviewed translation
 
 def.series used by thm.cauchy-criterion-series
 

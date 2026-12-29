@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.measurable-function-to-almost-uniform](../proofs/dep.measurable-function-to-almost-uniform.en.md) · definition (draft)
+- [dep.measurable-function-to-almost-uniform](../proofs/dep.measurable-function-to-almost-uniform.en.md) · definition (reviewed)
 
-- [dep.measure-to-almost-uniform](../proofs/dep.measure-to-almost-uniform.en.md) · definition (draft)
+- [dep.measure-to-almost-uniform](../proofs/dep.measure-to-almost-uniform.en.md) · definition (reviewed)
 
-- [dep.uniform-to-almost-uniform](../proofs/dep.uniform-to-almost-uniform.en.md) · definition (draft)
+- [dep.uniform-to-almost-uniform](../proofs/dep.uniform-to-almost-uniform.en.md) · definition (reviewed)
 
 
 Cite: `def.almost-uniform-convergence` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

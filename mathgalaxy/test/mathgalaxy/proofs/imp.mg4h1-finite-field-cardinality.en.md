@@ -1,4 +1,4 @@
-# imp.mg4h1-finite-field-cardinality · implication · draft translation
+# imp.mg4h1-finite-field-cardinality · implication · reviewed translation
 
 prop.prime-subfield + prop.coordinate-isomorphism ⇒ thm.finite-field-cardinality
 

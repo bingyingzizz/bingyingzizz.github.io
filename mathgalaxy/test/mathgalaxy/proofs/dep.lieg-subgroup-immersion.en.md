@@ -1,4 +1,4 @@
-# dep.lieg-subgroup-immersion · definition · draft translation
+# dep.lieg-subgroup-immersion · definition · reviewed translation
 
 def.manifold-immersion used by def.lie-subgroup
 

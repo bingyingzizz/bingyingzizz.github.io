@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.cross-product-laws)　·　[Chinese page (authoritative)](./prop.cross-product-laws.md)
 
-- [dep.cross-laws-orthogonal-matrix](../proofs/dep.cross-laws-orthogonal-matrix.en.md) · definition (draft)
+- [dep.cross-laws-orthogonal-matrix](../proofs/dep.cross-laws-orthogonal-matrix.en.md) · definition (reviewed)
 
 - [imp.cross-product-laws](../proofs/imp.cross-product-laws.en.md) · implication (draft)
 

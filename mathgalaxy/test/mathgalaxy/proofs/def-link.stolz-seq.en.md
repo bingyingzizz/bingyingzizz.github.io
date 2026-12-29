@@ -1,4 +1,4 @@
-# def-link.stolz-seq · definition · draft translation
+# def-link.stolz-seq · definition · reviewed translation
 
 def.sequence-limit used by thm.stolz-cesaro
 

@@ -1,4 +1,4 @@
-# dep.principal-bundle-transitions-uses-torsor · definition · draft translation
+# dep.principal-bundle-transitions-uses-torsor · definition · reviewed translation
 
 def.torsor used by prop.principal-bundle-transitions
 

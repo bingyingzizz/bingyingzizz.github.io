@@ -7,7 +7,7 @@ The underlying set of $S$ itself can serve as the basis of the free object.
 
 ## Incoming relations and proofs
 
-- [imp.chaus-quotient-of-free](../proofs/imp.chaus-quotient-of-free.en.md) · implication (draft)
+- [imp.chaus-quotient-of-free](../proofs/imp.chaus-quotient-of-free.en.md) · implication (reviewed)
 
 - [dep.chaus-quotient-free-uses-quotient](../proofs/dep.chaus-quotient-free-uses-quotient.en.md) · definition (draft)
 

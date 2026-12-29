@@ -1,4 +1,4 @@
-# dep.order-topology-field · definition · draft translation
+# dep.order-topology-field · definition · reviewed translation
 
 def.order-topology used by def.ordered-field-topology
 

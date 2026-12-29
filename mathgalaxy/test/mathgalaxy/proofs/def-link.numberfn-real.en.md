@@ -1,4 +1,4 @@
-# def-link.numberfn-real · definition · draft translation
+# def-link.numberfn-real · definition · reviewed translation
 
 def.real used by def.number-function
 

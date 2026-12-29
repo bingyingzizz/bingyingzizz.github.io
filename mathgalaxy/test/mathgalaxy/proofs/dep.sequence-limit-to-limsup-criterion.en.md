@@ -1,4 +1,4 @@
-# dep.sequence-limit-to-limsup-criterion · definition · draft translation
+# dep.sequence-limit-to-limsup-criterion · definition · reviewed translation
 
 def.sequence-limit used by prop.limsup-criterion
 

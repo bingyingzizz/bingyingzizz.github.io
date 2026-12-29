@@ -1,4 +1,4 @@
-# dep.torsor-uses-orbit · definition · draft translation
+# dep.torsor-uses-orbit · definition · reviewed translation
 
 def.orbit used by def.torsor
 

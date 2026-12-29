@@ -1,4 +1,4 @@
-# dep.connected-to-zero-isolated · definition · draft translation
+# dep.connected-to-zero-isolated · definition · reviewed translation
 
 def.connected used by prop.zero-isolated
 

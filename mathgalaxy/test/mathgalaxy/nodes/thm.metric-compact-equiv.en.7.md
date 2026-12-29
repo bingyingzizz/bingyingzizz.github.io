@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.metric-compact-equiv)　·　[Chinese page (authoritative)](./thm.metric-compact-equiv.md)
 
-- [def-link.complete-theorem](../proofs/def-link.complete-theorem.en.md) · definition (draft)
+- [def-link.complete-theorem](../proofs/def-link.complete-theorem.en.md) · definition (reviewed)
 
-- [def-link.totbdd-theorem](../proofs/def-link.totbdd-theorem.en.md) · definition (draft)
+- [def-link.totbdd-theorem](../proofs/def-link.totbdd-theorem.en.md) · definition (reviewed)
 
 - [imp.metric-compact-equiv-proof](../proofs/imp.metric-compact-equiv-proof.en.md) · implication (draft)
 

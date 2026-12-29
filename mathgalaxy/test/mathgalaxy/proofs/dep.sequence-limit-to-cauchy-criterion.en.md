@@ -1,4 +1,4 @@
-# dep.sequence-limit-to-cauchy-criterion · definition · draft translation
+# dep.sequence-limit-to-cauchy-criterion · definition · reviewed translation
 
 def.sequence-limit used by thm.cauchy-criterion
 

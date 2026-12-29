@@ -1,4 +1,4 @@
-# dep.real-power-to-gauss-test · definition · draft translation
+# dep.real-power-to-gauss-test · definition · reviewed translation
 
 def.real-power used by thm.gauss-test
 

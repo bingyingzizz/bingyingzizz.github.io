@@ -1,4 +1,4 @@
-# dep.total-differential-to-conformal-iff · definition · draft translation
+# dep.total-differential-to-conformal-iff · definition · reviewed translation
 
 def.total-differential used by prop.conformal-iff
 

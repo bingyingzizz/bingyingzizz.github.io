@@ -1,4 +1,4 @@
-# dep.tensor-field-for-prop-trace-contraction · definition · draft translation
+# dep.tensor-field-for-prop-trace-contraction · definition · reviewed translation
 
 def.tensor-field used by prop.trace-contraction
 

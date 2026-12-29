@@ -1,4 +1,4 @@
-# dep.group-order-for-p-group-order-test · definition · draft translation
+# dep.group-order-for-p-group-order-test · definition · reviewed translation
 
 def.group-order used by prop.p-group-order-test
 

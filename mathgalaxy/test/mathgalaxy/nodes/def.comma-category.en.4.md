@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.comma-category)　·　[Chinese page (authoritative)](./def.comma-category.md)
 
-- [def-dep.function-comma](../proofs/def-dep.function-comma.en.md) · definition (draft)
+- [def-dep.function-comma](../proofs/def-dep.function-comma.en.md) · definition (reviewed)
 
 - [def-dep.functor-comma](../proofs/def-dep.functor-comma.en.md) · definition (reviewed)
 

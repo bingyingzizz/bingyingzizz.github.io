@@ -1,4 +1,4 @@
-# dep.automorphism-group-for-normalizer-action · definition · draft translation
+# dep.automorphism-group-for-normalizer-action · definition · reviewed translation
 
 def.automorphism-group used by prop.normalizer-action
 

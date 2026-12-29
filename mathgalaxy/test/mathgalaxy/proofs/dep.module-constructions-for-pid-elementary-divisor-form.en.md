@@ -1,4 +1,4 @@
-# dep.module-constructions-for-pid-elementary-divisor-form · definition · draft translation
+# dep.module-constructions-for-pid-elementary-divisor-form · definition · reviewed translation
 
 def.module-constructions used by cor.pid-elementary-divisor-form
 

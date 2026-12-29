@@ -4,8 +4,8 @@ English entry · root `../`
 
 - [imp.sphere-meromorphic-rational](../proofs/imp.sphere-meromorphic-rational.en.md) · implication (draft)
 
-- [dep.entire-meromorphic-to-sphere-meromorphic-rational](../proofs/dep.entire-meromorphic-to-sphere-meromorphic-rational.en.md) · definition (draft)
+- [dep.entire-meromorphic-to-sphere-meromorphic-rational](../proofs/dep.entire-meromorphic-to-sphere-meromorphic-rational.en.md) · definition (reviewed)
 
-- [dep.riemann-sphere-to-sphere-meromorphic-rational](../proofs/dep.riemann-sphere-to-sphere-meromorphic-rational.en.md) · definition (draft)
+- [dep.riemann-sphere-to-sphere-meromorphic-rational](../proofs/dep.riemann-sphere-to-sphere-meromorphic-rational.en.md) · definition (reviewed)
 
 > continued in nodes/prop.sphere-meromorphic-rational.en.3.md

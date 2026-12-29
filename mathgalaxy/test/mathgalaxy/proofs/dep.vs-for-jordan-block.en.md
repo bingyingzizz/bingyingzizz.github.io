@@ -1,4 +1,4 @@
-# dep.vs-for-jordan-block · definition · draft translation
+# dep.vs-for-jordan-block · definition · reviewed translation
 
 def.linear-independence used by def.jordan-block
 

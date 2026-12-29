@@ -1,4 +1,4 @@
-# dep.lebesgue-stieltjes-convergence-counterexamples · definition · draft translation
+# dep.lebesgue-stieltjes-convergence-counterexamples · definition · reviewed translation
 
 def.lebesgue-stieltjes used by prop.convergence-counterexamples
 

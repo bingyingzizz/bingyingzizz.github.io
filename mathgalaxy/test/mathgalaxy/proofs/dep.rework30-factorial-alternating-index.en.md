@@ -1,4 +1,4 @@
-# dep.rework30-factorial-alternating-index · definition · draft translation
+# dep.rework30-factorial-alternating-index · definition · reviewed translation
 
 def.factorial used by prop.alternating-index
 

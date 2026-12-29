@@ -1,4 +1,4 @@
-# dep.companion-matrix-for-companion-cyclic · definition · draft translation
+# dep.companion-matrix-for-companion-cyclic · definition · reviewed translation
 
 def.companion-matrix used by prop.companion-cyclic
 

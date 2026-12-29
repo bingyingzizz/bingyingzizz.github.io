@@ -1,4 +1,4 @@
-# def-link.field-extension-finite-field-extension-simple · definition · draft translation
+# def-link.field-extension-finite-field-extension-simple · definition · reviewed translation
 
 def.field-extension used by cor.finite-field-extension-simple
 

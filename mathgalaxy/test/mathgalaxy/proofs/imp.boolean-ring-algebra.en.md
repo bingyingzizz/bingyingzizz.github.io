@@ -1,4 +1,4 @@
-# imp.boolean-ring-algebra · implication · draft translation
+# imp.boolean-ring-algebra · implication · reviewed translation
 
 def.boolean-ring + def.ring + prop.boolean-ring-laws + def.boolean-algebra + prop.boolean-algebra-laws ⇒ prop.boolean-ring-algebra
 

@@ -6,7 +6,7 @@ Complex symmetry requires only $A^{\mathsf T}=A$. For example, $[i]$ is complex 
 
 ## Incoming relations and proofs
 
-- [dep.ln-hermite-ctranspose](../proofs/dep.ln-hermite-ctranspose.en.md) · definition (draft)
+- [dep.ln-hermite-ctranspose](../proofs/dep.ln-hermite-ctranspose.en.md) · definition (reviewed)
 
 
 Cite: `def.hermitian-matrix` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

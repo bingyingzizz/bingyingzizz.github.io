@@ -7,6 +7,6 @@ The first three conditions remain equivalent even if the characteristic polynomi
 
 ## Incoming relations and proofs
 
-- [dep.direct-sum-for-thm-diagonalizable](../proofs/dep.direct-sum-for-thm-diagonalizable.en.md) · definition (draft)
+- [dep.direct-sum-for-thm-diagonalizable](../proofs/dep.direct-sum-for-thm-diagonalizable.en.md) · definition (reviewed)
 
 > continued in nodes/thm.diagonalizable.en.4.md

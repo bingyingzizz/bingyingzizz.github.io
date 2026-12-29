@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.orthogonal-splitting)　·　[Chinese page (authoritative)](./prop.orthogonal-splitting.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 26 · proposition · cluster Inner Product Spaces and Orthogonality (`algebra.inner`) · Abstract Algebra
 names: `orthogonal decomposition of finite-dimensional subspaces` (short) · `Orthogonal decomposition with respect to a finite-dimensional subspace` (full)

@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.lebesgue-radon-nikodym)　·　[Chinese page (authoritative)](./thm.lebesgue-radon-nikodym.md)
 
-- [def-link.ac-rn](../proofs/def-link.ac-rn.en.md) · definition (draft)
+- [def-link.ac-rn](../proofs/def-link.ac-rn.en.md) · definition (reviewed)
 
-- [def-link.singular-rn](../proofs/def-link.singular-rn.en.md) · definition (draft)
+- [def-link.singular-rn](../proofs/def-link.singular-rn.en.md) · definition (reviewed)
 
 ## Elsewhere
 Wikipedia: https://en.wikipedia.org/wiki/Radon%E2%80%93Nikodym_theorem

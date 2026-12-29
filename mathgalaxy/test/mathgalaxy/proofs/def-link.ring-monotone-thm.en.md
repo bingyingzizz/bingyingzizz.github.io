@@ -1,4 +1,4 @@
-# def-link.ring-monotone-thm · definition · draft translation
+# def-link.ring-monotone-thm · definition · reviewed translation
 
 def.set-ring used by thm.ring-monotone-sigma
 

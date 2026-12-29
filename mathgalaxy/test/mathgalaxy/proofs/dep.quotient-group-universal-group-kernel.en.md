@@ -1,4 +1,4 @@
-# dep.quotient-group-universal-group-kernel · definition · draft translation
+# dep.quotient-group-universal-group-kernel · definition · reviewed translation
 
 def.group-kernel used by prop.quotient-group-universal
 

@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.pid-fg-module-structure)　·　[Chinese page (authoritative)](./thm.pid-fg-module-structure.md)
 
-- [dep.torsion-element-for-thm-pid-fg-module-structure](../proofs/dep.torsion-element-for-thm-pid-fg-module-structure.en.md) · definition (draft)
+- [dep.torsion-element-for-thm-pid-fg-module-structure](../proofs/dep.torsion-element-for-thm-pid-fg-module-structure.en.md) · definition (reviewed)
 
-- [dep.torsion-free-for-thm-pid-fg-module-structure](../proofs/dep.torsion-free-for-thm-pid-fg-module-structure.en.md) · definition (draft)
+- [dep.torsion-free-for-thm-pid-fg-module-structure](../proofs/dep.torsion-free-for-thm-pid-fg-module-structure.en.md) · definition (reviewed)
 
 - [dep.pidfg-module](../proofs/dep.pidfg-module.en.md) · definition (reviewed)
 

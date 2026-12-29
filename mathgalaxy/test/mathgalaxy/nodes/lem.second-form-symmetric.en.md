@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=lem.second-form-symmetric)　·　[Chinese page (authoritative)](./lem.second-form-symmetric.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 34 · lemma · cluster Moving Frames and Structure Equations (`diffgeom.frame`) · Differential Geometry
 names: `Second Form Symmetry` (short) · `Symmetry of the Second Fundamental Form` (full)
 
-## Statement · **draft**
+## Statement · **reviewed**
 In an adapted frame ($e_{3} = n$), write $\omega^{i}_{\ 3} = \sum_{j}c_{ij}\omega^{j}$ ($i, j = 1,2$). Then
 
 $$c_{12} = c_{21}.$$

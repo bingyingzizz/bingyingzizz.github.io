@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=cor.cyclic-criterion)　·　[Chinese page (authoritative)](./cor.cyclic-criterion.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 34 · corollary · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 A finite-dimensional operator $T$ admits a cyclic vector if and only if $\mu_T=\chi_T$.
 
 ## Incoming relations and proofs

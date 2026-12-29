@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.class-equation)　·　[Chinese page (authoritative)](./thm.class-equation.md)
 
-- [dep.groupaction-class-equation](../proofs/dep.groupaction-class-equation.en.md) · definition (draft)
+- [dep.groupaction-class-equation](../proofs/dep.groupaction-class-equation.en.md) · definition (reviewed)
 
-- [imp.class-equation](../proofs/imp.class-equation.en.md) · implication (draft)
+- [imp.class-equation](../proofs/imp.class-equation.en.md) · implication (reviewed)
 
 - [dep.centralizer-class](../proofs/dep.centralizer-class.en.md) · definition (reviewed)
 

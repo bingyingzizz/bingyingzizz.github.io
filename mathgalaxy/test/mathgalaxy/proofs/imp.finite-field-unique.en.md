@@ -1,4 +1,4 @@
-# imp.finite-field-unique · implication · draft translation
+# imp.finite-field-unique · implication · reviewed translation
 
 thm.finite-field-cardinality + thm.fundamental-arithmetic + prop.prime-subfield + prop.cyclic-model + thm.lagrange + prop.root-bound + thm.splitting-field-unique ⇒ thm.finite-field-unique
 

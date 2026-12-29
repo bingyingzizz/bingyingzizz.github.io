@@ -1,4 +1,4 @@
-# dep.module-internal-direct-sum-to-pid-submodule-adapted-basis · definition · draft translation
+# dep.module-internal-direct-sum-to-pid-submodule-adapted-basis · definition · reviewed translation
 
 def.module-internal-direct-sum used by thm.pid-submodule-adapted-basis
 

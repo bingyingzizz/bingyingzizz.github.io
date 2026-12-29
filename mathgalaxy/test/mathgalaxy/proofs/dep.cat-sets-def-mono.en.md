@@ -1,4 +1,4 @@
-# dep.cat-sets-def-mono · definition · draft translation
+# dep.cat-sets-def-mono · definition · reviewed translation
 
 def.category-of-sets used by prop.set-mono-epi
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.group-kernel)　·　[Chinese page (authoritative)](./def.group-kernel.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 7 · definition · cluster Algebraic Structures (`algebra.structures`) · Abstract Algebra
 
-## Statement · **draft**
+## Statement · **reviewed**
 The **kernel** of a group homomorphism $\varphi:G\to H$ is the preimage of the identity in the target group, given by
 $$\ker\varphi=\{g\in G:\varphi(g)=e_H\}.$$
 

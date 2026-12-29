@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.minimal-poly)　·　[Chinese page (authoritative)](./def.minimal-poly.md)
 
-- [dep.polynomial-ring-for-minimal-poly](../proofs/dep.polynomial-ring-for-minimal-poly.en.md) · definition (draft)
+- [dep.polynomial-ring-for-minimal-poly](../proofs/dep.polynomial-ring-for-minimal-poly.en.md) · definition (reviewed)
 
-- [dep.linear-map-for-minimal-poly](../proofs/dep.linear-map-for-minimal-poly.en.md) · definition (draft)
+- [dep.linear-map-for-minimal-poly](../proofs/dep.linear-map-for-minimal-poly.en.md) · definition (reviewed)
 
 - [e184.analogy](../proofs/e184.analogy.en.md) · analogy (reviewed)
 

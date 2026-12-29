@@ -1,4 +1,4 @@
-# def-link.generated-field-finite-field-extension-simple · definition · draft translation
+# def-link.generated-field-finite-field-extension-simple · definition · reviewed translation
 
 def.generated-field used by cor.finite-field-extension-simple
 

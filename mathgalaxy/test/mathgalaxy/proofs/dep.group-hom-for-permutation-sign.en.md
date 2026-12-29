@@ -1,4 +1,4 @@
-# dep.group-hom-for-permutation-sign · definition · draft translation
+# dep.group-hom-for-permutation-sign · definition · reviewed translation
 
 def.group-hom used by prop.permutation-sign
 

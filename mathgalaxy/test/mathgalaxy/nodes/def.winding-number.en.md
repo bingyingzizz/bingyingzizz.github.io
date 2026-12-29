@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.winding-number)　·　[Chinese page (authoritative)](./def.winding-number.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 25 · definition · cluster Foundations of Complex Analysis (`analysis.complex`) · Complex Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 The winding number is also denoted $\operatorname{Ind}(\gamma,a_0)$. One counterclockwise turn contributes $+1$, one clockwise turn $-1$.
 
 Let $\gamma: [a, b] \to \mathbb{C}$ be a piecewise smooth closed curve, $a_0 \notin \gamma$. Define the **winding number** (also called index) of $\gamma$ about $a_0$ by

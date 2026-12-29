@@ -1,4 +1,4 @@
-# dep.representable-density · definition · draft translation
+# dep.representable-density · definition · reviewed translation
 
 def.representable used by thm.density
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.entire-meromorphic)　·　[Chinese page (authoritative)](./def.entire-meromorphic.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 See `prop.meromorphic-quotient` for local quotient representations, `prop.sphere-meromorphic-rational` for classification on the sphere, and `thm.liouville` for the conclusion about bounded entire functions.
 
 ⭐ Examples: $1/\sin z$ (pole at $k\pi$), $\tan z$, and the $\Gamma$ function (poles at $0, -1, -2, \ldots$).

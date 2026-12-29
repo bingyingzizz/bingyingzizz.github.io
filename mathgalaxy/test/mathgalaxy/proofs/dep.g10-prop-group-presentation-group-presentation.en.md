@@ -1,4 +1,4 @@
-# dep.g10-prop-group-presentation-group-presentation · definition · draft translation
+# dep.g10-prop-group-presentation-group-presentation · definition · reviewed translation
 
 def.group-presentation used by prop.group-presentation
 

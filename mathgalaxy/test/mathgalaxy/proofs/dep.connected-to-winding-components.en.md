@@ -1,4 +1,4 @@
-# dep.connected-to-winding-components · definition · draft translation
+# dep.connected-to-winding-components · definition · reviewed translation
 
 def.connected used by prop.winding-components
 

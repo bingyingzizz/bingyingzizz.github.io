@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.sequence-limit-to-limit-basic](../proofs/dep.sequence-limit-to-limit-basic.en.md) · definition (draft)
+- [dep.sequence-limit-to-limit-basic](../proofs/dep.sequence-limit-to-limit-basic.en.md) · definition (reviewed)
 
-- [dep.abs-to-limit-basic](../proofs/dep.abs-to-limit-basic.en.md) · definition (draft)
+- [dep.abs-to-limit-basic](../proofs/dep.abs-to-limit-basic.en.md) · definition (reviewed)
 
 - [imp.limit-basic](../proofs/imp.limit-basic.en.md) · implication (draft)
 

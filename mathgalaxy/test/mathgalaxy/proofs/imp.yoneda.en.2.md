@@ -1,4 +1,4 @@
-# imp.yoneda · implication · draft translation
+# imp.yoneda · implication · reviewed translation
 
 By `def.hom-functor` take $h^X(Y)=\operatorname{Hom}(X,Y)$, acting on arrows by postcomposition. Set $\Phi_{X,F}(\alpha)=\alpha_X(1_X)$. Given $s\in F(X)$, define $\Psi_{X,F}(s)_Y(f)=F(f)(s)$, where $f:X\to Y$. For $g:Y\to Z$,
 $$F(g)\Psi_{X,F}(s)_Y(f)=F(gf)(s)=\Psi_{X,F}(s)_Z(gf),$$

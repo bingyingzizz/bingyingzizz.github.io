@@ -1,4 +1,4 @@
-# dep.exp-function-to-contour-1-over-z · definition · draft translation
+# dep.exp-function-to-contour-1-over-z · definition · reviewed translation
 
 def.exp-function used by ex.contour-1-over-z
 

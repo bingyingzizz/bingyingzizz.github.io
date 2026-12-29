@@ -2,13 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.spectral-theorem)　·　[Chinese page (authoritative)](./thm.spectral-theorem.md)
 
-## Statement · **draft**
-Let $V$ be a finite-dimensional **real** inner product space and $T : V \to V$ **self-adjoint** (that is, real symmetric). Then $V$ has an **orthonormal basis** of eigenvectors of $T$, in which the matrix of $T$ is real diagonal. Denote by $\lambda_1,\ldots,\lambda_m$ all the distinct eigenvalues of $T$. Then
+## Notes · **reviewed**
+The real spectral theorem gives diagonalization by orthogonal similarity. On a nonzero space one can maximize $\langle Tv,v\rangle$ on the unit sphere. Extremizing $\|Tv\|$ alone guarantees only an eigenvector of $T^2$. For example, $T=\operatorname{diag}(1,-1)$ preserves length on the entire unit circle.
 
-$$V = E_{\lambda_1} \oplus \cdots \oplus E_{\lambda_m},$$
+## Incoming relations and proofs
 
-and these eigenspaces are **pairwise orthogonal**.
-
-The characteristic polynomial of $T$ factors over $\mathbb R$ into linear factors, so all its complex roots are real.
+- [dep.char-poly-for-spectral-theorem](../proofs/dep.char-poly-for-spectral-theorem.en.md) · definition (reviewed)
 
 > continued in nodes/thm.spectral-theorem.en.5.md

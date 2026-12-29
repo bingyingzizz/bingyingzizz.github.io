@@ -7,8 +7,6 @@ Let $f:G\to H$ be a group homomorphism. The inclusion $\ker f\hookrightarrow G$ 
 
 ## Incoming relations and proofs
 
-- [dep.grp-kernel-image-group-kernel](../proofs/dep.grp-kernel-image-group-kernel.en.md) · definition (draft)
-
-- [dep.grp-kernel-image-group-image](../proofs/dep.grp-kernel-image-group-image.en.md) · definition (draft)
+- [dep.grp-kernel-image-group-kernel](../proofs/dep.grp-kernel-image-group-kernel.en.md) · definition (reviewed)
 
 > continued in nodes/prop.grp-kernel-image.en.3.md

@@ -1,4 +1,4 @@
-# imp.nilpotent-criteria · implication · draft translation
+# imp.nilpotent-criteria · implication · reviewed translation
 
 Conversely if all eigenvalues over the algebraic closure are zero, the root criterion for characteristic polynomials gives that every root is zero. It splits in the algebraic closure and is monic of degree $n$, so it equals $x^n$. The coefficients belong to the base field, so this identity also holds there.
 

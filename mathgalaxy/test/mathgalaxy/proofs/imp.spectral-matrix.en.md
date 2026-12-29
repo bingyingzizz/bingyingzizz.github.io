@@ -1,4 +1,4 @@
-# imp.spectral-matrix · implication · draft translation
+# imp.spectral-matrix · implication · reviewed translation
 
 thm.schur-triangularization + prop.conjugate-transpose-laws + prop.unitary-matrix-criteria ⇒ thm.spectral-matrix
 

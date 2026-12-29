@@ -1,4 +1,4 @@
-# dep.abs-to-limit-point · definition · draft translation
+# dep.abs-to-limit-point · definition · reviewed translation
 
 def.abs used by def.limit-point
 

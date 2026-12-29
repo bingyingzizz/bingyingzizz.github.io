@@ -1,4 +1,4 @@
-# imp.left-coset-action · implication · draft translation
+# imp.left-coset-action · implication · reviewed translation
 
 def.normal-subgroup + def.group-action + def.orbit + def.stabilizer + lem.stabilizers-in-orbit-conjugate ⇒ lem.left-coset-action
 

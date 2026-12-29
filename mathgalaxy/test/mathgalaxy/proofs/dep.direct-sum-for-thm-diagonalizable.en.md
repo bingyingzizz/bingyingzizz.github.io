@@ -1,4 +1,4 @@
-# dep.direct-sum-for-thm-diagonalizable · definition · draft translation
+# dep.direct-sum-for-thm-diagonalizable · definition · reviewed translation
 
 def.module-internal-direct-sum used by thm.diagonalizable
 

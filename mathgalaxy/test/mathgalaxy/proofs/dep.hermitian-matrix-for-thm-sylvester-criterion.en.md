@@ -1,4 +1,4 @@
-# dep.hermitian-matrix-for-thm-sylvester-criterion · definition · draft translation
+# dep.hermitian-matrix-for-thm-sylvester-criterion · definition · reviewed translation
 
 def.hermitian-matrix used by thm.sylvester-criterion
 

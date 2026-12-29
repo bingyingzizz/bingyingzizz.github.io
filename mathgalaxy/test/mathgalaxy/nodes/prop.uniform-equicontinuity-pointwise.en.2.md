@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.uniform-equicontinuity-pointwise)　·　[Chinese page (authoritative)](./prop.uniform-equicontinuity-pointwise.md)
 
-- [def-link.fa-point-result](../proofs/def-link.fa-point-result.en.md) · definition (draft)
+- [def-link.fa-point-result](../proofs/def-link.fa-point-result.en.md) · definition (reviewed)
 
 - [imp.fa-uniform-eq-pointwise](../proofs/imp.fa-uniform-eq-pointwise.en.md) · implication (reviewed)
 

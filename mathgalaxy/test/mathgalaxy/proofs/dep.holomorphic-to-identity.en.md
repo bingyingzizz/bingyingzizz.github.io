@@ -1,4 +1,4 @@
-# dep.holomorphic-to-identity · definition · draft translation
+# dep.holomorphic-to-identity · definition · reviewed translation
 
 def.holomorphic used by thm.identity
 

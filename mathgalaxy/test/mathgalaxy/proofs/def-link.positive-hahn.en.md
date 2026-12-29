@@ -1,4 +1,4 @@
-# def-link.positive-hahn · definition · draft translation
+# def-link.positive-hahn · definition · reviewed translation
 
 def.positive-negative-null used by thm.hahn-decomposition
 

@@ -1,4 +1,4 @@
-# dep.complex-to-riemann-sphere · definition · draft translation
+# dep.complex-to-riemann-sphere · definition · reviewed translation
 
 def.complex used by def.riemann-sphere
 

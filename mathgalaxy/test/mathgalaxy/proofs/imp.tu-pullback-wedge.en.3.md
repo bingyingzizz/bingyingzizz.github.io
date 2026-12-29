@@ -1,4 +1,4 @@
-# imp.tu-pullback-wedge · implication · draft translation
+# imp.tu-pullback-wedge · implication · reviewed translation
 
 Denote the source and target coordinates by $x^j,y^i$. By the chain rule,
 $$F^*\mathrm dy^i=\mathrm d(y^i\circ F)=\mathrm dF^i=\sum_j\frac{\partial F^i}{\partial x^j}\,\mathrm dx^j.$$

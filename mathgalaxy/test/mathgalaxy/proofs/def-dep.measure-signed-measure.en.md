@@ -1,4 +1,4 @@
-# def-dep.measure-signed-measure · definition · draft translation
+# def-dep.measure-signed-measure · definition · reviewed translation
 
 def.measure used by def.signed-measure
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.finite-isometry)　·　[Chinese page (authoritative)](./prop.finite-isometry.md)
 
-- [dep.isometry-for-finite-isometry](../proofs/dep.isometry-for-finite-isometry.en.md) · definition (draft)
+- [dep.isometry-for-finite-isometry](../proofs/dep.isometry-for-finite-isometry.en.md) · definition (reviewed)
 
-- [dep.operator-adjoint-for-finite-isometry](../proofs/dep.operator-adjoint-for-finite-isometry.en.md) · definition (draft)
+- [dep.operator-adjoint-for-finite-isometry](../proofs/dep.operator-adjoint-for-finite-isometry.en.md) · definition (reviewed)
 
-- [dep.induced-norm-for-finite-isometry](../proofs/dep.induced-norm-for-finite-isometry.en.md) · definition (draft)
+- [dep.induced-norm-for-finite-isometry](../proofs/dep.induced-norm-for-finite-isometry.en.md) · definition (reviewed)
 
 - [imp.finite-isometry](../proofs/imp.finite-isometry.en.md) · implication (draft)
 

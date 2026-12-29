@@ -1,4 +1,4 @@
-# dep.prime-for-p-group · definition · draft translation
+# dep.prime-for-p-group · definition · reviewed translation
 
 def.prime used by def.p-group
 

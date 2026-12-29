@@ -1,4 +1,4 @@
-# imp.factor-theorem · implication · draft translation
+# imp.factor-theorem · implication · reviewed translation
 
 def.polynomial-ring-over-ring ⇒ thm.factor-theorem
 

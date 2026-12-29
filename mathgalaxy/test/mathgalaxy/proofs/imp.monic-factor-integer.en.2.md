@@ -1,4 +1,4 @@
-# imp.monic-factor-integer · implication · draft translation
+# imp.monic-factor-integer · implication · reviewed translation
 
 Now $abf=(ag)(bh)$. If $ab>1$, the fundamental theorem of arithmetic gives a prime $p\mid ab$. Reduce the coefficients modulo $p$. The left side vanishes. The right side is a product of two nonzero polynomials in $\mathbb F_p[x]$, and a polynomial ring over a field has no zero divisors (`prop.polynomial-ring-domain`), so the product is nonzero, a contradiction. Hence $a=b=1$. ∎
 

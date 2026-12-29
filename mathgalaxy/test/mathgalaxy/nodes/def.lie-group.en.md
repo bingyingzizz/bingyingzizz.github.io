@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.lie-group)　·　[Chinese page (authoritative)](./def.lie-group.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: abstract draft · statement reviewed · notes reviewed · name derived
 
 layer 26 · definition · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
 

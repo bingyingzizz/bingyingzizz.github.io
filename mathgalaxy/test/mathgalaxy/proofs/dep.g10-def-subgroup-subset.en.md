@@ -1,4 +1,4 @@
-# dep.g10-def-subgroup-subset · definition · draft translation
+# dep.g10-def-subgroup-subset · definition · reviewed translation
 
 def.subset used by def.subgroup
 

@@ -1,4 +1,4 @@
-# dep.subspace-for-orthogonal-complement · definition · draft translation
+# dep.subspace-for-orthogonal-complement · definition · reviewed translation
 
 def.subspace used by def.orthogonal-complement
 

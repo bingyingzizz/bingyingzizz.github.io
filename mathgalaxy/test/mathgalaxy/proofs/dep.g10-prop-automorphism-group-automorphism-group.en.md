@@ -1,4 +1,4 @@
-# dep.g10-prop-automorphism-group-automorphism-group · definition · draft translation
+# dep.g10-prop-automorphism-group-automorphism-group · definition · reviewed translation
 
 def.automorphism-group used by prop.automorphism-group
 

@@ -1,4 +1,4 @@
-# dep.unitary-matrix-for-svd · definition · draft translation
+# dep.unitary-matrix-for-svd · definition · reviewed translation
 
 def.unitary-matrix used by thm.svd
 

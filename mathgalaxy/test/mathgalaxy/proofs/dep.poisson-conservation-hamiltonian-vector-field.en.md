@@ -1,4 +1,4 @@
-# dep.poisson-conservation-hamiltonian-vector-field · definition · draft translation
+# dep.poisson-conservation-hamiltonian-vector-field · definition · reviewed translation
 
 def.hamiltonian-vector-field used by prop.poisson-conservation
 

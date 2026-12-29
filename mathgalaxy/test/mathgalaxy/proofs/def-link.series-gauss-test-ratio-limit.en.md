@@ -1,4 +1,4 @@
-# def-link.series-gauss-test-ratio-limit · definition · draft translation
+# def-link.series-gauss-test-ratio-limit · definition · reviewed translation
 
 def.series used by cor.gauss-test-ratio-limit
 

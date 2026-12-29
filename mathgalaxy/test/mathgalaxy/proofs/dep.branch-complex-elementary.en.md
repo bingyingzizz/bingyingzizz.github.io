@@ -1,4 +1,4 @@
-# dep.branch-complex-elementary · definition · draft translation
+# dep.branch-complex-elementary · definition · reviewed translation
 
 def.logarithm-branch used by def.complex-elementary
 

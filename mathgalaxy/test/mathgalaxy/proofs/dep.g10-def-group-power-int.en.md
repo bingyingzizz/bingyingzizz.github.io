@@ -1,4 +1,4 @@
-# dep.g10-def-group-power-int · definition · draft translation
+# dep.g10-def-group-power-int · definition · reviewed translation
 
 def.int used by def.group-power
 

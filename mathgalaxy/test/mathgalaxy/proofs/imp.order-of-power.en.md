@@ -1,4 +1,4 @@
-# imp.order-of-power · implication · draft translation
+# imp.order-of-power · implication · reviewed translation
 
 prop.cyclic-model + thm.bezout + def.euler-phi ⇒ prop.order-of-power
 

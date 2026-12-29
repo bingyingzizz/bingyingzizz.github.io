@@ -1,4 +1,4 @@
-# dep.cat-top-prop-forgetful-adjoints-examples · definition · draft translation
+# dep.cat-top-prop-forgetful-adjoints-examples · definition · reviewed translation
 
 def.category-of-topological-spaces used by prop.forgetful-adjoints-examples
 

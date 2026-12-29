@@ -1,4 +1,4 @@
-# dep.jordan-block-for-jordan-uniqueness · definition · draft translation
+# dep.jordan-block-for-jordan-uniqueness · definition · reviewed translation
 
 def.jordan-block used by cor.jordan-uniqueness
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.almost-uniform-convergence)　·　[Chinese page (authoritative)](./prop.almost-uniform-convergence.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 25 · proposition · cluster Measurable Functions and Convergence (`analysis.measurable`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Uniform convergence implies almost uniform convergence. Almost uniform convergence implies both almost-everywhere convergence and convergence in measure. If $\mu(X)<\infty$, almost-everywhere convergence also implies convergence in measure.
 
 > continued in nodes/prop.almost-uniform-convergence.en.2.md

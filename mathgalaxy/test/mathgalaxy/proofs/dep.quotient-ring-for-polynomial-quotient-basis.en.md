@@ -1,4 +1,4 @@
-# dep.quotient-ring-for-polynomial-quotient-basis · definition · draft translation
+# dep.quotient-ring-for-polynomial-quotient-basis · definition · reviewed translation
 
 def.quotient-ring used by prop.polynomial-quotient-basis
 

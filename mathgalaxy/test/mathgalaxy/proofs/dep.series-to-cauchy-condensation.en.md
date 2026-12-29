@@ -1,4 +1,4 @@
-# dep.series-to-cauchy-condensation · definition · draft translation
+# dep.series-to-cauchy-condensation · definition · reviewed translation
 
 def.series used by thm.cauchy-condensation
 

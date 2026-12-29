@@ -1,4 +1,4 @@
-# dep.norm-to-ck-uniform-metric · definition · draft translation
+# dep.norm-to-ck-uniform-metric · definition · reviewed translation
 
 def.norm used by prop.ck-uniform-metric
 

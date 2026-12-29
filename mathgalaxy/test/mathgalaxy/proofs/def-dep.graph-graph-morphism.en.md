@@ -1,4 +1,4 @@
-# def-dep.graph-graph-morphism · definition · draft translation
+# def-dep.graph-graph-morphism · definition · reviewed translation
 
 def.graph used by def.graph-morphism
 

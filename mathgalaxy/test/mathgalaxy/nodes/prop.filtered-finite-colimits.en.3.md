@@ -6,9 +6,9 @@ English entry · root `../`
 
 - [imp.filtered-finite-colimits](../proofs/imp.filtered-finite-colimits.en.md) · implication (draft)
 
-- [def-dep.ffc-filtered](../proofs/def-dep.ffc-filtered.en.md) · definition (draft)
+- [def-dep.ffc-filtered](../proofs/def-dep.ffc-filtered.en.md) · definition (reviewed)
 
-- [def-dep.ffc-colimit](../proofs/def-dep.ffc-colimit.en.md) · definition (draft)
+- [def-dep.ffc-colimit](../proofs/def-dep.ffc-colimit.en.md) · definition (reviewed)
 
 
 Cite: `prop.filtered-finite-colimits` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

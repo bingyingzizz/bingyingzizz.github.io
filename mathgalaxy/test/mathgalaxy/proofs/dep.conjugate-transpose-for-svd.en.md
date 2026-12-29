@@ -1,4 +1,4 @@
-# dep.conjugate-transpose-for-svd · definition · draft translation
+# dep.conjugate-transpose-for-svd · definition · reviewed translation
 
 def.conjugate-transpose used by thm.svd
 

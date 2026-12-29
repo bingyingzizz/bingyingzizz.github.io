@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=prop.companion-cyclic)　·　[Chinese page (authoritative)](./prop.companion-cyclic.md)
 
+- [dep.companion-matrix-uses-minimal-poly](../proofs/dep.companion-matrix-uses-minimal-poly.en.md) · definition (reviewed)
+
 - [dep.companion-matrix-uses-char-poly](../proofs/dep.companion-matrix-uses-char-poly.en.md) · definition (reviewed)
 
 

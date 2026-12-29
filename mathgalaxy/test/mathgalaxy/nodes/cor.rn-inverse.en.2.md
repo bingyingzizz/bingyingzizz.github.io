@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.rn-inverse)　·　[Chinese page (authoritative)](./cor.rn-inverse.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Two mutually absolutely continuous measures have the same null sets, so almost everywhere in the identity may be understood relative to either measure.
 
 ## Incoming relations and proofs

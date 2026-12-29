@@ -1,4 +1,4 @@
-# dep.solvable-group-for-a5-simple · definition · draft translation
+# dep.solvable-group-for-a5-simple · definition · reviewed translation
 
 def.solvable-group used by prop.a5-simple
 

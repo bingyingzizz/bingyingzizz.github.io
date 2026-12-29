@@ -1,4 +1,4 @@
-# dep.presheaf-projective-failure.presheaf · definition · draft translation
+# dep.presheaf-projective-failure.presheaf · definition · reviewed translation
 
 def.presheaf used by ex.presheaf-projective-failure
 

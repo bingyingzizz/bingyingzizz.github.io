@@ -1,4 +1,4 @@
-# def-dep.ffc-colimit · definition · draft translation
+# def-dep.ffc-colimit · definition · reviewed translation
 
 def.limit used by prop.filtered-finite-colimits
 

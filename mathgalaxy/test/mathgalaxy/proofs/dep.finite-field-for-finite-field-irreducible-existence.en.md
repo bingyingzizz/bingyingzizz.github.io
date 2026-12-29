@@ -1,4 +1,4 @@
-# dep.finite-field-for-finite-field-irreducible-existence · definition · draft translation
+# dep.finite-field-for-finite-field-irreducible-existence · definition · reviewed translation
 
 def.finite-field used by thm.finite-field-irreducible-existence
 

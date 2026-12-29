@@ -1,4 +1,4 @@
-# dep.positive-definite-matrix-for-positive-factor · definition · draft translation
+# dep.positive-definite-matrix-for-positive-factor · definition · reviewed translation
 
 def.positive-definite-matrix used by prop.positive-factor
 

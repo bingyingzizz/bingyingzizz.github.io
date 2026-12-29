@@ -1,4 +1,4 @@
-# dep.category-of-abelian-groups-to-strict-morphism-examples · definition · draft translation
+# dep.category-of-abelian-groups-to-strict-morphism-examples · definition · reviewed translation
 
 def.category-of-abelian-groups used by prop.strict-morphism-examples
 

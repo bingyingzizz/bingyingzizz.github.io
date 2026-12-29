@@ -1,4 +1,4 @@
-# dep.permutation-group-for-prime-transposition · definition · draft translation
+# dep.permutation-group-for-prime-transposition · definition · reviewed translation
 
 def.permutation-group used by lem.prime-transposition
 

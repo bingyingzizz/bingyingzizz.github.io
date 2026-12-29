@@ -1,4 +1,4 @@
-# dep.frame-bundle-uses-invertible-matrix · definition · draft translation
+# dep.frame-bundle-uses-invertible-matrix · definition · reviewed translation
 
 def.invertible-matrix used by def.frame-bundle
 

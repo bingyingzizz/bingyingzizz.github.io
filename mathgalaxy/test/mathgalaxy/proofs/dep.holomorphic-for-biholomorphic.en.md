@@ -1,4 +1,4 @@
-# dep.holomorphic-for-biholomorphic · definition · draft translation
+# dep.holomorphic-for-biholomorphic · definition · reviewed translation
 
 def.holomorphic used by def.biholomorphic
 

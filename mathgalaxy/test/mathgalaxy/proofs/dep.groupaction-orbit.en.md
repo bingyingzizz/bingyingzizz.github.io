@@ -1,4 +1,4 @@
-# dep.groupaction-orbit · definition · draft translation
+# dep.groupaction-orbit · definition · reviewed translation
 
 def.group-action used by thm.orbit-stabilizer
 

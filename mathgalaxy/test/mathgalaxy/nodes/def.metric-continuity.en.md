@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.metric-continuity)　·　[Chinese page (authoritative)](./def.metric-continuity.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 20 · definition · cluster Metric Spaces (`topology.metric`) · Topology / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $(X, d)$ and $(Y, \rho)$ be metric spaces, $f : X \to Y$, and $x_0 \in X$.
 
 The map $f$ is **continuous** at $x_0$ if

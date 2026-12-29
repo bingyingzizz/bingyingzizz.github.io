@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.free-compact-hausdorff)　·　[Chinese page (authoritative)](./def.free-compact-hausdorff.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For existence and uniqueness of the extension and the criterion for generators, see `prop.free-chaus-universal`.
 
 ## Incoming relations and proofs
 
-- [dep.cat-top-def-free-compact-hausdorff](../proofs/dep.cat-top-def-free-compact-hausdorff.en.md) · definition (draft)
+- [dep.cat-top-def-free-compact-hausdorff](../proofs/dep.cat-top-def-free-compact-hausdorff.en.md) · definition (reviewed)
 
 - [def-dep.chaus-free](../proofs/def-dep.chaus-free.en.md) · definition (reviewed)
 

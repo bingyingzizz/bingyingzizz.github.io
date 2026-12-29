@@ -1,4 +1,4 @@
-# dep.singular-value-for-singular-minmax · definition · draft translation
+# dep.singular-value-for-singular-minmax · definition · reviewed translation
 
 def.singular-value used by cor.singular-minmax
 

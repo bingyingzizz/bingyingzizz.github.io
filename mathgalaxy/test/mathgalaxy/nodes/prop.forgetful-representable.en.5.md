@@ -4,11 +4,11 @@ English entry · root `../`
 
 - [dep.category-of-fields-to-forgetful-representable](../proofs/dep.category-of-fields-to-forgetful-representable.en.md) · definition (draft)
 
-- [imp.forgetful-representable](../proofs/imp.forgetful-representable.en.md) · implication (draft)
+- [imp.forgetful-representable](../proofs/imp.forgetful-representable.en.md) · implication (reviewed)
 
 - [dep.representable-left](../proofs/dep.representable-left.en.md) · definition (reviewed)
 
-- [dep.representable-rng](../proofs/dep.representable-rng.en.md) · definition (draft)
+- [dep.representable-rng](../proofs/dep.representable-rng.en.md) · definition (reviewed)
 
 - [def-link.forgetrepr-representable](../proofs/def-link.forgetrepr-representable.en.md) · definition (reviewed)
 

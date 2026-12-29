@@ -1,4 +1,4 @@
-# def-link.complex-rn · definition · draft translation
+# def-link.complex-rn · definition · reviewed translation
 
 def.complex-measure used by thm.rn-complex
 

@@ -1,4 +1,4 @@
-# def-link.formula-to-semantic-substitution · definition · draft translation
+# def-link.formula-to-semantic-substitution · definition · reviewed translation
 
 def.formula used by lem.semantic-substitution
 

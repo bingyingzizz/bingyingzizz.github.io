@@ -1,4 +1,4 @@
-# dep.entire-meromorphic-to-sphere-meromorphic-rational · definition · draft translation
+# dep.entire-meromorphic-to-sphere-meromorphic-rational · definition · reviewed translation
 
 def.entire-meromorphic used by prop.sphere-meromorphic-rational
 

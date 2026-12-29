@@ -1,4 +1,4 @@
-# dep.singular-value-for-svd-classification · definition · draft translation
+# dep.singular-value-for-svd-classification · definition · reviewed translation
 
 def.singular-value used by prop.svd-classification
 

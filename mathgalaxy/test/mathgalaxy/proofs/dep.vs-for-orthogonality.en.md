@@ -1,4 +1,4 @@
-# dep.vs-for-orthogonality · definition · draft translation
+# dep.vs-for-orthogonality · definition · reviewed translation
 
 def.vs used by def.orthonormal-basis-algebraic
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.positive-negative-null)　·　[Chinese page (authoritative)](./def.positive-negative-null.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 25 · definition · cluster Signed Measures and Decompositions (`analysis.signed`) · Functions of a Real Variable / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\nu$ be a signed measure and $E \in \mathcal{M}$.
 
 $E$ is **positive** if $\nu(F) \ge 0$ for every measurable $F \subseteq E$;

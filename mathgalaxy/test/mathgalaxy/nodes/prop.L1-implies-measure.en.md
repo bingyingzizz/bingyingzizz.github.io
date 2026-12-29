@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.L1-implies-measure)　·　[Chinese page (authoritative)](./prop.L1-implies-measure.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 30 · proposition · cluster Measurable Functions and Convergence (`analysis.measurable`) · Functions of a Real Variable / Mathematical Analysis
 

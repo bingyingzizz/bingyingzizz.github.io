@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.group)　·　[Chinese page (authoritative)](./def.group.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 In a nonabelian group, at least one pair of elements gives different products when multiplied in opposite orders. For uniqueness of the identity and inverses and the order of the factors in the inverse of a product, see `prop.group-basic`.
 
 ## Incoming relations and proofs

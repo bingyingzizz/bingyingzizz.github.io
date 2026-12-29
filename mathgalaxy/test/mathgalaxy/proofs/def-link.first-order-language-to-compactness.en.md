@@ -1,4 +1,4 @@
-# def-link.first-order-language-to-compactness · definition · draft translation
+# def-link.first-order-language-to-compactness · definition · reviewed translation
 
 def.first-order-language used by thm.compactness
 

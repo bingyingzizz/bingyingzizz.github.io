@@ -1,4 +1,4 @@
-# dep-ln-compact · definition · draft translation
+# dep-ln-compact · definition · reviewed translation
 
 def.compact used by lem.lebesgue-number
 

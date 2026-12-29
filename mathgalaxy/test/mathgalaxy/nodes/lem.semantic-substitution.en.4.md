@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.semantic-substitution)　·　[Chinese page (authoritative)](./lem.semantic-substitution.md)
 
-- [def-link.substitution-to-semantic-substitution](../proofs/def-link.substitution-to-semantic-substitution.en.md) · definition (draft)
+- [def-link.substitution-to-semantic-substitution](../proofs/def-link.substitution-to-semantic-substitution.en.md) · definition (reviewed)
 
 - [imp.semantic-substitution](../proofs/imp.semantic-substitution.en.md) · implication (draft)
 

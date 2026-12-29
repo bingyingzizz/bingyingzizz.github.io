@@ -1,4 +1,4 @@
-# dep.riemann-sphere-to-sphere-meromorphic-rational · definition · draft translation
+# dep.riemann-sphere-to-sphere-meromorphic-rational · definition · reviewed translation
 
 def.riemann-sphere used by prop.sphere-meromorphic-rational
 

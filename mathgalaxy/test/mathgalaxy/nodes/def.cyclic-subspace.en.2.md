@@ -9,7 +9,7 @@ Start with one vector and apply the operator repeatedly. The first linear depend
 
 ## Incoming relations and proofs
 
-- [dep.vs-for-def-cyclic-subspace](../proofs/dep.vs-for-def-cyclic-subspace.en.md) · definition (draft)
+- [dep.vs-for-def-cyclic-subspace](../proofs/dep.vs-for-def-cyclic-subspace.en.md) · definition (reviewed)
 
 - [dep.cyclic-linearmap](../proofs/dep.cyclic-linearmap.en.md) · definition (reviewed)
 

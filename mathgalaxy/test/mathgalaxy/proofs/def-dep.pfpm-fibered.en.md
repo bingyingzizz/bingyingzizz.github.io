@@ -1,4 +1,4 @@
-# def-dep.pfpm-fibered · definition · draft translation
+# def-dep.pfpm-fibered · definition · reviewed translation
 
 def.fibered-product used by prop.preserves-fibered-products-mono
 

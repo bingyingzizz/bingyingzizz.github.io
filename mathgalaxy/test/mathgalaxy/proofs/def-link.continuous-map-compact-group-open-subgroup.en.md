@@ -1,4 +1,4 @@
-# def-link.continuous-map-compact-group-open-subgroup · definition · draft translation
+# def-link.continuous-map-compact-group-open-subgroup · definition · reviewed translation
 
 def.continuous-map used by prop.discrete-hom-open-kernel
 

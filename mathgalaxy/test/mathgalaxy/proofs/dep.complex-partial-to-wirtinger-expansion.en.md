@@ -1,4 +1,4 @@
-# dep.complex-partial-to-wirtinger-expansion · definition · draft translation
+# dep.complex-partial-to-wirtinger-expansion · definition · reviewed translation
 
 def.complex-partial used by prop.wirtinger-expansion
 

@@ -1,4 +1,4 @@
-# imp.spectral-theorem · implication · draft translation
+# imp.spectral-theorem · implication · reviewed translation
 
 def.self-adjoint-operator + thm.gram-schmidt + thm.evt + cor.heine-borel + prop.orthogonal-splitting + prop.det-block-triangular ⇒ thm.spectral-theorem
 

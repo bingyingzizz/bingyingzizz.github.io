@@ -1,4 +1,4 @@
-# dep.contour-integral-to-laurent · definition · draft translation
+# dep.contour-integral-to-laurent · definition · reviewed translation
 
 def.contour-integral used by thm.laurent
 

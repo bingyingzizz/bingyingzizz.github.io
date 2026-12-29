@@ -1,4 +1,4 @@
-# def-link.fa-point-result · definition · draft translation
+# def-link.fa-point-result · definition · reviewed translation
 
 def.equicontinuous used by prop.uniform-equicontinuity-pointwise
 

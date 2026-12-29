@@ -1,4 +1,4 @@
-# def-dep.lochom-localization · definition · draft translation
+# def-dep.lochom-localization · definition · reviewed translation
 
 def.localization used by prop.localization-hom-colim
 

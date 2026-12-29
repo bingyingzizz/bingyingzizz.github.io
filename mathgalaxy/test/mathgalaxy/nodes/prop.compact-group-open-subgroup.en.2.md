@@ -9,6 +9,6 @@ Open subgroups can also be detected using homomorphisms, as in `prop.discrete-ho
 
 ## Incoming relations and proofs
 
-- [dep.compact-group-open-subgroup-uses-subgroup-index](../proofs/dep.compact-group-open-subgroup-uses-subgroup-index.en.md) · definition (draft)
+- [dep.compact-group-open-subgroup-uses-subgroup-index](../proofs/dep.compact-group-open-subgroup-uses-subgroup-index.en.md) · definition (reviewed)
 
 > continued in nodes/prop.compact-group-open-subgroup.en.3.md

@@ -1,4 +1,4 @@
-# imp.subset-compact-equiv · implication · draft translation
+# imp.subset-compact-equiv · implication · reviewed translation
 
 prop.complete-subspace + prop.metric-subspace-topology + thm.metric-compact-equiv ⇒ prop.subset-compact-equiv
 

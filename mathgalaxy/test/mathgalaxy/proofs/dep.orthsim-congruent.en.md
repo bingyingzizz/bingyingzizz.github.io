@@ -1,4 +1,4 @@
-# dep.orthsim-congruent · definition · draft translation
+# dep.orthsim-congruent · definition · reviewed translation
 
 def.congruent-matrices used by def.orthogonally-similar
 

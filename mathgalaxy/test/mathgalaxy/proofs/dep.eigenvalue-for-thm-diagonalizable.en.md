@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-thm-diagonalizable · definition · draft translation
+# dep.eigenvalue-for-thm-diagonalizable · definition · reviewed translation
 
 def.eigenvalue used by thm.diagonalizable
 

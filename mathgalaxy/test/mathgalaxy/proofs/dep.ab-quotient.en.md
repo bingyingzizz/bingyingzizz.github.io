@@ -1,4 +1,4 @@
-# dep.ab-quotient · definition · draft translation
+# dep.ab-quotient · definition · reviewed translation
 
 def.quotient-topology used by def.associated-bundle
 

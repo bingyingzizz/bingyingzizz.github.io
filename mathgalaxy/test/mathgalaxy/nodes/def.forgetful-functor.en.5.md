@@ -8,6 +8,6 @@ $U$ is both a right adjoint and a left adjoint, hence preserves limits and colim
 
 - [dep.ff-faithful-to-forgetful-functor](../proofs/dep.ff-faithful-to-forgetful-functor.en.md) · definition (draft)
 
-- [dep.forgetful-functor](../proofs/dep.forgetful-functor.en.md) · definition (draft)
+- [dep.forgetful-functor](../proofs/dep.forgetful-functor.en.md) · definition (reviewed)
 
 > continued in nodes/def.forgetful-functor.en.6.md

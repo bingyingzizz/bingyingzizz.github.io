@@ -7,7 +7,7 @@ English entry · root `../`
 
 Every morphism is a composition of finitely many face and degeneracy maps, see `prop.simplex-factorization`.
 
-## Notes · **draft**
+## Notes · **reviewed**
 For a simplicial object `def.simplicial`, contravariance reverses the order of composition; see `prop.simplicial-identities` for the precise identities and proof.
 
 > continued in nodes/def.simplex-category.en.3.md

@@ -1,4 +1,4 @@
-# dep.mf2-bracket-liethird · definition · draft translation
+# dep.mf2-bracket-liethird · definition · reviewed translation
 
 def.lie-bracket used by thm.lie-third
 

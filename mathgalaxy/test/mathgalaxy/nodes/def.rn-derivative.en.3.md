@@ -4,7 +4,7 @@ English entry · root `../`
 
 then the $\mu$-equivalence class under equality almost everywhere of $f$ is the **Radon–Nikodym derivative** of $\nu$ with respect to $\mu$, denoted $d\nu/d\mu$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 For existence and uniqueness in the signed measure case see `thm.lebesgue-radon-nikodym` and in the complex measure case `thm.rn-complex`. Changing the density on a null set, provided it stays measurable, does not affect its integrals over measurable sets.
 
 ## Incoming relations and proofs

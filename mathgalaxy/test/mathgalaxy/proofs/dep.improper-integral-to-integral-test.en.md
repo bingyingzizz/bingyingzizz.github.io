@@ -1,4 +1,4 @@
-# dep.improper-integral-to-integral-test · definition · draft translation
+# dep.improper-integral-to-integral-test · definition · reviewed translation
 
 def.improper-integral used by thm.integral-test
 

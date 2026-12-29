@@ -1,4 +1,4 @@
-# imp.geometric-series · implication · draft translation
+# imp.geometric-series · implication · reviewed translation
 
 def.series + thm.bernoulli + cor.archimedean-epsilon + thm.series-term-zero + prop.limit-arithmetic ⇒ thm.geometric-series
 

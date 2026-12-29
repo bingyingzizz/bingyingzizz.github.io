@@ -1,4 +1,4 @@
-# dep.generalized-eigenvector-for-primary-decomposition · definition · draft translation
+# dep.generalized-eigenvector-for-primary-decomposition · definition · reviewed translation
 
 def.generalized-eigenvector used by thm.primary-decomposition
 

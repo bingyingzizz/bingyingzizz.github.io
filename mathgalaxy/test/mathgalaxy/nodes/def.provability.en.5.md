@@ -4,7 +4,7 @@ English entry · root `../`
 
 If both some formula and its negation are derivable from $\Gamma$, then $\Gamma$ is **inconsistent**, otherwise $\Gamma$ is **consistent**.
 
-## Notes · **draft**
+## Notes · **reviewed**
 The line obtained from hypothesis $P(x)$ depends on $P(x)$ itself, so direct generalization on $x$ is not allowed. Take domain $\{0,1\}$, let $P$ hold only at $0$, and take an assignment sending $x$ to the value $0$. Then $P(x)$ holds but $\forall x\,P(x)$ does not.
 
 By contrast $x=x$ is a logical axiom and may be directly generalized to $\forall x\,(x=x)$.

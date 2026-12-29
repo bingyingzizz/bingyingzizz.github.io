@@ -1,4 +1,4 @@
-# dep.abelianization-equalizer.reflective-subcategory · definition · draft translation
+# dep.abelianization-equalizer.reflective-subcategory · definition · reviewed translation
 
 def.reflective-subcategory used by ex.abelianization-equalizer
 

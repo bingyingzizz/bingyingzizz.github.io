@@ -1,4 +1,4 @@
-# def-dep.cofinalcolim-colimit · definition · draft translation
+# def-dep.cofinalcolim-colimit · definition · reviewed translation
 
 def.limit used by thm.cofinal-colimit
 

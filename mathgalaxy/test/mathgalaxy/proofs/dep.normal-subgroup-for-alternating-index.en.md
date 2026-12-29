@@ -1,4 +1,4 @@
-# dep.normal-subgroup-for-alternating-index · definition · draft translation
+# dep.normal-subgroup-for-alternating-index · definition · reviewed translation
 
 def.normal-subgroup used by prop.alternating-index
 

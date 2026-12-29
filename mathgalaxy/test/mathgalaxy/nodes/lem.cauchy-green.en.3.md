@@ -7,6 +7,6 @@ Applying Green’s formula separately to the real and imaginary parts here requi
 
 ## Incoming relations and proofs
 
-- [dep.contour-integral-to-cauchy-green](../proofs/dep.contour-integral-to-cauchy-green.en.md) · definition (draft)
+- [dep.contour-integral-to-cauchy-green](../proofs/dep.contour-integral-to-cauchy-green.en.md) · definition (reviewed)
 
 > continued in nodes/lem.cauchy-green.en.4.md

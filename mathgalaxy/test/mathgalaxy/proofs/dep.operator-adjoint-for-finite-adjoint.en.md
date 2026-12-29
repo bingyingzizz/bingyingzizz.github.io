@@ -1,4 +1,4 @@
-# dep.operator-adjoint-for-finite-adjoint · definition · draft translation
+# dep.operator-adjoint-for-finite-adjoint · definition · reviewed translation
 
 def.operator-adjoint used by prop.finite-adjoint
 

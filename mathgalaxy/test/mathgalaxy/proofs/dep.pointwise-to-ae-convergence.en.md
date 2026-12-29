@@ -1,4 +1,4 @@
-# dep.pointwise-to-ae-convergence · definition · draft translation
+# dep.pointwise-to-ae-convergence · definition · reviewed translation
 
 def.pointwise-convergence used by def.ae-convergence
 

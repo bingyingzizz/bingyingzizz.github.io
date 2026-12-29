@@ -1,4 +1,4 @@
-# dep.fr-principal · definition · draft translation
+# dep.fr-principal · definition · reviewed translation
 
 def.principal-bundle used by def.frame-bundle
 

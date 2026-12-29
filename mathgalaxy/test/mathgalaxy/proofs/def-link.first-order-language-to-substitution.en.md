@@ -1,4 +1,4 @@
-# def-link.first-order-language-to-substitution · definition · draft translation
+# def-link.first-order-language-to-substitution · definition · reviewed translation
 
 def.first-order-language used by def.substitution
 

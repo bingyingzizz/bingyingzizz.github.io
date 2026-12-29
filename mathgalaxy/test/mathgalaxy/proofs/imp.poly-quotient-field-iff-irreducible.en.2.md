@@ -1,4 +1,4 @@
-# imp.poly-quotient-field-iff-irreducible · implication · draft translation
+# imp.poly-quotient-field-iff-irreducible · implication · reviewed translation
 
 Conversely, if $(f)$ is not maximal, choose a proper ideal $I$ strictly containing it. By `prop.monic-ideal-generator` we have $I=(g)$, so $f=gh$. If $g$ were constant, $I$ would be the whole ring. If $h$ were constant, we would have $(g)=(f)$. Both are contradictions, so the factors have positive degree.
 

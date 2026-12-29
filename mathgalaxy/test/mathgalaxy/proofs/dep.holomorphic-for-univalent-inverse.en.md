@@ -1,4 +1,4 @@
-# dep.holomorphic-for-univalent-inverse · definition · draft translation
+# dep.holomorphic-for-univalent-inverse · definition · reviewed translation
 
 def.holomorphic used by prop.univalent-inverse
 

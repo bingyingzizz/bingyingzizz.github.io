@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-fundamental-algebra · definition · draft translation
+# dep.polynomial-ring-for-fundamental-algebra · definition · reviewed translation
 
 def.polynomial-ring used by thm.fundamental-algebra
 

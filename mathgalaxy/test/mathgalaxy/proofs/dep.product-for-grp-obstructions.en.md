@@ -1,4 +1,4 @@
-# dep.product-for-grp-obstructions · definition · draft translation
+# dep.product-for-grp-obstructions · definition · reviewed translation
 
 def.product used by prop.grp-obstructions
 

@@ -1,4 +1,4 @@
-# dep.self-adjoint-operator-for-spectral-normal · definition · draft translation
+# dep.self-adjoint-operator-for-spectral-normal · definition · reviewed translation
 
 def.self-adjoint-operator used by cor.spectral-normal
 

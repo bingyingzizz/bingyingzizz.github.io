@@ -1,4 +1,4 @@
-# imp.ac-presheaf-limits · implication · draft translation
+# imp.ac-presheaf-limits · implication · reviewed translation
 
 def.presheaf + def.limit + prop.limit-cone-unique ⇒ thm.presheaf-limits-colimits
 

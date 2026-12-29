@@ -1,4 +1,4 @@
-# def-link.formula-to-compactness · definition · draft translation
+# def-link.formula-to-compactness · definition · reviewed translation
 
 def.formula used by thm.compactness
 

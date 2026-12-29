@@ -1,4 +1,4 @@
-# dep.cyclic-group-for-order-of-power · definition · draft translation
+# dep.cyclic-group-for-order-of-power · definition · reviewed translation
 
 def.cyclic-group used by prop.order-of-power
 

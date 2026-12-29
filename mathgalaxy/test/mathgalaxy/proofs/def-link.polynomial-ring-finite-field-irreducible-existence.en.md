@@ -1,4 +1,4 @@
-# def-link.polynomial-ring-finite-field-irreducible-existence · definition · draft translation
+# def-link.polynomial-ring-finite-field-irreducible-existence · definition · reviewed translation
 
 def.polynomial-ring used by thm.finite-field-irreducible-existence
 

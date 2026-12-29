@@ -1,4 +1,4 @@
-# imp.lieg-homdiff · implication · draft translation
+# imp.lieg-homdiff · implication · reviewed translation
 
 Thus $X$ and $X_1$ are related vector fields with respect to $\varphi$. Similarly take $w\in T_eG$, let $w_1=\mathrm d\varphi_e(w)$, and the corresponding vector fields $Y=\tilde w$ and $Y_1=\widetilde{w_1}$ are related vector fields with respect to $\varphi$. By `prop.related-vector-fields`, $[X,Y]$ and $[X_1,Y_1]$ are related vector fields with respect to $\varphi$. Evaluation at the identity gives
 

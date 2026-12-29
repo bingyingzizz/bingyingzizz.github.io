@@ -1,4 +1,4 @@
-# dep.topological-group-uses-product-topology · definition · draft translation
+# dep.topological-group-uses-product-topology · definition · reviewed translation
 
 def.product-topology used by def.topological-group
 

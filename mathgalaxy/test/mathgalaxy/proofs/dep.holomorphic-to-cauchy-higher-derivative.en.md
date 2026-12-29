@@ -1,4 +1,4 @@
-# dep.holomorphic-to-cauchy-higher-derivative · definition · draft translation
+# dep.holomorphic-to-cauchy-higher-derivative · definition · reviewed translation
 
 def.holomorphic used by thm.cauchy-higher-derivative
 

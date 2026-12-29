@@ -1,4 +1,4 @@
-# dep.g10-prop-cyclic-automorphisms-group-power · definition · draft translation
+# dep.g10-prop-cyclic-automorphisms-group-power · definition · reviewed translation
 
 def.group-power used by prop.cyclic-automorphisms
 

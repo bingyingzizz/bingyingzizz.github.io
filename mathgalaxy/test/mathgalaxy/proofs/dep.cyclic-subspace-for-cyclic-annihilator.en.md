@@ -1,4 +1,4 @@
-# dep.cyclic-subspace-for-cyclic-annihilator · definition · draft translation
+# dep.cyclic-subspace-for-cyclic-annihilator · definition · reviewed translation
 
 def.cyclic-subspace used by prop.cyclic-annihilator
 

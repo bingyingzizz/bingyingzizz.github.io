@@ -1,4 +1,4 @@
-# dep.g10-prop-abelian-rationalization-vector-space · definition · draft translation
+# dep.g10-prop-abelian-rationalization-vector-space · definition · reviewed translation
 
 def.vector-space used by prop.abelian-rationalization
 

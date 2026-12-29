@@ -1,4 +1,4 @@
-# def-link.compact-stonecech · definition · draft translation
+# def-link.compact-stonecech · definition · reviewed translation
 
 def.compact used by prop.chaus-reflective
 

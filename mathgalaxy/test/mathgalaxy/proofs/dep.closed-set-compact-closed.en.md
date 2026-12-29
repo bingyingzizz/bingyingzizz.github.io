@@ -1,4 +1,4 @@
-# dep.closed-set-compact-closed · definition · draft translation
+# dep.closed-set-compact-closed · definition · reviewed translation
 
 def.closed-set used by prop.compact-subset-closed
 

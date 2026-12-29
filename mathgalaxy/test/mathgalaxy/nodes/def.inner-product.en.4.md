@@ -8,7 +8,7 @@ A real symmetric bilinear form need not be positive definite. For example, $x_1y
 
 - [dep.vs-innerproduct](../proofs/dep.vs-innerproduct.en.md) · definition (reviewed)
 
-- [dep.sym-complex-def-inner-product](../proofs/dep.sym-complex-def-inner-product.en.md) · definition (draft)
+- [dep.sym-complex-def-inner-product](../proofs/dep.sym-complex-def-inner-product.en.md) · definition (reviewed)
 
 - [dep.gap-inner-product-bilinear-form](../proofs/dep.gap-inner-product-bilinear-form.en.md) · definition (reviewed)
 

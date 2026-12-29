@@ -1,4 +1,4 @@
-# dep.metric-inducednorm · definition · draft translation
+# dep.metric-inducednorm · definition · reviewed translation
 
 def.metric-space used by def.induced-norm
 

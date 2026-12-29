@@ -1,4 +1,4 @@
-# dep.centralizer-for-inner-automorphism-quotient · definition · draft translation
+# dep.centralizer-for-inner-automorphism-quotient · definition · reviewed translation
 
 def.centralizer used by prop.inner-automorphism-quotient
 

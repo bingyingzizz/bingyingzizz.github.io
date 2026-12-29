@@ -1,4 +1,4 @@
-# dep.matrix-for-singular-minmax · definition · draft translation
+# dep.matrix-for-singular-minmax · definition · reviewed translation
 
 def.matrix used by cor.singular-minmax
 

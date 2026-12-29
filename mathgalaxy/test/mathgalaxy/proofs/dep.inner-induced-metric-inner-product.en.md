@@ -1,4 +1,4 @@
-# dep.inner-induced-metric-inner-product · definition · draft translation
+# dep.inner-induced-metric-inner-product · definition · reviewed translation
 
 def.inner-product used by prop.inner-induced-metric
 

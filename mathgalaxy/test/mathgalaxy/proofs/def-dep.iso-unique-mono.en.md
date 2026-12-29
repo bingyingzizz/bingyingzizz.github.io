@@ -1,4 +1,4 @@
-# def-dep.iso-unique-mono · definition · draft translation
+# def-dep.iso-unique-mono · definition · reviewed translation
 
 def.isomorphism used by prop.iso-unique-section
 

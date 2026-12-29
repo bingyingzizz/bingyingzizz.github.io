@@ -13,6 +13,6 @@ Suppose $u_n>0$. The infinite product $\prod_{n\ge1}u_n$ converges if and only i
 
 - [dep.5f3-log-function-product-log](../proofs/dep.5f3-log-function-product-log.en.md) · definition (reviewed)
 
-- [imp.mg4h1-product-log](../proofs/imp.mg4h1-product-log.en.md) · implication (draft)
+- [imp.mg4h1-product-log](../proofs/imp.mg4h1-product-log.en.md) · implication (reviewed)
 
 > continued in nodes/thm.product-log.en.2.md

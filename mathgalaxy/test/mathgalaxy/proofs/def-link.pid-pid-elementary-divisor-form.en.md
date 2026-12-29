@@ -1,4 +1,4 @@
-# def-link.pid-pid-elementary-divisor-form · definition · draft translation
+# def-link.pid-pid-elementary-divisor-form · definition · reviewed translation
 
 def.pid used by cor.pid-elementary-divisor-form
 

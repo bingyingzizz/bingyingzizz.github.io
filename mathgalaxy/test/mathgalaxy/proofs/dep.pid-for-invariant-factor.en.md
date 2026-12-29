@@ -1,4 +1,4 @@
-# dep.pid-for-invariant-factor · definition · draft translation
+# dep.pid-for-invariant-factor · definition · reviewed translation
 
 def.pid used by def.invariant-factor
 

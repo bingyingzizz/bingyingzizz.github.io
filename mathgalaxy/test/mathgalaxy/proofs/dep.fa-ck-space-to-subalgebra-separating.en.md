@@ -1,4 +1,4 @@
-# dep.fa-ck-space-to-subalgebra-separating · definition · draft translation
+# dep.fa-ck-space-to-subalgebra-separating · definition · reviewed translation
 
 def.ck-space used by def.subalgebra-separating
 

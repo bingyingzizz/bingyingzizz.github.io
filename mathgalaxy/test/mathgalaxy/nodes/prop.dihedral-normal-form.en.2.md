@@ -4,12 +4,12 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.g10-prop-dihedral-normal-form-cyclic-group](../proofs/dep.g10-prop-dihedral-normal-form-cyclic-group.en.md) · definition (draft)
+- [dep.g10-prop-dihedral-normal-form-cyclic-group](../proofs/dep.g10-prop-dihedral-normal-form-cyclic-group.en.md) · definition (reviewed)
 
-- [dep.g10-prop-dihedral-normal-form-group-order](../proofs/dep.g10-prop-dihedral-normal-form-group-order.en.md) · definition (draft)
+- [dep.g10-prop-dihedral-normal-form-group-order](../proofs/dep.g10-prop-dihedral-normal-form-group-order.en.md) · definition (reviewed)
 
-- [dep.g10-prop-dihedral-normal-form-group-presentation](../proofs/dep.g10-prop-dihedral-normal-form-group-presentation.en.md) · definition (draft)
+- [dep.g10-prop-dihedral-normal-form-group-presentation](../proofs/dep.g10-prop-dihedral-normal-form-group-presentation.en.md) · definition (reviewed)
 
-- [dep.g10-prop-dihedral-normal-form-group-power](../proofs/dep.g10-prop-dihedral-normal-form-group-power.en.md) · definition (draft)
+- [dep.g10-prop-dihedral-normal-form-group-power](../proofs/dep.g10-prop-dihedral-normal-form-group-power.en.md) · definition (reviewed)
 
 > continued in nodes/prop.dihedral-normal-form.en.3.md

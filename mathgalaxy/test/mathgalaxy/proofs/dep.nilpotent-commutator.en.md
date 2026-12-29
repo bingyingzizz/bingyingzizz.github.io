@@ -1,4 +1,4 @@
-# dep.nilpotent-commutator · definition · draft translation
+# dep.nilpotent-commutator · definition · reviewed translation
 
 def.commutator-subgroup used by def.nilpotent-group
 

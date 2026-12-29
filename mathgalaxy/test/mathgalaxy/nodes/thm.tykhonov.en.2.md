@@ -2,11 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.tykhonov)　·　[Chinese page (authoritative)](./thm.tykhonov.md)
 
-## Notes · **reviewed**
-The product topology has a subbasis consisting of inverse images of open sets under individual coordinate projections. Alexander's subbase lemma reduces compactness to covers by such sets. Compactness of the factors and the axiom of choice then handle an arbitrary index set.
-
-## Incoming relations and proofs
-
 - [imp.ac-tykhonov](../proofs/imp.ac-tykhonov.en.md) · implication (draft)
 
 - [e179.analogy](../proofs/e179.analogy.en.md) · analogy (reviewed)

@@ -1,4 +1,4 @@
-# dep.g10-prop-abelian-rationalization-abelian-group · definition · draft translation
+# dep.g10-prop-abelian-rationalization-abelian-group · definition · reviewed translation
 
 def.abelian-group used by prop.abelian-rationalization
 

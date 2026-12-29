@@ -1,4 +1,4 @@
-# dep.formula-provability · definition · draft translation
+# dep.formula-provability · definition · reviewed translation
 
 def.formula used by def.provability
 

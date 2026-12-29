@@ -1,4 +1,4 @@
-# dep.orbit-for-prime-transposition · definition · draft translation
+# dep.orbit-for-prime-transposition · definition · reviewed translation
 
 def.orbit used by lem.prime-transposition
 

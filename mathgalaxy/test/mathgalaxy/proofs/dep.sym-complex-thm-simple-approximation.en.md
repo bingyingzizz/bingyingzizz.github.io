@@ -1,4 +1,4 @@
-# dep.sym-complex-thm-simple-approximation · definition · draft translation
+# dep.sym-complex-thm-simple-approximation · definition · reviewed translation
 
 def.complex used by thm.simple-approximation
 

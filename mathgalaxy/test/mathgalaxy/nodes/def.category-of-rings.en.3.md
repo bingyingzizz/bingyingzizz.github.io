@@ -9,6 +9,6 @@ For example, a homomorphism $u:\mathbb Z\to A$ is determined by $e=u(1)$. Additi
 
 ## Incoming relations and proofs
 
-- [atlas.dep.zero-rng](../proofs/atlas.dep.zero-rng.en.md) · definition (draft)
+- [atlas.dep.zero-rng](../proofs/atlas.dep.zero-rng.en.md) · definition (reviewed)
 
 > continued in nodes/def.category-of-rings.en.4.md

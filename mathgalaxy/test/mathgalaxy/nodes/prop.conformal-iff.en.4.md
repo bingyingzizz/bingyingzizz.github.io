@@ -6,8 +6,8 @@ Complex conjugation preserves unoriented angles and reverses orientation. The sq
 
 ## Incoming relations and proofs
 
-- [dep.holomorphic-to-conformal-iff](../proofs/dep.holomorphic-to-conformal-iff.en.md) · definition (draft)
+- [dep.holomorphic-to-conformal-iff](../proofs/dep.holomorphic-to-conformal-iff.en.md) · definition (reviewed)
 
-- [dep.total-differential-to-conformal-iff](../proofs/dep.total-differential-to-conformal-iff.en.md) · definition (draft)
+- [dep.total-differential-to-conformal-iff](../proofs/dep.total-differential-to-conformal-iff.en.md) · definition (reviewed)
 
 > continued in nodes/prop.conformal-iff.en.5.md

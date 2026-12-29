@@ -1,4 +1,4 @@
-# dep.fgu-fg · definition · draft translation
+# dep.fgu-fg · definition · reviewed translation
 
 def.free-group used by def.free-group-universal
 

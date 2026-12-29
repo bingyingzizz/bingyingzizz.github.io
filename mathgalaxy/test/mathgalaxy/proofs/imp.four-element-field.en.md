@@ -1,4 +1,4 @@
-# imp.four-element-field · implication · draft translation
+# imp.four-element-field · implication · reviewed translation
 
 prop.low-degree-root-test + prop.poly-quotient-field-iff-irreducible + prop.polynomial-quotient-basis ⇒ ex.finite-field
 

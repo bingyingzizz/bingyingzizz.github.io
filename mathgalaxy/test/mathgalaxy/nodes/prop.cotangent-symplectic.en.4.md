@@ -4,14 +4,12 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.exterior-derivative-manifold-to-cotangent-symplectic](../proofs/dep.exterior-derivative-manifold-to-cotangent-symplectic.en.md) · definition (draft)
+- [dep.exterior-derivative-manifold-to-cotangent-symplectic](../proofs/dep.exterior-derivative-manifold-to-cotangent-symplectic.en.md) · definition (reviewed)
 
-- [dep.sm-canonical-pullback](../proofs/dep.sm-canonical-pullback.en.md) · definition (draft)
+- [dep.sm-canonical-pullback](../proofs/dep.sm-canonical-pullback.en.md) · definition (reviewed)
 
 - [dep.sm-canonical-differential](../proofs/dep.sm-canonical-differential.en.md) · definition (draft)
 
-- [dep.sm-canonical](../proofs/dep.sm-canonical.en.md) · definition (draft)
-
-- [imp.sm-canonical](../proofs/imp.sm-canonical.en.md) · implication (draft)
+- [dep.sm-canonical](../proofs/dep.sm-canonical.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cotangent-symplectic.en.5.md

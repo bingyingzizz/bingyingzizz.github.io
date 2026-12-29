@@ -1,4 +1,4 @@
-# dep.additive-category-for-grp-obstructions · definition · draft translation
+# dep.additive-category-for-grp-obstructions · definition · reviewed translation
 
 def.additive-category used by prop.grp-obstructions
 

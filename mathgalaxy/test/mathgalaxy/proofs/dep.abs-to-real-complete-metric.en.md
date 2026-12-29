@@ -1,4 +1,4 @@
-# dep.abs-to-real-complete-metric · definition · draft translation
+# dep.abs-to-real-complete-metric · definition · reviewed translation
 
 def.abs used by thm.real-complete-metric
 

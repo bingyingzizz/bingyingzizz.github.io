@@ -1,4 +1,4 @@
-# dep.r10-quotient-by-relations-subset · definition · draft translation
+# dep.r10-quotient-by-relations-subset · definition · reviewed translation
 
 def.subset used by prop.quotient-by-relations
 

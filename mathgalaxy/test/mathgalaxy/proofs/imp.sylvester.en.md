@@ -1,4 +1,4 @@
-# imp.sylvester · implication · draft translation
+# imp.sylvester · implication · reviewed translation
 
 prop.positive-spectrum + prop.char-poly-splits + prop.det-invertible + thm.det-exists-unique + prop.det-laplace ⇒ thm.sylvester-criterion
 

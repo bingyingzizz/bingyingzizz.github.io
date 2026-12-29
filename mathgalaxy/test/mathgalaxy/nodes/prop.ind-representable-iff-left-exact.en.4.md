@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.ind-representable-iff-left-exact-filtered-category](../proofs/dep.ind-representable-iff-left-exact-filtered-category.en.md) · definition (reviewed)
 
-- [def-link.indrepr-ind](../proofs/def-link.indrepr-ind.en.md) · definition (draft)
+- [def-link.indrepr-ind](../proofs/def-link.indrepr-ind.en.md) · definition (reviewed)
 
 - [dep.ind-representable-iff-left-exact-slice-category](../proofs/dep.ind-representable-iff-left-exact-slice-category.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.ff114-01 · definition · draft translation
+# dep.ff114-01 · definition · reviewed translation
 
 def.finite-set used by def.finite-field
 

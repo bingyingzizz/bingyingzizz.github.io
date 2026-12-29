@@ -1,4 +1,4 @@
-# imp.cyclic-automorphisms · implication · draft translation
+# imp.cyclic-automorphisms · implication · reviewed translation
 
 prop.order-of-power + prop.zmodn-units + prop.cyclic-model + prop.group-hom-laws + prop.automorphism-group + prop.group-basic ⇒ prop.cyclic-automorphisms
 

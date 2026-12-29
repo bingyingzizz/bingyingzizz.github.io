@@ -1,4 +1,4 @@
-# imp.dihedral-class-equation · implication · draft translation
+# imp.dihedral-class-equation · implication · reviewed translation
 
 Let $n\ge3$, and let $D_n=\langle r,s\rangle$ be the dihedral group of order $2n$, where $r$ is rotation through $2\pi/n$ and $s$ is a reflection.
 

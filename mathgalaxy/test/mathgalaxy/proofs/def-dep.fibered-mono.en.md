@@ -1,4 +1,4 @@
-# def-dep.fibered-mono · definition · draft translation
+# def-dep.fibered-mono · definition · reviewed translation
 
 def.fibered-product used by prop.mono-pullback
 

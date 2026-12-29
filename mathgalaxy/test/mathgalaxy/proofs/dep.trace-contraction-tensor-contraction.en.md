@@ -1,4 +1,4 @@
-# dep.trace-contraction-tensor-contraction · definition · draft translation
+# dep.trace-contraction-tensor-contraction · definition · reviewed translation
 
 def.tensor-contraction used by prop.trace-contraction
 

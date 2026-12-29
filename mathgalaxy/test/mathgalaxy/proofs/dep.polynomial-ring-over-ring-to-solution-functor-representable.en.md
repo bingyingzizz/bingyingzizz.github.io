@@ -1,4 +1,4 @@
-# dep.polynomial-ring-over-ring-to-solution-functor-representable · definition · draft translation
+# dep.polynomial-ring-over-ring-to-solution-functor-representable · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by prop.solution-functor-representable
 

@@ -1,4 +1,4 @@
-# dep.boolean-ring-algebra-uses-boolean-ring · definition · draft translation
+# dep.boolean-ring-algebra-uses-boolean-ring · definition · reviewed translation
 
 def.boolean-ring used by prop.boolean-ring-algebra
 

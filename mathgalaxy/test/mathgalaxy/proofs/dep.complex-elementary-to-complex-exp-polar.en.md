@@ -1,4 +1,4 @@
-# dep.complex-elementary-to-complex-exp-polar · definition · draft translation
+# dep.complex-elementary-to-complex-exp-polar · definition · reviewed translation
 
 def.complex-elementary used by prop.complex-exp-polar
 

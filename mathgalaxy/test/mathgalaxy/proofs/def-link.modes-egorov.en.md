@@ -1,4 +1,4 @@
-# def-link.modes-egorov · definition · draft translation
+# def-link.modes-egorov · definition · reviewed translation
 
 def.almost-uniform-convergence used by thm.egorov
 

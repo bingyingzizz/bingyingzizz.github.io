@@ -1,4 +1,4 @@
-# dep.g10-def-group-hom-function · definition · draft translation
+# dep.g10-def-group-hom-function · definition · reviewed translation
 
 def.function used by def.group-hom
 

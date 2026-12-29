@@ -1,4 +1,4 @@
-# def-link.product-topology-compact-group-open-subgroup · definition · draft translation
+# def-link.product-topology-compact-group-open-subgroup · definition · reviewed translation
 
 def.topological-group used by prop.compact-group-open-subgroup
 

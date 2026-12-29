@@ -1,4 +1,4 @@
-# dep.in-measure-to-prop-almost-uniform · definition · draft translation
+# dep.in-measure-to-prop-almost-uniform · definition · reviewed translation
 
 def.convergence-in-measure used by prop.almost-uniform-convergence
 

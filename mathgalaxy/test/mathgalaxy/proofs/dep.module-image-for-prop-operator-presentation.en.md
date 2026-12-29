@@ -1,4 +1,4 @@
-# dep.module-image-for-prop-operator-presentation · definition · draft translation
+# dep.module-image-for-prop-operator-presentation · definition · reviewed translation
 
 def.module-image used by prop.operator-presentation
 

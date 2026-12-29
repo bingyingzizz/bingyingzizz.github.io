@@ -1,4 +1,4 @@
-# dep.lieg-integration-smooth · definition · draft translation
+# dep.lieg-integration-smooth · definition · reviewed translation
 
 def.smooth-map used by thm.lie-hom-integration
 

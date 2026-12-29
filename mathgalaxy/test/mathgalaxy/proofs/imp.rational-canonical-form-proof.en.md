@@ -1,4 +1,4 @@
-# imp.rational-canonical-form-proof · implication · draft translation
+# imp.rational-canonical-form-proof · implication · reviewed translation
 
 prop.operator-presentation + prop.companion-cyclic + thm.change-of-basis + thm.smith-normal-form ⇒ thm.rational-canonical-form
 

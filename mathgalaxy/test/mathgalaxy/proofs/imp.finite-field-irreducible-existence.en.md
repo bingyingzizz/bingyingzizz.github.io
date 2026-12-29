@@ -1,4 +1,4 @@
-# imp.finite-field-irreducible-existence · implication · draft translation
+# imp.finite-field-irreducible-existence · implication · reviewed translation
 
 prop.finite-field-degree-model + cor.finite-field-extension-simple + thm.simple-algebraic-degree + prop.poly-quotient-field-iff-irreducible + prop.polynomial-quotient-basis + prop.algebraic-minimal-polynomial + thm.finite-extension-characterization ⇒ thm.finite-field-irreducible-existence
 

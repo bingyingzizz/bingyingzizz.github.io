@@ -1,4 +1,4 @@
-# dep.operator-adjoint-for-adjoint-laws · definition · draft translation
+# dep.operator-adjoint-for-adjoint-laws · definition · reviewed translation
 
 def.operator-adjoint used by prop.adjoint-laws
 

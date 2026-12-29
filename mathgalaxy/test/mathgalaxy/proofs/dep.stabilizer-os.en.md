@@ -1,4 +1,4 @@
-# dep.stabilizer-os · definition · draft translation
+# dep.stabilizer-os · definition · reviewed translation
 
 def.stabilizer used by thm.orbit-stabilizer
 

@@ -1,4 +1,4 @@
-# dep.series-to-p-series · definition · draft translation
+# dep.series-to-p-series · definition · reviewed translation
 
 def.series used by thm.p-series
 

@@ -1,4 +1,4 @@
-# dep.kernel-image-vs-for-jordan-uniqueness · definition · draft translation
+# dep.kernel-image-vs-for-jordan-uniqueness · definition · reviewed translation
 
 def.kernel-image-vs used by cor.jordan-uniqueness
 

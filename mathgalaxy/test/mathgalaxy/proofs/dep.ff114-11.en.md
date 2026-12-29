@@ -1,4 +1,4 @@
-# dep.ff114-11 · definition · draft translation
+# dep.ff114-11 · definition · reviewed translation
 
 def.polynomial used by thm.finite-field-irreducible-existence
 

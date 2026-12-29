@@ -9,6 +9,6 @@ If $0<a_n\le b_n$ and $\sum b_n$ converges, we can also take $c_n=(\sum_{k>n}b_k
 
 ## Incoming relations and proofs
 
-- [dep.series-to-comparison-test](../proofs/dep.series-to-comparison-test.en.md) · definition (draft)
+- [dep.series-to-comparison-test](../proofs/dep.series-to-comparison-test.en.md) · definition (reviewed)
 
 > continued in nodes/thm.comparison-test.en.3.md

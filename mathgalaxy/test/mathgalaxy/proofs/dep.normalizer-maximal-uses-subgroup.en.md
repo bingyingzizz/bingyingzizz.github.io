@@ -1,4 +1,4 @@
-# dep.normalizer-maximal-uses-subgroup · definition · draft translation
+# dep.normalizer-maximal-uses-subgroup · definition · reviewed translation
 
 def.subgroup used by prop.normalizer-maximal
 

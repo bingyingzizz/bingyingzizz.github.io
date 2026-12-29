@@ -4,12 +4,12 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.uniform-to-prop-almost-uniform](../proofs/dep.uniform-to-prop-almost-uniform.en.md) · definition (draft)
+- [dep.uniform-to-prop-almost-uniform](../proofs/dep.uniform-to-prop-almost-uniform.en.md) · definition (reviewed)
 
-- [dep.almost-uniform-to-prop-almost-uniform](../proofs/dep.almost-uniform-to-prop-almost-uniform.en.md) · definition (draft)
+- [dep.almost-uniform-to-prop-almost-uniform](../proofs/dep.almost-uniform-to-prop-almost-uniform.en.md) · definition (reviewed)
 
-- [dep.ae-convergence-to-prop-almost-uniform](../proofs/dep.ae-convergence-to-prop-almost-uniform.en.md) · definition (draft)
+- [dep.ae-convergence-to-prop-almost-uniform](../proofs/dep.ae-convergence-to-prop-almost-uniform.en.md) · definition (reviewed)
 
-- [dep.in-measure-to-prop-almost-uniform](../proofs/dep.in-measure-to-prop-almost-uniform.en.md) · definition (draft)
+- [dep.in-measure-to-prop-almost-uniform](../proofs/dep.in-measure-to-prop-almost-uniform.en.md) · definition (reviewed)
 
 > continued in nodes/prop.almost-uniform-convergence.en.3.md

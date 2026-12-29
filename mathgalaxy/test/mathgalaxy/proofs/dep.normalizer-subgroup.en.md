@@ -1,4 +1,4 @@
-# dep.normalizer-subgroup · definition · draft translation
+# dep.normalizer-subgroup · definition · reviewed translation
 
 def.group used by def.normalizer
 

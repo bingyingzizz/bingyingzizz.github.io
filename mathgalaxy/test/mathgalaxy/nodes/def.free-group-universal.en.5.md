@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.free-group-universal)　·　[Chinese page (authoritative)](./def.free-group-universal.md)
 
+- [dep.fgu-adjoint](../proofs/dep.fgu-adjoint.en.md) · definition (reviewed)
+
 - [dep.cat-sets-def-free-group-universal](../proofs/dep.cat-sets-def-free-group-universal.en.md) · definition (reviewed)
 
 

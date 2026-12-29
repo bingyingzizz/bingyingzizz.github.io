@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.elementary-divisor)　·　[Chinese page (authoritative)](./def.elementary-divisor.md)
 
-- [dep.irreducible-element-for-def-elementary-divisor](../proofs/dep.irreducible-element-for-def-elementary-divisor.en.md) · definition (draft)
+- [dep.irreducible-element-for-def-elementary-divisor](../proofs/dep.irreducible-element-for-def-elementary-divisor.en.md) · definition (reviewed)
 
 - [dep.elemdiv-invariant](../proofs/dep.elemdiv-invariant.en.md) · definition (reviewed)
 

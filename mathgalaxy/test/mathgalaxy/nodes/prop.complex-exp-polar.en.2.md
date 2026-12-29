@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.complex-exp-polar)　·　[Chinese page (authoritative)](./prop.complex-exp-polar.md)
 
-- [dep.complex-elementary-to-complex-exp-polar](../proofs/dep.complex-elementary-to-complex-exp-polar.en.md) · definition (draft)
+- [dep.complex-elementary-to-complex-exp-polar](../proofs/dep.complex-elementary-to-complex-exp-polar.en.md) · definition (reviewed)
 
 - [dep.pi-complex-exp-polar](../proofs/dep.pi-complex-exp-polar.en.md) · definition (draft)
 

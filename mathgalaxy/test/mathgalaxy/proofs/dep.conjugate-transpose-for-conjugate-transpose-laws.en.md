@@ -1,4 +1,4 @@
-# dep.conjugate-transpose-for-conjugate-transpose-laws · definition · draft translation
+# dep.conjugate-transpose-for-conjugate-transpose-laws · definition · reviewed translation
 
 def.conjugate-transpose used by prop.conjugate-transpose-laws
 

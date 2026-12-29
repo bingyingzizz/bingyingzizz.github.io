@@ -1,4 +1,4 @@
-# def-link.sigmaalgebra-monotonethm · definition · draft translation
+# def-link.sigmaalgebra-monotonethm · definition · reviewed translation
 
 def.sigma-algebra used by thm.monotone-class
 

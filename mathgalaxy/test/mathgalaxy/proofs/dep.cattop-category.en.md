@@ -1,4 +1,4 @@
-# dep.cattop-category · definition · draft translation
+# dep.cattop-category · definition · reviewed translation
 
 def.category used by def.category-of-topological-spaces
 

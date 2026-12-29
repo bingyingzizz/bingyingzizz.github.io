@@ -1,4 +1,4 @@
-# dep.g10-cor-p-group-center-group-order · definition · draft translation
+# dep.g10-cor-p-group-center-group-order · definition · reviewed translation
 
 def.group-order used by cor.p-group-center
 

@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.slice-category)　·　[Chinese page (authoritative)](./def.slice-category.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 15 · definition · cluster Presheaves and Yoneda (`cat.yoneda`) · Category Theory
 

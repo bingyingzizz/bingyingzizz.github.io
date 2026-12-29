@@ -1,4 +1,4 @@
-# dep.minimal-poly-for-minimal-scalar-extension · definition · draft translation
+# dep.minimal-poly-for-minimal-scalar-extension · definition · reviewed translation
 
 def.minimal-poly used by prop.minimal-scalar-extension
 

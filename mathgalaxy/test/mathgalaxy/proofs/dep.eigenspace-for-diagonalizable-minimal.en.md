@@ -1,4 +1,4 @@
-# dep.eigenspace-for-diagonalizable-minimal · definition · draft translation
+# dep.eigenspace-for-diagonalizable-minimal · definition · reviewed translation
 
 def.eigenspace used by prop.diagonalizable-minimal
 

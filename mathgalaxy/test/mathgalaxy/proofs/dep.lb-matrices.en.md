@@ -1,4 +1,4 @@
-# dep.lb-matrices · definition · draft translation
+# dep.lb-matrices · definition · reviewed translation
 
 def.lagrange-bracket used by prop.lagrange-poisson-matrices
 

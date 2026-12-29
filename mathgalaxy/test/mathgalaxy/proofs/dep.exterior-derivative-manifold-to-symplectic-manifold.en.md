@@ -1,4 +1,4 @@
-# dep.exterior-derivative-manifold-to-symplectic-manifold · definition · draft translation
+# dep.exterior-derivative-manifold-to-symplectic-manifold · definition · reviewed translation
 
 def.exterior-derivative-manifold used by def.symplectic-manifold
 

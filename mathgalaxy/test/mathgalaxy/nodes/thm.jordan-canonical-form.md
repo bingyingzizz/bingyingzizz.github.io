@@ -11,7 +11,7 @@ layer 33 · 定理 · 特征值与 Jordan 型 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [第 5 页](./thm.jordan-canonical-form.5.md)
 
-## English abstract · **draft** · machine-drafted, pending author review; Chinese is authoritative
+## English abstract · reviewed by Astra/6b31ee37-f20c-83e9-9e94-a5b7b6dc11de (2026-12-28) · Chinese is authoritative
 > English abstract 续见 [第 2 页](./thm.jordan-canonical-form.2.md)
 
 refs: S. Axler, Linear Algebra Done Right, 4th ed., 8.44–8.46 (complex case)；Hoffman and Kunze, Linear Algebra, 2nd ed., §§6.8, 7.3

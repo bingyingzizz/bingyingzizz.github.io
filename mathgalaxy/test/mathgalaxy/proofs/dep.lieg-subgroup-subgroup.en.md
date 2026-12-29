@@ -1,4 +1,4 @@
-# dep.lieg-subgroup-subgroup · definition · draft translation
+# dep.lieg-subgroup-subgroup · definition · reviewed translation
 
 def.subgroup used by def.lie-subgroup
 

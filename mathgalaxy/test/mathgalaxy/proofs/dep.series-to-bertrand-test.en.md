@@ -1,4 +1,4 @@
-# dep.series-to-bertrand-test · definition · draft translation
+# dep.series-to-bertrand-test · definition · reviewed translation
 
 def.series used by thm.bertrand-test
 

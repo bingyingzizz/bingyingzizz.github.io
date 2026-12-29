@@ -6,9 +6,9 @@ English entry · root `../`
 
 - [dep.trig-complex-elementary](../proofs/dep.trig-complex-elementary.en.md) · definition (draft)
 
-- [dep.complex-elementary-domain](../proofs/dep.complex-elementary-domain.en.md) · definition (draft)
+- [dep.complex-elementary-domain](../proofs/dep.complex-elementary-domain.en.md) · definition (reviewed)
 
-- [dep.branch-complex-elementary](../proofs/dep.branch-complex-elementary.en.md) · definition (draft)
+- [dep.branch-complex-elementary](../proofs/dep.branch-complex-elementary.en.md) · definition (reviewed)
 
 
 Cite: `def.complex-elementary` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

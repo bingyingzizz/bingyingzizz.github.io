@@ -9,8 +9,8 @@ The root values of the terms always tend to $1$, so `thm.root-test` cannot disti
 
 ## Incoming relations and proofs
 
-- [dep.series-to-p-series](../proofs/dep.series-to-p-series.en.md) · definition (draft)
+- [dep.series-to-p-series](../proofs/dep.series-to-p-series.en.md) · definition (reviewed)
 
-- [dep.real-power-to-p-series](../proofs/dep.real-power-to-p-series.en.md) · definition (draft)
+- [dep.real-power-to-p-series](../proofs/dep.real-power-to-p-series.en.md) · definition (reviewed)
 
 > continued in nodes/thm.p-series.en.3.md

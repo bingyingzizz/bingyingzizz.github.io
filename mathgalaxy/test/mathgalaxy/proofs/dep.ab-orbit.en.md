@@ -1,4 +1,4 @@
-# dep.ab-orbit · definition · draft translation
+# dep.ab-orbit · definition · reviewed translation
 
 def.orbit used by def.associated-bundle
 

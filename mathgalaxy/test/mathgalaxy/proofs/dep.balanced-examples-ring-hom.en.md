@@ -1,4 +1,4 @@
-# dep.balanced-examples-ring-hom · definition · draft translation
+# dep.balanced-examples-ring-hom · definition · reviewed translation
 
 def.ring-hom used by prop.balanced-examples
 

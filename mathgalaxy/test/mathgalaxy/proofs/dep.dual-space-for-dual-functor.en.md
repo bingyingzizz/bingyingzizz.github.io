@@ -1,4 +1,4 @@
-# dep.dual-space-for-dual-functor · definition · draft translation
+# dep.dual-space-for-dual-functor · definition · reviewed translation
 
 def.dual-space used by def.dual-functor
 

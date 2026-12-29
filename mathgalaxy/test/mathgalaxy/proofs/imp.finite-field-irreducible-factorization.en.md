@@ -1,4 +1,4 @@
-# imp.finite-field-irreducible-factorization · implication · draft translation
+# imp.finite-field-irreducible-factorization · implication · reviewed translation
 
 prop.finite-field-degree-model + thm.finite-field-unique + prop.root-bound + thm.simple-algebraic-degree + thm.tower-degree + prop.algebraic-minimal-polynomial + thm.poly-ufd + lem.adjoin-root ⇒ cor.finite-field-irreducible-factorization
 

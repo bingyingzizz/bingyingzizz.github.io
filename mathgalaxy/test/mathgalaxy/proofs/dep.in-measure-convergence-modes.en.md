@@ -1,4 +1,4 @@
-# dep.in-measure-convergence-modes · definition · draft translation
+# dep.in-measure-convergence-modes · definition · reviewed translation
 
 def.convergence-in-measure used by def.convergence-modes
 

@@ -1,4 +1,4 @@
-# dep.generalized-circle-for-stereographic-circle · definition · draft translation
+# dep.generalized-circle-for-stereographic-circle · definition · reviewed translation
 
 def.generalized-circle used by prop.stereographic-circle
 

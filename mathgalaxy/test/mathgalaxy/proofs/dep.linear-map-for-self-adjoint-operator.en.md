@@ -1,4 +1,4 @@
-# dep.linear-map-for-self-adjoint-operator · definition · draft translation
+# dep.linear-map-for-self-adjoint-operator · definition · reviewed translation
 
 def.linear-map used by def.self-adjoint-operator
 

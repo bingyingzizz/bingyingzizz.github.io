@@ -1,4 +1,4 @@
-# dep.orthogonal-complement-for-polar-decomposition · definition · draft translation
+# dep.orthogonal-complement-for-polar-decomposition · definition · reviewed translation
 
 def.orthogonal-complement used by thm.polar-decomposition
 

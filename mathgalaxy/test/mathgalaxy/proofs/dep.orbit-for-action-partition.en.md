@@ -1,4 +1,4 @@
-# dep.orbit-for-action-partition · definition · draft translation
+# dep.orbit-for-action-partition · definition · reviewed translation
 
 def.orbit used by prop.action-partition
 

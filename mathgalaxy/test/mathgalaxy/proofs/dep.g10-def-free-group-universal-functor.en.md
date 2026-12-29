@@ -1,4 +1,4 @@
-# dep.g10-def-free-group-universal-functor · definition · draft translation
+# dep.g10-def-free-group-universal-functor · definition · reviewed translation
 
 def.functor used by def.free-group-universal
 

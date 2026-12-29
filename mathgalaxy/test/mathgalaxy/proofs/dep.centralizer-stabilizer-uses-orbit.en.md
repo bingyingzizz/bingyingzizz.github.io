@@ -1,4 +1,4 @@
-# dep.centralizer-stabilizer-uses-orbit · definition · draft translation
+# dep.centralizer-stabilizer-uses-orbit · definition · reviewed translation
 
 def.orbit used by prop.centralizer-stabilizer
 

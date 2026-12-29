@@ -1,4 +1,4 @@
-# dep.quotient-group-universal-quotient-group · definition · draft translation
+# dep.quotient-group-universal-quotient-group · definition · reviewed translation
 
 def.quotient-group used by prop.quotient-group-universal
 

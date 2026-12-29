@@ -2,12 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.coproduct-chaus)　·　[Chinese page (authoritative)](./prop.coproduct-chaus.md)
 
-For any small diagram in $\mathbf{CHaus}$, the colimit may likewise be formed first in $\mathbf{Top}$ and then reflected by Stone–Čech reflection. Coproducts are the case of diagrams without nonidentity arrows. For the general result on reflective subcategories, see `prop.reflective-limits`.
-
-## Incoming relations and proofs
-
-- [dep.coproduct-chaus-uses-top](../proofs/dep.coproduct-chaus-uses-top.en.md) · definition (draft)
-
-- [imp.coproduct-chaus](../proofs/imp.coproduct-chaus.en.md) · implication (draft)
+## Notes · **reviewed**
+The topological disjoint union of countably infinitely many singletons is the discrete space $\mathbb N$, while their coproduct in $\mathbf{CHaus}$ is $\beta\mathbb N$. Thus the inclusion functor $\mathbf{CHaus}\hookrightarrow\mathbf{Top}$ preserves finite coproducts but not all small coproducts.
 
 > continued in nodes/prop.coproduct-chaus.en.6.md

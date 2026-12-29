@@ -1,4 +1,4 @@
-# dep.class-equation-uses-subgroup-index · definition · draft translation
+# dep.class-equation-uses-subgroup-index · definition · reviewed translation
 
 def.subgroup-index used by thm.class-equation
 

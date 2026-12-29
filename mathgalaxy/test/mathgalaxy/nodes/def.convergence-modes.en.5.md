@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=def.convergence-modes)　·　[Chinese page (authoritative)](./def.convergence-modes.md)
 
-- [dep.ae-convergence-modes](../proofs/dep.ae-convergence-modes.en.md) · definition (draft)
+- [dep.ae-convergence-modes](../proofs/dep.ae-convergence-modes.en.md) · definition (reviewed)
 
-- [dep.uniform-convergence-convergence-modes](../proofs/dep.uniform-convergence-convergence-modes.en.md) · definition (draft)
+- [dep.uniform-convergence-convergence-modes](../proofs/dep.uniform-convergence-convergence-modes.en.md) · definition (reviewed)
 
 - [def-dep.measurable-fn-convergence](../proofs/def-dep.measurable-fn-convergence.en.md) · definition (reviewed)
 

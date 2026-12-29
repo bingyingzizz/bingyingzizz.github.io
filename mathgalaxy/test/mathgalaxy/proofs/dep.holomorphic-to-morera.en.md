@@ -1,4 +1,4 @@
-# dep.holomorphic-to-morera · definition · draft translation
+# dep.holomorphic-to-morera · definition · reviewed translation
 
 def.holomorphic used by thm.morera
 

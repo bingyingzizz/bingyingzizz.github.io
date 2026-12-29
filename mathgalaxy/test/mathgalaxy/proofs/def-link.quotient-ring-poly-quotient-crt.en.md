@@ -1,4 +1,4 @@
-# def-link.quotient-ring-poly-quotient-crt · definition · draft translation
+# def-link.quotient-ring-poly-quotient-crt · definition · reviewed translation
 
 def.quotient-ring used by cor.poly-quotient-crt
 

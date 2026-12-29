@@ -1,4 +1,4 @@
-# dep.mf2-vectorbundle-bundleclass · definition · draft translation
+# dep.mf2-vectorbundle-bundleclass · definition · reviewed translation
 
 def.vector-bundle used by thm.bundle-classification
 

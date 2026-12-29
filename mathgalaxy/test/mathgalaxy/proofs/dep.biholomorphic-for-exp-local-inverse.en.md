@@ -1,4 +1,4 @@
-# dep.biholomorphic-for-exp-local-inverse · definition · draft translation
+# dep.biholomorphic-for-exp-local-inverse · definition · reviewed translation
 
 def.biholomorphic used by prop.exp-local-inverse
 

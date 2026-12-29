@@ -4,7 +4,7 @@ English entry · root `../`
 
 Dually, if $\mathcal C$ has all finite coproducts and coequalizers, and $F$ preserves them, then $F$ is right exact.
 
-## Notes · **draft**
+## Notes · **reviewed**
 There is no need to assume in advance that $\mathcal D$ has all finite limits. Preservation supplies the products and equalizers needed for the image diagram.
 
 ## Incoming relations and proofs

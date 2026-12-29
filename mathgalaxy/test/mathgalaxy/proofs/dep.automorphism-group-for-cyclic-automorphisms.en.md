@@ -1,4 +1,4 @@
-# dep.automorphism-group-for-cyclic-automorphisms · definition · draft translation
+# dep.automorphism-group-for-cyclic-automorphisms · definition · reviewed translation
 
 def.automorphism-group used by prop.cyclic-automorphisms
 

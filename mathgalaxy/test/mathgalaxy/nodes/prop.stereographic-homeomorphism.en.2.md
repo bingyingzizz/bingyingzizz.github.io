@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.sphere-to-stereographic-homeomorphism](../proofs/dep.sphere-to-stereographic-homeomorphism.en.md) · definition (draft)
+- [dep.sphere-to-stereographic-homeomorphism](../proofs/dep.sphere-to-stereographic-homeomorphism.en.md) · definition (reviewed)
 
-- [dep.homeomorphism-to-stereographic-homeomorphism](../proofs/dep.homeomorphism-to-stereographic-homeomorphism.en.md) · definition (draft)
+- [dep.homeomorphism-to-stereographic-homeomorphism](../proofs/dep.homeomorphism-to-stereographic-homeomorphism.en.md) · definition (reviewed)
 
 - [e105.implication](../proofs/e105.implication.en.md) · implication (reviewed)
 

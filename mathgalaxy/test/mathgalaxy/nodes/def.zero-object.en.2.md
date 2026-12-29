@@ -6,7 +6,7 @@ A zero object supplies zero morphisms but does not guarantee products, coproduct
 
 ## Incoming relations and proofs
 
-- [def-dep.zeroobj-finalinitial](../proofs/def-dep.zeroobj-finalinitial.en.md) · definition (draft)
+- [def-dep.zeroobj-finalinitial](../proofs/def-dep.zeroobj-finalinitial.en.md) · definition (reviewed)
 
 
 Cite: `def.zero-object` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -7,7 +7,7 @@ A section is a right inverse and a retraction a left inverse. If both exist, ass
 
 ## Incoming relations and proofs
 
-- [def-dep.category-section](../proofs/def-dep.category-section.en.md) · definition (draft)
+- [def-dep.category-section](../proofs/def-dep.category-section.en.md) · definition (reviewed)
 
 
 Cite: `def.section-retraction` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

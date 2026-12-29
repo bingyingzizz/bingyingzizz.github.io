@@ -1,4 +1,4 @@
-# dep.lsm-lag · definition · draft translation
+# dep.lsm-lag · definition · reviewed translation
 
 def.lagrangian-subspace used by def.lagrangian-submanifold
 

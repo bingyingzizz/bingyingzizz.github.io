@@ -1,4 +1,4 @@
-# dep.ff114-08 · definition · draft translation
+# dep.ff114-08 · definition · reviewed translation
 
 def.ring-hom used by thm.finite-field-subfield
 

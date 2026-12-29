@@ -1,4 +1,4 @@
-# def-link.metric-continuity-heine-function-limit · definition · draft translation
+# def-link.metric-continuity-heine-function-limit · definition · reviewed translation
 
 def.metric-continuity used by thm.heine-function-limit
 

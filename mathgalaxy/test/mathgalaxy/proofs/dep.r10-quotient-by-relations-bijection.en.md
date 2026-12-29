@@ -1,4 +1,4 @@
-# dep.r10-quotient-by-relations-bijection · definition · draft translation
+# dep.r10-quotient-by-relations-bijection · definition · reviewed translation
 
 def.bijection used by prop.quotient-by-relations
 

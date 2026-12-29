@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.ls-exists-onesided](../proofs/dep.ls-exists-onesided.en.md) · definition (draft)
 
-- [imp.ls-premeasure-to-measure](../proofs/imp.ls-premeasure-to-measure.en.md) · implication (draft)
+- [imp.ls-premeasure-to-measure](../proofs/imp.ls-premeasure-to-measure.en.md) · implication (reviewed)
 
 - [def-link.borel-ls](../proofs/def-link.borel-ls.en.md) · definition (reviewed)
 

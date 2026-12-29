@@ -1,4 +1,4 @@
-# dep.real-power-to-p-series · definition · draft translation
+# dep.real-power-to-p-series · definition · reviewed translation
 
 def.real-power used by thm.p-series
 

@@ -9,6 +9,6 @@ Let $C_2$ be the cyclic group of order two. In $\mathbf{Grp}$ the product $C_2\t
 
 - [imp.grp-obstructions](../proofs/imp.grp-obstructions.en.md) · implication (draft)
 
-- [dep.product-for-grp-obstructions](../proofs/dep.product-for-grp-obstructions.en.md) · definition (draft)
+- [dep.product-for-grp-obstructions](../proofs/dep.product-for-grp-obstructions.en.md) · definition (reviewed)
 
 > continued in nodes/prop.grp-obstructions.en.3.md

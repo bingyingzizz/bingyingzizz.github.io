@@ -1,4 +1,4 @@
-# dep.holomorphic-to-exp-local-inverse · definition · draft translation
+# dep.holomorphic-to-exp-local-inverse · definition · reviewed translation
 
 def.holomorphic used by prop.exp-local-inverse
 

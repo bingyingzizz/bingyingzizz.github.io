@@ -9,7 +9,7 @@ A graph morphism only requires the maps on vertices and edges to respect sources
 
 ## Incoming relations and proofs
 
-- [def-dep.graph-graph-morphism](../proofs/def-dep.graph-graph-morphism.en.md) · definition (draft)
+- [def-dep.graph-graph-morphism](../proofs/def-dep.graph-graph-morphism.en.md) · definition (reviewed)
 
 - [def-dep.function-graph-morphism](../proofs/def-dep.function-graph-morphism.en.md) · definition (reviewed)
 

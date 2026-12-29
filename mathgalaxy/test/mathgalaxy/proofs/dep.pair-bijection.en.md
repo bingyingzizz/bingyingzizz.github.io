@@ -1,4 +1,4 @@
-# dep.pair-bijection · definition · draft translation
+# dep.pair-bijection · definition · reviewed translation
 
 def.rel used by prop.bijection-inverse
 

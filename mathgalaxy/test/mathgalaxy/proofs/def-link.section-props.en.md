@@ -1,4 +1,4 @@
-# def-link.section-props · definition · draft translation
+# def-link.section-props · definition · reviewed translation
 
 def.section used by prop.section-measurable
 

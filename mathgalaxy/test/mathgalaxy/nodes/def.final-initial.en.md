@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.final-initial)　·　[Chinese page (authoritative)](./def.final-initial.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 13 · definition · cluster Diagrams and Limits (`cat.limit`) · Category Theory
 names: `Terminal and Initial` (short) · `Terminal and Initial Objects` (full)

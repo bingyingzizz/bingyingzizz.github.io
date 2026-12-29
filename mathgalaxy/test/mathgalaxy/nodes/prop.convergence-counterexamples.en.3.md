@@ -7,6 +7,6 @@ The first three sequences all have constant integral one. Their mass spreads out
 
 ## Incoming relations and proofs
 
-- [dep.uniform-counterexamples](../proofs/dep.uniform-counterexamples.en.md) · definition (draft)
+- [dep.uniform-counterexamples](../proofs/dep.uniform-counterexamples.en.md) · definition (reviewed)
 
 > continued in nodes/prop.convergence-counterexamples.en.4.md

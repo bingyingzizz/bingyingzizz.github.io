@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.set-function-arrows](../proofs/dep.set-function-arrows.en.md) · definition (reviewed)
 
-- [dep.catset-category](../proofs/dep.catset-category.en.md) · definition (draft)
+- [dep.catset-category](../proofs/dep.catset-category.en.md) · definition (reviewed)
 
 
 Cite: `def.category-of-sets` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

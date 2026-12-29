@@ -3,10 +3,11 @@ English entry · root `../`
 [in graph](../#n=prop.lie-group-hom-differential)　·　[Chinese page (authoritative)](./prop.lie-group-hom-differential.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement reviewed · notes draft · name derived
 
 layer 42 · proposition · cluster Lie Groups (`diffgeom.lieg`) · Differential Geometry
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $\varphi:G\to H$ be a smooth group homomorphism between Lie groups. Then
 
 $$\mathrm d\varphi_e:\operatorname{Lie}(G)\longrightarrow\operatorname{Lie}(H)$$

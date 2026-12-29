@@ -1,4 +1,4 @@
-# dep.lb-symplectic · definition · draft translation
+# dep.lb-symplectic · definition · reviewed translation
 
 def.symplectic-manifold used by def.lagrange-bracket
 

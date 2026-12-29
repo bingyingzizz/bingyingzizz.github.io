@@ -1,4 +1,4 @@
-# dep.quotient-group-for-normalizer-action · definition · draft translation
+# dep.quotient-group-for-normalizer-action · definition · reviewed translation
 
 def.quotient-group used by prop.normalizer-action
 

@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=prop.measurable-closure)　·　[Chinese page (authoritative)](./prop.measurable-closure.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 23 · proposition · cluster Measurable Functions and Convergence (`analysis.measurable`) · Functions of a Real Variable / Mathematical Analysis
 

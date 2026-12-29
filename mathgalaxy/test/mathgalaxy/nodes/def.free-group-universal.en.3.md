@@ -6,8 +6,8 @@ In `prop.free-objects-examples`, take binary multiplication, unary inversion, an
 
 ## Incoming relations and proofs
 
-- [dep.g10-def-free-group-universal-functor](../proofs/dep.g10-def-free-group-universal-functor.en.md) · definition (draft)
+- [dep.g10-def-free-group-universal-functor](../proofs/dep.g10-def-free-group-universal-functor.en.md) · definition (reviewed)
 
-- [dep.g10-def-free-group-universal-natural-transformation](../proofs/dep.g10-def-free-group-universal-natural-transformation.en.md) · definition (draft)
+- [dep.g10-def-free-group-universal-natural-transformation](../proofs/dep.g10-def-free-group-universal-natural-transformation.en.md) · definition (reviewed)
 
 > continued in nodes/def.free-group-universal.en.4.md

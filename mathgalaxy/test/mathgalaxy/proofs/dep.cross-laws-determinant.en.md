@@ -1,4 +1,4 @@
-# dep.cross-laws-determinant · definition · draft translation
+# dep.cross-laws-determinant · definition · reviewed translation
 
 def.determinant used by prop.cross-product-laws
 

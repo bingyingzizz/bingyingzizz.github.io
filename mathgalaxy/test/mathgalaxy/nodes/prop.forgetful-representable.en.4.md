@@ -6,6 +6,6 @@ Without a left adjoint a forgetful functor need not be representable. Suppose th
 
 ## Incoming relations and proofs
 
-- [dep.forgetful-prop-frep](../proofs/dep.forgetful-prop-frep.en.md) · definition (draft)
+- [dep.forgetful-prop-frep](../proofs/dep.forgetful-prop-frep.en.md) · definition (reviewed)
 
 > continued in nodes/prop.forgetful-representable.en.5.md

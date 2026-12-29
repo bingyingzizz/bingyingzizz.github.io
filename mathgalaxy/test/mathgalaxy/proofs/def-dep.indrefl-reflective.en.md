@@ -1,4 +1,4 @@
-# def-dep.indrefl-reflective · definition · draft translation
+# def-dep.indrefl-reflective · definition · reviewed translation
 
 def.reflective-subcategory used by prop.ind-reflective
 

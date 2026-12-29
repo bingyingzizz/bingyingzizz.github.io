@@ -1,4 +1,4 @@
-# dep.second-countable-consequences-uses-second-countable · definition · draft translation
+# dep.second-countable-consequences-uses-second-countable · definition · reviewed translation
 
 def.second-countable used by prop.second-countable-consequences
 

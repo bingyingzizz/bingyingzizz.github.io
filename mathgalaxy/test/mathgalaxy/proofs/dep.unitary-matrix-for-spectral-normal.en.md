@@ -1,4 +1,4 @@
-# dep.unitary-matrix-for-spectral-normal · definition · draft translation
+# dep.unitary-matrix-for-spectral-normal · definition · reviewed translation
 
 def.unitary-matrix used by cor.spectral-normal
 

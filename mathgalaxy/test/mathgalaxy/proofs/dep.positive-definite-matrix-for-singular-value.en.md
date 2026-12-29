@@ -1,4 +1,4 @@
-# dep.positive-definite-matrix-for-singular-value · definition · draft translation
+# dep.positive-definite-matrix-for-singular-value · definition · reviewed translation
 
 def.positive-definite-matrix used by def.singular-value
 

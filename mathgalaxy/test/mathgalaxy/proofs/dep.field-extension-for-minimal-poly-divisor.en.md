@@ -1,4 +1,4 @@
-# dep.field-extension-for-minimal-poly-divisor · definition · draft translation
+# dep.field-extension-for-minimal-poly-divisor · definition · reviewed translation
 
 def.field-extension used by thm.minimal-poly-divisor
 

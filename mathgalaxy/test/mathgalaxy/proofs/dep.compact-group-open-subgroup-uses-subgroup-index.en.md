@@ -1,4 +1,4 @@
-# dep.compact-group-open-subgroup-uses-subgroup-index · definition · draft translation
+# dep.compact-group-open-subgroup-uses-subgroup-index · definition · reviewed translation
 
 def.subgroup-index used by prop.compact-group-open-subgroup
 

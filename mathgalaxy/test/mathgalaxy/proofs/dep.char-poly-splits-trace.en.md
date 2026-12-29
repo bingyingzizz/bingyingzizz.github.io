@@ -1,4 +1,4 @@
-# dep.char-poly-splits-trace · definition · draft translation
+# dep.char-poly-splits-trace · definition · reviewed translation
 
 def.trace used by prop.char-poly-splits
 

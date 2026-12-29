@@ -1,4 +1,4 @@
-# dep.plane-proj · definition · draft translation
+# dep.plane-proj · definition · reviewed translation
 
 def.orthogonal-projection used by ex.plane-projection
 

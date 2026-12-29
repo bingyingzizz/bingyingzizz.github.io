@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.calculus-of-fractions)　·　[Chinese page (authoritative)](./prop.calculus-of-fractions.md)
 
-- [def-dep.fractions-localization](../proofs/def-dep.fractions-localization.en.md) · definition (draft)
+- [def-dep.fractions-localization](../proofs/def-dep.fractions-localization.en.md) · definition (reviewed)
 
 - [def-dep.fractions-mono](../proofs/def-dep.fractions-mono.en.md) · definition (reviewed)
 

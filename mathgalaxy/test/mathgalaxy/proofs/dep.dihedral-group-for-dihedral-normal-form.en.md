@@ -1,4 +1,4 @@
-# dep.dihedral-group-for-dihedral-normal-form · definition · draft translation
+# dep.dihedral-group-for-dihedral-normal-form · definition · reviewed translation
 
 def.dihedral-group used by prop.dihedral-normal-form
 

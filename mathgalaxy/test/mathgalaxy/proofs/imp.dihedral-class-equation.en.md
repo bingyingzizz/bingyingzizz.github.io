@@ -1,4 +1,4 @@
-# imp.dihedral-class-equation · implication · draft translation
+# imp.dihedral-class-equation · implication · reviewed translation
 
 prop.dihedral-normal-form + thm.class-equation ⇒ ex.dihedral-class-equation
 

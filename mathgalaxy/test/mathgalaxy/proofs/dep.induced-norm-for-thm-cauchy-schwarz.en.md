@@ -1,4 +1,4 @@
-# dep.induced-norm-for-thm-cauchy-schwarz · definition · draft translation
+# dep.induced-norm-for-thm-cauchy-schwarz · definition · reviewed translation
 
 def.induced-norm used by thm.cauchy-schwarz
 

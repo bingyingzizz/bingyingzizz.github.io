@@ -1,4 +1,4 @@
-# def-dep.preslim-limit · definition · draft translation
+# def-dep.preslim-limit · definition · reviewed translation
 
 def.limit used by def.preserves-limit
 

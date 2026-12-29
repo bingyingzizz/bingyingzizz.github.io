@@ -1,4 +1,4 @@
-# imp.group-hom-laws · implication · draft translation
+# imp.group-hom-laws · implication · reviewed translation
 
 def.group-hom + prop.group-basic + def.group-power + thm.induction + prop.bijection-inverse ⇒ prop.group-hom-laws
 

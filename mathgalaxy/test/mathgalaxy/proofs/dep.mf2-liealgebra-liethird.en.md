@@ -1,4 +1,4 @@
-# dep.mf2-liealgebra-liethird · definition · draft translation
+# dep.mf2-liealgebra-liethird · definition · reviewed translation
 
 def.lie-algebra used by thm.lie-third
 

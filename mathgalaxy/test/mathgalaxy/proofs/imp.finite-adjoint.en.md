@@ -1,4 +1,4 @@
-# imp.finite-adjoint · implication · draft translation
+# imp.finite-adjoint · implication · reviewed translation
 
 def.operator-adjoint + def.inner-product + thm.gram-schmidt + thm.matrix-linear-map + prop.conjugate-transpose-laws ⇒ prop.finite-adjoint
 

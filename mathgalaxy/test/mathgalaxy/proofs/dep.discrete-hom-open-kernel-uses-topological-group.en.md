@@ -1,4 +1,4 @@
-# dep.discrete-hom-open-kernel-uses-topological-group · definition · draft translation
+# dep.discrete-hom-open-kernel-uses-topological-group · definition · reviewed translation
 
 def.topological-group used by prop.discrete-hom-open-kernel
 

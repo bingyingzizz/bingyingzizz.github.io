@@ -1,4 +1,4 @@
-# imp.projection-formula · implication · draft translation
+# imp.projection-formula · implication · reviewed translation
 
 For any $u\in U$, the residual $v-P_Uv$ is orthogonal to $P_Uv-u$. By the Pythagorean theorem,
 $$\|v-u\|^2=\|v-P_Uv\|^2+\|P_Uv-u\|^2.$$

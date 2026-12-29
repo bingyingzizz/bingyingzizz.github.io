@@ -1,4 +1,4 @@
-# imp.fa-schur · implication (derived) · draft translation
+# imp.fa-schur · implication (derived) · reviewed translation
 
 thm.fundamental-algebra + prop.char-poly-basic + prop.det-block-triangular ⇒ thm.schur-triangularization
 

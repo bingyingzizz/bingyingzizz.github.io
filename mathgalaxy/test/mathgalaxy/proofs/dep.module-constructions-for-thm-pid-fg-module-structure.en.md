@@ -1,4 +1,4 @@
-# dep.module-constructions-for-thm-pid-fg-module-structure · definition · draft translation
+# dep.module-constructions-for-thm-pid-fg-module-structure · definition · reviewed translation
 
 def.module-constructions used by thm.pid-fg-module-structure
 

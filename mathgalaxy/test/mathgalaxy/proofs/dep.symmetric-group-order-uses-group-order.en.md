@@ -1,4 +1,4 @@
-# dep.symmetric-group-order-uses-group-order · definition · draft translation
+# dep.symmetric-group-order-uses-group-order · definition · reviewed translation
 
 def.group-order used by prop.symmetric-group-order
 

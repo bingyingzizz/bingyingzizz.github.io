@@ -1,4 +1,4 @@
-# dep.cyclic-model-uses-divides · definition · draft translation
+# dep.cyclic-model-uses-divides · definition · reviewed translation
 
 def.divides used by prop.cyclic-model
 

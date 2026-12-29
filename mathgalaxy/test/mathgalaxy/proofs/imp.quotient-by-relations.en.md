@@ -1,4 +1,4 @@
-# imp.quotient-by-relations · implication · draft translation
+# imp.quotient-by-relations · implication · reviewed translation
 
 prop.group-normal-closure + prop.quotient-group-construction + lem.group-hom-kernel-normal + prop.quotient-group-universal ⇒ prop.quotient-by-relations
 

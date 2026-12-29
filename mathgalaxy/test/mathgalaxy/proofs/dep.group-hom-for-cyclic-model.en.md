@@ -1,4 +1,4 @@
-# dep.group-hom-for-cyclic-model · definition · draft translation
+# dep.group-hom-for-cyclic-model · definition · reviewed translation
 
 def.group-hom used by prop.cyclic-model
 

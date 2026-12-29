@@ -1,4 +1,4 @@
-# dep.cat-sets-def-presheaf · definition · draft translation
+# dep.cat-sets-def-presheaf · definition · reviewed translation
 
 def.category-of-sets used by def.presheaf
 

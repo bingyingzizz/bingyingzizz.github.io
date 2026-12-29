@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-cor-jordan-uniqueness · definition · draft translation
+# dep.eigenvalue-for-cor-jordan-uniqueness · definition · reviewed translation
 
 def.eigenvalue used by cor.jordan-uniqueness
 

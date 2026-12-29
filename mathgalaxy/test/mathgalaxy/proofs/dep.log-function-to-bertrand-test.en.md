@@ -1,4 +1,4 @@
-# dep.log-function-to-bertrand-test · definition · draft translation
+# dep.log-function-to-bertrand-test · definition · reviewed translation
 
 def.log-function used by thm.bertrand-test
 

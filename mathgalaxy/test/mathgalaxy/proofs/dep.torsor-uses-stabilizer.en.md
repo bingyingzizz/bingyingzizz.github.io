@@ -1,4 +1,4 @@
-# dep.torsor-uses-stabilizer · definition · draft translation
+# dep.torsor-uses-stabilizer · definition · reviewed translation
 
 def.stabilizer used by def.torsor
 

@@ -8,6 +8,6 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.cat-sets-def-presheaf](../proofs/dep.cat-sets-def-presheaf.en.md) · definition (draft)
+- [dep.cat-sets-def-presheaf](../proofs/dep.cat-sets-def-presheaf.en.md) · definition (reviewed)
 
 > continued in nodes/def.presheaf.en.4.md

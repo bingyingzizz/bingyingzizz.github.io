@@ -1,4 +1,4 @@
-# dep.quotient-group-construction-group-kernel · definition · draft translation
+# dep.quotient-group-construction-group-kernel · definition · reviewed translation
 
 def.group-kernel used by prop.quotient-group-construction
 

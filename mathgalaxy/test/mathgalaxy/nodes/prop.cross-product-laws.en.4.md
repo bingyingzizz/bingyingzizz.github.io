@@ -6,12 +6,12 @@ English entry · root `../`
 
 - [dep.q05-cross-product-basis](../proofs/dep.q05-cross-product-basis.en.md) · definition (draft)
 
-- [dep.cross-laws-cross](../proofs/dep.cross-laws-cross.en.md) · definition (draft)
+- [dep.cross-laws-cross](../proofs/dep.cross-laws-cross.en.md) · definition (reviewed)
 
-- [dep.cross-laws-determinant](../proofs/dep.cross-laws-determinant.en.md) · definition (draft)
+- [dep.cross-laws-determinant](../proofs/dep.cross-laws-determinant.en.md) · definition (reviewed)
 
-- [dep.cross-laws-inner](../proofs/dep.cross-laws-inner.en.md) · definition (draft)
+- [dep.cross-laws-inner](../proofs/dep.cross-laws-inner.en.md) · definition (reviewed)
 
-- [dep.cross-laws-orthogonality](../proofs/dep.cross-laws-orthogonality.en.md) · definition (draft)
+- [dep.cross-laws-orthogonality](../proofs/dep.cross-laws-orthogonality.en.md) · definition (reviewed)
 
 > continued in nodes/prop.cross-product-laws.en.5.md

@@ -1,4 +1,4 @@
-# dep.simply-connected-to-cauchy-integral-formula · definition · draft translation
+# dep.simply-connected-to-cauchy-integral-formula · definition · reviewed translation
 
 def.simply-connected used by thm.cauchy-integral-formula
 

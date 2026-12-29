@@ -1,4 +1,4 @@
-# dep.frame-bundle-uses-torsor · definition · draft translation
+# dep.frame-bundle-uses-torsor · definition · reviewed translation
 
 def.torsor used by def.frame-bundle
 

@@ -1,4 +1,4 @@
-# dep.lsm-differential-map · definition · draft translation
+# dep.lsm-differential-map · definition · reviewed translation
 
 def.differential-map used by def.lagrangian-submanifold
 

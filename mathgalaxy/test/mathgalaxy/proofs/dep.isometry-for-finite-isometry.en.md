@@ -1,4 +1,4 @@
-# dep.isometry-for-finite-isometry · definition · draft translation
+# dep.isometry-for-finite-isometry · definition · reviewed translation
 
 def.isometry used by prop.finite-isometry
 

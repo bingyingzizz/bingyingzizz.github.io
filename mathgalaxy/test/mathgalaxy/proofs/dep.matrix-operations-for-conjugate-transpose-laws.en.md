@@ -1,4 +1,4 @@
-# dep.matrix-operations-for-conjugate-transpose-laws · definition · draft translation
+# dep.matrix-operations-for-conjugate-transpose-laws · definition · reviewed translation
 
 def.matrix-operations used by prop.conjugate-transpose-laws
 

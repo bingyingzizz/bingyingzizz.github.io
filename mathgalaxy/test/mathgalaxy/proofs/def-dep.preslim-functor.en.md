@@ -1,4 +1,4 @@
-# def-dep.preslim-functor · definition · draft translation
+# def-dep.preslim-functor · definition · reviewed translation
 
 def.functor used by def.preserves-limit
 

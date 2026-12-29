@@ -6,9 +6,9 @@ But $x_{2k}/y_{2k}=1$ and $x_{2k+1}/y_{2k+1}=0$, so the quotient sequence does n
 
 ## Incoming relations and proofs
 
-- [def-link.stolz-seq](../proofs/def-link.stolz-seq.en.md) · definition (draft)
+- [def-link.stolz-seq](../proofs/def-link.stolz-seq.en.md) · definition (reviewed)
 
-- [def-link.extended-real-stolz-cesaro](../proofs/def-link.extended-real-stolz-cesaro.en.md) · definition (draft)
+- [def-link.extended-real-stolz-cesaro](../proofs/def-link.extended-real-stolz-cesaro.en.md) · definition (reviewed)
 
 - [imp.stolz-cesaro](../proofs/imp.stolz-cesaro.en.md) · implication (draft)
 

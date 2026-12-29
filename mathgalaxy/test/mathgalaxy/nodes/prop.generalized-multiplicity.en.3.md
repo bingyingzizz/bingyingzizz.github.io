@@ -7,6 +7,6 @@ This separates the stable kernel and stable image of $N$. If the operator also c
 
 ## Incoming relations and proofs
 
-- [dep.kernel-image-vs-for-prop-generalized-multiplicity](../proofs/dep.kernel-image-vs-for-prop-generalized-multiplicity.en.md) · definition (draft)
+- [dep.kernel-image-vs-for-prop-generalized-multiplicity](../proofs/dep.kernel-image-vs-for-prop-generalized-multiplicity.en.md) · definition (reviewed)
 
 > continued in nodes/prop.generalized-multiplicity.en.4.md

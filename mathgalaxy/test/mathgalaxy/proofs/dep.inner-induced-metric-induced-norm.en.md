@@ -1,4 +1,4 @@
-# dep.inner-induced-metric-induced-norm · definition · draft translation
+# dep.inner-induced-metric-induced-norm · definition · reviewed translation
 
 def.induced-norm used by prop.inner-induced-metric
 

@@ -1,4 +1,4 @@
-# dep.nilpotent-group-for-finite-p-group-nilpotent · definition · draft translation
+# dep.nilpotent-group-for-finite-p-group-nilpotent · definition · reviewed translation
 
 def.nilpotent-group used by prop.finite-p-group-nilpotent
 

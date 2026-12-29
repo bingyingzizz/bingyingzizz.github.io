@@ -1,4 +1,4 @@
-# dep.pq-cyclic-uses-divides · definition · draft translation
+# dep.pq-cyclic-uses-divides · definition · reviewed translation
 
 def.divides used by cor.pq-cyclic
 

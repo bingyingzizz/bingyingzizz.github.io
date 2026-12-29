@@ -1,4 +1,4 @@
-# dep.natural-transformation-for-finite-dual-equivalence · definition · draft translation
+# dep.natural-transformation-for-finite-dual-equivalence · definition · reviewed translation
 
 def.natural-transformation used by prop.finite-dual-equivalence
 

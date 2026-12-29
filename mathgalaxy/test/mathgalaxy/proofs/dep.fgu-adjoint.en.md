@@ -1,4 +1,4 @@
-# dep.fgu-adjoint · definition · draft translation
+# dep.fgu-adjoint · definition · reviewed translation
 
 def.group-hom used by def.free-group-universal
 

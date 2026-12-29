@@ -1,4 +1,4 @@
-# dep.invariant-factor-for-invariant-factor-polynomials · definition · draft translation
+# dep.invariant-factor-for-invariant-factor-polynomials · definition · reviewed translation
 
 def.invariant-factor used by prop.invariant-factor-polynomials
 

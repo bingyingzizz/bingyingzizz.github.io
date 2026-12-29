@@ -1,4 +1,4 @@
-# dep.group-order-for-cyclic-subgroups · definition · draft translation
+# dep.group-order-for-cyclic-subgroups · definition · reviewed translation
 
 def.group-order used by prop.cyclic-subgroups
 

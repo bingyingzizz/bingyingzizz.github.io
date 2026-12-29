@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.p-group)　·　[Chinese page (authoritative)](./def.p-group.md)
 
-- [dep.subgroup-for-p-group](../proofs/dep.subgroup-for-p-group.en.md) · definition (draft)
+- [dep.subgroup-for-p-group](../proofs/dep.subgroup-for-p-group.en.md) · definition (reviewed)
 
-- [dep.prime-for-p-group](../proofs/dep.prime-for-p-group.en.md) · definition (draft)
+- [dep.prime-for-p-group](../proofs/dep.prime-for-p-group.en.md) · definition (reviewed)
 
-- [dep.group-order-for-p-group](../proofs/dep.group-order-for-p-group.en.md) · definition (draft)
+- [dep.group-order-for-p-group](../proofs/dep.group-order-for-p-group.en.md) · definition (reviewed)
 
 - [dep.pgroup-group](../proofs/dep.pgroup-group.en.md) · definition (reviewed)
 

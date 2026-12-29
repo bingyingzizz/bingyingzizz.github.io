@@ -1,4 +1,4 @@
-# dep.norm-ck-space · definition · draft translation
+# dep.norm-ck-space · definition · reviewed translation
 
 def.norm used by def.ck-space
 

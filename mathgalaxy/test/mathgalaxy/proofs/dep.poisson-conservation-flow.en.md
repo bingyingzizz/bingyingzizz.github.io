@@ -1,4 +1,4 @@
-# dep.poisson-conservation-flow · definition · draft translation
+# dep.poisson-conservation-flow · definition · reviewed translation
 
 def.integral-curve used by prop.poisson-conservation
 

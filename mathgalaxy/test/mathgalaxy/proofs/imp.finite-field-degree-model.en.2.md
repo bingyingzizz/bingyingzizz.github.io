@@ -1,4 +1,4 @@
-# imp.finite-field-degree-model · implication · draft translation
+# imp.finite-field-degree-model · implication · reviewed translation
 
 If $[E:F]=n$, then after choosing a basis we can specify each element by $n$ independently chosen coordinates, giving $q^n$ elements. Conversely, if $|E|=q^n$, then by the finite field cardinality formula $q^{[E:F]}=q^n$, so the degree is $n$.
 

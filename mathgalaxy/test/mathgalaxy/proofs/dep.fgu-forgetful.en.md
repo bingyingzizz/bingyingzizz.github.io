@@ -1,4 +1,4 @@
-# dep.fgu-forgetful · definition · draft translation
+# dep.fgu-forgetful · definition · reviewed translation
 
 def.forgetful-functor used by def.free-group-universal
 

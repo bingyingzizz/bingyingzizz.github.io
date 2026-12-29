@@ -1,4 +1,4 @@
-# dep.image-to-strict-morphism-examples · definition · draft translation
+# dep.image-to-strict-morphism-examples · definition · reviewed translation
 
 def.image used by prop.strict-morphism-examples
 

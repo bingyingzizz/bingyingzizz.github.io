@@ -1,4 +1,4 @@
-# dep.grouphom-groupaction · definition · draft translation
+# dep.grouphom-groupaction · definition · reviewed translation
 
 def.group-hom used by prop.action-permutations
 

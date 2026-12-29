@@ -1,4 +1,4 @@
-# dep.group-groupaction · definition · draft translation
+# dep.group-groupaction · definition · reviewed translation
 
 def.group used by def.group-action
 

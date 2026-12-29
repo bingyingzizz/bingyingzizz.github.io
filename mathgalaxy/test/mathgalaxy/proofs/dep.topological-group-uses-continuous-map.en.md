@@ -1,4 +1,4 @@
-# dep.topological-group-uses-continuous-map · definition · draft translation
+# dep.topological-group-uses-continuous-map · definition · reviewed translation
 
 def.continuous-map used by def.topological-group
 

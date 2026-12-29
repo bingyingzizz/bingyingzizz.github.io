@@ -1,4 +1,4 @@
-# dep.normalizer-for-normalizer-action · definition · draft translation
+# dep.normalizer-for-normalizer-action · definition · reviewed translation
 
 def.normalizer used by prop.normalizer-action
 

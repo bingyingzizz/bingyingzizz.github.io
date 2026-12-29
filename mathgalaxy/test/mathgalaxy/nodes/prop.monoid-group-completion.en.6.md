@@ -6,10 +6,10 @@ English entry · root `../`
 
 - [imp.monoid-group-completion](../proofs/imp.monoid-group-completion.en.md) · implication (draft)
 
-- [dep.monoid-group-completion-monoids](../proofs/dep.monoid-group-completion-monoids.en.md) · definition (draft)
+- [dep.monoid-group-completion-monoids](../proofs/dep.monoid-group-completion-monoids.en.md) · definition (reviewed)
 
-- [dep.monoid-group-completion-groups](../proofs/dep.monoid-group-completion-groups.en.md) · definition (draft)
+- [dep.monoid-group-completion-groups](../proofs/dep.monoid-group-completion-groups.en.md) · definition (reviewed)
 
-- [dep.monoid-group-completion-monoid](../proofs/dep.monoid-group-completion-monoid.en.md) · definition (draft)
+- [dep.monoid-group-completion-monoid](../proofs/dep.monoid-group-completion-monoid.en.md) · definition (reviewed)
 
 > continued in nodes/prop.monoid-group-completion.en.7.md

@@ -1,4 +1,4 @@
-# imp.liouville-fa · implication (derived) · draft translation
+# imp.liouville-fa · implication (derived) · reviewed translation
 
 **The function $1/p$ is bounded.** By the triangle inequality and multiplicativity of the modulus, we first obtain a lower bound for $|p|$. We may assume $|z| \ge 1$. Then
 

@@ -2,9 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.boolean-ring)　·　[Chinese page (authoritative)](./def.boolean-ring.md)
 
-## Notes · **draft**
-A multiplicative identity is not required here. The finite subsets of the natural numbers under symmetric difference and intersection form a nonunital example. The zero ring also satisfies idempotence. For the constraints on addition and multiplication see `prop.boolean-ring-laws`.
-
 Unital Boolean rings and Boolean algebras are two descriptions of the same structure, see `prop.boolean-ring-algebra`.
 
 ## Incoming relations and proofs

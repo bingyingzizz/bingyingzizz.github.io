@@ -1,4 +1,4 @@
-# dep.contour-integral-to-single-valued-branch · definition · draft translation
+# dep.contour-integral-to-single-valued-branch · definition · reviewed translation
 
 def.contour-integral used by prop.single-valued-branch
 

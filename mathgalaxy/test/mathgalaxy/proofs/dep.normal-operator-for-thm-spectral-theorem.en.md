@@ -1,4 +1,4 @@
-# dep.normal-operator-for-thm-spectral-theorem · definition · draft translation
+# dep.normal-operator-for-thm-spectral-theorem · definition · reviewed translation
 
 def.self-adjoint-operator used by thm.spectral-theorem
 

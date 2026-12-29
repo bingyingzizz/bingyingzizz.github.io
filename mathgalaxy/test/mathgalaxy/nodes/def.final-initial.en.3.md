@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.final-initial)　·　[Chinese page (authoritative)](./def.final-initial.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The limit of the empty diagram requires a unique morphism from every object to the cone vertex, and the colimit reverses the direction. For the empty set and singletons in the category of sets see `prop.set-initial-final`; for the trivial group in the category of groups see `prop.grp-zero`; for the relation between zero objects and biproducts see `def.zero-object`.
 
 ## Incoming relations and proofs

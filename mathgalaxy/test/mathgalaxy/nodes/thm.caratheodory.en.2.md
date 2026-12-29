@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.caratheodory)　·　[Chinese page (authoritative)](./thm.caratheodory.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 An outer measure assigns values to all subsets but need not be additive on disjoint unions. Restricting to sets satisfying the splitting equality achieves countable additivity and retains all sets of outer measure zero and their subsets.
 
 ## Incoming relations and proofs

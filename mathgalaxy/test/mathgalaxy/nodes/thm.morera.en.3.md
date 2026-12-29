@@ -6,11 +6,11 @@ The triangle criterion is particularly useful for sequences of holomorphic funct
 
 ## Incoming relations and proofs
 
-- [dep.holomorphic-to-morera](../proofs/dep.holomorphic-to-morera.en.md) · definition (draft)
+- [dep.holomorphic-to-morera](../proofs/dep.holomorphic-to-morera.en.md) · definition (reviewed)
 
-- [dep.contour-integral-to-morera](../proofs/dep.contour-integral-to-morera.en.md) · definition (draft)
+- [dep.contour-integral-to-morera](../proofs/dep.contour-integral-to-morera.en.md) · definition (reviewed)
 
-- [dep.metric-continuity-to-morera](../proofs/dep.metric-continuity-to-morera.en.md) · definition (draft)
+- [dep.metric-continuity-to-morera](../proofs/dep.metric-continuity-to-morera.en.md) · definition (reviewed)
 
 - [imp.morera](../proofs/imp.morera.en.md) · implication (draft)
 

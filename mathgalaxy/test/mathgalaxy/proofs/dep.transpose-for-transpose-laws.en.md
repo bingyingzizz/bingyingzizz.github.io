@@ -1,4 +1,4 @@
-# dep.transpose-for-transpose-laws · definition · draft translation
+# dep.transpose-for-transpose-laws · definition · reviewed translation
 
 def.transpose used by prop.transpose-laws
 

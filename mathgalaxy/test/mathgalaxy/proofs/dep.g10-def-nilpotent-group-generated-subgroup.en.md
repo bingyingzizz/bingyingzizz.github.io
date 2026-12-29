@@ -1,4 +1,4 @@
-# dep.g10-def-nilpotent-group-generated-subgroup · definition · draft translation
+# dep.g10-def-nilpotent-group-generated-subgroup · definition · reviewed translation
 
 def.generated-subgroup used by def.nilpotent-group
 

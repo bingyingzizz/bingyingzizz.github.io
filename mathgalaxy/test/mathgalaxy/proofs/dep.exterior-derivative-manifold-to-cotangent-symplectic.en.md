@@ -1,4 +1,4 @@
-# dep.exterior-derivative-manifold-to-cotangent-symplectic · definition · draft translation
+# dep.exterior-derivative-manifold-to-cotangent-symplectic · definition · reviewed translation
 
 def.exterior-derivative-manifold used by prop.cotangent-symplectic
 

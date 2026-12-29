@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.casorati-weierstrass)　·　[Chinese page (authoritative)](./thm.casorati-weierstrass.md)
 
-- [dep.laurent-series-to-casorati-weierstrass](../proofs/dep.laurent-series-to-casorati-weierstrass.en.md) · definition (draft)
+- [dep.laurent-series-to-casorati-weierstrass](../proofs/dep.laurent-series-to-casorati-weierstrass.en.md) · definition (reviewed)
 
 - [e10.implication](../proofs/e10.implication.en.md) · implication (draft)
 

@@ -1,4 +1,4 @@
-# dep.order-topology-to-ae-convergence · definition · draft translation
+# dep.order-topology-to-ae-convergence · definition · reviewed translation
 
 def.order-topology used by def.ae-convergence
 

@@ -1,4 +1,4 @@
-# dep.entire-meromorphic-to-liouville · definition · draft translation
+# dep.entire-meromorphic-to-liouville · definition · reviewed translation
 
 def.entire-meromorphic used by thm.liouville
 

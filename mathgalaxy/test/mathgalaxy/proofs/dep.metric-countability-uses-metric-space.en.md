@@ -1,4 +1,4 @@
-# dep.metric-countability-uses-metric-space · definition · draft translation
+# dep.metric-countability-uses-metric-space · definition · reviewed translation
 
 def.metric-space used by prop.metric-countability
 

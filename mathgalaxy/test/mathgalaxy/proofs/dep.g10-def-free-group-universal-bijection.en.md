@@ -1,4 +1,4 @@
-# dep.g10-def-free-group-universal-bijection · definition · draft translation
+# dep.g10-def-free-group-universal-bijection · definition · reviewed translation
 
 def.bijection used by def.free-group-universal
 

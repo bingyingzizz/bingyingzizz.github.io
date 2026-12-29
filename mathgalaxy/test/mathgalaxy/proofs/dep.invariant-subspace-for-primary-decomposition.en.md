@@ -1,4 +1,4 @@
-# dep.invariant-subspace-for-primary-decomposition · definition · draft translation
+# dep.invariant-subspace-for-primary-decomposition · definition · reviewed translation
 
 def.invariant-subspace used by thm.primary-decomposition
 

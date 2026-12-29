@@ -1,4 +1,4 @@
-# dep.left-coset-action-uses-stabilizer · definition · draft translation
+# dep.left-coset-action-uses-stabilizer · definition · reviewed translation
 
 def.stabilizer used by lem.left-coset-action
 

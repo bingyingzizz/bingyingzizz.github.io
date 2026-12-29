@@ -1,4 +1,4 @@
-# def-link.fa-subalgebra-sw · definition · draft translation
+# def-link.fa-subalgebra-sw · definition · reviewed translation
 
 def.subalgebra-separating used by thm.stone-weierstrass
 

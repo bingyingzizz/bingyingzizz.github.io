@@ -1,4 +1,4 @@
-# dep.extended-real-to-ae-convergence · definition · draft translation
+# dep.extended-real-to-ae-convergence · definition · reviewed translation
 
 def.extended-real used by def.ae-convergence
 

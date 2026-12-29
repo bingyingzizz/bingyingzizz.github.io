@@ -1,4 +1,4 @@
-# dep.cross-laws-orthogonality · definition · draft translation
+# dep.cross-laws-orthogonality · definition · reviewed translation
 
 def.orthogonality used by prop.cross-product-laws
 

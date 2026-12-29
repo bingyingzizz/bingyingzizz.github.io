@@ -1,4 +1,4 @@
-# def-link.pfcat-eval · definition · draft translation
+# def-link.pfcat-eval · definition · reviewed translation
 
 def.presheaf used by thm.presheaf-limits-colimits
 

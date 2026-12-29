@@ -2,11 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.projection-formula)　·　[Chinese page (authoritative)](./thm.projection-formula.md)
 
-## Incoming relations and proofs
+- [dep.orthogonality-for-thm-projection-formula](../proofs/dep.orthogonality-for-thm-projection-formula.en.md) · definition (reviewed)
 
-- [dep.orthogonality-for-thm-projection-formula](../proofs/dep.orthogonality-for-thm-projection-formula.en.md) · definition (draft)
-
-- [imp.projection-formula](../proofs/imp.projection-formula.en.md) · implication (draft)
+- [imp.projection-formula](../proofs/imp.projection-formula.en.md) · implication (reviewed)
 
 - [def-link.fa-orthproj](../proofs/def-link.fa-orthproj.en.md) · definition (reviewed)
 

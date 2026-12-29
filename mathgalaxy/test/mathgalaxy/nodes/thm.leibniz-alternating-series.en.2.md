@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=thm.leibniz-alternating-series)　·　[Chinese page (authoritative)](./thm.leibniz-alternating-series.md)
 
-- [dep.sequence-limit-to-leibniz-alternating-series](../proofs/dep.sequence-limit-to-leibniz-alternating-series.en.md) · definition (draft)
+- [dep.sequence-limit-to-leibniz-alternating-series](../proofs/dep.sequence-limit-to-leibniz-alternating-series.en.md) · definition (reviewed)
 
-- [def-link.series-leibniz-alternating-series](../proofs/def-link.series-leibniz-alternating-series.en.md) · definition (draft)
+- [def-link.series-leibniz-alternating-series](../proofs/def-link.series-leibniz-alternating-series.en.md) · definition (reviewed)
 
 - [imp.leibniz-alternating-series](../proofs/imp.leibniz-alternating-series.en.md) · implication (reviewed)
 

@@ -1,4 +1,4 @@
-# imp.polynomial-bezout · implication · draft translation
+# imp.polynomial-bezout · implication · reviewed translation
 
 prop.monic-ideal-generator ⇒ prop.polynomial-bezout
 

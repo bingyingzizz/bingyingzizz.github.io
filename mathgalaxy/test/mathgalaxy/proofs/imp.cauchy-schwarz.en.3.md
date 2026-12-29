@@ -1,4 +1,4 @@
-# imp.cauchy-schwarz · implication · draft translation
+# imp.cauchy-schwarz · implication · reviewed translation
 
 **Equality condition.** If equality holds, the right-hand side of the preceding displayed equality is $0$, hence $u = tv$. Conversely, if $u = cv$, both sides equal $|c|\,\|v\|^{2}$.
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.rayleigh-extrema)　·　[Chinese page (authoritative)](./prop.rayleigh-extrema.md)
 
-- [dep.eigenvalue-for-rayleigh-extrema](../proofs/dep.eigenvalue-for-rayleigh-extrema.en.md) · definition (draft)
+- [dep.eigenvalue-for-rayleigh-extrema](../proofs/dep.eigenvalue-for-rayleigh-extrema.en.md) · definition (reviewed)
 
 - [imp.rayleigh-extrema](../proofs/imp.rayleigh-extrema.en.md) · implication (draft)
 

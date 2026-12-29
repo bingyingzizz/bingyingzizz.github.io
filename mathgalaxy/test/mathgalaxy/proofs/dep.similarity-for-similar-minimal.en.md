@@ -1,4 +1,4 @@
-# dep.similarity-for-similar-minimal · definition · draft translation
+# dep.similarity-for-similar-minimal · definition · reviewed translation
 
 def.similarity used by prop.similar-minimal
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.chaus)　·　[Chinese page (authoritative)](./def.chaus.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 “Compact Hausdorff space” refers to an individual space, while $\mathbf{CHaus}$ denotes their category. Compactness alone does not require the Hausdorff property.
 
 For compactness of closed subspaces and continuous images, see `prop.compact-basic-operations`; for normality, see `prop.compact-hausdorff-normal`. For the criterion for a continuous bijection from a compact space to a Hausdorff space, see `prop.homeomorphism-criteria`.

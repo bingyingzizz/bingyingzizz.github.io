@@ -1,4 +1,4 @@
-# def-dep.category-section · definition · draft translation
+# def-dep.category-section · definition · reviewed translation
 
 def.category used by def.section-retraction
 

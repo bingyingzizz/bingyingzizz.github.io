@@ -1,4 +1,4 @@
-# dep.dg-conn-struct · definition · draft translation
+# dep.dg-conn-struct · definition · reviewed translation
 
 def.connection-form used by thm.structure-equations
 

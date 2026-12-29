@@ -1,4 +1,4 @@
-# def-link.extended-real-stolz-cesaro · definition · draft translation
+# def-link.extended-real-stolz-cesaro · definition · reviewed translation
 
 def.extended-real used by thm.stolz-cesaro
 

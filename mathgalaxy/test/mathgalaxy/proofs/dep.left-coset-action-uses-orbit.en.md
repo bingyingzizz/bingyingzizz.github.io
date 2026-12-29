@@ -1,4 +1,4 @@
-# dep.left-coset-action-uses-orbit · definition · draft translation
+# dep.left-coset-action-uses-orbit · definition · reviewed translation
 
 def.orbit used by lem.left-coset-action
 

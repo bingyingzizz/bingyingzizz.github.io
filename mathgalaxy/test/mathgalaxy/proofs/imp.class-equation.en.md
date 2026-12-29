@@ -1,4 +1,4 @@
-# imp.class-equation · implication · draft translation
+# imp.class-equation · implication · reviewed translation
 
 prop.action-partition + prop.centralizer-stabilizer + thm.orbit-stabilizer ⇒ thm.class-equation
 

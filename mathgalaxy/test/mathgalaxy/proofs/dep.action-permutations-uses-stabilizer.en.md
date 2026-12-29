@@ -1,4 +1,4 @@
-# dep.action-permutations-uses-stabilizer · definition · draft translation
+# dep.action-permutations-uses-stabilizer · definition · reviewed translation
 
 def.stabilizer used by prop.action-permutations
 

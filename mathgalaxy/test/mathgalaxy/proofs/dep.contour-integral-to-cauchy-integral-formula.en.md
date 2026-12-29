@@ -1,4 +1,4 @@
-# dep.contour-integral-to-cauchy-integral-formula · definition · draft translation
+# dep.contour-integral-to-cauchy-integral-formula · definition · reviewed translation
 
 def.contour-integral used by thm.cauchy-integral-formula
 

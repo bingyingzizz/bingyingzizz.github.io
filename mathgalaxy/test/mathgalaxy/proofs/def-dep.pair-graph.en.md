@@ -1,4 +1,4 @@
-# def-dep.pair-graph · definition · draft translation
+# def-dep.pair-graph · definition · reviewed translation
 
 def.pair used by def.graph
 

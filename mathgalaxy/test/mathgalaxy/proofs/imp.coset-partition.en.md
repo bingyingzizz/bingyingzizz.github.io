@@ -1,4 +1,4 @@
-# imp.coset-partition · implication · draft translation
+# imp.coset-partition · implication · reviewed translation
 
 def.normal-subgroup + def.subgroup + prop.group-basic + def.subgroup-index ⇒ prop.coset-partition
 

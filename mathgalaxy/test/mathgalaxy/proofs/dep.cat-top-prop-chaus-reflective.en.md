@@ -1,4 +1,4 @@
-# dep.cat-top-prop-chaus-reflective · definition · draft translation
+# dep.cat-top-prop-chaus-reflective · definition · reviewed translation
 
 def.category-of-topological-spaces used by prop.chaus-reflective
 

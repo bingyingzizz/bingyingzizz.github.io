@@ -1,4 +1,4 @@
-# dep.g10-prop-dihedral-normal-form-cyclic-group · definition · draft translation
+# dep.g10-prop-dihedral-normal-form-cyclic-group · definition · reviewed translation
 
 def.cyclic-group used by prop.dihedral-normal-form
 

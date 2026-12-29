@@ -4,16 +4,12 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.permutation-cycles-uses-divides](../proofs/dep.permutation-cycles-uses-divides.en.md) · definition (draft)
+- [dep.permutation-cycles-uses-divides](../proofs/dep.permutation-cycles-uses-divides.en.md) · definition (reviewed)
 
-- [dep.permutation-cycles-uses-group-order](../proofs/dep.permutation-cycles-uses-group-order.en.md) · definition (draft)
+- [dep.permutation-cycles-uses-group-order](../proofs/dep.permutation-cycles-uses-group-order.en.md) · definition (reviewed)
 
-- [dep.permutation-cycles-uses-orbit](../proofs/dep.permutation-cycles-uses-orbit.en.md) · definition (draft)
+- [dep.permutation-cycles-uses-orbit](../proofs/dep.permutation-cycles-uses-orbit.en.md) · definition (reviewed)
 
-- [imp.permutation-cycles](../proofs/imp.permutation-cycles.en.md) · implication (draft)
+- [imp.permutation-cycles](../proofs/imp.permutation-cycles.en.md) · implication (reviewed)
 
-- [dep.permutation-group-for-permutation-cycles](../proofs/dep.permutation-group-for-permutation-cycles.en.md) · definition (draft)
-
-
-Cite: `prop.permutation-cycles` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.permutation-cycles.en.4.md

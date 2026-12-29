@@ -1,4 +1,4 @@
-# dep.field-extension-for-minimal-scalar-extension · definition · draft translation
+# dep.field-extension-for-minimal-scalar-extension · definition · reviewed translation
 
 def.field-extension used by prop.minimal-scalar-extension
 

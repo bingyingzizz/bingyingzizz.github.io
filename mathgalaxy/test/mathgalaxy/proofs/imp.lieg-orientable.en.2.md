@@ -1,4 +1,4 @@
-# imp.lieg-orientable · implication · draft translation
+# imp.lieg-orientable · implication · reviewed translation
 
 **Nowhere zero.** $L_{g^{-1}}$ is a diffeomorphism taking $g$ to $e$. Thus $\mathrm{d}(L_{g^{-1}})_{g} : T_{g}G \to T_{e}G$ is a linear isomorphism, and its induced pullback is the linear isomorphism $\bigwedge^{n}T_{e}^{\ast}G\to\bigwedge^{n}T_{g}^{\ast}G$ between one-dimensional spaces taking the nonzero element $\alpha$ to the nonzero element $\omega_g$.
 

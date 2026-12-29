@@ -1,4 +1,4 @@
-# imp.mg4h1-finite-field-subfield · implication · draft translation
+# imp.mg4h1-finite-field-subfield · implication · reviewed translation
 
 Conversely, suppose $m\mid n$. Factoring a difference of powers by the finite geometric sum formula gives $p^m-1\mid p^n-1$. Set $k=(p^n-1)/(p^m-1)$. Then
 $$X^{p^n}-X=(X^{p^m}-X)\sum_{i=0}^{k-1} X^{i(p^m-1)}.$$

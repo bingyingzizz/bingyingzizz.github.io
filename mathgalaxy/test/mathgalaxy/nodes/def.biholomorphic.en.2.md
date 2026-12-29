@@ -7,9 +7,9 @@ If one assumes only holomorphicity and injectivity, the target must be restricte
 
 ## Incoming relations and proofs
 
-- [dep.bijection-for-biholomorphic](../proofs/dep.bijection-for-biholomorphic.en.md) · definition (draft)
+- [dep.bijection-for-biholomorphic](../proofs/dep.bijection-for-biholomorphic.en.md) · definition (reviewed)
 
-- [dep.holomorphic-for-biholomorphic](../proofs/dep.holomorphic-for-biholomorphic.en.md) · definition (draft)
+- [dep.holomorphic-for-biholomorphic](../proofs/dep.holomorphic-for-biholomorphic.en.md) · definition (reviewed)
 
 
 Cite: `def.biholomorphic` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

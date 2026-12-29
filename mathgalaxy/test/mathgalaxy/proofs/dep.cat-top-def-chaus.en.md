@@ -1,4 +1,4 @@
-# dep.cat-top-def-chaus · definition · draft translation
+# dep.cat-top-def-chaus · definition · reviewed translation
 
 def.category-of-topological-spaces used by def.chaus
 

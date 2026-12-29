@@ -1,4 +1,4 @@
-# imp.lieg-orientable · implication · draft translation
+# imp.lieg-orientable · implication · reviewed translation
 
 def.lie-group + prop.left-invariant-form-evaluation + prop.volume-form-orientation + def.orientable-manifold ⇒ prop.lie-group-orientable
 

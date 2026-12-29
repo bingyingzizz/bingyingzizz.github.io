@@ -1,4 +1,4 @@
-# def-link.series-ratio-comparison-test · definition · draft translation
+# def-link.series-ratio-comparison-test · definition · reviewed translation
 
 def.series used by prop.ratio-comparison-test
 

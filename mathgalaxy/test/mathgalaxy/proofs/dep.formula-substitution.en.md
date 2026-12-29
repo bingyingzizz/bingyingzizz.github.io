@@ -1,4 +1,4 @@
-# dep.formula-substitution · definition · draft translation
+# dep.formula-substitution · definition · reviewed translation
 
 def.formula used by def.substitution
 

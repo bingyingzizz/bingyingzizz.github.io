@@ -6,9 +6,9 @@ Because generalization has this restriction, no extra condition is needed to mov
 
 ## Incoming relations and proofs
 
-- [def-link.substitution-to-provability](../proofs/def-link.substitution-to-provability.en.md) · definition (draft)
+- [def-link.substitution-to-provability](../proofs/def-link.substitution-to-provability.en.md) · definition (reviewed)
 
-- [dep.formula-provability](../proofs/dep.formula-provability.en.md) · definition (draft)
+- [dep.formula-provability](../proofs/dep.formula-provability.en.md) · definition (reviewed)
 
 - [e180.analogy](../proofs/e180.analogy.en.md) · analogy (reviewed)
 

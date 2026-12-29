@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.stone-weierstrass)　·　[Chinese page (authoritative)](./thm.stone-weierstrass.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: abstract draft · statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 32 · theorem · cluster C(K) and Stone–Weierstrass (`fa.ck`) · Functional Analysis
 

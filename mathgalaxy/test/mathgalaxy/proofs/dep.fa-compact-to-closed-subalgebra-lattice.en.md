@@ -1,4 +1,4 @@
-# dep.fa-compact-to-closed-subalgebra-lattice · definition · draft translation
+# dep.fa-compact-to-closed-subalgebra-lattice · definition · reviewed translation
 
 def.compact used by lem.closed-subalgebra-lattice
 

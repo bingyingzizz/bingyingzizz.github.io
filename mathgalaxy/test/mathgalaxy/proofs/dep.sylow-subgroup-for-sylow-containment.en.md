@@ -1,4 +1,4 @@
-# dep.sylow-subgroup-for-sylow-containment · definition · draft translation
+# dep.sylow-subgroup-for-sylow-containment · definition · reviewed translation
 
 def.sylow-subgroup used by prop.sylow-containment
 

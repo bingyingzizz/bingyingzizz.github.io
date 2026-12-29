@@ -1,4 +1,4 @@
-# imp.sylow-existence · implication · draft translation
+# imp.sylow-existence · implication · reviewed translation
 
 Choose a subset $A$ in this orbit. By the orbit–stabilizer theorem, $|G|=|G\cdot A|\,|G_A|$. The exponent of $p$ in the orbit size is at most $a-i$, so $p^i\mid |G_A|$. On the other hand, fix $x\in A$. For $g\in G_A$ we have $gx\in A$. Right cancellation shows that $g\mapsto gx$ is an injection from the stabilizer into $A$. Thus $|G_A|\le p^i$, forcing equality.
 

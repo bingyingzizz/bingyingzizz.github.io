@@ -1,4 +1,4 @@
-# dep.sym-complex-def-contour-integral · definition · draft translation
+# dep.sym-complex-def-contour-integral · definition · reviewed translation
 
 def.complex used by def.contour-integral
 

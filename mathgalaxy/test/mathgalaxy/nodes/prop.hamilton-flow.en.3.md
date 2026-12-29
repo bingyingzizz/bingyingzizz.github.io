@@ -2,13 +2,6 @@
 English entry · root `../`
 [in graph](../#n=prop.hamilton-flow)　·　[Chinese page (authoritative)](./prop.hamilton-flow.md)
 
-## Notes · **draft**
-For example, on $\mathbb R^2/\mathbb Z^2$ take $\omega=\mathrm dx\wedge\mathrm dy$. Then $\iota_{\partial_y}\omega=-\mathrm dx$ is closed, but its integral along the positively oriented horizontal coordinate loop equals $-1$, so it is not exact.
-
-## Incoming relations and proofs
-
-- [dep.rework30-factorial-hamilton-flow](../proofs/dep.rework30-factorial-hamilton-flow.en.md) · definition (draft)
-
-- [dep.pullback-form-manifold-to-hamilton-flow](../proofs/dep.pullback-form-manifold-to-hamilton-flow.en.md) · definition (draft)
+The local flow of this vector field preserves the symplectic form $\omega$ and also the volume form $\omega^n/n!$. Conversely, the generating vector field of a flow preserving the symplectic form is locally Hamiltonian; a global Hamiltonian function exists if and only if the one-form obtained by interior multiplication is exact.
 
 > continued in nodes/prop.hamilton-flow.en.4.md

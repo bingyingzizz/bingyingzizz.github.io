@@ -1,4 +1,4 @@
-# dep.finite-field-for-finite-field · definition · draft translation
+# dep.finite-field-for-finite-field · definition · reviewed translation
 
 def.finite-field used by ex.finite-field
 

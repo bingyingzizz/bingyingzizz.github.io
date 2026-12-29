@@ -1,4 +1,4 @@
-# dep.quotient-module-for-thm-pid-fg-module-structure · definition · draft translation
+# dep.quotient-module-for-thm-pid-fg-module-structure · definition · reviewed translation
 
 def.quotient-module used by thm.pid-fg-module-structure
 

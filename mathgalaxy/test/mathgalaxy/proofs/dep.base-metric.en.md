@@ -1,4 +1,4 @@
-# dep.base-metric · definition · draft translation
+# dep.base-metric · definition · reviewed translation
 
 def.topology-base used by def.metric-space
 

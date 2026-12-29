@@ -1,4 +1,4 @@
-# dep.subalgebra-separating-to-stone-weierstrass-complex · definition · draft translation
+# dep.subalgebra-separating-to-stone-weierstrass-complex · definition · reviewed translation
 
 def.subalgebra-separating used by thm.stone-weierstrass-complex
 

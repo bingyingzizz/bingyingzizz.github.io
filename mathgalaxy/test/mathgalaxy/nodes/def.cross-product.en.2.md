@@ -7,7 +7,7 @@ The formula is written in the order of the standard basis. If the same formula i
 
 ## Incoming relations and proofs
 
-- [dep.cross-vector-space](../proofs/dep.cross-vector-space.en.md) · definition (draft)
+- [dep.cross-vector-space](../proofs/dep.cross-vector-space.en.md) · definition (reviewed)
 
 
 Cite: `def.cross-product` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

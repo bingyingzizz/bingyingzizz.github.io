@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.dihedral-group)　·　[Chinese page (authoritative)](./def.dihedral-group.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Here the subscript counts the sides. Some books use the order of the group as the subscript and write $D_{2n}$ for the same group.
 
 ## Incoming relations and proofs
 
-- [dep.dihedral-group](../proofs/dep.dihedral-group.en.md) · definition (draft)
+- [dep.dihedral-group](../proofs/dep.dihedral-group.en.md) · definition (reviewed)
 
 - [dep.dihedral-action](../proofs/dep.dihedral-action.en.md) · definition (reviewed)
 

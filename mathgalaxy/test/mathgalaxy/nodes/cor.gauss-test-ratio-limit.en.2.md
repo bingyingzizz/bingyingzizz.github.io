@@ -8,11 +8,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.sequence-limit-to-gauss-test-ratio-limit](../proofs/dep.sequence-limit-to-gauss-test-ratio-limit.en.md) · definition (draft)
+- [dep.sequence-limit-to-gauss-test-ratio-limit](../proofs/dep.sequence-limit-to-gauss-test-ratio-limit.en.md) · definition (reviewed)
 
-- [def-link.series-gauss-test-ratio-limit](../proofs/def-link.series-gauss-test-ratio-limit.en.md) · definition (draft)
+- [def-link.series-gauss-test-ratio-limit](../proofs/def-link.series-gauss-test-ratio-limit.en.md) · definition (reviewed)
 
-- [imp.gauss-test-ratio-limit](../proofs/imp.gauss-test-ratio-limit.en.md) · implication (draft)
+- [imp.gauss-test-ratio-limit](../proofs/imp.gauss-test-ratio-limit.en.md) · implication (reviewed)
 
 
 Cite: `cor.gauss-test-ratio-limit` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-hermitian-power-iteration · definition · draft translation
+# dep.eigenvalue-for-hermitian-power-iteration · definition · reviewed translation
 
 def.eigenvalue used by prop.hermitian-power-iteration
 

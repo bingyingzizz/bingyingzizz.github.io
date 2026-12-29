@@ -1,4 +1,4 @@
-# def-link.section-fubini · definition · draft translation
+# def-link.section-fubini · definition · reviewed translation
 
 def.section used by thm.fubini-tonelli
 

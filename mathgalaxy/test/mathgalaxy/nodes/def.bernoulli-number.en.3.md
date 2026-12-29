@@ -2,10 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.bernoulli-number)　·　[Chinese page (authoritative)](./def.bernoulli-number.md)
 
-- [dep.polynomial-bernoulli-number](../proofs/dep.polynomial-bernoulli-number.en.md) · definition (draft)
+**Convention warning.** Different texts take $B_1$ to be $+\frac12$ or $-\frac12$; we use $B_1=-\frac12$, consistent with the generating function $t/(e^t-1)$.
 
-- [dep.rework30-binomial-coefficient-bernoulli-number](../proofs/dep.rework30-binomial-coefficient-bernoulli-number.en.md) · definition (draft)
+📌 Applications: Euler–Maclaurin summation (`thm.euler-maclaurin`), a closed form for $\zeta(2n)$, the asymptotic expansion of Stirling's formula, and trapezoidal corrections in numerical integration.
 
+## Incoming relations and proofs
 
-Cite: `def.bernoulli-number` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+- [dep.polynomial-bernoulli-number](../proofs/dep.polynomial-bernoulli-number.en.md) · definition (reviewed)
 
+> continued in nodes/def.bernoulli-number.en.4.md

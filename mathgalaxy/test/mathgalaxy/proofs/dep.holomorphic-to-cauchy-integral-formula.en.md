@@ -1,4 +1,4 @@
-# dep.holomorphic-to-cauchy-integral-formula · definition · draft translation
+# dep.holomorphic-to-cauchy-integral-formula · definition · reviewed translation
 
 def.holomorphic used by thm.cauchy-integral-formula
 

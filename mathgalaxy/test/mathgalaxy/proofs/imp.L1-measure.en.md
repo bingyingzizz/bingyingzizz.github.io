@@ -1,4 +1,4 @@
-# imp.L1-measure · implication · draft translation
+# imp.L1-measure · implication · reviewed translation
 
 def.convergence-modes + def.convergence-in-measure + prop.markov-integral ⇒ prop.L1-implies-measure
 

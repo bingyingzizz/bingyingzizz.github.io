@@ -1,4 +1,4 @@
-# imp.cyclic-subgroups · implication · draft translation
+# imp.cyclic-subgroups · implication · reviewed translation
 
 Otherwise, closure under negation gives a positive integer in the set. By the well-ordering of the natural numbers, choose the least positive integer in $D$, say $d$. For $k\in D$, use division with remainder in the integers to write $k=qd+r$ with $0\le r<d$. Then $r=k-qd\in D$, so $r=0$. Hence $D=d\mathbb Z$ and $H=\langle g^d\rangle$.
 

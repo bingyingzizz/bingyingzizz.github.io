@@ -1,4 +1,4 @@
-# dep.orthogonality-for-thm-projection-formula · definition · draft translation
+# dep.orthogonality-for-thm-projection-formula · definition · reviewed translation
 
 def.orthonormal-basis-algebraic used by thm.projection-formula
 

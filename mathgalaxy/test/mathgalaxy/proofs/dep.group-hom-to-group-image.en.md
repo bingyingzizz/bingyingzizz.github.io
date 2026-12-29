@@ -1,4 +1,4 @@
-# dep.group-hom-to-group-image · definition · draft translation
+# dep.group-hom-to-group-image · definition · reviewed translation
 
 def.group-hom used by def.group-image
 

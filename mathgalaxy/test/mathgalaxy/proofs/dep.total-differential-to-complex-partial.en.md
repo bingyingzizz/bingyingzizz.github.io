@@ -1,4 +1,4 @@
-# dep.total-differential-to-complex-partial · definition · draft translation
+# dep.total-differential-to-complex-partial · definition · reviewed translation
 
 def.total-differential used by def.complex-partial
 

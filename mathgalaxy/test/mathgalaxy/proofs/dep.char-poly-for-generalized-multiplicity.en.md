@@ -1,4 +1,4 @@
-# dep.char-poly-for-generalized-multiplicity · definition · draft translation
+# dep.char-poly-for-generalized-multiplicity · definition · reviewed translation
 
 def.char-poly used by prop.generalized-multiplicity
 

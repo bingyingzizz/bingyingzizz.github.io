@@ -1,4 +1,4 @@
-# dep.discrete-hom-open-kernel-uses-kernel · definition · draft translation
+# dep.discrete-hom-open-kernel-uses-kernel · definition · reviewed translation
 
 def.group-kernel used by prop.discrete-hom-open-kernel
 

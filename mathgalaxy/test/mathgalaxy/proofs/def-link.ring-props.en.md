@@ -1,4 +1,4 @@
-# def-link.ring-props · definition · draft translation
+# def-link.ring-props · definition · reviewed translation
 
 def.set-ring used by prop.set-class-properties
 

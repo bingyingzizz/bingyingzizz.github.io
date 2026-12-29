@@ -1,4 +1,4 @@
-# dep.monoid-group-completion-groups · definition · draft translation
+# dep.monoid-group-completion-groups · definition · reviewed translation
 
 def.category-of-groups used by prop.monoid-group-completion
 

@@ -1,4 +1,4 @@
-# def-link.series-log-quadratic-series-criterion · definition · draft translation
+# def-link.series-log-quadratic-series-criterion · definition · reviewed translation
 
 def.series used by prop.log-quadratic-series-criterion
 

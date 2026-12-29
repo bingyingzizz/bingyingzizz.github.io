@@ -1,4 +1,4 @@
-# dep.isometry-for-spectral-normal · definition · draft translation
+# dep.isometry-for-spectral-normal · definition · reviewed translation
 
 def.unitary-operator used by cor.spectral-normal
 

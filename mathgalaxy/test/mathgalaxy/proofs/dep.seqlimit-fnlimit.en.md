@@ -1,4 +1,4 @@
-# dep.seqlimit-fnlimit · definition · draft translation
+# dep.seqlimit-fnlimit · definition · reviewed translation
 
 def.sequence-limit used by thm.heine-function-limit
 

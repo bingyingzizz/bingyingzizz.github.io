@@ -1,4 +1,4 @@
-# dep.contour-integral-to-contour-sum-estimate · definition · draft translation
+# dep.contour-integral-to-contour-sum-estimate · definition · reviewed translation
 
 def.contour-integral used by prop.contour-sum-estimate
 

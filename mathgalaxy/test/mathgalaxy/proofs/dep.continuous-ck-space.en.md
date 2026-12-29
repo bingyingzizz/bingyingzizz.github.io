@@ -1,4 +1,4 @@
-# dep.continuous-ck-space · definition · draft translation
+# dep.continuous-ck-space · definition · reviewed translation
 
 def.continuous-map used by def.ck-space
 

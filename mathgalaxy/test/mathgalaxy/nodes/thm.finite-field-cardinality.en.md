@@ -11,6 +11,6 @@ If $F$ is a finite field, then $\operatorname{char}F=p$ is prime and $|F|=p^{[F:
 
 ## Incoming relations and proofs
 
-- [dep.ff114-10](../proofs/dep.ff114-10.en.md) · definition (draft)
+- [dep.ff114-10](../proofs/dep.ff114-10.en.md) · definition (reviewed)
 
 > continued in nodes/thm.finite-field-cardinality.en.2.md

@@ -1,4 +1,4 @@
-# dep.ff114-15 · definition · draft translation
+# dep.ff114-15 · definition · reviewed translation
 
 def.polynomial-ring used by ex.finite-field
 

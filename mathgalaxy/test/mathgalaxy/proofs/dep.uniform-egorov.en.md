@@ -1,4 +1,4 @@
-# dep.uniform-egorov · definition · draft translation
+# dep.uniform-egorov · definition · reviewed translation
 
 def.uniform-convergence used by thm.egorov
 

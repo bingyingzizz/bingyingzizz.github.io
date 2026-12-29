@@ -1,4 +1,4 @@
-# imp.forgetful-faithful-not-full · implication · draft translation
+# imp.forgetful-faithful-not-full · implication · reviewed translation
 
 def.ff-faithful + def.category-of-topological-spaces + def.category-of-abelian-groups ⇒ prop.forgetful-faithful-not-full
 

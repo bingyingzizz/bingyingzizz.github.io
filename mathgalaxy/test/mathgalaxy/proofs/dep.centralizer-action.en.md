@@ -1,4 +1,4 @@
-# dep.centralizer-action · definition · draft translation
+# dep.centralizer-action · definition · reviewed translation
 
 def.group used by def.centralizer
 

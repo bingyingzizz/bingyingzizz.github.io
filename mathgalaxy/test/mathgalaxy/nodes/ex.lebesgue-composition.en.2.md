@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=ex.lebesgue-composition)　·　[Chinese page (authoritative)](./ex.lebesgue-composition.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 There exist a continuous function $g:\mathbb R\to\mathbb R$ and a Lebesgue measurable set $B$ such that $\mathbf1_B\circ g$ is not Lebesgue measurable.
 
 ## Incoming relations and proofs

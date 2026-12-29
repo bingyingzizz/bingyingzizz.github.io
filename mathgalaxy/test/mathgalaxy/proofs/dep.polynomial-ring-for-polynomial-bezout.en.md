@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-polynomial-bezout · definition · draft translation
+# dep.polynomial-ring-for-polynomial-bezout · definition · reviewed translation
 
 def.polynomial-ring used by prop.polynomial-bezout
 

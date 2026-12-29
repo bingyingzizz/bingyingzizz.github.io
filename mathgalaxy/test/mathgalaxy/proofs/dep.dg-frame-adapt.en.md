@@ -1,4 +1,4 @@
-# dep.dg-frame-adapt · definition · draft translation
+# dep.dg-frame-adapt · definition · reviewed translation
 
 def.adapted-frame used by lem.adapted-frame
 

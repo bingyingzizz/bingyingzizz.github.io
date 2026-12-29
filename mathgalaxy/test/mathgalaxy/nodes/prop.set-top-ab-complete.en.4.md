@@ -4,13 +4,13 @@ English entry · root `../`
 
 - [dep.settopab-preserve](../proofs/dep.settopab-preserve.en.md) · definition (reviewed)
 
-- [def-link.settopab-set](../proofs/def-link.settopab-set.en.md) · definition (draft)
+- [def-link.settopab-set](../proofs/def-link.settopab-set.en.md) · definition (reviewed)
 
-- [def-link.settopab-product](../proofs/def-link.settopab-product.en.md) · definition (draft)
+- [def-link.settopab-product](../proofs/def-link.settopab-product.en.md) · definition (reviewed)
 
 - [def-link.settopab-quotient](../proofs/def-link.settopab-quotient.en.md) · definition (draft)
 
-- [def-link.settopab-forgetful](../proofs/def-link.settopab-forgetful.en.md) · definition (draft)
+- [def-link.settopab-forgetful](../proofs/def-link.settopab-forgetful.en.md) · definition (reviewed)
 
 - [dep.set-top-ab-sets](../proofs/dep.set-top-ab-sets.en.md) · definition (reviewed)
 

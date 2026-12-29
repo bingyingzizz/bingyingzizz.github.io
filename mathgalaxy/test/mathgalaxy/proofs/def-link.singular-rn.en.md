@@ -1,4 +1,4 @@
-# def-link.singular-rn · definition · draft translation
+# def-link.singular-rn · definition · reviewed translation
 
 def.mutually-singular used by thm.lebesgue-radon-nikodym
 

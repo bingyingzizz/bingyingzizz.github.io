@@ -1,4 +1,4 @@
-# dep.metric-countability-uses-separable-space · definition · draft translation
+# dep.metric-countability-uses-separable-space · definition · reviewed translation
 
 def.separable-space used by prop.metric-countability
 

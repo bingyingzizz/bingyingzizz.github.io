@@ -1,4 +1,4 @@
-# dep.limsup-to-root-test · definition · draft translation
+# dep.limsup-to-root-test · definition · reviewed translation
 
 def.limsup-liminf used by thm.root-test
 

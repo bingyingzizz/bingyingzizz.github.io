@@ -315,7 +315,16 @@
 
   /* ================================================= ② 标题里的水晶与星光 */
   /* 宝石字（glass.js）：星空画好之后开始画；画不出来就是同一套字形的矢量图 */
-  var glass = null;
+  var glass = null, stopIntro = null;
+  function settle() { if (stopIntro) { stopIntro(); stopIntro = null; } }
+  function crystallize() {
+    settle();
+    if (stage !== 'home' || still || doc.hidden || scrollY >= innerHeight * .95 || !win.MGGlass || !root.classList.contains('gem')) return;
+    try {
+      var info = glass && glass.info;
+      stopIntro = MGGlass.gather(doc.querySelector('.ttl'), lean || !info || info.slow || info.cost > 12 || touch, settle);
+    } catch (e) { /* 装饰失败也要按时让开 */ }
+  }
   function setGlass() {
     if (glass) { glass.resize(); return; }
     if (!win.MGGlass || !MG.starlight) return;
@@ -448,7 +457,7 @@
     var M = app(), A = M && M.app;
     if (!A || !A.hostEnter) { location.href = o.url; return; }
     var turned = stage === 'leaving' && moving;                     // 收到一半又进来：从原来的圆心接着长
-    stage = 'entering';
+    stage = 'entering'; settle();
     clearTimeout(seatT); clearTimeout(cardT); clearTimeout(prepT); waiting = null;
     if (o.star == null) light(-1);
     if (!o.popped) { titleHome = doc.title; history.pushState({ d: 0, s: 0, mg: 1 }, '', o.url); }
@@ -567,7 +576,10 @@
         x.animate([{ transform: tf(a, k) }, { transform: tf(b, k) }], { duration: fly, delay: hold + (k > 1 ? (k - 2) * 26 : 0), easing: 'cubic-bezier(.62,.02,.16,1)', fill: 'forwards' });
       });
       parts[parts.length - 1].getAnimations().pop().onfinish = end;
-      setTimeout(function () { root.classList.remove('opening'); root.classList.add('opened'); if (glass) glass.sweep(); }, hold);
+      setTimeout(function () {
+        crystallize();
+        root.classList.remove('opening'); root.classList.add('opened'); if (glass) glass.sweep();
+      }, hold);
     }
     function end() { root.classList.remove('opening', 'returning'); root.classList.add('brand-in'); cover.classList.remove('lit', 'show'); setTimeout(function () { root.classList.remove('opened'); }, 1600); }
     ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (n) { addEventListener(n, function () { if (!over && root.classList.contains('opening') && P) go(); }, { passive: true, capture: true }); });

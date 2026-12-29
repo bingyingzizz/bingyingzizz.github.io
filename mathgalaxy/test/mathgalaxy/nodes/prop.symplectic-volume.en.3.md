@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.sm-volume-orientation](../proofs/dep.sm-volume-orientation.en.md) · definition (draft)
 
-- [imp.sm-volume](../proofs/imp.sm-volume.en.md) · implication (draft)
+- [imp.sm-volume](../proofs/imp.sm-volume.en.md) · implication (reviewed)
 
 
 Cite: `prop.symplectic-volume` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

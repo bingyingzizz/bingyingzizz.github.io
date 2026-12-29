@@ -1,4 +1,4 @@
-# imp.chern-class-line-bundle · implication · draft translation
+# imp.chern-class-line-bundle · implication · reviewed translation
 
 thm.chern-curvature-comparison + def.chern-class + thm.de-rham ⇒ prop.chern-class-line-bundle
 

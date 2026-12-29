@@ -2,17 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.essentially-surjective)　·　[Chinese page (authoritative)](./def.essentially-surjective.md)
 
+## Statement · **draft**
+The **essential image** of a functor $F : \mathcal{C} \to \mathcal{C}'$ consists of all objects of $\mathcal{C}'$ isomorphic to some $F(X)$, where $X \in \mathcal{C}$. If the essential image contains every object of $\mathcal{C}'$, that is, for each object $X'$ of $\mathcal{C}'$ there exists an object $X$ of $\mathcal{C}$ such that
+
+$$F(X) \cong X'$$
+
 then $F$ is **essentially surjective**.
 
-## Notes · **draft**
-Note $\cong$ rather than $=$. Essential surjectivity requires every target object to be **isomorphic** to some $F(X)$, not literally equal to some $F(X)$. This is why equivalence of categories is weaker than isomorphism of categories.
-
-## Incoming relations and proofs
-
-- [dep.isomorphism-to-essentially-surjective](../proofs/dep.isomorphism-to-essentially-surjective.en.md) · definition (draft)
-
-- [def-dep.functor-eso](../proofs/def-dep.functor-eso.en.md) · definition (reviewed)
-
-
-Cite: `def.essentially-surjective` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/def.essentially-surjective.en.3.md

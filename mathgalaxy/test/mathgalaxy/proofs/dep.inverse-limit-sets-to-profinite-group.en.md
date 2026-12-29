@@ -1,4 +1,4 @@
-# dep.inverse-limit-sets-to-profinite-group · definition · draft translation
+# dep.inverse-limit-sets-to-profinite-group · definition · reviewed translation
 
 def.inverse-limit-sets used by def.profinite-group
 

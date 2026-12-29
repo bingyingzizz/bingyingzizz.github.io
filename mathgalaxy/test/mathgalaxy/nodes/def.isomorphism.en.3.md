@@ -8,7 +8,7 @@ For equivalences between categories see `def.cat-equivalence`, where the two com
 
 ## Incoming relations and proofs
 
-- [dep.category-isomorphism](../proofs/dep.category-isomorphism.en.md) · definition (draft)
+- [dep.category-isomorphism](../proofs/dep.category-isomorphism.en.md) · definition (reviewed)
 
 
 Cite: `def.isomorphism` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

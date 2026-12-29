@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.presheaf)　·　[Chinese page (authoritative)](./def.presheaf.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 9 · definition · cluster Presheaves and Yoneda (`cat.yoneda`) · Category Theory
 

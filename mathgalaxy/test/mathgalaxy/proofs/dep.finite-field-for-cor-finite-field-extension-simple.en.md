@@ -1,4 +1,4 @@
-# dep.finite-field-for-cor-finite-field-extension-simple · definition · draft translation
+# dep.finite-field-for-cor-finite-field-extension-simple · definition · reviewed translation
 
 def.finite-field used by cor.finite-field-extension-simple
 

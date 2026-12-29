@@ -1,4 +1,4 @@
-# def-link.int-domain-pid-submodule-adapted-basis · definition · draft translation
+# def-link.int-domain-pid-submodule-adapted-basis · definition · reviewed translation
 
 def.int-domain used by thm.pid-submodule-adapted-basis
 

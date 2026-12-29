@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [atlas.dep.product-cc](../proofs/atlas.dep.product-cc.en.md) · definition (reviewed)
 
-- [atlas.dep.category-cc](../proofs/atlas.dep.category-cc.en.md) · definition (draft)
+- [atlas.dep.category-cc](../proofs/atlas.dep.category-cc.en.md) · definition (reviewed)
 
 
 Cite: `def.cartesian-closed-category` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

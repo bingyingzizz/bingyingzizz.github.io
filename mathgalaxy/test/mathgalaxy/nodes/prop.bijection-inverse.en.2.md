@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.bijection-inverse](../proofs/imp.bijection-inverse.en.md) · implication (draft)
 
-- [dep.pair-bijection](../proofs/dep.pair-bijection.en.md) · definition (draft)
+- [dep.pair-bijection](../proofs/dep.pair-bijection.en.md) · definition (reviewed)
 
 
 Cite: `prop.bijection-inverse` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

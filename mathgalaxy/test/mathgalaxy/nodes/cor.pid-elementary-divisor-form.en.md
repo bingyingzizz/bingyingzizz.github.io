@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.pid-elementary-divisor-form)　·　[Chinese page (authoritative)](./cor.pid-elementary-divisor-form.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 24 · corollary · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 

@@ -1,4 +1,4 @@
-# dep.mf3-principal-transition · definition · draft translation
+# dep.mf3-principal-transition · definition · reviewed translation
 
 def.principal-bundle used by prop.principal-bundle-transitions
 

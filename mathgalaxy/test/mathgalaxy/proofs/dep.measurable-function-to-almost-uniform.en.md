@@ -1,4 +1,4 @@
-# dep.measurable-function-to-almost-uniform · definition · draft translation
+# dep.measurable-function-to-almost-uniform · definition · reviewed translation
 
 def.measurable-function used by def.almost-uniform-convergence
 

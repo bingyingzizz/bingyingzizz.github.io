@@ -1,4 +1,4 @@
-# dep.irreducible-element-for-thm-pid-fg-module-structure · definition · draft translation
+# dep.irreducible-element-for-thm-pid-fg-module-structure · definition · reviewed translation
 
 def.associate-elements used by thm.pid-fg-module-structure
 

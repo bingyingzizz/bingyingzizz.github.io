@@ -7,8 +7,8 @@ The winding number $n(\gamma,a)$ of a piecewise smooth closed curve $\gamma$ is 
 
 ## Incoming relations and proofs
 
-- [dep.connected-to-winding-components](../proofs/dep.connected-to-winding-components.en.md) · definition (draft)
+- [dep.connected-to-winding-components](../proofs/dep.connected-to-winding-components.en.md) · definition (reviewed)
 
-- [dep.winding-number-to-winding-components](../proofs/dep.winding-number-to-winding-components.en.md) · definition (draft)
+- [dep.winding-number-to-winding-components](../proofs/dep.winding-number-to-winding-components.en.md) · definition (reviewed)
 
 > continued in nodes/prop.winding-components.en.3.md

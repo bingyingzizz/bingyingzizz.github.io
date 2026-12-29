@@ -1,4 +1,4 @@
-# def-link.sigmaalgebra-borel · definition · draft translation
+# def-link.sigmaalgebra-borel · definition · reviewed translation
 
 def.sigma-algebra used by def.borel
 

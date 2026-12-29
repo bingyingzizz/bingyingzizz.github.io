@@ -1,4 +1,4 @@
-# dep.ff114-02 · definition · draft translation
+# dep.ff114-02 · definition · reviewed translation
 
 def.finite-field used by thm.finite-field-galois
 

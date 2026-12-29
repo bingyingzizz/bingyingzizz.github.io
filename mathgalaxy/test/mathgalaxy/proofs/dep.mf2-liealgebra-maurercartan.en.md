@@ -1,4 +1,4 @@
-# dep.mf2-liealgebra-maurercartan · definition · draft translation
+# dep.mf2-liealgebra-maurercartan · definition · reviewed translation
 
 def.lie-algebra used by thm.maurer-cartan
 

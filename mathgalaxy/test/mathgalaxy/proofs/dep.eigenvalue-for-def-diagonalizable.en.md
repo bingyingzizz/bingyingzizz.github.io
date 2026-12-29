@@ -1,4 +1,4 @@
-# dep.eigenvalue-for-def-diagonalizable · definition · draft translation
+# dep.eigenvalue-for-def-diagonalizable · definition · reviewed translation
 
 def.eigenvalue used by def.diagonalizable
 

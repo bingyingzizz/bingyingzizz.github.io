@@ -1,4 +1,4 @@
-# dep.g10-prop-group-presentation-function · definition · draft translation
+# dep.g10-prop-group-presentation-function · definition · reviewed translation
 
 def.function used by prop.group-presentation
 

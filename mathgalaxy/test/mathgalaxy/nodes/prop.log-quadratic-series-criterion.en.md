@@ -11,6 +11,6 @@ Let $a_n>-1$ be real with $a_n\to0$. Then $\sum(a_n-\log(1+a_n))$ converges if a
 
 ## Incoming relations and proofs
 
-- [def-link.series-log-quadratic-series-criterion](../proofs/def-link.series-log-quadratic-series-criterion.en.md) · definition (draft)
+- [def-link.series-log-quadratic-series-criterion](../proofs/def-link.series-log-quadratic-series-criterion.en.md) · definition (reviewed)
 
 > continued in nodes/prop.log-quadratic-series-criterion.en.2.md

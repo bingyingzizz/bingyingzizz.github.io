@@ -4,11 +4,11 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.exp-function-to-circle-exponential-orthogonality](../proofs/dep.exp-function-to-circle-exponential-orthogonality.en.md) · definition (draft)
+- [dep.exp-function-to-circle-exponential-orthogonality](../proofs/dep.exp-function-to-circle-exponential-orthogonality.en.md) · definition (reviewed)
 
-- [dep.inner-product-to-circle-exponential-orthogonality](../proofs/dep.inner-product-to-circle-exponential-orthogonality.en.md) · definition (draft)
+- [dep.inner-product-to-circle-exponential-orthogonality](../proofs/dep.inner-product-to-circle-exponential-orthogonality.en.md) · definition (reviewed)
 
-- [imp.circle-exponential-orthogonality](../proofs/imp.circle-exponential-orthogonality.en.md) · implication (draft)
+- [imp.circle-exponential-orthogonality](../proofs/imp.circle-exponential-orthogonality.en.md) · implication (reviewed)
 
 
 Cite: `prop.circle-exponential-orthogonality` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

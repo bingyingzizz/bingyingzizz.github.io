@@ -6,6 +6,6 @@ The equality in the definition guarantees that the adjoint exists and equals $T$
 
 ## Incoming relations and proofs
 
-- [dep.operator-adjoint-for-self-adjoint-operator](../proofs/dep.operator-adjoint-for-self-adjoint-operator.en.md) · definition (draft)
+- [dep.operator-adjoint-for-self-adjoint-operator](../proofs/dep.operator-adjoint-for-self-adjoint-operator.en.md) · definition (reviewed)
 
 > continued in nodes/def.self-adjoint-operator.en.5.md

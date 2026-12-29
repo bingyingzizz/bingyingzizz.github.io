@@ -1,4 +1,4 @@
-# dep.inner-automorphism-for-inner-automorphism-quotient · definition · draft translation
+# dep.inner-automorphism-for-inner-automorphism-quotient · definition · reviewed translation
 
 def.inner-automorphism used by prop.inner-automorphism-quotient
 

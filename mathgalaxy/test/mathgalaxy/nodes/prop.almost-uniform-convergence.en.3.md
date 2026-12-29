@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.almost-uniform-convergence)　·　[Chinese page (authoritative)](./prop.almost-uniform-convergence.md)
 
-- [dep.measure-space-almost-uniform-convergence](../proofs/dep.measure-space-almost-uniform-convergence.en.md) · definition (draft)
+- [dep.measure-space-almost-uniform-convergence](../proofs/dep.measure-space-almost-uniform-convergence.en.md) · definition (reviewed)
 
 - [imp.almost-uniform-convergence](../proofs/imp.almost-uniform-convergence.en.md) · implication (draft)
 

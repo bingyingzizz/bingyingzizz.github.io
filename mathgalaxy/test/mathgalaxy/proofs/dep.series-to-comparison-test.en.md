@@ -1,4 +1,4 @@
-# dep.series-to-comparison-test · definition · draft translation
+# dep.series-to-comparison-test · definition · reviewed translation
 
 def.series used by thm.comparison-test
 

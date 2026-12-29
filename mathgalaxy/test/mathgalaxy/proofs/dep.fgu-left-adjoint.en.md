@@ -1,4 +1,4 @@
-# dep.fgu-left-adjoint · definition · draft translation
+# dep.fgu-left-adjoint · definition · reviewed translation
 
 def.adjoint used by def.free-group-universal
 

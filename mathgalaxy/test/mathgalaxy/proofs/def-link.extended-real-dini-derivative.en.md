@@ -1,4 +1,4 @@
-# def-link.extended-real-dini-derivative · definition · draft translation
+# def-link.extended-real-dini-derivative · definition · reviewed translation
 
 def.extended-real used by def.dini-derivative
 

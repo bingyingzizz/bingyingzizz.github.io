@@ -1,4 +1,4 @@
-# dep.rayleigh-quotient-for-rayleigh-extrema · definition · draft translation
+# dep.rayleigh-quotient-for-rayleigh-extrema · definition · reviewed translation
 
 def.rayleigh-quotient used by prop.rayleigh-extrema
 

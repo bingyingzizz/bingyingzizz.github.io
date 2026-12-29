@@ -1,4 +1,4 @@
-# dep.trace-basic-invertible-matrix · definition · draft translation
+# dep.trace-basic-invertible-matrix · definition · reviewed translation
 
 def.invertible-matrix used by prop.trace-basic
 

@@ -1,4 +1,4 @@
-# dep.principal-ideal-for-thm-pid-fg-module-structure · definition · draft translation
+# dep.principal-ideal-for-thm-pid-fg-module-structure · definition · reviewed translation
 
 def.principal-ideal used by thm.pid-fg-module-structure
 

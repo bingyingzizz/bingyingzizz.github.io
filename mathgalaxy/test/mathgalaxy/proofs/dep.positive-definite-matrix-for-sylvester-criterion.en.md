@@ -1,4 +1,4 @@
-# dep.positive-definite-matrix-for-sylvester-criterion · definition · draft translation
+# dep.positive-definite-matrix-for-sylvester-criterion · definition · reviewed translation
 
 def.positive-definite-matrix used by thm.sylvester-criterion
 

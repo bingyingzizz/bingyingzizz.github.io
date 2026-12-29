@@ -1,4 +1,4 @@
-# dep.cyclic-group-for-prime-order-cyclic · definition · draft translation
+# dep.cyclic-group-for-prime-order-cyclic · definition · reviewed translation
 
 def.cyclic-group used by cor.prime-order-cyclic
 

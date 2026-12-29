@@ -1,4 +1,4 @@
-# dep.permutation-group-for-action-permutations · definition · draft translation
+# dep.permutation-group-for-action-permutations · definition · reviewed translation
 
 def.permutation-group used by prop.action-permutations
 

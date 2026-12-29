@@ -1,4 +1,4 @@
-# dep.unitary-matrix-for-svd-classification · definition · draft translation
+# dep.unitary-matrix-for-svd-classification · definition · reviewed translation
 
 def.unitary-matrix used by prop.svd-classification
 

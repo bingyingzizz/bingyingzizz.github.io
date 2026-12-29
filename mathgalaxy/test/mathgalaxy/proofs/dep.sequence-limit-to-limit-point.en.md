@@ -1,4 +1,4 @@
-# dep.sequence-limit-to-limit-point · definition · draft translation
+# dep.sequence-limit-to-limit-point · definition · reviewed translation
 
 def.sequence-limit used by def.limit-point
 

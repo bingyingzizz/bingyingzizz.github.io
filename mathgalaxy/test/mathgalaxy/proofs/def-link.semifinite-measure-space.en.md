@@ -1,4 +1,4 @@
-# def-link.semifinite-measure-space · definition · draft translation
+# def-link.semifinite-measure-space · definition · reviewed translation
 
 def.semifinite-measure used by prop.semifinite-part
 

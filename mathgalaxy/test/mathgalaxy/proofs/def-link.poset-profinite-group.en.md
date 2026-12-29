@@ -1,4 +1,4 @@
-# def-link.poset-profinite-group · definition · draft translation
+# def-link.poset-profinite-group · definition · reviewed translation
 
 def.poset used by def.profinite-group
 

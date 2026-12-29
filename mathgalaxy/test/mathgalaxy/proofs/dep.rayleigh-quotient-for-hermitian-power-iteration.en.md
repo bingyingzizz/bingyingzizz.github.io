@@ -1,4 +1,4 @@
-# dep.rayleigh-quotient-for-hermitian-power-iteration · definition · draft translation
+# dep.rayleigh-quotient-for-hermitian-power-iteration · definition · reviewed translation
 
 def.rayleigh-quotient used by prop.hermitian-power-iteration
 

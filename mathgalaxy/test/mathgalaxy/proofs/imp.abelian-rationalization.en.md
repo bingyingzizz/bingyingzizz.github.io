@@ -1,4 +1,4 @@
-# imp.abelian-rationalization · implication · draft translation
+# imp.abelian-rationalization · implication · reviewed translation
 
 prop.zmod-is-ab + thm.int-ring + prop.fraction-field-universal + thm.rat-ordered-field + prop.module-localization-tensor ⇒ prop.abelian-rationalization
 

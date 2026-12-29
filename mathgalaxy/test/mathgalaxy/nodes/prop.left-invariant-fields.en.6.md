@@ -8,9 +8,9 @@ A Lie algebra records only local structure. For example, $S^1$ and the additive 
 
 - [dep.mf-liealgebra-leftinv](../proofs/dep.mf-liealgebra-leftinv.en.md) · definition (reviewed)
 
-- [dep.mf-liegroup-leftinv](../proofs/dep.mf-liegroup-leftinv.en.md) · definition (draft)
+- [dep.mf-liegroup-leftinv](../proofs/dep.mf-liegroup-leftinv.en.md) · definition (reviewed)
 
-- [dep.mf-bracket-leftinv](../proofs/dep.mf-bracket-leftinv.en.md) · definition (draft)
+- [dep.mf-bracket-leftinv](../proofs/dep.mf-bracket-leftinv.en.md) · definition (reviewed)
 
 - [dep.mf-tangent-leftinv](../proofs/dep.mf-tangent-leftinv.en.md) · definition (reviewed)
 

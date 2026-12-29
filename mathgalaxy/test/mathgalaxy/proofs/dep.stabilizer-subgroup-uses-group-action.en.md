@@ -1,4 +1,4 @@
-# dep.stabilizer-subgroup-uses-group-action · definition · draft translation
+# dep.stabilizer-subgroup-uses-group-action · definition · reviewed translation
 
 def.group-action used by prop.stabilizer-subgroup
 

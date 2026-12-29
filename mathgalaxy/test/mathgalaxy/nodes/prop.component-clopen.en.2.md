@@ -9,7 +9,7 @@ In a compact Hausdorff space, complementary clopen sets can separate distinct co
 
 - [imp.component-clopen](../proofs/imp.component-clopen.en.md) · implication (draft)
 
-- [def-link.connected-component-clopen](../proofs/def-link.connected-component-clopen.en.md) · definition (draft)
+- [def-link.connected-component-clopen](../proofs/def-link.connected-component-clopen.en.md) · definition (reviewed)
 
 - [def-link.clopen-component](../proofs/def-link.clopen-component.en.md) · definition (reviewed)
 

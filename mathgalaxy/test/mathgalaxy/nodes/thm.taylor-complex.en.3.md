@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.rework30-factorial-taylor-complex](../proofs/dep.rework30-factorial-taylor-complex.en.md) · definition (draft)
 
-- [dep.holomorphic-to-taylor-complex](../proofs/dep.holomorphic-to-taylor-complex.en.md) · definition (draft)
+- [dep.holomorphic-to-taylor-complex](../proofs/dep.holomorphic-to-taylor-complex.en.md) · definition (reviewed)
 
 - [imp.complex-taylor](../proofs/imp.complex-taylor.en.md) · implication (draft)
 

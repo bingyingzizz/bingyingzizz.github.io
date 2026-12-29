@@ -1,4 +1,4 @@
-# imp.tu-frenet · implication · draft translation
+# imp.tu-frenet · implication · reviewed translation
 
 By $\langle B,B\rangle=1$ and $\langle B,T\rangle=0$,
 $$\langle B',B\rangle=0,\qquad\langle B',T\rangle=-\kappa\langle B,N\rangle=0.$$

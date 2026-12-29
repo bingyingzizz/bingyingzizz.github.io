@@ -1,4 +1,4 @@
-# def-link.function-to-satisfaction · definition · draft translation
+# def-link.function-to-satisfaction · definition · reviewed translation
 
 def.function used by def.satisfaction
 

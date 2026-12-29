@@ -1,4 +1,4 @@
-# dep.characteristic-to-field-category-limits · definition · draft translation
+# dep.characteristic-to-field-category-limits · definition · reviewed translation
 
 def.characteristic used by prop.field-category-limits
 

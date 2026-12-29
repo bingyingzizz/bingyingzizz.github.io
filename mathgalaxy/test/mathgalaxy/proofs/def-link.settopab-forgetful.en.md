@@ -1,4 +1,4 @@
-# def-link.settopab-forgetful · definition · draft translation
+# def-link.settopab-forgetful · definition · reviewed translation
 
 def.forgetful-functor used by prop.set-top-ab-complete
 

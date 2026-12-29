@@ -1,4 +1,4 @@
-# dep.orthogonal-complement-for-orthogonal-splitting · definition · draft translation
+# dep.orthogonal-complement-for-orthogonal-splitting · definition · reviewed translation
 
 def.orthogonal-complement used by prop.orthogonal-splitting
 

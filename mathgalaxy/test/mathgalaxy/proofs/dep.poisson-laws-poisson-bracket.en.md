@@ -1,4 +1,4 @@
-# dep.poisson-laws-poisson-bracket · definition · draft translation
+# dep.poisson-laws-poisson-bracket · definition · reviewed translation
 
 def.poisson-bracket used by prop.poisson-laws
 

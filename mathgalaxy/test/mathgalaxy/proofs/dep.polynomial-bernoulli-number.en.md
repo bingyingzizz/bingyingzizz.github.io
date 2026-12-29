@@ -1,4 +1,4 @@
-# dep.polynomial-bernoulli-number · definition · draft translation
+# dep.polynomial-bernoulli-number · definition · reviewed translation
 
 def.polynomial used by def.bernoulli-number
 

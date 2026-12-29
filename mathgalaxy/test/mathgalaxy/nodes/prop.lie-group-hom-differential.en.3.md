@@ -7,6 +7,6 @@ The differential reflects only properties near the identity. For example $t\maps
 
 ## Incoming relations and proofs
 
-- [dep.lieg-homdiff-group](../proofs/dep.lieg-homdiff-group.en.md) · definition (draft)
+- [dep.lieg-homdiff-group](../proofs/dep.lieg-homdiff-group.en.md) · definition (reviewed)
 
 > continued in nodes/prop.lie-group-hom-differential.en.4.md

@@ -1,4 +1,4 @@
-# dep.abs-to-geometric-series · definition · draft translation
+# dep.abs-to-geometric-series · definition · reviewed translation
 
 def.abs used by thm.geometric-series
 

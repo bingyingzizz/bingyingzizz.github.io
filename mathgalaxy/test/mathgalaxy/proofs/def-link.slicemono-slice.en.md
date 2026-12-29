@@ -1,4 +1,4 @@
-# def-link.slicemono-slice · definition · draft translation
+# def-link.slicemono-slice · definition · reviewed translation
 
 def.slice-category used by prop.slice-fully-faithful-mono
 

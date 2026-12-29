@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.measurable-criterion)　·　[Chinese page (authoritative)](./prop.measurable-criterion.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 5 · proposition · cluster Measurable Functions and Convergence (`analysis.measurable`) · Functions of a Real Variable / Mathematical Analysis
 

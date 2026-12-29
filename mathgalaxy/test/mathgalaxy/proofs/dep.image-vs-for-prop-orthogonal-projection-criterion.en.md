@@ -1,4 +1,4 @@
-# dep.image-vs-for-prop-orthogonal-projection-criterion · definition · draft translation
+# dep.image-vs-for-prop-orthogonal-projection-criterion · definition · reviewed translation
 
 def.image-vs used by prop.orthogonal-projection-criterion
 

@@ -1,4 +1,4 @@
-# dep.linear-map-for-operator-adjoint · definition · draft translation
+# dep.linear-map-for-operator-adjoint · definition · reviewed translation
 
 def.linear-map used by def.operator-adjoint
 

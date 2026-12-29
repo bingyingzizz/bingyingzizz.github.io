@@ -1,4 +1,4 @@
-# imp.spectral-theorem · implication · draft translation
+# imp.spectral-theorem · implication · reviewed translation
 
 By the orthogonal decomposition for finite-dimensional subspaces, $V = E_{\lambda} \oplus U^{\perp}$ is the orthogonal direct sum of all eigenspaces.
 4. Choose an orthonormal basis in each $E_{\lambda_i}$ by Gram–Schmidt and concatenate them to get an orthonormal basis of $V$, in which $T$ is diagonal.

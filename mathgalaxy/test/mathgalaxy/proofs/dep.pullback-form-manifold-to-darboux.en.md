@@ -1,4 +1,4 @@
-# dep.pullback-form-manifold-to-darboux · definition · draft translation
+# dep.pullback-form-manifold-to-darboux · definition · reviewed translation
 
 def.pullback-form-manifold used by thm.darboux
 

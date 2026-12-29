@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.symplectic-group)　·　[Chinese page (authoritative)](./prop.symplectic-group.md)
 
-- [dep.group-for-symplectic-group](../proofs/dep.group-for-symplectic-group.en.md) · definition (draft)
+- [dep.group-for-symplectic-group](../proofs/dep.group-for-symplectic-group.en.md) · definition (reviewed)
 
 - [dep.symplectic-basis-for-symplectic-group](../proofs/dep.symplectic-basis-for-symplectic-group.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# def-link.inner-product-fourier-parseval-riemann · definition · draft translation
+# def-link.inner-product-fourier-parseval-riemann · definition · reviewed translation
 
 def.inner-product used by cor.fourier-parseval-riemann
 

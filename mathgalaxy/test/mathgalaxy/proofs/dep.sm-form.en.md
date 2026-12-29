@@ -1,4 +1,4 @@
-# dep.sm-form · definition · draft translation
+# dep.sm-form · definition · reviewed translation
 
 def.form-on-manifold used by def.symplectic-manifold
 

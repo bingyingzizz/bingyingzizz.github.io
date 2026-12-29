@@ -1,4 +1,4 @@
-# dep-rc-compact · definition · draft translation
+# dep-rc-compact · definition · reviewed translation
 
 def.compact used by def.relatively-compact
 

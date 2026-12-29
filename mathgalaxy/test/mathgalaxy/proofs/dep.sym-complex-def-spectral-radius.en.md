@@ -1,4 +1,4 @@
-# dep.sym-complex-def-spectral-radius · definition · draft translation
+# dep.sym-complex-def-spectral-radius · definition · reviewed translation
 
 def.complex used by def.spectral-radius
 

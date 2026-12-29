@@ -1,4 +1,4 @@
-# dep.presheaf-projective-failure.projective-object · definition · draft translation
+# dep.presheaf-projective-failure.projective-object · definition · reviewed translation
 
 def.projective-object used by ex.presheaf-projective-failure
 

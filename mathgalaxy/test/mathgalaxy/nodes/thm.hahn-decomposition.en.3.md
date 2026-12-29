@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [imp.hahn](../proofs/imp.hahn.en.md) · implication (draft)
 
-- [def-link.positive-hahn](../proofs/def-link.positive-hahn.en.md) · definition (draft)
+- [def-link.positive-hahn](../proofs/def-link.positive-hahn.en.md) · definition (reviewed)
 
 
 Cite: `thm.hahn-decomposition` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

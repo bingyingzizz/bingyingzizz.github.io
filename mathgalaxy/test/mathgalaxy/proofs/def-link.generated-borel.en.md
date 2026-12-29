@@ -1,4 +1,4 @@
-# def-link.generated-borel · definition · draft translation
+# def-link.generated-borel · definition · reviewed translation
 
 def.generated-sigma used by def.borel
 

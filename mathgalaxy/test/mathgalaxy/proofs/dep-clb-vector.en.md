@@ -1,4 +1,4 @@
-# dep-clb-vector · definition · draft translation
+# dep-clb-vector · definition · reviewed translation
 
 def.vector-bundle used by prop.chern-class-line-bundle
 

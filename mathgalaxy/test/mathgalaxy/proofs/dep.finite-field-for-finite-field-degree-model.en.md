@@ -1,4 +1,4 @@
-# dep.finite-field-for-finite-field-degree-model · definition · draft translation
+# dep.finite-field-for-finite-field-degree-model · definition · reviewed translation
 
 def.finite-field used by prop.finite-field-degree-model
 

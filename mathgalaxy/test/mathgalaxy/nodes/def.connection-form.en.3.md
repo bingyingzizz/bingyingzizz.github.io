@@ -8,7 +8,7 @@ For a general basis, the coefficients are defined by the expansion, not read off
 
 - [dep.dg-form-connection](../proofs/dep.dg-form-connection.en.md) · definition (draft)
 
-- [dep.dg-frame-conn](../proofs/dep.dg-frame-conn.en.md) · definition (draft)
+- [dep.dg-frame-conn](../proofs/dep.dg-frame-conn.en.md) · definition (reviewed)
 
 
 Cite: `def.connection-form` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -1,4 +1,4 @@
-# dep.g10-prop-dihedral-normal-form-group-presentation · definition · draft translation
+# dep.g10-prop-dihedral-normal-form-group-presentation · definition · reviewed translation
 
 def.group-presentation used by prop.dihedral-normal-form
 

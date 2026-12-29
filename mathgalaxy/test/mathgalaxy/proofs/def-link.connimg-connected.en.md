@@ -1,4 +1,4 @@
-# def-link.connimg-connected · definition · draft translation
+# def-link.connimg-connected · definition · reviewed translation
 
 def.connected used by prop.connected-image-closure
 

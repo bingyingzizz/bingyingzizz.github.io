@@ -1,4 +1,4 @@
-# dep.winding-number-to-winding-components · definition · draft translation
+# dep.winding-number-to-winding-components · definition · reviewed translation
 
 def.winding-number used by prop.winding-components
 

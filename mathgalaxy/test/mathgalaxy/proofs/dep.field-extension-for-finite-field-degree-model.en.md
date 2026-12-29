@@ -1,4 +1,4 @@
-# dep.field-extension-for-finite-field-degree-model · definition · draft translation
+# dep.field-extension-for-finite-field-degree-model · definition · reviewed translation
 
 def.field-extension used by prop.finite-field-degree-model
 

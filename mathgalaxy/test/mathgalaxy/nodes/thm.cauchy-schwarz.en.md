@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.cauchy-schwarz)　·　[Chinese page (authoritative)](./thm.cauchy-schwarz.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 23 · theorem · cluster Inner Product Spaces and Orthogonality (`algebra.inner`) · Abstract Algebra / Mathematical Analysis
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $V$ be an inner product space, and $u, v \in V$. Then
 
 $$|\langle u, v \rangle| \le \|u\|\,\|v\|,$$

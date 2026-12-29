@@ -1,4 +1,4 @@
-# dep.grp-kernel-image-category-of-groups · definition · draft translation
+# dep.grp-kernel-image-category-of-groups · definition · reviewed translation
 
 def.category-of-groups used by prop.grp-kernel-image
 

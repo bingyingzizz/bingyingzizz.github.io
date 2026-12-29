@@ -4,7 +4,7 @@ English entry · root `../`
 
 Dually, an object $I$ is **injective** if $\operatorname{Hom}_{\mathcal C}(-,I)$ sends monomorphisms to surjections. Equivalently, given a monomorphism $i:A\to B$ and a morphism $u:A\to I$, there exists $v:B\to I$ such that $vi=u$.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Epimorphisms onto a projective object split; dually, monomorphisms out of an injective object split. The converse of the section criterion needs additional conditions; see `prop.projective-universal-epi`. For the category of sets, see `prop.set-projective-choice`.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.quotient-module-for-cyclic-annihilator · definition · draft translation
+# dep.quotient-module-for-cyclic-annihilator · definition · reviewed translation
 
 def.quotient-module used by prop.cyclic-annihilator
 

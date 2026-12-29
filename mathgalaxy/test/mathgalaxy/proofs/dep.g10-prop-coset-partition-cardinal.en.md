@@ -1,4 +1,4 @@
-# dep.g10-prop-coset-partition-cardinal · definition · draft translation
+# dep.g10-prop-coset-partition-cardinal · definition · reviewed translation
 
 def.cardinal used by prop.coset-partition
 

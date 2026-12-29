@@ -1,4 +1,4 @@
-# imp.first-iso · implication · draft translation
+# imp.first-iso · implication · reviewed translation
 
 def.group-kernel + def.group-image + lem.group-hom-kernel-normal + prop.quotient-group-universal + lem.group-hom-injective + prop.coset-partition + prop.group-hom-laws ⇒ thm.first-iso
 

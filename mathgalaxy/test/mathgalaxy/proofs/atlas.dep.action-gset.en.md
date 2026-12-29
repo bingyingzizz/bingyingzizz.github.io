@@ -1,4 +1,4 @@
-# atlas.dep.action-gset · definition · draft translation
+# atlas.dep.action-gset · definition · reviewed translation
 
 def.group-action used by def.category-of-g-sets
 

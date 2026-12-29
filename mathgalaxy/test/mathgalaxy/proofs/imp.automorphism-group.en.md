@@ -1,4 +1,4 @@
-# imp.automorphism-group · implication · draft translation
+# imp.automorphism-group · implication · reviewed translation
 
 def.automorphism-group + def.permutation-group + def.subgroup + prop.group-hom-laws ⇒ prop.automorphism-group
 

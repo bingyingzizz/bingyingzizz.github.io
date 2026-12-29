@@ -1,4 +1,4 @@
-# dep.g10-prop-quotient-group-universal-category-of-groups · definition · draft translation
+# dep.g10-prop-quotient-group-universal-category-of-groups · definition · reviewed translation
 
 def.category-of-groups used by prop.quotient-group-universal
 

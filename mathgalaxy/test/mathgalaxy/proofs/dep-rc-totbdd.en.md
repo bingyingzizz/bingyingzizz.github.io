@@ -1,4 +1,4 @@
-# dep-rc-totbdd · definition · draft translation
+# dep-rc-totbdd · definition · reviewed translation
 
 def.totally-bounded used by prop.relative-compactness-metric
 

@@ -1,4 +1,4 @@
-# imp.inertia-rank · implication · draft translation
+# imp.inertia-rank · implication · reviewed translation
 
 thm.sylvester-law-inertia + prop.form-coordinates ⇒ cor.inertia-rank
 

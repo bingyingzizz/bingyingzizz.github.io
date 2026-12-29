@@ -1,4 +1,4 @@
-# imp.ls-premeasure-to-measure · implication · draft translation
+# imp.ls-premeasure-to-measure · implication · reviewed translation
 
 prop.ls-premeasure + prop.caratheodory-extension + thm.caratheodory-uniqueness + prop.measure-basic + prop.borel-half-open + cor.heine-borel ⇒ thm.ls-exists
 

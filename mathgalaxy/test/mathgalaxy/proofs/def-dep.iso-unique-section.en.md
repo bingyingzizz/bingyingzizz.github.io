@@ -1,4 +1,4 @@
-# def-dep.iso-unique-section · definition · draft translation
+# def-dep.iso-unique-section · definition · reviewed translation
 
 def.section-retraction used by prop.iso-unique-section
 

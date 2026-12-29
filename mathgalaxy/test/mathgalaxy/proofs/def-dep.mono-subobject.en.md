@@ -1,4 +1,4 @@
-# def-dep.mono-subobject · definition · draft translation
+# def-dep.mono-subobject · definition · reviewed translation
 
 def.mono used by def.subobject
 

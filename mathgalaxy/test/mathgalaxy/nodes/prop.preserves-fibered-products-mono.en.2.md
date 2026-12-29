@@ -4,11 +4,11 @@ English entry · root `../`
 
 - [dep.preserves-limit-to-preserves-fibered-products-mono](../proofs/dep.preserves-limit-to-preserves-fibered-products-mono.en.md) · definition (draft)
 
-- [imp.preserves-fibered-products-mono](../proofs/imp.preserves-fibered-products-mono.en.md) · implication (draft)
+- [imp.preserves-fibered-products-mono](../proofs/imp.preserves-fibered-products-mono.en.md) · implication (reviewed)
 
-- [def-dep.pfpm-fibered](../proofs/def-dep.pfpm-fibered.en.md) · definition (draft)
+- [def-dep.pfpm-fibered](../proofs/def-dep.pfpm-fibered.en.md) · definition (reviewed)
 
-- [def-dep.pfpm-mono](../proofs/def-dep.pfpm-mono.en.md) · definition (draft)
+- [def-dep.pfpm-mono](../proofs/def-dep.pfpm-mono.en.md) · definition (reviewed)
 
 
 Cite: `prop.preserves-fibered-products-mono` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -2,15 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.filtered-directed)　·　[Chinese page (authoritative)](./prop.filtered-directed.md)
 
-## Notes · **reviewed**
-This reduces the computation of small filtered colimits to directed sets. In a directed set any two elements must have a common upper bound, but the set need not be a chain. When choosing objects at each stage one must also ensure compatibility of all transition morphisms.
+- [def-dep.filtereddir-chain](../proofs/def-dep.filtereddir-chain.en.md) · definition (reviewed)
 
-## Incoming relations and proofs
+- [def-dep.filtereddir-cofinal](../proofs/def-dep.filtereddir-cofinal.en.md) · definition (draft)
 
-- [dep.filtered-directed-poset](../proofs/dep.filtered-directed-poset.en.md) · definition (reviewed)
 
-- [imp.filtered-directed](../proofs/imp.filtered-directed.en.md) · implication (draft)
+Cite: `prop.filtered-directed` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
-- [def-dep.filtereddir-filtered](../proofs/def-dep.filtereddir-filtered.en.md) · definition (draft)
-
-> continued in nodes/prop.filtered-directed.en.4.md

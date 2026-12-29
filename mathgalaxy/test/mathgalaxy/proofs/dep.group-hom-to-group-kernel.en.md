@@ -1,4 +1,4 @@
-# dep.group-hom-to-group-kernel · definition · draft translation
+# dep.group-hom-to-group-kernel · definition · reviewed translation
 
 def.group-hom used by def.group-kernel
 

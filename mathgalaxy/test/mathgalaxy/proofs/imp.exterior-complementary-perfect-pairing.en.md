@@ -1,4 +1,4 @@
-# imp.exterior-complementary-perfect-pairing · implication · draft translation
+# imp.exterior-complementary-perfect-pairing · implication · reviewed translation
 
 def.exterior-power-module + prop.exterior-module-universal-and-operations + thm.exterior-power-finite-free-basis + def.module-hom + prop.permutation-sign ⇒ prop.exterior-complementary-perfect-pairing
 

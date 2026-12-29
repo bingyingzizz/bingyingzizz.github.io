@@ -1,4 +1,4 @@
-# def-dep.cofinal-functor · definition · draft translation
+# def-dep.cofinal-functor · definition · reviewed translation
 
 def.functor used by def.cofinal-functor
 

@@ -1,4 +1,4 @@
-# dep.sylow-existence-uses-prime · definition · draft translation
+# dep.sylow-existence-uses-prime · definition · reviewed translation
 
 def.prime used by prop.sylow-existence
 

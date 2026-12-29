@@ -1,4 +1,4 @@
-# imp.permutation-sign · implication · draft translation
+# imp.permutation-sign · implication · reviewed translation
 
 prop.permutation-cycles + def.alternating-group ⇒ prop.permutation-sign
 

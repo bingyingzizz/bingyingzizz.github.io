@@ -1,4 +1,4 @@
-# dep.lie-inverse-lie · definition · draft translation
+# dep.lie-inverse-lie · definition · reviewed translation
 
 def.lie-group used by prop.lie-inverse-smooth
 

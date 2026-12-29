@@ -1,4 +1,4 @@
-# dep.second-countable-consequences-uses-lindelof-space · definition · draft translation
+# dep.second-countable-consequences-uses-lindelof-space · definition · reviewed translation
 
 def.lindelof-space used by prop.second-countable-consequences
 

@@ -1,4 +1,4 @@
-# def-link.totbdd-theorem · definition · draft translation
+# def-link.totbdd-theorem · definition · reviewed translation
 
 def.totally-bounded used by thm.metric-compact-equiv
 

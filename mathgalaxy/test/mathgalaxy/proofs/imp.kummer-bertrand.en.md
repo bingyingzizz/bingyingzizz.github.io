@@ -1,4 +1,4 @@
-# imp.kummer-bertrand · implication · draft translation
+# imp.kummer-bertrand · implication · reviewed translation
 
 thm.kummer + thm.integral-test + thm.ftc-riemann-part2 + prop.log-properties + thm.mvt ⇒ thm.bertrand-test
 

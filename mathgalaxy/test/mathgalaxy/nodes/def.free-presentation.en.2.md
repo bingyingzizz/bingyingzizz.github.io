@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.free-presentation)　·　[Chinese page (authoritative)](./def.free-presentation.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 $F$ gives generators and $F'$ gives relations. The second surjection ensures that every pair of points in the same fiber is accounted for by these relations; see `prop.free-presentation-coequalizer`.
 
 ## Incoming relations and proofs

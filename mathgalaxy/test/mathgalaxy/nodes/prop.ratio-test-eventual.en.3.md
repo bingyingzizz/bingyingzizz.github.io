@@ -8,6 +8,6 @@ See `thm.ratio-test` for the limit version. This proposition also gives eventual
 
 - [def-link.series-ratio-test-eventual](../proofs/def-link.series-ratio-test-eventual.en.md) · definition (draft)
 
-- [def-link.limsup-liminf-ratio-test-eventual](../proofs/def-link.limsup-liminf-ratio-test-eventual.en.md) · definition (draft)
+- [def-link.limsup-liminf-ratio-test-eventual](../proofs/def-link.limsup-liminf-ratio-test-eventual.en.md) · definition (reviewed)
 
 > continued in nodes/prop.ratio-test-eventual.en.4.md

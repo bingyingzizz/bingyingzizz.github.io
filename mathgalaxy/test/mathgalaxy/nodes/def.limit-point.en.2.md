@@ -7,9 +7,9 @@ The set $\{1/n:n\ge1\}$ has supremum one and its only accumulation point is zero
 
 ## Incoming relations and proofs
 
-- [dep.sequence-limit-to-limit-point](../proofs/dep.sequence-limit-to-limit-point.en.md) · definition (draft)
+- [dep.sequence-limit-to-limit-point](../proofs/dep.sequence-limit-to-limit-point.en.md) · definition (reviewed)
 
-- [dep.abs-to-limit-point](../proofs/dep.abs-to-limit-point.en.md) · definition (draft)
+- [dep.abs-to-limit-point](../proofs/dep.abs-to-limit-point.en.md) · definition (reviewed)
 
 
 Cite: `def.limit-point` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

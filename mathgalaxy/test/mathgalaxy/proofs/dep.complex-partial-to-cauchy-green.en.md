@@ -1,4 +1,4 @@
-# dep.complex-partial-to-cauchy-green · definition · draft translation
+# dep.complex-partial-to-cauchy-green · definition · reviewed translation
 
 def.complex-partial used by lem.cauchy-green
 

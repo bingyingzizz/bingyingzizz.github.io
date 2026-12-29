@@ -1,4 +1,4 @@
-# atlas.dep.category-cc · definition · draft translation
+# atlas.dep.category-cc · definition · reviewed translation
 
 def.category used by def.cartesian-closed-category
 

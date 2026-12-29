@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.positive-square-root)　·　[Chinese page (authoritative)](./prop.positive-square-root.md)
 
-- [dep.positive-definite-matrix-for-positive-square-root](../proofs/dep.positive-definite-matrix-for-positive-square-root.en.md) · definition (draft)
+- [dep.positive-definite-matrix-for-positive-square-root](../proofs/dep.positive-definite-matrix-for-positive-square-root.en.md) · definition (reviewed)
 
 - [imp.positive-square-root](../proofs/imp.positive-square-root.en.md) · implication (draft)
 

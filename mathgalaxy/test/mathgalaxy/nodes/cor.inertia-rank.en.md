@@ -11,6 +11,6 @@ Let a real symmetric matrix of order $n$, denoted $A$, have inertia indices $(p,
 
 ## Incoming relations and proofs
 
-- [imp.inertia-rank](../proofs/imp.inertia-rank.en.md) · implication (draft)
+- [imp.inertia-rank](../proofs/imp.inertia-rank.en.md) · implication (reviewed)
 
 > continued in nodes/cor.inertia-rank.en.2.md

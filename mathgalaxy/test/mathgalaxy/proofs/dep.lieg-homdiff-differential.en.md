@@ -1,4 +1,4 @@
-# dep.lieg-homdiff-differential · definition · draft translation
+# dep.lieg-homdiff-differential · definition · reviewed translation
 
 def.differential-map used by prop.lie-group-hom-differential
 

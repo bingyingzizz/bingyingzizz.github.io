@@ -1,4 +1,4 @@
-# dep.left-coset-action-uses-normal-subgroup · definition · draft translation
+# dep.left-coset-action-uses-normal-subgroup · definition · reviewed translation
 
 def.normal-subgroup used by lem.left-coset-action
 

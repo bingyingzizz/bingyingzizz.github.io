@@ -1,4 +1,4 @@
-# dep.irreducible-element-for-invariant-factor · definition · draft translation
+# dep.irreducible-element-for-invariant-factor · definition · reviewed translation
 
 def.associate-elements used by def.invariant-factor
 

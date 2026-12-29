@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [imp.lebesgue-number](../proofs/imp.lebesgue-number.en.md) · implication (draft)
 
-- [dep-ln-compact](../proofs/dep-ln-compact.en.md) · definition (draft)
+- [dep-ln-compact](../proofs/dep-ln-compact.en.md) · definition (reviewed)
 
 
 Cite: `lem.lebesgue-number` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

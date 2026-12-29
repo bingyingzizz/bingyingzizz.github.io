@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.order-iso)　·　[Chinese page (authoritative)](./def.order-iso.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Using strict orders, the same condition is written $a<b\iff f(a)<f(b)$. If two distinct elements are incomparable on the left, their images must also be incomparable. For instance, any bijection from a two-element antichain to a two-element totally ordered set is order-preserving, but its inverse map is not order-preserving. For the order type of a well-ordered set, see `thm.wellorder-ordinal`.
 
 ## Incoming relations and proofs

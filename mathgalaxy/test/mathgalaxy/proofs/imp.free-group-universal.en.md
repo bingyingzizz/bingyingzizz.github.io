@@ -1,4 +1,4 @@
-# imp.free-group-universal · implication · draft translation
+# imp.free-group-universal · implication · reviewed translation
 
 prop.free-word-reduction + def.group-hom + def.functor + def.adjoint + prop.group-hom-laws ⇒ def.free-group-universal
 

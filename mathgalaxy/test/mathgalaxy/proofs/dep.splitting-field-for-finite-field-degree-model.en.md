@@ -1,4 +1,4 @@
-# dep.splitting-field-for-finite-field-degree-model · definition · draft translation
+# dep.splitting-field-for-finite-field-degree-model · definition · reviewed translation
 
 def.splitting-field used by prop.finite-field-degree-model
 

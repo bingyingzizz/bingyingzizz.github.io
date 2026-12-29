@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.lie-group)　·　[Chinese page (authoritative)](./def.lie-group.md)
 
-## Statement · **draft**
+## Statement · **reviewed**
 Multiplication and inversion in a Lie group are smooth maps, allowing group operations to be studied by calculus.
 
 A **Lie group** is a set $G$ equipped with both

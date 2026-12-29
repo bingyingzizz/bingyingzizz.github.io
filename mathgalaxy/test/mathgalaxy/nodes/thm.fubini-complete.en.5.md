@@ -2,8 +2,6 @@
 English entry · root `../`
 [in graph](../#n=thm.fubini-complete)　·　[Chinese page (authoritative)](./thm.fubini-complete.md)
 
-- [dep.measure-space-fubini-complete](../proofs/dep.measure-space-fubini-complete.en.md) · definition (draft)
-
 - [dep.section-fubini-complete](../proofs/dep.section-fubini-complete.en.md) · definition (draft)
 
 - [dep.integrable-fubini-complete](../proofs/dep.integrable-fubini-complete.en.md) · definition (draft)
@@ -12,6 +10,8 @@ English entry · root `../`
 
 - [def-link.productmeasure-complete](../proofs/def-link.productmeasure-complete.en.md) · definition (reviewed)
 
-- [def-link.completion-fubini](../proofs/def-link.completion-fubini.en.md) · definition (draft)
+- [def-link.completion-fubini](../proofs/def-link.completion-fubini.en.md) · definition (reviewed)
+
+- [dep.product-sigma-fubini-complete](../proofs/dep.product-sigma-fubini-complete.en.md) · definition (draft)
 
 > continued in nodes/thm.fubini-complete.en.6.md

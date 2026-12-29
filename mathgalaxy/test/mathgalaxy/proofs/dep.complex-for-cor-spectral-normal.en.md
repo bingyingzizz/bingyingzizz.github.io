@@ -1,4 +1,4 @@
-# dep.complex-for-cor-spectral-normal · definition · draft translation
+# dep.complex-for-cor-spectral-normal · definition · reviewed translation
 
 def.complex used by cor.spectral-normal
 

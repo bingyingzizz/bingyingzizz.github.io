@@ -1,4 +1,4 @@
-# imp.p-group-center · implication · draft translation
+# imp.p-group-center · implication · reviewed translation
 
 thm.class-equation + thm.fundamental-arithmetic ⇒ cor.p-group-center
 

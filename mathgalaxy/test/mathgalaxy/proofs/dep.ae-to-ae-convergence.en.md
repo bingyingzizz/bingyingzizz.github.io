@@ -1,4 +1,4 @@
-# dep.ae-to-ae-convergence · definition · draft translation
+# dep.ae-to-ae-convergence · definition · reviewed translation
 
 def.ae used by def.ae-convergence
 

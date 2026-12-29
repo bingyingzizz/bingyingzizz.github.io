@@ -1,4 +1,4 @@
-# dep.cyclic-model-uses-subgroup · definition · draft translation
+# dep.cyclic-model-uses-subgroup · definition · reviewed translation
 
 def.subgroup used by prop.cyclic-model
 

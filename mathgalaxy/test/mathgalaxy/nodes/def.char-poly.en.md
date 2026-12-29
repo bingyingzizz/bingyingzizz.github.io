@@ -3,6 +3,7 @@ English entry · root `../`
 [in graph](../#n=def.char-poly)　·　[Chinese page (authoritative)](./def.char-poly.md)
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> fields: statement draft · notes reviewed · name derived
 
 layer 11 · definition · cluster Eigenvalues and Jordan Form (`algebra.spectral`) · Abstract Algebra
 

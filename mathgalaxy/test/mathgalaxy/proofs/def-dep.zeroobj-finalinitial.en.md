@@ -1,4 +1,4 @@
-# def-dep.zeroobj-finalinitial · definition · draft translation
+# def-dep.zeroobj-finalinitial · definition · reviewed translation
 
 def.final-initial used by def.zero-object
 

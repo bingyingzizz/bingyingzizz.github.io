@@ -1,4 +1,4 @@
-# dep.kernel-image-vs-for-generalized-eigenvector · definition · draft translation
+# dep.kernel-image-vs-for-generalized-eigenvector · definition · reviewed translation
 
 def.kernel-image-vs used by def.generalized-eigenvector
 

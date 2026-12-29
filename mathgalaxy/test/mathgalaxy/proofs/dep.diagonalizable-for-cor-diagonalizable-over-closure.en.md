@@ -1,4 +1,4 @@
-# dep.diagonalizable-for-cor-diagonalizable-over-closure · definition · draft translation
+# dep.diagonalizable-for-cor-diagonalizable-over-closure · definition · reviewed translation
 
 def.diagonalizable used by cor.diagonalizable-over-closure
 

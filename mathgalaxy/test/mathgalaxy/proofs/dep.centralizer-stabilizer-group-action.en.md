@@ -1,4 +1,4 @@
-# dep.centralizer-stabilizer-group-action · definition · draft translation
+# dep.centralizer-stabilizer-group-action · definition · reviewed translation
 
 def.group-action used by prop.centralizer-stabilizer
 

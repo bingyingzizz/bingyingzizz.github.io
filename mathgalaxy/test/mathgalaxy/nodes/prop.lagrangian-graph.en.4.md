@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.lagrangian-graph)　·　[Chinese page (authoritative)](./prop.lagrangian-graph.md)
 
-- [dep.lagrangian-graph-closed-form](../proofs/dep.lagrangian-graph-closed-form.en.md) · definition (draft)
+- [dep.lagrangian-graph-closed-form](../proofs/dep.lagrangian-graph-closed-form.en.md) · definition (reviewed)
 
 - [imp.lagrangian-graph](../proofs/imp.lagrangian-graph.en.md) · implication (draft)
 

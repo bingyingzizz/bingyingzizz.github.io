@@ -1,4 +1,4 @@
-# imp.sm-volume · implication · draft translation
+# imp.sm-volume · implication · reviewed translation
 
 def.symplectic-manifold + thm.symplectic-normal-form + prop.volume-form-orientation ⇒ prop.symplectic-volume
 

@@ -1,4 +1,4 @@
-# dep.complex-elementary-domain · definition · draft translation
+# dep.complex-elementary-domain · definition · reviewed translation
 
 def.complex used by def.complex-elementary
 

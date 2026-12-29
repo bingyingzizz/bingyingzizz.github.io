@@ -6,6 +6,6 @@ For a smooth real vector bundle of rank $k$, identify local frame systems relate
 
 ## Incoming relations and proofs
 
-- [dep.prop-structure-group-associated-associated-bundle](../proofs/dep.prop-structure-group-associated-associated-bundle.en.md) · definition (draft)
+- [dep.prop-structure-group-associated-associated-bundle](../proofs/dep.prop-structure-group-associated-associated-bundle.en.md) · definition (reviewed)
 
 > continued in nodes/prop.structure-group-associated.en.4.md

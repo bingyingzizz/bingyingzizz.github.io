@@ -1,4 +1,4 @@
-# def-dep.metric-complete · definition · draft translation
+# def-dep.metric-complete · definition · reviewed translation
 
 def.metric-space used by def.complete
 

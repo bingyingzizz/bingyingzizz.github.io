@@ -1,4 +1,4 @@
-# dep.class-equation-uses-divides · definition · draft translation
+# dep.class-equation-uses-divides · definition · reviewed translation
 
 def.divides used by thm.class-equation
 

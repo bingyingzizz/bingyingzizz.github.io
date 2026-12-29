@@ -1,4 +1,4 @@
-# def-dep.function-comma · definition · draft translation
+# def-dep.function-comma · definition · reviewed translation
 
 def.category used by def.comma-category
 

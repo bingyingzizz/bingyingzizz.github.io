@@ -1,4 +1,4 @@
-# dep.positive-definite-matrix-for-weyl-monotonicity · definition · draft translation
+# dep.positive-definite-matrix-for-weyl-monotonicity · definition · reviewed translation
 
 def.positive-definite-matrix used by cor.weyl-monotonicity
 

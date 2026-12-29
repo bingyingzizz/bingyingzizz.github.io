@@ -1,4 +1,4 @@
-# dep.torsion-element-for-thm-pid-fg-module-structure · definition · draft translation
+# dep.torsion-element-for-thm-pid-fg-module-structure · definition · reviewed translation
 
 def.torsion-element used by thm.pid-fg-module-structure
 

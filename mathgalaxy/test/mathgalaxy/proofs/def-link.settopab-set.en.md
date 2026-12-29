@@ -1,4 +1,4 @@
-# def-link.settopab-set · definition · draft translation
+# def-link.settopab-set · definition · reviewed translation
 
 def.limit used by prop.set-top-ab-complete
 

@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.lebesgue-number)　·　[Chinese page (authoritative)](./def.lebesgue-number.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 20 · definition · cluster Metric Spaces (`topology.metric`) · Topology
 
-## Statement · **draft**
+## Statement · **reviewed**
 Let $(X,d)$ be a metric space and $\mathcal U$ an open cover of it. If $\lambda>0$ satisfies
 $$\forall\,\emptyset\ne A\subseteq X,\quad
 \operatorname{diam}A<\lambda\ \Longrightarrow\ \exists\,U\in\mathcal U,\quad A\subseteq U,$$

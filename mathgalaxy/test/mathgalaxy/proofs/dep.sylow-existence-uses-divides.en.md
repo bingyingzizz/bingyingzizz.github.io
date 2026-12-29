@@ -1,4 +1,4 @@
-# dep.sylow-existence-uses-divides · definition · draft translation
+# dep.sylow-existence-uses-divides · definition · reviewed translation
 
 def.divides used by prop.sylow-existence
 

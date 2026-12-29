@@ -1,4 +1,4 @@
-# dep.charpoly-trace · definition · draft translation
+# dep.charpoly-trace · definition · reviewed translation
 
 def.matrix used by def.trace
 

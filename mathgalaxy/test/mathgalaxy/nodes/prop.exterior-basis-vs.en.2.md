@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.exterior-basis-vs)　·　[Chinese page (authoritative)](./prop.exterior-basis-vs.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 For a finite free module over a commutative ring, the same increasing indices give a basis of the exterior power of the module; see `thm.exterior-power-finite-free-basis`. In the second exterior power, the sum of the diagonal coefficients of the group action in this basis gives the character of the exterior square; see `prop.square-characters`.
 
 ## Incoming relations and proofs

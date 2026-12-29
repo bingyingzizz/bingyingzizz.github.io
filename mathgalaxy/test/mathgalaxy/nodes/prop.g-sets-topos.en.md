@@ -12,6 +12,6 @@ For any small group $G$ the category $G\text{-}\mathbf{Set}$ of left $G$-sets is
 
 ## Incoming relations and proofs
 
-- [dep.g-sets-topos.gset](../proofs/dep.g-sets-topos.gset.en.md) · definition (draft)
+- [dep.g-sets-topos.gset](../proofs/dep.g-sets-topos.gset.en.md) · definition (reviewed)
 
 > continued in nodes/prop.g-sets-topos.en.2.md

@@ -1,4 +1,4 @@
-# dep.fa-closed-set-to-closed-subalgebra-lattice · definition · draft translation
+# dep.fa-closed-set-to-closed-subalgebra-lattice · definition · reviewed translation
 
 def.closed-set used by lem.closed-subalgebra-lattice
 

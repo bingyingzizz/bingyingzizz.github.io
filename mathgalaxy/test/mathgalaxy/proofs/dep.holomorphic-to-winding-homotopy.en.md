@@ -1,4 +1,4 @@
-# dep.holomorphic-to-winding-homotopy · definition · draft translation
+# dep.holomorphic-to-winding-homotopy · definition · reviewed translation
 
 def.holomorphic used by thm.winding-homotopy
 

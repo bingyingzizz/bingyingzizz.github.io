@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.borel)　·　[Chinese page (authoritative)](./def.borel.md)
 
-- [def-link.sigmaalgebra-borel](../proofs/def-link.sigmaalgebra-borel.en.md) · definition (draft)
+- [def-link.sigmaalgebra-borel](../proofs/def-link.sigmaalgebra-borel.en.md) · definition (reviewed)
 
 - [dep.topology-borel](../proofs/dep.topology-borel.en.md) · definition (reviewed)
 

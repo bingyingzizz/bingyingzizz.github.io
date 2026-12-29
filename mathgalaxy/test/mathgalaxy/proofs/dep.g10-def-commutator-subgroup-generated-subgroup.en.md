@@ -1,4 +1,4 @@
-# dep.g10-def-commutator-subgroup-generated-subgroup · definition · draft translation
+# dep.g10-def-commutator-subgroup-generated-subgroup · definition · reviewed translation
 
 def.generated-subgroup used by def.commutator-subgroup
 

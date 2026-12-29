@@ -1,4 +1,4 @@
-# imp.fa-sw-complex · implication · draft translation
+# imp.fa-sw-complex · implication · reviewed translation
 
 thm.stone-weierstrass + def.subalgebra-separating + def.complex + prop.ck-uniform-metric ⇒ thm.stone-weierstrass-complex
 

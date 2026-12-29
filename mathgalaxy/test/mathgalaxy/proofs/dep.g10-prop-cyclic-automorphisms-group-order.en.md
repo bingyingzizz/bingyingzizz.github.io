@@ -1,4 +1,4 @@
-# dep.g10-prop-cyclic-automorphisms-group-order · definition · draft translation
+# dep.g10-prop-cyclic-automorphisms-group-order · definition · reviewed translation
 
 def.group-order used by prop.cyclic-automorphisms
 

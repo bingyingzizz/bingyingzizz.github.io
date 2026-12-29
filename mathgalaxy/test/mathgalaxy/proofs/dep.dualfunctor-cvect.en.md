@@ -1,4 +1,4 @@
-# dep.dualfunctor-cvect · definition · draft translation
+# dep.dualfunctor-cvect · definition · reviewed translation
 
 def.category-of-vector-spaces used by def.dual-functor
 

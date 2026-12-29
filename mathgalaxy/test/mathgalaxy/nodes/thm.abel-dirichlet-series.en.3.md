@@ -2,9 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.abel-dirichlet-series)　·　[Chinese page (authoritative)](./thm.abel-dirichlet-series.md)
 
-- [dep.series-to-abel-dirichlet-series](../proofs/dep.series-to-abel-dirichlet-series.en.md) · definition (draft)
-
-- [dep.sequence-limit-to-abel-dirichlet-series](../proofs/dep.sequence-limit-to-abel-dirichlet-series.en.md) · definition (draft)
+- [dep.sequence-limit-to-abel-dirichlet-series](../proofs/dep.sequence-limit-to-abel-dirichlet-series.en.md) · definition (reviewed)
 
 - [imp.abel-dirichlet](../proofs/imp.abel-dirichlet.en.md) · implication (reviewed)
 

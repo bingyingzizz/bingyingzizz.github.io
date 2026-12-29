@@ -1,4 +1,4 @@
-# imp.completion-measurable-function · implication · draft translation
+# imp.completion-measurable-function · implication · reviewed translation
 
 thm.completion + thm.simple-approximation + prop.measurable-closure + prop.measure-basic ⇒ prop.completion-measurable-function
 
