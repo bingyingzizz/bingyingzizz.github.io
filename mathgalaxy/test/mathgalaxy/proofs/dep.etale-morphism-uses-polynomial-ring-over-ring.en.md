@@ -1,4 +1,4 @@
-# dep.etale-morphism-uses-polynomial-ring-over-ring · definition · draft translation
+# dep.etale-morphism-uses-polynomial-ring-over-ring · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by def.etale-morphism
 

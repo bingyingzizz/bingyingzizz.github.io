@@ -1,4 +1,4 @@
-# imp.gram-coordinates · implication · draft translation
+# imp.gram-coordinates · implication · reviewed translation
 
 def.gram-matrix + def.inner-product ⇒ prop.gram-coordinates
 

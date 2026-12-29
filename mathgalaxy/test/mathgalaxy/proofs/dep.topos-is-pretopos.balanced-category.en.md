@@ -1,4 +1,4 @@
-# dep.topos-is-pretopos.balanced-category · definition · draft translation
+# dep.topos-is-pretopos.balanced-category · definition · reviewed translation
 
 def.balanced-category used by prop.topos-is-pretopos
 

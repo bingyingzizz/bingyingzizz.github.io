@@ -2,9 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.quasi-separated)　·　[Chinese page (authoritative)](./def.quasi-separated.md)
 
-## Notes · **draft**
-Quasi-compactness is imposed on the two test objects and their fiber product, not necessarily on the target itself. For subobjects, coproducts, and filtered unions, see `prop.quasi-separated-closure`.
-
 ## Incoming relations and proofs
 
 - [dep.gap-quasi-separated-topos](../proofs/dep.gap-quasi-separated-topos.en.md) · definition (reviewed)

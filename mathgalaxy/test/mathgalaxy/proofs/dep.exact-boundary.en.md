@@ -1,4 +1,4 @@
-# dep.exact-boundary · definition · draft translation
+# dep.exact-boundary · definition · reviewed translation
 
 def.boundary used by def.exact-form
 

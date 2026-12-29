@@ -1,4 +1,4 @@
-# imp-link.indtop-topmorobj · implication · draft translation
+# imp-link.indtop-topmorobj · implication · reviewed translation
 
 thm.induced-topos-morphism + lem.yoneda ⇒ prop.topos-morphism-from-object
 

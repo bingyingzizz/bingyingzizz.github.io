@@ -9,6 +9,6 @@ Here $k_\kappa M$ denotes compact generation within the bound, whose topology is
 
 - [imp.abtop-to-abcond](../proofs/imp.abtop-to-abcond.en.md) · implication (draft)
 
-- [dep.cond69-functor-to-abtop-to-abcond](../proofs/dep.cond69-functor-to-abtop-to-abcond.en.md) · definition (draft)
+- [dep.cond69-functor-to-abtop-to-abcond](../proofs/dep.cond69-functor-to-abtop-to-abcond.en.md) · definition (reviewed)
 
 > continued in nodes/prop.abtop-to-abcond.en.3.md

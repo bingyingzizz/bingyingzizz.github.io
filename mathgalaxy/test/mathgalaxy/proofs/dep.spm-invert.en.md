@@ -1,4 +1,4 @@
-# dep.spm-invert · definition · draft translation
+# dep.spm-invert · definition · reviewed translation
 
 def.invertible-matrix used by prop.symplectic-group
 

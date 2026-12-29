@@ -1,4 +1,4 @@
-# dep.quasi-separated-closure.quasi-separated · definition · draft translation
+# dep.quasi-separated-closure.quasi-separated · definition · reviewed translation
 
 def.quasi-separated used by prop.quasi-separated-closure
 

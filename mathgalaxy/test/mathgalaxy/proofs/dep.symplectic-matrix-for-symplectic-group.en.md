@@ -1,4 +1,4 @@
-# dep.symplectic-matrix-for-symplectic-group · definition · draft translation
+# dep.symplectic-matrix-for-symplectic-group · definition · reviewed translation
 
 def.symplectic-matrix used by prop.symplectic-group
 

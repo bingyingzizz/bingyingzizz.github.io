@@ -1,4 +1,4 @@
-# dep.cond69-locally-compact-space-to-lc-ab-preabelian · definition · draft translation
+# dep.cond69-locally-compact-space-to-lc-ab-preabelian · definition · reviewed translation
 
 def.locally-compact-space used by prop.lc-ab-preabelian
 

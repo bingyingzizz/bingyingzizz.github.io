@@ -1,4 +1,4 @@
-# dep.tensor-vs-basis-tensor-product-vs · definition · draft translation
+# dep.tensor-vs-basis-tensor-product-vs · definition · reviewed translation
 
 def.tensor-product-vs used by prop.tensor-vs-basis
 

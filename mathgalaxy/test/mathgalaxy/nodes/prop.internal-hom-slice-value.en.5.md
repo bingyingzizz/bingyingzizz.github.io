@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.internal-hom-slice-value)　·　[Chinese page (authoritative)](./prop.internal-hom-slice-value.md)
 
-- [dep.internal-hom-slice-value-free](../proofs/dep.internal-hom-slice-value-free.en.md) · definition (draft)
+- [dep.internal-hom-slice-value-free](../proofs/dep.internal-hom-slice-value-free.en.md) · definition (reviewed)
 
 - [def-link.inthomslice-internal](../proofs/def-link.inthomslice-internal.en.md) · definition (reviewed)
 

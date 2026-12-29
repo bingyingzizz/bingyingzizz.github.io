@@ -1,4 +1,4 @@
-# imp.tensor-universal-property · implication · draft translation
+# imp.tensor-universal-property · implication · reviewed translation
 
 def.tensor-product-vs + prop.tensor-vs-basis + prop.module-tensor-universal + prop.basis-unique-expansion ⇒ thm.tensor-universal-property
 

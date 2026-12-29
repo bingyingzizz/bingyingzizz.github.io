@@ -1,4 +1,4 @@
-# dep.locally-ringed-space-uses-local-ring · definition · draft translation
+# dep.locally-ringed-space-uses-local-ring · definition · reviewed translation
 
 def.local-ring used by def.locally-ringed-space
 

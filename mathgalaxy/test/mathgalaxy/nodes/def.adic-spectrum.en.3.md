@@ -2,6 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.adic-spectrum)　·　[Chinese page (authoritative)](./def.adic-spectrum.md)
 
+- [def-link.huber-spectrum](../proofs/def-link.huber-spectrum.en.md) · definition (draft)
+
 - [dep.q19-rational-basis](../proofs/dep.q19-rational-basis.en.md) · definition (draft)
 
 

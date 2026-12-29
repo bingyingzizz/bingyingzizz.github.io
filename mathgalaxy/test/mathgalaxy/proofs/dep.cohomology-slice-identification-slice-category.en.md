@@ -1,4 +1,4 @@
-# dep.cohomology-slice-identification-slice-category · definition · draft translation
+# dep.cohomology-slice-identification-slice-category · definition · reviewed translation
 
 def.slice-category used by prop.cohomology-slice-identification
 

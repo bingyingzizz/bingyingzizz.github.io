@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [dep.topos-subobject-classifier.elementary-topos](../proofs/dep.topos-subobject-classifier.elementary-topos.en.md) · definition (draft)
 
-- [dep.topos-subobject-classifier.subobject-power](../proofs/dep.topos-subobject-classifier.subobject-power.en.md) · definition (draft)
+- [dep.topos-subobject-classifier.subobject-power](../proofs/dep.topos-subobject-classifier.subobject-power.en.md) · definition (reviewed)
 
 > continued in nodes/prop.topos-subobject-classifier.en.5.md

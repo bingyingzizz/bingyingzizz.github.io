@@ -1,4 +1,4 @@
-# dep.ml14-symmetric-power-module-to-symmetric-algebra-components-universal · definition · draft translation
+# dep.ml14-symmetric-power-module-to-symmetric-algebra-components-universal · definition · reviewed translation
 
 def.symmetric-power-module used by prop.symmetric-algebra-components-universal
 

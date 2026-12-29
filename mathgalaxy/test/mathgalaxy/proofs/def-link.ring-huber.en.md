@@ -1,4 +1,4 @@
-# def-link.ring-huber · definition · draft translation
+# def-link.ring-huber · definition · reviewed translation
 
 def.ring used by def.discrete-huber-pair
 

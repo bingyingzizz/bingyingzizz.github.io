@@ -6,7 +6,7 @@ $$0 \longrightarrow \underline{M'} \xrightarrow{\;\underline{u}\;} \underline{M}
 
 is also exact.
 
-## Notes · **draft**
+## Notes · **reviewed**
 Compact lifting requires only that the image cover the given compact set, not that a continuous section exist. For a locally compact Hausdorff middle term, an open surjection satisfies this condition; see `prop.cond-epi-open-surjective`.
 
 ## Incoming relations and proofs

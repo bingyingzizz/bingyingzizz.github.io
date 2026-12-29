@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.inverse-image-tensor)　·　[Chinese page (authoritative)](./prop.inverse-image-tensor.md)
 
-- [dep.inverse-image-tensor-topos-morphism](../proofs/dep.inverse-image-tensor-topos-morphism.en.md) · definition (draft)
+- [dep.inverse-image-tensor-topos-morphism](../proofs/dep.inverse-image-tensor-topos-morphism.en.md) · definition (reviewed)
 
 - [imp.topos-inverse-tensor](../proofs/imp.topos-inverse-tensor.en.md) · implication (draft)
 

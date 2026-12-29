@@ -1,4 +1,4 @@
-# def-link.module-exterior-power-module · definition · draft translation
+# def-link.module-exterior-power-module · definition · reviewed translation
 
 def.module used by def.exterior-power-module
 

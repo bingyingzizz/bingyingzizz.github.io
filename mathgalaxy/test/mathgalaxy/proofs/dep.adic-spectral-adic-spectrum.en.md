@@ -1,4 +1,4 @@
-# dep.adic-spectral-adic-spectrum · definition · draft translation
+# dep.adic-spectral-adic-spectrum · definition · reviewed translation
 
 def.discrete-adic-rational-open used by prop.adic-spectral
 

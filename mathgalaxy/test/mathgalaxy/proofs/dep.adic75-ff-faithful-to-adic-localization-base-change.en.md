@@ -1,4 +1,4 @@
-# dep.adic75-ff-faithful-to-adic-localization-base-change · definition · draft translation
+# dep.adic75-ff-faithful-to-adic-localization-base-change · definition · reviewed translation
 
 def.ff-faithful used by prop.adic-localization-base-change
 

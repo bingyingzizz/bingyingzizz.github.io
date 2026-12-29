@@ -1,4 +1,4 @@
-# dep.adic75-adic-spectrum-to-adic-rational-forgetful · definition · draft translation
+# dep.adic75-adic-spectrum-to-adic-rational-forgetful · definition · reviewed translation
 
 def.discrete-adic-rational-open used by prop.adic-rational-forgetful
 

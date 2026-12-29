@@ -1,4 +1,4 @@
-# dep.bilinear-tensor · definition · draft translation
+# dep.bilinear-tensor · definition · reviewed translation
 
 def.vs used by def.tensor-product-vs
 

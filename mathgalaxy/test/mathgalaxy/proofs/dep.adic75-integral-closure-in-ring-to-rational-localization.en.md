@@ -1,4 +1,4 @@
-# dep.adic75-integral-closure-in-ring-to-rational-localization · definition · draft translation
+# dep.adic75-integral-closure-in-ring-to-rational-localization · definition · reviewed translation
 
 def.integral-closure-in-ring used by prop.rational-localization
 

@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.isotropic-subspace)　·　[Chinese page (authoritative)](./def.isotropic-subspace.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Every nonzero vector in a totally isotropic subspace for a symmetric form is an isotropic vector. Total isotropy requires the pairing of any two vectors to vanish. For example, in the hyperbolic plane each coordinate axis is totally isotropic, but the entire plane is not.
 
 ## Incoming relations and proofs

@@ -1,4 +1,4 @@
-# dep.ring-localization-for-adic-structure-sheaf · definition · draft translation
+# dep.ring-localization-for-adic-structure-sheaf · definition · reviewed translation
 
 def.ring-localization used by thm.adic-structure-sheaf
 

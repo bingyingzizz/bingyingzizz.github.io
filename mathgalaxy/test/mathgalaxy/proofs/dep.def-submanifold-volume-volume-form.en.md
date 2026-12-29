@@ -1,4 +1,4 @@
-# dep.def-submanifold-volume-volume-form · definition · draft translation
+# dep.def-submanifold-volume-volume-form · definition · reviewed translation
 
 def.volume-form used by def.submanifold-volume
 

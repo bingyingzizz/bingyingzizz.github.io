@@ -1,4 +1,4 @@
-# dep.ml14-algebra-over-ring-to-symmetric-algebra-components-universal · definition · draft translation
+# dep.ml14-algebra-over-ring-to-symmetric-algebra-components-universal · definition · reviewed translation
 
 def.algebra-over-ring used by prop.symmetric-algebra-components-universal
 

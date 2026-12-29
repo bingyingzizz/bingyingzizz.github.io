@@ -1,4 +1,4 @@
-# dep.orddivphi-divides · definition · draft translation
+# dep.orddivphi-divides · definition · reviewed translation
 
 def.divides used by thm.order-divides-phi
 

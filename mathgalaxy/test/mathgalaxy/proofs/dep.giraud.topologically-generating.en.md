@@ -1,4 +1,4 @@
-# dep.giraud.topologically-generating · definition · draft translation
+# dep.giraud.topologically-generating · definition · reviewed translation
 
 def.topologically-generating used by thm.giraud
 

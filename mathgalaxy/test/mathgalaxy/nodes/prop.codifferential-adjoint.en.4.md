@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.97-11-codifferential-adjoint-form-pointwise-inner-product](../proofs/dep.97-11-codifferential-adjoint-form-pointwise-inner-product.en.md) · definition (draft)
 
-- [dep.97-12-codifferential-adjoint-volume-form](../proofs/dep.97-12-codifferential-adjoint-volume-form.en.md) · definition (draft)
+- [dep.97-12-codifferential-adjoint-volume-form](../proofs/dep.97-12-codifferential-adjoint-volume-form.en.md) · definition (reviewed)
 
 - [dep.97-13-codifferential-adjoint-exterior-derivative-manifold](../proofs/dep.97-13-codifferential-adjoint-exterior-derivative-manifold.en.md) · definition (draft)
 

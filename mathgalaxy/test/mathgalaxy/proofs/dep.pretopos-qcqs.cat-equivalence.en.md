@@ -1,4 +1,4 @@
-# dep.pretopos-qcqs.cat-equivalence · definition · draft translation
+# dep.pretopos-qcqs.cat-equivalence · definition · reviewed translation
 
 def.cat-equivalence used by thm.pretopos-qcqs
 

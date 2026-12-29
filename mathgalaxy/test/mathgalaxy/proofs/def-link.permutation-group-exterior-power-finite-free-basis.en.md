@@ -1,4 +1,4 @@
-# def-link.permutation-group-exterior-power-finite-free-basis · definition · draft translation
+# def-link.permutation-group-exterior-power-finite-free-basis · definition · reviewed translation
 
 def.permutation-group used by thm.exterior-power-finite-free-basis
 

@@ -1,4 +1,4 @@
-# dep.characteristic-for-witt-cancellation · definition · draft translation
+# dep.characteristic-for-witt-cancellation · definition · reviewed translation
 
 def.characteristic used by thm.witt-cancellation
 

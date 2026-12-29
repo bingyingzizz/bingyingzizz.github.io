@@ -2,13 +2,13 @@
 English entry · root `../`
 [in graph](../#n=prop.tensor-vs-basis)　·　[Chinese page (authoritative)](./prop.tensor-vs-basis.md)
 
-- [dep.tensor-vs-basis-tensor-product-vs](../proofs/dep.tensor-vs-basis-tensor-product-vs.en.md) · definition (draft)
+- [dep.tensor-vs-basis-tensor-product-vs](../proofs/dep.tensor-vs-basis-tensor-product-vs.en.md) · definition (reviewed)
 
-- [dep.tensor-vs-basis-vs](../proofs/dep.tensor-vs-basis-vs.en.md) · definition (draft)
+- [dep.tensor-vs-basis-vs](../proofs/dep.tensor-vs-basis-vs.en.md) · definition (reviewed)
 
-- [imp.tensor-vs-basis](../proofs/imp.tensor-vs-basis.en.md) · implication (draft)
+- [imp.tensor-vs-basis](../proofs/imp.tensor-vs-basis.en.md) · implication (reviewed)
 
-- [dep.bilinear-form-to-tensor-vs-basis](../proofs/dep.bilinear-form-to-tensor-vs-basis.en.md) · definition (draft)
+- [dep.bilinear-form-to-tensor-vs-basis](../proofs/dep.bilinear-form-to-tensor-vs-basis.en.md) · definition (reviewed)
 
 - [dep.vector-space-to-tensor-vs-basis](../proofs/dep.vector-space-to-tensor-vs-basis.en.md) · definition (draft)
 

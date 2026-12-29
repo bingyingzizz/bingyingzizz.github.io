@@ -1,4 +1,4 @@
-# dep.def-exact-form-form-on-manifold · definition · draft translation
+# dep.def-exact-form-form-on-manifold · definition · reviewed translation
 
 def.form-on-manifold used by def.exact-form
 

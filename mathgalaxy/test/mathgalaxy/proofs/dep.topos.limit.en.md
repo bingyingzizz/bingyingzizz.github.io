@@ -1,4 +1,4 @@
-# dep.topos.limit · definition · draft translation
+# dep.topos.limit · definition · reviewed translation
 
 def.limit used by def.topos
 

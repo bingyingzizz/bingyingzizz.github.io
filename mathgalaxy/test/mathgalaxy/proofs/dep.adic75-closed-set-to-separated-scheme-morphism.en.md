@@ -1,4 +1,4 @@
-# dep.adic75-closed-set-to-separated-scheme-morphism · definition · draft translation
+# dep.adic75-closed-set-to-separated-scheme-morphism · definition · reviewed translation
 
 def.closed-set used by def.closed-immersion
 

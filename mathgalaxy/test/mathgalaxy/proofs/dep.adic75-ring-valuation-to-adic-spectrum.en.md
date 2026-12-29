@@ -1,4 +1,4 @@
-# dep.adic75-ring-valuation-to-adic-spectrum · definition · draft translation
+# dep.adic75-ring-valuation-to-adic-spectrum · definition · reviewed translation
 
 def.ring-valuation used by def.adic-spectrum
 

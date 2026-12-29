@@ -1,4 +1,4 @@
-# def-link.exterior-power-module-exterior-power-direct-sum · definition · draft translation
+# def-link.exterior-power-module-exterior-power-direct-sum · definition · reviewed translation
 
 def.exterior-power-module used by thm.exterior-power-direct-sum
 

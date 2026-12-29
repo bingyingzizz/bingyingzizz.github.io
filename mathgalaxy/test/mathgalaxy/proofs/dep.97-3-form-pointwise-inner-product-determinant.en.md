@@ -1,4 +1,4 @@
-# dep.97-3-form-pointwise-inner-product-determinant · definition · draft translation
+# dep.97-3-form-pointwise-inner-product-determinant · definition · reviewed translation
 
 def.determinant used by def.form-pointwise-inner-product
 

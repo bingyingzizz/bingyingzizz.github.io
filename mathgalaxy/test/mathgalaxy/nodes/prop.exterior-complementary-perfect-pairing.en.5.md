@@ -6,6 +6,6 @@ English entry · root `../`
 
 - [dep.q06.algebraic-pairing-exterior](../proofs/dep.q06.algebraic-pairing-exterior.en.md) · definition (draft)
 
-- [def-link.exterior-power-module-exterior-complementary-perfect-pairing](../proofs/def-link.exterior-power-module-exterior-complementary-perfect-pairing.en.md) · definition (draft)
+- [def-link.exterior-power-module-exterior-complementary-perfect-pairing](../proofs/def-link.exterior-power-module-exterior-complementary-perfect-pairing.en.md) · definition (reviewed)
 
 > continued in nodes/prop.exterior-complementary-perfect-pairing.en.6.md

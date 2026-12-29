@@ -9,6 +9,6 @@ Let $V$ be a finite-dimensional vector space with a symmetric or alternating bil
 
 - [dep.ml14-form-isometry-to-form-splitting](../proofs/dep.ml14-form-isometry-to-form-splitting.en.md) · definition (draft)
 
-- [dep.alternating-form-for-form-splitting](../proofs/dep.alternating-form-for-form-splitting.en.md) · definition (draft)
+- [dep.alternating-form-for-form-splitting](../proofs/dep.alternating-form-for-form-splitting.en.md) · definition (reviewed)
 
 > continued in nodes/prop.form-splitting.en.3.md

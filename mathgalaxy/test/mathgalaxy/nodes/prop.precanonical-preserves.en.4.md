@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.precanonical-preserves)　·　[Chinese page (authoritative)](./prop.precanonical-preserves.md)
 
-- [imp.precanonical-preserves](../proofs/imp.precanonical-preserves.en.md) · implication (draft)
+- [imp.precanonical-preserves](../proofs/imp.precanonical-preserves.en.md) · implication (reviewed)
 
 - [def-dep.precanonical-preserves](../proofs/def-dep.precanonical-preserves.en.md) · definition (reviewed)
 

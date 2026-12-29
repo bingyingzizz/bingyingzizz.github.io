@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [def-link.ring-exterior-power-module](../proofs/def-link.ring-exterior-power-module.en.md) · definition (draft)
 
-- [def-link.module-exterior-power-module](../proofs/def-link.module-exterior-power-module.en.md) · definition (draft)
+- [def-link.module-exterior-power-module](../proofs/def-link.module-exterior-power-module.en.md) · definition (reviewed)
 
 > continued in nodes/def.exterior-power-module.en.5.md

@@ -1,4 +1,4 @@
-# dep.ml-linear-bilinear · definition · draft translation
+# dep.ml-linear-bilinear · definition · reviewed translation
 
 def.linear-map used by def.bilinear-form
 

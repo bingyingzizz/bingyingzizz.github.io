@@ -1,4 +1,4 @@
-# dep.adic75-ring-valuation-to-adic-structure-sheaf · definition · draft translation
+# dep.adic75-ring-valuation-to-adic-structure-sheaf · definition · reviewed translation
 
 def.ring-valuation used by thm.adic-structure-sheaf
 

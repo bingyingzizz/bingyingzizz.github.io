@@ -1,4 +1,4 @@
-# dep.etale-morphism-uses-scheme · definition · draft translation
+# dep.etale-morphism-uses-scheme · definition · reviewed translation
 
 def.scheme used by def.etale-morphism
 

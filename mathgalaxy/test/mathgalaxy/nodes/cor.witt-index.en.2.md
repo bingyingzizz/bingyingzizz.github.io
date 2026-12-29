@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=cor.witt-index)　·　[Chinese page (authoritative)](./cor.witt-index.md)
 
-- [dep.isotropic-subspace-for-witt-index](../proofs/dep.isotropic-subspace-for-witt-index.en.md) · definition (draft)
+- [dep.isotropic-subspace-for-witt-index](../proofs/dep.isotropic-subspace-for-witt-index.en.md) · definition (reviewed)
 
 - [dep.hyperbolic-plane-for-witt-index](../proofs/dep.hyperbolic-plane-for-witt-index.en.md) · definition (draft)
 

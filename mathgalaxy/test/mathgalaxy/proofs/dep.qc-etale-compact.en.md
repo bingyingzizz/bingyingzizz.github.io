@@ -1,4 +1,4 @@
-# dep.qc-etale-compact · definition · draft translation
+# dep.qc-etale-compact · definition · reviewed translation
 
 def.compact used by prop.qc-sheaf-etale
 

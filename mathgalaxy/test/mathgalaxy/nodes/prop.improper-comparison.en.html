@@ -61,6 +61,7 @@
 
   
   <section class="sec statement"><h2>Statement</h2><p>Let <span class="mx">$f$</span> be <a class="pn-xlink" data-xlink="def.riemann-integrable" href="def.riemann-integrable.en.html" title="Riemann Integrable">Riemann integrable</a> on each <a class="pn-xlink" data-xlink="def.interval" href="def.interval.en.html" title="interval">closed interval</a> avoiding improper endpoints. With multiple improper endpoints, split the interval and test each separately.</p><ul><li><strong>Comparison test:</strong> suppose <span class="mx">$g$</span> is also integrable on these closed intervals and <span class="mx">$|f(x)| \le g(x)$</span> holds near each improper endpoint. If <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.en.html" title="Improper Integral"><span class="mx">$\int g$</span></a> converges, then <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.en.html" title="Improper Integral"><span class="mx">$\int f$</span></a> converges.</li><li><strong>Absolute convergence:</strong> if <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.en.html" title="Improper Integral"><span class="mx">$\int |f|$</span></a> converges, then <span class="mx">$\int f$</span> converges.</li><li><strong>Nonnegative case:</strong> if <span class="mx">$f\ge0$</span>, then <span class="mx">$\int f$</span> converges if and only if the <a class="pn-xlink" data-xlink="def.bound" href="def.bound.en.html" title="least upper bound">supremum</a> of all truncated integrals is finite.</li></ul></section>
+  
   <section class="sec notes"><h2>Notes</h2><p>Absolute convergence is sufficient but not necessary. For example <a class="pn-xlink" data-xlink="def.improper-integral" href="def.improper-integral.en.html" title="Improper Integral"><span class="mx">$\int_1^{+\infty} \frac{\sin x}{x}\,\mathrm{d}x$</span></a> converges but not absolutely.</p><p>In the nonnegative case, the truncated integrals increase monotonically as the integration interval expands; the function itself need not be monotone.</p><p>When the function changes sign, bounded truncated integrals need not converge. For example <span class="mx">$\int_0^R\cos x\,\mathrm{d}x=\sin R$</span> oscillates as <span class="mx">$R$</span> increases. This can occur even when the integral over every <a class="pn-xlink" data-xlink="def.int" href="def.int.en.html" title="integers">integer</a> interval <span class="mx">$[n,n+1]$</span> is zero. Take <span class="mx">$f(x)=\cos(2\pi x)$</span>, for which the truncated integral is <span class="mx">$\sin(2\pi R)/(2\pi)$</span>; checking only integer cutoffs misses oscillations within the intervals.</p></section>
 
 
@@ -81,7 +82,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>MathGalaxy · content v1.0.0 · snapshot <code>7a77081157</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>098d51f265</code> · English text is a draft translation; the Chinese text is authoritative</p>
   <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
      <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
 </footer>

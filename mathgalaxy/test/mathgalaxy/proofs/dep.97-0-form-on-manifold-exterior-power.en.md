@@ -1,4 +1,4 @@
-# dep.97-0-form-on-manifold-exterior-power · definition · draft translation
+# dep.97-0-form-on-manifold-exterior-power · definition · reviewed translation
 
 def.exterior-power used by def.form-on-manifold
 

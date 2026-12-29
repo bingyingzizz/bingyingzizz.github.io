@@ -1,4 +1,4 @@
-# imp.sylvester-law-inertia · implication · draft translation
+# imp.sylvester-law-inertia · implication · reviewed translation
 
 def.inertia-index + prop.form-splitting + prop.form-coordinates + thm.nth-root ⇒ thm.sylvester-law-inertia
 

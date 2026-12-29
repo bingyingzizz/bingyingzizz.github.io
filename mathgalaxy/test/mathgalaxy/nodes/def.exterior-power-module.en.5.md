@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.tensor-module-exterior-power-module](../proofs/def-link.tensor-module-exterior-power-module.en.md) · definition (draft)
 
-- [def-link.quotient-module-exterior-power-module](../proofs/def-link.quotient-module-exterior-power-module.en.md) · definition (draft)
+- [def-link.quotient-module-exterior-power-module](../proofs/def-link.quotient-module-exterior-power-module.en.md) · definition (reviewed)
 
 - [def-link.submodule-exterior-power-module](../proofs/def-link.submodule-exterior-power-module.en.md) · definition (draft)
 

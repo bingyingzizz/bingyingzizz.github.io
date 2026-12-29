@@ -1,4 +1,4 @@
-# dep.adic75-adjoint-to-adic-localization-base-change · definition · draft translation
+# dep.adic75-adjoint-to-adic-localization-base-change · definition · reviewed translation
 
 def.adjoint used by prop.adic-localization-base-change
 

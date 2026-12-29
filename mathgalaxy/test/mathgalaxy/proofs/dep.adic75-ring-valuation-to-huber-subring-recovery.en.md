@@ -1,4 +1,4 @@
-# dep.adic75-ring-valuation-to-huber-subring-recovery · definition · draft translation
+# dep.adic75-ring-valuation-to-huber-subring-recovery · definition · reviewed translation
 
 def.ring-valuation used by prop.huber-subring-recovery
 

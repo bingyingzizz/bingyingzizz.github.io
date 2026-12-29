@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [def-link.pid-p-adic-integer-ideals](../proofs/def-link.pid-p-adic-integer-ideals.en.md) · definition (draft)
 
-- [def-link.maximal-ideal-p-adic-integer-ideals](../proofs/def-link.maximal-ideal-p-adic-integer-ideals.en.md) · definition (draft)
+- [def-link.maximal-ideal-p-adic-integer-ideals](../proofs/def-link.maximal-ideal-p-adic-integer-ideals.en.md) · definition (reviewed)
 
 - [imp.p-adic-integer-ideals](../proofs/imp.p-adic-integer-ideals.en.md) · implication (draft)
 

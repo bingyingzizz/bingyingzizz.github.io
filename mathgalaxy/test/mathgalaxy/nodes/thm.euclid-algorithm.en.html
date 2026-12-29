@@ -61,6 +61,7 @@
 
   
   <section class="sec statement"><h2>Statement</h2><p>Let <span class="mx">$a, b \in \mathbb{Z}$</span> be not both zero. First take absolute values (<span class="mx">$a, b$</span> may be negative); if <span class="mx">$b = 0$</span>, return <span class="mx">$|a|$</span> directly; otherwise put <span class="mx">$r_{-1} = |a|$</span> and <span class="mx">$r_{0} = |b|$</span>, and perform the division with remainder repeatedly</p><div class="mx mx-d">$$r_{i-1} = q_{i}\, r_{i} + r_{i+1}, \qquad 0 \le r_{i+1} &lt; r_{i} .$$</div><p>The remainders decrease strictly, so there is an <span class="mx">$n$</span> with <span class="mx">$r_{n+1} = 0$</span>; then <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.en.html" title="greatest common divisor"><span class="mx">$r_{n} = \gcd(a, b)$</span></a>, and this <span class="mx">$r_{n}$</span> can be written as <span class="mx">$u a + v b$</span> with <span class="mx">$u, v \in \mathbb{Z}$</span>: back-substitute the remainders step by step.</p></section>
+  
   <section class="sec notes"><h2>Notes</h2><p>The algorithm establishes the existence of the maximum in <a class="pn-xlink" data-xlink="def.gcd" href="def.gcd.en.html" title="greatest common divisor">greatest common divisor</a> and supplies the coefficients in <a class="pn-xlink" data-xlink="thm.bezout" href="thm.bezout.en.html" title="Bézout identity">Bézout identity</a> simultaneously. Whenever the corresponding remainders still exist after two steps, <span class="mx">$r_{i+2}&lt;r_i/2$</span>. When <span class="mx">$r_{i+1}\le r_i/2$</span>, use strict decrease; otherwise the next quotient is <span class="mx">$1$</span>, with remainder <span class="mx">$r_i-r_{i+1}&lt;r_i/2$</span>.</p></section>
 
 
@@ -81,7 +82,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>MathGalaxy · content v1.0.0 · snapshot <code>7a77081157</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>098d51f265</code> · English text is a draft translation; the Chinese text is authoritative</p>
   <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
      <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
 </footer>

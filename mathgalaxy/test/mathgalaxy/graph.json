@@ -6,7 +6,7 @@
   "license": "CC-BY-4.0",
   "licenseCode": "MIT",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "generated": "2026-12-29T08:39:55.969Z",
+  "generated": "2026-12-29T11:18:35.294Z",
   "counts": {
    "regions": 15,
    "clusters": 115,
@@ -21356,8 +21356,8 @@
    ],
    "label_en": "continuous",
    "title_en": "continuous",
-   "statement_en": "Let $f:\\mathbb R\\to\\mathbb R$, both spaces with their usual topologies. The following are equivalent.\n\n1. For each open set $V\\subseteq\\mathbb R$, its preimage $f^{-1}(V)$ is open.\n2. For every $x_0\\in\\mathbb R$ and every $\\varepsilon>0$ there exists $\\delta>0$ such that for all $x\\in\\mathbb R$,\n$$|x-x_0|<\\delta\\ \\Longrightarrow\\ |f(x)-f(x_0)|<\\varepsilon.$$\n\nThe first says $f$ is a continuous map. Restricting the second to one fixed $x_0$ gives the criterion for continuity of $f$ at that point.",
-   "notes_en": "Here $\\delta$ may depend on both $x_0$ and $\\varepsilon$. If for each $\\varepsilon$ a single $\\delta$ can be chosen that works for all $x_0$, one obtains uniform continuity.",
+   "statement_en": "Let $A\\subseteq\\mathbb R$ and $f:A\\to\\mathbb R$. Equip $A$ with the subspace topology of the usual topology and the codomain with its usual topology. The following are equivalent.\n\n1. For each open set $V\\subseteq\\mathbb R$, its preimage $f^{-1}(V)$ is open in $A$, that is, it equals $A\\cap U$ for some open set $U\\subseteq\\mathbb R$.\n2. For every $x_0\\in A$ and every $\\varepsilon>0$ there exists $\\delta>0$ such that for all $x\\in A$,\n$$|x-x_0|<\\delta\\ \\Longrightarrow\\ |f(x)-f(x_0)|<\\varepsilon.$$\n\nThe first says that $f$ is a continuous map. Restricting the second to one fixed $x_0\\in A$ gives, for $f$, the criterion for continuity at that point.",
+   "notes_en": "Only points of the domain $A$ are quantified over; $A$ need not be open. When $A$ is a closed interval, the condition at either endpoint involves only the corresponding side within the interval. If $x_0$ is isolated in $A$, every function is continuous at that point. The unique function on the empty domain is continuous, and its pointwise condition holds vacuously.\n\nHere $\\delta$ may depend on both $x_0$ and $\\varepsilon$. If for each $\\varepsilon$ all $x_0\\in A$ admit one common choice of $\\delta$, one obtains uniform continuity.",
    "translations": {
     "en": {
      "status": "draft",
@@ -21378,8 +21378,8 @@
      },
      "staleFields": [],
      "basedOn": {
-      "statement": "v1.0.0#86a4c6d7",
-      "notes": "v1.0.0#cf2cf374"
+      "statement": "v1.0.0#b3e1f1db",
+      "notes": "v1.0.0#d99d52d4"
      }
     }
    },
@@ -21397,8 +21397,8 @@
     "ε-δ",
     "度量空间"
    ],
-   "statement": "设 $f:\\mathbb R\\to\\mathbb R$，两端均取通常拓扑。以下两条等价。\n\n1. 对每个开集 $V\\subseteq\\mathbb R$，原像 $f^{-1}(V)$ 都是开集。\n2. 对每个 $x_0\\in\\mathbb R$ 和每个 $\\varepsilon>0$，存在 $\\delta>0$，使对所有 $x\\in\\mathbb R$ 都有\n$$|x-x_0|<\\delta\\ \\Longrightarrow\\ |f(x)-f(x_0)|<\\varepsilon.$$\n\n第一条说 $f$ 是连续映射。第二条中若只考察一个固定的 $x_0$，就得到 $f$ 在该点连续的判据。",
-   "notes": "这里允许 $\\delta$ 同时依赖于 $x_0$ 和 $\\varepsilon$。若对每个 $\\varepsilon$ 都能选到适用于所有 $x_0$ 的同一个 $\\delta$，就得到一致连续。",
+   "statement": "设 $A\\subseteq\\mathbb R$，$f:A\\to\\mathbb R$，$A$ 取通常拓扑的子空间拓扑，值域取通常拓扑。以下两条等价。\n\n1. 对每个开集 $V\\subseteq\\mathbb R$，原像 $f^{-1}(V)$ 在 $A$ 中是开集，即等于 $A\\cap U$，其中 $U\\subseteq\\mathbb R$ 是开集。\n2. 对每个 $x_0\\in A$ 和每个 $\\varepsilon>0$，存在 $\\delta>0$，使对所有 $x\\in A$ 都有\n$$|x-x_0|<\\delta\\ \\Longrightarrow\\ |f(x)-f(x_0)|<\\varepsilon.$$\n\n第一条说 $f$ 是连续映射。第二条中若只考察一个固定的 $x_0\\in A$，就得到 $f$ 在该点连续的判据。",
+   "notes": "这里只量化定义域 $A$ 内的点，不要求 $A$ 是开集。若 $A$ 是闭区间，端点处的条件只涉及区间内部相应一侧；若 $x_0$ 是 $A$ 的孤立点，则任意函数都在该点连续。空定义域上的唯一函数连续，逐点条件也真空成立。\n\n这里允许 $\\delta$ 同时依赖于 $x_0$ 和 $\\varepsilon$。若对每个 $\\varepsilon$ 都能选到适用于所有 $x_0\\in A$ 的同一个 $\\delta$，就得到一致连续。",
    "refs": [
     "Rudin, Principles of Mathematical Analysis, Ch. 4"
    ]
@@ -38288,7 +38288,7 @@
    "statement_en": "In a pretopos, declare a finite family to be covering if the coproduct map $\\coprod_i X_i\\to X$ is an epimorphism. The resulting covering families $(X_i\\to X)_i$ define a pretopology.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -38298,7 +38298,7 @@
       "statement"
      ],
      "fieldStatus": {
-      "statement": "draft",
+      "statement": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -38473,7 +38473,7 @@
    "statement_en": "In a Grothendieck topos $\\mathcal T$, any two objects $X,Y$ admit an exponential object $Y^X$, meaning there is a natural bijection $\\operatorname{Hom}(Z,Y^X)\\cong\\operatorname{Hom}(Z\\times X,Y)$.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -38483,7 +38483,7 @@
       "statement"
      ],
      "fieldStatus": {
-      "statement": "draft",
+      "statement": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -38520,7 +38520,7 @@
    "statement_en": "In a topos, quasi-separated objects are closed under subobjects, small coproducts, and small filtered colimits whose transition maps are all monomorphisms.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -38530,7 +38530,7 @@
       "statement"
      ],
      "fieldStatus": {
-      "statement": "draft",
+      "statement": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -38922,7 +38922,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -39255,7 +39255,7 @@
    "notes_en": "For condensed sets, quasi-compactness corresponds to admitting an epimorphism from an object represented by a compact Hausdorff space. Representability of the object itself by a compact Hausdorff space additionally requires quasi-separatedness. With the same bound on test objects, see `thm.qcqs-chaus-equiv`.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -39267,8 +39267,8 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "draft",
-      "notes": "draft",
+      "statement": "reviewed",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -39367,7 +39367,7 @@
    "notes_en": "Quasi-compactness is imposed on the two test objects and their fiber product, not necessarily on the target itself. For subobjects, coproducts, and filtered unions, see `prop.quasi-separated-closure`.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -39380,7 +39380,7 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -39481,7 +39481,7 @@
    "notes_en": "A continuous map $\\varphi:X\\to Y$ induces a geometric morphism $\\mathbf{Sh}(X)\\to\\mathbf{Sh}(Y)$ in the same direction; see `prop.lex-continuous-topos-morphism`. The direct image $\\varphi_*$ is covariant in this direction, while the inverse image $\\varphi^*$ goes in the opposite direction, and $\\varphi^*\\dashv\\varphi_*$.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -39494,7 +39494,7 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -40047,7 +40047,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -49690,7 +49690,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -49840,7 +49840,7 @@
    "notes_en": "Compact lifting requires only that the image cover the given compact set, not that a continuous section exist. For a locally compact Hausdorff middle term, an open surjection satisfies this condition; see `prop.cond-epi-open-surjective`.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -49852,8 +49852,8 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "draft",
-      "notes": "draft",
+      "statement": "reviewed",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -54536,7 +54536,7 @@
    "notes_en": "The right adjoint to precomposition on presheaves is given by `thm.induced-topos-morphism`. The criterion tests the values of the right adjoint itself. Further sheafification would turn every presheaf into a sheaf and thus destroy the force of the criterion. For testing cocontinuity by covering sieves and the resulting geometric morphism, see `prop.cocontinuous-covering-lifting`.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -54549,7 +54549,7 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -60442,7 +60442,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -60538,7 +60538,7 @@
    "notes_en": "The probe convention is that of `def.compact-open-topology`. For non-Hausdorff domains these probes cannot indiscriminately be replaced by arbitrary compact subsets. The proof uses only compactness and normality of the probe source.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -60550,8 +60550,8 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "draft",
-      "notes": "draft",
+      "statement": "reviewed",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -67434,7 +67434,7 @@
    "notes_en": "The first formula sends the internal Hom in the source topos to the target topos by direct image. Both tensor factors in the second formula originate in the target topos, so their inverse images can be taken separately.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -67447,7 +67447,7 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -69933,7 +69933,7 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "draft",
+      "statement": "reviewed",
       "notes": "draft",
       "name": "derived"
      },
@@ -70083,7 +70083,7 @@
    "notes_en": "Compactness here means that every open cover has a finite subcover. No Hausdorff assumption is imposed.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -70095,7 +70095,7 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "draft",
+      "statement": "reviewed",
       "notes": "reviewed",
       "name": "derived"
      },
@@ -87591,7 +87591,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -87650,7 +87650,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -87704,7 +87704,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -88400,7 +88400,7 @@
    "notes_en": "Set $V^{\\otimes 0}=K$ and $V^{\\otimes 1}=V$, and define higher tensor powers recursively by $V^{\\otimes(k+1)}=V^{\\otimes k}\\otimes_K V$. For bilinearity of the pure tensor map and the dimension formula see `prop.tensor-vs-basis`. When the coefficient ring is a field, this model, the quotient-group model of `def.tensor-module`, and the models arising from different choices of bases are all identified by `thm.tensor-universal-property`.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -88412,8 +88412,8 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "draft",
-      "notes": "draft",
+      "statement": "reviewed",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -88455,7 +88455,7 @@
    "notes_en": "Separate linearity and linearity on the direct product space are different conditions. For example, the projection $K\\times K\\to K$ given by $(x,y)\\mapsto x$ is linear on the direct product, but fixing $x=1$ gives the constant $1$, which violates bilinearity.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -88468,7 +88468,7 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -88523,7 +88523,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -97584,7 +97584,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -142109,7 +142109,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -142148,7 +142148,7 @@
    "notes_en": "The underlying space of the orthogonal direct sum $V\\perp W$ is the external direct sum $V\\oplus W$ of vector spaces, with pairing $\\beta(x,x^\\prime)+\\gamma(y,y^\\prime)$. For positive definite real symmetric forms, an isometric isomorphism is exactly a linear isomorphism preserving the inner product. Over general fields no vector length need be defined.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -142160,8 +142160,8 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "draft",
-      "notes": "draft",
+      "statement": "reviewed",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -142249,7 +142249,7 @@
    "statement_en": "Let $V$ be a finite-dimensional nondegenerate symmetric bilinear space over a field of characteristic different from two. Then $V\\cong H^{\\perp r}\\perp D$, where $H$ is a hyperbolic plane, $H^{\\perp r}$ denotes the orthogonal direct sum of $r$ hyperbolic planes, and $D$ is anisotropic. The integer $r\\ge0$ and the isometry class of $D$ are unique.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -142259,7 +142259,7 @@
       "statement"
      ],
      "fieldStatus": {
-      "statement": "draft",
+      "statement": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -142393,7 +142393,7 @@
    "statement_en": "Let $v_1,\\ldots,v_k$ be vectors in a real or complex inner product space, with $k\\ge1$. The Gram matrix of $v_1,\\ldots,v_k$, denoted $G$, is a positive semidefinite Hermitian matrix. It is positive definite if and only if the vectors are linearly independent.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -142403,7 +142403,7 @@
       "statement"
      ],
      "fieldStatus": {
-      "statement": "draft",
+      "statement": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -142722,7 +142722,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -142767,7 +142767,7 @@
    "notes_en": "Every nonzero vector in a totally isotropic subspace for a symmetric form is an isotropic vector. Total isotropy requires the pairing of any two vectors to vanish. For example, in the hyperbolic plane each coordinate axis is totally isotropic, but the entire plane is not.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -142780,7 +142780,7 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -143099,7 +143099,7 @@
    "notes_en": "First extend on a subspace of one lower dimension, then adjust only the orthogonal complement of its image. In adjusting the last direction, the vectors already matched are fixed.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -143112,7 +143112,7 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -144721,7 +144721,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -144776,7 +144776,7 @@
      ],
      "fieldStatus": {
       "statement": "draft",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -144883,7 +144883,7 @@
       "notes"
      ],
      "fieldStatus": {
-      "statement": "draft",
+      "statement": "reviewed",
       "notes": "draft",
       "name": "derived"
      },
@@ -182474,7 +182474,7 @@
    "notes_en": "A perfect pairing here is understood algebraically: both induced homomorphisms are isomorphisms. It is distinct from the pairing that determines norms on both sides for normed spaces in `def.perfect-pairing`. Choosing a generator of the top exterior power makes it possible to express this in terms of isomorphisms with the respective algebraic duals.",
    "translations": {
     "en": {
-     "status": "draft",
+     "status": "reviewed",
      "version": "v1.0.0",
      "fields": [
       "statement",
@@ -182487,7 +182487,7 @@
      ],
      "fieldStatus": {
       "statement": "reviewed",
-      "notes": "draft",
+      "notes": "reviewed",
       "name": "derived"
      },
      "staleFields": [],
@@ -212364,9 +212364,9 @@
       "basedOn": "v1.0.0#7175719d"
      },
      "proof": {
-      "en": "By `def.real-metric-space` the usual topology on both sides is induced by $d(x,y)=|x-y|$. Fix $x_0$ and substitute in `def.metric-continuity` the expressions\n$$d(x,x_0)=|x-x_0|,\\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$\nto obtain the stated $\\varepsilon$-$\\delta$ condition. This characterizes only continuity of $f$ at $x_0$.\n\nLet $x_0$ run over $\\mathbb R$. By `prop.metric-continuity-equiv` the above condition holds at every point if and only if the preimage of every open set is open. This is precisely continuity in `def.continuous-map`.",
+      "en": "If $A=\\emptyset$, every open set has preimage $\\emptyset$, and the pointwise condition has no points to check. Both statements are true. Henceforth suppose $A\\ne\\emptyset$.\n\nBy `def.real-metric-space`, the usual topology of the real numbers is induced by $d(x,y)=|x-y|$. Restrict this metric to $A\\times A$; by `prop.metric-subspace-topology`, the restricted metric induces exactly the subspace topology on $A$. Fix $x_0\\in A$ and substitute in `def.metric-continuity`\n$$d(x,x_0)=|x-x_0|,\\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$\nwhere $x$ ranges only over $A$. This yields the pointwise condition in the second statement; for $f$, it characterizes only continuity at $x_0$.\n\nLet $x_0$ range over $A$. By `prop.metric-continuity-equiv`, this condition holds at every point if and only if the preimage of every open set in the codomain is open in the domain $A$. This is precisely continuity in `def.continuous-map`. No extension beyond $A$ at an endpoint is required.",
       "status": "draft",
-      "basedOn": "v1.0.0#9423826d"
+      "basedOn": "v1.0.0#ec5f4ba1"
      },
      "note": null,
      "proofs": [],
@@ -212377,11 +212377,12 @@
     "prop.metric-continuity-equiv",
     "def.real-metric-space",
     "def.metric-continuity",
-    "def.continuous-map"
+    "def.continuous-map",
+    "prop.metric-subspace-topology"
    ],
    "target": "def.continuous",
    "title": "在定义域和值域中代入实数的通常距离",
-   "proof": "由 `def.real-metric-space`，两端的通常拓扑均由 $d(x,y)=|x-y|$ 诱导。固定 $x_0$，在 `def.metric-continuity` 中分别代入\n$$d(x,x_0)=|x-x_0|,\\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$\n便得到所列的 $\\varepsilon$-$\\delta$ 条件。此时只刻画了 $f$ 在 $x_0$ 处的连续性。\n\n令 $x_0$ 遍历 $\\mathbb R$。由 `prop.metric-continuity-equiv`，上述条件在每一点成立，当且仅当每个开集的原像都是开集。后者正是 `def.continuous-map` 中的连续性。",
+   "proof": "若 $A=\\emptyset$，所有开集的原像均为 $\\emptyset$，逐点条件没有需要检查的点，两条均成立。以下令 $A\\ne\\emptyset$。\n\n由 `def.real-metric-space`，实数的通常拓扑由 $d(x,y)=|x-y|$ 诱导。把该距离限制到 $A\\times A$；由 `prop.metric-subspace-topology`，此限制距离诱导的拓扑恰为 $A$ 的子空间拓扑。固定 $x_0\\in A$，在 `def.metric-continuity` 中分别代入\n$$d(x,x_0)=|x-x_0|,\\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$\n其中 $x$ 只遍历 $A$，便得到第二条的逐点条件。此时只刻画了 $f$ 在 $x_0$ 处的连续性。\n\n令 $x_0$ 遍历 $A$。由 `prop.metric-continuity-equiv`，上述条件在每一点成立，当且仅当每个值域开集的原像在定义域 $A$ 中开。后者正是 `def.continuous-map` 中的连续性。因而无需在端点向 $A$ 外延拓。",
    "note": ""
   },
   {
@@ -212477,17 +212478,17 @@
      "title": null,
      "proof": null,
      "note": {
-      "en": "The first condition characterizes continuity on the real line through preimages of open sets; the second requires the corresponding error condition at every point.",
-      "status": "reviewed",
-      "basedOn": "v1.0.0#c999514f"
+      "en": "The first condition characterizes continuity by requiring that preimages of open sets in the codomain be open in the subspace topology of the domain; the second requires the corresponding error condition at every point of the domain.",
+      "status": "draft",
+      "basedOn": "v1.0.0#cc1e7c27"
      },
      "proofs": [],
-     "status": "reviewed"
+     "status": "draft"
     }
    },
    "definition": "def.continuous-map",
    "usedBy": "def.continuous",
-   "note": "第一条用开集的原像刻画整个实轴上的连续性，第二条要求每一点都满足相应的误差条件。"
+   "note": "第一条用值域开集的原像在定义域的子空间拓扑中开来刻画连续性，第二条要求定义域内每一点都满足相应的误差条件。"
   },
   {
    "id": "def-link.stolz-seq",
@@ -232454,11 +232455,11 @@
      "proof": null,
      "note": {
       "en": "Precanonical covers must be finite and jointly epimorphic.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#02378fe3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.precanonical-topology",
@@ -232475,11 +232476,11 @@
      "proof": null,
      "note": {
       "en": "Verify the isomorphism, pullback, and transitivity axioms in turn.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b5bc5d0e"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.pretopology",
@@ -232494,7 +232495,7 @@
     "en": {
      "title": {
       "en": "Using stability of coproducts and epimorphisms under pullback",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a103a8e5"
      },
      "proof": {
@@ -232614,7 +232615,7 @@
     "en": {
      "title": {
       "en": "Quotienting by the kernel pair and comparing factorizations via that pair",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#3884eb38"
      },
      "proof": {
@@ -232763,7 +232764,7 @@
     "en": {
      "title": {
       "en": "Combining representability of canonical sheaves, the comparison lemma, and left exact reflection",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ce472f61"
      },
      "proof": {
@@ -233017,7 +233018,7 @@
     "en": {
      "title": {
       "en": "Checking both identities using the universal properties of coproducts and coequalizers",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#91206aca"
      },
      "proof": {
@@ -233118,7 +233119,7 @@
     "en": {
      "title": {
       "en": "Composing the Kan extension and sheafification adjunctions",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#348dc8aa"
      },
      "proof": {
@@ -233150,7 +233151,7 @@
     "en": {
      "title": {
       "en": "Expressing pointwise Kan extension as filtered colimits",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#db65ef94"
      },
      "proof": {
@@ -233185,7 +233186,7 @@
     "en": {
      "title": {
       "en": "Transferring the sheaf condition along the adjunction between precomposition and right Kan extension",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#96de6444"
      },
      "proof": {
@@ -233411,11 +233412,11 @@
      "proof": null,
      "note": {
       "en": "Subcanonicity means that every covering sieve is a canonical covering sieve.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#fa9515c3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.canonical-topology",
@@ -233453,11 +233454,11 @@
      "proof": null,
      "note": {
       "en": "The conclusion is that representable presheaves satisfy the sheaf condition.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a09041ab"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.sheaf",
@@ -233516,11 +233517,11 @@
      "proof": null,
      "note": {
       "en": "Part 1 asserts that every morphism both monic and epic is an isomorphism.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0622ca18"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.balanced-category",
@@ -233600,11 +233601,11 @@
      "proof": null,
      "note": {
       "en": "All finite limits are required to exist.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a6f9dd6d"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.limit",
@@ -233705,11 +233706,11 @@
      "proof": null,
      "note": {
       "en": "The constructed sheaf represents the subobject functor, i.e. is the power object of the terminal object.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ce3d0f17"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.subobject-classifier",
@@ -233852,11 +233853,11 @@
      "proof": null,
      "note": {
       "en": "Closed sieves are defined by whether pullback sieves cover.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8c8c6750"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.grothendieck-topology",
@@ -233873,11 +233874,11 @@
      "proof": null,
      "note": {
       "en": "Continuity ensures that precomposition of a sheaf is a sheaf, yielding the direct image functor.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b568038d"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.continuous-functor",
@@ -233915,11 +233916,11 @@
      "proof": null,
      "note": {
       "en": "The inverse-image formula first takes left Kan extension and then sheafification.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b77d2169"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.kan-extension",
@@ -233936,11 +233937,11 @@
      "proof": null,
      "note": {
       "en": "Continuity of the functor ensures that direct images are sheaves.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6fea8334"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.continuous-functor",
@@ -233957,11 +233958,11 @@
      "proof": null,
      "note": {
       "en": "One conclusion is that the functor defines a morphism of sites.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1a52a1fb"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.morphism-of-sites",
@@ -233999,11 +234000,11 @@
      "proof": null,
      "note": {
       "en": "What must be proved is left exactness of the sheaf inverse image.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ed137624"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exact-functor",
@@ -234041,11 +234042,11 @@
      "proof": null,
      "note": {
       "en": "The proposition characterizes when a functor is cocontinuous.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1f3f5e40"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.cocontinuous-functor",
@@ -234062,11 +234063,11 @@
      "proof": null,
      "note": {
       "en": "The criterion is expressed using covering sieves on the two sites.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a0f9ceda"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.grothendieck-topology",
@@ -234125,11 +234126,11 @@
      "proof": null,
      "note": {
       "en": "The proposition tests preservation of quasi-separatedness under three constructions.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#bd9415d3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.quasi-separated",
@@ -234272,11 +234273,11 @@
      "proof": null,
      "note": {
       "en": "The first conclusion says the set of generators generates topologically for the canonical topology.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1f328d17"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.topologically-generating",
@@ -234293,11 +234294,11 @@
      "proof": null,
      "note": {
       "en": "The second conclusion says all canonical sheaves are represented by objects.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ddc2691f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.representable",
@@ -234314,11 +234315,11 @@
      "proof": null,
      "note": {
       "en": "The category in question is a reflective subcategory of a presheaf category.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a6c7ac04"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.reflective-subcategory",
@@ -234356,11 +234357,11 @@
      "proof": null,
      "note": {
       "en": "The reflector is assumed to preserve finite limits, i.e. to be left exact.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#dfa4717b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exact-functor",
@@ -234398,11 +234399,11 @@
      "proof": null,
      "note": {
       "en": "The conclusion holds in every Grothendieck topos.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#82bb37b5"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.topos",
@@ -234461,11 +234462,11 @@
      "proof": null,
      "note": {
       "en": "Axiom 1 requires all finite limits to exist.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#25f85597"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.limit",
@@ -234482,11 +234483,11 @@
      "proof": null,
      "note": {
       "en": "Axiom 2 requires all finite limits to exist.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ef8341f8"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.limit",
@@ -234524,11 +234525,11 @@
      "proof": null,
      "note": {
       "en": "Axiom 4 requires every equivalence relation to be the kernel pair of its quotient map.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#470ace33"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.effective-equivalence",
@@ -234566,11 +234567,11 @@
      "proof": null,
      "note": {
       "en": "Besides representability, condition 2 requires a small topologically generating family.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#596cc53e"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.topologically-generating",
@@ -234608,11 +234609,11 @@
      "proof": null,
      "note": {
       "en": "Condition 4 requires the reflector to preserve finite limits.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ecfebfae"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exact-functor",
@@ -234776,11 +234777,11 @@
      "proof": null,
      "note": {
       "en": "The sheaf category is formed using the precanonical topology.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#fd0f3180"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.precanonical-topology",
@@ -234797,11 +234798,11 @@
      "proof": null,
      "note": {
       "en": "The conclusion is that the representable sheaf functor gives an equivalence of categories.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b7351a6b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.cat-equivalence",
@@ -234881,11 +234882,11 @@
      "proof": null,
      "note": {
       "en": "Part 1 asserts that the slice projection is cocontinuous.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#dcac4e9a"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.cocontinuous-functor",
@@ -235007,11 +235008,11 @@
      "proof": null,
      "note": {
       "en": "The morphism comes from the continuous map to a one-point space; the last formula uses a further continuous map.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e954c82c"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.continuous-map",
@@ -250610,7 +250611,7 @@
     "en": {
      "title": {
       "en": "Test the sequence termwise on free compact Hausdorff test spaces",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#fe792dd4"
      },
      "proof": {
@@ -263633,11 +263634,11 @@
      "proof": null,
      "note": {
       "en": "The domain of the dual functor is the opposite of the category of groups that are locally compact Hausdorff and abelian.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#547abc25"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.category",
@@ -263654,11 +263655,11 @@
      "proof": null,
      "note": {
       "en": "Take the real linear span of the discrete kernel.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#85594efe"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.linear-span",
@@ -263738,11 +263739,11 @@
      "proof": null,
      "note": {
       "en": "A continuous homomorphism is first of all a group homomorphism.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#5e20139d"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.group-hom",
@@ -263759,11 +263760,11 @@
      "proof": null,
      "note": {
       "en": "Condensation is a functor.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#c461af9f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.functor",
@@ -263780,11 +263781,11 @@
      "proof": null,
      "note": {
       "en": "The conclusion asserts preservation of all small limits.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#5cd145fb"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.limit",
@@ -263801,11 +263802,11 @@
      "proof": null,
      "note": {
       "en": "Faithfulness and full faithfulness are properties of the morphism sets.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#95d803fc"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ff-faithful",
@@ -263822,11 +263823,11 @@
      "proof": null,
      "note": {
       "en": "Objects compactly generated within the bound form a full subcategory.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8c5694c2"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.subcategory",
@@ -263843,11 +263844,11 @@
      "proof": null,
      "note": {
       "en": "For condensed sets, the cardinalities of test spaces are below the fixed strong-limit bound.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#de3af531"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.condensed-set",
@@ -263885,11 +263886,11 @@
      "proof": null,
      "note": {
       "en": "The domain must be compactly generated within the bound.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#2055458d"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.kappa-compactly-generated",
@@ -263906,11 +263907,11 @@
      "proof": null,
      "note": {
       "en": "The natural isomorphism of the two condensed groups is natural in the parameters.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6a0179aa"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.natural-transformation",
@@ -263990,11 +263991,11 @@
      "proof": null,
      "note": {
       "en": "The compact lifting condition uses compact Hausdorff subspaces.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#2ec30adb"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.chaus",
@@ -264011,11 +264012,11 @@
      "proof": null,
      "note": {
       "en": "The objects must be locally compact.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#363971fe"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.locally-compact-space",
@@ -264032,11 +264033,11 @@
      "proof": null,
      "note": {
       "en": "The objects must be Hausdorff.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#50e412c7"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.hausdorff",
@@ -272600,7 +272601,7 @@
     "en": {
      "title": {
       "en": "Taking left and right Kan extensions along the functor and computing limits pointwise",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7f83d63f"
      },
      "proof": {
@@ -275762,11 +275763,11 @@
      "proof": null,
      "note": {
       "en": "The terminal object in the slice is the identity morphism.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0e2e5d95"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.slice-category",
@@ -275825,11 +275826,11 @@
      "proof": null,
      "note": {
       "en": "Each term of the complex is an abelian sheaf.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e280f0cb"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.abelian-sheaf",
@@ -275846,11 +275847,11 @@
      "proof": null,
      "note": {
       "en": "The complex is bounded below.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#cb306819"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.cochain-complex",
@@ -275930,11 +275931,11 @@
      "proof": null,
      "note": {
       "en": "The special case uses the free abelian sheaf generated by an object.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#3082a7ab"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.free-abelian-sheaf",
@@ -275993,11 +275994,11 @@
      "proof": null,
      "note": {
       "en": "Inverse image goes from target to source, and direct image goes from source to target.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#aec3695d"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.topos-morphism",
@@ -276056,11 +276057,11 @@
      "proof": null,
      "note": {
       "en": "The free abelian sheaf generated by a test object represents the sections functor.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e344fbb9"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.free-abelian-sheaf",
@@ -276077,11 +276078,11 @@
      "proof": null,
      "note": {
       "en": "The source of the projection is the slice over the given object.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#99403f13"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.slice-category",
@@ -276098,11 +276099,11 @@
      "proof": null,
      "note": {
       "en": "The left adjoint preserves both finite limits and finite colimits.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4247676c"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exact-functor",
@@ -276119,11 +276120,11 @@
      "proof": null,
      "note": {
       "en": "Besides direct image as a right adjoint, inverse image for the slice also admits a left adjoint.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b2b99d28"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.adjoint",
@@ -276319,7 +276320,7 @@
     "en": {
      "title": {
       "en": "Tensor products represent biadditive maps, and internal Hom is adjoint to tensor product",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#58f82dbc"
      },
      "proof": {
@@ -276781,7 +276782,7 @@
     "en": {
      "title": {
       "en": "Pulling a bounded-below injective resolution back to the slice and comparing sections",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1a409169"
      },
      "proof": {
@@ -280106,7 +280107,7 @@
     "en": {
      "title": {
       "en": "Computing the direct image of a point and the stalk adjunction, then testing a counterexample to a left adjoint",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#2223e815"
      },
      "proof": {
@@ -280165,11 +280166,11 @@
      "proof": null,
      "note": {
       "en": "On the space side, only the finite-subcover property for open covers is required.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e8b24c72"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.compact",
@@ -280184,7 +280185,7 @@
     "en": {
      "title": {
       "en": "Sheaf covers and open covers of étale spaces",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#042df9e5"
      },
      "proof": {
@@ -280415,17 +280416,17 @@
     "en": {
      "title": {
       "en": "Writing the left and right adjoints for a functor from the terminal category to a small category",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#2c221e4b"
      },
      "proof": {
       "en": "Precomposition along $\\mathbf1\\to\\mathcal C$ is evaluation $T(X)$ and has both adjoints. By `lem.yoneda`, a map from $E\\times h_X$ to $T$ amounts to choosing for each $e\\in E$ an element of $T(X)$, giving the left adjoint. Put $R(Y)=E^{\\mathrm{Hom}(X,Y)}$, with restrictions induced by postcomposition with arrows. Given $a:T(X)\\to E$, send $t\\in T(Y)$ to the function $u\\mapsto a(T(u)t)$ to obtain a natural transformation $T\\to R$. Conversely evaluate at $X$ and then at the identity arrow. Naturality shows these constructions are inverse, so $R$ is the right adjoint.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#dec60d0d"
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -280513,12 +280514,12 @@
      },
      "proof": {
       "en": "By `prop.lex-continuous-topos-morphism` the map $p$ gives a geometric morphism, and $p_*\\mathcal F$ takes the value $\\mathcal F(X)=\\Gamma(X,\\mathcal F)$ on the whole one-point space. A sheaf on a one-point space is determined by this set, since its sections over the empty open set form a singleton. By `prop.constant-sheaf-adjunction`, the constant sheaf functor and $p^{-1}$ are both left adjoint to this global sections functor; by `prop.left-adjoint-unique` they are naturally isomorphic. Write $q=p\\circ f$; then $q_*=p_*f_*$. By `prop.adjunction-composition` take left adjoints to obtain $q^{-1}\\cong f^{-1}p^{-1}$; applying this to $E$ gives the last formula.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#05359bc0"
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -281140,11 +281141,11 @@
      "proof": null,
      "note": {
       "en": "The restriction maps of the presheaf pull $s$ back along each $Y\\to X$, uniquely determining the source section of the corresponding arrow in the slice.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6c5c4b0c"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.presheaf",
@@ -308114,11 +308115,11 @@
      "proof": null,
      "note": {
       "en": "For a symmetric or alternating form, interchanging the two variables does not change whether the value is zero, and the left and right orthogonal complements coincide.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#bbf6657a"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.alternating-form",
@@ -310014,11 +310015,11 @@
      "proof": null,
      "note": {
       "en": "The object and its symmetric powers in every degree are all modules over the same ring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a62f7bc1"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.module",
@@ -310098,11 +310099,11 @@
      "proof": null,
      "note": {
       "en": "Each homogeneous component is described by the tensor quotient that identifies interchanged factors.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7c0716f2"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.symmetric-power-module",
@@ -310140,11 +310141,11 @@
      "proof": null,
      "note": {
       "en": "The target is a commutative unital algebra, and the extension preserves the unit and multiplication.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#c1cb32e8"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.algebra-over-ring",
@@ -310203,11 +310204,11 @@
      "proof": null,
      "note": {
       "en": "Basis elements are pure symmetric products of the specified degree.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#08ea5e7d"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.symmetric-power-module",
@@ -310266,11 +310267,11 @@
      "proof": null,
      "note": {
       "en": "Successively adjoining variables gives the multivariate polynomial ring, whose monomials furnish a basis.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e14ac450"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.polynomial-ring-over-ring",
@@ -310329,11 +310330,11 @@
      "proof": null,
      "note": {
       "en": "Take the finite-support external direct sum of the homogeneous components in all degrees.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#bb55fa6d"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.module-constructions",
@@ -310495,7 +310496,7 @@
     "en": {
      "title": {
       "en": "The universal properties of the symmetric algebra and symmetric multilinear maps",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#16fbbdd5"
      },
      "proof": {
@@ -310529,7 +310530,7 @@
     "en": {
      "title": {
       "en": "Obtaining the monomial basis from the polynomial ring",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e0b1e92f"
      },
      "proof": {
@@ -310563,11 +310564,11 @@
      "proof": null,
      "note": {
       "en": "When one variable is fixed, require the map in the other variable to be linear.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#654c078a"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.linear-map",
@@ -310645,7 +310646,7 @@
     "en": {
      "title": {
       "en": "Indexing monomials by the multiplicity of each basis vector",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#c4d98553"
      },
      "proof": {
@@ -310700,11 +310701,11 @@
      "proof": null,
      "note": {
       "en": "After choosing a basis, identify the symmetric algebra with a polynomial ring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f99189de"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.polynomial-ring",
@@ -310784,11 +310785,11 @@
      "proof": null,
      "note": {
       "en": "Quotient the tensor power by differences produced by interchanging the order of factors.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8b3c4ff6"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.quotient-vs",
@@ -310805,11 +310806,11 @@
      "proof": null,
      "note": {
       "en": "The linear endomorphism acts simultaneously on each factor of the exterior product.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e450fe5c"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.linear-map",
@@ -310845,7 +310846,7 @@
     "en": {
      "title": {
       "en": "Fixing each group of inputs and then interchanging the two blocks of factors",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#09f51cee"
      },
      "proof": {
@@ -310917,7 +310918,7 @@
     "en": {
      "title": {
       "en": "Extracting exterior product coefficients individually using coordinate minors",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ee46bc73"
      },
      "proof": {
@@ -310950,11 +310951,11 @@
      "proof": null,
      "note": {
       "en": "Take exterior products of basis vectors with strictly increasing indices.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6f5db210"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.vs",
@@ -310971,11 +310972,11 @@
      "proof": null,
      "note": {
       "en": "Fix the number of exterior product factors to calculate the dimension.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8dad19b3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exterior-power",
@@ -310990,7 +310991,7 @@
     "en": {
      "title": {
       "en": "Factoring first through the tensor power and then through the quotient space",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#5dc42ac7"
      },
      "proof": {
@@ -311024,11 +311025,11 @@
      "proof": null,
      "note": {
       "en": "Alternation makes the multilinear map vanish on repeated factors.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b46fec79"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.alternating-map",
@@ -311045,11 +311046,11 @@
      "proof": null,
      "note": {
       "en": "An alternating map factors uniquely as the canonical exterior product followed by a linear map.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#67cbaeb3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.linear-map",
@@ -311087,11 +311088,11 @@
      "proof": null,
      "note": {
       "en": "Quotient by the subspace spanned by pure tensors containing repeated factors.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e47de834"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.quotient-vs",
@@ -311108,11 +311109,11 @@
      "proof": null,
      "note": {
       "en": "Consider the pure tensor map and the space of formal linear combinations.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#c9c28eda"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.tensor-product-vs",
@@ -311129,11 +311130,11 @@
      "proof": null,
      "note": {
       "en": "Dimension is given by the cardinality of a basis.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a2c71967"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.vs",
@@ -311148,7 +311149,7 @@
     "en": {
      "title": {
       "en": "Computing coordinates term by term and counting basis vectors",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#846e9190"
      },
      "proof": {
@@ -311158,7 +311159,7 @@
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -311243,11 +311244,11 @@
      "proof": null,
      "note": {
       "en": "The pure tensor map is linear in each of the two variables separately.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7206b1f0"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.bilinear-map",
@@ -311264,11 +311265,11 @@
      "proof": null,
      "note": {
       "en": "The pure tensors in the basis construction determine the values of the extended map.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#164705d6"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.tensor-product-vs",
@@ -311285,11 +311286,11 @@
      "proof": null,
      "note": {
       "en": "When the coefficient ring is a field, compare with the tensor product of modules.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#3f4b6886"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.tensor-module",
@@ -311348,11 +311349,11 @@
      "proof": null,
      "note": {
       "en": "The left adjoint takes the tensor product of each space with a fixed space.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#cc9ce58b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.tensor-product-vs",
@@ -311516,11 +311517,11 @@
      "proof": null,
      "note": {
       "en": "Pairs of indices of the two bases label the formal basis vectors.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#bf36543b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.vs",
@@ -311537,11 +311538,11 @@
      "proof": null,
      "note": {
       "en": "Exterior powers are obtained by taking quotients of tensor powers.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#915ab125"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.tensor-product-vs",
@@ -311558,11 +311559,11 @@
      "proof": null,
      "note": {
       "en": "The symmetric power is obtained as a quotient of the tensor power, permitting adjacent factors to commute.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#781c9951"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.tensor-product-vs",
@@ -311598,7 +311599,7 @@
     "en": {
      "title": {
       "en": "Extending linearly from pairs of basis vectors and comparing with the quotient-space model",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#239697ca"
      },
      "proof": {
@@ -311608,7 +311609,7 @@
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -311630,7 +311631,7 @@
     "en": {
      "title": {
       "en": "Restricting the tensor–Hom adjunction for modules to a field",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#252ca081"
      },
      "proof": {
@@ -311660,7 +311661,7 @@
     "en": {
      "title": {
       "en": "Reading the sole coordinate in the top exterior power",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4b5c5ae5"
      },
      "proof": {
@@ -320696,11 +320697,11 @@
      "proof": null,
      "note": {
       "en": "The dimension of the exterior power is expressed by a binomial coefficient.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#824d0489"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.binomial-coefficient",
@@ -321053,11 +321054,11 @@
      "proof": null,
      "note": {
       "en": "The rank of an exterior power of a finite free module involves a binomial coefficient.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#63645587"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.binomial-coefficient",
@@ -327420,11 +327421,11 @@
      "proof": null,
      "note": {
       "en": "In the stable enhancement, higher full faithfulness requires equivalences on mapping spaces, not merely bijections on ordinary Hom sets.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ba4654fb"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.infinity-category",
@@ -327504,11 +327505,11 @@
      "proof": null,
      "note": {
       "en": "A closed immersion requires its image to be a subset that is closed.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#956d380a"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.closed-set",
@@ -327525,11 +327526,11 @@
      "proof": null,
      "note": {
       "en": "The structure sheaf map of a closed immersion must be surjective on every stalk.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ca42ac7e"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.locally-ringed-space",
@@ -327651,11 +327652,11 @@
      "proof": null,
      "note": {
       "en": "Local finite type is tested on the ring maps of affine spectra serving as charts.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7b12ce41"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.affine-spectrum",
@@ -327672,11 +327673,11 @@
      "proof": null,
      "note": {
       "en": "The open-immersion conclusion for the comparison map requires a separated structure morphism.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#655f6a72"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.separated-scheme-morphism",
@@ -327693,11 +327694,11 @@
      "proof": null,
      "note": {
       "en": "The comparison morphism is an isomorphism when the structure morphism is proper.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1f2a0793"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.proper-scheme-morphism",
@@ -327966,11 +327967,11 @@
      "proof": null,
      "note": {
       "en": "Both derived categories admit stable infinity-category enhancements, and full faithfulness is tested on mapping spectra.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f0c6ea01"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.stable-infinity-category",
@@ -328008,11 +328009,11 @@
      "proof": null,
      "note": {
       "en": "The domain of a valuation is a commutative unital ring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1851892c"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring",
@@ -328029,11 +328030,11 @@
      "proof": null,
      "note": {
       "en": "The value group has a total order compatible with multiplication.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0f19ecde"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.total-order",
@@ -328050,11 +328051,11 @@
      "proof": null,
      "note": {
       "en": "Nonzero values are multiplied in a totally ordered abelian group.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b7ddb14b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.abelian-group",
@@ -328071,11 +328072,11 @@
      "proof": null,
      "note": {
       "en": "The same family of comparisons of values specifies an equivalence class of valuations.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ff421378"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.equivalence-relation",
@@ -328092,11 +328093,11 @@
      "proof": null,
      "note": {
       "en": "A valuation ring is a unital subring of the given field.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6ba979a2"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.field",
@@ -328155,11 +328156,11 @@
      "proof": null,
      "note": {
       "en": "Integrality requires a monic polynomial equation in the polynomial ring over the given subring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#facd434c"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.polynomial-ring-over-ring",
@@ -328176,11 +328177,11 @@
      "proof": null,
      "note": {
       "en": "Transitivity of integrality and integral closedness of the integral closure both use the definition by monic polynomial equations.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b2cf1cf0"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.integral-closure-in-ring",
@@ -328197,11 +328198,11 @@
      "proof": null,
      "note": {
       "en": "The last assertion takes images under the indicated ring map and compares their integral closures.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#9a6ac079"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-hom",
@@ -328218,11 +328219,11 @@
      "proof": null,
      "note": {
       "en": "The condition that every nonzero field element or its inverse lies in the valuation ring implies the conclusion.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4181dfa8"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.valuation-ring",
@@ -328239,11 +328240,11 @@
      "proof": null,
      "note": {
       "en": "The local ring conclusion is that the nonunits of the valuation ring form its unique maximal ideal.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#5f4e1970"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.local-ring",
@@ -328281,11 +328282,11 @@
      "proof": null,
      "note": {
       "en": "The field of fractions of the valuation ring is the original field.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#42cbce13"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.field-of-fractions",
@@ -328302,11 +328303,11 @@
      "proof": null,
      "note": {
       "en": "The assertion is that the valuation ring is integrally closed in the field.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a7c6175b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.integral-closure-in-ring",
@@ -328323,11 +328324,11 @@
      "proof": null,
      "note": {
       "en": "A spectral space is in particular a topological space.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#859becf3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.topology",
@@ -328365,11 +328366,11 @@
      "proof": null,
      "note": {
       "en": "The basis of quasi-compact opens must be closed under finite intersections.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#84521688"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.topology-base",
@@ -328386,11 +328387,11 @@
      "proof": null,
      "note": {
       "en": "An irreducible closed set must have a unique generic point whose closure is exactly that closed set.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f45003d7"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.closed-set",
@@ -328428,11 +328429,11 @@
      "proof": null,
      "note": {
       "en": "Localization is along a rational open of the spectrum.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6c6f4364"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.discrete-adic-rational-open",
@@ -328491,11 +328492,11 @@
      "proof": null,
      "note": {
       "en": "Its left adjoint is derived extension of scalars.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8032f5ef"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.adjoint",
@@ -328533,11 +328534,11 @@
      "proof": null,
      "note": {
       "en": "Points of the spectrum are equivalence classes of ring valuations bounded on the distinguished subring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#94c7f01f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-valuation",
@@ -328554,11 +328555,11 @@
      "proof": null,
      "note": {
       "en": "The distinguished subring is relatively integrally closed in the underlying ring; the underlying ring itself need not be an integral domain.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#47775936"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.integral-closure-in-ring",
@@ -328575,11 +328576,11 @@
      "proof": null,
      "note": {
       "en": "Recover the point from the support of the valuation and the comparisons of its nonzero values.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4b9f1f43"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-valuation",
@@ -328659,11 +328660,11 @@
      "proof": null,
      "note": {
       "en": "The recovered object is a unital subring relatively integrally closed in the underlying ring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#13b6a124"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.integral-closure-in-ring",
@@ -328680,11 +328681,11 @@
      "proof": null,
      "note": {
       "en": "Membership is determined by whether the valuations at all points of the spectrum are at most one.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#dbe4eebc"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-valuation",
@@ -328701,11 +328702,11 @@
      "proof": null,
      "note": {
       "en": "The integral subring after localization is obtained by taking the integral closure of the fraction-generated subring in the localized underlying ring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e5814fc6"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.integral-closure-in-ring",
@@ -328722,11 +328723,11 @@
      "proof": null,
      "note": {
       "en": "Sections of the integral structure sheaf on a rational open are defined by integral closure.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#71455c15"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.integral-closure-in-ring",
@@ -328743,11 +328744,11 @@
      "proof": null,
      "note": {
       "en": "The valuation at a point extends uniquely to the stalk of the structure sheaf.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#80aeec86"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-valuation",
@@ -328764,11 +328765,11 @@
      "proof": null,
      "note": {
       "en": "An equivalence class of valuations is attached to every stalk of the structure sheaf.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b862a5e9"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-valuation",
@@ -328848,11 +328849,11 @@
      "proof": null,
      "note": {
       "en": "Localization imposing boundedness leaves the underlying ring unchanged and takes the integral closure of the distinguished subring with the new bounded element adjoined.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8a045b0a"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.integral-closure-in-ring",
@@ -328869,11 +328870,11 @@
      "proof": null,
      "note": {
       "en": "The two derived localization functors are left adjoints to their corresponding forgetful functors.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b6c56f47"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.adjoint",
@@ -328890,11 +328891,11 @@
      "proof": null,
      "note": {
       "en": "The essential image of the fully faithful forgetful embedding describes the objects coming from the corresponding open set.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ccb69af2"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ff-faithful",
@@ -328993,7 +328994,7 @@
     "en": {
      "title": {
       "en": "Localization of the underlying ring and the full subcategories of complete complexes",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f2fe0852"
      },
      "proof": {
@@ -329091,11 +329092,11 @@
      "proof": null,
      "note": {
       "en": "The section ring of an affine model over a rational open is the localization using powers of the denominator element as denominators.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#2961a900"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-localization",
@@ -329112,11 +329113,11 @@
      "proof": null,
      "note": {
       "en": "The underlying ring of a rational open is the localization making the specified denominator a unit.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#90056368"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-localization",
@@ -329133,11 +329134,11 @@
      "proof": null,
      "note": {
       "en": "On a rational open, localize by inverting its specified denominator; to take the stalk, invert every element with nonzero valuation.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#94bde446"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-localization",
@@ -329175,11 +329176,11 @@
      "proof": null,
      "note": {
       "en": "The morphism of schemes being verified must give a local homomorphism on every stalk.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b3d238e0"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.scheme",
@@ -329196,11 +329197,11 @@
      "proof": null,
      "note": {
       "en": "The map on spectra is constructed from a unital ring homomorphism.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#cb9e57b6"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-hom",
@@ -329217,11 +329218,11 @@
      "proof": null,
      "note": {
       "en": "For affine spectra, the map on points and pullback of sections use prime ideals and local fractions, respectively.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#472b7213"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.affine-spectrum",
@@ -329257,7 +329258,7 @@
     "en": {
      "title": {
       "en": "Taking inverse images of prime ideals and pulling back local fractions",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#30acad00"
      },
      "proof": {
@@ -329288,7 +329289,7 @@
     "en": {
      "title": {
       "en": "Recovering the stalk using fractions on neighborhoods",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0b0e3dd5"
      },
      "proof": {
@@ -329345,11 +329346,11 @@
      "proof": null,
      "note": {
       "en": "The structure sheaf is a sheaf of commutative rings; testing unique gluing on underlying sets is equivalent to the ring-valued sheaf condition.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#88c57e9f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.presheaf-valued",
@@ -329366,11 +329367,11 @@
      "proof": null,
      "note": {
       "en": "The condition of being a local ring is checked pointwise on the stalks.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#c7825a03"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.local-ring",
@@ -329471,11 +329472,11 @@
      "proof": null,
      "note": {
       "en": "An affine open is modeled on the spectrum of a commutative ring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a67d96f5"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.affine-spectrum",
@@ -329513,11 +329514,11 @@
      "proof": null,
      "note": {
       "en": "Choose affine opens on the source and target schemes.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7b21b2de"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.scheme",
@@ -329534,11 +329535,11 @@
      "proof": null,
      "note": {
       "en": "First form the quotient ring by the ideal generated by the monic polynomial.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#5337b2be"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.quotient-ring",
@@ -329555,11 +329556,11 @@
      "proof": null,
      "note": {
       "en": "The local presentation uses a polynomial in the one-variable polynomial ring over a commutative ring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0aea6984"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.polynomial-ring-over-ring",
@@ -329660,11 +329661,11 @@
      "proof": null,
      "note": {
       "en": "The map $h$ of adic spectra restricts valuations to $A$, so the valuation inequalities defining $U$ give the inverse image on $B$, denoted $V$.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#d50e84b6"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.discrete-adic-rational-open",
@@ -329702,11 +329703,11 @@
      "proof": null,
      "note": {
       "en": "Base change compares two composites of derived-category functors from $\\mathcal C_Y$ to $\\mathcal C_U$.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#60177d34"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.derived-category",
@@ -329723,11 +329724,11 @@
      "proof": null,
      "note": {
       "en": "A finite cover requires every valuation class on the spectrum to satisfy at least one system of inequalities defining $U_i$.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#69cb75f8"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.discrete-adic-rational-open",
@@ -329786,11 +329787,11 @@
      "proof": null,
      "note": {
       "en": "The local affine models of a discrete adic space give an open cover, so each piece can be described by a discrete Huber pair.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#cfce9e24"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.discrete-adic-space",
@@ -329891,11 +329892,11 @@
      "proof": null,
      "note": {
       "en": "Study the topology generated by rational opens.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6ee9c817"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.discrete-adic-rational-open",
@@ -329912,11 +329913,11 @@
      "proof": null,
      "note": {
       "en": "Use the open-cover property of rational opens to test quasi-compactness.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1e1140f3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.compact",
@@ -329933,11 +329934,11 @@
      "proof": null,
      "note": {
       "en": "The basis of opens is closed under finite intersections.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#acc70675"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.topology-base",
@@ -329954,11 +329955,11 @@
      "proof": null,
      "note": {
       "en": "The boundedness conditions are defined on the valuation spectrum.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#af5a1ca4"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.adic-spectrum",
@@ -329975,11 +329976,11 @@
      "proof": null,
      "note": {
       "en": "Recover the integrally closed subring of a discrete Huber pair.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#cc174558"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.discrete-huber-pair",
@@ -329996,11 +329997,11 @@
      "proof": null,
      "note": {
       "en": "Use the valuation conditions defining rational opens.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f7f611b2"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.discrete-adic-rational-open",
@@ -330017,11 +330018,11 @@
      "proof": null,
      "note": {
       "en": "The localization satisfies the universal property for maps of Huber pairs.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b8515cf3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.discrete-huber-pair",
@@ -330038,11 +330039,11 @@
      "proof": null,
      "note": {
       "en": "Define the structure sheaf on the rational opens.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#a4b6fdca"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.discrete-adic-rational-open",
@@ -330099,7 +330100,7 @@
     "en": {
      "title": {
       "en": "Recover all valuation comparisons from the unit ball",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#92338e93"
      },
      "proof": {
@@ -330132,7 +330133,7 @@
     "en": {
      "title": {
       "en": "Encoding valuation comparisons as binary coordinates",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#fdaef963"
      },
      "proof": {
@@ -330245,7 +330246,7 @@
     "en": {
      "title": {
       "en": "Detecting the unit ideal with trivial valuations and gluing by clearing denominators",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#d4730e5f"
      },
      "proof": {
@@ -330404,11 +330405,11 @@
      "proof": null,
      "note": {
       "en": "The first datum of a Huber pair is a **ring** $A$; the integrally closed subring $A^+$ selects the bounded elements in it.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#3149d65f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring",
@@ -362512,11 +362513,11 @@
      "proof": null,
      "note": {
       "en": "Interior multiplication in the time direction lowers the degree of a form.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8a8d0571"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.interior-product",
@@ -362594,7 +362595,7 @@
     "en": {
      "title": {
       "en": "Change between arbitrary coordinate bases and orthonormal bases",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#c32a42f2"
      },
      "proof": {
@@ -362627,7 +362628,7 @@
     "en": {
      "title": {
       "en": "Decomposition in the time direction and the fundamental theorem of calculus",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#2fa2b299"
      },
      "proof": {
@@ -363492,11 +363493,11 @@
      "proof": null,
      "note": {
       "en": "Each arrow in the complex is the exterior derivative on the manifold. For the proof that its square is zero, see `prop.exterior-derivative-manifold`.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7b0d2de1"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exterior-derivative-manifold",
@@ -365615,11 +365616,11 @@
      "proof": null,
      "note": {
       "en": "Each face is obtained by composing the singular cube with an insertion map.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#29d1c3c6"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.singular-cube",
@@ -365762,11 +365763,11 @@
      "proof": null,
      "note": {
       "en": "Divergence acts on smooth vector fields.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#36d1fd28"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.vector-field",
@@ -365804,11 +365805,11 @@
      "proof": null,
      "note": {
       "en": "Exterior derivative identity and divergence operations.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#55a88791"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.divergence",
@@ -365825,11 +365826,11 @@
      "proof": null,
      "note": {
       "en": "Interior multiplication of the Riemannian volume form by the vector field.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#d951e25b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.interior-product",
@@ -365888,11 +365889,11 @@
      "proof": null,
      "note": {
       "en": "Coordinate components and multiplication of a vector field by a function.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#23edf8ed"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.vector-field",
@@ -365972,11 +365973,11 @@
      "proof": null,
      "note": {
       "en": "The formula applies to smooth vector fields.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#85fa404a"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.vector-field",
@@ -366135,11 +366136,11 @@
      "proof": null,
      "note": {
       "en": "The gradient selects a tangent vector at each point, forming a vector field.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#5374f5ee"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.vector-field",
@@ -366240,11 +366241,11 @@
      "proof": null,
      "note": {
       "en": "Check smoothness of the components on each chart, then show that the local vector fields agree on overlaps.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#782c0fbf"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.vector-field",
@@ -366282,11 +366283,11 @@
      "proof": null,
      "note": {
       "en": "Taking the divergence of the gradient turns the vector field back into a scalar function.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#056b50bd"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.divergence",
@@ -366387,11 +366388,11 @@
      "proof": null,
      "note": {
       "en": "Taking the divergence of the gradient of the second function determines the sign of the second-order term.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#438c51d7"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.divergence",
@@ -366555,11 +366556,11 @@
      "proof": null,
      "note": {
       "en": "The divergence is taken with the positive sign for both gradients.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#98d46ace"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.divergence",
@@ -366637,7 +366638,7 @@
     "en": {
      "title": {
       "en": "Solving for the coordinate components of the gradient using the metric matrix",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#27091680"
      },
      "proof": {
@@ -366671,7 +366672,7 @@
     "en": {
      "title": {
       "en": "Applying the divergence theorem to the product of a function and a gradient",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8707ea14"
      },
      "proof": {
@@ -367324,11 +367325,11 @@
      "proof": null,
      "note": {
       "en": "In the density coefficient $\\sqrt{\\det(g_{ij})}$, $g_{ij}=g(\\partial_i,\\partial_j)$ is furnished by the Riemannian metric; no choice of orientation is required. Positive definiteness of the metric guarantees that the local density coefficient is positive.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#66c35a00"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.riemannian-metric",
@@ -367612,7 +367613,7 @@
     "en": {
      "title": {
       "en": "Changing variables in coordinates and comparing the integrals via products of the two partitions of unity",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f68ff154"
      },
      "proof": {
@@ -370327,11 +370328,11 @@
      "proof": null,
      "note": {
       "en": "The target of the comparison map is ordinary singular cohomology with real coefficients.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#dd9a9443"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.singular-cohomology",
@@ -370556,7 +370557,7 @@
     "en": {
      "title": {
       "en": "Coordinate-by-coordinate integration and the alternating signs of the sloping face",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1538ab5b"
      },
      "proof": {
@@ -370592,11 +370593,11 @@
      "proof": null,
      "note": {
       "en": "Once an orientation has been chosen on the submanifold, construct its top-degree volume form from the induced metric in positively oriented coordinates.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#c868f928"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.volume-form",
@@ -373812,11 +373813,11 @@
      "proof": null,
      "note": {
       "en": "For a hypersurface, choose a unit normal $\\nu_p$ along the immersion compatible with the chosen orientation, and contract the ambient volume form pointwise: $(\\mathrm dV_N)_p(v_1,\\ldots,v_{n-1})=(\\iota_{\\nu_p}\\mathrm dV_g)_{i(p)}(\\mathrm di_pv_1,\\ldots,\\mathrm di_pv_{n-1})$. Only when it is an embedding and the normal extends to an ambient vector field do we write $i^*(\\iota_\\nu\\mathrm dV_g)$; the normal along the immersion need not itself be a global ambient vector field.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6cbfd0ae"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.interior-product",
@@ -395878,11 +395879,11 @@
      "proof": null,
      "note": {
       "en": "Take the order of an element in a finite unit group.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#32f51184"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.group-order",
@@ -396067,11 +396068,11 @@
      "proof": null,
      "note": {
       "en": "Modular order is the element order of the residue class in the multiplicative unit group.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7fa8cf7f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.zmodn",
@@ -396109,11 +396110,11 @@
      "proof": null,
      "note": {
       "en": "On restriction to the positive integers, the Legendre symbol satisfies the definition of a completely multiplicative function.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0e61ea47"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.multiplicative-function",
@@ -396128,7 +396129,7 @@
     "en": {
      "title": {
       "en": "Fermat's little theorem and the polynomial root bound characterize nonzero squares",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6754b011"
      },
      "proof": {
@@ -396222,7 +396223,7 @@
     "en": {
      "title": {
       "en": "Cyclicity of the multiplicative group of a finite field and counting generators",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0c08b09d"
      },
      "proof": {
@@ -396284,7 +396285,7 @@
     "en": {
      "title": {
       "en": "Multiplicativity, reciprocity, and supplementary formulas for Jacobi symbols",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#367d3921"
      },
      "proof": {
@@ -397118,11 +397119,11 @@
      "proof": null,
      "note": {
       "en": "The function depends only on residue classes and is restricted to the unit group.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#79c84184"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.zmodn",
@@ -397265,11 +397266,11 @@
      "proof": null,
      "note": {
       "en": "The conclusion says that the multiplicative order divides the Euler totient value.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#bde0bccc"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.divides",
@@ -397286,11 +397287,11 @@
      "proof": null,
      "note": {
       "en": "The discrete logarithm corresponds to the residue class of the given unit.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#77db00cd"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.zmodn",
@@ -397328,11 +397329,11 @@
      "proof": null,
      "note": {
       "en": "The question is whether the residue class modulo the prime can be written as a square.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4cd80dac"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.zmodn",
@@ -397349,11 +397350,11 @@
      "proof": null,
      "note": {
       "en": "The symbol depends only on the numerator's residue class modulo the prime.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#970cc075"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.zmodn",
@@ -397412,11 +397413,11 @@
      "proof": null,
      "note": {
       "en": "The kernel is the subgroup of the unit group consisting of nonzero squares.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6a0ab934"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.subgroup",
@@ -397767,11 +397768,11 @@
      "proof": null,
      "note": {
       "en": "The fibers for differential forms are exterior powers of the cotangent spaces.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7450599c"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exterior-power",
@@ -397788,11 +397789,11 @@
      "proof": null,
      "note": {
       "en": "Smooth sections of the exterior power of the cotangent bundle.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f7fd4b72"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.cotangent-bundle",
@@ -397893,11 +397894,11 @@
      "proof": null,
      "note": {
       "en": "A chart gives coordinate functions $x^i$, in terms of which the partial derivatives of the coefficients and coordinate differentials are written.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6c1ba4c0"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.manifold-chart",
@@ -398120,7 +398121,7 @@
     "en": {
      "title": {
       "en": "Verifying that pullback preserves closed and exact forms",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0c251e76"
      },
      "proof": {
@@ -398236,11 +398237,11 @@
      "proof": null,
      "note": {
       "en": "Write the form on the coordinate image, take the Euclidean exterior derivative of the coefficient functions, and wedge with the corresponding coordinate differentials.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#3b2d82ed"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exterior-derivative",
@@ -402327,11 +402328,11 @@
      "proof": null,
      "note": {
       "en": "Rank counts the nonzero diagonal entries in the normal form, namely the total of the positive and negative entries.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#78e61fa9"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.rank",
@@ -402369,11 +402370,11 @@
      "proof": null,
      "note": {
       "en": "Alternation means that exchanging the two variables only changes the sign, so the left and right orthogonality conditions coincide.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#c37e3d28"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.alternating-form",
@@ -402388,7 +402389,7 @@
     "en": {
      "title": {
       "en": "Expanding both inputs in the basis",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4c3b6806"
      },
      "proof": {
@@ -402420,11 +402421,11 @@
      "proof": null,
      "note": {
       "en": "The left and right factors in a congruence change of basis are invertible, so the dimension of the matrix image is unchanged.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#984560a3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.rank",
@@ -402441,11 +402442,11 @@
      "proof": null,
      "note": {
       "en": "Every vector pairs to zero with itself, corresponding to a skew-symmetric matrix with all diagonal entries zero.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#08a94f9f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.alternating-form",
@@ -402462,11 +402463,11 @@
      "proof": null,
      "note": {
       "en": "Changing both coordinate columns in the pairing gives exactly a congruence transformation.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#884bb86b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.congruent-matrices",
@@ -402483,11 +402484,11 @@
      "proof": null,
      "note": {
       "en": "Matrix entries are the pairing values of basis vectors; expansion in both sets of coordinates gives the value of the form.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#706645c5"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.matrix-of-bilinear-form",
@@ -402567,11 +402568,11 @@
      "proof": null,
      "note": {
       "en": "In addition to preserving the pairing, the map must be linear and bijective onto the designated target space.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7311517c"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.linear-map",
@@ -402609,11 +402610,11 @@
      "proof": null,
      "note": {
       "en": "Although each of the two basis vectors of the hyperbolic plane is orthogonal to itself, no nonzero vector is orthogonal to the whole space.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1511ae15"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.nondegenerate-form",
@@ -402630,11 +402631,11 @@
      "proof": null,
      "note": {
       "en": "The basis vectors pair to zero with themselves and to one with each other, giving the standard matrix of a hyperbolic plane.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#7cd73fc3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.matrix-of-bilinear-form",
@@ -402672,11 +402673,11 @@
      "proof": null,
      "note": {
       "en": "The second term of the decomposition consists of vectors pairing to zero with every vector in the given subspace.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f8465229"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.form-orthogonal-complement",
@@ -402693,11 +402694,11 @@
      "proof": null,
      "note": {
       "en": "An orthogonal decomposition requires every vector to be expressible uniquely as a sum of two components.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#22b94269"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.direct-sum",
@@ -402712,7 +402713,7 @@
     "en": {
      "title": {
       "en": "Solving for the vector in the subspace with the same pairing",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4ad1052b"
      },
      "proof": {
@@ -402767,11 +402768,11 @@
      "proof": null,
      "note": {
       "en": "The goal is to preserve the pairing on the entire space while mapping one specified vector to another.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#d8f60e47"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.form-isometry",
@@ -402788,11 +402789,11 @@
      "proof": null,
      "note": {
       "en": "Characteristic different from two allows construction of a reflection using twice the form value.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0f110454"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.characteristic",
@@ -402809,11 +402810,11 @@
      "proof": null,
      "note": {
       "en": "Both the ambient space and the domain subspace of the map being extended are required to have nondegenerate restricted forms.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6dfca21d"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.nondegenerate-form",
@@ -402830,11 +402831,11 @@
      "proof": null,
      "note": {
       "en": "The given subspace isometry must be preserved pointwise and extended to a pairing-preserving isomorphism of the entire space.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ea271310"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.form-isometry",
@@ -402851,11 +402852,11 @@
      "proof": null,
      "note": {
       "en": "The symmetric-form decomposition and reflection construction used in the extension take place over a field of characteristic different from two.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#5afb447b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.characteristic",
@@ -402872,11 +402873,11 @@
      "proof": null,
      "note": {
       "en": "The common summand to be cancelled and both remaining summands are assumed to be nondegenerate spaces.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4049f9e1"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.nondegenerate-form",
@@ -402893,11 +402894,11 @@
      "proof": null,
      "note": {
       "en": "Given an isometry between two orthogonal direct sums, one must show that deleting a common summand still leaves isometrically isomorphic spaces.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6cfe0406"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.form-isometry",
@@ -402914,11 +402915,11 @@
      "proof": null,
      "note": {
       "en": "The cancellation theorem is restricted to fields where two is invertible, allowing the use of the isometry extension theorem for symmetric forms.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#544659aa"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.characteristic",
@@ -402956,11 +402957,11 @@
      "proof": null,
      "note": {
       "en": "The decomposition compares spaces equipped with forms, and uniqueness of the residual space is also up to isometric isomorphism.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#706aa288"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.form-isometry",
@@ -403038,7 +403039,7 @@
     "en": {
      "title": {
       "en": "Splitting off hyperbolic planes successively and then cancelling common summands",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#25239eee"
      },
      "proof": {
@@ -403071,11 +403072,11 @@
      "proof": null,
      "note": {
       "en": "The Witt index is the maximum possible dimension of a subspace on which the form vanishes identically.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#997b689e"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.isotropic-subspace",
@@ -403132,7 +403133,7 @@
     "en": {
      "title": {
       "en": "Projecting the totally isotropic subspace to the second coordinate of each hyperbolic plane",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#74d5dd65"
      },
      "proof": {
@@ -403164,11 +403165,11 @@
      "proof": null,
      "note": {
       "en": "Arrange the pairwise inner products of the original family of vectors in a matrix and compare it with the matrix after orthogonalization.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#9cc19a51"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.gram-matrix",
@@ -403225,7 +403226,7 @@
     "en": {
      "title": {
       "en": "Reading the upper triangular coordinate matrix in the basis obtained by orthogonalization",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ac46a23f"
      },
      "proof": {
@@ -403260,11 +403261,11 @@
      "proof": null,
      "note": {
       "en": "Take the determinant of the square matrix of pairwise inner products to obtain the Gram determinant.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b838c720"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.determinant",
@@ -403281,11 +403282,11 @@
      "proof": null,
      "note": {
       "en": "With pairwise inner products as matrix entries, the quadratic form value equals the squared norm of the linear combination of vectors.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#78677cbe"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.gram-matrix",
@@ -403302,11 +403303,11 @@
      "proof": null,
      "note": {
       "en": "Distinguish the quadratic form being nonnegative everywhere from being strictly positive on all nonzero coefficient columns.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0dcd2a5b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.positive-definite-matrix",
@@ -403342,7 +403343,7 @@
     "en": {
      "title": {
       "en": "Expressing the quadratic form as the squared norm of a linear combination",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#3b164a3f"
      },
      "proof": {
@@ -403435,7 +403436,7 @@
     "en": {
      "title": {
       "en": "Expanding separately in the two arguments",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#fdbf2891"
      },
      "proof": {
@@ -403445,7 +403446,7 @@
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -403488,11 +403489,11 @@
      "proof": null,
      "note": {
       "en": "Write the pairing identity of the adjoint in coordinates to solve for the matrix of the reverse map.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#040b7ec8"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.operator-adjoint",
@@ -403528,7 +403529,7 @@
     "en": {
      "title": {
       "en": "Writing the adjoint identity as a coordinate equality",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#c283458e"
      },
      "proof": {
@@ -403835,11 +403836,11 @@
      "proof": null,
      "note": {
       "en": "Check positive definiteness using the restricted matrix in a basis of the subspace.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#2bcb015e"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.positive-definite-matrix",
@@ -403956,7 +403957,7 @@
     "en": {
      "title": {
       "en": "Aligning both copies of the common summand pointwise first",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#bf6a7c27"
      },
      "proof": {
@@ -403966,7 +403967,7 @@
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -407220,11 +407221,11 @@
      "proof": null,
      "note": {
       "en": "Take coordinates in one orthonormal basis to calculate the sum of squares directly from areas on the coordinate planes.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#32faa241"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.orthonormal-basis-algebraic",
@@ -407239,7 +407240,7 @@
     "en": {
      "title": {
       "en": "Combining symplectic pairings to obtain a nonzero top-degree alternating form",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f4f129b5"
      },
      "proof": {
@@ -407249,7 +407250,7 @@
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -407313,7 +407314,7 @@
     "en": {
      "title": {
       "en": "Checking the pairings of columns and then checking the kernel",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#5f418aa1"
      },
      "proof": {
@@ -407388,11 +407389,11 @@
      "proof": null,
      "note": {
       "en": "Writing preservation of the standard symplectic form as a matrix identity gives precisely the defining condition of a symplectic matrix.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#55af4a2b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.symplectic-matrix",
@@ -407407,7 +407408,7 @@
     "en": {
      "title": {
       "en": "Mapping the orthogonal complement to the annihilator in the dual space",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#2830fc10"
      },
      "proof": {
@@ -407462,11 +407463,11 @@
      "proof": null,
      "note": {
       "en": "Nondegeneracy excludes any nonzero vector pairing to zero with the entire space.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#e674aff6"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.nondegenerate-form",
@@ -407525,11 +407526,11 @@
      "proof": null,
      "note": {
       "en": "A symplectic form requires each nonzero vector to have nonzero pairing with some vector.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ebe6fa93"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.nondegenerate-form",
@@ -407682,11 +407683,11 @@
      "proof": null,
      "note": {
       "en": "Each pair $e_i, f_i$ in a symplectic basis, like the standard basis of a hyperbolic plane, consists of two vectors whose self-pairings vanish and whose pairing in that order is $1$. Reversing the order gives $-1$ for the alternating form and $1$ for the symmetric form. In both cases one can split off a nondegenerate two-dimensional orthogonal summand.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#1be1cdea"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "a": "def.hyperbolic-plane",
@@ -407830,11 +407831,11 @@
      "proof": null,
      "note": {
       "en": "Invertibility follows from preservation of pairing.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#3d3c0c4f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.invertible-matrix",
@@ -411767,11 +411768,11 @@
      "proof": null,
      "note": {
       "en": "An exact form of positive degree must have a global smooth differential form of one lower degree as its primitive.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f89432a3"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.form-on-manifold",
@@ -411788,11 +411789,11 @@
      "proof": null,
      "note": {
       "en": "Closedness requires the exterior derivative of the differential form on the manifold to vanish.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0dd71e28"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.form-on-manifold",
@@ -412096,11 +412097,11 @@
      "proof": null,
      "note": {
       "en": "Closed forms are precisely the **cocycles** of the de Rham complex ($Z^{k} = \\ker d$).",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4c2a5f3f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.cycle",
@@ -412159,11 +412160,11 @@
      "proof": null,
      "note": {
       "en": "Exact forms are precisely the **coboundaries** of the de Rham complex ($B^{k} = \\operatorname{im} d$).",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#11eaafa4"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.boundary",
@@ -445770,11 +445771,11 @@
      "proof": null,
      "note": {
       "en": "The real inner product on an exterior power.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#d41423cf"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.inner-product",
@@ -445791,11 +445792,11 @@
      "proof": null,
      "note": {
       "en": "The inner product is defined on the exterior power.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#f404879e"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exterior-power",
@@ -445812,11 +445813,11 @@
      "proof": null,
      "note": {
       "en": "The pairing of simple wedge products is a determinant.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#83ba194b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.determinant",
@@ -445833,11 +445834,11 @@
      "proof": null,
      "note": {
       "en": "The star operator is characterized by the pointwise inner product of forms.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#21d62172"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.form-pointwise-inner-product",
@@ -446001,11 +446002,11 @@
      "proof": null,
      "note": {
       "en": "The volume form in the pairing of forms.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#9c6fcb51"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.volume-form",
@@ -446064,11 +446065,11 @@
      "proof": null,
      "note": {
       "en": "The operator is formed by composing the codifferential and exterior differentiation.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#9dd16303"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.codifferential",
@@ -446167,7 +446168,7 @@
     "en": {
      "title": {
       "en": "The square of the star operator and Stokes' theorem",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#d854de46"
      },
      "proof": {
@@ -446200,7 +446201,7 @@
     "en": {
      "title": {
       "en": "The star of a one-form and divergence",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#3e04c624"
      },
      "proof": {
@@ -446903,7 +446904,7 @@
     "en": {
      "title": {
       "en": "Pairing complementary indices in a positively oriented orthonormal coframe",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0e0b951c"
      },
      "proof": {
@@ -458821,7 +458822,7 @@
     "en": {
      "title": {
       "en": "Splitting off nondegenerate lines successively and using projections to determine the positive and negative dimensions",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#dbad77b0"
      },
      "proof": {
@@ -458831,7 +458832,7 @@
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -461901,7 +461902,7 @@
     "en": {
      "title": {
       "en": "Testing monomorphisms with representable sheaves and epimorphisms with single-arrow covers",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0fa70e9a"
      },
      "proof": {
@@ -461939,12 +461940,12 @@
      },
      "proof": {
       "en": "By `prop.precanonical-subcanonical` representable presheaves are sheaves. By `prop.precanonical-sheaf`, every sheaf $F$ sends finite coproducts to products and quotients by internal equivalence relations to equalizers. Write $h_X=\\operatorname{Hom}_{\\mathcal C}(-,X)$. Applying `lem.yoneda` to the opposite category $\\mathcal C^{\\mathrm{op}}$ gives natural isomorphisms\n$$\\operatorname{Hom}(h_{\\coprod_i X_i},F)\\cong F(\\coprod_i X_i)\n\\cong\\prod_i F(X_i)\\cong\\prod_i\\operatorname{Hom}(h_{X_i},F).$$\nThese maps are induced by the coproduct inclusions, establishing the coproduct universal property in sheaves. For the empty family this says that $F(0)$ is a singleton, so $h_0$ is initial.\n\nFor an equivalence relation $R\\rightrightarrows X$ with quotient map $q:X\\to X/R$ we similarly have\n$$\\operatorname{Hom}(h_{X/R},F)\\cong F(X/R)\n\\cong\\operatorname{Eq}\\bigl(\\operatorname{Hom}(h_X,F)\\rightrightarrows\\operatorname{Hom}(h_R,F)\\bigr).$$\nComposition with $h_q$ corresponds to the equalizer inclusion. Hence $h_q$ is the coequalizer of the pair in sheaves, precisely the desired quotient.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#3345c6da"
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -462127,7 +462128,7 @@
     "en": {
      "title": {
       "en": "Verifying the operation laws of pullback by the chain rule for tangent maps and local coordinates",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#bfc7c823"
      },
      "proof": {
@@ -462632,17 +462633,17 @@
     "en": {
      "title": {
       "en": "Constructing lattice operations by pullbacks and images, then pulling back along an inclusion to prove distributivity",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#72bcd2ee"
      },
      "proof": {
       "en": "**Images and pullbacks.** For $h:A\\to X$, by `prop.pretopos-factorization` the morphism $h$ factors as $A\\twoheadrightarrow\\operatorname{im}h\\rightarrowtail X$, where the monomorphism represents the least subobject through which $h$ factors. Pull back along $X'\\to X$. By `def.pretopos` epimorphisms stay epic, and by `prop.mono-base-change` monomorphisms stay monic. Uniqueness of epi-mono factorization identifies this with the factorization of the pullback of $h$. Thus images commute with pullback.\n\n**Meet and join.** By `def.subobject`, subobjects are isomorphism classes of monomorphisms ordered by factorization. By `prop.mono-base-change`, pullbacks of monomorphisms are monic, and factoring through both subobjects is equivalent by `def.fibered-product` to factoring through their pullback. Thus\n$$X_1\\cap X_2=X_1\\times_X X_2.$$\nBy the universal property of coproducts, a subobject contains both if and only if it admits a factorization of the canonical arrow from their coproduct. Thus their least upper bound is\n$$X_1\\cup X_2=\\operatorname{im}(X_1\\coprod X_2\\to X).$$\n\n**Bounds and stability.** The top element is the identity morphism. The empty coproduct is still initial under pullback; thus the kernel pair of the map from the initial object to $X$ is also initial. The two projections agree, so the map is monic and gives the bottom element. Pullback along any morphism preserves identities, pullbacks, finite coproducts, and image factorizations as above, hence both bounds, meets, and joins.\n\n**Distributivity.** Let $i:A\\rightarrowtail X$ represent the subobject $A$. Pullback along $i$ preserves joins, so in the subobject lattice of $A$,\n$$i^{-1}(B\\cup C)=i^{-1}(B)\\cup i^{-1}(C).$$\nOn the other hand, composing the epi-mono factorization of $K\\to A$ with the monomorphism $i$ still gives an epi-mono factorization. Thus composition with $i$ sends joins of subobjects of $A$ to joins of subobjects of $X$. Compose both sides with $i$; the left becomes $A\\cap(B\\cup C)$ and the right $(A\\cap B)\\cup(A\\cap C)$. ∎",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#ceb5c37f"
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -462694,7 +462695,7 @@
     "en": {
      "title": {
       "en": "Epimorphisms are coequalizers of their kernel pairs, even after arbitrary pullback",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0f080501"
      },
      "proof": {
@@ -463092,7 +463093,7 @@
     "en": {
      "title": {
       "en": "Choosing symplectic basis vectors in pairs and inducting on the orthogonal complement",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#54dcd513"
      },
      "proof": {
@@ -463102,7 +463103,7 @@
      },
      "note": null,
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "sources": [
@@ -502328,11 +502329,11 @@
      "proof": null,
      "note": {
       "en": "The natural inclusion preserves addition and multiplication and induces a ring homomorphism after quotienting by the ideals on both sides.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#aedd27e2"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.ring-hom",
@@ -502412,11 +502413,11 @@
      "proof": null,
      "note": {
       "en": "Every proper ideal is contained in the proper ideal generated by the prime itself; hence the latter is the unique maximal ideal.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8d33114e"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.maximal-ideal",
@@ -503504,11 +503505,11 @@
      "proof": null,
      "note": {
       "en": "The exterior power is constructed from the given module and retains the scalar action of the original ring.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#6bd4da7d"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.module",
@@ -503546,11 +503547,11 @@
      "proof": null,
      "note": {
       "en": "Quotient the tensor power by the alternating relations; the cosets of pure tensors are the simple exterior products.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#0195621b"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.quotient-module",
@@ -503630,11 +503631,11 @@
      "proof": null,
      "note": {
       "en": "Take exterior products of basis vectors with strictly increasing indices, avoiding redundancies arising from repeated factors and permutations.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#b07d1adf"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exterior-power-module",
@@ -503672,11 +503673,11 @@
      "proof": null,
      "note": {
       "en": "When checking independence of the wedge product basis, expand minors over permutations; the sign of each term is determined by the parity of the permutation.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#4eb418a8"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.permutation-group",
@@ -503693,11 +503694,11 @@
      "proof": null,
      "note": {
       "en": "Multiplying exterior products in complementary degrees gives an element of the top exterior power.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#5ffbc77f"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exterior-power-module",
@@ -503756,11 +503757,11 @@
      "proof": null,
      "note": {
       "en": "An endomorphism of the original module acts simultaneously on each factor of the exterior product, yielding an endomorphism of the top exterior power.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#62748ac4"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.module-hom",
@@ -508017,11 +508018,11 @@
      "proof": null,
      "note": {
       "en": "First take the direct sum of the two modules and then its exterior power. On the right, take the direct sum according to the number of factors from the first summand.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#62bcd814"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.module-constructions",
@@ -510780,11 +510781,11 @@
      "proof": null,
      "note": {
       "en": "Fix the total exterior degree; the exterior degrees from the two summands add up to that total.",
-      "status": "draft",
+      "status": "reviewed",
       "basedOn": "v1.0.0#8764977e"
      },
      "proofs": [],
-     "status": "draft"
+     "status": "reviewed"
     }
    },
    "definition": "def.exterior-power-module",

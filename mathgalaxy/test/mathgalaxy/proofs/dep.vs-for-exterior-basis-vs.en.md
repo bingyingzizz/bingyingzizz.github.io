@@ -1,4 +1,4 @@
-# dep.vs-for-exterior-basis-vs · definition · draft translation
+# dep.vs-for-exterior-basis-vs · definition · reviewed translation
 
 def.vs used by prop.exterior-basis-vs
 

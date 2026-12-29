@@ -5,7 +5,7 @@ English entry · root `../`
 $$f_*\underline{\mathrm{Hom}}(f^{-1}M,N)\cong\underline{\mathrm{Hom}}(M,f_*N),$$
 $$f^{-1}(M\otimes_{\mathbb Z}P)\cong f^{-1}M\otimes_{\mathbb Z} f^{-1}P.$$
 
-## Notes · **draft**
+## Notes · **reviewed**
 The first formula sends the internal Hom in the source topos to the target topos by direct image. Both tensor factors in the second formula originate in the target topos, so their inverse images can be taken separately.
 
 ## Incoming relations and proofs

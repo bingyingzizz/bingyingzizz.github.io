@@ -1,4 +1,4 @@
-# dep.adic75-ring-valuation-to-adic-valuation-points · definition · draft translation
+# dep.adic75-ring-valuation-to-adic-valuation-points · definition · reviewed translation
 
 def.ring-valuation used by prop.adic-valuation-points
 

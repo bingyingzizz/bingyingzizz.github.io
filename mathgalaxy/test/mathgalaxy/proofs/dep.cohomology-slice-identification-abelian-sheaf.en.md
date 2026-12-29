@@ -1,4 +1,4 @@
-# dep.cohomology-slice-identification-abelian-sheaf · definition · draft translation
+# dep.cohomology-slice-identification-abelian-sheaf · definition · reviewed translation
 
 def.abelian-sheaf used by prop.cohomology-slice-identification
 

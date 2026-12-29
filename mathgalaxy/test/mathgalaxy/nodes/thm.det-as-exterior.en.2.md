@@ -7,7 +7,7 @@ The determinant $\det T$ is the scaling factor on this one-dimensional space. Th
 
 ## Incoming relations and proofs
 
-- [dep.linear-map-for-det-as-exterior](../proofs/dep.linear-map-for-det-as-exterior.en.md) · definition (draft)
+- [dep.linear-map-for-det-as-exterior](../proofs/dep.linear-map-for-det-as-exterior.en.md) · definition (reviewed)
 
 - [dep.exterior-power-for-det-as-exterior](../proofs/dep.exterior-power-for-det-as-exterior.en.md) · definition (draft)
 

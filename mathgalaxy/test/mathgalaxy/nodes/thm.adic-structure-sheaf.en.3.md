@@ -7,8 +7,8 @@ Both rings of sections over the empty open set are zero rings. The integral stru
 
 ## Incoming relations and proofs
 
-- [dep.adic75-integral-closure-in-ring-to-adic-structure-sheaf](../proofs/dep.adic75-integral-closure-in-ring-to-adic-structure-sheaf.en.md) · definition (draft)
+- [dep.adic75-integral-closure-in-ring-to-adic-structure-sheaf](../proofs/dep.adic75-integral-closure-in-ring-to-adic-structure-sheaf.en.md) · definition (reviewed)
 
-- [dep.adic75-ring-valuation-to-adic-structure-sheaf](../proofs/dep.adic75-ring-valuation-to-adic-structure-sheaf.en.md) · definition (draft)
+- [dep.adic75-ring-valuation-to-adic-structure-sheaf](../proofs/dep.adic75-ring-valuation-to-adic-structure-sheaf.en.md) · definition (reviewed)
 
 > continued in nodes/thm.adic-structure-sheaf.en.4.md

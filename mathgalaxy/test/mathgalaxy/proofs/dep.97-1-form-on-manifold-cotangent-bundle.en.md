@@ -1,4 +1,4 @@
-# dep.97-1-form-on-manifold-cotangent-bundle · definition · draft translation
+# dep.97-1-form-on-manifold-cotangent-bundle · definition · reviewed translation
 
 def.cotangent-bundle used by def.form-on-manifold
 

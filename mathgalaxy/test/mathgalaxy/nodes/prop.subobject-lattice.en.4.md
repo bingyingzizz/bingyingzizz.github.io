@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.gap-subobject-lattice-pretopos](../proofs/dep.gap-subobject-lattice-pretopos.en.md) · definition (reviewed)
 
-- [imp.subobject-lattice](../proofs/imp.subobject-lattice.en.md) · implication (draft)
+- [imp.subobject-lattice](../proofs/imp.subobject-lattice.en.md) · implication (reviewed)
 
 - [def-dep.subobject-lattice](../proofs/def-dep.subobject-lattice.en.md) · definition (reviewed)
 

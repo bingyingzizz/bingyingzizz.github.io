@@ -1,4 +1,4 @@
-# dep.discrete-adic-space-to-adic-gluing · definition · draft translation
+# dep.discrete-adic-space-to-adic-gluing · definition · reviewed translation
 
 def.discrete-adic-space used by thm.adic-gluing
 

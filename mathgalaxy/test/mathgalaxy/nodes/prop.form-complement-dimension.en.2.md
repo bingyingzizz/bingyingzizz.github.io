@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [dep.alternating-form-for-form-complement-dimension](../proofs/dep.alternating-form-for-form-complement-dimension.en.md) · definition (draft)
 
-- [dep.nondegenerate-form-for-form-complement-dimension](../proofs/dep.nondegenerate-form-for-form-complement-dimension.en.md) · definition (draft)
+- [dep.nondegenerate-form-for-form-complement-dimension](../proofs/dep.nondegenerate-form-for-form-complement-dimension.en.md) · definition (reviewed)
 
 > continued in nodes/prop.form-complement-dimension.en.3.md

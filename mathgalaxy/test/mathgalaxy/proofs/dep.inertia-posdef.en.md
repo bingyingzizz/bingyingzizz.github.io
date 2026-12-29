@@ -1,4 +1,4 @@
-# dep.inertia-posdef · definition · draft translation
+# dep.inertia-posdef · definition · reviewed translation
 
 def.positive-definite-matrix used by def.inertia-index
 

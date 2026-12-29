@@ -1,4 +1,4 @@
-# def-link.exterior-power-module-exterior-power-finite-free-basis · definition · draft translation
+# def-link.exterior-power-module-exterior-power-finite-free-basis · definition · reviewed translation
 
 def.exterior-power-module used by thm.exterior-power-finite-free-basis
 

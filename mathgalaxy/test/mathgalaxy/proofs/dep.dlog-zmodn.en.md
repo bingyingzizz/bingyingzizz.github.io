@@ -1,4 +1,4 @@
-# dep.dlog-zmodn · definition · draft translation
+# dep.dlog-zmodn · definition · reviewed translation
 
 def.zmodn used by def.discrete-log
 

@@ -1,4 +1,4 @@
-# dep.lex-continuous-topos-morphism.morphism-of-sites · definition · draft translation
+# dep.lex-continuous-topos-morphism.morphism-of-sites · definition · reviewed translation
 
 def.morphism-of-sites used by prop.lex-continuous-topos-morphism
 

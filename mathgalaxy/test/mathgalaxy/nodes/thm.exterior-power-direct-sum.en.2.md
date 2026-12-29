@@ -9,6 +9,6 @@ The source calls this direct sum decomposition of exterior powers the Künneth f
 
 - [dep.ml14-module-hom-to-exterior-power-direct-sum](../proofs/dep.ml14-module-hom-to-exterior-power-direct-sum.en.md) · definition (draft)
 
-- [dep.module-constructions-to-exterior-power-direct-sum](../proofs/dep.module-constructions-to-exterior-power-direct-sum.en.md) · definition (draft)
+- [dep.module-constructions-to-exterior-power-direct-sum](../proofs/dep.module-constructions-to-exterior-power-direct-sum.en.md) · definition (reviewed)
 
 > continued in nodes/thm.exterior-power-direct-sum.en.3.md

@@ -1,4 +1,4 @@
-# dep.cond69-natural-transformation-to-continuous-hom-condensed · definition · draft translation
+# dep.cond69-natural-transformation-to-continuous-hom-condensed · definition · reviewed translation
 
 def.natural-transformation used by prop.continuous-hom-condensed
 

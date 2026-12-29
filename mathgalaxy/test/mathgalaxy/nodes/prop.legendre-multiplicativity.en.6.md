@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.legendre-mult-qr](../proofs/dep.legendre-mult-qr.en.md) · definition (draft)
 
-- [dep.legendre-mult-subgroup](../proofs/dep.legendre-mult-subgroup.en.md) · definition (draft)
+- [dep.legendre-mult-subgroup](../proofs/dep.legendre-mult-subgroup.en.md) · definition (reviewed)
 
 
 Cite: `prop.legendre-multiplicativity` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

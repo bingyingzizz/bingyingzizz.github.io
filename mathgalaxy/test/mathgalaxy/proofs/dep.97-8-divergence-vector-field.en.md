@@ -1,4 +1,4 @@
-# dep.97-8-divergence-vector-field · definition · draft translation
+# dep.97-8-divergence-vector-field · definition · reviewed translation
 
 def.vector-field used by def.divergence
 

@@ -1,4 +1,4 @@
-# dep.linear-map-for-exterior-universal-vs · definition · draft translation
+# dep.linear-map-for-exterior-universal-vs · definition · reviewed translation
 
 def.linear-map used by prop.exterior-universal-vs
 

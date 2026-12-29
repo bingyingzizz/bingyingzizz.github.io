@@ -1,4 +1,4 @@
-# dep.spivak-metric-density · definition · draft translation
+# dep.spivak-metric-density · definition · reviewed translation
 
 def.riemannian-metric used by def.volume-density
 

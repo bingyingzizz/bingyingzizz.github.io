@@ -7,10 +7,8 @@ Both basis vectors are isotropic vectors, but the determinant of the matrix is $
 
 ## Incoming relations and proofs
 
-- [dep.nondegenerate-form-for-hyperbolic-plane](../proofs/dep.nondegenerate-form-for-hyperbolic-plane.en.md) · definition (draft)
+- [dep.nondegenerate-form-for-hyperbolic-plane](../proofs/dep.nondegenerate-form-for-hyperbolic-plane.en.md) · definition (reviewed)
 
-- [dep.matrix-of-bilinear-form-for-hyperbolic-plane](../proofs/dep.matrix-of-bilinear-form-for-hyperbolic-plane.en.md) · definition (draft)
-
-- [dep.hyp-bf](../proofs/dep.hyp-bf.en.md) · definition (reviewed)
+- [dep.matrix-of-bilinear-form-for-hyperbolic-plane](../proofs/dep.matrix-of-bilinear-form-for-hyperbolic-plane.en.md) · definition (reviewed)
 
 > continued in nodes/def.hyperbolic-plane.en.3.md

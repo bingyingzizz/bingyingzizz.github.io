@@ -1,4 +1,4 @@
-# dep.precanonical-site-axioms · definition · draft translation
+# dep.precanonical-site-axioms · definition · reviewed translation
 
 def.pretopology used by prop.precanonical-site
 

@@ -1,4 +1,4 @@
-# dep.etale-morphism-uses-quotient-ring · definition · draft translation
+# dep.etale-morphism-uses-quotient-ring · definition · reviewed translation
 
 def.quotient-ring used by def.etale-morphism
 

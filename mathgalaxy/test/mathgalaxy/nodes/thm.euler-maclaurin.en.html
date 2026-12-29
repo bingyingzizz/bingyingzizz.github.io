@@ -61,6 +61,7 @@
 
   
   <section class="sec statement"><h2>Statement</h2><p>Let <span class="mx">$m\ge1$</span> be an integer, let <span class="mx">$a&lt;b$</span> be integers, and suppose <span class="mx">$f\in C^{2m}[a,b]$</span>. Write <span class="mx">$B_j$</span> for the Bernoulli numbers and <span class="mx">$B_j(\{x\})$</span> for the periodic extensions of the Bernoulli polynomials, with <span class="mx">$B_1(\{x\})=\{x\}-\tfrac12$</span>. Then</p><div class="mx mx-d" data-mg-linked-tex="\sum_{k=a}^{b}f(k)=\int_a^b f(x)\,\mathrm{d}x+\frac{f(a)+f(b)}{2}+\sum_{r=1}^{m}\frac{B_{2r}}{\href{def.factorial.en.html}{(2r)!}}\bigl(f^{(2r-1)}(b)-f^{(2r-1)}(a)\bigr)+R_m," data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.en.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$\sum_{k=a}^{b}f(k)=\int_a^b f(x)\,\mathrm{d}x+\frac{f(a)+f(b)}{2}+\sum_{r=1}^{m}\frac{B_{2r}}{(2r)!}\bigl(f^{(2r-1)}(b)-f^{(2r-1)}(a)\bigr)+R_m,$$</div><p>where the remainder is</p><div class="mx mx-d" data-mg-linked-tex="R_m=-\int_a^b\frac{B_{2m}(\{x\})}{\href{def.factorial.en.html}{(2m)!}}\,f^{(2m)}(x)\,\mathrm{d}x ." data-mg-part-links="[{&quot;href&quot;:&quot;def.factorial.en.html&quot;,&quot;target&quot;:&quot;def.factorial&quot;}]">$$R_m=-\int_a^b\frac{B_{2m}(\{x\})}{(2m)!}\,f^{(2m)}(x)\,\mathrm{d}x .$$</div></section>
+  
   <section class="sec notes"><h2>Notes</h2><p>When integrating by parts on each subinterval, take one-sided endpoint limits from inside the interval because the first periodic Bernoulli function jumps at integers. The higher periodic Bernoulli functions are continuous at integers, so internal endpoint terms cancel between adjacent intervals.</p><p><strong>Check for <span class="mx">$m=1$</span>.</strong> Take <span class="mx">$f(x)=x^2$</span> on <span class="mx">$[a,b]=[0,2]$</span>. The left side is <span class="mx">$0+1+4=5$</span> and the right side is <span class="mx">$\frac83+\frac{0+4}{2}+\frac{1}{12}(4-0)=5$</span>, with remainder <span class="mx">$R_1=-\int_0^2\frac{B_2(\{x\})}{2}\cdot2\,\mathrm{d}x=0$</span> because <span class="mx">$B_2$</span> integrates to zero over <span class="mx">$[0,1]$</span>.</p><p><strong>Applications</strong> include the harmonic number expansion <span class="mx">$H_n=\log n+\gamma+\frac1{2n}-\frac1{12n^2}+O(n^{-4})$</span>, Stirling’s formula, closed forms for <span class="mx">$\zeta(2n)$</span> and error expansions for the trapezoidal rule.</p><p>The <a class="pn-xlink" data-xlink="def.higher-derivative" href="def.higher-derivative.en.html" title="higher derivatives and C-k functions"><span class="mx">$C^{2m}$</span></a> hypothesis gives the integral form of the remainder. Since the kernel changes sign, knowing only that <span class="mx">$f^{(2m)}$</span> has constant sign does not determine the sign of the remainder.</p></section>
 
 
@@ -81,7 +82,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>MathGalaxy · content v1.0.0 · snapshot <code>7a77081157</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>098d51f265</code> · English text is a draft translation; the Chinese text is authoritative</p>
   <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
      <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
 </footer>

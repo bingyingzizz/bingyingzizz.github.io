@@ -1,4 +1,4 @@
-# dep.adic-spectral-compact · definition · draft translation
+# dep.adic-spectral-compact · definition · reviewed translation
 
 def.compact used by prop.adic-spectral
 

@@ -9,6 +9,6 @@ For a finite free module over a commutative ring, the same increasing indices gi
 
 - [imp.exterior-basis-vs](../proofs/imp.exterior-basis-vs.en.md) · implication (draft)
 
-- [dep.vs-for-exterior-basis-vs](../proofs/dep.vs-for-exterior-basis-vs.en.md) · definition (draft)
+- [dep.vs-for-exterior-basis-vs](../proofs/dep.vs-for-exterior-basis-vs.en.md) · definition (reviewed)
 
 > continued in nodes/prop.exterior-basis-vs.en.3.md

@@ -1,4 +1,4 @@
-# dep.adic75-integral-closure-in-ring-to-adic-structure-sheaf · definition · draft translation
+# dep.adic75-integral-closure-in-ring-to-adic-structure-sheaf · definition · reviewed translation
 
 def.integral-closure-in-ring used by thm.adic-structure-sheaf
 

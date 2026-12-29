@@ -1,4 +1,4 @@
-# imp.subobject-lattice · implication · draft translation
+# imp.subobject-lattice · implication · reviewed translation
 
 def.subobject + def.fibered-product + def.pretopos + prop.mono-base-change + prop.pretopos-factorization ⇒ prop.subobject-lattice
 

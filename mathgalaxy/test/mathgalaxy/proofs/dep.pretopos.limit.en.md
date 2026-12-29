@@ -1,4 +1,4 @@
-# dep.pretopos.limit · definition · draft translation
+# dep.pretopos.limit · definition · reviewed translation
 
 def.limit used by def.pretopos
 

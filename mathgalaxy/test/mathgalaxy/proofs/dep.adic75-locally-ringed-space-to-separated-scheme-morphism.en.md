@@ -1,4 +1,4 @@
-# dep.adic75-locally-ringed-space-to-separated-scheme-morphism · definition · draft translation
+# dep.adic75-locally-ringed-space-to-separated-scheme-morphism · definition · reviewed translation
 
 def.locally-ringed-space used by def.closed-immersion
 

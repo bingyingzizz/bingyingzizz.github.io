@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [dep.laplace-beltrami-to-green-first-identity](../proofs/dep.laplace-beltrami-to-green-first-identity.en.md) · definition (draft)
 
-- [dep.divergence-to-green-first-identity](../proofs/dep.divergence-to-green-first-identity.en.md) · definition (draft)
+- [dep.divergence-to-green-first-identity](../proofs/dep.divergence-to-green-first-identity.en.md) · definition (reviewed)
 
 > continued in nodes/thm.green-first-identity.en.6.md

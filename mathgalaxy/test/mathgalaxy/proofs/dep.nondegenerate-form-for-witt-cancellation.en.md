@@ -1,4 +1,4 @@
-# dep.nondegenerate-form-for-witt-cancellation · definition · draft translation
+# dep.nondegenerate-form-for-witt-cancellation · definition · reviewed translation
 
 def.nondegenerate-form used by thm.witt-cancellation
 

@@ -1,4 +1,4 @@
-# dep.mf2-iop-subvol · definition · draft translation
+# dep.mf2-iop-subvol · definition · reviewed translation
 
 def.interior-product used by def.submanifold-volume
 

@@ -8,7 +8,6 @@
 <meta name="description" content="设 X 、 Y 是拓扑空间。映射 f : X → Y 连续，当且仅当每个开集的原像是开集： V ∈ TY ⟹ f^-1(V) ∈ TX 检验开集原像时可用 prop.continuity-subbasis。复合映射的连续性见 prop.continuous-composition，度量空间中的等价刻画见 prop… · English: continuous map">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.continuous-map.html">
 <link rel="alternate" type="text/markdown" href="def.continuous-map.md" title="Markdown 原文（给 AI 的按需检索版）">
-<link rel="alternate" type="text/markdown" hreflang="en" href="def.continuous-map.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.continuous-map.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.continuous-map.html">
 <link rel="alternate" hreflang="x-default" href="def.continuous-map.html">
@@ -80,10 +79,10 @@
   
 </li>
 <li class="edge" data-kind="implication" id="e-eq.real-continuity-epsilon-delta">
-  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> <span class="plus">+</span> <a href="def.real-metric-space.html">实数的度量</a> <span class="plus">+</span> <a href="def.metric-continuity.html">度量空间的连续</a> <span class="arrow">⟹</span> <a href="def.continuous.html">连续（ε-δ 判据）</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">4 前提</span><a class="edge-perma" href="../proofs/eq.real-continuity-epsilon-delta.html" title="证明页（独立网页）">证明页 ↗</a></div>
+  <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="prop.metric-continuity-equiv.html">度量连续与拓扑连续</a> <span class="plus">+</span> <a href="def.real-metric-space.html">实数的度量</a> <span class="plus">+</span> <a href="def.metric-continuity.html">度量空间的连续</a> <span class="plus">+</span> <a href="prop.metric-subspace-topology.html">限制度量与子空间拓扑</a> <span class="arrow">⟹</span> <a href="def.continuous.html">连续（ε-δ 判据）</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">5 前提</span><a class="edge-perma" href="../proofs/eq.real-continuity-epsilon-delta.html" title="证明页（独立网页）">证明页 ↗</a></div>
   <div class="edge-title">在定义域和值域中代入实数的通常距离</div>
-<div data-conclusion="def.continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$f:\mathbb R\to\mathbb R$</span>，两端均取<a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">通常拓扑</a>。以下两条等价。</p><ol><li value="1">对每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$V\subseteq\mathbb R$</span>，原像 <span class="mx">$f^{-1}(V)$</span> 都是开集。</li><li value="2">对每个 <span class="mx">$x_0\in\mathbb R$</span> 和每个 <span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$\delta&gt;0$</span>，使对所有 <span class="mx">$x\in\mathbb R$</span> 都有</li></ol><div class="mx mx-d">$$|x-x_0|&lt;\delta\ \Longrightarrow\ |f(x)-f(x_0)|&lt;\varepsilon.$$</div><p>第一条说 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。第二条中若只考察一个固定的 <span class="mx">$x_0$</span>，就得到 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">在该点连续</a>的判据。</p></div></div>
-  <div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">实数的度量</a>，两端的通常拓扑均由 <span class="mx">$d(x,y)=|x-y|$</span> 诱导。固定 <span class="mx">$x_0$</span>，在 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">度量空间的连续</a> 中分别代入</p><div class="mx mx-d">$$d(x,x_0)=|x-x_0|,\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$</div><p>便得到所列的 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 条件。此时只刻画了 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 处的连续性。</p><p>令 <span class="mx">$x_0$</span> 遍历 <a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ"><span class="mx">$\mathbb R$</span></a>。由 <a class="pn-xlink" data-xlink="prop.metric-continuity-equiv" href="prop.metric-continuity-equiv.html" title="度量连续与拓扑连续">度量连续与拓扑连续</a>，上述条件在每一点成立，当且仅当每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像都是开集。后者正是 <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> 中的连续性。</p></div>
+<div data-conclusion="def.continuous"><strong>结论</strong><div lang="zh-CN"><p>设 <span class="mx">$A\subseteq\mathbb R$</span>，<span class="mx">$f:A\to\mathbb R$</span>，<span class="mx">$A$</span> 取<a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">通常拓扑</a>的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>，值域取通常拓扑。以下两条等价。</p><ol><li value="1">对每个<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a> <span class="mx">$V\subseteq\mathbb R$</span>，原像 <span class="mx">$f^{-1}(V)$</span> 在 <span class="mx">$A$</span> 中是开集，即等于 <span class="mx">$A\cap U$</span>，其中 <span class="mx">$U\subseteq\mathbb R$</span> 是开集。</li><li value="2">对每个 <span class="mx">$x_0\in A$</span> 和每个 <span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$\delta&gt;0$</span>，使对所有 <span class="mx">$x\in A$</span> 都有</li></ol><div class="mx mx-d">$$|x-x_0|&lt;\delta\ \Longrightarrow\ |f(x)-f(x_0)|&lt;\varepsilon.$$</div><p>第一条说 <span class="mx">$f$</span> 是<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a>。第二条中若只考察一个固定的 <span class="mx">$x_0\in A$</span>，就得到 <span class="mx">$f$</span> <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">在该点连续</a>的判据。</p></div></div>
+  <div class="proof"><p>若 <span class="mx">$A=\emptyset$</span>，所有<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像均为 <a class="pn-xlink" data-xlink="def.empty" href="def.empty.html" title="空集 ∅"><span class="mx">$\emptyset$</span></a>，逐点条件没有需要检查的点，两条均成立。以下令 <span class="mx">$A\ne\emptyset$</span>。</p><p>由 <a class="pn-xlink" data-xlink="def.real-metric-space" href="def.real-metric-space.html" title="实数的度量">实数的度量</a>，<a class="pn-xlink" data-xlink="def.real" href="def.real.html" title="实数系 ℝ">实数</a>的通常拓扑由 <span class="mx">$d(x,y)=|x-y|$</span> 诱导。把该距离限制到 <span class="mx">$A\times A$</span>；由 <a class="pn-xlink" data-xlink="prop.metric-subspace-topology" href="prop.metric-subspace-topology.html" title="限制度量与子空间拓扑">限制度量与子空间拓扑</a>，此限制距离诱导的拓扑恰为 <span class="mx">$A$</span> 的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>。固定 <span class="mx">$x_0\in A$</span>，在 <a class="pn-xlink" data-xlink="def.metric-continuity" href="def.metric-continuity.html" title="度量空间的连续">度量空间的连续</a> 中分别代入</p><div class="mx mx-d">$$d(x,x_0)=|x-x_0|,\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$</div><p>其中 <span class="mx">$x$</span> 只遍历 <span class="mx">$A$</span>，便得到第二条的逐点条件。此时只刻画了 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 处的连续性。</p><p>令 <span class="mx">$x_0$</span> 遍历 <span class="mx">$A$</span>。由 <a class="pn-xlink" data-xlink="prop.metric-continuity-equiv" href="prop.metric-continuity-equiv.html" title="度量连续与拓扑连续">度量连续与拓扑连续</a>，上述条件在每一点成立，当且仅当每个值域开集的原像在定义域 <span class="mx">$A$</span> 中开。后者正是 <a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">连续映射</a> 中的连续性。因而无需在端点向 <span class="mx">$A$</span> 外延拓。</p></div>
   
 </li>
 <li class="edge" data-kind="implication" id="e-imp.open-or-closed-surjection-quotient">
@@ -269,7 +268,7 @@
   <div class="edge-line"><span class="edge-head"><a href="def.continuous.html">连续（ε-δ 判据）</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
   
   
-  <div class="edge-note"><p>第一条用<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像刻画整个实轴上的连续性，第二条要求每一点都满足相应的误差条件。</p></div>
+  <div class="edge-note"><p>第一条用值域<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像在定义域的<a class="pn-xlink" data-xlink="def.subspace-topology" href="def.subspace-topology.html" title="子空间拓扑">子空间拓扑</a>中开来刻画连续性，第二条要求定义域内每一点都满足相应的误差条件。</p></div>
 </li>
 <li class="edge" data-kind="definition" id="e-dep.continuous-continuous-measurable">
   <div class="edge-line"><span class="edge-head"><a href="cor.continuous-measurable.html">连续 ⟹ Borel 可测</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
@@ -467,7 +466,7 @@
   <div class="edge-line"><span class="edge-head"><a href="def.ringed-space.html">环空间</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
   
   
-  <div class="edge-note"><p>底空间的映射须使<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的原像开。</p></div>
+  <div class="edge-note"><p>底空间的映射须使<a class="pn-xlink" data-xlink="def.topology" href="def.topology.html" title="拓扑空间与开集">开集</a>的<a class="pn-xlink" data-xlink="def.continuous-map" href="def.continuous-map.html" title="连续映射">原像开</a>。</p></div>
 </li>
 <li class="edge" data-kind="definition" id="e-dep.pou-weighted-continuous">
   <div class="edge-line"><span class="edge-head"><a href="prop.partition-weighted-sum.html">单位分解的加权和</a> <span class="arrow">用到</span> 本页</span><span class="kind">定义引用</span></div>
@@ -754,14 +753,14 @@
       <a href="../browse/topology.general.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.continuous-map.md">Markdown 原文</a>　·　
-      <a href="def.continuous-map.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+      <a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>7a77081157</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.continuous-map</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

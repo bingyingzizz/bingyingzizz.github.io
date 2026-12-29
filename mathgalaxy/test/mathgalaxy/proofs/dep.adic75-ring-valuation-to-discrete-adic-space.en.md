@@ -1,4 +1,4 @@
-# dep.adic75-ring-valuation-to-discrete-adic-space · definition · draft translation
+# dep.adic75-ring-valuation-to-discrete-adic-space · definition · reviewed translation
 
 def.ring-valuation used by def.discrete-adic-space
 

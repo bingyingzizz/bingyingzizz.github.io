@@ -1,4 +1,4 @@
-# dep.tensor-exterior · definition · draft translation
+# dep.tensor-exterior · definition · reviewed translation
 
 def.tensor-product-vs used by def.exterior-power
 

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.elementary-topos.power-object](../proofs/dep.elementary-topos.power-object.en.md) · definition (draft)
 
-- [dep.elementary-topos.limit](../proofs/dep.elementary-topos.limit.en.md) · definition (draft)
+- [dep.elementary-topos.limit](../proofs/dep.elementary-topos.limit.en.md) · definition (reviewed)
 
 - [dep.elementary-topos.subobject](../proofs/dep.elementary-topos.subobject.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.qr-zmodn · definition · draft translation
+# dep.qr-zmodn · definition · reviewed translation
 
 def.zmodn used by def.quadratic-residue
 

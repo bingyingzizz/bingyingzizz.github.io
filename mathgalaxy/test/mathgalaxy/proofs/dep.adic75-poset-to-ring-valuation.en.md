@@ -1,4 +1,4 @@
-# dep.adic75-poset-to-ring-valuation · definition · draft translation
+# dep.adic75-poset-to-ring-valuation · definition · reviewed translation
 
 def.total-order used by def.ring-valuation
 

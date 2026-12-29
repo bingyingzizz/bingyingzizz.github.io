@@ -6,7 +6,7 @@ On a surface it is the area density of `def.area-element`, and on standard Eucli
 
 ## Incoming relations and proofs
 
-- [dep.spivak-metric-density](../proofs/dep.spivak-metric-density.en.md) · definition (draft)
+- [dep.spivak-metric-density](../proofs/dep.spivak-metric-density.en.md) · definition (reviewed)
 
 - [dep.spivak-det-density](../proofs/dep.spivak-det-density.en.md) · definition (reviewed)
 

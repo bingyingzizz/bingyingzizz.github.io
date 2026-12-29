@@ -4,7 +4,7 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.slice-topos.cocontinuous-functor](../proofs/dep.slice-topos.cocontinuous-functor.en.md) · definition (draft)
+- [dep.slice-topos.cocontinuous-functor](../proofs/dep.slice-topos.cocontinuous-functor.en.md) · definition (reviewed)
 
 - [dep.slice-topos.topos-morphism](../proofs/dep.slice-topos.topos-morphism.en.md) · definition (draft)
 

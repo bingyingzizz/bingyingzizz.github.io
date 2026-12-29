@@ -1,4 +1,4 @@
-# dep.rework30-binomial-coefficient-exterior-power-finite-free-basis · definition · draft translation
+# dep.rework30-binomial-coefficient-exterior-power-finite-free-basis · definition · reviewed translation
 
 def.binomial-coefficient used by thm.exterior-power-finite-free-basis
 

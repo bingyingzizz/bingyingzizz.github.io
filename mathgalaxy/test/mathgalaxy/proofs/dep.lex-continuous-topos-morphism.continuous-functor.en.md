@@ -1,4 +1,4 @@
-# dep.lex-continuous-topos-morphism.continuous-functor · definition · draft translation
+# dep.lex-continuous-topos-morphism.continuous-functor · definition · reviewed translation
 
 def.continuous-functor used by prop.lex-continuous-topos-morphism
 

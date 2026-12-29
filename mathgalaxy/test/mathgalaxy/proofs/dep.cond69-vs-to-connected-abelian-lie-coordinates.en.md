@@ -1,4 +1,4 @@
-# dep.cond69-vs-to-connected-abelian-lie-coordinates · definition · draft translation
+# dep.cond69-vs-to-connected-abelian-lie-coordinates · definition · reviewed translation
 
 def.linear-span used by lem.connected-abelian-lie-coordinates
 

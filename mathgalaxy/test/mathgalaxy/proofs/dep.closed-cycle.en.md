@@ -1,4 +1,4 @@
-# dep.closed-cycle · definition · draft translation
+# dep.closed-cycle · definition · reviewed translation
 
 def.cycle used by def.closed-form
 

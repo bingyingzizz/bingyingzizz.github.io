@@ -1,4 +1,4 @@
-# dep.adic75-ring-to-ring-valuation · definition · draft translation
+# dep.adic75-ring-to-ring-valuation · definition · reviewed translation
 
 def.ring used by def.ring-valuation
 

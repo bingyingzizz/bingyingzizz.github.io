@@ -9,6 +9,6 @@ If either factor is divisible by $p$, both sides of the multiplicativity equatio
 
 - [dep.group-kernel-for-def-legendre-symbol](../proofs/dep.group-kernel-for-def-legendre-symbol.en.md) · definition (draft)
 
-- [e160.definition](../proofs/e160.definition.en.md) · definition (draft)
+- [e160.definition](../proofs/e160.definition.en.md) · definition (reviewed)
 
 > continued in nodes/prop.legendre-multiplicativity.en.5.md

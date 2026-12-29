@@ -1,4 +1,4 @@
-# dep.rational-localization-discrete-huber-pair · definition · draft translation
+# dep.rational-localization-discrete-huber-pair · definition · reviewed translation
 
 def.discrete-huber-pair used by prop.rational-localization
 

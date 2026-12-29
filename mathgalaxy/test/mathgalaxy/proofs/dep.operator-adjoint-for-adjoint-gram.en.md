@@ -1,4 +1,4 @@
-# dep.operator-adjoint-for-adjoint-gram · definition · draft translation
+# dep.operator-adjoint-for-adjoint-gram · definition · reviewed translation
 
 def.operator-adjoint used by prop.adjoint-gram
 

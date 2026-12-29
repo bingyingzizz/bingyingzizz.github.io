@@ -1,4 +1,4 @@
-# dep.linear-map-for-form-isometry · definition · draft translation
+# dep.linear-map-for-form-isometry · definition · reviewed translation
 
 def.linear-map used by def.form-isometry
 

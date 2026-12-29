@@ -7,6 +7,6 @@ Integration is defined only on smooth singular simplices. When comparing continu
 
 ## Incoming relations and proofs
 
-- [dep.97-singular-cohomology-de-rham](../proofs/dep.97-singular-cohomology-de-rham.en.md) · definition (draft)
+- [dep.97-singular-cohomology-de-rham](../proofs/dep.97-singular-cohomology-de-rham.en.md) · definition (reviewed)
 
 > continued in nodes/thm.de-rham.en.8.md

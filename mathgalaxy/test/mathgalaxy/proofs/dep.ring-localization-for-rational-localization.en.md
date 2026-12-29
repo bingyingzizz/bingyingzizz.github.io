@@ -1,4 +1,4 @@
-# dep.ring-localization-for-rational-localization · definition · draft translation
+# dep.ring-localization-for-rational-localization · definition · reviewed translation
 
 def.ring-localization used by prop.rational-localization
 

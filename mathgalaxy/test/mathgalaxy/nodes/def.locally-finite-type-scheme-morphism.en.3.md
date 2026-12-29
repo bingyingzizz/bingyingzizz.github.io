@@ -7,7 +7,7 @@ The requirement is a finitely generated algebra, not a finitely generated module
 
 ## Incoming relations and proofs
 
-- [dep.adic75-affine-spectrum-to-proper-scheme-morphism](../proofs/dep.adic75-affine-spectrum-to-proper-scheme-morphism.en.md) · definition (draft)
+- [dep.adic75-affine-spectrum-to-proper-scheme-morphism](../proofs/dep.adic75-affine-spectrum-to-proper-scheme-morphism.en.md) · definition (reviewed)
 
 - [dep.q19-polynomial-ring-to-finite-type](../proofs/dep.q19-polynomial-ring-to-finite-type.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.cohomology-slice-identification-cochain-complex · definition · draft translation
+# dep.cohomology-slice-identification-cochain-complex · definition · reviewed translation
 
 def.cochain-complex used by prop.cohomology-slice-identification
 

@@ -1,4 +1,4 @@
-# imp.precanonical-preserves · implication · draft translation
+# imp.precanonical-preserves · implication · reviewed translation
 
 For an equivalence relation $R\rightrightarrows X$ with quotient map $q:X\to X/R$ we similarly have
 $$\operatorname{Hom}(h_{X/R},F)\cong F(X/R)

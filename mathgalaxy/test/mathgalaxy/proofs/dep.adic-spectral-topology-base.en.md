@@ -1,4 +1,4 @@
-# dep.adic-spectral-topology-base · definition · draft translation
+# dep.adic-spectral-topology-base · definition · reviewed translation
 
 def.topology-base used by prop.adic-spectral
 

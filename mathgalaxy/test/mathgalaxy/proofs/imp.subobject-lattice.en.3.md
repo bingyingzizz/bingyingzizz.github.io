@@ -1,4 +1,4 @@
-# imp.subobject-lattice · implication · draft translation
+# imp.subobject-lattice · implication · reviewed translation
 
 **Meet and join.** By `def.subobject`, subobjects are isomorphism classes of monomorphisms ordered by factorization. By `prop.mono-base-change`, pullbacks of monomorphisms are monic, and factoring through both subobjects is equivalent by `def.fibered-product` to factoring through their pullback. Thus
 $$X_1\cap X_2=X_1\times_X X_2.$$

@@ -6,7 +6,7 @@ In particular, a compact connected abelian Lie group is a finite-dimensional tor
 
 ## Incoming relations and proofs
 
-- [dep.cond69-vs-to-connected-abelian-lie-coordinates](../proofs/dep.cond69-vs-to-connected-abelian-lie-coordinates.en.md) · definition (draft)
+- [dep.cond69-vs-to-connected-abelian-lie-coordinates](../proofs/dep.cond69-vs-to-connected-abelian-lie-coordinates.en.md) · definition (reviewed)
 
 - [dep.cond69-topo-ab-group-to-connected-abelian-lie-coordinates](../proofs/dep.cond69-topo-ab-group-to-connected-abelian-lie-coordinates.en.md) · definition (draft)
 

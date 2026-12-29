@@ -1,4 +1,4 @@
-# dep.adic75-integral-closure-in-ring-to-discrete-huber-pair · definition · draft translation
+# dep.adic75-integral-closure-in-ring-to-discrete-huber-pair · definition · reviewed translation
 
 def.integral-closure-in-ring used by def.discrete-huber-pair
 

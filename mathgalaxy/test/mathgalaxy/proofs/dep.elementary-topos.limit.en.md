@@ -1,4 +1,4 @@
-# dep.elementary-topos.limit · definition · draft translation
+# dep.elementary-topos.limit · definition · reviewed translation
 
 def.limit used by def.elementary-topos
 

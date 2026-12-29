@@ -1,4 +1,4 @@
-# dep.polynomial-ring-for-symmetric-monomials · definition · draft translation
+# dep.polynomial-ring-for-symmetric-monomials · definition · reviewed translation
 
 def.polynomial-ring used by prop.symmetric-monomials
 

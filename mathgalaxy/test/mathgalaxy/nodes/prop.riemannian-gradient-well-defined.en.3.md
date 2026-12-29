@@ -6,6 +6,6 @@ English entry · root `../`
 
 - [dep.riemannian-metric-to-riemannian-gradient-well-defined](../proofs/dep.riemannian-metric-to-riemannian-gradient-well-defined.en.md) · definition (draft)
 
-- [dep.vector-field-to-riemannian-gradient-well-defined](../proofs/dep.vector-field-to-riemannian-gradient-well-defined.en.md) · definition (draft)
+- [dep.vector-field-to-riemannian-gradient-well-defined](../proofs/dep.vector-field-to-riemannian-gradient-well-defined.en.md) · definition (reviewed)
 
 > continued in nodes/prop.riemannian-gradient-well-defined.en.4.md

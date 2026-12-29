@@ -7,6 +7,6 @@ This operator requires no global orientation. On functions it differs by a minus
 
 ## Incoming relations and proofs
 
-- [dep.97-15-hodge-laplacian-codifferential](../proofs/dep.97-15-hodge-laplacian-codifferential.en.md) · definition (draft)
+- [dep.97-15-hodge-laplacian-codifferential](../proofs/dep.97-15-hodge-laplacian-codifferential.en.md) · definition (reviewed)
 
 > continued in nodes/def.hodge-laplacian.en.4.md

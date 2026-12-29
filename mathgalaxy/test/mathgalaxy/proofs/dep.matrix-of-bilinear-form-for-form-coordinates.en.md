@@ -1,4 +1,4 @@
-# dep.matrix-of-bilinear-form-for-form-coordinates · definition · draft translation
+# dep.matrix-of-bilinear-form-for-form-coordinates · definition · reviewed translation
 
 def.matrix-of-bilinear-form used by prop.form-coordinates
 

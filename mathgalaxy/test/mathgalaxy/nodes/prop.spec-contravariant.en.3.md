@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.spec-contravariant)　·　[Chinese page (authoritative)](./prop.spec-contravariant.md)
 
-- [dep.spec-contravariant-uses-scheme](../proofs/dep.spec-contravariant-uses-scheme.en.md) · definition (draft)
+- [dep.spec-contravariant-uses-scheme](../proofs/dep.spec-contravariant-uses-scheme.en.md) · definition (reviewed)
 
-- [dep.spec-contravariant-uses-ring-hom](../proofs/dep.spec-contravariant-uses-ring-hom.en.md) · definition (draft)
+- [dep.spec-contravariant-uses-ring-hom](../proofs/dep.spec-contravariant-uses-ring-hom.en.md) · definition (reviewed)
 
-- [dep.spec-contravariant-uses-affine-spectrum](../proofs/dep.spec-contravariant-uses-affine-spectrum.en.md) · definition (draft)
+- [dep.spec-contravariant-uses-affine-spectrum](../proofs/dep.spec-contravariant-uses-affine-spectrum.en.md) · definition (reviewed)
 
 - [imp.spec-contravariant](../proofs/imp.spec-contravariant.en.md) · implication (draft)
 

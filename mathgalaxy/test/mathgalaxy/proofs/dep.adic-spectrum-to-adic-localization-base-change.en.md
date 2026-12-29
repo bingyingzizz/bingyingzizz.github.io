@@ -1,4 +1,4 @@
-# dep.adic-spectrum-to-adic-localization-base-change · definition · draft translation
+# dep.adic-spectrum-to-adic-localization-base-change · definition · reviewed translation
 
 def.discrete-adic-rational-open used by prop.adic-localization-base-change
 

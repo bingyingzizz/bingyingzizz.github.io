@@ -10,6 +10,6 @@ English entry · root `../`
 
 - [dep.cond69-subspace-topology-to-topo-ab-group](../proofs/dep.cond69-subspace-topology-to-topo-ab-group.en.md) · definition (draft)
 
-- [dep.cond69-group-hom-to-topo-ab-group](../proofs/dep.cond69-group-hom-to-topo-ab-group.en.md) · definition (draft)
+- [dep.cond69-group-hom-to-topo-ab-group](../proofs/dep.cond69-group-hom-to-topo-ab-group.en.md) · definition (reviewed)
 
 > continued in nodes/def.topo-ab-group.en.5.md

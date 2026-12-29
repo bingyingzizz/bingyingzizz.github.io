@@ -7,9 +7,9 @@ The construction is a quotient and therefore does not require division by $k!$. 
 
 ## Incoming relations and proofs
 
-- [dep.quotient-vs-for-symmetric-power](../proofs/dep.quotient-vs-for-symmetric-power.en.md) · definition (draft)
+- [dep.quotient-vs-for-symmetric-power](../proofs/dep.quotient-vs-for-symmetric-power.en.md) · definition (reviewed)
 
-- [dep.tensor-symmetric](../proofs/dep.tensor-symmetric.en.md) · definition (draft)
+- [dep.tensor-symmetric](../proofs/dep.tensor-symmetric.en.md) · definition (reviewed)
 
 
 Cite: `def.symmetric-power` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

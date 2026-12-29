@@ -1,4 +1,4 @@
-# dep.lex-continuous-topos-morphism.exact-functor · definition · draft translation
+# dep.lex-continuous-topos-morphism.exact-functor · definition · reviewed translation
 
 def.exact-functor used by prop.lex-continuous-topos-morphism
 

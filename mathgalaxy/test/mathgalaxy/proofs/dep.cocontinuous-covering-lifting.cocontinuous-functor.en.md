@@ -1,4 +1,4 @@
-# dep.cocontinuous-covering-lifting.cocontinuous-functor · definition · draft translation
+# dep.cocontinuous-covering-lifting.cocontinuous-functor · definition · reviewed translation
 
 def.cocontinuous-functor used by prop.cocontinuous-covering-lifting
 

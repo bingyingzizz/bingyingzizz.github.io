@@ -1,4 +1,4 @@
-# imp.symplectic-determinant · implication · draft translation
+# imp.symplectic-determinant · implication · reviewed translation
 
 In dimension zero the empty determinant is one. Otherwise, consider the $2n$ positions. For each unordered pairing $M$ of these positions, write its pairs successively as $(i_1,j_1),\ldots,(i_n,j_n)$. Let $\sigma_M$ have values given by this sequence of indices, and set
 $$F(v_1,\ldots,v_{2n})=\sum_M\operatorname{sgn}(\sigma_M)\prod_{r=1}^n\omega(v_{i_r},v_{j_r}).$$

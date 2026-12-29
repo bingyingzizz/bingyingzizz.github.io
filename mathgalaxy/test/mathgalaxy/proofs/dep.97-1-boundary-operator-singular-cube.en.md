@@ -1,4 +1,4 @@
-# dep.97-1-boundary-operator-singular-cube · definition · draft translation
+# dep.97-1-boundary-operator-singular-cube · definition · reviewed translation
 
 def.singular-cube used by def.boundary-operator
 

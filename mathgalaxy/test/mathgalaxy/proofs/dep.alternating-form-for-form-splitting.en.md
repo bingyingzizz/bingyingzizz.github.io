@@ -1,4 +1,4 @@
-# dep.alternating-form-for-form-splitting · definition · draft translation
+# dep.alternating-form-for-form-splitting · definition · reviewed translation
 
 def.alternating-form used by prop.form-splitting
 

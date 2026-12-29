@@ -1,4 +1,4 @@
-# dep.tensor-product-vs-to-tensor-universal-property · definition · draft translation
+# dep.tensor-product-vs-to-tensor-universal-property · definition · reviewed translation
 
 def.tensor-product-vs used by thm.tensor-universal-property
 

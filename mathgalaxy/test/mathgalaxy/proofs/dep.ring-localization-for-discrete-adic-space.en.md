@@ -1,4 +1,4 @@
-# dep.ring-localization-for-discrete-adic-space · definition · draft translation
+# dep.ring-localization-for-discrete-adic-space · definition · reviewed translation
 
 def.ring-localization used by def.discrete-adic-space
 

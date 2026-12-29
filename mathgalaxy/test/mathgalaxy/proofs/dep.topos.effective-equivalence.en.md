@@ -1,4 +1,4 @@
-# dep.topos.effective-equivalence · definition · draft translation
+# dep.topos.effective-equivalence · definition · reviewed translation
 
 def.effective-equivalence used by def.topos
 

@@ -1,4 +1,4 @@
-# dep.97-11-divergence-calculus-interior-product · definition · draft translation
+# dep.97-11-divergence-calculus-interior-product · definition · reviewed translation
 
 def.interior-product used by prop.divergence-calculus
 

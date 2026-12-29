@@ -1,4 +1,4 @@
-# dep.abelian-slice-adjunction-adjoint · definition · draft translation
+# dep.abelian-slice-adjunction-adjoint · definition · reviewed translation
 
 def.adjoint used by prop.abelian-slice-adjunction
 

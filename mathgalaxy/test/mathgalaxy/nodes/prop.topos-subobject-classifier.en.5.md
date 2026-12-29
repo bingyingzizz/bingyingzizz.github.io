@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.topos-subobject-classifier.sieve](../proofs/dep.topos-subobject-classifier.sieve.en.md) · definition (draft)
 
-- [dep.topos-subobject-classifier.grothendieck-topology](../proofs/dep.topos-subobject-classifier.grothendieck-topology.en.md) · definition (draft)
+- [dep.topos-subobject-classifier.grothendieck-topology](../proofs/dep.topos-subobject-classifier.grothendieck-topology.en.md) · definition (reviewed)
 
 
 Cite: `prop.topos-subobject-classifier` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

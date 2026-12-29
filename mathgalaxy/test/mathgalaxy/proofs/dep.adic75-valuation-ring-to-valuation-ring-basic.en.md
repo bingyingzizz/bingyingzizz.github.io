@@ -1,4 +1,4 @@
-# dep.adic75-valuation-ring-to-valuation-ring-basic · definition · draft translation
+# dep.adic75-valuation-ring-to-valuation-ring-basic · definition · reviewed translation
 
 def.valuation-ring used by prop.valuation-ring-basic
 

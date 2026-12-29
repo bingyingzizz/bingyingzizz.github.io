@@ -1,4 +1,4 @@
-# dep.rank-for-inertia-rank · definition · draft translation
+# dep.rank-for-inertia-rank · definition · reviewed translation
 
 def.rank used by cor.inertia-rank
 

@@ -1,4 +1,4 @@
-# dep.topos-morphism-final-map.continuous-map · definition · draft translation
+# dep.topos-morphism-final-map.continuous-map · definition · reviewed translation
 
 def.continuous-map used by prop.topos-morphism-final-map
 

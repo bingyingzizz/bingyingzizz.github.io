@@ -1,4 +1,4 @@
-# def-link.module-hom-determinant-finite-free-top-exterior · definition · draft translation
+# def-link.module-hom-determinant-finite-free-top-exterior · definition · reviewed translation
 
 def.module-hom used by prop.determinant-finite-free-top-exterior
 

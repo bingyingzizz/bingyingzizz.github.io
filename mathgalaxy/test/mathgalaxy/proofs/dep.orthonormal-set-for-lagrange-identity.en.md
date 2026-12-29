@@ -1,4 +1,4 @@
-# dep.orthonormal-set-for-lagrange-identity · definition · draft translation
+# dep.orthonormal-set-for-lagrange-identity · definition · reviewed translation
 
 def.orthonormal-basis-algebraic used by thm.lagrange-identity
 

@@ -1,4 +1,4 @@
-# dep.nondegenerate-form-for-form-complement-dimension · definition · draft translation
+# dep.nondegenerate-form-for-form-complement-dimension · definition · reviewed translation
 
 def.nondegenerate-form used by prop.form-complement-dimension
 

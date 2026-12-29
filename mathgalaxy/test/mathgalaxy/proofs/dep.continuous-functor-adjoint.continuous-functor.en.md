@@ -1,4 +1,4 @@
-# dep.continuous-functor-adjoint.continuous-functor · definition · draft translation
+# dep.continuous-functor-adjoint.continuous-functor · definition · reviewed translation
 
 def.continuous-functor used by prop.continuous-functor-adjoint
 

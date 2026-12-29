@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.boundary-operator)　·　[Chinese page (authoritative)](./def.boundary-operator.md)
 
-- [dep.97-1-boundary-operator-singular-cube](../proofs/dep.97-1-boundary-operator-singular-cube.en.md) · definition (draft)
+- [dep.97-1-boundary-operator-singular-cube](../proofs/dep.97-1-boundary-operator-singular-cube.en.md) · definition (reviewed)
 
 - [dep.97-2-boundary-operator-group-hom](../proofs/dep.97-2-boundary-operator-group-hom.en.md) · definition (draft)
 

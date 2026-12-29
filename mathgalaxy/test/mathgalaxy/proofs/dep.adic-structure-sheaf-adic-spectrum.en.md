@@ -1,4 +1,4 @@
-# dep.adic-structure-sheaf-adic-spectrum · definition · draft translation
+# dep.adic-structure-sheaf-adic-spectrum · definition · reviewed translation
 
 def.discrete-adic-rational-open used by thm.adic-structure-sheaf
 

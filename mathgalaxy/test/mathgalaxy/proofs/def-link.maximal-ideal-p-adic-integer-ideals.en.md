@@ -1,4 +1,4 @@
-# def-link.maximal-ideal-p-adic-integer-ideals · definition · draft translation
+# def-link.maximal-ideal-p-adic-integer-ideals · definition · reviewed translation
 
 def.maximal-ideal used by thm.p-adic-integer-ideals
 

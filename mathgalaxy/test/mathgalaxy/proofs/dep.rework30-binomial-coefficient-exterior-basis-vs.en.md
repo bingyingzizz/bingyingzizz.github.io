@@ -1,4 +1,4 @@
-# dep.rework30-binomial-coefficient-exterior-basis-vs · definition · draft translation
+# dep.rework30-binomial-coefficient-exterior-basis-vs · definition · reviewed translation
 
 def.binomial-coefficient used by prop.exterior-basis-vs
 

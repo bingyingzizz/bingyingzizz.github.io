@@ -7,6 +7,6 @@ Ordinary full faithfulness means bijectivity on Hom sets, whereas higher full fa
 
 ## Incoming relations and proofs
 
-- [dep.adic75-infinity-category-to-adic-rational-forgetful](../proofs/dep.adic75-infinity-category-to-adic-rational-forgetful.en.md) · definition (draft)
+- [dep.adic75-infinity-category-to-adic-rational-forgetful](../proofs/dep.adic75-infinity-category-to-adic-rational-forgetful.en.md) · definition (reviewed)
 
 > continued in nodes/prop.adic-rational-forgetful.en.4.md

@@ -1,4 +1,4 @@
-# dep.quotient-vs-for-symmetric-power · definition · draft translation
+# dep.quotient-vs-for-symmetric-power · definition · reviewed translation
 
 def.quotient-vs used by def.symmetric-power
 

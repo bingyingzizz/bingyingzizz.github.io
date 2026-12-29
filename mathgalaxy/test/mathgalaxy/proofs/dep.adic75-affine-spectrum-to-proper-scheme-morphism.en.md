@@ -1,4 +1,4 @@
-# dep.adic75-affine-spectrum-to-proper-scheme-morphism · definition · draft translation
+# dep.adic75-affine-spectrum-to-proper-scheme-morphism · definition · reviewed translation
 
 def.affine-spectrum used by def.locally-finite-type-scheme-morphism
 

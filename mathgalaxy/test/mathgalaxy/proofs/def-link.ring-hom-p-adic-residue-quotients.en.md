@@ -1,4 +1,4 @@
-# def-link.ring-hom-p-adic-residue-quotients · definition · draft translation
+# def-link.ring-hom-p-adic-residue-quotients · definition · reviewed translation
 
 def.ring-hom used by cor.p-adic-residue-quotients
 

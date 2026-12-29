@@ -4,8 +4,8 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.rework30-binomial-coefficient-exterior-power-finite-free-basis](../proofs/dep.rework30-binomial-coefficient-exterior-power-finite-free-basis.en.md) · definition (draft)
+- [dep.rework30-binomial-coefficient-exterior-power-finite-free-basis](../proofs/dep.rework30-binomial-coefficient-exterior-power-finite-free-basis.en.md) · definition (reviewed)
 
-- [def-link.exterior-power-module-exterior-power-finite-free-basis](../proofs/def-link.exterior-power-module-exterior-power-finite-free-basis.en.md) · definition (draft)
+- [def-link.exterior-power-module-exterior-power-finite-free-basis](../proofs/def-link.exterior-power-module-exterior-power-finite-free-basis.en.md) · definition (reviewed)
 
 > continued in nodes/thm.exterior-power-finite-free-basis.en.5.md

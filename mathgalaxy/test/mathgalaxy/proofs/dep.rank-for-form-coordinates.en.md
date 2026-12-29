@@ -1,4 +1,4 @@
-# dep.rank-for-form-coordinates · definition · draft translation
+# dep.rank-for-form-coordinates · definition · reviewed translation
 
 def.rank used by prop.form-coordinates
 

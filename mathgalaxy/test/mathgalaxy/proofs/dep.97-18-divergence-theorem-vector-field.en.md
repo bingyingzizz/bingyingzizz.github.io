@@ -1,4 +1,4 @@
-# dep.97-18-divergence-theorem-vector-field · definition · draft translation
+# dep.97-18-divergence-theorem-vector-field · definition · reviewed translation
 
 def.vector-field used by thm.divergence-theorem
 

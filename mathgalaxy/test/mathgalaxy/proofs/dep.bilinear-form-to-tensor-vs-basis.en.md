@@ -1,4 +1,4 @@
-# dep.bilinear-form-to-tensor-vs-basis · definition · draft translation
+# dep.bilinear-form-to-tensor-vs-basis · definition · reviewed translation
 
 def.bilinear-map used by prop.tensor-vs-basis
 

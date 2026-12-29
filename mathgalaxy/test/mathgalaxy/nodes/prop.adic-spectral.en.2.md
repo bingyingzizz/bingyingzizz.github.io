@@ -4,11 +4,11 @@ English entry · root `../`
 
 - [dep.adic75-spectral-space-to-adic-spectral](../proofs/dep.adic75-spectral-space-to-adic-spectral.en.md) · definition (draft)
 
-- [dep.adic-spectral-adic-spectrum](../proofs/dep.adic-spectral-adic-spectrum.en.md) · definition (draft)
+- [dep.adic-spectral-adic-spectrum](../proofs/dep.adic-spectral-adic-spectrum.en.md) · definition (reviewed)
 
-- [dep.adic-spectral-compact](../proofs/dep.adic-spectral-compact.en.md) · definition (draft)
+- [dep.adic-spectral-compact](../proofs/dep.adic-spectral-compact.en.md) · definition (reviewed)
 
-- [dep.adic-spectral-topology-base](../proofs/dep.adic-spectral-topology-base.en.md) · definition (draft)
+- [dep.adic-spectral-topology-base](../proofs/dep.adic-spectral-topology-base.en.md) · definition (reviewed)
 
 - [imp.adic-spectral](../proofs/imp.adic-spectral.en.md) · implication (draft)
 

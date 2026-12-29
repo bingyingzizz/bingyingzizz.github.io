@@ -1,4 +1,4 @@
-# dep.lex-reflection-topos.exact-functor · definition · draft translation
+# dep.lex-reflection-topos.exact-functor · definition · reviewed translation
 
 def.exact-functor used by prop.lex-reflection-topos
 

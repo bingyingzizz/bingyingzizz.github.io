@@ -1,4 +1,4 @@
-# dep.spec-contravariant-uses-ring-hom · definition · draft translation
+# dep.spec-contravariant-uses-ring-hom · definition · reviewed translation
 
 def.ring-hom used by prop.spec-contravariant
 

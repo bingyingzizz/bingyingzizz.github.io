@@ -1,4 +1,4 @@
-# dep.97-9-de-rham-homotopy-interior-product · definition · draft translation
+# dep.97-9-de-rham-homotopy-interior-product · definition · reviewed translation
 
 def.interior-product used by prop.de-rham-homotopy
 

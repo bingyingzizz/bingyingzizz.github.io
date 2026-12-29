@@ -1,4 +1,4 @@
-# dep.abelian-slice-adjunction-exact · definition · draft translation
+# dep.abelian-slice-adjunction-exact · definition · reviewed translation
 
 def.exact-functor used by prop.abelian-slice-adjunction
 

@@ -8,7 +8,7 @@ and for a continuous map $f : Y \to X$ one has $\widetilde{E}_{Y} = f^{-1}\widet
 
 - [dep.topos-morphism-final-map.section-functor](../proofs/dep.topos-morphism-final-map.section-functor.en.md) · definition (draft)
 
-- [dep.topos-morphism-final-map.continuous-map](../proofs/dep.topos-morphism-final-map.continuous-map.en.md) · definition (draft)
+- [dep.topos-morphism-final-map.continuous-map](../proofs/dep.topos-morphism-final-map.continuous-map.en.md) · definition (reviewed)
 
 - [def-link.topmorfinal-toposmor](../proofs/def-link.topmorfinal-toposmor.en.md) · definition (reviewed)
 

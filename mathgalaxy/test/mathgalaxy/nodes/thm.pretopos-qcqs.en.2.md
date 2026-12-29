@@ -11,8 +11,8 @@ One recovers the original pretopos up to equivalence from the corresponding shea
 
 - [dep.pretopos-qcqs.pretopos](../proofs/dep.pretopos-qcqs.pretopos.en.md) · definition (draft)
 
-- [dep.pretopos-qcqs.precanonical-topology](../proofs/dep.pretopos-qcqs.precanonical-topology.en.md) · definition (draft)
+- [dep.pretopos-qcqs.precanonical-topology](../proofs/dep.pretopos-qcqs.precanonical-topology.en.md) · definition (reviewed)
 
-- [dep.pretopos-qcqs.cat-equivalence](../proofs/dep.pretopos-qcqs.cat-equivalence.en.md) · definition (draft)
+- [dep.pretopos-qcqs.cat-equivalence](../proofs/dep.pretopos-qcqs.cat-equivalence.en.md) · definition (reviewed)
 
 > continued in nodes/thm.pretopos-qcqs.en.3.md

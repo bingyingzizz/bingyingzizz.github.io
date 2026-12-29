@@ -1,4 +1,4 @@
-# dep.manifold-chart-to-exterior-derivative-manifold · definition · draft translation
+# dep.manifold-chart-to-exterior-derivative-manifold · definition · reviewed translation
 
 def.manifold-chart used by def.exterior-derivative-manifold
 

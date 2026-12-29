@@ -1,4 +1,4 @@
-# dep.direct-sum-for-form-splitting · definition · draft translation
+# dep.direct-sum-for-form-splitting · definition · reviewed translation
 
 def.direct-sum used by prop.form-splitting
 

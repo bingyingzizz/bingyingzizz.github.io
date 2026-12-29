@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [def-link.free-module-standard-exterior-power-finite-free-basis](../proofs/def-link.free-module-standard-exterior-power-finite-free-basis.en.md) · definition (draft)
 
-- [def-link.permutation-group-exterior-power-finite-free-basis](../proofs/def-link.permutation-group-exterior-power-finite-free-basis.en.md) · definition (draft)
+- [def-link.permutation-group-exterior-power-finite-free-basis](../proofs/def-link.permutation-group-exterior-power-finite-free-basis.en.md) · definition (reviewed)
 
 - [imp.exterior-power-finite-free-basis](../proofs/imp.exterior-power-finite-free-basis.en.md) · implication (reviewed)
 

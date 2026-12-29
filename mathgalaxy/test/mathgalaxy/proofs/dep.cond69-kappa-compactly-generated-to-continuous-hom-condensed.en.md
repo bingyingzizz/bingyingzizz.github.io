@@ -1,4 +1,4 @@
-# dep.cond69-kappa-compactly-generated-to-continuous-hom-condensed · definition · draft translation
+# dep.cond69-kappa-compactly-generated-to-continuous-hom-condensed · definition · reviewed translation
 
 def.kappa-compactly-generated used by prop.continuous-hom-condensed
 

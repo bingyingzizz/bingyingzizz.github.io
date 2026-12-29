@@ -1,4 +1,4 @@
-# dep.mf-extd-derham · definition · draft translation
+# dep.mf-extd-derham · definition · reviewed translation
 
 def.exterior-derivative-manifold used by def.de-rham-complex
 

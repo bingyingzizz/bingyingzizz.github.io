@@ -1,4 +1,4 @@
-# dep.topos-subobject-classifier.grothendieck-topology · definition · draft translation
+# dep.topos-subobject-classifier.grothendieck-topology · definition · reviewed translation
 
 def.grothendieck-topology used by prop.topos-subobject-classifier
 

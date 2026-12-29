@@ -1,4 +1,4 @@
-# imp.witt-cancellation · implication · draft translation
+# imp.witt-cancellation · implication · reviewed translation
 
 lem.witt-extension + def.form-isometry ⇒ thm.witt-cancellation
 

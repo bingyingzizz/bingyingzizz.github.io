@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.gram-matrix-for-adjoint-gram](../proofs/dep.gram-matrix-for-adjoint-gram.en.md) · definition (draft)
 
-- [dep.operator-adjoint-for-adjoint-gram](../proofs/dep.operator-adjoint-for-adjoint-gram.en.md) · definition (draft)
+- [dep.operator-adjoint-for-adjoint-gram](../proofs/dep.operator-adjoint-for-adjoint-gram.en.md) · definition (reviewed)
 
 - [dep.conjugate-transpose-for-adjoint-gram](../proofs/dep.conjugate-transpose-for-adjoint-gram.en.md) · definition (draft)
 

@@ -1,4 +1,4 @@
-# dep.nondegenerate-form-for-hyperbolic-plane · definition · draft translation
+# dep.nondegenerate-form-for-hyperbolic-plane · definition · reviewed translation
 
 def.nondegenerate-form used by def.hyperbolic-plane
 

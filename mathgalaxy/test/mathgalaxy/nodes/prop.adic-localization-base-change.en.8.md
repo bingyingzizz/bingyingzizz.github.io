@@ -4,10 +4,10 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.adic75-integral-closure-in-ring-to-adic-localization-base-change](../proofs/dep.adic75-integral-closure-in-ring-to-adic-localization-base-change.en.md) · definition (draft)
+- [dep.adic75-integral-closure-in-ring-to-adic-localization-base-change](../proofs/dep.adic75-integral-closure-in-ring-to-adic-localization-base-change.en.md) · definition (reviewed)
 
-- [dep.adic75-adjoint-to-adic-localization-base-change](../proofs/dep.adic75-adjoint-to-adic-localization-base-change.en.md) · definition (draft)
+- [dep.adic75-adjoint-to-adic-localization-base-change](../proofs/dep.adic75-adjoint-to-adic-localization-base-change.en.md) · definition (reviewed)
 
-- [dep.adic75-ff-faithful-to-adic-localization-base-change](../proofs/dep.adic75-ff-faithful-to-adic-localization-base-change.en.md) · definition (draft)
+- [dep.adic75-ff-faithful-to-adic-localization-base-change](../proofs/dep.adic75-ff-faithful-to-adic-localization-base-change.en.md) · definition (reviewed)
 
 > continued in nodes/prop.adic-localization-base-change.en.9.md

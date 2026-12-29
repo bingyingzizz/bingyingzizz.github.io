@@ -1,4 +1,4 @@
-# dep.congruent-matrices-for-form-coordinates · definition · draft translation
+# dep.congruent-matrices-for-form-coordinates · definition · reviewed translation
 
 def.congruent-matrices used by prop.form-coordinates
 

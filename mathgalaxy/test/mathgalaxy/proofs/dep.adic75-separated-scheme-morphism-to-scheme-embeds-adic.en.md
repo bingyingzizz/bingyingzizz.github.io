@@ -1,4 +1,4 @@
-# dep.adic75-separated-scheme-morphism-to-scheme-embeds-adic · definition · draft translation
+# dep.adic75-separated-scheme-morphism-to-scheme-embeds-adic · definition · reviewed translation
 
 def.separated-scheme-morphism used by prop.scheme-embeds-adic
 

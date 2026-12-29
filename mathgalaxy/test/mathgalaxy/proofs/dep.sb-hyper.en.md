@@ -1,4 +1,4 @@
-# dep.sb-hyper · analogy · draft translation
+# dep.sb-hyper · analogy · reviewed translation
 
 def.hyperbolic-plane ~ def.symplectic-basis
 

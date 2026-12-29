@@ -7,7 +7,7 @@ If the locally ringed space $(X,\mathcal O_X)$ is isomorphic as a locally ringed
 
 ## Incoming relations and proofs
 
-- [dep.scheme-uses-affine-spectrum](../proofs/dep.scheme-uses-affine-spectrum.en.md) · definition (draft)
+- [dep.scheme-uses-affine-spectrum](../proofs/dep.scheme-uses-affine-spectrum.en.md) · definition (reviewed)
 
 - [dep.q19-affine-locally-ringed](../proofs/dep.q19-affine-locally-ringed.en.md) · definition (draft)
 

@@ -11,6 +11,6 @@ Over any field $K$, if $A\in\mathrm{Sp}(2n,K)$, then the determinant $\det A$ eq
 
 ## Incoming relations and proofs
 
-- [imp.symplectic-determinant](../proofs/imp.symplectic-determinant.en.md) · implication (draft)
+- [imp.symplectic-determinant](../proofs/imp.symplectic-determinant.en.md) · implication (reviewed)
 
 > continued in nodes/prop.symplectic-determinant.en.2.md

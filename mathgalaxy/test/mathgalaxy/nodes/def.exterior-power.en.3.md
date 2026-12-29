@@ -4,9 +4,9 @@ English entry · root `../`
 
 ## Incoming relations and proofs
 
-- [dep.quotient-vs-for-exterior-power](../proofs/dep.quotient-vs-for-exterior-power.en.md) · definition (draft)
+- [dep.quotient-vs-for-exterior-power](../proofs/dep.quotient-vs-for-exterior-power.en.md) · definition (reviewed)
 
-- [dep.tensor-exterior](../proofs/dep.tensor-exterior.en.md) · definition (draft)
+- [dep.tensor-exterior](../proofs/dep.tensor-exterior.en.md) · definition (reviewed)
 
 - [dep.alternating-exteriorpower](../proofs/dep.alternating-exteriorpower.en.md) · definition (draft)
 

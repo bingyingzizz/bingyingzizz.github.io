@@ -1,4 +1,4 @@
-# dep.lex-reflection-topos.reflective-subcategory · definition · draft translation
+# dep.lex-reflection-topos.reflective-subcategory · definition · reviewed translation
 
 def.reflective-subcategory used by prop.lex-reflection-topos
 

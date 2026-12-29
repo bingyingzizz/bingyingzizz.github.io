@@ -1,4 +1,4 @@
-# imp.tensor-universal-property · implication · draft translation
+# imp.tensor-universal-property · implication · reviewed translation
 
 Coordinates are unique, so this is well-defined and linear. If $v=\sum_i x_ie_i$ and $w=\sum_j y_jf_j$, then $v\otimes w=\sum_{i,j}x_iy_j e_i\otimes f_j$, and substitution and bilinearity give $\widetilde B(v\otimes w)=B(v,w)$. This equality already determines every value on the basis vectors, so the extension is unique.
 

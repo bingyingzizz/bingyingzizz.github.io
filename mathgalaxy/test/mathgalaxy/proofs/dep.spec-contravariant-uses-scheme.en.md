@@ -1,4 +1,4 @@
-# dep.spec-contravariant-uses-scheme · definition · draft translation
+# dep.spec-contravariant-uses-scheme · definition · reviewed translation
 
 def.scheme used by prop.spec-contravariant
 

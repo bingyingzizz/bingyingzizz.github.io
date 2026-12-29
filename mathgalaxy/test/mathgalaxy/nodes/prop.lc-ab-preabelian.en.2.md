@@ -11,6 +11,6 @@ A continuous bijection need not have a continuous inverse. The identity map here
 
 ## Incoming relations and proofs
 
-- [dep.cond69-locally-compact-space-to-lc-ab-preabelian](../proofs/dep.cond69-locally-compact-space-to-lc-ab-preabelian.en.md) · definition (draft)
+- [dep.cond69-locally-compact-space-to-lc-ab-preabelian](../proofs/dep.cond69-locally-compact-space-to-lc-ab-preabelian.en.md) · definition (reviewed)
 
 > continued in nodes/prop.lc-ab-preabelian.en.3.md

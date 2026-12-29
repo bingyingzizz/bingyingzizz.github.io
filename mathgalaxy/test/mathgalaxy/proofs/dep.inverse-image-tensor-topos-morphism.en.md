@@ -1,4 +1,4 @@
-# dep.inverse-image-tensor-topos-morphism · definition · draft translation
+# dep.inverse-image-tensor-topos-morphism · definition · reviewed translation
 
 def.topos-morphism used by prop.inverse-image-tensor
 

@@ -10,7 +10,7 @@ English entry · root `../`
 
 - [dep.inner-product-for-gram-coordinates](../proofs/dep.inner-product-for-gram-coordinates.en.md) · definition (draft)
 
-- [imp.gram-coordinates](../proofs/imp.gram-coordinates.en.md) · implication (draft)
+- [imp.gram-coordinates](../proofs/imp.gram-coordinates.en.md) · implication (reviewed)
 
 
 Cite: `prop.gram-coordinates` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

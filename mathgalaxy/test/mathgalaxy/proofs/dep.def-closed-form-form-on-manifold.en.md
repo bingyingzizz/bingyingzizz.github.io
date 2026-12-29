@@ -1,4 +1,4 @@
-# dep.def-closed-form-form-on-manifold · definition · draft translation
+# dep.def-closed-form-form-on-manifold · definition · reviewed translation
 
 def.form-on-manifold used by def.closed-form
 

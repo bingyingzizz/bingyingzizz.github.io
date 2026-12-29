@@ -4,6 +4,6 @@ English entry · root `../`
 
 - [dep.ml14-free-module-standard-to-symmetric-power-finite-free-basis](../proofs/dep.ml14-free-module-standard-to-symmetric-power-finite-free-basis.en.md) · definition (draft)
 
-- [dep.ml14-polynomial-ring-over-ring-to-symmetric-power-finite-free-basis](../proofs/dep.ml14-polynomial-ring-over-ring-to-symmetric-power-finite-free-basis.en.md) · definition (draft)
+- [dep.ml14-polynomial-ring-over-ring-to-symmetric-power-finite-free-basis](../proofs/dep.ml14-polynomial-ring-over-ring-to-symmetric-power-finite-free-basis.en.md) · definition (reviewed)
 
 > continued in nodes/prop.symmetric-power-finite-free-basis.en.7.md

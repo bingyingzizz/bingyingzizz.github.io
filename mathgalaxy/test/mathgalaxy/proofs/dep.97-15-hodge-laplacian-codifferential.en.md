@@ -1,4 +1,4 @@
-# dep.97-15-hodge-laplacian-codifferential · definition · draft translation
+# dep.97-15-hodge-laplacian-codifferential · definition · reviewed translation
 
 def.codifferential used by def.hodge-laplacian
 

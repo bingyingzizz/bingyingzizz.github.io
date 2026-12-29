@@ -1,4 +1,4 @@
-# dep.vector-field-to-riemannian-gradient-well-defined · definition · draft translation
+# dep.vector-field-to-riemannian-gradient-well-defined · definition · reviewed translation
 
 def.vector-field used by prop.riemannian-gradient-well-defined
 

@@ -1,4 +1,4 @@
-# dep.canonical-sheaf-representability.representable · definition · draft translation
+# dep.canonical-sheaf-representability.representable · definition · reviewed translation
 
 def.representable used by prop.canonical-sheaf-representability
 

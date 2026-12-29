@@ -1,4 +1,4 @@
-# dep.presheaf-to-slice-covering-sieve · definition · draft translation
+# dep.presheaf-to-slice-covering-sieve · definition · reviewed translation
 
 def.presheaf used by prop.slice-covering-sieve
 

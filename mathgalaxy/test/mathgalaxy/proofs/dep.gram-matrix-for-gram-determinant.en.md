@@ -1,4 +1,4 @@
-# dep.gram-matrix-for-gram-determinant · definition · draft translation
+# dep.gram-matrix-for-gram-determinant · definition · reviewed translation
 
 def.gram-matrix used by prop.gram-determinant
 

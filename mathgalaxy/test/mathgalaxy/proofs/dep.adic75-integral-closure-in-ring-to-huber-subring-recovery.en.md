@@ -1,4 +1,4 @@
-# dep.adic75-integral-closure-in-ring-to-huber-subring-recovery · definition · draft translation
+# dep.adic75-integral-closure-in-ring-to-huber-subring-recovery · definition · reviewed translation
 
 def.integral-closure-in-ring used by prop.huber-subring-recovery
 

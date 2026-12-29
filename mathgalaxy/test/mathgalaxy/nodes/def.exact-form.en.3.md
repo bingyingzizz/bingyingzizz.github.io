@@ -6,11 +6,11 @@ If one primitive $\eta$ is known, another form $\eta'$ is also a primitive exact
 
 ## Incoming relations and proofs
 
-- [dep.def-exact-form-form-on-manifold](../proofs/dep.def-exact-form-form-on-manifold.en.md) · definition (draft)
+- [dep.def-exact-form-form-on-manifold](../proofs/dep.def-exact-form-form-on-manifold.en.md) · definition (reviewed)
 
 - [dep.exact-derham](../proofs/dep.exact-derham.en.md) · definition (reviewed)
 
-- [dep.exact-boundary](../proofs/dep.exact-boundary.en.md) · definition (draft)
+- [dep.exact-boundary](../proofs/dep.exact-boundary.en.md) · definition (reviewed)
 
 - [dep.exact-extd](../proofs/dep.exact-extd.en.md) · definition (reviewed)
 

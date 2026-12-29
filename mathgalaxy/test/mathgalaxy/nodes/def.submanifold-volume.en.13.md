@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.mf2-density-subvol](../proofs/dep.mf2-density-subvol.en.md) · definition (reviewed)
 
-- [dep.mf2-iop-subvol](../proofs/dep.mf2-iop-subvol.en.md) · definition (draft)
+- [dep.mf2-iop-subvol](../proofs/dep.mf2-iop-subvol.en.md) · definition (reviewed)
 
 
 Cite: `def.submanifold-volume` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

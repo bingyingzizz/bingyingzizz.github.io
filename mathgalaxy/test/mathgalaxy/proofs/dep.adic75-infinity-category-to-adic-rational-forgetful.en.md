@@ -1,4 +1,4 @@
-# dep.adic75-infinity-category-to-adic-rational-forgetful · definition · draft translation
+# dep.adic75-infinity-category-to-adic-rational-forgetful · definition · reviewed translation
 
 def.infinity-category used by prop.adic-rational-forgetful
 

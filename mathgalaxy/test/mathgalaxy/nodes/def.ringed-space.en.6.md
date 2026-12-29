@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.locally-ringed-space-uses-topology](../proofs/dep.locally-ringed-space-uses-topology.en.md) · definition (draft)
 
-- [dep.locally-ringed-space-uses-sheaf](../proofs/dep.locally-ringed-space-uses-sheaf.en.md) · definition (draft)
+- [dep.locally-ringed-space-uses-sheaf](../proofs/dep.locally-ringed-space-uses-sheaf.en.md) · definition (reviewed)
 
 - [dep.locally-ringed-space-uses-continuous-map](../proofs/dep.locally-ringed-space-uses-continuous-map.en.md) · definition (draft)
 

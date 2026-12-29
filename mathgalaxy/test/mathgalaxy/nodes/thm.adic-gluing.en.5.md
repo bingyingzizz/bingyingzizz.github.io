@@ -10,6 +10,6 @@ English entry · root `../`
 
 - [dep.adicgluing-triangulated](../proofs/dep.adicgluing-triangulated.en.md) · definition (draft)
 
-- [dep.discrete-adic-space-to-adic-gluing](../proofs/dep.discrete-adic-space-to-adic-gluing.en.md) · definition (draft)
+- [dep.discrete-adic-space-to-adic-gluing](../proofs/dep.discrete-adic-space-to-adic-gluing.en.md) · definition (reviewed)
 
 > continued in nodes/thm.adic-gluing.en.6.md

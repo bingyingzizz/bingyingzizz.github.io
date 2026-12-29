@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.adic-valuation-points)　·　[Chinese page (authoritative)](./prop.adic-valuation-points.md)
 
-- [dep.adic75-ring-valuation-to-adic-valuation-points](../proofs/dep.adic75-ring-valuation-to-adic-valuation-points.en.md) · definition (draft)
+- [dep.adic75-ring-valuation-to-adic-valuation-points](../proofs/dep.adic75-ring-valuation-to-adic-valuation-points.en.md) · definition (reviewed)
 
 - [dep.adic75-valuation-ring-to-adic-valuation-points](../proofs/dep.adic75-valuation-ring-to-adic-valuation-points.en.md) · definition (draft)
 

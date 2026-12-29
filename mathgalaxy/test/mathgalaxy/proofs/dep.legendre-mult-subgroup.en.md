@@ -1,4 +1,4 @@
-# dep.legendre-mult-subgroup · definition · draft translation
+# dep.legendre-mult-subgroup · definition · reviewed translation
 
 def.subgroup used by prop.legendre-multiplicativity
 

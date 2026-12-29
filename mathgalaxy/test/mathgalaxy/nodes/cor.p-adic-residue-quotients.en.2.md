@@ -8,6 +8,6 @@ English entry · root `../`
 
 - [def-link.quotient-ring-p-adic-residue-quotients](../proofs/def-link.quotient-ring-p-adic-residue-quotients.en.md) · definition (draft)
 
-- [def-link.ring-hom-p-adic-residue-quotients](../proofs/def-link.ring-hom-p-adic-residue-quotients.en.md) · definition (draft)
+- [def-link.ring-hom-p-adic-residue-quotients](../proofs/def-link.ring-hom-p-adic-residue-quotients.en.md) · definition (reviewed)
 
 > continued in nodes/cor.p-adic-residue-quotients.en.3.md

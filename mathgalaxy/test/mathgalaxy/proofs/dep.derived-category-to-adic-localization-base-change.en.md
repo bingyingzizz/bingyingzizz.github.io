@@ -1,4 +1,4 @@
-# dep.derived-category-to-adic-localization-base-change · definition · draft translation
+# dep.derived-category-to-adic-localization-base-change · definition · reviewed translation
 
 def.derived-category used by prop.adic-localization-base-change
 

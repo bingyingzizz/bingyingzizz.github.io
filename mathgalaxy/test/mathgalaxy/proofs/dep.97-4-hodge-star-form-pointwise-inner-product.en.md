@@ -1,4 +1,4 @@
-# dep.97-4-hodge-star-form-pointwise-inner-product · definition · draft translation
+# dep.97-4-hodge-star-form-pointwise-inner-product · definition · reviewed translation
 
 def.form-pointwise-inner-product used by def.hodge-star
 

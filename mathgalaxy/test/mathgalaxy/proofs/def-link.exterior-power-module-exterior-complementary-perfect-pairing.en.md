@@ -1,4 +1,4 @@
-# def-link.exterior-power-module-exterior-complementary-perfect-pairing · definition · draft translation
+# def-link.exterior-power-module-exterior-complementary-perfect-pairing · definition · reviewed translation
 
 def.exterior-power-module used by prop.exterior-complementary-perfect-pairing
 

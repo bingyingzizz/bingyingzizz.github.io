@@ -9,8 +9,8 @@ The difference vector may be an isotropic vector; in that case one can reflect a
 
 - [dep.bilinear-form-for-equal-norm-isometry](../proofs/dep.bilinear-form-for-equal-norm-isometry.en.md) · definition (draft)
 
-- [dep.form-isometry-for-equal-norm-isometry](../proofs/dep.form-isometry-for-equal-norm-isometry.en.md) · definition (draft)
+- [dep.form-isometry-for-equal-norm-isometry](../proofs/dep.form-isometry-for-equal-norm-isometry.en.md) · definition (reviewed)
 
-- [dep.characteristic-for-equal-norm-isometry](../proofs/dep.characteristic-for-equal-norm-isometry.en.md) · definition (draft)
+- [dep.characteristic-for-equal-norm-isometry](../proofs/dep.characteristic-for-equal-norm-isometry.en.md) · definition (reviewed)
 
 > continued in nodes/lem.equal-norm-isometry.en.3.md

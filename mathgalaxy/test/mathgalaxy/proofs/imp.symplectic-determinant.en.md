@@ -1,4 +1,4 @@
-# imp.symplectic-determinant · implication · draft translation
+# imp.symplectic-determinant · implication · reviewed translation
 
 prop.symplectic-group + thm.det-exists-unique + prop.alternating-sign + prop.permutation-sign ⇒ prop.symplectic-determinant
 

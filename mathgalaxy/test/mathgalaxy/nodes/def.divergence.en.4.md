@@ -9,6 +9,6 @@ Divergence describes the relative rate of change of volume along the flow of a v
 
 - [dep.97-7-divergence-volume-form](../proofs/dep.97-7-divergence-volume-form.en.md) · definition (draft)
 
-- [dep.97-8-divergence-vector-field](../proofs/dep.97-8-divergence-vector-field.en.md) · definition (draft)
+- [dep.97-8-divergence-vector-field](../proofs/dep.97-8-divergence-vector-field.en.md) · definition (reviewed)
 
 > continued in nodes/def.divergence.en.5.md

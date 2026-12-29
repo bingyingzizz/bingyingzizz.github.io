@@ -7,9 +7,9 @@ This is the special case of element order in `def.group-order` applied to the un
 
 ## Incoming relations and proofs
 
-- [dep.group-order-order-mod-n](../proofs/dep.group-order-order-mod-n.en.md) · definition (draft)
+- [dep.group-order-order-mod-n](../proofs/dep.group-order-order-mod-n.en.md) · definition (reviewed)
 
-- [e157.definition](../proofs/e157.definition.en.md) · definition (draft)
+- [e157.definition](../proofs/e157.definition.en.md) · definition (reviewed)
 
 - [dep.ordmod-gcd](../proofs/dep.ordmod-gcd.en.md) · definition (reviewed)
 

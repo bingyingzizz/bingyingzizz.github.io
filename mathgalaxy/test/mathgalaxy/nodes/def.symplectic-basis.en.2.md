@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=def.symplectic-basis)　·　[Chinese page (authoritative)](./def.symplectic-basis.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 The basis vectors are arranged in two groups. If they are instead arranged in pairs, the corresponding two-by-two blocks form a block-diagonal matrix.
 
 ## Incoming relations and proofs
@@ -11,7 +11,7 @@ The basis vectors are arranged in two groups. If they are instead arranged in pa
 
 - [dep.sb-vs](../proofs/dep.sb-vs.en.md) · definition (draft)
 
-- [dep.sb-hyper](../proofs/dep.sb-hyper.en.md) · analogy (draft)
+- [dep.sb-hyper](../proofs/dep.sb-hyper.en.md) · analogy (reviewed)
 
 
 Cite: `def.symplectic-basis` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

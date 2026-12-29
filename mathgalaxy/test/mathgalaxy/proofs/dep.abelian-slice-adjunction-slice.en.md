@@ -1,4 +1,4 @@
-# dep.abelian-slice-adjunction-slice · definition · draft translation
+# dep.abelian-slice-adjunction-slice · definition · reviewed translation
 
 def.slice-category used by prop.abelian-slice-adjunction
 

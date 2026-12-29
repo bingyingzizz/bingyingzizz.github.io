@@ -1,4 +1,4 @@
-# dep.divergence-to-green-first-identity · definition · draft translation
+# dep.divergence-to-green-first-identity · definition · reviewed translation
 
 def.divergence used by thm.green-first-identity
 

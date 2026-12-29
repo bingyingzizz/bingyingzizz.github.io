@@ -1,4 +1,4 @@
-# dep.cond69-hausdorff-to-lc-ab-preabelian · definition · draft translation
+# dep.cond69-hausdorff-to-lc-ab-preabelian · definition · reviewed translation
 
 def.hausdorff used by prop.lc-ab-preabelian
 

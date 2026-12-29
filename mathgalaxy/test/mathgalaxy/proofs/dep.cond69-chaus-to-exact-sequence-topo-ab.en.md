@@ -1,4 +1,4 @@
-# dep.cond69-chaus-to-exact-sequence-topo-ab · definition · draft translation
+# dep.cond69-chaus-to-exact-sequence-topo-ab · definition · reviewed translation
 
 def.chaus used by prop.exact-sequence-topo-ab
 

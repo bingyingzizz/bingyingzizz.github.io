@@ -1,4 +1,4 @@
-# dep.giraud.exact-functor · definition · draft translation
+# dep.giraud.exact-functor · definition · reviewed translation
 
 def.exact-functor used by thm.giraud
 

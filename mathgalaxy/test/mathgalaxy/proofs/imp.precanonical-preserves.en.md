@@ -1,4 +1,4 @@
-# imp.precanonical-preserves · implication · draft translation
+# imp.precanonical-preserves · implication · reviewed translation
 
 prop.precanonical-sheaf + prop.precanonical-subcanonical + lem.yoneda ⇒ prop.precanonical-preserves
 

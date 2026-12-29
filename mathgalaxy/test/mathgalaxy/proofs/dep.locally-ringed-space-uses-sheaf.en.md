@@ -1,4 +1,4 @@
-# dep.locally-ringed-space-uses-sheaf · definition · draft translation
+# dep.locally-ringed-space-uses-sheaf · definition · reviewed translation
 
 def.presheaf-valued used by def.ringed-space
 

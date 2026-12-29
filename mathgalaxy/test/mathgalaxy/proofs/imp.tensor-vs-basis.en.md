@@ -1,4 +1,4 @@
-# imp.tensor-vs-basis · implication · draft translation
+# imp.tensor-vs-basis · implication · reviewed translation
 
 def.tensor-product-vs + prop.basis-unique-expansion ⇒ prop.tensor-vs-basis
 

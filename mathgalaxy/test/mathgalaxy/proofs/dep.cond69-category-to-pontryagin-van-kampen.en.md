@@ -1,4 +1,4 @@
-# dep.cond69-category-to-pontryagin-van-kampen · definition · draft translation
+# dep.cond69-category-to-pontryagin-van-kampen · definition · reviewed translation
 
 def.category used by thm.pontryagin-van-kampen
 

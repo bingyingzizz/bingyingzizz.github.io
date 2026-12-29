@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.adic-cover-conservative)　·　[Chinese page (authoritative)](./lem.adic-cover-conservative.md)
 
-- [dep.adic-spectrum-to-adic-cover-conservative](../proofs/dep.adic-spectrum-to-adic-cover-conservative.en.md) · definition (draft)
+- [dep.adic-spectrum-to-adic-cover-conservative](../proofs/dep.adic-spectrum-to-adic-cover-conservative.en.md) · definition (reviewed)
 
 - [dep.analytic-ring-map-to-adic-cover-conservative](../proofs/dep.analytic-ring-map-to-adic-cover-conservative.en.md) · definition (draft)
 

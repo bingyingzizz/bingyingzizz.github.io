@@ -61,6 +61,7 @@
 
   
   <section class="sec statement"><h2>Statement</h2><p>Let <span class="mx">$t$</span> be a term and <span class="mx">$x$</span> a variable. For a term <span class="mx">$u$</span>, simultaneously replace every occurrence of <span class="mx">$x$</span> by <span class="mx">$t$</span>; denote the result <span class="mx">$u[t/x]$</span>. For a formula <span class="mx">$\varphi$</span>, simultaneously replace every free occurrence of <span class="mx">$x$</span> by <span class="mx">$t$</span>; denote it <span class="mx">$\varphi[t/x]$</span>. Bound occurrences are not replaced.</p><p>If each free occurrence of <span class="mx">$x$</span> in <span class="mx">$\varphi$</span> is outside the scope of quantifiers binding any variable of <span class="mx">$t$</span>, then <span class="mx">$t$</span> is said to be <strong>free for <span class="mx">$x$</span></strong> in <span class="mx">$\varphi$</span>. Otherwise first consistently rename the conflicting bound variables and the occurrences they bind to fresh variables, then substitute. In this case the result is determined only up to renaming bound variables.</p></section>
+  
   <section class="sec notes"><h2>Notes</h2><p>Take <span class="mx">$\varphi=\exists y\,(y&gt;x)$</span> in the usual order of natural numbers. Directly replacing <span class="mx">$x$</span> by <span class="mx">$y$</span> gives the always false <span class="mx">$\exists y\,(y&gt;y)$</span>, as the newly introduced <span class="mx">$y$</span> is captured. Rename the original bound variable to <span class="mx">$z$</span> first; then <span class="mx">$\varphi[y/x]=\exists z\,(z&gt;y)$</span> is true for every <span class="mx">$y$</span>. See <a class="pn-xlink" data-xlink="lem.semantic-substitution" href="lem.semantic-substitution.en.html" title="Substitution lemma">Substitution lemma</a> for the relation between free substitution and changing an assignment.</p></section>
 
 <section class="sec"><h2>Properties and results</h2><a href="lem.semantic-substitution.en.html">Substitution lemma</a></section>
@@ -81,7 +82,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>MathGalaxy · content v1.0.0 · snapshot <code>7a77081157</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>098d51f265</code> · English text is a draft translation; the Chinese text is authoritative</p>
   <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
      <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
 </footer>

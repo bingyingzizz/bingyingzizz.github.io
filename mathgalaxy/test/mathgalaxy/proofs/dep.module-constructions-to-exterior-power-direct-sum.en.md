@@ -1,4 +1,4 @@
-# dep.module-constructions-to-exterior-power-direct-sum · definition · draft translation
+# dep.module-constructions-to-exterior-power-direct-sum · definition · reviewed translation
 
 def.module-constructions used by thm.exterior-power-direct-sum
 

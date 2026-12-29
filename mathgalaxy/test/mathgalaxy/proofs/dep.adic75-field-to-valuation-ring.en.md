@@ -1,4 +1,4 @@
-# dep.adic75-field-to-valuation-ring · definition · draft translation
+# dep.adic75-field-to-valuation-ring · definition · reviewed translation
 
 def.field used by def.valuation-ring
 

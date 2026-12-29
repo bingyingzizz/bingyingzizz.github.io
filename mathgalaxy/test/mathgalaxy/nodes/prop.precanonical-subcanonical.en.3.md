@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.precanonical-subcanonical.precanonical-topology](../proofs/dep.precanonical-subcanonical.precanonical-topology.en.md) · definition (draft)
 
-- [dep.precanonical-subcanonical.canonical-topology](../proofs/dep.precanonical-subcanonical.canonical-topology.en.md) · definition (draft)
+- [dep.precanonical-subcanonical.canonical-topology](../proofs/dep.precanonical-subcanonical.canonical-topology.en.md) · definition (reviewed)
 
 - [dep.precanonical-subcanonical.representable](../proofs/dep.precanonical-subcanonical.representable.en.md) · definition (draft)
 

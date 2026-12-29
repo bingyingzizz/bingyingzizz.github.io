@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.abelian-slice-adjunction)　·　[Chinese page (authoritative)](./prop.abelian-slice-adjunction.md)
 
-- [dep.abelian-slice-adjunction-exact](../proofs/dep.abelian-slice-adjunction-exact.en.md) · definition (draft)
+- [dep.abelian-slice-adjunction-exact](../proofs/dep.abelian-slice-adjunction-exact.en.md) · definition (reviewed)
 
-- [dep.abelian-slice-adjunction-adjoint](../proofs/dep.abelian-slice-adjunction-adjoint.en.md) · definition (draft)
+- [dep.abelian-slice-adjunction-adjoint](../proofs/dep.abelian-slice-adjunction-adjoint.en.md) · definition (reviewed)
 
 - [imp.abelian-slice-sums](../proofs/imp.abelian-slice-sums.en.md) · implication (draft)
 

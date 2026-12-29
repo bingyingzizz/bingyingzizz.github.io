@@ -1,4 +1,4 @@
-# dep.divergence-to-laplace-beltrami · definition · draft translation
+# dep.divergence-to-laplace-beltrami · definition · reviewed translation
 
 def.divergence used by def.laplace-beltrami
 

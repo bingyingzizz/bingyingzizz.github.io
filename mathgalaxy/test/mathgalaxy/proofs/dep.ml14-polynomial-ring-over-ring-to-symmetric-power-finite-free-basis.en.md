@@ -1,4 +1,4 @@
-# dep.ml14-polynomial-ring-over-ring-to-symmetric-power-finite-free-basis · definition · draft translation
+# dep.ml14-polynomial-ring-over-ring-to-symmetric-power-finite-free-basis · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by prop.symmetric-power-finite-free-basis
 

@@ -1,4 +1,4 @@
-# dep.legendre-mult-zmodn · definition · draft translation
+# dep.legendre-mult-zmodn · definition · reviewed translation
 
 def.zmodn used by prop.legendre-multiplicativity
 

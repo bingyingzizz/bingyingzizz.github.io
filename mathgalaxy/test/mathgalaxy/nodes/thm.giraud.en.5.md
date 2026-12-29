@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.giraud)　·　[Chinese page (authoritative)](./thm.giraud.md)
 
-- [dep.giraud.topologically-generating](../proofs/dep.giraud.topologically-generating.en.md) · definition (draft)
+- [dep.giraud.topologically-generating](../proofs/dep.giraud.topologically-generating.en.md) · definition (reviewed)
 
 - [dep.giraud.reflective-subcategory](../proofs/dep.giraud.reflective-subcategory.en.md) · definition (draft)
 
-- [dep.giraud.exact-functor](../proofs/dep.giraud.exact-functor.en.md) · definition (draft)
+- [dep.giraud.exact-functor](../proofs/dep.giraud.exact-functor.en.md) · definition (reviewed)
 
 - [def-dep.topos-giraud](../proofs/def-dep.topos-giraud.en.md) · definition (reviewed)
 

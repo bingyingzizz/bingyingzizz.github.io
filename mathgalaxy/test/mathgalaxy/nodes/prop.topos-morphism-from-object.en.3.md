@@ -9,6 +9,6 @@ The left adjoint takes a coproduct with one copy of $E$ for each arrow. The righ
 
 - [def-link.topmorobj-toposmor](../proofs/def-link.topmorobj-toposmor.en.md) · definition (reviewed)
 
-- [imp-link.indtop-topmorobj](../proofs/imp-link.indtop-topmorobj.en.md) · implication (draft)
+- [imp-link.indtop-topmorobj](../proofs/imp-link.indtop-topmorobj.en.md) · implication (reviewed)
 
 > continued in nodes/prop.topos-morphism-from-object.en.4.md

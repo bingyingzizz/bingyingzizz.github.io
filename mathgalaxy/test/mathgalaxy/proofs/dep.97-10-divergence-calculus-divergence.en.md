@@ -1,4 +1,4 @@
-# dep.97-10-divergence-calculus-divergence · definition · draft translation
+# dep.97-10-divergence-calculus-divergence · definition · reviewed translation
 
 def.divergence used by prop.divergence-calculus
 

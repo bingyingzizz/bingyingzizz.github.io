@@ -7,6 +7,6 @@ Closed forms are cocycles in `def.cycle`. Every top-degree form is closed, since
 
 ## Incoming relations and proofs
 
-- [dep.def-closed-form-form-on-manifold](../proofs/dep.def-closed-form-form-on-manifold.en.md) · definition (draft)
+- [dep.def-closed-form-form-on-manifold](../proofs/dep.def-closed-form-form-on-manifold.en.md) · definition (reviewed)
 
 > continued in nodes/def.closed-form.en.4.md

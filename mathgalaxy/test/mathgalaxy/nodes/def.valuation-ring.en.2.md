@@ -7,7 +7,7 @@ The case $V=K$ is allowed. For the local nature and integral closedness of valua
 
 ## Incoming relations and proofs
 
-- [dep.adic75-field-to-valuation-ring](../proofs/dep.adic75-field-to-valuation-ring.en.md) · definition (draft)
+- [dep.adic75-field-to-valuation-ring](../proofs/dep.adic75-field-to-valuation-ring.en.md) · definition (reviewed)
 
 - [dep.adic75-ring-to-valuation-ring](../proofs/dep.adic75-ring-to-valuation-ring.en.md) · definition (draft)
 

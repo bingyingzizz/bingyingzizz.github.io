@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [imp.exterior-universal-vs](../proofs/imp.exterior-universal-vs.en.md) · implication (draft)
 
-- [dep.alternating-form-for-exterior-universal-vs](../proofs/dep.alternating-form-for-exterior-universal-vs.en.md) · definition (draft)
+- [dep.alternating-form-for-exterior-universal-vs](../proofs/dep.alternating-form-for-exterior-universal-vs.en.md) · definition (reviewed)
 
-- [dep.linear-map-for-exterior-universal-vs](../proofs/dep.linear-map-for-exterior-universal-vs.en.md) · definition (draft)
+- [dep.linear-map-for-exterior-universal-vs](../proofs/dep.linear-map-for-exterior-universal-vs.en.md) · definition (reviewed)
 
 - [dep.exterior-power-for-exterior-universal-vs](../proofs/dep.exterior-power-for-exterior-universal-vs.en.md) · definition (draft)
 

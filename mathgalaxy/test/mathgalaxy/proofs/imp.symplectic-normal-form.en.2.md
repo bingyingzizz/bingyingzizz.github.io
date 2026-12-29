@@ -1,4 +1,4 @@
-# imp.symplectic-normal-form · implication · draft translation
+# imp.symplectic-normal-form · implication · reviewed translation
 
 In dimension zero take the empty basis. If the space is nonzero, choose $e\ne0$. By nondegeneracy choose $u$ with $\omega(e,u)\ne0$, and set $f=u/\omega(e,u)$. By alternation and sign change under interchange,
 $$\omega(ae+bf,e)=-b,\qquad \omega(ae+bf,f)=a.$$

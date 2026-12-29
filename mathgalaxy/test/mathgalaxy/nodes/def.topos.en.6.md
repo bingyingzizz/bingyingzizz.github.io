@@ -4,11 +4,11 @@ English entry · root `../`
 
 - [dep.q13-effective-topos](../proofs/dep.q13-effective-topos.en.md) · definition (draft)
 
-- [dep.topos.limit](../proofs/dep.topos.limit.en.md) · definition (draft)
+- [dep.topos.limit](../proofs/dep.topos.limit.en.md) · definition (reviewed)
 
 - [dep.topos.universal-colimit](../proofs/dep.topos.universal-colimit.en.md) · definition (draft)
 
-- [dep.topos.effective-equivalence](../proofs/dep.topos.effective-equivalence.en.md) · definition (draft)
+- [dep.topos.effective-equivalence](../proofs/dep.topos.effective-equivalence.en.md) · definition (reviewed)
 
 - [def-dep.pretopos-topos](../proofs/def-dep.pretopos-topos.en.md) · definition (reviewed)
 

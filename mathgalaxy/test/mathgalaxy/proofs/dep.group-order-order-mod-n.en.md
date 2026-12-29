@@ -1,4 +1,4 @@
-# dep.group-order-order-mod-n · definition · draft translation
+# dep.group-order-order-mod-n · definition · reviewed translation
 
 def.group-order used by def.order-mod-n
 

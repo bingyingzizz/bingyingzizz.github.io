@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.positive-definite-matrix-for-inertia-rank](../proofs/dep.positive-definite-matrix-for-inertia-rank.en.md) · definition (draft)
 
-- [dep.rank-for-inertia-rank](../proofs/dep.rank-for-inertia-rank.en.md) · definition (draft)
+- [dep.rank-for-inertia-rank](../proofs/dep.rank-for-inertia-rank.en.md) · definition (reviewed)
 
 - [dep.inertia-index-for-inertia-rank](../proofs/dep.inertia-index-for-inertia-rank.en.md) · definition (draft)
 

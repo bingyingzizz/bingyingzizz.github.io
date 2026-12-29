@@ -1,4 +1,4 @@
-# dep.matrix-of-bilinear-form-for-hyperbolic-plane · definition · draft translation
+# dep.matrix-of-bilinear-form-for-hyperbolic-plane · definition · reviewed translation
 
 def.matrix-of-bilinear-form used by def.hyperbolic-plane
 

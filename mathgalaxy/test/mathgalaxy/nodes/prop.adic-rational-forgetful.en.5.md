@@ -6,6 +6,6 @@ English entry · root `../`
 
 - [dep.adic75-ff-faithful-to-adic-rational-forgetful](../proofs/dep.adic75-ff-faithful-to-adic-rational-forgetful.en.md) · definition (draft)
 
-- [dep.adic75-adjoint-to-adic-rational-forgetful](../proofs/dep.adic75-adjoint-to-adic-rational-forgetful.en.md) · definition (draft)
+- [dep.adic75-adjoint-to-adic-rational-forgetful](../proofs/dep.adic75-adjoint-to-adic-rational-forgetful.en.md) · definition (reviewed)
 
 > continued in nodes/prop.adic-rational-forgetful.en.6.md

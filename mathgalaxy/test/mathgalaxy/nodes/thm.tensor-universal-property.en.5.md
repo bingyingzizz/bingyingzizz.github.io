@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.tensor-universal-property)　·　[Chinese page (authoritative)](./thm.tensor-universal-property.md)
 
-- [dep.tensor-module-to-tensor-universal-property](../proofs/dep.tensor-module-to-tensor-universal-property.en.md) · definition (draft)
+- [dep.tensor-module-to-tensor-universal-property](../proofs/dep.tensor-module-to-tensor-universal-property.en.md) · definition (reviewed)
 
 - [dep.bilinear-form-to-tensor-universal-property](../proofs/dep.bilinear-form-to-tensor-universal-property.en.md) · definition (draft)
 

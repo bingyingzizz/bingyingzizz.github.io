@@ -1,4 +1,4 @@
-# imp.precanonical-preserves · implication · draft translation
+# imp.precanonical-preserves · implication · reviewed translation
 
 By `prop.precanonical-subcanonical` representable presheaves are sheaves. By `prop.precanonical-sheaf`, every sheaf $F$ sends finite coproducts to products and quotients by internal equivalence relations to equalizers. Write $h_X=\operatorname{Hom}_{\mathcal C}(-,X)$. Applying `lem.yoneda` to the opposite category $\mathcal C^{\mathrm{op}}$ gives natural isomorphisms
 $$\operatorname{Hom}(h_{\coprod_i X_i},F)\cong F(\coprod_i X_i)

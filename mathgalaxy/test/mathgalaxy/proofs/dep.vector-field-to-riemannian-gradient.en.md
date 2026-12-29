@@ -1,4 +1,4 @@
-# dep.vector-field-to-riemannian-gradient · definition · draft translation
+# dep.vector-field-to-riemannian-gradient · definition · reviewed translation
 
 def.vector-field used by def.riemannian-gradient
 

@@ -8,7 +8,7 @@ be a local homomorphism, that is, send nonunits to nonunits.
 
 ## Incoming relations and proofs
 
-- [dep.locally-ringed-space-uses-local-ring](../proofs/dep.locally-ringed-space-uses-local-ring.en.md) · definition (draft)
+- [dep.locally-ringed-space-uses-local-ring](../proofs/dep.locally-ringed-space-uses-local-ring.en.md) · definition (reviewed)
 
 - [dep.q19-local-ringed-ringed](../proofs/dep.q19-local-ringed-ringed.en.md) · definition (draft)
 

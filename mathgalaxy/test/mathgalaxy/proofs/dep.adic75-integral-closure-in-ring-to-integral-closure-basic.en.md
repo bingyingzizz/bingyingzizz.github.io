@@ -1,4 +1,4 @@
-# dep.adic75-integral-closure-in-ring-to-integral-closure-basic · definition · draft translation
+# dep.adic75-integral-closure-in-ring-to-integral-closure-basic · definition · reviewed translation
 
 def.integral-closure-in-ring used by prop.integral-closure-basic
 

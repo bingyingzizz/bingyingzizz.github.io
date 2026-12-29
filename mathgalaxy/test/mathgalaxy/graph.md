@@ -1,6 +1,6 @@
 # 数学星图 · 全量导出
 
-> 由 `tools/build.mjs` 自动生成于 2026-12-29T08:39:55.969Z
+> 由 `tools/build.mjs` 自动生成于 2026-12-29T11:18:35.294Z
 > 15 星系 / 115 星团 / 3433 节点 / 14232 连线（强边 14178，弱边 54；其中**不分层**的「推论」85 条（layer:false））
 
 > ⛔ **这是全量 bulk 导出（约 8.0 MB），不要单次抓取** —— 抓取工具单次通常只返回
@@ -14279,15 +14279,17 @@ $$\sum_{n=1}^{\infty} a_n = \sup_N s_N \in [0, +\infty]$$
 #### 连续（ε-δ 判据）　`def.continuous`
 *定理*　连续：$\varepsilon$-$\delta$ 判据
 
-设 $f:\mathbb R\to\mathbb R$，两端均取通常拓扑。以下两条等价。
+设 $A\subseteq\mathbb R$，$f:A\to\mathbb R$，$A$ 取通常拓扑的子空间拓扑，值域取通常拓扑。以下两条等价。
 
-1. 对每个开集 $V\subseteq\mathbb R$，原像 $f^{-1}(V)$ 都是开集。
-2. 对每个 $x_0\in\mathbb R$ 和每个 $\varepsilon>0$，存在 $\delta>0$，使对所有 $x\in\mathbb R$ 都有
+1. 对每个开集 $V\subseteq\mathbb R$，原像 $f^{-1}(V)$ 在 $A$ 中是开集，即等于 $A\cap U$，其中 $U\subseteq\mathbb R$ 是开集。
+2. 对每个 $x_0\in A$ 和每个 $\varepsilon>0$，存在 $\delta>0$，使对所有 $x\in A$ 都有
 $$|x-x_0|<\delta\ \Longrightarrow\ |f(x)-f(x_0)|<\varepsilon.$$
 
-第一条说 $f$ 是连续映射。第二条中若只考察一个固定的 $x_0$，就得到 $f$ 在该点连续的判据。
+第一条说 $f$ 是连续映射。第二条中若只考察一个固定的 $x_0\in A$，就得到 $f$ 在该点连续的判据。
 
-这里允许 $\delta$ 同时依赖于 $x_0$ 和 $\varepsilon$。若对每个 $\varepsilon$ 都能选到适用于所有 $x_0$ 的同一个 $\delta$，就得到一致连续。
+这里只量化定义域 $A$ 内的点，不要求 $A$ 是开集。若 $A$ 是闭区间，端点处的条件只涉及区间内部相应一侧；若 $x_0$ 是 $A$ 的孤立点，则任意函数都在该点连续。空定义域上的唯一函数连续，逐点条件也真空成立。
+
+这里允许 $\delta$ 同时依赖于 $x_0$ 和 $\varepsilon$。若对每个 $\varepsilon$ 都能选到适用于所有 $x_0\in A$ 的同一个 $\delta$，就得到一致连续。
 
 参考：Rudin, Principles of Mathematical Analysis, Ch. 4
 
@@ -46434,14 +46436,16 @@ $d(x,y) = |x-y|$ 满足度量三公理。
 
 两点的通常距离就是两数之差的绝对值。
 
-#### 度量连续与拓扑连续 + 实数的度量 + 度量空间的连续 + 连续映射 ⟹ 连续（ε-δ 判据）　`eq.real-continuity-epsilon-delta`
+#### 度量连续与拓扑连续 + 实数的度量 + 度量空间的连续 + 连续映射 + 限制度量与子空间拓扑 ⟹ 连续（ε-δ 判据）　`eq.real-continuity-epsilon-delta`
 *在定义域和值域中代入实数的通常距离*
 
-由 `def.real-metric-space`，两端的通常拓扑均由 $d(x,y)=|x-y|$ 诱导。固定 $x_0$，在 `def.metric-continuity` 中分别代入
-$$d(x,x_0)=|x-x_0|,\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$
-便得到所列的 $\varepsilon$-$\delta$ 条件。此时只刻画了 $f$ 在 $x_0$ 处的连续性。
+若 $A=\emptyset$，所有开集的原像均为 $\emptyset$，逐点条件没有需要检查的点，两条均成立。以下令 $A\ne\emptyset$。
 
-令 $x_0$ 遍历 $\mathbb R$。由 `prop.metric-continuity-equiv`，上述条件在每一点成立，当且仅当每个开集的原像都是开集。后者正是 `def.continuous-map` 中的连续性。
+由 `def.real-metric-space`，实数的通常拓扑由 $d(x,y)=|x-y|$ 诱导。把该距离限制到 $A\times A$；由 `prop.metric-subspace-topology`，此限制距离诱导的拓扑恰为 $A$ 的子空间拓扑。固定 $x_0\in A$，在 `def.metric-continuity` 中分别代入
+$$d(x,x_0)=|x-x_0|,\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$
+其中 $x$ 只遍历 $A$，便得到第二条的逐点条件。此时只刻画了 $f$ 在 $x_0$ 处的连续性。
+
+令 $x_0$ 遍历 $A$。由 `prop.metric-continuity-equiv`，上述条件在每一点成立，当且仅当每个值域开集的原像在定义域 $A$ 中开。后者正是 `def.continuous-map` 中的连续性。因而无需在端点向 $A$ 外延拓。
 
 #### 定义引用：「导数」→ Dini 导数　`def-link.dini-derivative-d`
 
@@ -46461,7 +46465,7 @@ $$d(x,x_0)=|x-x_0|,\qquad d(f(x),f(x_0))=|f(x)-f(x_0)|,$$
 
 #### 定义引用：「连续映射」→ 连续（ε-δ 判据）　`def-link.continuous-specialcase`
 
-第一条用开集的原像刻画整个实轴上的连续性，第二条要求每一点都满足相应的误差条件。
+第一条用值域开集的原像在定义域的子空间拓扑中开来刻画连续性，第二条要求定义域内每一点都满足相应的误差条件。
 
 #### 定义引用：「数列极限」→ Stolz–Cesàro 定理　`def-link.stolz-seq`
 

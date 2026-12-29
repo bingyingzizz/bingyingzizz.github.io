@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.pontryagin-van-kampen-hausdorff](../proofs/dep.pontryagin-van-kampen-hausdorff.en.md) · definition (draft)
 
-- [dep.cond69-category-to-pontryagin-van-kampen](../proofs/dep.cond69-category-to-pontryagin-van-kampen.en.md) · definition (draft)
+- [dep.cond69-category-to-pontryagin-van-kampen](../proofs/dep.cond69-category-to-pontryagin-van-kampen.en.md) · definition (reviewed)
 
 - [dep.cond69-natural-transformation-to-pontryagin-van-kampen](../proofs/dep.cond69-natural-transformation-to-pontryagin-van-kampen.en.md) · definition (draft)
 

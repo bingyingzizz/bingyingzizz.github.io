@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.nondegenerate-form-for-witt-decomposition](../proofs/dep.nondegenerate-form-for-witt-decomposition.en.md) · definition (draft)
 
-- [dep.form-isometry-for-witt-decomposition](../proofs/dep.form-isometry-for-witt-decomposition.en.md) · definition (draft)
+- [dep.form-isometry-for-witt-decomposition](../proofs/dep.form-isometry-for-witt-decomposition.en.md) · definition (reviewed)
 
 - [dep.hyperbolic-plane-for-witt-decomposition](../proofs/dep.hyperbolic-plane-for-witt-decomposition.en.md) · definition (draft)
 

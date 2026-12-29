@@ -1,4 +1,4 @@
-# dep.gram-matrix-for-gram-positive · definition · draft translation
+# dep.gram-matrix-for-gram-positive · definition · reviewed translation
 
 def.gram-matrix used by prop.gram-positive
 

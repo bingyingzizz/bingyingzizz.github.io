@@ -1,4 +1,4 @@
-# dep.form-isometry-for-witt-extension · definition · draft translation
+# dep.form-isometry-for-witt-extension · definition · reviewed translation
 
 def.form-isometry used by lem.witt-extension
 

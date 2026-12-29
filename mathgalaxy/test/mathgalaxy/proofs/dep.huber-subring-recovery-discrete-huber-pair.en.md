@@ -1,4 +1,4 @@
-# dep.huber-subring-recovery-discrete-huber-pair · definition · draft translation
+# dep.huber-subring-recovery-discrete-huber-pair · definition · reviewed translation
 
 def.discrete-huber-pair used by prop.huber-subring-recovery
 

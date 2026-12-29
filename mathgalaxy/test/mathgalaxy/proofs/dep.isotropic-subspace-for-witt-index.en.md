@@ -1,4 +1,4 @@
-# dep.isotropic-subspace-for-witt-index · definition · draft translation
+# dep.isotropic-subspace-for-witt-index · definition · reviewed translation
 
 def.isotropic-subspace used by cor.witt-index
 

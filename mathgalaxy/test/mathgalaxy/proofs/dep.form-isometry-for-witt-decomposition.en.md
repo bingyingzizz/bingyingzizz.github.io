@@ -1,4 +1,4 @@
-# dep.form-isometry-for-witt-decomposition · definition · draft translation
+# dep.form-isometry-for-witt-decomposition · definition · reviewed translation
 
 def.form-isometry used by thm.witt-decomposition
 

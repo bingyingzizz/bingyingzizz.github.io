@@ -1,4 +1,4 @@
-# dep.legendre-zmodn · definition · draft translation
+# dep.legendre-zmodn · definition · reviewed translation
 
 def.zmodn used by def.legendre-symbol
 

@@ -1,4 +1,4 @@
-# dep.form-isometry-for-equal-norm-isometry · definition · draft translation
+# dep.form-isometry-for-equal-norm-isometry · definition · reviewed translation
 
 def.form-isometry used by lem.equal-norm-isometry
 

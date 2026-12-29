@@ -7,7 +7,7 @@ On the real plane, $\omega(x,y)=x_1y_2-x_2y_1$ gives oriented area. Every vector
 
 ## Incoming relations and proofs
 
-- [dep.nondegenerate-form-for-symplectic-form](../proofs/dep.nondegenerate-form-for-symplectic-form.en.md) · definition (draft)
+- [dep.nondegenerate-form-for-symplectic-form](../proofs/dep.nondegenerate-form-for-symplectic-form.en.md) · definition (reviewed)
 
 - [dep.sympl-alt](../proofs/dep.sympl-alt.en.md) · definition (reviewed)
 

@@ -1,4 +1,4 @@
-# dep.tensor-product-vs-to-tensor-hom-adjunction · definition · draft translation
+# dep.tensor-product-vs-to-tensor-hom-adjunction · definition · reviewed translation
 
 def.tensor-product-vs used by prop.tensor-hom-adjunction
 

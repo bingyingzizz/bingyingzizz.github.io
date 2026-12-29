@@ -1,4 +1,4 @@
-# dep.mf3-dm-extd · definition · draft translation
+# dep.mf3-dm-extd · definition · reviewed translation
 
 def.exterior-derivative used by def.exterior-derivative-manifold
 

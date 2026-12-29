@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.vs-for-symmetric-monomials](../proofs/dep.vs-for-symmetric-monomials.en.md) · definition (draft)
 
-- [dep.polynomial-ring-for-symmetric-monomials](../proofs/dep.polynomial-ring-for-symmetric-monomials.en.md) · definition (draft)
+- [dep.polynomial-ring-for-symmetric-monomials](../proofs/dep.polynomial-ring-for-symmetric-monomials.en.md) · definition (reviewed)
 
 - [dep.symmetric-power-for-symmetric-monomials](../proofs/dep.symmetric-power-for-symmetric-monomials.en.md) · definition (draft)
 

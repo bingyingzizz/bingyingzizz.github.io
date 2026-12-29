@@ -9,7 +9,7 @@ Compactness here means that every open cover has a finite subcover. No Hausdorff
 
 - [dep.qc-etale-space](../proofs/dep.qc-etale-space.en.md) · definition (draft)
 
-- [dep.qc-etale-compact](../proofs/dep.qc-etale-compact.en.md) · definition (draft)
+- [dep.qc-etale-compact](../proofs/dep.qc-etale-compact.en.md) · definition (reviewed)
 
 - [imp.qc-etale-open-images](../proofs/imp.qc-etale-open-images.en.md) · implication (draft)
 

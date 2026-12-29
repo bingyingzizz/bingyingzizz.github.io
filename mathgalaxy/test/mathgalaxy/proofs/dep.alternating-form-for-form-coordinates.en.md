@@ -1,4 +1,4 @@
-# dep.alternating-form-for-form-coordinates · definition · draft translation
+# dep.alternating-form-for-form-coordinates · definition · reviewed translation
 
 def.alternating-form used by prop.form-coordinates
 

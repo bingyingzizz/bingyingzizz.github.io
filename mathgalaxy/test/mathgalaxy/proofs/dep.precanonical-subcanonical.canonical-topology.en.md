@@ -1,4 +1,4 @@
-# dep.precanonical-subcanonical.canonical-topology · definition · draft translation
+# dep.precanonical-subcanonical.canonical-topology · definition · reviewed translation
 
 def.canonical-topology used by prop.precanonical-subcanonical
 

@@ -1,4 +1,4 @@
-# dep.alternating-form-for-form-orthogonal-complement · definition · draft translation
+# dep.alternating-form-for-form-orthogonal-complement · definition · reviewed translation
 
 def.alternating-form used by def.form-orthogonal-complement
 

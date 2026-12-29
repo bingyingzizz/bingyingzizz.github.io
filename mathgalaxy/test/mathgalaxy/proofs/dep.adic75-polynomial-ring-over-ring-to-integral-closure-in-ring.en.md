@@ -1,4 +1,4 @@
-# dep.adic75-polynomial-ring-over-ring-to-integral-closure-in-ring · definition · draft translation
+# dep.adic75-polynomial-ring-over-ring-to-integral-closure-in-ring · definition · reviewed translation
 
 def.polynomial-ring-over-ring used by def.integral-closure-in-ring
 

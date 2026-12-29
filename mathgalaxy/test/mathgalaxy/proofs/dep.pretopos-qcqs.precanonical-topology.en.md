@@ -1,4 +1,4 @@
-# dep.pretopos-qcqs.precanonical-topology · definition · draft translation
+# dep.pretopos-qcqs.precanonical-topology · definition · reviewed translation
 
 def.precanonical-topology used by thm.pretopos-qcqs
 

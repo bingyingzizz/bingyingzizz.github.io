@@ -1,4 +1,4 @@
-# imp.subobject-lattice · implication · draft translation
+# imp.subobject-lattice · implication · reviewed translation
 
 **Distributivity.** Let $i:A\rightarrowtail X$ represent the subobject $A$. Pullback along $i$ preserves joins, so in the subobject lattice of $A$,
 $$i^{-1}(B\cup C)=i^{-1}(B)\cup i^{-1}(C).$$

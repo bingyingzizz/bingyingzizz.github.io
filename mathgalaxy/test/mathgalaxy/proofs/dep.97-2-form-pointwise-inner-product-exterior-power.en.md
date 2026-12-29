@@ -1,4 +1,4 @@
-# dep.97-2-form-pointwise-inner-product-exterior-power · definition · draft translation
+# dep.97-2-form-pointwise-inner-product-exterior-power · definition · reviewed translation
 
 def.exterior-power used by def.form-pointwise-inner-product
 

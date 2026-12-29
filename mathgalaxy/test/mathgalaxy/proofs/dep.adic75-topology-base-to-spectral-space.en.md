@@ -1,4 +1,4 @@
-# dep.adic75-topology-base-to-spectral-space · definition · draft translation
+# dep.adic75-topology-base-to-spectral-space · definition · reviewed translation
 
 def.topology-base used by def.spectral-space
 

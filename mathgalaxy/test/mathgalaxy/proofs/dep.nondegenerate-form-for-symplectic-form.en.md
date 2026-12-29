@@ -1,4 +1,4 @@
-# dep.nondegenerate-form-for-symplectic-form · definition · draft translation
+# dep.nondegenerate-form-for-symplectic-form · definition · reviewed translation
 
 def.nondegenerate-form used by def.symplectic-form
 

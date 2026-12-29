@@ -1,4 +1,4 @@
-# dep.huber-subring-recovery-adic-spectrum · definition · draft translation
+# dep.huber-subring-recovery-adic-spectrum · definition · reviewed translation
 
 def.adic-spectrum used by prop.huber-subring-recovery
 

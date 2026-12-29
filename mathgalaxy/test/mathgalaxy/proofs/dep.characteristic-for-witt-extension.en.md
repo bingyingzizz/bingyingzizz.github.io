@@ -1,4 +1,4 @@
-# dep.characteristic-for-witt-extension · definition · draft translation
+# dep.characteristic-for-witt-extension · definition · reviewed translation
 
 def.characteristic used by lem.witt-extension
 

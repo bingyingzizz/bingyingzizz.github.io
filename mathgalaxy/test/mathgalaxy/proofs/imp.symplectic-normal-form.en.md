@@ -1,4 +1,4 @@
-# imp.symplectic-normal-form · implication · draft translation
+# imp.symplectic-normal-form · implication · reviewed translation
 
 def.symplectic-form + prop.alternating-sign + prop.form-splitting ⇒ thm.symplectic-normal-form
 

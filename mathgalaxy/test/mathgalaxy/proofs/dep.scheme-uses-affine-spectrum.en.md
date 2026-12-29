@@ -1,4 +1,4 @@
-# dep.scheme-uses-affine-spectrum · definition · draft translation
+# dep.scheme-uses-affine-spectrum · definition · reviewed translation
 
 def.affine-spectrum used by def.affine-scheme
 

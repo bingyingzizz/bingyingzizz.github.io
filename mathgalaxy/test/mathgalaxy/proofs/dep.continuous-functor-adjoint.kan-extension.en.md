@@ -1,4 +1,4 @@
-# dep.continuous-functor-adjoint.kan-extension · definition · draft translation
+# dep.continuous-functor-adjoint.kan-extension · definition · reviewed translation
 
 def.kan-extension used by prop.continuous-functor-adjoint
 

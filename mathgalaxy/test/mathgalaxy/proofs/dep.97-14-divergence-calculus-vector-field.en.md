@@ -1,4 +1,4 @@
-# dep.97-14-divergence-calculus-vector-field · definition · draft translation
+# dep.97-14-divergence-calculus-vector-field · definition · reviewed translation
 
 def.vector-field used by prop.divergence-calculus
 

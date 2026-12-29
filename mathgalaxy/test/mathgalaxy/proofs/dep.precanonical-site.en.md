@@ -1,4 +1,4 @@
-# dep.precanonical-site · definition · draft translation
+# dep.precanonical-site · definition · reviewed translation
 
 def.precanonical-topology used by prop.precanonical-site
 

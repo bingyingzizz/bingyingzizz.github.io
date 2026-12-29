@@ -1,4 +1,4 @@
-# dep.slice-shriek-projection-free-abelian-sheaf · definition · draft translation
+# dep.slice-shriek-projection-free-abelian-sheaf · definition · reviewed translation
 
 def.free-abelian-sheaf used by prop.slice-shriek-projection
 

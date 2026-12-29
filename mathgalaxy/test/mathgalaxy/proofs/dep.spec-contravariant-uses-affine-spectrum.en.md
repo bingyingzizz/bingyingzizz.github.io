@@ -1,4 +1,4 @@
-# dep.spec-contravariant-uses-affine-spectrum · definition · draft translation
+# dep.spec-contravariant-uses-affine-spectrum · definition · reviewed translation
 
 def.affine-spectrum used by prop.spec-contravariant
 

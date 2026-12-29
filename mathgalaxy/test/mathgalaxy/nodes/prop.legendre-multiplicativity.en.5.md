@@ -10,6 +10,6 @@ English entry · root `../`
 
 - [dep.legendre-mult-int](../proofs/dep.legendre-mult-int.en.md) · definition (draft)
 
-- [dep.legendre-mult-zmodn](../proofs/dep.legendre-mult-zmodn.en.md) · definition (draft)
+- [dep.legendre-mult-zmodn](../proofs/dep.legendre-mult-zmodn.en.md) · definition (reviewed)
 
 > continued in nodes/prop.legendre-multiplicativity.en.6.md

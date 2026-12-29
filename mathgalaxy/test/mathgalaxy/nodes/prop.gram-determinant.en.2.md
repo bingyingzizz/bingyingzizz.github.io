@@ -7,6 +7,6 @@ Let $v_1,\ldots,v_k$ be vectors in a real or complex inner product space, with $
 
 ## Incoming relations and proofs
 
-- [dep.gram-matrix-for-gram-determinant](../proofs/dep.gram-matrix-for-gram-determinant.en.md) · definition (draft)
+- [dep.gram-matrix-for-gram-determinant](../proofs/dep.gram-matrix-for-gram-determinant.en.md) · definition (reviewed)
 
 > continued in nodes/prop.gram-determinant.en.3.md

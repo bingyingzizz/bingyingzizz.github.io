@@ -1,4 +1,4 @@
-# dep.cond69-ff-faithful-to-abtop-to-abcond · definition · draft translation
+# dep.cond69-ff-faithful-to-abtop-to-abcond · definition · reviewed translation
 
 def.ff-faithful used by prop.abtop-to-abcond
 

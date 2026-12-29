@@ -7,7 +7,7 @@ The inner product is linear in its first argument. Interchanging the two indices
 
 ## Incoming relations and proofs
 
-- [dep.determinant-for-gram-matrix](../proofs/dep.determinant-for-gram-matrix.en.md) · definition (draft)
+- [dep.determinant-for-gram-matrix](../proofs/dep.determinant-for-gram-matrix.en.md) · definition (reviewed)
 
 - [dep.gram-inner](../proofs/dep.gram-inner.en.md) · definition (reviewed)
 

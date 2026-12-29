@@ -1,4 +1,4 @@
-# dep.exterior-power-for-exterior-basis-vs · definition · draft translation
+# dep.exterior-power-for-exterior-basis-vs · definition · reviewed translation
 
 def.exterior-power used by prop.exterior-basis-vs
 

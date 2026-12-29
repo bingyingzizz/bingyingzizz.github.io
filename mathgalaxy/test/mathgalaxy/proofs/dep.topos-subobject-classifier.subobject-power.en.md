@@ -1,4 +1,4 @@
-# dep.topos-subobject-classifier.subobject-power · definition · draft translation
+# dep.topos-subobject-classifier.subobject-power · definition · reviewed translation
 
 def.subobject-classifier used by prop.topos-subobject-classifier
 

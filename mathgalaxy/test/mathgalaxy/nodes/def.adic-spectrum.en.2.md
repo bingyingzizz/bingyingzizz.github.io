@@ -9,8 +9,6 @@ For the explicit valuation inequalities defining rational opens, see `def.discre
 
 ## Incoming relations and proofs
 
-- [dep.adic75-ring-valuation-to-adic-spectrum](../proofs/dep.adic75-ring-valuation-to-adic-spectrum.en.md) · definition (draft)
-
-- [def-link.huber-spectrum](../proofs/def-link.huber-spectrum.en.md) · definition (draft)
+- [dep.adic75-ring-valuation-to-adic-spectrum](../proofs/dep.adic75-ring-valuation-to-adic-spectrum.en.md) · definition (reviewed)
 
 > continued in nodes/def.adic-spectrum.en.3.md

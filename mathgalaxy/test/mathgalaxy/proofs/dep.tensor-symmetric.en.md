@@ -1,4 +1,4 @@
-# dep.tensor-symmetric · definition · draft translation
+# dep.tensor-symmetric · definition · reviewed translation
 
 def.tensor-product-vs used by def.symmetric-power
 

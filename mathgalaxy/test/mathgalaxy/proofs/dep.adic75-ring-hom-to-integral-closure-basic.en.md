@@ -1,4 +1,4 @@
-# dep.adic75-ring-hom-to-integral-closure-basic · definition · draft translation
+# dep.adic75-ring-hom-to-integral-closure-basic · definition · reviewed translation
 
 def.ring-hom used by prop.integral-closure-basic
 

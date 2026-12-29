@@ -1,4 +1,4 @@
-# dep.characteristic-for-equal-norm-isometry · definition · draft translation
+# dep.characteristic-for-equal-norm-isometry · definition · reviewed translation
 
 def.characteristic used by lem.equal-norm-isometry
 

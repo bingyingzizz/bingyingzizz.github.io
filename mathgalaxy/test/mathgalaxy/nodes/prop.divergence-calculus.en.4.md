@@ -9,6 +9,6 @@ The formulas are independent of orientation. For the standard Euclidean metric $
 
 ## Incoming relations and proofs
 
-- [dep.97-10-divergence-calculus-divergence](../proofs/dep.97-10-divergence-calculus-divergence.en.md) · definition (draft)
+- [dep.97-10-divergence-calculus-divergence](../proofs/dep.97-10-divergence-calculus-divergence.en.md) · definition (reviewed)
 
 > continued in nodes/prop.divergence-calculus.en.5.md

@@ -1,4 +1,4 @@
-# dep.form-isometry-for-witt-cancellation · definition · draft translation
+# dep.form-isometry-for-witt-cancellation · definition · reviewed translation
 
 def.form-isometry used by thm.witt-cancellation
 

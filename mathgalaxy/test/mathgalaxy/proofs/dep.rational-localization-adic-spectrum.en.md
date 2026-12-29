@@ -1,4 +1,4 @@
-# dep.rational-localization-adic-spectrum · definition · draft translation
+# dep.rational-localization-adic-spectrum · definition · reviewed translation
 
 def.discrete-adic-rational-open used by prop.rational-localization
 

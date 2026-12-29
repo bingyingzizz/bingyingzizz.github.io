@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.green-second-identity)　·　[Chinese page (authoritative)](./thm.green-second-identity.md)
 
-- [dep.divergence-to-green-second-identity](../proofs/dep.divergence-to-green-second-identity.en.md) · definition (draft)
+- [dep.divergence-to-green-second-identity](../proofs/dep.divergence-to-green-second-identity.en.md) · definition (reviewed)
 
 - [dep.exterior-derivative-manifold-to-green-second-identity](../proofs/dep.exterior-derivative-manifold-to-green-second-identity.en.md) · definition (draft)
 

@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.cond69-kernel-cokernel-to-exact-sequence-topo-ab](../proofs/dep.cond69-kernel-cokernel-to-exact-sequence-topo-ab.en.md) · definition (draft)
 
-- [dep.cond69-chaus-to-exact-sequence-topo-ab](../proofs/dep.cond69-chaus-to-exact-sequence-topo-ab.en.md) · definition (draft)
+- [dep.cond69-chaus-to-exact-sequence-topo-ab](../proofs/dep.cond69-chaus-to-exact-sequence-topo-ab.en.md) · definition (reviewed)
 
 - [def-dep.exacttopo-abtopabcond](../proofs/def-dep.exacttopo-abtopabcond.en.md) · implication (draft)
 

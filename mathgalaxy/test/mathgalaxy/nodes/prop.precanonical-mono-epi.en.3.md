@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.precanonical-mono-epi)　·　[Chinese page (authoritative)](./prop.precanonical-mono-epi.md)
 
-## Notes · **draft**
+## Notes · **reviewed**
 Reflection of epimorphisms can be checked using faithfulness of the Yoneda embedding. Preservation of epimorphisms uses the fact that the precanonical topology permits a single epimorphism as a cover.
 
 ## Incoming relations and proofs

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.orddivphi-gcd](../proofs/dep.orddivphi-gcd.en.md) · definition (reviewed)
 
-- [dep.orddivphi-divides](../proofs/dep.orddivphi-divides.en.md) · definition (draft)
+- [dep.orddivphi-divides](../proofs/dep.orddivphi-divides.en.md) · definition (reviewed)
 
 
 Cite: `thm.order-divides-phi` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

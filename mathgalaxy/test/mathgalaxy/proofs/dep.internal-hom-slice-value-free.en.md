@@ -1,4 +1,4 @@
-# dep.internal-hom-slice-value-free · definition · draft translation
+# dep.internal-hom-slice-value-free · definition · reviewed translation
 
 def.free-abelian-sheaf used by prop.internal-hom-slice-value
 

@@ -1,4 +1,4 @@
-# dep.adic75-integral-closure-in-ring-to-valuation-ring-basic · definition · draft translation
+# dep.adic75-integral-closure-in-ring-to-valuation-ring-basic · definition · reviewed translation
 
 def.integral-closure-in-ring used by prop.valuation-ring-basic
 

@@ -1,4 +1,4 @@
-# dep.97-singular-cohomology-de-rham · definition · draft translation
+# dep.97-singular-cohomology-de-rham · definition · reviewed translation
 
 def.singular-cohomology used by thm.de-rham
 

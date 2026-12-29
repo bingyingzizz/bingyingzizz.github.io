@@ -1,4 +1,4 @@
-# dep.precanonical-subcanonical.sheaf · definition · draft translation
+# dep.precanonical-subcanonical.sheaf · definition · reviewed translation
 
 def.sheaf used by prop.precanonical-subcanonical
 

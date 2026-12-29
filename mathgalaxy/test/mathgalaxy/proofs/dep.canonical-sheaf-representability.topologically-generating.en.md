@@ -1,4 +1,4 @@
-# dep.canonical-sheaf-representability.topologically-generating · definition · draft translation
+# dep.canonical-sheaf-representability.topologically-generating · definition · reviewed translation
 
 def.topologically-generating used by prop.canonical-sheaf-representability
 

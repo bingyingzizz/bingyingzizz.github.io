@@ -1,4 +1,4 @@
-# dep.cond69-group-hom-to-topo-ab-group · definition · draft translation
+# dep.cond69-group-hom-to-topo-ab-group · definition · reviewed translation
 
 def.group-hom used by def.topo-ab-group
 

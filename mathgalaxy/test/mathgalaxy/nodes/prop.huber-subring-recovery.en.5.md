@@ -7,6 +7,6 @@ The boundedness conditions give an intersection of rational opens, which in gene
 
 ## Incoming relations and proofs
 
-- [dep.adic75-integral-closure-in-ring-to-huber-subring-recovery](../proofs/dep.adic75-integral-closure-in-ring-to-huber-subring-recovery.en.md) · definition (draft)
+- [dep.adic75-integral-closure-in-ring-to-huber-subring-recovery](../proofs/dep.adic75-integral-closure-in-ring-to-huber-subring-recovery.en.md) · definition (reviewed)
 
 > continued in nodes/prop.huber-subring-recovery.en.6.md

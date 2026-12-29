@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.97-17-divergence-theorem-compact](../proofs/dep.97-17-divergence-theorem-compact.en.md) · definition (draft)
 
-- [dep.97-18-divergence-theorem-vector-field](../proofs/dep.97-18-divergence-theorem-vector-field.en.md) · definition (draft)
+- [dep.97-18-divergence-theorem-vector-field](../proofs/dep.97-18-divergence-theorem-vector-field.en.md) · definition (reviewed)
 
 - [dep.divergence-to-divergence-theorem](../proofs/dep.divergence-to-divergence-theorem.en.md) · definition (draft)
 

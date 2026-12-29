@@ -10,6 +10,6 @@ English entry · root `../`
 
 - [dep.slice-shriek-projection-tensor-abelian-sheaf](../proofs/dep.slice-shriek-projection-tensor-abelian-sheaf.en.md) · definition (draft)
 
-- [dep.slice-shriek-projection-free-abelian-sheaf](../proofs/dep.slice-shriek-projection-free-abelian-sheaf.en.md) · definition (draft)
+- [dep.slice-shriek-projection-free-abelian-sheaf](../proofs/dep.slice-shriek-projection-free-abelian-sheaf.en.md) · definition (reviewed)
 
 > continued in nodes/prop.slice-shriek-projection.en.4.md

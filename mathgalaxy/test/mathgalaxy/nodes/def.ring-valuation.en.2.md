@@ -9,6 +9,6 @@ The value group need not embed in the real numbers. The zero ring has no valuati
 
 ## Incoming relations and proofs
 
-- [dep.adic75-ring-to-ring-valuation](../proofs/dep.adic75-ring-to-ring-valuation.en.md) · definition (draft)
+- [dep.adic75-ring-to-ring-valuation](../proofs/dep.adic75-ring-to-ring-valuation.en.md) · definition (reviewed)
 
 > continued in nodes/def.ring-valuation.en.3.md

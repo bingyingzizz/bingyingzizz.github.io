@@ -8,7 +8,7 @@ English entry · root `../`
 
 - [dep.syl-cong](../proofs/dep.syl-cong.en.md) · definition (reviewed)
 
-- [imp.sylvester-law-inertia](../proofs/imp.sylvester-law-inertia.en.md) · implication (draft)
+- [imp.sylvester-law-inertia](../proofs/imp.sylvester-law-inertia.en.md) · implication (reviewed)
 
 
 Cite: `thm.sylvester-law-inertia` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

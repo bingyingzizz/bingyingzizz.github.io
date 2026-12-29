@@ -1,4 +1,4 @@
-# dep.adic75-equivalence-relation-to-ring-valuation · definition · draft translation
+# dep.adic75-equivalence-relation-to-ring-valuation · definition · reviewed translation
 
 def.equivalence-relation used by def.ring-valuation
 

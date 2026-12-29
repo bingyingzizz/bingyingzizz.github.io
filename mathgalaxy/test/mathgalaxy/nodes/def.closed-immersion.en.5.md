@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.adic75-homeomorphism-to-separated-scheme-morphism](../proofs/dep.adic75-homeomorphism-to-separated-scheme-morphism.en.md) · definition (draft)
 
-- [dep.adic75-closed-set-to-separated-scheme-morphism](../proofs/dep.adic75-closed-set-to-separated-scheme-morphism.en.md) · definition (draft)
+- [dep.adic75-closed-set-to-separated-scheme-morphism](../proofs/dep.adic75-closed-set-to-separated-scheme-morphism.en.md) · definition (reviewed)
 
-- [dep.adic75-locally-ringed-space-to-separated-scheme-morphism](../proofs/dep.adic75-locally-ringed-space-to-separated-scheme-morphism.en.md) · definition (draft)
+- [dep.adic75-locally-ringed-space-to-separated-scheme-morphism](../proofs/dep.adic75-locally-ringed-space-to-separated-scheme-morphism.en.md) · definition (reviewed)
 
 - [dep.q19-scheme-to-closed-immersion](../proofs/dep.q19-scheme-to-closed-immersion.en.md) · definition (draft)
 

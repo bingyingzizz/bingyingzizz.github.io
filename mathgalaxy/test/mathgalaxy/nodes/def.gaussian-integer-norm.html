@@ -8,7 +8,6 @@
 <meta name="description" content="Gauss 整数环为 mathbb Z[i]={a+bi:a,b∈mathbb Z}⊂mathbb C 。对 z=a+bi ，范数 N:mathbb Z[i]→mathbb Z≥0 定义为 N(z)=zbar z=a^2+b^2 ，其中 bar z 是复共轭。 · English: Gaussian integers and their norm">
 <link rel="canonical" href="https://mathgalaxy.xyz/mathgalaxy/test/mathgalaxy/nodes/def.gaussian-integer-norm.html">
 <link rel="alternate" type="text/markdown" href="def.gaussian-integer-norm.md" title="Markdown 原文（给 AI 的按需检索版）">
-<link rel="alternate" type="text/markdown" hreflang="en" href="def.gaussian-integer-norm.en.md" title="English entry (Markdown)">
 <link rel="alternate" hreflang="en" href="def.gaussian-integer-norm.en.html">
 <link rel="alternate" hreflang="zh-CN" href="def.gaussian-integer-norm.html">
 <link rel="alternate" hreflang="x-default" href="def.gaussian-integer-norm.html">
@@ -69,7 +68,7 @@
   <div class="edge-line"><span class="edge-head">本页 <span class="plus">+</span> <a href="def.euclidean-domain.html">Euclid 整环</a> <span class="plus">+</span> <a href="prop.complex-field.html">复数域与模的乘法性</a> <span class="arrow">⟹</span> <a href="prop.gaussian-integers-euclidean.html">Gauss 整数环是 Euclid 整环</a></span><span class="kind">推出</span><span class="multi" title="多前提：全部前提合起来推出结论">3 前提</span><a class="edge-perma" href="../proofs/imp.gaussian-integers-euclidean.html" title="证明页（独立网页）">证明页 ↗</a></div>
   <div class="edge-title">复商的坐标取整</div>
 <div data-conclusion="prop.gaussian-integers-euclidean"><strong>结论</strong><div lang="zh-CN"><p><span class="mx">$\mathbb Z[i]$</span> 是以 <span class="mx">$N(z)=z\bar z$</span>（<span class="mx">$z\ne0$</span>）为 <a class="pn-xlink" data-xlink="def.euclidean-domain" href="def.euclidean-domain.html" title="Euclid 整环">Euclid 函数</a>的 <a class="pn-xlink" data-xlink="def.euclidean-domain" href="def.euclidean-domain.html" title="Euclid 整环">Euclid 整环</a>。</p></div></div>
-  <div class="proof"><p>取 <span class="mx">$z=a+bi,w=c+di$</span>，则 <span class="mx">$z-w=(a-c)+(b-d)i$</span>，<span class="mx">$zw=(ac-bd)+(ad+bc)i$</span>，系数仍为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。因此 <span class="mx">$\mathbb Z[i]$</span> 是<a class="pn-xlink" data-xlink="prop.complex-field" href="prop.complex-field.html" title="复数域与模的乘法性">复数域</a>的含幺子环，故为<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>。由<a class="pn-xlink" data-xlink="prop.complex-field" href="prop.complex-field.html" title="复数域与模的乘法性">复共轭的乘法性</a>，<span class="mx">$N(zw)=N(z)N(w)$</span>，且非零元的<a class="pn-xlink" data-xlink="def.gaussian-integer-norm" href="def.gaussian-integer-norm.html" title="Gauss 整数及其范数">范数</a>是正整数。</p><p>给定 <span class="mx">$a,b\in\mathbb Z[i]$</span> 且 <span class="mx">$b\ne0$</span>，在复数域中写 <span class="mx">$a/b=u+iv$</span>。令 <span class="mx">$m=\lfloor u+1/2\rfloor$</span>、<span class="mx">$n=\lfloor v+1/2\rfloor$</span>，则 <span class="mx">$|u-m|,|v-n|\le1/2$</span>。取 <span class="mx">$q=m+in$</span>、<span class="mx">$r=a-bq$</span>。则 <span class="mx">$q,r\in\mathbb Z[i]$</span> 且 <span class="mx">$a=bq+r$</span>。</p><p>若 <span class="mx">$r=0$</span>，已完成。否则，由高斯整数的 <span class="mx">$N(z)=z\bar z=|z|^2$</span> 与模的乘性 <span class="mx">$|zw|=|z|\,|w|$</span>，</p><div class="mx mx-d">$$N(r)=|b|^2\,|a/b-q|^2\le\tfrac12N(b)&lt;N(b).$$</div><p>故满足<a class="pn-xlink" data-xlink="def.euclidean-domain" href="def.euclidean-domain.html" title="Euclid 整环">欧几里得条件</a>。</p></div>
+  <div class="proof"><p>取 <span class="mx">$z=a+bi,w=c+di$</span>，则 <span class="mx">$z-w=(a-c)+(b-d)i$</span>，<span class="mx">$zw=(ac-bd)+(ad+bc)i$</span>，系数仍为<a class="pn-xlink" data-xlink="def.int" href="def.int.html" title="整数 ℤ">整数</a>。因此 <span class="mx">$\mathbb Z[i]$</span> 是<a class="pn-xlink" data-xlink="prop.complex-field" href="prop.complex-field.html" title="复数域与模的乘法性">复数域</a>的含幺子环，故为<a class="pn-xlink" data-xlink="def.int-domain" href="def.int-domain.html" title="整环">整环</a>。由<a class="pn-xlink" data-xlink="prop.complex-field" href="prop.complex-field.html" title="复数域与模的乘法性">复共轭的乘法性</a>，<span class="mx">$N(zw)=N(z)N(w)$</span>，且非零元的<a class="pn-xlink" data-xlink="def.gaussian-integer-norm" href="def.gaussian-integer-norm.html" title="Gauss 整数及其范数">范数</a>是正整数。</p><p>给定 <span class="mx">$a,b\in\mathbb Z[i]$</span> 且 <span class="mx">$b\ne0$</span>，在复数域中写 <span class="mx">$a/b=u+iv$</span>。令 <span class="mx">$m=\lfloor u+1/2\rfloor$</span>、<span class="mx">$n=\lfloor v+1/2\rfloor$</span>，则 <span class="mx">$|u-m|,|v-n|\le1/2$</span>。取 <span class="mx">$q=m+in$</span>、<span class="mx">$r=a-bq$</span>。则 <span class="mx">$q,r\in\mathbb Z[i]$</span> 且 <span class="mx">$a=bq+r$</span>。</p><p>若 <span class="mx">$r=0$</span>，已完成。否则，由高斯整数的 <span class="mx">$N(z)=z\bar z=|z|^2$</span> 与模的乘性 <span class="mx">$|zw|=|z|\,|w|$</span>，</p><div class="mx mx-d">$$N(r)=|b|^2\,|a/b-q|^2\le\tfrac12N(b)&lt;N(b).$$</div><p>故满足<a class="pn-xlink" data-xlink="def.euclidean-domain" href="def.euclidean-domain.html" title="Euclid 整环">欧几里得条件</a>。</p></div><figure data-mg-figure="F-077" data-v5-figure="imp.gaussian-integers-euclidean" style="margin:1em auto;max-width:440px;overflow-wrap:anywhere"><img loading="lazy" decoding="async" width="400" height="278" style="display:block;background:#f8fbfd;border-radius:10px;width:100%;height:auto" src="../../assets/mg-original-imp-gaussian-integers-euclidean.svg" alt="高斯整数格中，坐标分别取整后的误差位于以零为中心的单位正方形内，最远距离为 √2/2。"><figcaption style="margin-top:.55em;line-height:1.6;font-size:.94em"><span lang="zh-CN">将选出的格点平移到原点。实部和虚部的取整误差各不超过 ½，所以误差落在阴影正方形内，到原点的距离至多为 √2/2。</span><small style="display:block;margin-top:.5em">MathGalaxy · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></small></figcaption></figure>
   
 </li></ul>
 <h3 class="kind-h">定义引用 <span class="n">1</span></h3>
@@ -106,14 +105,14 @@
       <a href="../browse/algebra.rings.html">本星团目录</a>　·　
       <a href="../browse/">分层目录</a>　·　
       <a href="def.gaussian-integer-norm.md">Markdown 原文</a>　·　
-      <a href="def.gaussian-integer-norm.en.md" hreflang="en">English entry</a>　·　<a href="../../read.html">读图指南与记号表</a>
+      <a href="../../read.html">读图指南与记号表</a>
     </p>
   </section>
 
 </main>
 
 <footer class="np-foot">
-  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>7a77081157</code> · 内容以
+  <p>数学星图 MathGalaxy · 内容 v1.0.0 · 快照 <code>098d51f265</code> · 内容以
      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 授权，代码 MIT</p>
   <p>引用请写节点 id <code>def.gaussian-integer-norm</code> 与内容版本 ·
     条款见 <a href="../LICENSE.txt">LICENSE</a> ·

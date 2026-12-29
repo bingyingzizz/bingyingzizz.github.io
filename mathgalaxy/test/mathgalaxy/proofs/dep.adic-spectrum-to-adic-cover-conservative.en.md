@@ -1,4 +1,4 @@
-# dep.adic-spectrum-to-adic-cover-conservative · definition · draft translation
+# dep.adic-spectrum-to-adic-cover-conservative · definition · reviewed translation
 
 def.discrete-adic-rational-open used by lem.adic-cover-conservative
 

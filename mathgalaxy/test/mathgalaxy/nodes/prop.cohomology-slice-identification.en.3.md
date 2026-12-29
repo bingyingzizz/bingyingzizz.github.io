@@ -7,7 +7,7 @@ On both sides, cohomology means taking the cohomology in degree $n$ of the right
 
 ## Incoming relations and proofs
 
-- [dep.cohomology-slice-identification-slice-category](../proofs/dep.cohomology-slice-identification-slice-category.en.md) · definition (draft)
+- [dep.cohomology-slice-identification-slice-category](../proofs/dep.cohomology-slice-identification-slice-category.en.md) · definition (reviewed)
 
 - [dep.cohomology-slice-identification-topos](../proofs/dep.cohomology-slice-identification-topos.en.md) · definition (draft)
 

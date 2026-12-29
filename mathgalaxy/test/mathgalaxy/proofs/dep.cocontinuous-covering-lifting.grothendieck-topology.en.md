@@ -1,4 +1,4 @@
-# dep.cocontinuous-covering-lifting.grothendieck-topology · definition · draft translation
+# dep.cocontinuous-covering-lifting.grothendieck-topology · definition · reviewed translation
 
 def.grothendieck-topology used by prop.cocontinuous-covering-lifting
 

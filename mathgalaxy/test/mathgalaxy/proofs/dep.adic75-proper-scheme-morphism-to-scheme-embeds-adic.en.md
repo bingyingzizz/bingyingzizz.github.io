@@ -1,4 +1,4 @@
-# dep.adic75-proper-scheme-morphism-to-scheme-embeds-adic · definition · draft translation
+# dep.adic75-proper-scheme-morphism-to-scheme-embeds-adic · definition · reviewed translation
 
 def.proper-scheme-morphism used by prop.scheme-embeds-adic
 

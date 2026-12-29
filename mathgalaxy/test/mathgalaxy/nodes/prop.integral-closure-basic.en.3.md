@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.integral-closure-basic)　·　[Chinese page (authoritative)](./prop.integral-closure-basic.md)
 
-- [dep.adic75-integral-closure-in-ring-to-integral-closure-basic](../proofs/dep.adic75-integral-closure-in-ring-to-integral-closure-basic.en.md) · definition (draft)
+- [dep.adic75-integral-closure-in-ring-to-integral-closure-basic](../proofs/dep.adic75-integral-closure-in-ring-to-integral-closure-basic.en.md) · definition (reviewed)
 
-- [dep.adic75-ring-hom-to-integral-closure-basic](../proofs/dep.adic75-ring-hom-to-integral-closure-basic.en.md) · definition (draft)
+- [dep.adic75-ring-hom-to-integral-closure-basic](../proofs/dep.adic75-ring-hom-to-integral-closure-basic.en.md) · definition (reviewed)
 
 - [imp.integral-closure-basic](../proofs/imp.integral-closure-basic.en.md) · implication (draft)
 

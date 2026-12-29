@@ -1,4 +1,4 @@
-# dep.slice-topos.cocontinuous-functor · definition · draft translation
+# dep.slice-topos.cocontinuous-functor · definition · reviewed translation
 
 def.cocontinuous-functor used by prop.slice-topos
 

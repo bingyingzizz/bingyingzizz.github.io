@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.dlog-congr](../proofs/dep.dlog-congr.en.md) · definition (reviewed)
 
-- [dep.dlog-zmodn](../proofs/dep.dlog-zmodn.en.md) · definition (draft)
+- [dep.dlog-zmodn](../proofs/dep.dlog-zmodn.en.md) · definition (reviewed)
 
 
 Cite: `def.discrete-log` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

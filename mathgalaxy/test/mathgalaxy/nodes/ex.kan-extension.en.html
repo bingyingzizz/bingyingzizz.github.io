@@ -61,6 +61,7 @@
 
   <section class="sec statement"><h2>Abstract</h2><p>The colimit of a small diagram is its left Kan extension along the projection to the terminal category, evaluated at the unique object. A <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> between small categories has a right adjoint precisely when the left Kan extension of the identity along that functor exists and the functor preserves this extension.</p></section>
   <section class="sec statement"><h2>Statement</h2><p><strong>(1)</strong> A diagram <span class="mx">$D : I \to \mathcal{C}$</span> (<span class="mx">$I$</span> small) has a colimit <span class="mx">$X$</span> <span class="mx">$\iff$</span> the left Kan extension <span class="mx">$p_{!}D : \mathbf{1} \to \mathcal{C}$</span> along the projection <span class="mx">$p : I \to \mathbf{1}$</span> exists, and then its value is</p><div class="mx mx-d">$$(p_{!}D)(\ast) = \varinjlim_{i \in I} D(i) = X$$</div><p><strong>(2)</strong> Let <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> be a <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> between small categories. <span class="mx">$F$</span> has a right adjoint <span class="mx">$\iff$</span> the left Kan extension <span class="mx">$(F_!1_{\mathcal{C}},\alpha)$</span> of the identity <span class="mx">$1_{\mathcal{C}}$</span> along <span class="mx">$F$</span> exists and <span class="mx">$F$</span> <strong>preserves</strong> it (that is, <span class="mx">$(F\circ F_!1_{\mathcal{C}},F\alpha)$</span> is a left Kan extension of <span class="mx">$F$</span> along <span class="mx">$F$</span>). Then <span class="mx">$F_!1_{\mathcal{C}}$</span> is the right adjoint and <span class="mx">$\alpha:1_{\mathcal{C}}\implies F_!1_{\mathcal{C}}\circ F$</span> is the unit.</p></section>
+  
   <section class="sec notes"><h2>Notes</h2><p>In (2) the requirement that <span class="mx">$F$</span> preserve the extension cannot be dropped. Take <span class="mx">$\mathcal{C}=\mathbf 1$</span>, let <span class="mx">$\mathcal{D}$</span> be the two-element chain <span class="mx">$0&lt;1$</span> and let <span class="mx">$F$</span> pick <span class="mx">$1$</span>: the unique <a class="pn-xlink" data-xlink="def.functor" href="def.functor.en.html" title="functor">functor</a> <span class="mx">$\mathcal{D}\to\mathbf 1$</span> is a left Kan extension of <span class="mx">$1_{\mathbf 1}$</span> along <span class="mx">$F$</span>, but <span class="mx">$\operatorname{Hom}_{\mathcal{D}}(1,0)=\emptyset$</span>, so <span class="mx">$F$</span> has no right adjoint.</p><p>Together: <strong>colimits and right adjoints can both be expressed by Kan extensions</strong>.</p></section>
 
 
@@ -81,7 +82,7 @@
 </main>
 
 <footer class="np-foot">
-  <p>MathGalaxy · content v1.0.0 · snapshot <code>7a77081157</code> · English text is a draft translation; the Chinese text is authoritative</p>
+  <p>MathGalaxy · content v1.0.0 · snapshot <code>098d51f265</code> · English text is a draft translation; the Chinese text is authoritative</p>
   <p>Content <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, engine MIT ·
      <a href="../LICENSE.txt">license</a> · generated from the same graph as the Chinese page</p>
 </footer>

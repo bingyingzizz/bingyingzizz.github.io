@@ -1,4 +1,4 @@
-# dep.cond69-functor-to-abtop-to-abcond · definition · draft translation
+# dep.cond69-functor-to-abtop-to-abcond · definition · reviewed translation
 
 def.functor used by prop.abtop-to-abcond
 

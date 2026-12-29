@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.scheme-embeds-adic)　·　[Chinese page (authoritative)](./prop.scheme-embeds-adic.md)
 
-- [dep.adic75-proper-scheme-morphism-to-scheme-embeds-adic](../proofs/dep.adic75-proper-scheme-morphism-to-scheme-embeds-adic.en.md) · definition (draft)
+- [dep.adic75-proper-scheme-morphism-to-scheme-embeds-adic](../proofs/dep.adic75-proper-scheme-morphism-to-scheme-embeds-adic.en.md) · definition (reviewed)
 
 - [dep.adic75-integral-closure-in-ring-to-scheme-embeds-adic](../proofs/dep.adic75-integral-closure-in-ring-to-scheme-embeds-adic.en.md) · definition (draft)
 

@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.inverse-image-tensor)　·　[Chinese page (authoritative)](./prop.inverse-image-tensor.md)
 
-> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
-> fields: statement reviewed · notes draft · name derived
+> English: **reviewed** · reviewed by a second Codex agent; the Chinese page is authoritative.
 
 layer 27 · proposition · cluster Toposes (`cat.topos`) · Category Theory
 names: `Inverse Image and Tensor` (short) · `Inverse Image Is Compatible with Hom and Tensor` (full)

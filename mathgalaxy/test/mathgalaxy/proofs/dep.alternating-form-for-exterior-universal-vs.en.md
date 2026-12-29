@@ -1,4 +1,4 @@
-# dep.alternating-form-for-exterior-universal-vs · definition · draft translation
+# dep.alternating-form-for-exterior-universal-vs · definition · reviewed translation
 
 def.alternating-map used by prop.exterior-universal-vs
 

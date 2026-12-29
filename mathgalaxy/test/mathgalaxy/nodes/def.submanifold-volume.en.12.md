@@ -8,7 +8,7 @@ If $\omega$ is a form on $M$ of degree $k$, then integration on the oriented par
 
 - [dep.97-rework-0](../proofs/dep.97-rework-0.en.md) · definition (draft)
 
-- [dep.def-submanifold-volume-volume-form](../proofs/dep.def-submanifold-volume-volume-form.en.md) · definition (draft)
+- [dep.def-submanifold-volume-volume-form](../proofs/dep.def-submanifold-volume-volume-form.en.md) · definition (reviewed)
 
 - [dep.mf2-riem-subvol](../proofs/dep.mf2-riem-subvol.en.md) · definition (reviewed)
 

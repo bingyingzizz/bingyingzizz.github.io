@@ -1,4 +1,4 @@
-# dep.tensor-module-to-tensor-universal-property · definition · draft translation
+# dep.tensor-module-to-tensor-universal-property · definition · reviewed translation
 
 def.tensor-module used by thm.tensor-universal-property
 

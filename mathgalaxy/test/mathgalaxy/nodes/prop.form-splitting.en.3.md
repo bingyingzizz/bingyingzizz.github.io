@@ -4,9 +4,9 @@ English entry · root `../`
 
 - [dep.nondegenerate-form-for-form-splitting](../proofs/dep.nondegenerate-form-for-form-splitting.en.md) · definition (draft)
 
-- [dep.orthogonal-complement-for-form-splitting](../proofs/dep.orthogonal-complement-for-form-splitting.en.md) · definition (draft)
+- [dep.orthogonal-complement-for-form-splitting](../proofs/dep.orthogonal-complement-for-form-splitting.en.md) · definition (reviewed)
 
-- [dep.direct-sum-for-form-splitting](../proofs/dep.direct-sum-for-form-splitting.en.md) · definition (draft)
+- [dep.direct-sum-for-form-splitting](../proofs/dep.direct-sum-for-form-splitting.en.md) · definition (reviewed)
 
 - [imp.form-splitting](../proofs/imp.form-splitting.en.md) · implication (draft)
 

@@ -13,6 +13,6 @@ Finite coproducts include the empty coproduct. For quotients of sets, see `prop.
 
 - [dep.q13-univerepi-pretopos](../proofs/dep.q13-univerepi-pretopos.en.md) · definition (draft)
 
-- [dep.pretopos.limit](../proofs/dep.pretopos.limit.en.md) · definition (draft)
+- [dep.pretopos.limit](../proofs/dep.pretopos.limit.en.md) · definition (reviewed)
 
 > continued in nodes/def.pretopos.en.3.md

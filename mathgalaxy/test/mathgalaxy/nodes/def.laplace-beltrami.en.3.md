@@ -9,7 +9,7 @@ We use the Euclidean sign convention $\Delta f=\sum_i\partial_i^2f$. Lee's Exerc
 
 - [dep.riemannian-gradient-to-laplace-beltrami](../proofs/dep.riemannian-gradient-to-laplace-beltrami.en.md) · definition (draft)
 
-- [dep.divergence-to-laplace-beltrami](../proofs/dep.divergence-to-laplace-beltrami.en.md) · definition (draft)
+- [dep.divergence-to-laplace-beltrami](../proofs/dep.divergence-to-laplace-beltrami.en.md) · definition (reviewed)
 
 
 Cite: `def.laplace-beltrami` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

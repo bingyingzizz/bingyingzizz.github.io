@@ -1,4 +1,4 @@
-# def-link.quotient-module-exterior-power-module · definition · draft translation
+# def-link.quotient-module-exterior-power-module · definition · reviewed translation
 
 def.quotient-module used by def.exterior-power-module
 

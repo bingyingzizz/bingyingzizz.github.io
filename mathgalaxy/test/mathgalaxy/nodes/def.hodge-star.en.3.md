@@ -7,7 +7,7 @@ For existence, uniqueness, the square formula, and dependence on orientation, se
 
 ## Incoming relations and proofs
 
-- [dep.97-4-hodge-star-form-pointwise-inner-product](../proofs/dep.97-4-hodge-star-form-pointwise-inner-product.en.md) · definition (draft)
+- [dep.97-4-hodge-star-form-pointwise-inner-product](../proofs/dep.97-4-hodge-star-form-pointwise-inner-product.en.md) · definition (reviewed)
 
 - [dep.97-5-hodge-star-orientable-manifold](../proofs/dep.97-5-hodge-star-orientable-manifold.en.md) · definition (draft)
 

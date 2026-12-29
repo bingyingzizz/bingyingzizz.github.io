@@ -7,6 +7,6 @@ By `prop.gram-coordinates`, in an arbitrary basis one must account for the basis
 
 ## Incoming relations and proofs
 
-- [dep.orthonormal-set-for-lagrange-identity](../proofs/dep.orthonormal-set-for-lagrange-identity.en.md) · definition (draft)
+- [dep.orthonormal-set-for-lagrange-identity](../proofs/dep.orthonormal-set-for-lagrange-identity.en.md) · definition (reviewed)
 
 > continued in nodes/thm.lagrange-identity.en.4.md

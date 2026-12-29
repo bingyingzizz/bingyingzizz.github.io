@@ -1,4 +1,4 @@
-# dep.adic75-abelian-group-to-ring-valuation · definition · draft translation
+# dep.adic75-abelian-group-to-ring-valuation · definition · reviewed translation
 
 def.abelian-group used by def.ring-valuation
 

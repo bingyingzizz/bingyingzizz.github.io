@@ -9,7 +9,7 @@ The zero subspace satisfies both conditions, and the dimensions range from $0$ t
 
 - [dep.inertia-qform](../proofs/dep.inertia-qform.en.md) · definition (reviewed)
 
-- [dep.inertia-posdef](../proofs/dep.inertia-posdef.en.md) · definition (draft)
+- [dep.inertia-posdef](../proofs/dep.inertia-posdef.en.md) · definition (reviewed)
 
 
 Cite: `def.inertia-index` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)

@@ -6,7 +6,7 @@ English entry · root `../`
 
 - [dep.97-4-de-rham-complex-cohomology](../proofs/dep.97-4-de-rham-complex-cohomology.en.md) · definition (draft)
 
-- [dep.mf-extd-derham](../proofs/dep.mf-extd-derham.en.md) · definition (draft)
+- [dep.mf-extd-derham](../proofs/dep.mf-extd-derham.en.md) · definition (reviewed)
 
 - [dep.mf-form-derham](../proofs/dep.mf-form-derham.en.md) · definition (reviewed)
 

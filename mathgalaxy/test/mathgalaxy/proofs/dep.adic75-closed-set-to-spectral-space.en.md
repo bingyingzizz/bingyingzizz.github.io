@@ -1,4 +1,4 @@
-# dep.adic75-closed-set-to-spectral-space · definition · draft translation
+# dep.adic75-closed-set-to-spectral-space · definition · reviewed translation
 
 def.closed-set used by def.spectral-space
 

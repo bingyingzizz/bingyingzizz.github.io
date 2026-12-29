@@ -1,4 +1,4 @@
-# dep.orthogonal-complement-for-form-splitting · definition · draft translation
+# dep.orthogonal-complement-for-form-splitting · definition · reviewed translation
 
 def.form-orthogonal-complement used by prop.form-splitting
 

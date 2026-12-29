@@ -4,7 +4,7 @@ English entry · root `../`
 
 - [dep.lex-continuous-topos-morphism.topos-morphism](../proofs/dep.lex-continuous-topos-morphism.topos-morphism.en.md) · definition (draft)
 
-- [dep.lex-continuous-topos-morphism.exact-functor](../proofs/dep.lex-continuous-topos-morphism.exact-functor.en.md) · definition (draft)
+- [dep.lex-continuous-topos-morphism.exact-functor](../proofs/dep.lex-continuous-topos-morphism.exact-functor.en.md) · definition (reviewed)
 
 - [dep.lex-continuous-topos-morphism.continuous-map](../proofs/dep.lex-continuous-topos-morphism.continuous-map.en.md) · definition (draft)
 

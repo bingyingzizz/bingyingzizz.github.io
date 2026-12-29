@@ -4,12 +4,8 @@ English entry · root `../`
 
 - [dep.cohomology-slice-identification-sheaf-cohomology](../proofs/dep.cohomology-slice-identification-sheaf-cohomology.en.md) · definition (draft)
 
-- [dep.cohomology-slice-identification-abelian-sheaf](../proofs/dep.cohomology-slice-identification-abelian-sheaf.en.md) · definition (draft)
+- [dep.cohomology-slice-identification-abelian-sheaf](../proofs/dep.cohomology-slice-identification-abelian-sheaf.en.md) · definition (reviewed)
 
-- [dep.cohomology-slice-identification-cochain-complex](../proofs/dep.cohomology-slice-identification-cochain-complex.en.md) · definition (draft)
+- [dep.cohomology-slice-identification-cochain-complex](../proofs/dep.cohomology-slice-identification-cochain-complex.en.md) · definition (reviewed)
 
-- [imp-link.slicez-cohslice](../proofs/imp-link.slicez-cohslice.en.md) · implication (draft)
-
-
-Cite: `prop.cohomology-slice-identification` (content v1.0.0) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/prop.cohomology-slice-identification.en.5.md

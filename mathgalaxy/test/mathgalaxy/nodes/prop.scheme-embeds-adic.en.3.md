@@ -7,6 +7,6 @@ For separated and proper morphisms, see `def.separated-scheme-morphism` and `def
 
 ## Incoming relations and proofs
 
-- [dep.adic75-separated-scheme-morphism-to-scheme-embeds-adic](../proofs/dep.adic75-separated-scheme-morphism-to-scheme-embeds-adic.en.md) · definition (draft)
+- [dep.adic75-separated-scheme-morphism-to-scheme-embeds-adic](../proofs/dep.adic75-separated-scheme-morphism-to-scheme-embeds-adic.en.md) · definition (reviewed)
 
 > continued in nodes/prop.scheme-embeds-adic.en.4.md

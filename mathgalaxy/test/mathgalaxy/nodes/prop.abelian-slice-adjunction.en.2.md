@@ -7,6 +7,6 @@ This left adjoint acts on abelian group objects. The inverse image on sheaves of
 
 ## Incoming relations and proofs
 
-- [dep.abelian-slice-adjunction-slice](../proofs/dep.abelian-slice-adjunction-slice.en.md) · definition (draft)
+- [dep.abelian-slice-adjunction-slice](../proofs/dep.abelian-slice-adjunction-slice.en.md) · definition (reviewed)
 
 > continued in nodes/prop.abelian-slice-adjunction.en.3.md

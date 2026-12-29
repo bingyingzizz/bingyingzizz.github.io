@@ -1,4 +1,4 @@
-# dep.nondegenerate-form-for-witt-extension · definition · draft translation
+# dep.nondegenerate-form-for-witt-extension · definition · reviewed translation
 
 def.nondegenerate-form used by lem.witt-extension
 

@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=prop.precanonical-site)　·　[Chinese page (authoritative)](./prop.precanonical-site.md)
 
-- [dep.precanonical-site](../proofs/dep.precanonical-site.en.md) · definition (draft)
+- [dep.precanonical-site](../proofs/dep.precanonical-site.en.md) · definition (reviewed)
 
-- [dep.precanonical-site-axioms](../proofs/dep.precanonical-site-axioms.en.md) · definition (draft)
+- [dep.precanonical-site-axioms](../proofs/dep.precanonical-site-axioms.en.md) · definition (reviewed)
 
 - [imp.precanonical-site](../proofs/imp.precanonical-site.en.md) · implication (draft)
 

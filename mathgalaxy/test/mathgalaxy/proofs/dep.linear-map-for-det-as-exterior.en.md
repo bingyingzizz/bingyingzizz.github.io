@@ -1,4 +1,4 @@
-# dep.linear-map-for-det-as-exterior · definition · draft translation
+# dep.linear-map-for-det-as-exterior · definition · reviewed translation
 
 def.linear-map used by thm.det-as-exterior
 

@@ -7,10 +7,10 @@ The given isometric isomorphism need not carry the first copy of $W$ to the desi
 
 ## Incoming relations and proofs
 
-- [dep.nondegenerate-form-for-witt-cancellation](../proofs/dep.nondegenerate-form-for-witt-cancellation.en.md) · definition (draft)
+- [dep.nondegenerate-form-for-witt-cancellation](../proofs/dep.nondegenerate-form-for-witt-cancellation.en.md) · definition (reviewed)
 
-- [dep.form-isometry-for-witt-cancellation](../proofs/dep.form-isometry-for-witt-cancellation.en.md) · definition (draft)
+- [dep.form-isometry-for-witt-cancellation](../proofs/dep.form-isometry-for-witt-cancellation.en.md) · definition (reviewed)
 
-- [dep.characteristic-for-witt-cancellation](../proofs/dep.characteristic-for-witt-cancellation.en.md) · definition (draft)
+- [dep.characteristic-for-witt-cancellation](../proofs/dep.characteristic-for-witt-cancellation.en.md) · definition (reviewed)
 
 > continued in nodes/thm.witt-cancellation.en.3.md
