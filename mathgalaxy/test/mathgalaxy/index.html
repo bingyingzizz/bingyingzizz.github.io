@@ -11770,8 +11770,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
        「hide」等路径里不一定跟着像素走。 */
     var valid = null;                    // { idx, rev, epoch, srev }
     function staticRev() { return renderer && renderer.staticRev ? renderer.staticRev() : 0; }
-    function focusStamp() { return opt.focusStamp ? opt.focusStamp() : ""; }
-    function deferStatic() { return !!(opt.deferStatic && opt.deferStatic()); }
 
     var els = [null, null];              // 两代（**都常显**）
     var cur = -1;                        // 快照（显示中的内容）在哪一代
@@ -11787,7 +11785,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
        于是「停稳后由定时器补烘」烘出来的图带着**上一轮的 key**：
        下一帧一比对就又 stale ⇒ 白重烘一次，或者（更糟）判断永远对不上。
        同步全烘必须用「此刻的」key。 */
-    var seenKey = '', seenStaticRev = null, seenEpoch = null;
+    var seenKey = '';
     var lastBakeT = 0;                   // 上一次「出图完成」的时刻（缩放手势的限频基准）
     var slackFall = 0, lastSlack = 0;    // 「余量每帧在掉多少」的衰减峰值（缩放/加速拖动）
     var rlLog = [];                      // 近若干次「画布重新分配」（W×H 变了）—— 排查抖动用
@@ -11962,19 +11960,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       g.restore();
     }
     var under = { el: null, src: null, rect: null, scale: 0, k: 0, w: 0, h: 0, y: 0, bh: 0, key: '', want: '', ready: false, hole: null, timer: 0, anim: null, tr: '' };
-    function invalidateUnderGeneration() {
-      if (!under.want || (under.srev === staticRev() && under.epoch === epoch)) return;
-      if (lifted || liftA) unlift();
-      if (under.anim) { under.anim.cancel(); under.anim = null; under.el.style.mixBlendMode = ""; }
-      if (under.timer) global.clearTimeout(under.timer);
-      under.timer = 0; under.want = ""; under.key = ""; under.y = 0; under.ready = false; under.hole = null;
-      if (under.el) under.el.style.visibility = "hidden";
-    }
     function underWant(key) {
       if (!underPx || key == null) return;
-      invalidateUnderGeneration();
-      if (deferStatic()) return;
-      under.srev = staticRev(); under.epoch = epoch;
       key = epoch + '|' + key;
       if (key === under.want) return;
       under.want = key;
@@ -11985,8 +11972,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     function clampN(v, a, b) { return Math.max(a, Math.min(b, v)); }
     function underStep() {
       under.timer = 0;
-      invalidateUnderGeneration();
-      if (deferStatic()) { if (under.want) underSoon(200); return; }
       if (!enabled || under.ready || !under.want || !snap.ready) return;
       if (frozen || round || fade || pending || now() - lastMove < 260) { underSoon(200); return; }
       if (!under.y) {
@@ -12325,7 +12310,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         var cut = viewFirst([{ x0: 0, y0: 0, w: s.w, h: s.h }], r, s, k, dpr);
         round = { target: target, old: cur, rect: r, scale: s.scale, k: k, dpr: dpr, key: paintKey,
           mode: pick.mode, w: s.w, h: s.h, y: 0, n: cut.pieces.length, bandH: 0, i: 0, t0: now(), gen: ++buildGen,
-          ticks: 0, rushBands: 0, slack0: 0, speed0: 0, gapSum: 0, gapN: 0, stepSum: 0, jsSum: 0, lastT: 0, srev: staticRev(), epoch: epoch, focusStamp: focusStamp(),
+          ticks: 0, rushBands: 0, slack0: 0, speed0: 0, gapSum: 0, gapN: 0, stepSum: 0, jsSum: 0, lastT: 0, srev: staticRev(), epoch: epoch,
           soft: true, act: seenAct, foc: seenFoc, view: cut.view, full: true,
           inc: { pieces: cut.pieces, nView: cut.n, a: 0, b: 0, newPx: s.w * s.h, reusePx: 0, copyMs: 0 } };
         stats.fullRounds++; stats.fullPx += s.w * s.h;
@@ -12335,7 +12320,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       round = { target: target, old: cur, rect: r, scale: s.scale, k: k, dpr: dpr, key: paintKey,
         mode: pick.mode, w: s.w, h: s.h, y: 0, n: Math.ceil(s.h / bh), bandH: bh, i: 0, t0: now(), gen: ++buildGen,
         ticks: 0, rushBands: 0, slack0: Math.round(slack0), speed0: Math.round(speed),
-        gapSum: 0, gapN: 0, stepSum: 0, jsSum: 0, lastT: 0, inc: null, srev: staticRev(), epoch: epoch, focusStamp: focusStamp(),
+        gapSum: 0, gapN: 0, stepSum: 0, jsSum: 0, lastT: 0, inc: null, srev: staticRev(), epoch: epoch,
         soft: soft, act: seenAct, foc: seenFoc };
       round.bandH0 = bh;
       if (soft && under.ready && softH) round.bandH = Math.min(bh, softH);
@@ -12432,8 +12417,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     }
     /** 眼前这一屏齐了：先换上它（只露这一块），余量留给后面几帧。显示矩形、垫底图的洞都按这一块算 */
     function showView() {
-      if (!round) return;
-      if (roundInputStale(round)) { discardStaleRound(); return; }
       var r = round, v = r.view, old = cur, focWas = snap.foc || '', s = r.scale;
       r.early = true;
       snap = { ready: true, rect: { minX: r.rect.minX + v.x / s, minY: r.rect.minY + v.y / s, maxX: r.rect.minX + (v.x + v.w) / s, maxY: r.rect.minY + (v.y + v.h) / s, f: 0 },
@@ -12448,8 +12431,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     }
     /** 余量也齐了：整张放开（淡边都在屏幕外，看不见这一下） */
     function finishRest() {
-      if (!round) return;
-      if (roundInputStale(round)) { discardStaleRound(); return; }
       var r = round; round = null;
       if (r.rect.f) featherEdges(els[r.target].getContext('2d'), r.w, r.h, r.rect.f);
       snap.rect = r.rect; snap.rev = ++rev;
@@ -12501,7 +12482,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       round = { target: target, old: cur, rect: r, scale: s.scale, k: k, dpr: dpr, key: paintKey,
         mode: pick.mode, w: s.w, h: s.h, y: 0, n: pieces.length, bandH: 0, i: 0, t0: t0, gen: ++buildGen,
         ticks: 0, rushBands: 0, slack0: Math.round(slack0), speed0: Math.round(speed),
-        gapSum: 0, gapN: 0, stepSum: 0, jsSum: cms, lastT: 0, srev: staticRev(), epoch: epoch, focusStamp: focusStamp(),
+        gapSum: 0, gapN: 0, stepSum: 0, jsSum: cms, lastT: 0, srev: staticRev(), epoch: epoch,
         view: first ? first.view : null,
         inc: { pieces: pieces, nView: first ? first.n : 0, a: plan.a, b: plan.b, newPx: plan.newPx, reusePx: plan.reusePx, copyMs: cms } };
       applyTransform();
@@ -12511,8 +12492,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     }
     /** 增量轮的一步：一片（rush ⇒ 剩下的全画完；⛔ 没有 64 条的保护上限 —— 少画一片就是洞）。 */
     function incStep(rush) {
-      if (!round) return;
-      if (roundInputStale(round)) { discardStaleRound(); return; }
       var cv = els[round.target], P = round.inc.pieces;
       if (rush) round.rushBands += Math.max(0, P.length - round.i);
       while (round && round.i < P.length) {
@@ -12541,18 +12520,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     }
 
     /** 一帧一条带；跑完就换代。追不上（矩形盖不住了）时由调用方传 rush=true 一次画完剩下的。 */
-    function roundInputStale(r) { return r.srev !== staticRev() || r.epoch !== epoch || r.focusStamp !== focusStamp(); }
-    function discardStaleRound(fromTick) {
-      invalidateUnderGeneration();
-      if (lifted || liftA) unlift();
-      endFade(); snap.ready = false; valid = null; buildGen++;
-      hide();
-      if (fromTick) scheduleBake();
-      if (opt.onSwap) opt.onSwap();
-    }
     function bandStep(rush) {
       if (!round) return;
-      if (roundInputStale(round)) { discardStaleRound(); return; }
       var cv = els[round.target];
       if (!cv) { round = null; return; }
       round.ticks++;
@@ -12633,8 +12602,6 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     /** 换代：只换元数据（cur / snap）。显示的两张本来就都在显示着。 */
     function finishRound() {
       var r = round;
-      if (!r) return;
-      if (roundInputStale(r)) { discardStaleRound(); return; }
       round = null;
       if (r.rect.f) featherEdges(els[r.target].getContext('2d'), r.w, r.h, r.rect.f);     // 目标这时还藏着
       var old = r.old;
@@ -12731,16 +12698,9 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     }
 
     function scheduleBake() {
-      if (deferStatic() || pending || snapping) return;
+      if (pending || snapping) return;
       snapping = true; pending = true;
-      global.setTimeout(function () {
-        snapping = false;
-        if (deferStatic()) { pending = false; return; }
-        if (seenStaticRev !== staticRev() || seenEpoch !== epoch || (opt.focusStamp && seenFoc !== focusStamp())) {
-          pending = false; if (opt.onSwap) opt.onSwap(); return;
-        }
-        runBake();
-      }, 0);
+      global.setTimeout(function () { snapping = false; runBake(); }, 0);
     }
 
     /** 记相机读数 + 量速度（app 的 tick 与带轮链**共用**，两边都可能先看到新机位）。
@@ -12785,9 +12745,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
         就一定还有下一帧（相机静止时也是），每帧只脏一条带。 */
     function chainStep() {
       chainId = 0;
-      if (!round) return;
-      if (roundInputStale(round)) { discardStaleRound(); return; }
-      if (frozen || !camRef) return;
+      if (frozen || !round || !camRef) return;
       if (round.early && (fade || now() - lastBakeT < 60)) { chainId = global.requestAnimationFrame(chainStep); return; }      // 先让这一屏的淡变走完，再补余量
       var t0 = now();
       if (round.lastT) { round.gapSum += t0 - round.lastT; round.gapN++; }
@@ -12833,21 +12791,11 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var lazy = !!(opt && opt.lazy);
       if (paintKey != null) seenKey = paintKey;   // 同步全烘（runBake）要写「此刻的」key
       if (opt && opt.act != null) { seenAct = opt.act; seenFoc = opt.foc || ''; }
-      seenStaticRev = staticRev(); seenEpoch = epoch;
       if (!els[0]) attach();
       dpr = Math.max(1, dpr || 1);
       var k = cam.k;
       var moved = syncCam(cam, dpr, true);           // 一帧只在这里采样一次
       if (!enabled) { hide(); return false; }
-      invalidateUnderGeneration();
-      if (round && roundInputStale(round)) { discardStaleRound(true); return false; }
-      if (deferStatic()) {
-        if (round || !snap.ready || !valid || valid.srev !== staticRev() || valid.epoch !== epoch || (snap.foc || "") !== focusStamp() || !adequate(k)) {
-          if (round || snap.ready) discardStaleRound(true); else hide();
-          return false;
-        }
-        applyTransform(); return true;
-      }
       var pick = rectFor(k, cam.tx, cam.ty, dpr, cam.viewW, cam.viewH);
       if (!pick) { hide(); return false; }          // 该档不烘（区域模式未开）⇒ 交实时画，别排队
       if (!snap.ready) {
@@ -13225,7 +13173,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       var c = opts.cam, d = opts.dpr(), t = now - born;
       var live = !opts.reduce && t < SPARK_MS;
       var stale = 1 - opts.fresh();
-      var s = [key, c.k, c.tx, c.ty, c.viewW, c.viewH, d, stale.toFixed(2), opts.dark() ? 1 : 0, renderer.staticRev()].join('|');
+      var s = [key, c.k, c.tx, c.ty, c.viewW, c.viewH, d, stale.toFixed(2), opts.dark() ? 1 : 0].join('|');
       if (!live && s === drawn) return false;
       /* app 的一帧和这里自己的一帧会落在同一次刷新里：同一帧、同一状态只画一遍 */
       var at = document.timeline ? document.timeline.currentTime : now;
